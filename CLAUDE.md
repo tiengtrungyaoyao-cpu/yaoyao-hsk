@@ -79,6 +79,11 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 4. Nội dung HSK 2: chờ PPT từng bài của cô (skill `hsk-bai-giang-vang`); PDF sách + SBT cô đã gửi trong chat 10/12/2026 (Giáo_trình_HSK2.pdf 164 trang, New_HSK_Course_Workbook_2 175 trang) — Claude không giữ được tệp giữa các phiên, cần thì xin cô gửi lại.
 5. Khoa Cử dạng đề HSK 3.0 + HSKK; Cẩm Nang, BTVN, sảnh kỹ năng HSK 2.
 
+## Khóa bài và cấp quyền cuốn (cô chốt 10/12/2026, cả web Boya và HSK)
+- Mở buổi sau khi buổi trước xong **ít nhất 3 gian bất kỳ** trong nhóm Luyện kỹ năng + Củng cố & kiểm tra (`NEED=3`, `PRAC`, `unlocked`, `lockPage` trong page.html). Gian Trên lớp không tính. Ô bài chưa mở mờ + 🔒; vào thẳng link cũng ra trang "chưa mở". Giáo viên/admin mở hết. Không có nút mở tay từng bài (cô không cần).
+- Cấp quyền cuốn: Trang giáo viên có cột "Cuốn được mở" (ô tích Boya SC I…CC, HSK 1…6, lưu `profiles.books`); cuốn của lớp (`classes.book`) luôn mở sẵn. Chưa được cấp thì đăng nhập vẫn được nhưng mọi buổi khóa, nhắc liên hệ cô. Cần `supabase/7-cap-quyen-cuon.sql` (cột books + guard_profile chặn học viên tự sửa) — cô chạy chưa thì ô tích báo "Cần chạy tệp SQL số 7".
+- Luyện nói (10/12/2026): sửa lỗi câu thứ hai trở đi không nhận (mỗi lượt một bộ nghe, bấm câu khác thì đóng lượt cũ, hẹn giờ cứu, Safari nghe từng đoạn rồi mở lại). Cô đã duyệt thiết kế lại Luận Đạo: câu mẫu tô màu từng chữ (đúng xanh, sai đỏ, bấm chữ đỏ nghe lại), nghe Giọng mẫu / Giọng em (ghi âm tại máy, KHÔNG lưu lên máy chủ), chấm 1–3 sao, Nói lại / Câu tiếp; Trò chuyện với YAOYAO dạng nhắn tin, chấm đúng ý theo từ khóa.
+
 ## Thử nghiệm
 - Chạy thử: `python3 build.py && cd dist && python3 -m http.server 8000`, chụp bằng Playwright.
 - Không có Supabase thì web chạy chế độ offline (`CLOUD=false`), lưu localStorage.

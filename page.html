@@ -671,10 +671,15 @@ const ALLBOOKS=[['boya-1','Boya SC I'],['boya-2','Boya SC II'],['boya-3','Boya T
 const clsBook=code=>{const c=(typeof TV!=='undefined'&&TV.classes||[]).find(x=>x.code===code);return c?c.book:null};
 const booksOf=(p,cb)=>[...new Set([...(Array.isArray(p.books)?p.books:[]),...(cb?[cb]:[])])];
 const canBook=()=>!ME||STAFF()||booksOf(ME,ME._clsBook).includes(BOOK);
-const unlocked=k=>{if(!ME||STAFF())return true;if(!canBook())return false;const i=KEYS.indexOf(String(k));return i<=0||status(KEYS[i-1])==='done'};
+/* Mở buổi sau khi buổi trước xong ít nhất 3 gian bất kỳ trong nhóm Luyện kỹ năng + Củng cố & kiểm tra (cô chốt 10/12/2026) */
+const NEED=3,PRAC=GROUPS.slice(1).flatMap(g=>g[2]);
+const pracOf=k=>CNT(k).filter(h=>PRAC.includes(h));
+const pracDone=k=>doneOf(k).filter(h=>PRAC.includes(h)).length;
+const needOf=k=>Math.min(NEED,pracOf(k).length);
+const unlocked=k=>{if(!ME||STAFF())return true;if(!canBook())return false;const i=KEYS.indexOf(String(k));return i<=0||pracDone(KEYS[i-1])>=needOf(KEYS[i-1])};
 const lockPage=n=>{const pv=KEYS[KEYS.indexOf(String(n))-1],nb=!canBook();return `<section class="band"><div class="wrap"><div class="crumb"><a href="#hsk-2">‹ Mười lăm bài</a></div>
  <div class="lhead">${bud(n,'head')}<div class="t ser"><span class="cal">${LZH(n)}</span>${LS(n)} · chưa mở</div></div>
- ${nb?mascot('guide',`Đạo hữu chưa được mở cuốn <b>${BOOKZH}</b>. Học xong cuốn trước, cô sẽ cấp quyền mở cuốn này. Cần mở sớm thì nhắn cô nhé.`):mascot('guide',`<b>${LS(n)}</b> sẽ tự mở khi em học xong cả ${CNT(pv).length} gian của <b>${LS(pv)}</b> (bông mai nở). Học tuần tự để chắc kiến thức nhé!`)}
+ ${nb?mascot('guide',`Đạo hữu chưa được mở cuốn <b>${BOOKZH}</b>. Học xong cuốn trước, cô sẽ cấp quyền mở cuốn này. Cần mở sớm thì nhắn cô nhé.`):mascot('guide',`<b>${LS(n)}</b> sẽ tự mở khi em làm xong ít nhất <b>${needOf(pv)} gian</b> phần luyện tập và kiểm tra của <b>${LS(pv)}</b> (đã xong ${pracDone(pv)}/${needOf(pv)}). Học tuần tự để chắc kiến thức nhé!`)}
  <div class="row">${nb?`<a class="btn" href="#">Về trang chủ</a>`:`<a class="btn" href="#bai-${pv}">Học tiếp ${LS(pv)}</a>`}</div></div></section>`};
 const DEF=()=>({done:{},last:null,name:'',cls:'',star:[],known:[],wx:S.wx,hw:{}});
 const errText=e=>{const m=String((e&&(e.message||e.error_description||e.msg))||e||'');
