@@ -107,3 +107,28 @@ button.blank{font:inherit;background:none;border-width:0 0 3px;cursor:pointer}
 .sk-clockbar b{color:var(--red);font-size:22px}
 .sk-intro p{color:var(--soft)}
 .hall .sc{position:absolute;top:8px;right:8px;background:var(--red);color:#fff6e0;font-weight:700;font-size:13px;border-radius:99px;padding:2px 8px}
+/* Luyện nói kiểu mới (10/12/2026) */
+.sk-say .ch,.sk-psg .txt .ch{display:inline-block;font:inherit;background:none;border:0;padding:0 1px;color:inherit;line-height:1.3}
+.sk-say .ch.ok,.sk-psg .ch.ok{color:var(--jade)}
+.sk-say .ch.no,.sk-psg .ch.no{color:var(--red);border-bottom:3px solid var(--red);cursor:pointer}
+.sk-say .ch.p,.sk-psg .ch.p{color:var(--soft)}
+.sk-res{text-align:center;margin:2px 0 10px}
+.sk-res.sm .sk-stars{font-size:22px}.sk-res.sm .sk-smsg{font-size:14px}
+.sk-stars{font-size:32px;letter-spacing:6px;line-height:1;color:color-mix(in srgb,var(--soft) 30%,transparent)}
+.sk-stars .on{color:var(--gold)}
+.sk-smsg{font-size:15px;color:var(--soft);margin-top:4px}
+.sk-res audio{display:block;margin:8px auto 0;max-width:100%}
+.sk-acts{justify-content:center;flex-wrap:wrap}
+.sk-next{min-height:44px;padding:6px 18px;border-radius:99px;border:0;background:var(--red);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.q.flash{box-shadow:0 0 0 3px var(--gold);transition:box-shadow .3s}
+.sk-live{display:flex;gap:6px;justify-content:center;align-items:center;margin:8px 0;color:var(--red);font-size:14px}
+.sk-live i{width:8px;height:8px;border-radius:50%;background:var(--red);animation:skdot 1s infinite}
+.sk-live i:nth-child(2){animation-delay:.15s}.sk-live i:nth-child(3){animation-delay:.3s}
+@keyframes skdot{50%{transform:translateY(-5px);opacity:.45}}
+.sk-mic.big{width:76px;height:76px;min-height:76px;border-radius:50%;justify-content:center;font-size:30px;padding:0;background:var(--red);color:#fff;border:0}
+.sk-turn{display:flex;flex-direction:column;align-items:center;gap:6px;margin:16px 0 4px}.sk-turn small{color:var(--soft)}
+.sk-thread .bub.yy{margin-top:12px}
+.sk-chat .bub.me.no{background:color-mix(in srgb,var(--red) 8%,var(--paper));border-color:color-mix(in srgb,var(--red) 40%,transparent)}
+.sk-chat .bub.me.mid{background:var(--seal);border-color:var(--gold)}
+.sk-chat .bub.me .vd{font-size:14px;font-weight:700}
+.sk-chat .bub.me .sk-model{font-size:14px;text-align:right;margin-top:4px}
