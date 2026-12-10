@@ -5,7 +5,7 @@
 let C=null;               // ngữ cảnh từ page.html
 const DATA={},LOADING={};
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const SKH=['van-thanh','luan-dao','tang-thu','han-mac','luyen-cong'];
+const SKH=['van-thanh','luan-dao','tang-thu','han-mac','luyen-cong','on-co','khoa-cu'];   // Ôn Cố, Khoa Cử dùng chung bộ câu hỏi (cô yêu cầu 10/12/2026)
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 const CAN_REC=!!(navigator.mediaDevices&&window.MediaRecorder);
 let PY=true,SLOW=false,VI={};
@@ -66,6 +66,7 @@ const castOf=n=>(DATA[n]&&DATA[n].cast)||{};
 
 /* ---------- tranh ---------- */
 function pic(n,p,cls){if(!p)return '';const cast=castOf(n);
+ if(p.img)return `<div class="sk-pic ph${p.fit?' fit':''}${cls?' '+cls:''}"><img src="${esc(C.CONTENT+p.img)}" alt="${esc(p.alt||'')}">${p.tag?`<span class="tag zh">${esc(p.tag)}</span>`:''}</div>`;
  return `<div class="sk-pic${p.bg?' bg-'+esc(p.bg):''}${cls?' '+cls:''}"><div class="ppl">${(p.c||[]).map(id=>cast[id]?`<img src="${esc(cast[id].img)}" alt="${esc(cast[id].vi||cast[id].zh)}">`:'').join('')}</div>${p.i?`<span class="ico" aria-hidden="true">${p.i}</span>`:''}${p.tag?`<span class="tag zh">${esc(p.tag)}</span>`:''}</div>`}
 function castStrip(n,ids){const cast=castOf(n);if(!ids||!ids.length)return '';
  return `<div class="sk-cast"><b>Nhân vật</b>${ids.map(id=>cast[id]?`<div><img src="${esc(cast[id].img)}" alt=""><span class="zh">${esc(cast[id].zh)}</span><small>${esc(cast[id].p)}</small><small>${esc(cast[id].vi)}</small></div>`:'').join('')}</div>`}
@@ -105,6 +106,10 @@ function item(n,k,it,id,num){const s=st(n,k),a=s.a[id];const head=t=>`<div class
   ${a?fb(a.sc===1,`Câu nghe: <span class="zh">${esc(it.w)}</span> ${esc(v.p||'')} · ${esc(it.ex||'')}`):''}</div>`}
  case 'lpic':return `<div class="q">${head(playBtn(au,'Nghe câu'))}<div class="sk-pics">${it.opts.map((p,i)=>{let c='';if(a){if(i===it.ans)c=' ok';else if(a.v===i)c=' no'}return `<button type="button" class="sk-pbtn${c}" ${a?'disabled':''} data-sk-pick="${id}|${i}" aria-label="Tranh ${'ABC'[i]}"><span class="lt">${'ABC'[i]}</span>${pic(n,p)}</button>`}).join('')}</div>
   ${a?fb(a.sc===1,`<span class="zh">${esc(it.zh)}</span> <small>${esc(it.p||'')}</small> · ${esc(it.ex||'')}`):''}</div>`;
+ case 'mcq':{const long=it.opts.some(o=>String(o).length>6);
+  return `<div class="q">${head((it.au?playBtn(au,it.al||'Nghe'):'')+(it.zh?`<span class="zh big">${esc(it.zh)}</span>`:'')+(it.q?`<span>${esc(it.q)}</span>`:''))}${it.zh&&PY&&it.qp?`<div class="py">${esc(it.qp)}</div>`:''}${it.pic?pic(n,it.pic,'sm'):''}
+  <div class="${long?'sk-list':'opts'}">${it.opts.map((o,i)=>{let c='';if(a){if(i===it.ans)c=' ok';else if(a.v===i)c=' no'}return `<button type="button" class="opt${long?' left':''}${c}" ${a?'disabled':''} data-sk-pick="${id}|${i}">${long?`<b>${'ABCD'[i]}</b> `:''}<span class="${it.vi?'':'zh'}">${esc(o)}</span>${PY&&it.op?`<small class="py">${esc(it.op[i])}</small>`:''}</button>`}).join('')}</div>
+  ${a?fb(a.sc===1,esc(it.ex||'')):''}</div>`}
  case 'ldq':return `<div class="q">${head(playBtn(au,'Nghe hội thoại')+(it.q&&it.q.au?playBtn(C.CONTENT+it.q.au,'Nghe câu hỏi'):''))}
   <p class="sk-ask">${it.q?'Nghe câu hỏi, chọn câu trả lời đúng.':'Chọn câu đúng với hội thoại.'}</p>
   <div class="sk-list">${it.opts.map((o,i)=>{let c='';if(a){if(i===it.ans)c=' ok';else if(a.v===i)c=' no'}return `<button type="button" class="opt left${c}" ${a?'disabled':''} data-sk-pick="${id}|${i}"><b>${'ABC'[i]}</b> <span class="zh">${esc(o)}</span>${PY&&it.op?`<small class="py">${esc(it.op[i])}</small>`:''}</button>`}).join('')}</div>
@@ -143,7 +148,7 @@ function item(n,k,it,id,num){const s=st(n,k),a=s.a[id];const head=t=>`<div class
   ${a?fb(a.sc===1,`Sai ${a.v} nét · ${pct(a.sc)}/100${a.sc<1?'. Bấm “Tự viết” để luyện lại.':''}`,a.sc>=.6):'<small>Viết đúng thứ tự nét; nét sai sẽ được nhắc.</small>'}</div></div></div>`;
  case 'order':{const pick=(s.ord||{})[id]||[];
   return `<div class="q">${head()}<div class="sent zh ans">${a?esc(a.v):pick.length?pick.map(i=>esc(it.tiles[i])).join(''):'<span class="hint">Chạm các thẻ theo thứ tự</span>'}</div>
-  ${a?fb(a.sc===1,`<span class="zh">${esc(it.ans)}。</span> <small>${esc(it.ap||'')}</small> · ${esc(it.ex||'')}`):`<div class="tiles">${it.tiles.map((t,j)=>`<button type="button" class="tile zh" ${pick.includes(j)?'disabled':''} data-sk-tile="${id}|${j}">${esc(t)}</button>`).join('')}<button type="button" class="tile undo" data-sk-untile="${id}">Xoá</button></div>`}</div>`}
+  ${a?fb(a.sc===1,`<span class="zh">${esc(it.as||it.ans+'。')}</span> <small>${esc(it.ap||'')}</small> · ${esc(it.ex||'')}`):`<div class="tiles">${it.tiles.map((t,j)=>`<button type="button" class="tile zh" ${pick.includes(j)?'disabled':''} data-sk-tile="${id}|${j}">${esc(t)}</button>`).join('')}<button type="button" class="tile undo" data-sk-untile="${id}">Xoá</button></div>`}</div>`}
  }
  return ''}
 function micBtns(id,label,big){if(SR)return mic(id,label,big);
@@ -181,7 +186,16 @@ function body(n,k){const H=hallData(n,k);
  ${(k==='luan-dao'||k==='tang-thu')&&!SR?`<div class="note">${CAN_REC?'Máy này không chấm giọng nói tự động được: em ghi âm, nghe lại rồi tự chấm. Chấm tự động chạy trên Chrome (Android, máy tính) và Safari (iPhone).':'Máy này chưa dùng được micro trên web.'}</div>`:''}
  ${H.parts.map((p,pi)=>`<div class="part"><h3>${esc(p.t)}</h3>${p.hsk?`<span class="sk-hsk">${esc(p.hsk)}</span>`:''}${p.note?`<p class="sk-note">${esc(p.note)}</p>`:''}${p.items.length&&p.items.every(it=>it.type==='chat')?(num+=p.items.length,chatThread(n,k,p,pi)):p.items.map((it,ii)=>{num++;return item(n,k,it,pi+'-'+ii,num)}).join('')}</div>`).join('')}
  ${r.done===r.total&&r.total?doneBox(n,k,r):''}</div>`}
-function doneBox(n,k,r){const msg=r.score>=90?'Xuất sắc! 太棒了！':r.score>=70?'Tốt lắm! 很好！':r.score>=50?'Khá rồi, luyện thêm chút nữa nhé. 加油！':'Em làm lại để nhớ bài hơn nhé. 加油！';
+function partScores(n,k){const H=hallData(n,k),s=st(n,k);if(!H||!H.parts)return [];
+ return H.parts.map((p,pi)=>{const U=[];p.items.forEach((it,ii)=>U.push(...units(it,pi+'-'+ii)));const sum=U.reduce((t,u)=>t+((s.a[u]&&s.a[u].sc)||0),0);
+  return{t:p.k||p.t.replace(/^Phần \d+ · /,''),pc:U.length?Math.round(sum/U.length*100):0,go:p.go||''}})}
+function testBox(n,k,r){const P=partScores(n,k);
+ const lv=r.score>=85?['Giỏi','Em nắm rất chắc bài này.','g']:r.score>=70?['Đạt','Em đã nắm được bài, ôn thêm phần còn yếu nhé.','d']:r.score>=50?['Chưa vững','Em cần ôn lại các phần dưới 70% rồi làm lại.','m']:['Chưa đạt','Em xem lại slide bài giảng và Cẩm Nang, rồi làm lại bài nhé.','c'];
+ const weak=P.filter(x=>x.pc<70);
+ return `<div class="sk-done sk-test"><div class="cal">${r.score}</div><div><b>${k==='khoa-cu'?'Kết quả kiểm tra':'Kết quả ôn tập'}: <span class="sk-lv ${lv[2]}">${lv[0]}</span></b><br>${lv[1]}
+  <table class="sk-parts">${P.map(x=>`<tr class="${x.pc>=70?'ok':'no'}"><td>${esc(x.t)}</td><td><div class="bar"><i style="width:${x.pc}%"></i></div></td><td>${x.pc}%</td></tr>`).join('')}</table>
+  ${weak.length?`<small>Nên ôn lại: ${weak.map(x=>esc(x.t)+(x.go?' → '+esc(x.go):'')).join(' · ')}</small>`:''}</div><button type="button" class="btn ghost" data-sk-reset="${k}">↺ Làm lại</button></div>`}
+function doneBox(n,k,r){if(k==='khoa-cu'||k==='on-co')return testBox(n,k,r);const msg=r.score>=90?'Xuất sắc! 太棒了！':r.score>=70?'Tốt lắm! 很好！':r.score>=50?'Khá rồi, luyện thêm chút nữa nhé. 加油！':'Em làm lại để nhớ bài hơn nhé. 加油！';
  return `<div class="sk-done"><div class="cal">${r.score}</div><div><b>${msg}</b><br>Hoàn thành ${C.hallName(k)}. Điểm cao nhất được lưu lại.</div><button type="button" class="btn ghost" data-sk-reset="${k}">↺ Làm lại</button></div>`}
 let TICK=0;
 function mixBody(n){const s=st(n,'luyen-cong'),cfg=(DATA[n].halls['luyen-cong'])||{},M=mixItems(n);
@@ -293,7 +307,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||
  if(D.skFill){const[id,g,w]=D.skFill.split('|');const it=find(n,k,id);const l=it.tts[+g];record(n,k,id+'-'+g,{v:w,sc:w===l.gap?1:0});
   const nx=it.tts.findIndex((x,j)=>x.gap&&!s.a[id+'-'+j]);s.cur=nx>=0?{id,g:nx}:null;refresh();return}
  if(D.skTile){const[id,j]=D.skTile.split('|');s.ord=s.ord||{};const p=s.ord[id]=s.ord[id]||[];p.push(+j);const it=find(n,k,id);
-  if(p.length===it.tiles.length){const v=p.map(i=>it.tiles[i]).join('');record(n,k,id,{v,sc:v===it.ans?1:0});delete s.ord[id]}else saveSoon();refresh();return}
+  if(p.length===it.tiles.length){const v=p.map(i=>it.tiles[i]).join('');record(n,k,id,{v,sc:v===it.ans||(it.alt||[]).includes(v)?1:0});delete s.ord[id]}else saveSoon();refresh();return}
  if(D.skUntile){s.ord=s.ord||{};(s.ord[D.skUntile]||[]).pop();refresh();return}
  if(D.skCheck){const id=D.skCheck,it=find(n,k,id);const ta=document.querySelector(`[data-sk-txt="${id}"]`);const v=(ta&&ta.value||'').trim();if(!v){C.toast('Em gõ câu trả lời trước nhé.');return}
   record(n,k,id,{v,sc:Math.round(keyScore(v,it.keys,it.forbid)*100)/100});refresh();return}

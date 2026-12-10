@@ -80,6 +80,18 @@
     "Wáng lǎoshī",
     "cô Vương",
     "王老师，你好！"
+   ],
+   [
+    "我",
+    "wǒ",
+    "tôi, mình, em… (mở rộng)",
+    "我 ↔ 你"
+   ],
+   [
+    "我们",
+    "wǒmen",
+    "chúng tôi, chúng ta (mở rộng)",
+    "我们 ↔ 你们"
    ]
   ],
   "gram": [
@@ -150,7 +162,7 @@
   ],
   "keys": [
    "Hai thanh 3 đi liền: thanh 3 thứ nhất đọc thành thanh 2: 你好 nǐ hǎo → ní hǎo.",
-   "Khinh thanh đọc nhẹ và ngắn, không ghi dấu: 谢谢 xièxie, 妈妈 māma.",
+   "Thanh nhẹ đọc nhẹ và ngắn, không ghi dấu: 谢谢 xièxie, 妈妈 māma.",
    "不 đứng trước thanh 4 đọc thành thanh 2: 不客气 bú kèqi.",
    "Chào: 你好 / 您好 / 你们好 / 大家好; cảm ơn: 谢谢 — 不客气; tạm biệt: 再见."
   ]
@@ -409,7 +421,7 @@
   ],
   "kantu": [
    {
-    "img": "content/hsk-1/media/1/nv-laoshi.webp",
+    "img": "content/hsk-1/media/1/nv-yaoyao.webp",
     "opts": [
      "学生",
      "老师",
@@ -473,6 +485,223 @@
     ],
     "ans": 1,
     "fb": "您  nín"
+   }
+  ]
+ },
+ "homework": {
+  "parts": [
+   {
+    "t": "Phần 1 · Chọn phiên âm đúng",
+    "items": [
+     {
+      "id": "q1",
+      "type": "mc",
+      "q": "不客气",
+      "opts": [
+       "bù kèqi",
+       "bú kèqi",
+       "bú kèqì",
+       "bū kèqi"
+      ],
+      "a": "bú kèqi",
+      "ex": "不 đứng trước thanh 4 (客 kè) đọc thành thanh 2: bú; 气 thanh nhẹ."
+     },
+     {
+      "id": "q2",
+      "type": "mc",
+      "q": "你们",
+      "opts": [
+       "nǐmén",
+       "nǐmen",
+       "nímen",
+       "nǐměn"
+      ],
+      "a": "nǐmen",
+      "ex": "们 thanh nhẹ, không ghi dấu."
+     },
+     {
+      "id": "q3",
+      "type": "mc",
+      "q": "学生",
+      "opts": [
+       "xuéshēng",
+       "xuēshēng",
+       "xuěshēng",
+       "xuéshèng"
+      ],
+      "a": "xuéshēng",
+      "ex": "学 thanh 2, 生 thanh 1."
+     },
+     {
+      "id": "q4",
+      "type": "mc",
+      "q": "王老师",
+      "opts": [
+       "Wáng lǎoshī",
+       "Wāng lǎoshī",
+       "Wáng láoshī",
+       "Wàng lǎoshī"
+      ],
+      "a": "Wáng lǎoshī",
+      "ex": "王 thanh 2, 老 thanh 3, 师 thanh 1; họ viết hoa."
+     }
+    ]
+   },
+   {
+    "t": "Phần 2 · Chọn từ điền vào chỗ trống",
+    "bank": [
+     "大家",
+     "您",
+     "们",
+     "不客气",
+     "再见"
+    ],
+    "items": [
+     {
+      "id": "q5",
+      "type": "fill",
+      "q": "王老师：同学___，再见！",
+      "a": "们",
+      "ex": "同学们: các em, các bạn học."
+     },
+     {
+      "id": "q6",
+      "type": "fill",
+      "q": "学生：老师，___好！",
+      "a": "您",
+      "ex": "Chào thầy cô dùng 您."
+     },
+     {
+      "id": "q7",
+      "type": "fill",
+      "q": "王老师（chào cả lớp）：___好！",
+      "a": "大家",
+      "ex": "大家好！= Chào cả lớp."
+     },
+     {
+      "id": "q8",
+      "type": "fill",
+      "q": "A：谢谢你！　B：___！",
+      "a": "不客气",
+      "ex": "Đáp lời cảm ơn."
+     },
+     {
+      "id": "q9",
+      "type": "fill",
+      "q": "学生们（ra về）：老师，___！",
+      "a": "再见",
+      "ex": "Tạm biệt: 再见."
+     }
+    ]
+   },
+   {
+    "t": "Phần 3 · Sắp xếp thành câu",
+    "items": [
+     {
+      "id": "q10",
+      "type": "order",
+      "tiles": [
+       "们",
+       "老师",
+       "好"
+      ],
+      "a": "老师们好",
+      "ex": "老师们好！= Chào các thầy cô!"
+     },
+     {
+      "id": "q11",
+      "type": "order",
+      "tiles": [
+       "大家",
+       "谢谢"
+      ],
+      "a": "谢谢大家",
+      "ex": "谢谢大家！= Cảm ơn mọi người!"
+     },
+     {
+      "id": "q12",
+      "type": "order",
+      "tiles": [
+       "好",
+       "学",
+       "们",
+       "同"
+      ],
+      "a": "同学们好",
+      "ex": "同学们好！= Chào các bạn!"
+     }
+    ]
+   },
+   {
+    "t": "Phần 4 · Dịch sang tiếng Trung (gõ chữ Hán)",
+    "items": [
+     {
+      "id": "q13",
+      "type": "text",
+      "q": "Chào các bạn!",
+      "acc": [
+       "你们好",
+       "大家好",
+       "同学们好"
+      ],
+      "ex": "你们好！/ 大家好！"
+     },
+     {
+      "id": "q14",
+      "type": "text",
+      "q": "Cảm ơn cô Vương!",
+      "acc": [
+       "谢谢王老师",
+       "谢谢您王老师",
+       "王老师谢谢您",
+       "王老师谢谢你",
+       "王老师谢谢"
+      ],
+      "ex": "谢谢王老师！/ 王老师，谢谢您！"
+     },
+     {
+      "id": "q15",
+      "type": "text",
+      "q": "Tạm biệt các em! (cô giáo nói với lớp)",
+      "acc": [
+       "同学们再见",
+       "再见同学们"
+      ],
+      "ex": "同学们，再见！"
+     },
+     {
+      "id": "q16",
+      "type": "text",
+      "q": "Em chào cô ạ! (kính trọng)",
+      "acc": [
+       "老师您好",
+       "您好老师",
+       "老师好"
+      ],
+      "ex": "老师，您好！"
+     }
+    ]
+   },
+   {
+    "t": "Phần 5 · Viết hội thoại",
+    "items": [
+     {
+      "id": "q17",
+      "type": "essay",
+      "q": "Viết hội thoại 4 câu giữa em và cô Vương: chào hỏi, cảm ơn, tạm biệt. Chỉ dùng từ đã học trong Bài 1.",
+      "ex": "Gợi ý: 我：王老师，您好！ 王老师：你好！ 我：谢谢您！ 王老师：不客气！……"
+     }
+    ]
+   },
+   {
+    "t": "Phần 6 · Nộp trên Google Classroom",
+    "items": [
+     {
+      "id": "q18",
+      "type": "photo",
+      "q": "Quay video đọc lại ba bài khóa bài 1; luyện viết và học thuộc từ mới bài 1 trong vở tập viết."
+     }
+    ]
    }
   ]
  }

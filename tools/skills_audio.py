@@ -77,6 +77,8 @@ def main(path):
 
     def line_file(line):
         nonlocal made
+        if line.get('au') and '/sk/' not in line['au'] and os.path.exists(os.path.join(base, line['au'])):
+            return line['au']          # âm thật của sách (k1-1.mp3, w-*.mp3…) thì giữ nguyên
         v = cast.get(line.get('s'), {}).get('v', 'F')
         h = hashlib.sha1((v + '|' + line['t']).encode()).hexdigest()[:10]
         rel = f'media/{n}/sk/{h}.mp3'

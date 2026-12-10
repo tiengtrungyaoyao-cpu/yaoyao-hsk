@@ -132,3 +132,18 @@ button.blank{font:inherit;background:none;border-width:0 0 3px;cursor:pointer}
 .sk-chat .bub.me.mid{background:var(--seal);border-color:var(--gold)}
 .sk-chat .bub.me .vd{font-size:14px;font-weight:700}
 .sk-chat .bub.me .sk-model{font-size:14px;text-align:right;margin-top:4px}
+
+/* ảnh thật (HSK) và bảng kết quả Ôn Cố / Khoa Cử */
+.sk-pic.ph{padding:0;align-items:center;min-height:0;background:var(--paper)}
+.sk-pic.ph img{width:100%;height:200px;max-width:none;object-fit:contain;background:#fff}
+.sk-pic.ph.fit img{object-fit:contain;padding:10px}
+.sk-pic.ph.sm{max-width:300px}.sk-pic.ph.sm img{height:170px}
+.sk-pbtn .sk-pic.ph img{height:120px;max-width:none}
+.sk-test{align-items:flex-start}
+.sk-parts{width:100%;border-collapse:collapse;margin:10px 0 6px;font-size:15px}
+.sk-parts td{padding:4px 6px;border-bottom:1px dashed var(--line);vertical-align:middle}
+.sk-parts td:nth-child(2){width:38%}.sk-parts td:last-child{text-align:right;font-weight:700;white-space:nowrap}
+.sk-parts .bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden}.sk-parts .bar i{display:block;height:100%;background:var(--jade)}
+.sk-parts tr.no .bar i{background:var(--red)}.sk-parts tr.no td:last-child{color:var(--red)}
+.sk-lv{display:inline-block;padding:1px 10px;border-radius:999px;color:#fff;font-size:15px}
+.sk-lv.g{background:var(--jade)}.sk-lv.d{background:var(--gold)}.sk-lv.m{background:#c77a1a}.sk-lv.c{background:var(--red)}

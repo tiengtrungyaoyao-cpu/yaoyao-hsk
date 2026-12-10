@@ -194,7 +194,7 @@ V = {
 }
 card = lambda h: (h, V[h][0], V[h][2], M + f'w-{V[h][3]}.mp3')
 flash = lambda h: (V[h][0], h, V[h][1], V[h][2])
-G = {c: M + f for c, f in dict(你='a75712723f.gif', 好='a173624b8c.gif', 老='cecd05f50d.gif', 师='deb38b9017.gif', 学='bb8c015dcb.gif',
+G = {c: M + f for c, f in dict(我='g-wo.gif', 你='a75712723f.gif', 好='a173624b8c.gif', 老='cecd05f50d.gif', 师='deb38b9017.gif', 学='bb8c015dcb.gif',
                                 生='bb55eaab24.gif', 同='322d03c7fc.gif', 王='a6a73d7ac2.gif', 大='ee58494d9e.gif', 家='6c0b8c02f3.gif',
                                 们='771f12e621.gif', 您='a91cc4de24.gif', 谢='a8d9df8f24.gif', 客='12fce240e5.gif', 气='55f8d562e6.gif',
                                 再='dcad28bd74.gif', 见='bac47a91b3.gif').items()}
@@ -221,8 +221,11 @@ r0 = E['14']['tx']['p'][0]['runs']
 E['14']['tx']['p'] = [{'runs': [dict(r0[0]), dict(r0[1], t='  ' + zh), dict(r0[2], t='    ' + vi, sz=20.0)], 'al': 'l', 'sa': 14}
                       for zh, vi in (('打招呼、致谢、告别', 'Chào hỏi, cảm ơn và tạm biệt'), ('中文交际礼仪：“您”', 'Nghi thức giao tiếp: dùng “您” để tỏ ý kính trọng'))]
 out.append(s)
-out += [R(i) for i in range(4, 11)]          # ngữ âm: biến điệu thanh 3, khinh thanh + luyện tập phát âm
-out += [R(11), R(12), R(13)]                # nhân vật, 课堂用语
+out += [R(i) for i in (4, 5, 6, 8, 9)]      # ngữ âm: biến điệu thanh 3, thanh nhẹ + luyện tập (cô bỏ bài 1 và 4)
+for s_, n_ in ((out[-2], '1  '), (out[-1], '2  ')):         # đánh lại số bài luyện tập
+    for e in s_['els']:
+        if e['id'] == '7' and e.get('tx'): e['tx']['p'][0]['runs'][0]['t'] = n_
+out.append(R(11))                           # nhân vật (课堂用语 học ở buổi 4)
 s = R(14); E = {e['id']: e for e in s['els']}            # khởi động: 跟读绕口令
 remove(s, ['6'])
 for k, (zh, ws, y) in enumerate((('妈 种 麻，我 放 马。', 'Mā zhòng má wǒ fàng mǎ', 41.5), ('马 吃 麻，妈 骂 马。', 'Mǎ chī má mā mà mǎ', 58.5))):
@@ -233,7 +236,7 @@ for k, (zh, ws, y) in enumerate((('妈 种 麻，我 放 马。', 'Mā zhòng m�
 out.append(s)
 # khởi động: đoán danh từ qua hình
 GI = [('老师', 'lǎoshī'), ('学生', 'xuéshēng'), ('同学', 'tóngxué'), ('王老师', 'Wáng lǎoshī')]
-out.append(guess_slide(B1, GI, [(2, M + '397229c7f9.webp'), (0, M + 'nv-laoshi.webp'), (3, M + '53ab4f4d3d.webp'), (1, M + '675b18146f.webp')]))
+out.append(guess_slide(B1, GI, [(2, M + '397229c7f9.webp'), (0, M + 'nv-yaoyao.webp'), (3, M + '53ab4f4d3d.webp'), (1, M + '675b18146f.webp')]))
 # danh từ riêng
 out.append(word_cards(B1, 'Danh từ riêng', [card('王老师')]))
 out.append(tu('Danh từ riêng', '王老师', '53ab4f4d3d.webp', [('王', 'Bộ ngọc (王): vua, ngọc')], ['王 (họ Vương)', '+ 老师', '= cô Vương'],
@@ -247,6 +250,8 @@ out.append(tu(T1, '你好', '0b24db9afa.webp', [('亻', 'Bộ nhân đứng: ng�
               [('你好，王老师！', [('你好', 'Nǐ hǎo'), ('王老师', 'Wáng lǎoshī')]), ('同学，你好！', [('同学', 'Tóngxué'), ('你好', 'nǐ hǎo')])]))
 out.append(tu(T1, '你', '81131e9e55.gif', [('亻', 'Bộ nhân đứng: người')], ['你好', '你们', '谢谢你'],
               [('你好！', [('你', 'Nǐ'), ('好', 'hǎo')]), ('谢谢你！', [('谢谢', 'Xièxie'), ('你', 'nǐ')])], py='nǐ', pos='đt.', mean='bạn (ngôi thứ 2 số ít)'))
+out.append(tu('Mở rộng · 我', '我', 'nv-yaoyao.webp', [('戈', 'Bộ qua: cây giáo')], ['我们', '你 · 我'],
+              [('我 ↔ 你', [('我', 'wǒ'), ('你', 'nǐ')]), ('我们 ↔ 你们', [('我们', 'wǒmen'), ('你们', 'nǐmen')])], py='wǒ', pos='đt.', mean='tôi, mình, em…'))
 out.append(tu(T1, '好', '885ab8fc8b.gif', [('女', 'Bộ nữ: phụ nữ'), ('子', 'Bộ tử: con')], ['你好', '您好', '大家好'],
               [('你好！', [('你', 'Nǐ'), ('好', 'hǎo')]), ('老师好！', [('老师', 'Lǎoshī'), ('好', 'hǎo')])], mean='tốt, đẹp'))
 out.append(R(26))                                            # nối từ
@@ -254,7 +259,6 @@ out += flash_slides('Bài khóa 1', [flash('你好'), flash('王老师')], 11)
 out.append(luyen_noi('Luyện nói theo cặp', 'Phân vai đọc to hội thoại: A 王一飞 · B 小语',
                      'Hai bạn một nhóm, chào nhau bằng tên thật:', '……，你好！', [('你好', 'nǐ hǎo', None)]))
 out.append(dialogue(B1, KEY, 'Đọc phân vai · Bài khóa 1', *BK1, K1))
-out.append(R(28))                                            # nhìn tranh nói
 out.append(R(29))                                            # đến lượt bạn
 
 # ---- bài khóa 2 ----
@@ -263,10 +267,10 @@ out.append(word_cards(B1, 'Từ mới (2)', [card(h) for h in ('大家', '好', 
 T2 = 'Bài khóa 2 · 生词'
 out.append(tu(T2, '大家', '9852a5b3d6.webp', [('大', 'Bộ đại: to lớn'), ('宀', 'Bộ miên: mái nhà')], ['大家好', '谢谢大家'],
               [('大家好！', [('大家', 'Dàjiā'), ('好', 'hǎo')]), ('谢谢大家！', [('谢谢', 'Xièxie'), ('大家', 'dàjiā')])]))
-out.append(tu(T2, '好', '7a3cb8da9f.webp', [('女', 'Bộ nữ: phụ nữ'), ('子', 'Bộ tử: con')], ['很好', '不好', '你好'],
+out.append(tu(T2, '好', '7a3cb8da9f.webp', [('女', 'Bộ nữ: phụ nữ'), ('子', 'Bộ tử: con')], ['大家好', '你们好', '同学们好'],
               [('他学习很好。', [('他', 'Tā'), ('学习', 'xuéxí'), ('很', 'hěn'), ('好', 'hǎo')]), ('我中文不好。', [('我', 'Wǒ'), ('中文', 'Zhōngwén'), ('不', 'bù'), ('好', 'hǎo')])]))
 out.append(tu(T2, '学生', '675b18146f.webp', [('子', 'Bộ tử: con, trẻ nhỏ (学)'), ('生', 'Bộ sinh: sinh ra')], ['学生们', '好学生'],
-              [('学生们，你们好！', [('学生们', 'Xuéshēngmen'), ('你们', 'nǐmen'), ('好', 'hǎo')]), ('老师，学生们好！', [('老师', 'Lǎoshī'), ('学生们', 'xuéshēngmen'), ('好', 'hǎo')])]))
+              [('学生们，你们好！', [('学生们', 'Xuéshēngmen'), ('你们', 'nǐmen'), ('好', 'hǎo')]), ('学生们，再见！', [('学生们', 'Xuéshēngmen'), ('再见', 'zàijiàn')])]))
 out.append(tu(T2, '们', '8af955b53a.webp', [('亻', 'Bộ nhân đứng: người'), ('门', 'Môn: gợi âm "men"')], ['你们', '学生们', '老师们', '同学们'],
               [('你们好吗？', [('你', 'Nǐ'), ('们', 'men'), ('好', 'hǎo'), ('吗', 'ma')]), ('同学们好！', [('同学', 'Tóngxué'), ('们', 'men'), ('好', 'hǎo')])]))
 s = R(38); header_title(s, 'Ngữ pháp · 们'); out.append(s)
@@ -277,6 +281,8 @@ out.append(tu(T2, '您', '3c943f12da.webp', [('心', 'Bộ tâm: trái tim')], [
 s = R(39); header_title(s, 'Ngữ pháp · 你 và 您'); out.append(s)
 out.append(tu(T2, '你们', 'a55d31cc9d.webp', [('亻', 'Bộ nhân đứng: người')], ['你们好', '谢谢你们'],
               [('你们好！', [('你们', 'Nǐmen'), ('好', 'hǎo')]), ('谢谢你们。', [('谢谢', 'Xièxie'), ('你们', 'nǐmen')])]))
+out.append(tu('Mở rộng · 我们', '我们', 'nhom-women.webp', [('戈', 'Bộ qua: cây giáo (我)'), ('亻', 'Bộ nhân đứng: người (们)')], ['我们', '你们'],
+              [('我 → 我们', [('我', 'wǒ'), ('我们', 'wǒmen')]), ('我们 ↔ 你们', [('我们', 'wǒmen'), ('你们', 'nǐmen')])], py='wǒmen', pos='đt.', mean='chúng tôi, chúng ta'))
 out.append(R(40))                                            # nối từ
 out += flash_slides('Bài khóa 2', [flash(h) for h in ('大家', '好', '学生', '们', '老师', '您', '你们')], 22)
 out.append(luyen_noi('Luyện nói theo nhóm', 'Phân vai đọc to hội thoại: A 王一飞 · B 学生们 · C 小语',
@@ -294,7 +300,7 @@ out.append(tu(T3, '不客气', '015d1431ab.webp', [('宀', 'Bộ miên: mái nh�
               [('A：谢谢！', [('谢谢', 'Xièxie')]), ('B：不客气！', [('不客气', 'Bú kèqi')])]))
 out.append(tu(T3, '同学', '397229c7f9.webp', [('冂', 'Bộ quynh: vùng biên (同)'), ('子', 'Bộ tử: con, trẻ nhỏ (学)')], ['同学们', '同学好'],
               [('同学，你好！', [('同学', 'Tóngxué'), ('你好', 'nǐ hǎo')]), ('同学们，再见！', [('同学们', 'Tóngxuémen'), ('再见', 'zàijiàn')])]))
-out.append(tu(T3, '再见', 'c45d02c11e.webp', [('见', 'Bộ kiến: nhìn thấy')], ['再见', '明天见'],
+out.append(tu(T3, '再见', 'c45d02c11e.webp', [('见', 'Bộ kiến: nhìn thấy')], ['再见', '老师，再见'],
               [('再见，明天见！', [('再见', 'Zàijiàn'), ('明天', 'míngtiān'), ('见', 'jiàn')]), ('老师，再见！', [('老师', 'Lǎoshī'), ('再见', 'zàijiàn')])]))
 out.append(R(51))                                            # nối từ
 out += flash_slides('Bài khóa 3', [flash(h) for h in ('谢谢', '不客气', '同学', '再见')], 33)
@@ -305,16 +311,16 @@ out.append(dialogue(B1, KEY, 'Đọc phân vai · Bài khóa 3', *BK3, K3))
 
 # ---- luyện tập, tổng kết ----
 out.append(R(55))                                            # nhìn tranh nối câu
-out += [R(56), R(57), R(58)]                                 # tổng kết, 生词表, 小语的彩蛋
+out += [R(56), R(57)]                                        # tổng kết, 生词表
 s = m2(MAU2['btvn'])
 for e in s['els']:
     t = text_of(e)
     if t.startswith('BTVN · Buổi'): set_text(e, 'BTVN · Buổi 5')
     elif t.startswith('BTVN BUỔI'): set_text(e, 'BTVN BUỔI 5  · BÀI 1')
     elif t.startswith('★'):
-        items = [('★ Bài tập bắt buộc', None), ('Quay video đọc phân vai 3 bài khóa Bài 1', 1), ('Bài tập sách bài tập (SBT) Bài 1', 2),
-                 ('Luyện đọc phần ngữ âm: biến điệu thanh 3, khinh thanh', 3), ('☆ Bài tập khuyến khích', None),
-                 ('Gõ lại 3 bài khóa Bài 1', 1), ('Chép trước từ vựng Bài 2', 2)]
+        items = [('★ Bài tập bắt buộc', None), ('Quay video đọc lại ba bài khóa bài 1', 1), ('BT tự luận bài 1', 2),
+                 ('Luyện viết và học thuộc từ mới bài 1 (luyện viết trong vở tập viết)', 3), ('☆ Bài tập khuyến khích', None),
+                 ('Gõ lại ba bài khóa bài 1', 1), ('Chép trước từ vựng bài 2', 2)]
         e['tx']['p'] = [{'runs': [run(t, 22.0, '#8a5a2b', 'Calibri')], 'al': 'l'} if n is None else
                         {'runs': [run(f'{n}.  ', 22.0, GOLD, 'Calibri'), run(t, 22.0, '#33230f', 'Calibri')], 'al': 'l'} for t, n in items]
 out.append(s)
@@ -336,6 +342,14 @@ for k, s in enumerate(out):
         if e['n'] == 'Header title' and e.get('tx'):
             for p in e['tx']['p']:
                 for r in p['runs']: r['f'] = 'Calibri'; r['c'] = '#33230f'
+def doi_chu(o):
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k == 't' and isinstance(v, str): o[k] = v.replace('Khinh thanh', 'Thanh nhẹ').replace('khinh thanh', 'thanh nhẹ')
+            else: doi_chu(v)
+    elif isinstance(o, list):
+        for v in o: doi_chu(v)
+doi_chu(out)                                                 # cô chốt: "khinh thanh" → "thanh nhẹ"
 renumber(out, KEY)
 raw['slides'] = out
 json.dump(raw, open(P, 'w'), ensure_ascii=False, separators=(',', ':'))
