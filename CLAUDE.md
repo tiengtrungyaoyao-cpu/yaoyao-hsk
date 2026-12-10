@@ -22,7 +22,7 @@ Web này là bản chép khung của web Boya **瑶瑶书院** (repo `tiengtrung
 - **Nhân vật**: trong bài dùng đúng nhân vật của sách 新HSK教程 (白家月, 安妮, 王一雪, 王一飞, 陈天中, 李文…; trợ giảng AI của sách là 小语). Bộ chibi cổ trang `img/nv/*` KHÔNG gán vai nhân vật sách; chỉ dùng cho phần mở rộng hoặc làm hình minh hoạ điểm ngữ pháp. YAOYAO (xanh) vẫn là linh vật.
 
 ## Triển khai
-- **Cloudflare Pages miễn phí** (KHÔNG dùng Netlify): Create app → "Continue to Pages" → Import Git → repo `yaoyao-hsk`, framework None, build `python3 build.py`, output `dist`. Gợi ý tên project `yaoyao-xianmen` → https://yaoyao-xianmen.pages.dev (cô chưa xác nhận đã tạo). `build.py` ghi `dist/_headers` (no-cache), đọc `CF_PAGES_COMMIT_SHA`. Gom nhiều sửa rồi mới push.
+- **Cloudflare Pages miễn phí** (KHÔNG dùng Netlify): Create app → "Continue to Pages" → Import Git → repo `yaoyao-hsk`, framework None, build `python3 build.py`, output `dist`. Project `yaoyao-xianmen` → **https://yaoyao-xianmen.pages.dev** (đã chạy 10/12/2026, tạo bằng Pages: link `dash.cloudflare.com/?to=/:account/pages/new/provider/github`; menu "Create application → From Git repository" là Worker, không dùng). `build.py` ghi `dist/_headers` (no-cache), đọc `CF_PAGES_COMMIT_SHA`. Gom nhiều sửa rồi mới push.
 - Chân trang hiện "Phiên bản <ngày> · <commit>". Commit message tiếng Việt.
 
 ## Kiến trúc (khác Boya)
@@ -35,7 +35,7 @@ Web này là bản chép khung của web Boya **瑶瑶书院** (repo `tiengtrung
 
 ## Supabase (dùng chung dự án với web Boya)
 - Cùng URL/khoá công khai với Boya (`https://faukbyxmsroukamtfiyk.supabase.co`, `sb_publishable_FK8f_hQBIHjab01i14EhUQ_LrdgliEE`). Một tài khoản đăng nhập được cả hai web. Admin tiengtrungyaoyao@gmail.com; giáo viên đăng ký bằng mã `GIAOVIEN`.
-- **Cô cần chạy `supabase/6-dung-chung-nhieu-web.sql` một lần** (chưa chạy tính tới 10/12/2026): tạo bảng `progress_book(user_id, book, data)` để tiến độ HSK không đè tiến độ Boya (bảng `progress` cũ do web Boya ghi đè toàn bộ). Chưa chạy thì web vẫn mở nhưng tiến độ không lưu lên máy chủ.
+- **`supabase/6-dung-chung-nhieu-web.sql` cô đã chạy 10/12/2026** (Claude không tự kiểm được vì máy không vào được supabase.co): tạo bảng `progress_book(user_id, book, data)` để tiến độ HSK không đè tiến độ Boya (bảng `progress` cũ do web Boya ghi đè toàn bộ). Chưa chạy thì web vẫn mở nhưng tiến độ không lưu lên máy chủ.
 - Web HSK: lớp tạo ở trang giáo viên có `classes.book='hsk-2'`; trang giáo viên chỉ hiện lớp có book = BOOK. Bài nộp và hạn nộp ghi mã buổi kèm sách (`lesson='hsk-2:1'`), đọc về thì lọc theo tiền tố và bỏ tiền tố (`LP`, `OWN`, `UNP` trong page.html). Tệp nộp lưu `<uid>/hsk-2-<bài>/...`.
 - Hạn chế: mỗi học viên chỉ có một `class_code`; học viên học cả Boya lẫn HSK thì chỉ thuộc một lớp (chưa xử lý — hỏi cô khi cần). Trang giáo viên web Boya vẫn thấy cả lớp HSK (chưa lọc bên đó).
 - BTVN kết hợp như Boya (web nhận phần tự chấm + gõ chữ; ảnh vở/video qua Google Classroom).
@@ -74,7 +74,7 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - Chưa làm: bảng điểm kỹ năng cho giáo viên; nội dung bài 2–30 và p1–p4.
 
 ## Việc còn treo / cần hỏi cô
-1. Đã push được lên repo (10/12/2026). Cô còn cần: tạo project Cloudflare Pages, chạy SQL file 6.
+1. (Xong 10/12/2026) Repo, Cloudflare Pages, SQL file 6. Còn: cô thử đăng nhập + tạo lớp HSK 2 ở trang giáo viên.
 2. (Đã chốt) Ôn tập 2 buổi sau Bài 10 và 15; 学习小结 là buổi riêng sau Bài 3/6/9/12/15; ảnh lấy từ PPT gốc, thiếu thì cắt PDF sách.
 4. Nội dung HSK 2: chờ PPT từng bài của cô (skill `hsk-bai-giang-vang`); PDF sách + SBT cô đã gửi trong chat 10/12/2026 (Giáo_trình_HSK2.pdf 164 trang, New_HSK_Course_Workbook_2 175 trang) — Claude không giữ được tệp giữa các phiên, cần thì xin cô gửi lại.
 5. Khoa Cử dạng đề HSK 3.0 + HSKK; Cẩm Nang, BTVN, sảnh kỹ năng HSK 2.
