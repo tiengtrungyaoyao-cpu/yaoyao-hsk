@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+"""Tạo âm thanh đọc cho bài luyện kỹ năng (content/hsk-2/skills-<N>.json).
+
+Cách dùng:
+    python3 tools/skills_audio.py content/hsk-2/skills-1.json
+
+Cần mô hình đọc tiếng Trung (Matcha zh-baker của sherpa-onnx + vocoder vocos, không để trong repo):
+    pip install --break-system-packages sherpa-onnx soundfile
+    mkdir -p /tmp/tts && cd /tmp/tts
+    curl -L -o mb.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/matcha-icefall-zh-baker.tar.bz2 && tar xjf mb.tar.bz2
+    curl -L -O https://github.com/k2-fsa/sherpa-onnx/releases/download/vocoder-models/vocos-22khz-univ.onnx
+Đặt biến TTS_DIR nếu để mô hình chỗ khác (mặc định /tmp/tts/matcha-icefall-zh-baker).
+(Đã thử MeloTTS: đọc sai 谢谢 và nuốt 不是 đầu câu, nên không dùng.)
+Kiểm tra lại bằng nhận dạng giọng nói (paraformer-zh-small) trước khi đẩy lên.
+
+Mỗi câu thoại ("tts": [{"s": nhân vật, "t": câu}]) thành một tệp mp3 trong media/<bài>/sk/,
+tên tệp là mã băm của giọng + câu nên chạy lại không tạo trùng. Giọng lấy từ cast[nhân vật].v:
+F (nữ), F2 (nữ cao hơn), M (nam), M2 (nam trẻ). Kết quả ghi "au" vào JSON.
+"""
+import hashlib, json, os, subprocess, sys
+
+TTS_DIR = os.environ.get('TTS_DIR', '/tmp/tts/matcha-icefall-zh-baker/')
+VOCODER = os.environ.get('TTS_VOCODER', '/tmp/tts/vocos-22khz-univ.onnx')
+VOICE = {'F': 1.0, 'F2': 1.07, 'M': 0.80, 'M2': 0.87}
+_tts = None
+
+
+def engine():
+    global _tts
+    if _tts is None:
+        import sherpa_onnx
+        d = TTS_DIR.rstrip('/') + '/'
+        cfg = sherpa_onnx.OfflineTtsConfig(
+            model=sherpa_onnx.OfflineTtsModelConfig(
+                matcha=sherpa_onnx.OfflineTtsMatchaModelConfig(acoustic_model=d + 'model-steps-3.onnx', vocoder=VOCODER,
+                                                              lexicon=d + 'lexicon.txt', tokens=d + 'tokens.txt', dict_dir=d + 'dict'),
+                num_threads=2),
+            rule_fsts=d + 'phone.fst,' + d + 'date.fst,' + d + 'number.fst')
+        _tts = sherpa_onnx.OfflineTts(cfg)
+    return _tts
+
+
+def synth(text, voice, out_mp3):
+    import soundfile as sf
+    a = engine().generate(text.replace('——', '，'), sid=0, speed=0.85)
+    wav = out_mp3[:-4] + '.wav'
+    sf.write(wav, a.samples, a.sample_rate)
+    f = VOICE.get(voice, 1.0)
+    sr = a.sample_rate
+    af = 'apad=pad_dur=0.15' if f == 1.0 else f'asetrate={int(sr * f)},aresample={sr},atempo={1 / f:.4f},apad=pad_dur=0.15'
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', wav, '-af', af, '-ac', '1', '-c:a', 'libmp3lame', '-b:a', '48k', out_mp3], check=True)
+    os.remove(wav)
+
+
+def concat(parts, out_mp3, gap=0.45):
+    lst = out_mp3 + '.txt'
+    sil = os.path.join(os.path.dirname(out_mp3), '_gap.mp3')
+    if not os.path.exists(sil):
+        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'lavfi', '-i', f'anullsrc=r=44100:cl=mono', '-t', str(gap), '-c:a', 'libmp3lame', '-b:a', '48k', sil], check=True)
+    with open(lst, 'w') as fh:
+        for i, p in enumerate(parts):
+            if i:
+                fh.write(f"file '{os.path.abspath(sil)}'\n")
+            fh.write(f"file '{os.path.abspath(p)}'\n")
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-ac', '1', '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', '48k', out_mp3], check=True)
+    os.remove(lst)
+
+
+def main(path):
+    base = os.path.dirname(path)
+    data = json.load(open(path, encoding='utf-8'))
+    n = data['lesson']
+    cast = data.get('cast', {})
+    outdir = os.path.join(base, 'media', n, 'sk')
+    os.makedirs(outdir, exist_ok=True)
+    made = 0
+
+    def line_file(line):
+        nonlocal made
+        v = cast.get(line.get('s'), {}).get('v', 'F')
+        h = hashlib.sha1((v + '|' + line['t']).encode()).hexdigest()[:10]
+        rel = f'media/{n}/sk/{h}.mp3'
+        if not os.path.exists(os.path.join(base, rel)):
+            synth(line['t'], v, os.path.join(base, rel))
+            made += 1
+        line['au'] = rel
+        return rel
+
+    def group(lines):
+        rels = [line_file(l) for l in lines]
+        if len(rels) == 1:
+            return rels[0]
+        h = hashlib.sha1('+'.join(rels).encode()).hexdigest()[:10]
+        rel = f'media/{n}/sk/d{h}.mp3'
+        if not os.path.exists(os.path.join(base, rel)):
+            concat([os.path.join(base, r) for r in rels], os.path.join(base, rel))
+        return rel
+
+    for hall in data['halls'].values():
+        for part in hall.get('parts', []):
+            for it in part['items']:
+                if 'tts' in it:
+                    it['au'] = group(it['tts'])
+                if 'lines' in it:
+                    it['au'] = group(it['lines'])
+                if isinstance(it.get('q'), dict):
+                    it['q']['au'] = line_file(it['q'])
+    json.dump(data, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('Đã tạo', made, 'tệp âm thanh mới →', outdir)
+
+
+if __name__ == '__main__':
+    main(sys.argv[1])

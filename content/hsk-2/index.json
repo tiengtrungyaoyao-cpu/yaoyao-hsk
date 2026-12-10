@@ -1,0 +1,128 @@
+{
+ "book": "hsk-2",
+ "title": "新HSK教程 2 · HSK 3.0",
+ "note": "titles: tên 15 bài và 3 điểm ngữ pháp (小语讲堂) mỗi bài, lấy từ mục lục sách. lessons: các buổi đã có nội dung; thêm buổi mới: tạo <mã buổi>.json rồi thêm mã vào đây.",
+ "titles": {
+  "1": {
+   "title": "她请我们吃了北京烤鸭 · Chị ấy đã mời chúng em ăn vịt quay Bắc Kinh",
+   "points": [
+    "语气助词“吧”(2)",
+    "“是……的”句",
+    "兼语句"
+   ]
+  },
+  "2": {
+   "title": "还是打车去北大吧 · Chúng ta vẫn nên gọi taxi đi Đại học Bắc Kinh nhé",
+   "points": [
+    "固定格式“还是……吧”",
+    "用“多”表达概数",
+    "动词或动词性短语、主谓短语作定语"
+   ]
+  },
+  "3": {
+   "title": "我想去西安旅游 · Em muốn đi Tây An du lịch",
+   "points": [
+    "结果补语",
+    "动词重叠(1)",
+    "动词重叠(2)"
+   ]
+  },
+  "4": {
+   "title": "你穿红色的很好看 · Con mặc đồ màu đỏ rất đẹp",
+   "points": [
+    "动态助词“过”",
+    "因果复句“因为……，所以……”",
+    "“的”字短语"
+   ]
+  },
+  "5": {
+   "title": "第一次去中国朋友家 · Lần đầu đến thăm nhà bạn người Trung Quốc",
+   "points": [
+    "简单趋向补语(1)",
+    "简单趋向补语(2)",
+    "固定格式“都……了”"
+   ]
+  },
+  "6": {
+   "title": "小雪，生日快乐！ · Chúc mừng sinh nhật Tiểu Tuyết!",
+   "points": [
+    "形容词重叠",
+    "固定短语“什么的”",
+    "结构助词“地”"
+   ]
+  },
+  "7": {
+   "title": "他篮球打得很好 · Bạn ấy chơi bóng rổ rất hay",
+   "points": [
+    "紧缩复句“一……就……”",
+    "状态补语(1)",
+    "状态补语(2)"
+   ]
+  },
+  "8": {
+   "title": "虽然你忘了，但是我记得 · Mặc dù em quên, nhưng anh vẫn nhớ",
+   "points": [
+    "比较句(1)",
+    "比较句(2)",
+    "转折复句“虽然……，但是……”"
+   ]
+  },
+  "9": {
+   "title": "我去买杯奶茶 · Em đi mua một cốc trà sữa",
+   "points": [
+    "比较句(3)",
+    "动词“离”",
+    "时量补语(1)"
+   ]
+  },
+  "10": {
+   "title": "就要考试了 · Sắp thi rồi",
+   "points": [
+    "主谓谓语句",
+    "选择问句",
+    "固定格式“要/快/快要/就要……了”"
+   ]
+  },
+  "11": {
+   "title": "我最喜欢吃中国菜 · Em thích ăn món Trung Quốc nhất",
+   "points": [
+    "动态助词“着”(1)",
+    "动态助词“着”(2)",
+    "程度副词“最”"
+   ]
+  },
+  "12": {
+   "title": "这里比北京冷多了 · Ở đây lạnh hơn Bắc Kinh nhiều",
+   "points": [
+    "比较句(4)",
+    "比较句(5)",
+    "比较句(6)"
+   ]
+  },
+  "13": {
+   "title": "我们爱上中文课 · Chúng tôi yêu thích môn tiếng Trung Quốc",
+   "points": [
+    "双宾语句(2)",
+    "比较句(7)",
+    "比较句(8)"
+   ]
+  },
+  "14": {
+   "title": "一个人过年多没意思啊 · Một mình đón năm mới thì thật vô vị",
+   "points": [
+    "存现句(2)",
+    "程度副词“多”",
+    "复合趋向补语"
+   ]
+  },
+  "15": {
+   "title": "我想再去一次中国 · Em muốn đi Trung Quốc một lần nữa",
+   "points": [
+    "动量补语(1)",
+    "动量补语(2)",
+    "“有”字句(2)"
+   ]
+  }
+ },
+ "lessons": {}
+}
