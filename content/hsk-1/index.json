@@ -117,5 +117,10 @@
    ]
   }
  },
- "lessons": {}
+ "lessons": {
+  "1": {
+   "title": "AI小语，你好！ · Xin chào AI Tiểu Ngữ!",
+   "file": "1.json"
+  }
+ }
 }

@@ -1,0 +1,479 @@
+{
+ "lesson": "1",
+ "title": "AI小语，你好！ · Xin chào AI Tiểu Ngữ!",
+ "camNang": {
+  "vocab": [
+   [
+    "你好",
+    "nǐ hǎo",
+    "xin chào, chào bạn",
+    "你好，王老师！"
+   ],
+   [
+    "大家",
+    "dàjiā",
+    "mọi người",
+    "大家好！"
+   ],
+   [
+    "好",
+    "hǎo",
+    "tốt, khỏe",
+    "老师好！"
+   ],
+   [
+    "学生",
+    "xuéshēng",
+    "học sinh, sinh viên",
+    "学生们，你们好！"
+   ],
+   [
+    "们",
+    "men",
+    "hậu tố chỉ số nhiều (người)",
+    "同学们好！"
+   ],
+   [
+    "老师",
+    "lǎoshī",
+    "thầy giáo, cô giáo",
+    "老师，您好！"
+   ],
+   [
+    "您",
+    "nín",
+    "ông, bà, thầy, cô… (kính trọng)",
+    "王老师，您好！"
+   ],
+   [
+    "你们",
+    "nǐmen",
+    "các bạn",
+    "你们好！"
+   ],
+   [
+    "谢谢",
+    "xièxie",
+    "cảm ơn",
+    "谢谢大家！"
+   ],
+   [
+    "不客气",
+    "bú kèqi",
+    "không có gì, đừng khách sáo",
+    "A：谢谢！ B：不客气！"
+   ],
+   [
+    "同学",
+    "tóngxué",
+    "bạn học",
+    "同学们，再见！"
+   ],
+   [
+    "再见",
+    "zàijiàn",
+    "tạm biệt",
+    "老师，再见！"
+   ],
+   [
+    "王老师",
+    "Wáng lǎoshī",
+    "cô Vương",
+    "王老师，你好！"
+   ]
+  ],
+  "gram": [
+   {
+    "t": "Chào hỏi: … + 好！",
+    "ex": [
+     [
+      "你好！",
+      "Xin chào!"
+     ],
+     [
+      "老师好！",
+      "Em chào thầy/cô ạ!"
+     ],
+     [
+      "大家好！",
+      "Chào mọi người!"
+     ]
+    ],
+    "q": "Chào cô Vương thế nào cho lịch sự?",
+    "a": "王老师，您好！ hoặc 王老师好！ — gọi người trước, rồi thêm 好."
+   },
+   {
+    "t": "你 và 您",
+    "ex": [
+     [
+      "你好！",
+      "Chào bạn! (bạn bè, người ngang hàng, nhỏ tuổi hơn)"
+     ],
+     [
+      "老师，您好！",
+      "Em chào cô ạ! (người lớn tuổi, người mình kính trọng)"
+     ]
+    ],
+    "q": "Chào ông bà, thầy cô dùng 你 hay 您?",
+    "a": "Dùng 您. 您 = 你 + 心 (trái tim): đặt người đối diện \"trong tim\" → kính trọng."
+   },
+   {
+    "t": "Danh từ / đại từ chỉ người + 们 (số nhiều)",
+    "ex": [
+     [
+      "你们好！",
+      "Chào các bạn!"
+     ],
+     [
+      "同学们，再见！",
+      "Tạm biệt các em!"
+     ]
+    ],
+    "q": "\"Các thầy cô\" nói thế nào?",
+    "a": "老师们. 们 đi sau đại từ hoặc danh từ chỉ người: 你们, 学生们, 同学们, 老师们."
+   },
+   {
+    "t": "Cảm ơn và tạm biệt",
+    "ex": [
+     [
+      "谢谢！— 不客气！",
+      "Cảm ơn! — Không có gì!"
+     ],
+     [
+      "老师，再见！",
+      "Chào cô ạ! (khi ra về)"
+     ]
+    ],
+    "q": "Người khác nói 谢谢 thì đáp thế nào?",
+    "a": "不客气！(bú kèqi) — không có gì, đừng khách sáo."
+   }
+  ],
+  "keys": [
+   "Hai thanh 3 đi liền: thanh 3 thứ nhất đọc thành thanh 2: 你好 nǐ hǎo → ní hǎo.",
+   "Khinh thanh đọc nhẹ và ngắn, không ghi dấu: 谢谢 xièxie, 妈妈 māma.",
+   "不 đứng trước thanh 4 đọc thành thanh 2: 不客气 bú kèqi.",
+   "Chào: 你好 / 您好 / 你们好 / 大家好; cảm ơn: 谢谢 — 不客气; tạm biệt: 再见."
+  ]
+ },
+ "giangDuong": {
+  "source": "bài 1.pptx",
+  "slides": "slides-1.json"
+ },
+ "vocab": [
+  {
+   "h": "你好",
+   "p": "nǐ hǎo",
+   "m": "xin chào, chào bạn",
+   "a": "media/1/w-nihao.mp3"
+  },
+  {
+   "h": "大家",
+   "p": "dàjiā",
+   "m": "mọi người",
+   "a": "media/1/w-dajia.mp3"
+  },
+  {
+   "h": "好",
+   "p": "hǎo",
+   "m": "tốt, khỏe",
+   "a": "media/1/w-hao.mp3"
+  },
+  {
+   "h": "学生",
+   "p": "xuéshēng",
+   "m": "học sinh, sinh viên",
+   "a": "media/1/w-xuesheng.mp3"
+  },
+  {
+   "h": "们",
+   "p": "men",
+   "m": "hậu tố chỉ số nhiều (người)",
+   "a": "media/1/w-men.mp3"
+  },
+  {
+   "h": "老师",
+   "p": "lǎoshī",
+   "m": "thầy giáo, cô giáo",
+   "a": "media/1/w-laoshi.mp3"
+  },
+  {
+   "h": "您",
+   "p": "nín",
+   "m": "ông, bà, thầy, cô… (kính trọng)",
+   "a": "media/1/w-nin.mp3"
+  },
+  {
+   "h": "你们",
+   "p": "nǐmen",
+   "m": "các bạn",
+   "a": "media/1/w-nimen.mp3"
+  },
+  {
+   "h": "谢谢",
+   "p": "xièxie",
+   "m": "cảm ơn",
+   "a": "media/1/w-xiexie.mp3"
+  },
+  {
+   "h": "不客气",
+   "p": "bú kèqi",
+   "m": "không có gì, đừng khách sáo",
+   "a": "media/1/w-bukeqi.mp3"
+  },
+  {
+   "h": "同学",
+   "p": "tóngxué",
+   "m": "bạn học",
+   "a": "media/1/w-tongxue.mp3"
+  },
+  {
+   "h": "再见",
+   "p": "zàijiàn",
+   "m": "tạm biệt",
+   "a": "media/1/w-zaijian.mp3"
+  },
+  {
+   "h": "王老师",
+   "p": "Wáng lǎoshī",
+   "m": "cô Vương",
+   "a": "media/1/w-wanglaoshi.mp3"
+  }
+ ],
+ "loiDai": {
+  "guoqiao": [
+   {
+    "tiles": [
+     "王老师，",
+     "你",
+     "好"
+    ],
+    "p": "Wáng lǎoshī, nǐ hǎo!",
+    "vi": "Chào cô Vương!"
+   },
+   {
+    "tiles": [
+     "老师，",
+     "您",
+     "好"
+    ],
+    "p": "Lǎoshī, nín hǎo!",
+    "vi": "Em chào cô ạ!"
+   },
+   {
+    "tiles": [
+     "同学们，",
+     "再",
+     "见"
+    ],
+    "p": "Tóngxuémen, zàijiàn!",
+    "vi": "Tạm biệt các em!"
+   },
+   {
+    "tiles": [
+     "谢谢",
+     "大家"
+    ],
+    "p": "Xièxie dàjiā!",
+    "vi": "Cảm ơn mọi người!"
+   }
+  ],
+  "hopqua": [
+   {
+    "star": 2
+   },
+   {
+    "q": "你好！",
+    "p": "Nǐ hǎo!",
+    "a": "你好！"
+   },
+   {
+    "q": "谢谢！",
+    "p": "Xièxie!",
+    "a": "不客气！"
+   },
+   {
+    "star": 1
+   },
+   {
+    "q": "老师，您好！",
+    "p": "Lǎoshī, nín hǎo!",
+    "a": "同学们好！/ 你们好！"
+   },
+   {
+    "q": "同学们，再见！",
+    "p": "Tóngxuémen, zàijiàn!",
+    "a": "老师，再见！"
+   },
+   {
+    "star": 3
+   },
+   {
+    "q": "Chào cả lớp nói thế nào?",
+    "p": "",
+    "a": "大家好！"
+   }
+  ],
+  "qieshuiguo": [
+   {
+    "prompt": "Tìm từ có nghĩa: cảm ơn",
+    "fruits": [
+     {
+      "t": "你好",
+      "f": "cam"
+     },
+     {
+      "t": "谢谢",
+      "f": "duahau"
+     },
+     {
+      "t": "再见",
+      "f": "chuoi"
+     },
+     {
+      "t": "同学",
+      "f": "tao"
+     }
+    ],
+    "ans": 1,
+    "fb": "谢谢  xièxie · cảm ơn"
+   },
+   {
+    "prompt": "Tìm từ có nghĩa: tạm biệt",
+    "fruits": [
+     {
+      "t": "再见",
+      "f": "dao"
+     },
+     {
+      "t": "不客气",
+      "f": "kiwi"
+     },
+     {
+      "t": "大家",
+      "f": "cam"
+     },
+     {
+      "t": "您",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 0,
+    "fb": "再见  zàijiàn · tạm biệt"
+   },
+   {
+    "prompt": "老师，＿＿好！(kính trọng)",
+    "fruits": [
+     {
+      "t": "你",
+      "f": "cam"
+     },
+     {
+      "t": "您",
+      "f": "dao"
+     },
+     {
+      "t": "们",
+      "f": "kiwi"
+     },
+     {
+      "t": "大家",
+      "f": "tao"
+     }
+    ],
+    "ans": 1,
+    "fb": "老师，您好！"
+   },
+   {
+    "prompt": "同学＿＿，再见！(số nhiều)",
+    "fruits": [
+     {
+      "t": "好",
+      "f": "chuoi"
+     },
+     {
+      "t": "您",
+      "f": "cam"
+     },
+     {
+      "t": "们",
+      "f": "duahau"
+     },
+     {
+      "t": "谢",
+      "f": "kiwi"
+     }
+    ],
+    "ans": 2,
+    "fb": "同学们，再见！"
+   }
+  ],
+  "kantu": [
+   {
+    "img": "content/hsk-1/media/1/nv-laoshi.webp",
+    "opts": [
+     "学生",
+     "老师",
+     "同学",
+     "大家"
+    ],
+    "ans": 1,
+    "fb": "老师  lǎoshī · thầy giáo, cô giáo"
+   },
+   {
+    "img": "content/hsk-1/media/1/675b18146f.webp",
+    "opts": [
+     "老师",
+     "您",
+     "学生",
+     "再见"
+    ],
+    "ans": 2,
+    "fb": "学生  xuéshēng · học sinh"
+   },
+   {
+    "img": "content/hsk-1/media/1/53ab4f4d3d.webp",
+    "opts": [
+     "王老师",
+     "同学",
+     "你们",
+     "大家"
+    ],
+    "ans": 0,
+    "fb": "王老师  Wáng lǎoshī · cô Vương"
+   },
+   {
+    "m": "mọi người",
+    "opts": [
+     "你们",
+     "大家",
+     "同学",
+     "学生"
+    ],
+    "ans": 1,
+    "fb": "大家  dàjiā"
+   },
+   {
+    "m": "không có gì, đừng khách sáo",
+    "opts": [
+     "谢谢",
+     "再见",
+     "不客气",
+     "你好"
+    ],
+    "ans": 2,
+    "fb": "不客气  bú kèqi"
+   },
+   {
+    "m": "ông, bà, thầy, cô (kính trọng)",
+    "opts": [
+     "你",
+     "您",
+     "们",
+     "好"
+    ],
+    "ans": 1,
+    "fb": "您  nín"
+   }
+  ]
+ }
+}

@@ -414,7 +414,8 @@ const BOOK=(()=>{const m=location.hash.match(/^#(hsk-\d)$/);let b=m&&m[1];if(!b|
 const BOOKI=BOOKS_CFG[BOOK].i,BOOKZH=BOOKS_CFG[BOOK].zh,BOOKVI=BOOKS_CFG[BOOK].vi;
 document.querySelectorAll('a[href="#hsk-2"]').forEach(a=>a.setAttribute('href','#'+BOOK));
 const TOTAL=BOOKS_CFG[BOOK].total;
-const PRE=[];
+/* HSK 1: 4 buổi phát âm đầu cuốn như Boya (cô chốt 10/12/2026); HSK 2 không có */
+const PRE=BOOK==='hsk-1'?[['p1','发音一','Phát âm · Buổi 1','音一'],['p2','发音二','Phát âm · Buổi 2','音二'],['p3','发音三','Phát âm · Buổi 3','音三'],['p4','汉字入门','Ôn tập phát âm · Nhập môn chữ Hán · Số đếm','汉字']]:[];
 const NUMS=Array.from({length:TOTAL},(_,i)=>String(i+1));
 const REV=[['r1','复习一','Ôn tập 1 · Bài 1–10','复一',10,1],['r2','复习二','Ôn tập 2 · Bài 11–15','复二',15,11]];
 /* 学习小结 của sách: buổi riêng sau Bài 3, 6, 9, 12, 15 (cô chốt 10/12/2026). Cùng dạng REV: [mã,zh,tên,nhãn,bài cuối,bài đầu] */

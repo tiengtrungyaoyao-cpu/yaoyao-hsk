@@ -73,6 +73,12 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - Chữ nét: `python3 tools/hz_data.py <thư mục hanzi-writer-data>` chép dữ liệu nét cho mọi chữ trong content/.
 - Chưa làm: bảng điểm kỹ năng cho giáo viên; nội dung bài 2–30 và p1–p4.
 
+## HSK 1 · tiến độ nội dung (10/12/2026)
+- Cuốn HSK 1 có **4 buổi nhập môn p1–p4 như Boya** (Phát âm 1–3, Chữ Hán · Số đếm; `PRE` trong page.html chỉ cho hsk-1) → 27 buổi. p1–p4 chưa có nội dung (chờ cô).
+- **Bài 1 (AI小语，你好！) đã dựng Giảng Đường theo FORM CHUẨN**: `python3 tools/pptx2web.py "bài 1.pptx" content/hsk-1 1` rồi `python3 tools/sua_slides_bai1.py` (mặc định YY_BOOK_DIR=content/hsk-1). Script có sẵn `vocab_slide` (dựng slide từng từ từ khung slide 18 Boya Bài 2), `flash_slides` (thẻ lật trộn vị trí), `spread` (pinyin không chồng); khung mẫu ở `tools/mau-boya/slides-2-mau.json` (tu, the, btvn, ket) + `tools/mau-boya/media/2`. Bài 2 trở đi: chép script này làm khung.
+- Âm Bài 1: w-*.mp3 từng từ, k1-*/k2-*/k3-* từng câu (cắt từ 1-1…1-6 của PPT, kiểm ASR). PPT không có âm cho 4 bài luyện phát âm (slide 7–10 "听录音…") → xin cô file nghe.
+- 1.json: vocab (13 từ có âm), Cẩm Nang (4 điểm ngữ pháp + ghi nhớ ngữ âm), Lôi Đài bài mới (hộp quà, chém quả, nhìn hình, qua cầu). Bài 1 chưa có Ôn tập (trước nó là p4). BTVN slide: mục SBT để chung "Bài tập SBT Bài 1", chờ cô cho số bài.
+
 ## Việc còn treo / cần hỏi cô
 1. (Xong 10/12/2026) Repo, Cloudflare Pages, SQL file 6. Còn: cô thử đăng nhập + tạo lớp HSK 2 ở trang giáo viên.
 2. (Đã chốt) Ôn tập 2 buổi sau Bài 10 và 15; 学习小结 là buổi riêng sau Bài 3/6/9/12/15; ảnh lấy từ PPT gốc, thiếu thì cắt PDF sách.
