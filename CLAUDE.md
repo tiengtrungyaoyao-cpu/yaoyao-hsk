@@ -73,7 +73,7 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - Chưa làm: bảng điểm kỹ năng cho giáo viên; nội dung bài 2–30 và p1–p4.
 
 ## Việc còn treo / cần hỏi cô
-1. Cô cấp quyền ứng dụng Claude trên GitHub cho repo `yaoyao-hsk` (để push), tạo project Cloudflare Pages, chạy SQL file 6.
+1. Đã push được lên repo (10/12/2026). Cô còn cần: tạo project Cloudflare Pages, chạy SQL file 6.
 2. Lịch ôn tập: hiện để Ôn tập sau Bài 5/10/15 (sách có 学习小结 sau mỗi 3 bài) — chờ cô chốt.
 3. Ảnh nhân vật sách 新HSK教程 (白家月, 安妮, 王一雪…) cho slide và tranh luyện kỹ năng: cô gửi hoặc cắt từ PDF sách.
 4. Nội dung HSK 2: chờ PPT từng bài của cô (skill `hsk-bai-giang-vang`); PDF sách + SBT cô đã gửi trong chat 10/12/2026 (Giáo_trình_HSK2.pdf 164 trang, New_HSK_Course_Workbook_2 175 trang) — Claude không giữ được tệp giữa các phiên, cần thì xin cô gửi lại.
