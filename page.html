@@ -407,8 +407,13 @@ const GROUPS=[['Trên lớp','cô dẫn dắt',['giang-duong','loi-dai']],
 const ORDER=GROUPS.flatMap(g=>g[2]);
 const COUNTED=ORDER.filter(k=>k!=='loi-dai'); // Lôi Đài chơi trên lớp, không tính vào hoa
 /* Khóa đang học: 新HSK教程 2 (HSK 3.0). Thêm cấp khác: đổi BOOK, TOTAL, REV, BOOKI và thư mục content. */
-const BOOK='hsk-2',BOOKI=1,BOOKZH='新HSK教程 2',BOOKVI='Giáo trình New HSK 2';
-const TOTAL=15;
+/* Nhiều cuốn trong một web (10/12/2026): cuốn đang xem lấy từ địa chỉ #hsk-N, không có thì lấy cuốn xem lần trước, mặc định HSK 1.
+   Đổi cuốn trên giá sách là tải lại trang với cuốn mới. Thêm cuốn: thêm dòng vào BOOKS_CFG + thư mục content/hsk-N. */
+const BOOKS_CFG={'hsk-1':{i:0,zh:'新HSK教程 1',vi:'Giáo trình New HSK 1',total:15},'hsk-2':{i:1,zh:'新HSK教程 2',vi:'Giáo trình New HSK 2',total:15}};
+const BOOK=(()=>{const m=location.hash.match(/^#(hsk-\d)$/);let b=m&&m[1];if(!b||!BOOKS_CFG[b]){try{b=localStorage.getItem('yy-hsk-book')}catch(e){}}if(!b||!BOOKS_CFG[b])b='hsk-1';try{localStorage.setItem('yy-hsk-book',b)}catch(e){}return b})();
+const BOOKI=BOOKS_CFG[BOOK].i,BOOKZH=BOOKS_CFG[BOOK].zh,BOOKVI=BOOKS_CFG[BOOK].vi;
+document.querySelectorAll('a[href="#hsk-2"]').forEach(a=>a.setAttribute('href','#'+BOOK));
+const TOTAL=BOOKS_CFG[BOOK].total;
 const PRE=[];
 const NUMS=Array.from({length:TOTAL},(_,i)=>String(i+1));
 const REV=[['r1','复习一','Ôn tập 1 · Bài 1–10','复一',10,1],['r2','复习二','Ôn tập 2 · Bài 11–15','复二',15,11]];
@@ -433,7 +438,7 @@ const nextK=k=>KEYS[KEYS.indexOf(String(k))+1];
 const prevK=k=>KEYS[KEYS.indexOf(String(k))-1];
 const RANKS=[['HSK 1','炼气境','Luyện Khí Cảnh'],['HSK 2','筑基境','Trúc Cơ Cảnh'],['HSK 3','金丹境','Kim Đan Cảnh'],['HSK 4','元婴境','Nguyên Anh Cảnh'],['HSK 5','化神境','Hóa Thần Cảnh'],['HSK 6','炼虚境','Luyện Hư Cảnh']];
 const QUOTE=['宝剑锋从磨砺出，梅花香自苦寒来。','Gươm báu sắc bén nhờ tôi luyện,<br>Mai hoa ngát hương bởi giá đông.'];
-const BOOKS=RANKS.map((r,i)=>[`新HSK教程 ${i+1}`,`HSK ${i+1} · ${r[1]}`,i===BOOKI?TOTAL+' bài':'Sắp mở',i===BOOKI?1:0]);
+const BOOKS=RANKS.map((r,i)=>{const c=BOOKS_CFG['hsk-'+(i+1)];return [`新HSK教程 ${i+1}`,`HSK ${i+1} · ${r[1]}`,c?c.total+' bài'+(i===BOOKI?' · đang xem':''):'Sắp mở',c?1:0,'hsk-'+(i+1)]});
 /* Nội dung mẫu cho Cẩm Nang Bài 1, cô sẽ thay bằng từ trong sách */
 const NOTE={},HW={},TITLES={},SAMPLE={},LECT={},VOCAB={},POINTS={};
 
@@ -482,7 +487,7 @@ const home=()=>{const f=finished(),r=rank(),nr=nextRank();
  <div class="plaque"><div class="seal cal">瑶</div><h1 class="cal">瑶瑶仙门</h1><div class="sub"><span class="zh">${BOOKZH} · ${RANKS[BOOKI][1]}</span><br>${BOOKVI} · HSK 3.0</div>
  <a class="btn" href="#bai-${ln}-${lk}">${S.last?'Học tiếp':'Bắt đầu'} · ${LS(ln)}</a></div></section>
 <section class="band"><div class="wrap">
- ${mascot('welcome',LINES.welcome(S.name)+(S.name?(S.cls?`<div style="margin-top:6px;font-size:15px;color:var(--soft)">Lớp <b>${esc(S.cls)}</b> · ${ME?`<button type="button" class="link" data-logout="1">đăng xuất</button>${STAFF()?` · <a href="#giao-vien" style="color:var(--jade)">Trang giáo viên</a>`:''}`:`<button type="button" class="link" data-rename="1">đổi tên</button>`}</div>`:''):`<form class="namebox" id="nameForm"><div class="nb-note">Xưng danh để vào học: điền <b>tên của bạn</b> và <b>mã lớp</b> cô đã gửi.</div><input id="nm" aria-label="Tên của bạn" placeholder="Tên của bạn" maxlength="24" required><input id="cls" aria-label="Mã lớp" placeholder="Mã lớp, ví dụ HSK2-K01" maxlength="20" required><button class="btn jade" type="submit">Xưng danh</button></form>`))}
+ ${mascot('welcome',LINES.welcome(S.name)+(S.name?(S.cls?`<div style="margin-top:6px;font-size:15px;color:var(--soft)">Lớp <b>${esc(S.cls)}</b> · ${ME?`<button type="button" class="link" data-logout="1">đăng xuất</button>${STAFF()?` · <a href="#giao-vien" style="color:var(--jade)">Trang giáo viên</a>`:''}`:`<button type="button" class="link" data-rename="1">đổi tên</button>`}</div>`:''):`<form class="namebox" id="nameForm"><div class="nb-note">Xưng danh để vào học: điền <b>tên của bạn</b> và <b>mã lớp</b> cô đã gửi.</div><input id="nm" aria-label="Tên của bạn" placeholder="Tên của bạn" maxlength="24" required><input id="cls" aria-label="Mã lớp" placeholder="Mã lớp, ví dụ HSK1-K01" maxlength="20" required><button class="btn jade" type="submit">Xưng danh</button></form>`))}
  ${Object.keys(HW).map(n=>{const[t,c]=hwStatus(n);return `<a class="due ${c}" href="#bai-${n}-thanh-dang" style="text-decoration:none"><div><b>Bài cần nộp:</b> Thanh Đăng Các Bài ${n}<br><span>Hạn: ${dueTxt(n)}</span></div><span class="chip">${t}</span></a>`}).join('')}
  ${joinBox()}
  <div class="dash">
@@ -493,7 +498,7 @@ const home=()=>{const f=finished(),r=rank(),nr=nextRank();
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap">
  <h2><span class="cal">书架</span>Giá sách</h2>
- <div class="shelf">${BOOKS.map(([t,v,m,on])=>on?`<a class="book on" href="#hsk-2"><span class="slip zh">${t}</span><span class="meta">${v}<br>${m}</span></a>`:`<div class="book off" aria-disabled="true"><span class="slip zh">${t}</span><span class="meta">${v}<br>${m}</span></div>`).join('')}</div>
+ <div class="shelf">${BOOKS.map(([t,v,m,on,key])=>on?`<a class="book on" href="#${key}"><span class="slip zh">${t}</span><span class="meta">${v}<br>${m}</span></a>`:`<div class="book off" aria-disabled="true"><span class="slip zh">${t}</span><span class="meta">${v}<br>${m}</span></div>`).join('')}</div>
 </div></section>`};
 
 const TILE=(n,num,x='')=>{const s=status(n),lk=!unlocked(n);return `<a class="les ${s} ${x}${lk?' lock':''}" href="#bai-${n}">${lk?'<span class="lk" role="img" aria-label="Chưa mở">🔒</span>':''}${s==='done'?'<span class="tick" aria-hidden="true">✓</span>':''}<span class="num cal l${num.length}">${num}</span>${bud(n,'mini')}<span class="n">${LS(n)}</span><span class="st">${s==='done'?'Đã học':s==='doing'?`Đang học ${doneOf(n).length}/${CNT(n).length}`:'Chưa học'}</span></a>`};
@@ -511,7 +516,7 @@ const lessons=()=>`<section class="band"><div class="wrap">
 
 const lesson=n=>{const d=S.done[n]||[];let i=0;
  return `<section class="band"><div class="wrap">
- <div class="crumb"><a href="#hsk-2">‹ Mười lăm bài</a></div>
+ <div class="crumb"><a href="#${BOOK}">‹ Mười lăm bài</a></div>
  <div class="lhead">${bud(n,'head')}<div class="t ser"><span class="cal">${LZH(n)}</span>${spec(n)?(preOf(n)?'Nhập môn':LS(n)):'Bài '+n}</div><div style="color:var(--soft)">${doneOf(n).length}/${CNT(n).length} gian xong · ${spec(n)?LN(n):(TITLES[n]||'Tên bài sẽ cập nhật')}${POINTS[n]?`<br><span class="zh" style="font-size:16px">小语讲堂：${POINTS[n].map(esc).join(' · ')}</span>`:''}</div></div>
  ${status(n)==='done'?mascot('congrats',`Chúc mừng! Cây mai <b>${LS(n)}</b> đã nở rộ. Vào Cẩm Nang ôn lại${nextK(n)?`, hoặc sang ${LS(nextK(n))}`:''}.`):status(n)==='doing'?mascot('cheer',LINES.cheer()):mascot('guide',LINES.guide())}
  ${GROUPS.map(([g,s,ks])=>[g,s,ks.filter(x=>HV(n).includes(x))]).filter(x=>x[2].length).map(([g,s,ks])=>`<div class="grp"><b>${g}</b><span>${s}</span></div><div class="halls">${ks.map(k=>{i++;const[z,v,q,t]=H[k],ok=d.includes(k);return `<a class="hall${ok?' done':''}" href="#bai-${n}-${k}"><span class="step">${ok?'✓':i}</span>${window.YaoSkills&&YaoSkills.score(n,k)&&YaoSkills.score(n,k).best!=null?`<span class="sc">${YaoSkills.score(n,k).best}</span>`:''}<img src="h/${k}.webp" alt="" loading="lazy"><span class="zhn">${z}</span><span class="vi">${v}</span><span class="q">${q}</span><span class="tag">${t}</span></a>`}).join('')}</div>`).join('')}
@@ -677,7 +682,7 @@ const pracOf=k=>CNT(k).filter(h=>PRAC.includes(h));
 const pracDone=k=>doneOf(k).filter(h=>PRAC.includes(h)).length;
 const needOf=k=>Math.min(NEED,pracOf(k).length);
 const unlocked=k=>{if(!ME||STAFF())return true;if(!canBook())return false;const i=KEYS.indexOf(String(k));return i<=0||pracDone(KEYS[i-1])>=needOf(KEYS[i-1])};
-const lockPage=n=>{const pv=KEYS[KEYS.indexOf(String(n))-1],nb=!canBook();return `<section class="band"><div class="wrap"><div class="crumb"><a href="#hsk-2">‹ Mười lăm bài</a></div>
+const lockPage=n=>{const pv=KEYS[KEYS.indexOf(String(n))-1],nb=!canBook();return `<section class="band"><div class="wrap"><div class="crumb"><a href="#${BOOK}">‹ Mười lăm bài</a></div>
  <div class="lhead">${bud(n,'head')}<div class="t ser"><span class="cal">${LZH(n)}</span>${LS(n)} · chưa mở</div></div>
  ${nb?mascot('guide',`Đạo hữu chưa được mở cuốn <b>${BOOKZH}</b>. Học xong cuốn trước, cô sẽ cấp quyền mở cuốn này. Cần mở sớm thì nhắn cô nhé.`):mascot('guide',`<b>${LS(n)}</b> sẽ tự mở khi em làm xong ít nhất <b>${needOf(pv)} gian</b> phần luyện tập và kiểm tra của <b>${LS(pv)}</b> (đã xong ${pracDone(pv)}/${needOf(pv)}). Học tuần tự để chắc kiến thức nhé!`)}
  <div class="row">${nb?`<a class="btn" href="#">Về trang chủ</a>`:`<a class="btn" href="#bai-${pv}">Học tiếp ${LS(pv)}</a>`}</div></div></section>`};
@@ -792,7 +797,7 @@ const teacherCloud=()=>{if(!STAFF())return `<section class="band"><div class="wr
  <h2><span class="cal">先生</span>Trang giáo viên</h2>
  <p class="lead">${esc(ME.name)} · ${ROLE[ME.role]} · <button type="button" class="link" data-logout="1">Đăng xuất</button></p>
  <div class="tpanel"><label for="t_cls" class="lab">Đang xem lớp</label>${TV.classes.length?`<select id="t_cls">${TV.classes.map(c=>`<option value="${esc(c.code)}" ${c.code===TV.cls?'selected':''}>${esc(c.code)}${c.name?' · '+esc(c.name):''}</option>`).join('')}</select>`:'<p>Chưa có lớp nào. Tạo lớp đầu tiên bên dưới.</p>'}
- <form id="newCls" class="namebox"><div class="nb-note">Tạo lớp mới. Mã lớp chỉ gồm chữ không dấu, số và dấu gạch, ví dụ HSK2-K01.</div><input id="nc_code" aria-label="Mã lớp mới" placeholder="Mã lớp" maxlength="20" required pattern="[A-Za-z0-9-]{3,20}" style="text-transform:uppercase"><input id="nc_name" aria-label="Tên lớp" placeholder="Tên lớp, ví dụ HSK 2 tối 2-4-6" maxlength="60">${isAdmin()?`<select id="nc_t" aria-label="Giáo viên phụ trách">${TV.staff.map(t=>`<option value="${t.id}" ${t.id===ME.id?'selected':''}>GV: ${esc(t.name)}</option>`).join('')}</select>`:''}<button class="btn jade" type="submit">Tạo lớp</button></form></div>
+ <form id="newCls" class="namebox"><div class="nb-note">Tạo lớp mới. Mã lớp chỉ gồm chữ không dấu, số và dấu gạch, ví dụ HSK1-K01.</div><input id="nc_code" aria-label="Mã lớp mới" placeholder="Mã lớp" maxlength="20" required pattern="[A-Za-z0-9-]{3,20}" style="text-transform:uppercase"><input id="nc_name" aria-label="Tên lớp" placeholder="Tên lớp, ví dụ HSK 1 tối 2-4-6" maxlength="60">${isAdmin()?`<select id="nc_t" aria-label="Giáo viên phụ trách">${TV.staff.map(t=>`<option value="${t.id}" ${t.id===ME.id?'selected':''}>GV: ${esc(t.name)}</option>`).join('')}</select>`:''}<button class="btn jade" type="submit">Tạo lớp</button></form></div>
  ${isAdmin()&&TV.classes.length?`<div class="grp"><b>Các lớp và giáo viên phụ trách</b><span>chỉ quản trị thấy</span></div><div class="scroll"><table class="vocab tt"><thead><tr><th>Mã lớp</th><th>Tên lớp</th><th>Giáo viên phụ trách</th></tr></thead><tbody>${TV.classes.filter(c=>c.code!=='GIAOVIEN').map(c=>`<tr><td><b>${esc(c.code)}</b></td><td>${esc(c.name||'')}</td><td><select data-cteach="${esc(c.code)}" aria-label="Giáo viên lớp ${esc(c.code)}"><option value="">Chưa giao</option>${TV.staff.map(t=>`<option value="${t.id}" ${t.id===c.teacher_id?'selected':''}>${esc(t.name)} · ${ROLE[t.role]}</option>`).join('')}</select></td></tr>`).join('')}</tbody></table></div>`:''}
  ${TV.cls?`<div class="grp"><b>Hạn nộp BTVN</b><span>riêng cho lớp ${esc(TV.cls)}</span></div>
  <div class="tpanel">${Object.keys(HW).map(n=>{const v=TV.dl[n+'|thanh-dang'];return `<form class="namebox" data-dl="${n}"><span style="flex:1 1 160px;align-self:center"><b>${LS(n)}</b> · Thanh Đăng Các</span><input type="datetime-local" name="due" aria-label="Hạn nộp ${LS(n)}" value="${v?toLocal(v):''}" required><button class="btn jade" type="submit">Lưu hạn</button></form>`}).join('')}</div>
@@ -812,9 +817,10 @@ const route=()=>{const h=location.hash.slice(1);let m,sec='';
  if(CLOUD&&AUTH!=='in'){app.innerHTML=AUTH==='loading'?`<section class="band"><div class="wrap" style="text-align:center;padding-block:80px"><div class="cal" style="font-size:48px;color:var(--gold)">瑶瑶仙门</div><p>Đang mở cửa tiên môn…</p></div></section>`:loginView();return}
  if(ME&&ME.active===false){app.innerHTML=lockedView();return}
  if(h==='giao-vien'&&cur!==h)TV.loaded=false;
- if(m=h.match(/^bai-(p\d|r\d|x\d|kt|\d+)-([a-z-]+)$/)){const n=m[1];if(KEYS.includes(n)&&H[m[2]]){if(cur!==h){tab='vocab';fi=0;flip=false}if(unlocked(n)){app.innerHTML=hallPage(n,m[2]);S.last={n,k:m[2]};save()}else app.innerHTML=lockPage(n);sec='hsk-2'}else app.innerHTML=home()}
- else if(m=h.match(/^bai-(p\d|r\d|x\d|kt|\d+)$/)){const n=m[1];app.innerHTML=KEYS.includes(n)?(unlocked(n)?lesson(n):lockPage(n)):home();sec='hsk-2'}
- else if(h==='hsk-2'){app.innerHTML=lessons();sec=h}
+ if(m=h.match(/^bai-(p\d|r\d|x\d|kt|\d+)-([a-z-]+)$/)){const n=m[1];if(KEYS.includes(n)&&H[m[2]]){if(cur!==h){tab='vocab';fi=0;flip=false}if(unlocked(n)){app.innerHTML=hallPage(n,m[2]);S.last={n,k:m[2]};save()}else app.innerHTML=lockPage(n);sec=BOOK}else app.innerHTML=home()}
+ else if(m=h.match(/^bai-(p\d|r\d|x\d|kt|\d+)$/)){const n=m[1];app.innerHTML=KEYS.includes(n)?(unlocked(n)?lesson(n):lockPage(n)):home();sec=BOOK}
+ else if(/^hsk-\d$/.test(h)&&h!==BOOK&&BOOKS_CFG[h]){try{localStorage.setItem('yy-hsk-book',h)}catch(e){}location.reload();return}
+ else if(h===BOOK){app.innerHTML=lessons();sec=h}
  else if(h==='cam-nang'){app.innerHTML=bag();sec=h}
  else if(h==='tui-tong-hop'){app.innerHTML=tongHop();sec='cam-nang'}
  else if(h==='tui-mo-rong'){app.innerHTML=moRong();sec='cam-nang'}
