@@ -81,7 +81,7 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 
 ## Khóa bài và cấp quyền cuốn (cô chốt 10/12/2026, cả web Boya và HSK)
 - Mở buổi sau khi buổi trước xong **ít nhất 3 gian bất kỳ** trong nhóm Luyện kỹ năng + Củng cố & kiểm tra (`NEED=3`, `PRAC`, `unlocked`, `lockPage` trong page.html). Gian Trên lớp không tính. Ô bài chưa mở mờ + 🔒; vào thẳng link cũng ra trang "chưa mở". Giáo viên/admin mở hết. Không có nút mở tay từng bài (cô không cần).
-- Cấp quyền cuốn: Trang giáo viên có cột "Cuốn được mở" (ô tích Boya SC I…CC, HSK 1…6, lưu `profiles.books`); cuốn của lớp (`classes.book`) luôn mở sẵn. Chưa được cấp thì đăng nhập vẫn được nhưng mọi buổi khóa, nhắc liên hệ cô. Cần `supabase/7-cap-quyen-cuon.sql` (cột books + guard_profile chặn học viên tự sửa) — cô chạy chưa thì ô tích báo "Cần chạy tệp SQL số 7".
+- Cấp quyền cuốn: Trang giáo viên có cột "Cuốn được mở" (ô tích Boya SC I…CC, HSK 1…6, lưu `profiles.books`); cuốn của lớp (`classes.book`) luôn mở sẵn. Chưa được cấp thì đăng nhập vẫn được nhưng mọi buổi khóa, nhắc liên hệ cô. `supabase/7-cap-quyen-cuon.sql` (cột books + guard_profile chặn học viên tự sửa) **cô đã chạy 10/12/2026**.
 - Luyện nói (10/12/2026): sửa lỗi câu thứ hai trở đi không nhận (mỗi lượt một bộ nghe, bấm câu khác thì đóng lượt cũ, hẹn giờ cứu, Safari nghe từng đoạn rồi mở lại). Cô đã duyệt thiết kế lại Luận Đạo: câu mẫu tô màu từng chữ (đúng xanh, sai đỏ, bấm chữ đỏ nghe lại), nghe Giọng mẫu / Giọng em (ghi âm tại máy, KHÔNG lưu lên máy chủ), chấm 1–3 sao, Nói lại / Câu tiếp; Trò chuyện với YAOYAO dạng nhắn tin, chấm đúng ý theo từ khóa.
 
 ## Thử nghiệm
