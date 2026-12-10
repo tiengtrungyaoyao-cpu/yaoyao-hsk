@@ -18,6 +18,7 @@ Web này là bản chép khung của web Boya **瑶瑶书院** (repo `tiengtrung
 - Giáo trình **新HSK教程 (HSK 3.0) + sách bài tập (学练手册)**. Làm **HSK 2 trước**; HSK 1, 3–6 để "Sắp mở". Cấu trúc 11 sảnh giữ như Boya; Khoa Cử theo dạng đề HSK 3.0 + HSKK.
 - Phẩm cấp (cảnh giới) theo khóa: HSK 1 炼气境 Luyện Khí Cảnh · HSK 2 筑基境 Trúc Cơ Cảnh · HSK 3 金丹境 Kim Đan Cảnh · HSK 4 元婴境 Nguyên Anh Cảnh · HSK 5 化神境 Hóa Thần Cảnh · HSK 6 炼虚境 Luyện Hư Cảnh. Đang học khóa nào mang cảnh giới khóa đó; học xong trọn khóa là "đột phá" lên cảnh giới kế tiếp. Mai Viên giữ nguyên (cây mai), mục "境界 · Cảnh giới tu luyện" thay "Bảng công danh". Linh vật gọi học viên là "đạo hữu".
 - Màu: giữ vàng logo như Boya (vàng chủ đạo, đỏ son điểm nhấn, ngọc phụ); slide thống nhất màu/phông Bài 1 Boya.
+- **Ảnh nhân vật và minh hoạ** (cô chốt 10/12/2026): lấy từ file PPT gốc của cô; cái nào PPT không có thì cắt từ PDF sách.
 - **Nhân vật**: trong bài dùng đúng nhân vật của sách 新HSK教程 (白家月, 安妮, 王一雪, 王一飞, 陈天中, 李文…; trợ giảng AI của sách là 小语). Bộ chibi cổ trang `img/nv/*` KHÔNG gán vai nhân vật sách; chỉ dùng cho phần mở rộng hoặc làm hình minh hoạ điểm ngữ pháp. YAOYAO (xanh) vẫn là linh vật.
 
 ## Triển khai
@@ -25,7 +26,7 @@ Web này là bản chép khung của web Boya **瑶瑶书院** (repo `tiengtrung
 - Chân trang hiện "Phiên bản <ngày> · <commit>". Commit message tiếng Việt.
 
 ## Kiến trúc (khác Boya)
-- `page.html`: như Boya. Đầu phần cấu trúc khóa có `BOOK='hsk-2'`, `BOOKI=1` (vị trí trong RANKS), `BOOKZH`, `BOOKVI`, `TOTAL=15`, `PRE=[]` (không có buổi nhập môn), `REV` = r1 (Bài 1–5), r2 (6–10), r3 (11–15) — mỗi dòng `[mã,zh,tên,nhãn,bài cuối,bài đầu]`, `FINAL` kt (Thi cuối khóa · đề HSK 2 + HSKK). Tổng 19 buổi. Thêm cấp khác sau này: đổi các hằng này + thư mục content (hiện web chỉ chạy một khóa; muốn nhiều khóa trong một web thì phải làm bộ chọn khóa).
+- `page.html`: như Boya. Đầu phần cấu trúc khóa có `BOOK='hsk-2'`, `BOOKI=1` (vị trí trong RANKS), `BOOKZH`, `BOOKVI`, `TOTAL=15`, `PRE=[]` (không có buổi nhập môn), `REV` = r1 Ôn tập sau Bài 10 (Bài 1–10), r2 Ôn tập sau Bài 15 (Bài 11–15) — cô chốt 10/12/2026 chỉ 2 buổi ôn; mỗi dòng `[mã,zh,tên,nhãn,bài cuối,bài đầu]`, `FINAL` kt (Thi cuối khóa · đề HSK 2 + HSKK). Tổng 18 buổi. **学习小结** của sách (sau mỗi 3 bài) cô chốt giữ, nằm TRONG buổi Bài 3, 6, 9, 12, 15 (không thành buổi riêng; `XJ(n)`, ô bài có nhãn 小结, trang bài ghi "学习小结 · Tổng kết Bài n-2–n"). Thêm cấp khác sau này: đổi các hằng này + thư mục content (hiện web chỉ chạy một khóa; muốn nhiều khóa trong một web thì phải làm bộ chọn khóa).
 - Định tuyến: `#hsk-2` (danh sách bài, thay `#so-cap-1`), `#bai-<key>`, `#bai-<key>-<sảnh>`, `#cam-nang`, `#mai-vien`, `#giao-vien`, `#tui-tong-hop`, `#tui-mo-rong`. localStorage `yaoyao-hsk-2`.
 - Nội dung: `content/hsk-2/index.json` có `titles` (tên 15 bài + 3 điểm 小语讲堂 mỗi bài, lấy từ mục lục sách; trang bài hiện các điểm này) và `lessons` (buổi đã có nội dung, cùng định dạng Boya: `<key>.json`, `slides-<key>.json`, `media/<key>/*`, `skills-<key>.json`).
 - `tools/form_chung.py`: ghi vào `content/hsk-2` (đổi bằng biến môi trường `YY_BOOK_DIR`), đọc khung mẫu Bài 1 Boya ở `tools/mau-boya/slides-1.json` (ảnh/âm của khung ở `tools/mau-boya/media/1`, kèm `cac-nuoc.webp`). Khi dựng bài HSK, ảnh/âm khung mẫu dùng tới phải chép vào `content/hsk-2/media/N`. `tools/mau_sua_slides_boya_bai2.py` là script mẫu của Boya Bài 2 (đường dẫn trong đó vẫn là Boya, chỉ để tham khảo cách làm). Bìa slide mẫu ghi 博雅汉语 → bài HSK đổi thành 新HSK教程 2.
@@ -74,8 +75,7 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 
 ## Việc còn treo / cần hỏi cô
 1. Đã push được lên repo (10/12/2026). Cô còn cần: tạo project Cloudflare Pages, chạy SQL file 6.
-2. Lịch ôn tập: hiện để Ôn tập sau Bài 5/10/15 (sách có 学习小结 sau mỗi 3 bài) — chờ cô chốt.
-3. Ảnh nhân vật sách 新HSK教程 (白家月, 安妮, 王一雪…) cho slide và tranh luyện kỹ năng: cô gửi hoặc cắt từ PDF sách.
+2. (Đã chốt) Ôn tập 2 buổi sau Bài 10 và 15; 学习小结 trong Bài 3/6/9/12/15; ảnh lấy từ PPT gốc, thiếu thì cắt PDF sách.
 4. Nội dung HSK 2: chờ PPT từng bài của cô (skill `hsk-bai-giang-vang`); PDF sách + SBT cô đã gửi trong chat 10/12/2026 (Giáo_trình_HSK2.pdf 164 trang, New_HSK_Course_Workbook_2 175 trang) — Claude không giữ được tệp giữa các phiên, cần thì xin cô gửi lại.
 5. Khoa Cử dạng đề HSK 3.0 + HSKK; Cẩm Nang, BTVN, sảnh kỹ năng HSK 2.
 
