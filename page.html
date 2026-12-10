@@ -106,6 +106,8 @@ h2 .cal{color:var(--gold);font-size:1.2em;margin-right:10px}
 .les.done{border-color:var(--red)}
 .les.done .st{color:var(--red);font-weight:600}
 .les.rev.xjt{background:linear-gradient(var(--paper),#f6e4b0);border-color:var(--gold)}.les.rev.xjt .num{color:#8a5a2b}
+.les.lock{opacity:.55}.les .lk{position:absolute;top:5px;right:7px;font-size:15px;line-height:1}
+.bks{display:flex;flex-wrap:wrap;gap:3px;min-width:230px}.bk{display:inline-flex;align-items:center;gap:3px;font-size:12px;padding:2px 7px;border:1px solid var(--line);border-radius:12px;white-space:nowrap;cursor:pointer;background:var(--paper)}.bk.on{background:#f6e4b0;border-color:var(--gold)}.bk input{margin:0}
 .les .tick{position:absolute;top:6px;right:6px;width:24px;height:24px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:700}
 .crumb{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px;font-size:15px;color:var(--soft)}
 .crumb a{text-decoration:none;padding:6px 0;border-bottom:1px solid var(--line)}
@@ -494,7 +496,8 @@ const home=()=>{const f=finished(),r=rank(),nr=nextRank();
  <div class="shelf">${BOOKS.map(([t,v,m,on])=>on?`<a class="book on" href="#hsk-2"><span class="slip zh">${t}</span><span class="meta">${v}<br>${m}</span></a>`:`<div class="book off" aria-disabled="true"><span class="slip zh">${t}</span><span class="meta">${v}<br>${m}</span></div>`).join('')}</div>
 </div></section>`};
 
-const TILE=(n,num,x='')=>{const s=status(n);return `<a class="les ${s} ${x}" href="#bai-${n}">${s==='done'?'<span class="tick" aria-hidden="true">✓</span>':''}<span class="num cal l${num.length}">${num}</span>${bud(n,'mini')}<span class="n">${LS(n)}</span><span class="st">${s==='done'?'Đã học':s==='doing'?`Đang học ${doneOf(n).length}/${CNT(n).length}`:'Chưa học'}</span></a>`};
+const TILE=(n,num,x='')=>{const s=status(n),lk=!unlocked(n);return `<a class="les ${s} ${x}${lk?' lock':''}" href="#bai-${n}">${lk?'<span class="lk" role="img" aria-label="Chưa mở">🔒</span>':''}${s==='done'?'<span class="tick" aria-hidden="true">✓</span>':''}<span class="num cal l${num.length}">${num}</span>${bud(n,'mini')}<span class="n">${LS(n)}</span><span class="st">${s==='done'?'Đã học':s==='doing'?`Đang học ${doneOf(n).length}/${CNT(n).length}`:'Chưa học'}</span></a>`};
+const bookCell=s=>{const cb=clsBook(s.class_code),has=booksOf(s,cb);return `<div class="bks">${ALLBOOKS.map(([b,l])=>{const on=has.includes(b),fix=b===cb;return `<label class="bk${on?' on':''}"${fix?' title="Cuốn của lớp, mở sẵn"':''}><input type="checkbox" data-book="${s.id}|${b}"${on?' checked':''}${fix?' disabled':''}>${l}</label>`}).join('')}</div>`};
 const lessons=()=>`<section class="band"><div class="wrap">
  <h2><span class="cal">${BOOKZH}</span>${BOOKVI}</h2>
  <div class="legend"><span><img src="m/bud0.webp" alt="" class="lg"> Chưa học</span><span><img src="m/bud1.webp" alt="" class="lg"> Đang học</span><span><img src="m/bud2.webp" alt="" class="lg"> Đã học xong</span></div>
@@ -661,6 +664,18 @@ const toLogin=v=>{v=String(v||'').trim();if(v.includes('@'))return{email:v.toLow
 let AUTH=CLOUD?'loading':'off',ME=null,authTab='in',authMsg='',authInfo='',authBusy=false,AF={name:'',mail:'',cls:''},busy=false;
 const STAFF=()=>!!ME&&(ME.role==='teacher'||ME.role==='admin');
 const isAdmin=()=>!!ME&&ME.role==='admin';
+/* Cấp quyền cuốn + khóa bài theo thứ tự (cô chốt 10/12/2026, áp dụng cả web Boya và HSK):
+   học viên mở được cuốn có trong profiles.books (cô tích ở Trang giáo viên) hoặc cuốn của lớp mình;
+   trong cuốn, xong cả các sảnh tính tiến độ của buổi trước (bông mai nở) mới mở buổi sau. Giáo viên/admin mở hết. */
+const ALLBOOKS=[['boya-1','Boya SC I'],['boya-2','Boya SC II'],['boya-3','Boya TC I'],['boya-4','Boya TC II'],['boya-5','Boya CC'],['hsk-1','HSK 1'],['hsk-2','HSK 2'],['hsk-3','HSK 3'],['hsk-4','HSK 4'],['hsk-5','HSK 5'],['hsk-6','HSK 6']];
+const clsBook=code=>{const c=(typeof TV!=='undefined'&&TV.classes||[]).find(x=>x.code===code);return c?c.book:null};
+const booksOf=(p,cb)=>[...new Set([...(Array.isArray(p.books)?p.books:[]),...(cb?[cb]:[])])];
+const canBook=()=>!ME||STAFF()||booksOf(ME,ME._clsBook).includes(BOOK);
+const unlocked=k=>{if(!ME||STAFF())return true;if(!canBook())return false;const i=KEYS.indexOf(String(k));return i<=0||status(KEYS[i-1])==='done'};
+const lockPage=n=>{const pv=KEYS[KEYS.indexOf(String(n))-1],nb=!canBook();return `<section class="band"><div class="wrap"><div class="crumb"><a href="#hsk-2">‹ Mười lăm bài</a></div>
+ <div class="lhead">${bud(n,'head')}<div class="t ser"><span class="cal">${LZH(n)}</span>${LS(n)} · chưa mở</div></div>
+ ${nb?mascot('guide',`Đạo hữu chưa được mở cuốn <b>${BOOKZH}</b>. Học xong cuốn trước, cô sẽ cấp quyền mở cuốn này. Cần mở sớm thì nhắn cô nhé.`):mascot('guide',`<b>${LS(n)}</b> sẽ tự mở khi em học xong cả ${CNT(pv).length} gian của <b>${LS(pv)}</b> (bông mai nở). Học tuần tự để chắc kiến thức nhé!`)}
+ <div class="row">${nb?`<a class="btn" href="#">Về trang chủ</a>`:`<a class="btn" href="#bai-${pv}">Học tiếp ${LS(pv)}</a>`}</div></div></section>`};
 const DEF=()=>({done:{},last:null,name:'',cls:'',star:[],known:[],wx:S.wx,hw:{}});
 const errText=e=>{const m=String((e&&(e.message||e.error_description||e.msg))||e||'');
  if(/MA_LOP_SAI|Database error saving new user/i.test(m))return 'Mã lớp không đúng. Em hỏi lại cô mã lớp nhé.';
@@ -693,6 +708,7 @@ async function boot(session){
  const uid=session.user.id;
  const{data:p,error}=await sb.from('profiles').select('*').eq('id',uid).maybeSingle();
  if(error||!p){authMsg=error?errText(error):'Tài khoản chưa có hồ sơ. Em nhắn cô nhé.';await sb.auth.signOut();return}
+ {const{data:cb}=await sb.from('classes').select('book').eq('code',p.class_code).maybeSingle();p._clsBook=cb&&cb.book||null}
  ME=p;LKEY=KEY+':'+uid;let loc={};try{loc=JSON.parse(localStorage.getItem(LKEY)||'{}')}catch(e){}
  S={...DEF(),...loc,wx:S.wx};
  const[pr,dl,su]=await Promise.all([sb.from('progress_book').select('data').eq('user_id',uid).eq('book',BOOK).maybeSingle(),sb.from('deadlines').select('lesson,hall,due_at').eq('class_code',p.class_code),sb.from('submissions').select('*').eq('user_id',uid).order('submitted_at',{ascending:true})]);
@@ -776,7 +792,7 @@ const teacherCloud=()=>{if(!STAFF())return `<section class="band"><div class="wr
  ${TV.cls?`<div class="grp"><b>Hạn nộp BTVN</b><span>riêng cho lớp ${esc(TV.cls)}</span></div>
  <div class="tpanel">${Object.keys(HW).map(n=>{const v=TV.dl[n+'|thanh-dang'];return `<form class="namebox" data-dl="${n}"><span style="flex:1 1 160px;align-self:center"><b>${LS(n)}</b> · Thanh Đăng Các</span><input type="datetime-local" name="due" aria-label="Hạn nộp ${LS(n)}" value="${v?toLocal(v):''}" required><button class="btn jade" type="submit">Lưu hạn</button></form>`}).join('')}</div>
  <div class="grp"><b>Học viên</b><span>${TV.studs.length} người · học viên đăng ký bằng mã <b>${esc(TV.cls)}</b></span></div>
- <div class="scroll"><table class="vocab tt"><thead><tr><th>Tên</th><th>Liên hệ</th><th>Lớp</th><th>Buổi xong</th><th>Đã nộp</th><th>Trạng thái</th>${isAdmin()?'<th>Vai trò</th>':''}</tr></thead><tbody>${TV.studs.map(s=>{const d=(TV.prog[s.id]||{}).done||{},fin=KEYS.filter(k=>(d[k]||[]).filter(x=>CNT(k).includes(x)).length>=CNT(k).length).length,ns=TV.subs.filter(x=>x.user_id===s.id).length;return `<tr><td>${esc(s.name)}</td><td style="white-space:nowrap">${esc(s.contact||'')}</td><td>${s.id===ME.id?esc(s.class_code):`<select data-move="${s.id}" aria-label="Chuyển lớp cho ${esc(s.name)}">${TV.classes.filter(c=>isAdmin()||c.code!=='GIAOVIEN').map(c=>`<option value="${esc(c.code)}" ${c.code===s.class_code?'selected':''}>${esc(c.code)}</option>`).join('')}</select>`}</td><td>${fin}/${ALL}</td><td>${ns}</td><td>${isAdmin()&&s.id!==ME.id?`<button type="button" class="chip" data-active="${s.id}|${s.active?0:1}">${s.active?'Đang học · khoá':'Đã khoá · mở'}</button>`:`<span class="chip">${s.active?'Đang học':'Đã khoá'}</span>`}</td>${isAdmin()?`<td>${s.id===ME.id?ROLE[s.role]:`<select data-role="${s.id}" aria-label="Vai trò của ${esc(s.name)}">${Object.keys(ROLE).map(r=>`<option value="${r}" ${s.role===r?'selected':''}>${ROLE[r]}</option>`).join('')}</select>`}</td>`:''}</tr>`}).join('')||`<tr><td colspan="7">Chưa có học viên. Gửi mã lớp <b>${esc(TV.cls)}</b> để học viên tự đăng ký.</td></tr>`}</tbody></table></div>
+ <div class="scroll"><table class="vocab tt"><thead><tr><th>Tên</th><th>Liên hệ</th><th>Cuốn được mở</th><th>Lớp</th><th>Buổi xong</th><th>Đã nộp</th><th>Trạng thái</th>${isAdmin()?'<th>Vai trò</th>':''}</tr></thead><tbody>${TV.studs.map(s=>{const d=(TV.prog[s.id]||{}).done||{},fin=KEYS.filter(k=>(d[k]||[]).filter(x=>CNT(k).includes(x)).length>=CNT(k).length).length,ns=TV.subs.filter(x=>x.user_id===s.id).length;return `<tr><td>${esc(s.name)}</td><td style="white-space:nowrap">${esc(s.contact||'')}</td><td>${bookCell(s)}</td><td>${s.id===ME.id?esc(s.class_code):`<select data-move="${s.id}" aria-label="Chuyển lớp cho ${esc(s.name)}">${TV.classes.filter(c=>isAdmin()||c.code!=='GIAOVIEN').map(c=>`<option value="${esc(c.code)}" ${c.code===s.class_code?'selected':''}>${esc(c.code)}</option>`).join('')}</select>`}</td><td>${fin}/${ALL}</td><td>${ns}</td><td>${isAdmin()&&s.id!==ME.id?`<button type="button" class="chip" data-active="${s.id}|${s.active?0:1}">${s.active?'Đang học · khoá':'Đã khoá · mở'}</button>`:`<span class="chip">${s.active?'Đang học':'Đã khoá'}</span>`}</td>${isAdmin()?`<td>${s.id===ME.id?ROLE[s.role]:`<select data-role="${s.id}" aria-label="Vai trò của ${esc(s.name)}">${Object.keys(ROLE).map(r=>`<option value="${r}" ${s.role===r?'selected':''}>${ROLE[r]}</option>`).join('')}</select>`}</td>`:''}</tr>`}).join('')||`<tr><td colspan="7">Chưa có học viên. Gửi mã lớp <b>${esc(TV.cls)}</b> để học viên tự đăng ký.</td></tr>`}</tbody></table></div>
  ${reportHTML()}
  <div class="grp"><b>Bài nộp</b><span>${wait} bài chờ chấm · bài nộp và nhận xét chỉ học viên đó và giáo viên xem được</span></div>
  <select id="t_f" aria-label="Lọc bài nộp" style="margin-bottom:12px">${[['submitted','Chờ chấm'],['returned','Đã trả'],['redo','Yêu cầu làm lại'],['all','Tất cả']].map(([v,l])=>`<option value="${v}" ${TV.filter===v?'selected':''}>${l}</option>`).join('')}</select>
@@ -791,8 +807,8 @@ const route=()=>{const h=location.hash.slice(1);let m,sec='';
  if(CLOUD&&AUTH!=='in'){app.innerHTML=AUTH==='loading'?`<section class="band"><div class="wrap" style="text-align:center;padding-block:80px"><div class="cal" style="font-size:48px;color:var(--gold)">瑶瑶仙门</div><p>Đang mở cửa tiên môn…</p></div></section>`:loginView();return}
  if(ME&&ME.active===false){app.innerHTML=lockedView();return}
  if(h==='giao-vien'&&cur!==h)TV.loaded=false;
- if(m=h.match(/^bai-(p\d|r\d|x\d|kt|\d+)-([a-z-]+)$/)){const n=m[1];if(KEYS.includes(n)&&H[m[2]]){if(cur!==h){tab='vocab';fi=0;flip=false}app.innerHTML=hallPage(n,m[2]);S.last={n,k:m[2]};save();sec='hsk-2'}else app.innerHTML=home()}
- else if(m=h.match(/^bai-(p\d|r\d|x\d|kt|\d+)$/)){const n=m[1];app.innerHTML=KEYS.includes(n)?lesson(n):home();sec='hsk-2'}
+ if(m=h.match(/^bai-(p\d|r\d|x\d|kt|\d+)-([a-z-]+)$/)){const n=m[1];if(KEYS.includes(n)&&H[m[2]]){if(cur!==h){tab='vocab';fi=0;flip=false}if(unlocked(n)){app.innerHTML=hallPage(n,m[2]);S.last={n,k:m[2]};save()}else app.innerHTML=lockPage(n);sec='hsk-2'}else app.innerHTML=home()}
+ else if(m=h.match(/^bai-(p\d|r\d|x\d|kt|\d+)$/)){const n=m[1];app.innerHTML=KEYS.includes(n)?(unlocked(n)?lesson(n):lockPage(n)):home();sec='hsk-2'}
  else if(h==='hsk-2'){app.innerHTML=lessons();sec=h}
  else if(h==='cam-nang'){app.innerHTML=bag();sec=h}
  else if(h==='tui-tong-hop'){app.innerHTML=tongHop();sec='cam-nang'}
@@ -869,6 +885,7 @@ app.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b|
 app.addEventListener('change',async e=>{const t=e.target;if(!CLOUD)return;
  if(t.id==='t_cls'){TV.cls=t.value;TV.loaded=false;rerender()}
  if(t.id==='t_f'){TV.filter=t.value;rerender()}
+ if(t.dataset.book){const[id,b]=t.dataset.book.split('|'),st=TV.studs.find(x=>x.id===id);if(!st)return;const now=Array.isArray(st.books)?st.books:[],nb=t.checked?[...new Set([...now,b])]:now.filter(x=>x!==b),lb=(ALLBOOKS.find(x=>x[0]===b)||[b,b])[1];const{error}=await sb.from('profiles').update({books:nb}).eq('id',id);if(error){t.checked=!t.checked;toast(/books/.test(error.message||'')?'Cần chạy tệp SQL số 7 trên Supabase trước.':errText(error))}else{st.books=nb;t.closest('label').classList.toggle('on',t.checked);toast(t.checked?`Đã mở ${lb} cho ${st.name}.`:`Đã khóa ${lb} của ${st.name}.`)}return}
  if(t.dataset.move){const to=t.value,nm=(TV.studs.find(x=>x.id===t.dataset.move)||{}).name||'';const{error}=await sb.from('profiles').update({class_code:to}).eq('id',t.dataset.move);if(error)toast(errText(error));else{toast(`Đã chuyển ${nm} sang lớp ${to}.`);TV.loaded=false;rerender()}}
  if(t.dataset.cteach){const{error}=await sb.from('classes').update({teacher_id:t.value||null}).eq('code',t.dataset.cteach);if(error)toast(errText(error));else{toast('Đã giao lớp '+t.dataset.cteach+'.');TV.loaded=false;rerender()}}
  if(t.dataset.role){const{error}=await sb.from('profiles').update({role:t.value}).eq('id',t.dataset.role);if(error)toast(errText(error));else{toast('Đã đổi vai trò.');TV.loaded=false;rerender()}}});
