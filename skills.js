@@ -177,35 +177,56 @@ function refresh(){const el=document.getElementById('sk');if(!el){if(location.ha
  const y=scrollY;const n=el.dataset.n,k=el.dataset.k;const html=body(n,k);if(html==null)return;el.outerHTML=html;scrollTo(0,y);mount()}
 
 /* ---------- nhận dạng giọng nói ---------- */
+/* Sửa 10/12/2026: câu thứ hai trở đi không nhận. Nguyên nhân: lượt nghe trước chưa đóng hẳn (LISTEN còn giữ)
+   thì mọi lần bấm mic sau chỉ tắt nó; Safari iPhone kẹt micro với kiểu nghe liên tục.
+   Cách làm mới: mỗi lượt một bộ nghe riêng; bấm mic câu khác thì huỷ lượt cũ và mở lượt mới ngay;
+   có hẹn giờ cứu nếu trình duyệt không báo kết thúc; Safari nghe từng đoạn rồi tự mở lại để câu dài không bị cắt. */
+const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const SAFARI=IOS||(/Safari/.test(navigator.userAgent)&&!/Chrome|Chromium|Android|Edg/.test(navigator.userAgent));
 let LISTEN=null;
-function listen(n,k,id,btn){if(LISTEN){try{LISTEN.stop()}catch(e){}return}
+function listen(n,k,id,btn){
+ if(LISTEN){const same=LISTEN.id===id;LISTEN.end(!same);if(same)return}
  const it=find(n,k,id.split('-').length>2&&k!=='luyen-cong'?id.split('-').slice(0,2).join('-'):id);if(!it)return;
  let target=it;if(it.type==='passage'){const g=+id.split('-')[2];target={type:'passage-line',t:it.lines[g].t}}
- /* Câu dài: nghe liên tục (không dừng ở chỗ ngắt hơi), ghép các đoạn lại; tự dừng khi im lặng ~2,2 giây
-    hoặc hết thời gian theo độ dài câu (8 giây + 0,7 giây mỗi chữ, tối đa 40 giây). */
+ /* tự dừng khi im lặng ~2,2 giây hoặc hết thời gian theo độ dài câu (8 giây + 0,7 giây mỗi chữ, tối đa 40 giây) */
  const tl=norm(target.zh||target.t||target.model||((target.acc||[])[0])||'').length;
- const LIMIT=Math.min(40000,8000+tl*700);
+ const LIMIT=Math.min(40000,8000+tl*700),t0=Date.now();
  /* Safari iPhone đôi khi trả đoạn sau đã gồm cả đoạn trước: ghép mà không lặp */
  const join=a=>a.reduce((o,t)=>o&&t.startsWith(o)?t:o+t,'');
- const rec=new SR();rec.lang='zh-CN';rec.interimResults=true;rec.maxAlternatives=3;rec.continuous=true;
- let finals=[],interim='',quiet=0,stopped=false;LISTEN=rec;btn.classList.add('on');btn.innerHTML='<span aria-hidden="true">●</span> Đang nghe… nói xong bấm để dừng';
- const stop=()=>{if(stopped)return;stopped=true;try{rec.stop()}catch(e){}};
- const to=setTimeout(stop,LIMIT);
- const live=t=>{const box=btn.closest('.q')||btn.parentNode;let h=box.querySelector('.sk-live');if(!h){h=document.createElement('div');h.className='sk-live zh';btn.parentNode.after(h)}h.textContent=t};
- rec.onresult=e=>{finals=[];interim='';
-  for(let i=0;i<e.results.length;i++){const R=e.results[i];if(R.isFinal){const alts=[];for(let j=0;j<R.length;j++)alts.push(R[j].transcript);finals.push(alts)}else interim+=R[0].transcript}
-  live(join(finals.map(a=>a[0]))+interim);
-  clearTimeout(quiet);quiet=setTimeout(stop,interim?3500:2200)};
- rec.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed')C.toast('Em cho phép web dùng micro rồi thử lại nhé.');else if(e.error==='no-speech')C.toast('Chưa nghe thấy tiếng, em nói to và rõ hơn nhé.');else if(e.error==='network')C.toast('Chấm giọng nói cần mạng, em kiểm tra kết nối nhé.')};
- rec.onend=()=>{clearTimeout(to);clearTimeout(quiet);LISTEN=null;
-  /* câu nghe được: nối đoạn tốt nhất của từng chỗ ngắt; thêm các phương án thay một đoạn bằng cách nghe khác */
-  const best=finals.map(a=>a[0]);let all=[];
-  if(best.length){all.push(join(best)+interim);finals.forEach((a,i)=>a.slice(1).forEach(alt=>{const c=best.slice();c[i]=alt;all.push(join(c)+interim)}))}
+ let done=[],finals=[],interim='',quiet=0,over=false,rec=null;
+ btn.classList.add('on');btn.innerHTML='<span aria-hidden="true">●</span> Đang nghe… nói xong bấm để dừng';
+ const live=t=>{let h=btn.parentNode.parentNode.querySelector('.sk-live');if(!h){h=document.createElement('div');h.className='sk-live zh';btn.parentNode.after(h)}h.textContent=t};
+ const S={id,end:null};LISTEN=S;
+ const finish=(cancel)=>{if(over)return;over=true;clearTimeout(to);clearTimeout(quiet);clearTimeout(rescue);
+  if(rec){rec.onresult=rec.onerror=rec.onend=null;try{cancel?rec.abort():rec.stop()}catch(e){}}
+  if(LISTEN===S)LISTEN=null;
+  if(cancel){refresh();return}
+  const segs=done.concat(finals);const best=segs.map(a=>a[0]);let all=[];
+  if(best.length){all.push(join(best)+interim);segs.forEach((a,i)=>a.slice(1).forEach(alt=>{const c=best.slice();c[i]=alt;all.push(join(c)+interim)}))}
   else if(interim)all=[interim];
   all=[...new Set(all.map(x=>x.trim()).filter(Boolean))];
   if(all.length){const sc=speechScore(target,all);const prev=st(n,k).a[id];if(!prev||prev.sc==null||sc>=prev.sc)record(n,k,id,{heard:all[0],sc});else C.toast('Lần này '+pct(sc)+' điểm, giữ điểm cao hơn '+pct(prev.sc)+'.')}
+  else C.toast('Chưa nghe thấy tiếng, em bấm 🎤 nói lại to và rõ hơn nhé.');
   refresh()};
- try{rec.start()}catch(e){LISTEN=null;refresh()}}
+ S.end=cancel=>finish(cancel);
+ const to=setTimeout(()=>finish(false),LIMIT);
+ const rescue=setTimeout(()=>finish(false),LIMIT+4000);
+ const start=()=>{
+  rec=new SR();rec.lang='zh-CN';rec.interimResults=true;rec.maxAlternatives=3;rec.continuous=!SAFARI;
+  rec.onresult=e=>{finals=[];interim='';
+   for(let i=0;i<e.results.length;i++){const R=e.results[i];if(R.isFinal){const alts=[];for(let j=0;j<R.length;j++)alts.push(R[j].transcript);finals.push(alts)}else interim+=R[0].transcript}
+   live(join(done.concat(finals).map(a=>a[0]))+interim);
+   clearTimeout(quiet);quiet=setTimeout(()=>finish(false),interim?3500:2200)};
+  rec.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed'){C.toast('Em cho phép web dùng micro rồi thử lại nhé.');finish(true)}
+   else if(e.error==='network'){C.toast('Chấm giọng nói cần mạng, em kiểm tra kết nối nhé.');finish(true)}
+   else if(e.error==='audio-capture'){C.toast('Micro đang bận. Em đóng ứng dụng khác đang dùng micro rồi thử lại nhé.');finish(true)}};
+  rec.onend=()=>{if(over)return;
+   /* Safari dừng sau mỗi đoạn: giữ đoạn đã nghe, mở lại nếu còn thời gian và chưa im lặng đủ lâu */
+   done=done.concat(finals);finals=[];
+   if(SAFARI&&Date.now()-t0<LIMIT-1000&&(done.length||interim)){const keep=interim;interim='';try{start();if(keep)live(join(done.map(a=>a[0]))+keep)}catch(e){finish(false)}}
+   else finish(false)};
+  rec.start()};
+ try{start()}catch(e){finish(true)}}
 
 /* ---------- ghi âm (máy không có nhận dạng) ---------- */
 let REC=null,RECW=null,MR=null;const WHOLE={};
