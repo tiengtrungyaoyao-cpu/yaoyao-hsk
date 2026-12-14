@@ -1,0 +1,2164 @@
+{
+ "lesson": "4",
+ "cast": {
+  "liu": {
+   "img": "content/hsk-1/media/4/ab4f9a4abd.webp",
+   "zh": "刘明",
+   "p": "Liú Míng",
+   "vi": "Lưu Minh",
+   "v": "M"
+  },
+  "wyx": {
+   "img": "content/hsk-1/media/4/av-wangyixue.webp",
+   "zh": "王一雪",
+   "p": "Wáng Yīxuě",
+   "vi": "Vương Nhất Tuyết",
+   "v": "F"
+  },
+  "yang": {
+   "img": "content/hsk-1/media/4/2f31c44a4e.webp",
+   "zh": "杨同乐",
+   "p": "Yáng Tónglè",
+   "vi": "Dương Đồng Lạc",
+   "v": "M2"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "p": "Yáoyao",
+   "vi": "YAOYAO",
+   "v": "F2"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "liu",
+    "wyx",
+    "yang"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "哥哥",
+       "opts": [
+        "em trai",
+        "anh trai",
+        "bố",
+        "con trai"
+       ],
+       "ans": 1,
+       "ex": "哥哥 gēge: anh trai."
+      },
+      {
+       "type": "lw",
+       "w": "女儿",
+       "opts": [
+        "con gái",
+        "em gái",
+        "mẹ",
+        "bạn gái"
+       ],
+       "ans": 0,
+       "ex": "女儿 nǚ'ér: con gái."
+      },
+      {
+       "type": "lw",
+       "w": "孩子",
+       "opts": [
+        "con trai",
+        "học sinh",
+        "con, đứa trẻ",
+        "em gái"
+       ],
+       "ans": 2,
+       "ex": "孩子 háizi: con, đứa trẻ."
+      },
+      {
+       "type": "lw",
+       "w": "今年",
+       "opts": [
+        "năm nay",
+        "tuổi",
+        "mấy",
+        "bao nhiêu"
+       ],
+       "ans": 0,
+       "ex": "今年 jīnnián: năm nay."
+      },
+      {
+       "type": "lw",
+       "w": "没有",
+       "opts": [
+        "không phải",
+        "không có",
+        "có",
+        "không sao"
+       ],
+       "ans": 1,
+       "ex": "没有 méiyǒu: không có (phủ định của 有)."
+      },
+      {
+       "type": "lw",
+       "w": "多少",
+       "opts": [
+        "mấy",
+        "bao nhiêu",
+        "tuổi",
+        "lớn"
+       ],
+       "ans": 1,
+       "ex": "多少 duōshao: bao nhiêu (thường hỏi số lớn)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "爸爸",
+       "pic": {
+        "img": "media/4/101eb7f71c.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "爸爸 bàba: bố."
+      },
+      {
+       "type": "ltf",
+       "w": "妹妹",
+       "pic": {
+        "img": "media/4/b3dcceaf6c.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 妹妹 (em gái); ảnh là 哥哥 (anh trai)."
+      },
+      {
+       "type": "ltf",
+       "w": "岁",
+       "pic": {
+        "img": "media/4/1b57103f1b.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "岁 suì: tuổi — bánh sinh nhật 10 tuổi."
+      },
+      {
+       "type": "ltf",
+       "w": "儿子",
+       "pic": {
+        "img": "media/4/5f69daa337.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 儿子 (con trai); ảnh là 女儿 (con gái)."
+      },
+      {
+       "type": "ltf",
+       "w": "家",
+       "pic": {
+        "img": "media/4/92616ef86b.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "家 jiā: nhà, gia đình."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "我有一个妹妹。",
+         "p": "Wǒ yǒu yí gè mèimei.",
+         "au": "media/4/sk/898ae76e28.mp3"
+        }
+       ],
+       "zh": "我有一个妹妹。",
+       "p": "Wǒ yǒu yí gè mèimei.",
+       "opts": [
+        {
+         "img": "media/4/22273fd41d.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/4/b3dcceaf6c.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/4/101eb7f71c.webp",
+         "fit": 1,
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "妹妹 mèimei: em gái.",
+       "au": "media/4/sk/898ae76e28.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "她有一个女儿。",
+         "p": "Tā yǒu yí gè nǚ'ér.",
+         "au": "media/4/sk/caf70f0c54.mp3"
+        }
+       ],
+       "zh": "她有一个女儿。",
+       "p": "Tā yǒu yí gè nǚ'ér.",
+       "opts": [
+        {
+         "img": "media/4/f710577f9a.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/9fe90f377f.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/5f69daa337.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "女儿 nǚ'ér: con gái.",
+       "au": "media/4/sk/caf70f0c54.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "yang",
+         "t": "这是我妈妈。",
+         "p": "Zhè shì wǒ māma.",
+         "au": "media/4/sk/1d66405b2e.mp3"
+        }
+       ],
+       "zh": "这是我妈妈。",
+       "p": "Zhè shì wǒ māma.",
+       "opts": [
+        {
+         "img": "media/4/101eb7f71c.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/4/58f8ae0928.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/4/8da7ef9a8f.webp",
+         "fit": 1,
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "妈妈 māma: mẹ.",
+       "au": "media/4/sk/1d66405b2e.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "你家有几口人？",
+         "p": "Nǐ jiā yǒu jǐ kǒu rén?",
+         "au": "media/4/sk/714707f921.mp3"
+        },
+        {
+         "s": "yang",
+         "t": "五口人：爸爸、妈妈、两个哥哥和我。",
+         "p": "Wǔ kǒu rén: bàba, māma, liǎng gè gēge hé wǒ.",
+         "au": "media/4/sk/42958560ba.mp3"
+        }
+       ],
+       "opts": [
+        "杨同乐家有五口人。",
+        "杨同乐有一个哥哥。",
+        "杨同乐有一个妹妹。"
+       ],
+       "op": [
+        "Yáng Tónglè jiā yǒu wǔ kǒu rén.",
+        "Yáng Tónglè yǒu yí gè gēge.",
+        "Yáng Tónglè yǒu yí gè mèimei."
+       ],
+       "ans": 0,
+       "ex": "Nhà có 5 người: bố, mẹ, hai anh trai và tôi.",
+       "au": "media/4/sk/d9ccef75c42.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "你有姐姐吗？",
+         "p": "Nǐ yǒu jiějie ma?",
+         "au": "media/4/sk/4d7b6300a0.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "我没有姐姐，我有一个妹妹。",
+         "p": "Wǒ méiyǒu jiějie, wǒ yǒu yí gè mèimei.",
+         "au": "media/4/sk/656007911e.mp3"
+        }
+       ],
+       "opts": [
+        "王一雪有一个姐姐。",
+        "王一雪有一个妹妹。",
+        "王一雪有两个妹妹。"
+       ],
+       "op": [
+        "Wáng Yīxuě yǒu yí gè jiějie.",
+        "Wáng Yīxuě yǒu yí gè mèimei.",
+        "Wáng Yīxuě yǒu liǎng gè mèimei."
+       ],
+       "ans": 1,
+       "ex": "没有姐姐 (không có chị gái), 有一个妹妹 (có một em gái).",
+       "au": "media/4/sk/d1bb681fd18.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "yang",
+         "t": "王老师，您女儿多大？",
+         "p": "Wáng lǎoshī, nín nǚ'ér duō dà?",
+         "au": "media/4/sk/c09247172d.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "她今年十二岁。",
+         "p": "Tā jīnnián shí'èr suì.",
+         "au": "media/4/sk/43871f1abe.mp3"
+        }
+       ],
+       "opts": [
+        "王老师的女儿二十岁。",
+        "王老师的女儿十二岁。",
+        "王老师有两个女儿。"
+       ],
+       "op": [
+        "Wáng lǎoshī de nǚ'ér èrshí suì.",
+        "Wáng lǎoshī de nǚ'ér shí'èr suì.",
+        "Wáng lǎoshī yǒu liǎng gè nǚ'ér."
+       ],
+       "ans": 1,
+       "ex": "十二岁: 12 tuổi (二十 là 20).",
+       "au": "media/4/sk/dc18b6cd58e.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "你们老师有多少个学生？",
+         "p": "Nǐmen lǎoshī yǒu duōshao gè xuésheng?",
+         "au": "media/4/sk/37fee1027e.mp3"
+        },
+        {
+         "s": "yang",
+         "t": "她有三十五个学生。",
+         "p": "Tā yǒu sānshíwǔ gè xuésheng.",
+         "au": "media/4/sk/24b5d225e2.mp3"
+        }
+       ],
+       "opts": [
+        "老师有三十个学生。",
+        "老师有五十三个学生。",
+        "老师有三十五个学生。"
+       ],
+       "op": [
+        "Lǎoshī yǒu sānshí gè xuésheng.",
+        "Lǎoshī yǒu wǔshísān gè xuésheng.",
+        "Lǎoshī yǒu sānshíwǔ gè xuésheng."
+       ],
+       "ans": 2,
+       "ex": "三十五 = 35 (三十 + 五).",
+       "au": "media/4/sk/dbadedf47ef.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "呢",
+        "没有",
+        "几",
+        "和",
+        "多"
+       ],
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "我有一个哥哥，你呢？",
+         "p": "Wǒ yǒu yí gè gēge, nǐ ne?",
+         "gap": "呢",
+         "au": "media/4/sk/4d43c5d137.mp3"
+        },
+        {
+         "s": "yang",
+         "t": "我没有哥哥。",
+         "p": "Wǒ méiyǒu gēge.",
+         "gap": "没有",
+         "au": "media/4/sk/4c5884013d.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "你家有几口人？",
+         "p": "Nǐ jiā yǒu jǐ kǒu rén?",
+         "gap": "几",
+         "au": "media/4/sk/714707f921.mp3"
+        },
+        {
+         "s": "yang",
+         "t": "三口人：爸爸、妈妈和我。",
+         "p": "Sān kǒu rén: bàba, māma hé wǒ.",
+         "gap": "和",
+         "au": "media/4/sk/3d65a79c70.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "你今年多大？",
+         "p": "Nǐ jīnnián duō dà?",
+         "gap": "多",
+         "au": "media/4/sk/1841657caa.mp3"
+        },
+        {
+         "s": "yang",
+         "t": "我今年二十岁。",
+         "p": "Wǒ jīnnián èrshí suì.",
+         "au": "media/4/sk/297c595814.mp3"
+        }
+       ],
+       "ex": {
+        "呢": "A……，你呢？ hỏi lại",
+        "没有": "phủ định của 有",
+        "几": "几 + lượng từ (số nhỏ)",
+        "和": "nối hai danh từ cuối cùng",
+        "多": "多大: hỏi tuổi (từ 10 tuổi trở lên)"
+       },
+       "au": "media/4/sk/d207057a939.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "liu",
+    "wyx",
+    "yang"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "她有多少个学生？",
+       "p": "Tā yǒu duōshao gè xuésheng?",
+       "vi": "Cô ấy có bao nhiêu học sinh?",
+       "au": "media/4/k1-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "她有二十个学生。",
+       "p": "Tā yǒu èrshí gè xuésheng.",
+       "vi": "Cô ấy có hai mươi học sinh.",
+       "au": "media/4/k1-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我有两个哥哥，你呢？",
+       "p": "Wǒ yǒu liǎng gè gēge, nǐ ne?",
+       "vi": "Tôi có hai anh trai, còn bạn?",
+       "au": "media/4/k2-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我没有哥哥。",
+       "p": "Wǒ méiyǒu gēge.",
+       "vi": "Tôi không có anh trai.",
+       "au": "media/4/k2-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "你家有几口人？",
+       "p": "Nǐ jiā yǒu jǐ kǒu rén?",
+       "vi": "Nhà bạn có mấy người?",
+       "au": "media/4/k2-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "您儿子几岁？",
+       "p": "Nín érzi jǐ suì?",
+       "vi": "Con trai chị mấy tuổi?",
+       "au": "media/4/k3-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "您女儿多大？",
+       "p": "Nín nǚ'ér duō dà?",
+       "vi": "Con gái chị bao nhiêu tuổi?",
+       "au": "media/4/k3-5.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình (nói thật về gia đình em).",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "你家有几口人？",
+       "p": "Nǐ jiā yǒu jǐ kǒu rén?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你家有几口人？",
+         "p": "Nǐ jiā yǒu jǐ kǒu rén?",
+         "au": "media/4/sk/7b0da6bf40.mp3"
+        }
+       ],
+       "model": "我家有四口人。",
+       "mp": "Wǒ jiā yǒu sì kǒu rén.",
+       "prefix": [
+        "我家有",
+        "我家"
+       ],
+       "acc": [
+        "我家有三口人",
+        "我家有四口人",
+        "我家有五口人"
+       ],
+       "ex": "Trả lời: 我家有 + số + 口人。",
+       "au": "media/4/sk/7b0da6bf40.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你有哥哥吗？",
+       "p": "Nǐ yǒu gēge ma?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你有哥哥吗？",
+         "p": "Nǐ yǒu gēge ma?",
+         "au": "media/4/sk/a2067d66a1.mp3"
+        }
+       ],
+       "model": "我有一个哥哥。/ 我没有哥哥。",
+       "mp": "Wǒ yǒu yí gè gēge. / Wǒ méiyǒu gēge.",
+       "prefix": [
+        "我有",
+        "我没有",
+        "有",
+        "没有"
+       ],
+       "acc": [
+        "我有一个哥哥",
+        "我没有哥哥"
+       ],
+       "ex": "Có: 我有……个哥哥。Không có: 我没有哥哥。(không nói 不有)",
+       "au": "media/4/sk/a2067d66a1.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "我有一个妹妹，你呢？",
+       "p": "Wǒ yǒu yí gè mèimei, nǐ ne?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "我有一个妹妹，你呢？",
+         "p": "Wǒ yǒu yí gè mèimei, nǐ ne?",
+         "au": "media/4/sk/df8a2a201a.mp3"
+        }
+       ],
+       "model": "我也有一个妹妹。/ 我没有妹妹。",
+       "mp": "Wǒ yě yǒu yí gè mèimei. / Wǒ méiyǒu mèimei.",
+       "prefix": [
+        "我也有",
+        "我有",
+        "我没有"
+       ],
+       "acc": [
+        "我也有一个妹妹",
+        "我没有妹妹"
+       ],
+       "ex": "……，你呢？: hỏi lại câu vừa nói.",
+       "au": "media/4/sk/df8a2a201a.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你今年多大？",
+       "p": "Nǐ jīnnián duō dà?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你今年多大？",
+         "p": "Nǐ jīnnián duō dà?",
+         "au": "media/4/sk/7cbbf6b55f.mp3"
+        }
+       ],
+       "model": "我今年二十岁。",
+       "mp": "Wǒ jīnnián èrshí suì.",
+       "prefix": [
+        "我今年",
+        "今年"
+       ],
+       "acc": [
+        "我今年二十岁",
+        "我今年十八岁"
+       ],
+       "ex": "Trả lời: 我今年 + số + 岁。",
+       "au": "media/4/sk/7cbbf6b55f.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你妈妈工作忙吗？",
+       "p": "Nǐ māma gōngzuò máng ma?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你妈妈工作忙吗？",
+         "p": "Nǐ māma gōngzuò máng ma?",
+         "au": "media/4/sk/3d9e7b4273.mp3"
+        }
+       ],
+       "model": "她很忙。/ 她不太忙。",
+       "mp": "Tā hěn máng. / Tā bú tài máng.",
+       "prefix": [
+        "她很忙",
+        "她不太忙",
+        "很忙",
+        "不太忙",
+        "她不忙",
+        "我妈妈"
+       ],
+       "acc": [
+        "她很忙",
+        "她不太忙"
+       ],
+       "ex": "Ôn Bài 3: 很忙 / 不太忙.",
+       "au": "media/4/sk/3d9e7b4273.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/4/eb9b424c21.webp",
+        "alt": ""
+       },
+       "model": "他们家有三口人。",
+       "mp": "Tāmen jiā yǒu sān kǒu rén.",
+       "keys": [
+        [
+         "三口人",
+         "三个人"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "他们家有三口人。",
+         "p": "Tāmen jiā yǒu sān kǒu rén.",
+         "au": "media/4/sk/69cfd67007.mp3"
+        }
+       ],
+       "au": "media/4/sk/69cfd67007.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/4/5531139785.webp",
+        "alt": ""
+       },
+       "model": "这是五个孩子。",
+       "mp": "Zhè shì wǔ gè háizi.",
+       "keys": [
+        [
+         "五个",
+         "五"
+        ],
+        [
+         "孩子"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "这是五个孩子。",
+         "p": "Zhè shì wǔ gè háizi.",
+         "au": "media/4/sk/7b44b1e391.mp3"
+        }
+       ],
+       "au": "media/4/sk/7b44b1e391.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "yang"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "儿子",
+        "孩子",
+        "女儿",
+        "妹妹"
+       ],
+       "ans": 1,
+       "ex": "孩子 háizi: con, đứa trẻ.",
+       "q": "Chữ Hán của: háizi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "女儿",
+        "妈妈",
+        "儿子",
+        "姐姐"
+       ],
+       "ans": 0,
+       "ex": "女儿 nǚ'ér: con gái.",
+       "q": "Chữ Hán của: nǚ'ér"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "口",
+        "个",
+        "几",
+        "岁"
+       ],
+       "ans": 2,
+       "ex": "几 jǐ: mấy.",
+       "q": "Chữ Hán của: jǐ"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "今年",
+        "多少",
+        "没有",
+        "家"
+       ],
+       "ans": 0,
+       "ex": "今年 jīnnián: năm nay.",
+       "q": "Chữ Hán của: jīnnián"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "duōshǎo",
+        "duōshao",
+        "duóshao",
+        "dōushao"
+       ],
+       "ans": 1,
+       "ex": "少 trong 多少 đọc thanh nhẹ: duōshao.",
+       "q": "Phiên âm của 多少",
+       "zh": "多少",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "mèimei",
+        "měimei",
+        "mèimèi",
+        "mēimei"
+       ],
+       "ans": 0,
+       "ex": "妹 thanh 4, chữ thứ hai đọc thanh nhẹ.",
+       "q": "Phiên âm của 妹妹",
+       "zh": "妹妹",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "shuì",
+        "suí",
+        "suì",
+        "sùi"
+       ],
+       "ans": 2,
+       "ex": "岁 suì: tuổi.",
+       "q": "Phiên âm của 岁",
+       "zh": "岁",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Bật/tắt phiên âm và nghĩa; nghe mẫu rồi tự đọc từng câu.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "我的家",
+       "lines": [
+        {
+         "s": "yang",
+         "t": "大家好！我叫杨同乐。",
+         "p": "Dàjiā hǎo! Wǒ jiào Yáng Tónglè.",
+         "vi": "Chào mọi người! Tôi tên là Dương Đồng Lạc.",
+         "au": "media/4/sk/7b0810856c.mp3"
+        },
+        {
+         "s": "yang",
+         "t": "我家有四口人：爸爸、妈妈、妹妹和我。",
+         "p": "Wǒ jiā yǒu sì kǒu rén: bàba, māma, mèimei hé wǒ.",
+         "vi": "Nhà tôi có bốn người: bố, mẹ, em gái và tôi.",
+         "au": "media/4/sk/331933519c.mp3"
+        },
+        {
+         "s": "yang",
+         "t": "我爸爸今年五十岁，我妈妈今年四十八岁。",
+         "p": "Wǒ bàba jīnnián wǔshí suì, wǒ māma jīnnián sìshíbā suì.",
+         "vi": "Bố tôi năm nay năm mươi tuổi, mẹ tôi năm nay bốn mươi tám tuổi.",
+         "au": "media/4/sk/ffa982a2ec.mp3"
+        },
+        {
+         "s": "yang",
+         "t": "他们是老师，工作很忙。",
+         "p": "Tāmen shì lǎoshī, gōngzuò hěn máng.",
+         "vi": "Bố mẹ tôi là giáo viên, công việc rất bận.",
+         "au": "media/4/sk/27a8b2e42b.mp3"
+        },
+        {
+         "s": "yang",
+         "t": "我妹妹今年十二岁，她是学生。",
+         "p": "Wǒ mèimei jīnnián shí'èr suì, tā shì xuésheng.",
+         "vi": "Em gái tôi năm nay mười hai tuổi, em ấy là học sinh.",
+         "au": "media/4/sk/732df5afce.mp3"
+        },
+        {
+         "s": "yang",
+         "t": "我没有哥哥，也没有姐姐。",
+         "p": "Wǒ méiyǒu gēge, yě méiyǒu jiějie.",
+         "vi": "Tôi không có anh trai, cũng không có chị gái.",
+         "au": "media/4/sk/ec5b16ed3f.mp3"
+        }
+       ],
+       "au": "media/4/sk/d77e81e539b.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "杨同乐家有四口人。",
+       "p": "Yáng Tónglè jiā yǒu sì kǒu rén.",
+       "ans": true,
+       "ex": "我家有四口人."
+      },
+      {
+       "type": "rtf",
+       "zh": "杨同乐有一个哥哥。",
+       "p": "Yáng Tónglè yǒu yí gè gēge.",
+       "ans": false,
+       "ex": "我没有哥哥 — không có anh trai."
+      },
+      {
+       "type": "rtf",
+       "zh": "杨同乐的爸爸妈妈是老师。",
+       "p": "Yáng Tónglè de bàba māma shì lǎoshī.",
+       "ans": true,
+       "ex": "他们是老师."
+      },
+      {
+       "type": "rtf",
+       "zh": "杨同乐的妹妹今年二十岁。",
+       "p": "Yáng Tónglè de mèimei jīnnián èrshí suì.",
+       "ans": false,
+       "ex": "妹妹今年十二岁 (12, không phải 20)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc đoạn văn, trả lời câu hỏi (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "杨同乐的妈妈今年多大？",
+       "p": "Yáng Tónglè de māma jīnnián duō dà?",
+       "model": "她今年四十八岁。",
+       "mp": "Tā jīnnián sìshíbā suì.",
+       "keys": [
+        [
+         "四十八"
+        ]
+       ],
+       "ex": "我妈妈今年四十八岁."
+      },
+      {
+       "type": "rq",
+       "zh": "杨同乐的妹妹是学生吗？",
+       "p": "Yáng Tónglè de mèimei shì xuésheng ma?",
+       "model": "是，她是学生。",
+       "mp": "Shì, tā shì xuésheng.",
+       "keys": [
+        [
+         "是"
+        ]
+       ],
+       "forbid": [
+        "不是"
+       ],
+       "ex": "她是学生."
+      },
+      {
+       "type": "rq",
+       "zh": "杨同乐有姐姐吗？",
+       "p": "Yáng Tónglè yǒu jiějie ma?",
+       "model": "他没有姐姐。",
+       "mp": "Tā méiyǒu jiějie.",
+       "keys": [
+        [
+         "没有",
+         "没"
+        ]
+       ],
+       "ex": "也没有姐姐."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你家有几口人？",
+         "我家有三口人。"
+        ],
+        [
+         "你有哥哥吗？",
+         "我没有哥哥。"
+        ],
+        [
+         "您儿子几岁？",
+         "他今年五岁。"
+        ],
+        [
+         "她有多少个学生？",
+         "她有二十个学生。"
+        ]
+       ],
+       "pp": [
+        [
+         "Nǐ jiā yǒu jǐ kǒu rén?",
+         "Wǒ jiā yǒu sān kǒu rén."
+        ],
+        [
+         "Nǐ yǒu gēge ma?",
+         "Wǒ méiyǒu gēge."
+        ],
+        [
+         "Nín érzi jǐ suì?",
+         "Tā jīnnián wǔ suì."
+        ],
+        [
+         "Tā yǒu duōshao gè xuésheng?",
+         "Tā yǒu èrshí gè xuésheng."
+        ]
+       ],
+       "ex": "几口人 → 口人; 有……吗 → 有/没有; 几岁 → 岁; 多少个 → 个."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "有",
+       "p": "yǒu",
+       "vi": "có"
+      },
+      {
+       "type": "stroke",
+       "ch": "几",
+       "p": "jǐ",
+       "vi": "mấy"
+      },
+      {
+       "type": "stroke",
+       "ch": "口",
+       "p": "kǒu",
+       "vi": "khẩu (người)"
+      },
+      {
+       "type": "stroke",
+       "ch": "儿",
+       "p": "ér",
+       "vi": "con (儿子, 女儿)"
+      },
+      {
+       "type": "stroke",
+       "ch": "岁",
+       "p": "suì",
+       "vi": "tuổi"
+      },
+      {
+       "type": "stroke",
+       "ch": "家",
+       "p": "jiā",
+       "vi": "nhà"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "有",
+        "我",
+        "两个",
+        "哥哥"
+       ],
+       "ans": "我有两个哥哥",
+       "ap": "Wǒ yǒu liǎng gè gēge.",
+       "ex": "Chủ ngữ + 有 + số + lượng từ + danh từ.",
+       "as": "我有两个哥哥。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "家",
+        "你",
+        "几口人",
+        "有"
+       ],
+       "ans": "你家有几口人",
+       "ap": "Nǐ jiā yǒu jǐ kǒu rén?",
+       "ex": "Hỏi số người trong nhà: 几口人.",
+       "as": "你家有几口人？"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "没有",
+        "我",
+        "妹妹"
+       ],
+       "ans": "我没有妹妹",
+       "ap": "Wǒ méiyǒu mèimei.",
+       "ex": "Phủ định của 有 là 没有.",
+       "as": "我没有妹妹。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "今年",
+        "他",
+        "五岁"
+       ],
+       "ans": "他今年五岁",
+       "ap": "Tā jīnnián wǔ suì.",
+       "ex": "Thời gian (今年) đứng sau chủ ngữ, trước số tuổi.",
+       "as": "他今年五岁。",
+       "alt": [
+        "今年他五岁"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "多",
+        "大",
+        "您女儿"
+       ],
+       "ans": "您女儿多大",
+       "ap": "Nín nǚ'ér duō dà?",
+       "ex": "Hỏi tuổi người từ 10 tuổi trở lên: 多大.",
+       "as": "您女儿多大？"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Nhà tôi có năm người.",
+       "model": "我家有五口人。",
+       "mp": "Wǒ jiā yǒu wǔ kǒu rén.",
+       "keys": [
+        [
+         "我家"
+        ],
+        [
+         "五口人"
+        ]
+       ],
+       "ex": "Dùng lượng từ 口 cho người trong nhà."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi không có em gái.",
+       "model": "我没有妹妹。",
+       "mp": "Wǒ méiyǒu mèimei.",
+       "keys": [
+        [
+         "没有",
+         "没"
+        ],
+        [
+         "妹妹"
+        ]
+       ],
+       "ex": "Không nói 不有.",
+       "forbid": [
+        "不有"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Con trai chị mấy tuổi?",
+       "model": "您儿子几岁？",
+       "mp": "Nín érzi jǐ suì?",
+       "keys": [
+        [
+         "儿子"
+        ],
+        [
+         "几岁"
+        ]
+       ],
+       "ex": "Trẻ dưới 10 tuổi hỏi 几岁."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Cô ấy có hai đứa con.",
+       "model": "她有两个孩子。",
+       "mp": "Tā yǒu liǎng gè háizi.",
+       "keys": [
+        [
+         "两个"
+        ],
+        [
+         "孩子"
+        ]
+       ],
+       "ex": "Trước lượng từ dùng 两, không dùng 二.",
+       "forbid": [
+        "二个"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
+  "on-co": {
+   "cast": [
+    "liu",
+    "wyx",
+    "yang"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "k": "Nghe hiểu từ vựng",
+     "go": "Giảng Đường: thẻ Từ mới",
+     "items": [
+      {
+       "type": "lw",
+       "w": "爸爸",
+       "opts": [
+        "mẹ",
+        "bố",
+        "anh trai",
+        "con trai"
+       ],
+       "ans": 1,
+       "ex": "爸爸 bàba: bố."
+      },
+      {
+       "type": "lw",
+       "w": "妈妈",
+       "opts": [
+        "mẹ",
+        "em gái",
+        "chị gái",
+        "con gái"
+       ],
+       "ans": 0,
+       "ex": "妈妈 māma: mẹ."
+      },
+      {
+       "type": "lw",
+       "w": "妹妹",
+       "opts": [
+        "chị gái",
+        "mẹ",
+        "em gái",
+        "con gái"
+       ],
+       "ans": 2,
+       "ex": "妹妹 mèimei: em gái."
+      },
+      {
+       "type": "lw",
+       "w": "岁",
+       "opts": [
+        "mấy",
+        "tuổi",
+        "năm nay",
+        "lớn"
+       ],
+       "ans": 1,
+       "ex": "岁 suì: tuổi."
+      },
+      {
+       "type": "lw",
+       "w": "口",
+       "opts": [
+        "nhà",
+        "người",
+        "khẩu (lượng từ chỉ người trong nhà)",
+        "cái"
+       ],
+       "ans": 2,
+       "ex": "口 kǒu: lượng từ đếm người trong gia đình: 四口人."
+      },
+      {
+       "type": "lw",
+       "w": "和",
+       "opts": [
+        "và",
+        "có",
+        "không có",
+        "còn… thì sao"
+       ],
+       "ans": 0,
+       "ex": "和 hé: và."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe, chọn phiên âm đúng",
+     "k": "Phiên âm, thanh điệu",
+     "go": "Giảng Đường: slide ngữ âm",
+     "items": [
+      {
+       "type": "lw",
+       "w": "女儿",
+       "opts": [
+        "nǚ'ér",
+        "nǔ'ér",
+        "nǚ'ěr",
+        "nǜ'ér"
+       ],
+       "ans": 0,
+       "ex": "女 thanh 3, 儿 thanh 2: nǚ'ér."
+      },
+      {
+       "type": "lw",
+       "w": "多少",
+       "opts": [
+        "duōshǎo",
+        "duóshao",
+        "duōshao",
+        "duǒshao"
+       ],
+       "ans": 2,
+       "ex": "少 đọc thanh nhẹ: duōshao."
+      },
+      {
+       "type": "lw",
+       "w": "孩子",
+       "opts": [
+        "háizǐ",
+        "háizi",
+        "hāizi",
+        "hǎizi"
+       ],
+       "ans": 1,
+       "ex": "子 đọc thanh nhẹ: háizi."
+      },
+      {
+       "type": "lw",
+       "w": "今年",
+       "opts": [
+        "jīnnián",
+        "jìnnián",
+        "jīnniǎn",
+        "jǐnnián"
+       ],
+       "ans": 0,
+       "ex": "今 thanh 1, 年 thanh 2."
+      },
+      {
+       "type": "lw",
+       "w": "有",
+       "opts": [
+        "yóu",
+        "yǒu",
+        "yòu",
+        "yōu"
+       ],
+       "ans": 1,
+       "ex": "有 yǒu thanh 3."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Số đếm",
+     "k": "Số đếm",
+     "go": "Cẩm Nang: Số đếm 0 – 9999",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "八十二",
+        "二十八",
+        "二八",
+        "十二八"
+       ],
+       "ans": 1,
+       "ex": "二十八 = 2 × 10 + 8.",
+       "q": "Số 28 viết là:"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "一百五",
+        "一百零五",
+        "一零五",
+        "十五"
+       ],
+       "ans": 1,
+       "ex": "Hàng chục khuyết phải đọc 零: 一百零五.",
+       "q": "Số 105 viết là:"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "19",
+        "90",
+        "99",
+        "909"
+       ],
+       "ans": 2,
+       "ex": "九十九 = 9 × 10 + 9 = 99.",
+       "q": "九十九 là số mấy?",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "二个人",
+        "两个人",
+        "二人个",
+        "两人"
+       ],
+       "ans": 1,
+       "ex": "Trước lượng từ dùng 两: 两个人.",
+       "q": "“hai người” nói thế nào?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "二十",
+        "十二",
+        "一二",
+        "两十"
+       ],
+       "ans": 1,
+       "ex": "十二 = 10 + 2. 二十 = 20.",
+       "q": "Số 12 viết là:"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Ngữ pháp: chọn từ đúng",
+     "k": "Ngữ pháp",
+     "go": "Cẩm Nang: 有/没有, 呢, 几/多少, 几岁/多大",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "不有",
+        "没有",
+        "不是"
+       ],
+       "ans": 1,
+       "ex": "Phủ định của 有 là 没有.",
+       "op": [
+        "bù yǒu",
+        "méiyǒu",
+        "bú shì"
+       ],
+       "zh": "我＿＿姐姐。",
+       "qp": "Wǒ ＿＿ jiějie."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "吗",
+        "呢",
+        "几"
+       ],
+       "ans": 1,
+       "ex": "Hỏi lại “còn bạn?”: 你呢？",
+       "op": [
+        "ma",
+        "ne",
+        "jǐ"
+       ],
+       "zh": "我是老师，你＿＿？",
+       "qp": "Wǒ shì lǎoshī, nǐ ＿＿?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "个",
+        "口",
+        "岁"
+       ],
+       "ans": 1,
+       "ex": "Người trong gia đình dùng 口: 几口人.",
+       "op": [
+        "gè",
+        "kǒu",
+        "suì"
+       ],
+       "zh": "你家有几＿＿人？",
+       "qp": "Nǐ jiā yǒu jǐ ＿＿ rén?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "几",
+        "多少",
+        "多大"
+       ],
+       "ans": 1,
+       "ex": "Số lớn (20 học sinh) hỏi 多少.",
+       "op": [
+        "jǐ",
+        "duōshao",
+        "duō dà"
+       ],
+       "zh": "王老师有＿＿个学生？",
+       "qp": "Wáng lǎoshī yǒu ＿＿ gè xuésheng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "几岁",
+        "多大",
+        "多少"
+       ],
+       "ans": 0,
+       "ex": "Trẻ nhỏ (dưới 10 tuổi) hỏi 几岁.",
+       "op": [
+        "jǐ suì",
+        "duō dà",
+        "duōshao"
+       ],
+       "zh": "（hỏi em bé 5 tuổi）你今年＿＿？",
+       "qp": "Nǐ jīnnián ＿＿?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "和",
+        "也",
+        "呢"
+       ],
+       "ans": 0,
+       "ex": "Nối các danh từ: 爸爸、妈妈和我.",
+       "op": [
+        "hé",
+        "yě",
+        "ne"
+       ],
+       "zh": "爸爸、妈妈＿＿我。",
+       "qp": "Bàba, māma ＿＿ wǒ."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "k": "Hỏi – đáp",
+     "go": "Giảng Đường: bài khóa 1–3",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你女儿多大？",
+         "她今年十二岁。"
+        ],
+        [
+         "你家有几口人？",
+         "四口人。"
+        ],
+        [
+         "你有妹妹吗？",
+         "有，我有一个妹妹。"
+        ],
+        [
+         "这是您儿子吗？",
+         "是的。"
+        ]
+       ],
+       "pp": [
+        [
+         "Nǐ nǚ'ér duō dà?",
+         "Tā jīnnián shí'èr suì."
+        ],
+        [
+         "Nǐ jiā yǒu jǐ kǒu rén?",
+         "Sì kǒu rén."
+        ],
+        [
+         "Nǐ yǒu mèimei ma?",
+         "Yǒu, wǒ yǒu yí gè mèimei."
+        ],
+        [
+         "Zhè shì nín érzi ma?",
+         "Shì de."
+        ]
+       ],
+       "ex": "Đọc kỹ từ để hỏi: 多大, 几口人, 有……吗, 是……吗."
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "有",
+        "她",
+        "二十个",
+        "学生"
+       ],
+       "ans": "她有二十个学生",
+       "ap": "Tā yǒu èrshí gè xuésheng.",
+       "ex": "Chủ ngữ + 有 + số + 个 + danh từ.",
+       "as": "她有二十个学生。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "孩子",
+        "我",
+        "两个",
+        "有"
+       ],
+       "ans": "我有两个孩子",
+       "ap": "Wǒ yǒu liǎng gè háizi.",
+       "ex": "两个孩子: hai đứa con.",
+       "as": "我有两个孩子。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "哥哥",
+        "没有",
+        "他"
+       ],
+       "ans": "他没有哥哥",
+       "ap": "Tā méiyǒu gēge.",
+       "ex": "没有 + danh từ.",
+       "as": "他没有哥哥。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "几岁",
+        "儿子",
+        "您"
+       ],
+       "ans": "您儿子几岁",
+       "ap": "Nín érzi jǐ suì?",
+       "ex": "Hỏi tuổi trẻ nhỏ: ……几岁？",
+       "as": "您儿子几岁？"
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "liu",
+    "wyx",
+    "yang"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "妈妈",
+       "pic": {
+        "img": "media/4/58f8ae0928.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "妈妈 māma: mẹ."
+      },
+      {
+       "type": "ltf",
+       "w": "哥哥",
+       "pic": {
+        "img": "media/4/22273fd41d.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 哥哥 (anh trai); ảnh là 妹妹 (em gái)."
+      },
+      {
+       "type": "ltf",
+       "w": "孩子",
+       "pic": {
+        "img": "media/4/5531139785.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "孩子 háizi: con, đứa trẻ."
+      },
+      {
+       "type": "ltf",
+       "w": "爸爸",
+       "pic": {
+        "img": "media/4/8da7ef9a8f.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 爸爸 (bố); ảnh là 儿子 (con trai)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "yang",
+         "t": "我有一个哥哥。",
+         "p": "Wǒ yǒu yí gè gēge.",
+         "au": "media/4/sk/ee347c5dfe.mp3"
+        }
+       ],
+       "zh": "我有一个哥哥。",
+       "p": "Wǒ yǒu yí gè gēge.",
+       "opts": [
+        {
+         "img": "media/4/8da7ef9a8f.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/4/22273fd41d.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/4/b3dcceaf6c.webp",
+         "fit": 1,
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "哥哥 gēge: anh trai.",
+       "au": "media/4/sk/ee347c5dfe.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "这是我女儿。",
+         "p": "Zhè shì wǒ nǚ'ér.",
+         "au": "media/4/sk/45be815288.mp3"
+        }
+       ],
+       "zh": "这是我女儿。",
+       "p": "Zhè shì wǒ nǚ'ér.",
+       "opts": [
+        {
+         "img": "media/4/5f69daa337.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/9fe90f377f.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/7b49bcfac7.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "女儿 nǚ'ér: con gái.",
+       "au": "media/4/sk/45be815288.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "我爸爸很忙。",
+         "p": "Wǒ bàba hěn máng.",
+         "au": "media/4/sk/eaff42b151.mp3"
+        }
+       ],
+       "zh": "我爸爸很忙。",
+       "p": "Wǒ bàba hěn máng.",
+       "opts": [
+        {
+         "img": "media/4/58f8ae0928.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/4/101eb7f71c.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/4/22273fd41d.webp",
+         "fit": 1,
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "爸爸 bàba: bố.",
+       "au": "media/4/sk/eaff42b151.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu hỏi, chọn câu trả lời",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "我家有四口人。",
+        "我有两个哥哥。",
+        "他今年五岁。"
+       ],
+       "ans": 0,
+       "ex": "你家有几口人？→ 我家有……口人。",
+       "op": [
+        "Wǒ jiā yǒu sì kǒu rén.",
+        "Wǒ yǒu liǎng gè gēge.",
+        "Tā jīnnián wǔ suì."
+       ],
+       "au": "media/4/k2-3.mp3",
+       "al": "Nghe câu hỏi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "她有二十个学生。",
+        "他今年五岁。",
+        "我没有哥哥。"
+       ],
+       "ans": 1,
+       "ex": "您儿子几岁？→ 他今年五岁。",
+       "op": [
+        "Tā yǒu èrshí gè xuésheng.",
+        "Tā jīnnián wǔ suì.",
+        "Wǒ méiyǒu gēge."
+       ],
+       "au": "media/4/k3-3.mp3",
+       "al": "Nghe câu hỏi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "她很忙。",
+        "我家有三口人。",
+        "她有二十个学生。"
+       ],
+       "ans": 2,
+       "ex": "她有多少个学生？→ 她有二十个学生。",
+       "op": [
+        "Tā hěn máng.",
+        "Wǒ jiā yǒu sān kǒu rén.",
+        "Tā yǒu èrshí gè xuésheng."
+       ],
+       "au": "media/4/k1-3.mp3",
+       "al": "Nghe câu hỏi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "她今年十二。",
+        "是的。",
+        "我有一个妹妹。"
+       ],
+       "ans": 0,
+       "ex": "您女儿多大？→ 她今年十二。",
+       "op": [
+        "Tā jīnnián shí'èr.",
+        "Shì de.",
+        "Wǒ yǒu yí gè mèimei."
+       ],
+       "au": "media/4/k3-5.mp3",
+       "al": "Nghe câu hỏi"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "岁",
+        "家",
+        "口"
+       ],
+       "ans": 0,
+       "ex": "岁 suì: tuổi (bánh sinh nhật).",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "suì",
+        "jiā",
+        "kǒu"
+       ],
+       "pic": {
+        "img": "media/4/1b57103f1b.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "妈妈",
+        "爸爸",
+        "女儿"
+       ],
+       "ans": 1,
+       "ex": "爸爸 bàba: bố.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "māma",
+        "bàba",
+        "nǚ'ér"
+       ],
+       "pic": {
+        "img": "media/4/66ab44e809.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "孩子",
+        "哥哥",
+        "家"
+       ],
+       "ans": 2,
+       "ex": "家 jiā: nhà, gia đình.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "háizi",
+        "gēge",
+        "jiā"
+       ],
+       "pic": {
+        "img": "media/4/92616ef86b.webp",
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "两",
+        "二",
+        "几"
+       ],
+       "ans": 0,
+       "ex": "Trước lượng từ 个 dùng 两.",
+       "op": [
+        "liǎng",
+        "èr",
+        "jǐ"
+       ],
+       "zh": "我有＿＿个孩子。",
+       "qp": "Wǒ yǒu ＿＿ gè háizi."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "多",
+        "几",
+        "呢"
+       ],
+       "ans": 0,
+       "ex": "Hỏi tuổi người lớn: 多大.",
+       "op": [
+        "duō",
+        "jǐ",
+        "ne"
+       ],
+       "zh": "你妈妈今年＿＿大？",
+       "qp": "Nǐ māma jīnnián ＿＿ dà?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "没有",
+        "不",
+        "也"
+       ],
+       "ans": 0,
+       "ex": "没有 + danh từ.",
+       "op": [
+        "méiyǒu",
+        "bù",
+        "yě"
+       ],
+       "zh": "我＿＿妹妹。",
+       "qp": "Wǒ ＿＿ mèimei."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "口",
+        "个",
+        "岁"
+       ],
+       "ans": 2,
+       "ex": "Số + 岁: tuổi.",
+       "op": [
+        "kǒu",
+        "gè",
+        "suì"
+       ],
+       "zh": "他儿子今年三＿＿。",
+       "qp": "Tā érzi jīnnián sān ＿＿."
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你有几个孩子？",
+         "两个，一个儿子，一个女儿。"
+        ],
+        [
+         "你哥哥多大？",
+         "他今年二十五岁。"
+        ],
+        [
+         "我没有姐姐，你呢？",
+         "我也没有。"
+        ],
+        [
+         "王老师有多少个学生？",
+         "三十个。"
+        ]
+       ],
+       "pp": [
+        [
+         "Nǐ yǒu jǐ gè háizi?",
+         "Liǎng gè, yí gè érzi, yí gè nǚ'ér."
+        ],
+        [
+         "Nǐ gēge duō dà?",
+         "Tā jīnnián èrshíwǔ suì."
+        ],
+        [
+         "Wǒ méiyǒu jiějie, nǐ ne?",
+         "Wǒ yě méiyǒu."
+        ],
+        [
+         "Wáng lǎoshī yǒu duōshao gè xuésheng?",
+         "Sānshí gè."
+        ]
+       ],
+       "ex": "几个 / 多大 / 你呢 / 多少个."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "note": "Sắp xếp thẻ thành câu; gõ chữ Hán.",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "口人",
+        "我家",
+        "五",
+        "有"
+       ],
+       "ans": "我家有五口人",
+       "ap": "Wǒ jiā yǒu wǔ kǒu rén.",
+       "ex": "Nhà + 有 + số + 口人.",
+       "as": "我家有五口人。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "女儿",
+        "今年",
+        "十岁",
+        "我"
+       ],
+       "ans": "我女儿今年十岁",
+       "ap": "Wǒ nǚ'ér jīnnián shí suì.",
+       "ex": "我女儿 (con gái tôi) + 今年 + tuổi.",
+       "as": "我女儿今年十岁。",
+       "alt": [
+        "今年我女儿十岁"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Bạn có anh trai không?",
+       "model": "你有哥哥吗？",
+       "mp": "Nǐ yǒu gēge ma?",
+       "keys": [
+        [
+         "有"
+        ],
+        [
+         "哥哥"
+        ],
+        [
+         "吗"
+        ]
+       ],
+       "ex": "Câu hỏi có/không: ……吗？"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Năm nay mẹ bạn bao nhiêu tuổi?",
+       "model": "你妈妈今年多大？",
+       "mp": "Nǐ māma jīnnián duō dà?",
+       "keys": [
+        [
+         "妈妈"
+        ],
+        [
+         "多大"
+        ]
+       ],
+       "ex": "Người lớn hỏi 多大."
+      },
+      {
+       "type": "rq",
+       "zh": "你家有几口人？",
+       "p": "Nǐ jiā yǒu jǐ kǒu rén?",
+       "model": "我家有四口人。",
+       "mp": "Wǒ jiā yǒu sì kǒu rén.",
+       "keys": [
+        [
+         "口人",
+         "口"
+        ]
+       ],
+       "forbid": [
+        "几"
+       ],
+       "ex": "Trả lời theo gia đình em: 我家有……口人。"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

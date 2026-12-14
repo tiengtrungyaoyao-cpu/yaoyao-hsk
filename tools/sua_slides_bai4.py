@@ -324,6 +324,14 @@ for i in (7, 8, 9, 10, 11, 12, 13):
 GI = [('五', 'wǔ'), ('哥哥', 'gēge'), ('学生', 'xuésheng'), ('六十岁', 'liùshí suì'), ('妈妈', 'māma'), ('老师', 'lǎoshī')]
 out.append(guess_slide(B1, GI, [(3, M + 'b7223ae225.webp'), (0, M + '51f6262aa2.webp'), (2, M + 'cbbcc48356.webp'),
                                 (5, M + 'aac69fef28.webp'), (4, M + 'ea75c057db.webp'), (1, M + '017be00ecd.webp')]))
+# ảnh 热身 là ảnh ngang, đặt vào ô dọc thì quá nhỏ → phóng to lấp đầy ô, cắt bớt hai bên (không méo)
+for e in out[-1]['els']:
+    if e['id'].startswith('gi'):
+        from PIL import Image as _I
+        iw, ih = _I.open(CB + e['img']).size
+        e['y'], e['h'] = 55.0, 27.8
+        box = e['w'] * 16 / (e['h'] * 9); c = max(0.0, (1 - box / (iw / ih)) / 2)
+        e['crop'] = [round(c, 4), 0, round(c, 4), 0]
 # danh từ riêng
 out.append(word_cards(B1, 'Danh từ riêng', [card('刘明'), card('杨同乐')]))
 for h, i in (('刘明', 5), ('杨同乐', 6)):
