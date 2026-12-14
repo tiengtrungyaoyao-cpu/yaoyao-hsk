@@ -402,11 +402,13 @@ for e in s['els']:
     if t.startswith('BTVN · Buổi'): set_text(e, 'BTVN · Buổi 9')
     elif t.startswith('BTVN BUỔI'): set_text(e, 'BTVN BUỔI 9  · BÀI 4')
     elif t.startswith('★'):
-        items = [('★ Bài tập bắt buộc', None), ('Quay video đọc lại ba bài khóa bài 4', 1), ('BT tự luận bài 4', 2),
-                 ('Luyện viết và học thuộc từ mới bài 4 (luyện viết trong vở tập viết)', 3), ('Làm phần 模拟测练 bài 4 trong sách bài tập', 4),
-                 ('☆ Bài tập khuyến khích', None), ('Gõ lại ba bài khóa bài 4', 1), ('Chép trước từ vựng bài 5', 2)]
-        e['tx']['p'] = [{'runs': [run(t, 22.0, '#8a5a2b', 'Calibri')], 'al': 'l'} if n is None else
-                        {'runs': [run(f'{n}.  ', 22.0, GOLD, 'Calibri'), run(t, 22.0, '#33230f', 'Calibri')], 'al': 'l'} for t, n in items]
+        items = [('★ Bài tập bắt buộc', None),
+                 ('Quay video giới thiệu bản thân và gia đình dựa vào gợi ý sau: “大家好。我姓……，叫……。我是越南人。我家有……口人：爸爸、……和我。我爸爸妈妈也是越南人。我有哥哥，没有姐姐。我今天……岁。我爸爸……岁、妈妈……岁。他们是老师。我哥哥……岁。他是学生。我也是学生。”', 1),
+                 ('BT SBT bài 4 (trang 015–021)', 2), ('BT tự luận bài 4', 3), ('☆ Bài tập khuyến khích', None),
+                 ('Luyện viết và học thuộc từ mới bài 4 (luyện viết trong vở tập viết)', 1), ('Gõ lại ba bài khóa bài 4', 2), ('Chép trước từ vựng bài 5', 3)]
+        e['tx']['p'] = [{'runs': [run(t, 20.0, '#8a5a2b', 'Calibri')], 'al': 'l'} if n is None else
+                        {'runs': [run(f'{n}.  ', 20.0, GOLD, 'Calibri'), run(t, 20.0, '#33230f', 'Calibri' if not re.search('[一-鿿]', t) else 'KaiTi')], 'al': 'l'} for t, n in items]
+        e['tx']['wrap'] = True
 out.append(s)
 s = m2(MAU2['ket'])
 remove(s, ['13', '14'])

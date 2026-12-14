@@ -76,7 +76,8 @@ hw = {'parts': [
         {'id': 'q15', 'type': 'essay', 'q': 'Dùng các từ gợi ý viết đoạn văn giới thiệu gia đình em: 有、口、和、今年、岁、没有、也',
          'ex': 'Tham khảo: 我家有四口人：爸爸、妈妈、哥哥和我。我爸爸今年五十岁，我妈妈今年四十八岁。我哥哥今年二十岁，他是学生。我没有妹妹，也没有姐姐。'}]},
     {'t': 'Phần 5 · Nộp trên Google Classroom', 'items': [
-        {'id': 'q16', 'type': 'photo', 'q': 'Quay video đọc lại ba bài khóa bài 4; luyện viết và học thuộc từ mới bài 4 trong vở tập viết; làm phần 模拟测练 bài 4 trong sách bài tập.'}]}]}
+        {'id': 'q16', 'type': 'photo', 'q': 'Quay video giới thiệu bản thân và gia đình dựa vào gợi ý: 大家好。我姓……，叫……。我是越南人。我家有……口人：爸爸、……和我。我爸爸妈妈也是越南人。我有哥哥，没有姐姐。我今天……岁。我爸爸……岁、妈妈……岁。他们是老师。我哥哥……岁。他是学生。我也是学生。'},
+        {'id': 'q17', 'type': 'photo', 'q': 'BT SBT bài 4 (trang 015–021): làm vào sách, chụp ảnh nộp.'}]}]}
 d = {'lesson': '4', 'title': '我有两个孩子 · Chị có hai con', 'camNang': cam,
      'giangDuong': {'source': 'Bài_4_我有两个孩子.pptx', 'slides': 'slides-4.json'}, 'vocab': vocab, 'loiDai': loi, 'homework': hw}
 for v in vocab: assert os.path.exists(CB + v['a']), v['a']
