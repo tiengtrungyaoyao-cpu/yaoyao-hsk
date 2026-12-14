@@ -147,3 +147,7 @@ button.blank{font:inherit;background:none;border-width:0 0 3px;cursor:pointer}
 .sk-parts tr.no .bar i{background:var(--red)}.sk-parts tr.no td:last-child{color:var(--red)}
 .sk-lv{display:inline-block;padding:1px 10px;border-radius:999px;color:#fff;font-size:15px}
 .sk-lv.g{background:var(--jade)}.sk-lv.d{background:var(--gold)}.sk-lv.m{background:#c77a1a}.sk-lv.c{background:var(--red)}
+
+.sk-task{font-size:15px;color:var(--soft)}
+.sk-thread .sk-task{margin:10px 0 4px}
+.sk-lines .who{color:var(--red);margin-right:2px}

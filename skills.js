@@ -126,12 +126,12 @@ function item(n,k,it,id,num){const s=st(n,k),a=s.a[id];const head=t=>`<div class
  case 'chat':return `<div class="q sk-chat">${head()}<div class="bub yy"><img src="img/nv/av/yaoyao.webp" alt=""><div><div class="zh">${esc(it.zh)}</div>${PY?`<small class="py">${esc(it.p)}</small>`:''}<div>${playBtn(au,'Nghe')}</div></div></div>
   ${it.pic?pic(n,it.pic,'sm'):''}<div class="bub me">${a?`<div class="zh">${esc(a.heard||'🎙')}</div>`:'<div class="hint">Đến lượt em trả lời…</div>'}<div class="row">${micBtns(id,'Trả lời')}</div></div>
   ${a?heardBox(a)+`<div class="sk-model">Câu trả lời mẫu: <span class="zh">${esc(it.model)}</span> <small>${esc(it.mp||'')}</small>${it.ex?`<br><small>${esc(it.ex)}</small>`:''}</div>`:''}</div>`;
- case 'picsay':return `<div class="q sk-sp">${head()}${pic(n,it.pic)}${spoke(a)}
+ case 'picsay':return `<div class="q sk-sp">${head(it.q?`<span class="sk-task">${esc(it.q)}</span>`:'')}${pic(n,it.pic)}${spoke(a)}
   ${a?`<div class="sk-model">Câu mẫu: <span class="zh">${esc(it.model)}</span> <small>${esc(it.mp||'')}</small></div>`:''}<div class="row sk-acts">${it.au?playBtn(C.CONTENT+it.au,'Giọng mẫu'):''}${mineBtn(id)}${micBtns(id,a?'Nói lại':'Nói')}${a?nextBtn(id):''}</div></div>`;
- case 'passage':{const show=VI[id];
+ case 'passage':{const show=VI[id],multi=new Set(it.lines.map(l=>l.s)).size>1;
   return `<div class="q sk-psg"><div class="qh"><span class="qn">${num}</span><span class="zh big">${esc(it.title||'')}</span></div>
   <div class="row">${playBtn(au,'Đọc mẫu cả đoạn')}<button type="button" class="sk-tog${PY?' on':''}" data-sk-py="1">Phiên âm: ${PY?'bật':'tắt'}</button><button type="button" class="sk-tog${show?' on':''}" data-sk-vi="${id}">Nghĩa: ${show?'bật':'tắt'}</button></div>
-  <ol class="sk-lines">${it.lines.map((l,g)=>{const u=id+'-'+g,x=s.a[u];return `<li>${PY?`<div class="py">${esc(l.p)}</div>`:''}<div class="zh txt">${x&&x.heard!=null?marks(l.t,x.heard):esc(l.t)}</div>${show?`<div class="vi">${esc(l.vi)}</div>`:''}
+  <ol class="sk-lines">${it.lines.map((l,g)=>{const u=id+'-'+g,x=s.a[u];return `<li>${PY?`<div class="py">${esc(l.p)}</div>`:''}<div class="zh txt">${multi?`<span class="who">${esc(who(n,l.s))}：</span>`:''}${x&&x.heard!=null?marks(l.t,x.heard):esc(l.t)}</div>${show?`<div class="vi">${esc(l.vi)}</div>`:''}
    <div class="row">${playBtn(l.au?C.CONTENT+l.au:'','Mẫu')}${mineBtn(u)}${micBtns(u,x?'Đọc lại':'Em đọc')}</div>${x?`<div class="sk-res sm">${stars(x.sc,x.heard!=null&&/class="ch no"/.test(marks(l.t,x.heard)))}</div>`:''}</li>`}).join('')}</ol>
   ${CAN_REC?`<div class="sk-whole"><b>Ghi âm cả đoạn</b> để tự nghe lại: ${RECW===id?`<button type="button" class="sk-mic on" data-sk-recw="${id}">■ Dừng</button>`:`<button type="button" class="sk-mic" data-sk-recw="${id}">⏺ Ghi âm</button>`}${WHOLE[id]?`<audio controls src="${esc(WHOLE[id])}"></audio>`:''}</div>`:''}</div>`}
  case 'rtf':return `<div class="q">${head(`<span class="zh big">${esc(it.zh)}</span>`)}${PY?`<div class="py">${esc(it.p)}</div>`:''}
@@ -160,7 +160,7 @@ function shuffle(arr,seed){const a=arr.slice();let x=seed||1;for(let i=a.length-
 /* Trò chuyện cùng YAOYAO: hiện như nhắn tin, trả lời xong câu này mới hiện câu hỏi sau; chấm đúng ý (prefix/acc) */
 function chatThread(n,k,p,pi){const s=st(n,k);let out='',open=true;
  p.items.forEach((it,ii)=>{if(!open)return;const id=pi+'-'+ii,a=s.a[id],au=it.au?C.CONTENT+it.au:'';
-  out+=`<div class="bub yy"><img src="img/nv/av/yaoyao.webp" alt=""><div><div class="zh">${esc(it.zh)}</div>${PY?`<small class="py">${esc(it.p)}</small>`:''}<div>${playBtn(au,'Nghe',it.zh)}</div></div></div>${it.pic?pic(n,it.pic,'sm'):''}`;
+  out+=(it.q?`<div class="sk-task">${esc(it.q)}</div>`:'')+`<div class="bub yy"><img src="img/nv/av/yaoyao.webp" alt=""><div><div class="zh">${esc(it.zh)}</div>${PY?`<small class="py">${esc(it.p)}</small>`:''}<div>${playBtn(au,'Nghe',it.zh)}</div></div></div>${it.pic?pic(n,it.pic,'sm'):''}`;
   if(a){const v=a.sc>=.8?['ok','Trả lời đúng ý ✓']:a.sc>=.5?['mid','Gần đúng ý']:['no','Chưa đúng ý, em xem câu mẫu rồi nói lại nhé'];
    out+=`<div class="bub me ${v[0]}"><div class="zh">${esc(a.heard||'🎙')}</div><div class="vd">${v[1]}</div>${a.self!=null&&a.rec?`<audio controls src="${esc(a.rec)}"></audio>`:''}<div class="row">${mineBtn(id)}${micBtns(id,'Nói lại')}</div>
     <div class="sk-model">Mẫu: <span class="zh">${esc(it.model)}</span> <small>${esc(it.mp||'')}</small>${it.ex?`<br><small>${esc(it.ex)}</small>`:''}</div></div>`}

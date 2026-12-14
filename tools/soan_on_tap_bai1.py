@@ -1,6 +1,6 @@
 """HSK 1 · Bài 1: soạn nội dung Ôn Cố, Khoa Cử (skills-1.json) và Thanh Đăng (homework trong 1.json).
-Chỉ dùng từ đã học trong Bài 1 (+ 我, 我们 phần mở rộng, tên 小语). Âm thanh: âm thật của sách (k*-*.mp3, w-*.mp3).
-Chạy: python3 tools/soan_on_tap_bai1.py && python3 tools/skills_audio.py content/hsk-1/skills-1.json
+Chỉ dùng từ của Bài 1 (không dùng 你/我 đứng riêng — từ Bài 2), tên 王一飞, 小语. Âm thanh: âm thật của sách (k*-*.mp3, w-*.mp3).
+Chạy: python3 tools/soan_on_tap_bai1.py && python3 tools/soan_ky_nang_bai1.py && python3 tools/skills_audio.py content/hsk-1/skills-1.json
 """
 import json, os
 B = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'content/hsk-1/')
@@ -58,7 +58,7 @@ on_co = {'cast': ['wang', 'xiaoyu', 'xs'], 'parts': [
         mcq('Từ nào có chữ thứ hai đọc thanh nhẹ?', ['老师', '谢谢', '再见', '同学'], 1,
             '谢谢 xièxie: chữ thứ hai đọc nhẹ và ngắn, không ghi dấu thanh.', op=['lǎoshī', 'xièxie', 'zàijiàn', 'tóngxué']),
         mcq('Thanh nhẹ là gì?', ['Âm tiết đọc nhẹ, ngắn, không ghi dấu thanh', 'Âm tiết đọc kéo dài', 'Âm tiết luôn đọc thanh 1', 'Âm tiết đọc thật mạnh'], 0,
-            'Thanh nhẹ: một số âm tiết mất thanh điệu, đọc nhẹ và ngắn, phiên âm không ghi dấu: xièxie, nǐmen, māma.', vi=True)]},
+            'Thanh nhẹ: một số âm tiết mất thanh điệu, đọc nhẹ và ngắn, phiên âm không ghi dấu: xièxie, nǐmen.', vi=True)]},
     {'t': 'Phần 4 · Tình huống: chọn câu nói phù hợp', 'k': 'Giao tiếp theo tình huống', 'go': 'Giảng Đường: bài khóa 1–3', 'items': [
         mcq('Sáng đến lớp, em gặp cô Vương. Em chào cô:', L := ['王老师，您好！', '王老师，不客气！', '王老师，再见！'], 0,
             'Chào người lớn, người mình kính trọng: 王老师，您好！', op=op(L)),
@@ -105,7 +105,7 @@ khoa_cu = {'cast': ['wang', 'xiaoyu', 'xs'], 'parts': [
         mcq(None, ['你', '您', '们'], 1, 'Chào thầy cô dùng 您 (kính trọng): 老师，您好！', op=['nǐ', 'nín', 'men'], zh='老师，___好！', qp='Lǎoshī, ___ hǎo!'),
         mcq(None, ['您', '们', '好'], 1, '同学 + 们 = 同学们 (các bạn học, các em).', op=['nín', 'men', 'hǎo'], zh='同学___，再见！', qp='Tóngxué___, zàijiàn!'),
         mcq(None, ['不客气', '再见', '你好'], 0, 'Đáp lời cảm ơn: 不客气！', op=['bú kèqi', 'zàijiàn', 'nǐ hǎo'], zh='A：谢谢！　B：___！', qp='A: Xièxie!  B: ___!'),
-        mcq(None, ['大家', '您', '我'], 0, 'Cô giáo chào cả lớp: 大家好！(您 chỉ một người).', op=['dàjiā', 'nín', 'wǒ'], zh='王老师（chào cả lớp）：___好！', qp='___ hǎo!')]},
+        mcq(None, ['大家', '您', '谢谢'], 0, 'Cô giáo chào cả lớp: 大家好！(您 chỉ một người).', op=['dàjiā', 'nín', 'xièxie'], zh='王老师（chào cả lớp）：___好！', qp='___ hǎo!')]},
     {'t': 'Phần 6 · Nối câu với câu đáp', 'hsk': 'HSK · Đọc phần 3', 'k': 'Đọc: hỏi – đáp', 'go': 'Giảng Đường: bài khóa 1–3', 'items': [
         dict(type='match', pairs=[['老师，您好！', '同学们好！'], ['谢谢你们！', '不客气！'], ['王老师，再见！', '再见！'], ['AI小语，你好！', '王老师，你好！']],
              pp=[['Lǎoshī, nín hǎo!', 'Tóngxuémen hǎo!'], ['Xièxie nǐmen!', 'Bú kèqi!'], ['Wáng lǎoshī, zàijiàn!', 'Zàijiàn!'], ['AI Xiǎoyǔ, nǐ hǎo!', 'Wáng lǎoshī, nǐ hǎo!']],
@@ -123,33 +123,35 @@ khoa_cu = {'cast': ['wang', 'xiaoyu', 'xs'], 'parts': [
 data = {'lesson': '1', 'cast': cast, 'halls': {'on-co': on_co, 'khoa-cu': khoa_cu}}
 json.dump(data, open(B + 'skills-1.json', 'w'), ensure_ascii=False, indent=1)
 
-# =============== THANH ĐĂNG · BTVN tự luận Bài 1 ===============
+# =============== THANH ĐĂNG · BTVN Buổi 5 (Bài 1) ===============
+# Theo "Phân phối chương trình HSK1 28 buổi" (BTVN BUỔI 5_BÀI 1) + Phiếu bài tập tự luận Bài 1 của cô (đáp án theo phiếu đáp án).
+MC2 = ['A. 老师，再见！', 'B. 不客气！', 'C. 你好！', 'D. 同学们好！']
 hw = {'parts': [
-    {'t': 'Phần 1 · Chọn phiên âm đúng', 'items': [
-        dict(id='q1', type='mc', q='不客气', opts=['bù kèqi', 'bú kèqi', 'bú kèqì', 'bū kèqi'], a='bú kèqi', ex='不 đứng trước thanh 4 (客 kè) đọc thành thanh 2: bú; 气 thanh nhẹ.'),
-        dict(id='q2', type='mc', q='你们', opts=['nǐmén', 'nǐmen', 'nímen', 'nǐměn'], a='nǐmen', ex='们 thanh nhẹ, không ghi dấu.'),
-        dict(id='q3', type='mc', q='学生', opts=['xuéshēng', 'xuēshēng', 'xuěshēng', 'xuéshèng'], a='xuéshēng', ex='学 thanh 2, 生 thanh 1.'),
-        dict(id='q4', type='mc', q='王老师', opts=['Wáng lǎoshī', 'Wāng lǎoshī', 'Wáng láoshī', 'Wàng lǎoshī'], a='Wáng lǎoshī', ex='王 thanh 2, 老 thanh 3, 师 thanh 1; họ viết hoa.')]},
-    {'t': 'Phần 2 · Chọn từ điền vào chỗ trống', 'bank': ['大家', '您', '们', '不客气', '再见'], 'items': [
-        dict(id='q5', type='fill', q='王老师：同学___，再见！', a='们', ex='同学们: các em, các bạn học.'),
-        dict(id='q6', type='fill', q='学生：老师，___好！', a='您', ex='Chào thầy cô dùng 您.'),
-        dict(id='q7', type='fill', q='王老师（chào cả lớp）：___好！', a='大家', ex='大家好！= Chào cả lớp.'),
-        dict(id='q8', type='fill', q='A：谢谢你！　B：___！', a='不客气', ex='Đáp lời cảm ơn.'),
-        dict(id='q9', type='fill', q='学生们（ra về）：老师，___！', a='再见', ex='Tạm biệt: 再见.')]},
-    {'t': 'Phần 3 · Sắp xếp thành câu', 'items': [
-        dict(id='q10', type='order', tiles=['们', '老师', '好'], a='老师们好', ex='老师们好！= Chào các thầy cô!'),
-        dict(id='q11', type='order', tiles=['大家', '谢谢'], a='谢谢大家', ex='谢谢大家！= Cảm ơn mọi người!'),
-        dict(id='q12', type='order', tiles=['好', '学', '们', '同'], a='同学们好', ex='同学们好！= Chào các bạn!')]},
-    {'t': 'Phần 4 · Dịch sang tiếng Trung (gõ chữ Hán)', 'items': [
-        dict(id='q13', type='text', q='Chào các bạn!', acc=['你们好', '大家好', '同学们好'], ex='你们好！/ 大家好！'),
-        dict(id='q14', type='text', q='Cảm ơn cô Vương!', acc=['谢谢王老师', '谢谢您王老师', '王老师谢谢您', '王老师谢谢你', '王老师谢谢'], ex='谢谢王老师！/ 王老师，谢谢您！'),
-        dict(id='q15', type='text', q='Tạm biệt các em! (cô giáo nói với lớp)', acc=['同学们再见', '再见同学们'], ex='同学们，再见！'),
-        dict(id='q16', type='text', q='Em chào cô ạ! (kính trọng)', acc=['老师您好', '您好老师', '老师好'], ex='老师，您好！')]},
-    {'t': 'Phần 5 · Viết hội thoại', 'items': [
-        dict(id='q17', type='essay', q='Viết hội thoại 4 câu giữa em và cô Vương: chào hỏi, cảm ơn, tạm biệt. Chỉ dùng từ đã học trong Bài 1.',
-             ex='Gợi ý: 我：王老师，您好！ 王老师：你好！ 我：谢谢您！ 王老师：不客气！……')]},
-    {'t': 'Phần 6 · Nộp trên Google Classroom', 'items': [
-        dict(id='q18', type='photo', q='Quay video đọc lại ba bài khóa bài 1; luyện viết và học thuộc từ mới bài 1 trong vở tập viết.')]},
+    {'t': 'BT tự luận · 1. Viết phiên âm cho các từ sau (gõ dấu thanh hoặc số: lao3shi1)', 'items': [
+        dict(id='q1', type='py', q='老师', acc=['lǎoshī'], a='lǎoshī', ex='老 thanh 3, 师 thanh 1.'),
+        dict(id='q2', type='py', q='同学', acc=['tóngxué'], a='tóngxué', ex='同 thanh 2, 学 thanh 2.'),
+        dict(id='q3', type='py', q='谢谢', acc=['xièxie'], a='xièxie', ex='谢谢 đọc nhẹ âm tiết sau (thanh nhẹ, không ghi dấu).'),
+        dict(id='q4', type='py', q='再见', acc=['zàijiàn'], a='zàijiàn', ex='再 thanh 4, 见 thanh 4.'),
+        dict(id='q5', type='py', q='大家', acc=['dàjiā'], a='dàjiā', ex='大 thanh 4, 家 thanh 1.'),
+        dict(id='q6', type='py', q='不客气', acc=['bú kèqi'], a='bú kèqi', ex='不 biến điệu thành bú trước thanh 4 (客 kè); 气 thanh nhẹ.')]},
+    {'t': 'BT tự luận · 2. Ghép câu ở cột trái với câu đáp lời phù hợp ở cột phải', 'items': [
+        dict(id='q7', type='mc', q='谢谢！', opts=MC2, a=MC2[1], ex='谢谢！— 不客气！'),
+        dict(id='q8', type='mc', q='老师好！', opts=MC2, a=MC2[3], ex='老师好！— 同学们好！'),
+        dict(id='q9', type='mc', q='同学们，再见！', opts=MC2, a=MC2[0], ex='同学们，再见！— 老师，再见！'),
+        dict(id='q10', type='mc', q='小语，你好！', opts=MC2, a=MC2[2], ex='小语，你好！— 你好！')]},
+    {'t': 'BT tự luận · 3. Hoàn thành đoạn hội thoại sau (gõ chữ Hán)', 'items': [
+        dict(id='q11', type='text', q='（Trên lớp）王老师：大家好！　学生们：(1) ______！', acc=['老师好', '王老师好', '老师，您好', '王老师，您好', '老师您好', '王老师您好'], a='老师好', ex='老师好！(chấp nhận: 王老师好！/ 老师，您好！)'),
+        dict(id='q12', type='text', q='（Hết giờ học）王老师：同学们，(2) ______！', acc=['再见'], a='再见', ex='同学们，再见！'),
+        dict(id='q13', type='text', q='（Hết giờ học）学生们：(3) ______！', acc=['老师，再见', '王老师，再见', '老师再见', '王老师再见'], a='老师，再见', ex='老师，再见！(chấp nhận: 王老师，再见！)'),
+        dict(id='q14', type='text', q='（Sau giờ học, Annie cảm ơn trợ giảng AI Tiểu Ngữ）安妮：小语，(4) ______！', acc=['谢谢'], a='谢谢', ex='小语，谢谢！'),
+        dict(id='q15', type='text', q='小语：(5) ______！', acc=['不客气'], a='不客气', ex='不客气！')]},
+    {'t': 'Bài tập khuyến khích · Gõ lại ba bài khóa bài 1', 'items': [
+        dict(id='q16', type='essay', q='Gõ lại ba bài khóa bài 1 (chữ Hán).',
+             ex='课文1：AI小语，你好！ 王老师，你好！ 课文2：大家好！ 老师，您好！ 你们好！ 你好，小语！ 课文3：谢谢！ 不客气！ 同学们，再见！ 老师，再见！')]},
+    {'t': 'Nộp trên Google Classroom', 'items': [
+        dict(id='q17', type='photo', q='Bắt buộc: Quay video đọc lại ba bài khóa bài 1.'),
+        dict(id='q18', type='photo', q='Bắt buộc: Luyện viết và học thuộc từ mới bài 1 (luyện viết trong vở tập viết).'),
+        dict(id='q19', type='photo', q='Khuyến khích: Chép trước từ vựng bài 2.')]},
 ]}
 p = B + '1.json'; d = json.load(open(p)); d['homework'] = hw
 json.dump(d, open(p, 'w'), ensure_ascii=False, indent=1)

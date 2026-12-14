@@ -367,6 +367,7 @@ footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px;display
 .lhead .bud{height:64px}
 }
 @media(prefers-reduced-motion:reduce){.mascot img{animation:none!important}}
+.pyrow{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.pyin{font:inherit;font-size:18px;padding:8px 12px;border:1px solid var(--gold);border-radius:8px;background:var(--paper);color:var(--ink);min-width:0;width:200px;max-width:100%}
 </style>
 
 <header class="top">
@@ -579,9 +580,12 @@ const SPK='<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><
 
 /* ---------- BTVN (bản thử, bài mẫu) ---------- */
 const DUE={};
-const auto=it=>['mc','fill','order','text'].includes(it.type);
+const auto=it=>['mc','fill','order','text','py'].includes(it.type);
 const norm=s=>String(s||'').replace(/[\s，。！？,.!?]/g,'');
-const right=(it,v)=>it.type==='text'?it.acc.some(x=>norm(x)===norm(v)):it.type==='order'?norm((v||[]).join(''))===norm(it.a):v===it.a;
+const pyKey=s=>{s=String(s||'').toLowerCase().normalize('NFD').replace(/u\u0308|u:/g,'v').replace(/ü/g,'v');const tones=[];
+ s=s.replace(/[\u0304\u0301\u030c\u0300]/g,m=>{tones.push('\u0304\u0301\u030c\u0300'.indexOf(m)+1);return ''}).replace(/[1-5]/g,d=>{if(d!=='5')tones.push(+d);return ''});
+ return s.replace(/[^a-zv]/g,'')+'|'+tones.join('')};
+const right=(it,v)=>it.type==='py'?it.acc.some(x=>pyKey(x)===pyKey(v)):it.type==='text'?it.acc.some(x=>norm(x)===norm(v)):it.type==='order'?norm((v||[]).join(''))===norm(it.a):v===it.a;
 const hwOf=n=>{S.hw=S.hw||{};return S.hw[n]=S.hw[n]||{ans:{}}};
 const fmtDate=d=>d.toLocaleDateString('vi-VN',{weekday:'long',day:'2-digit',month:'2-digit'})+', '+d.toLocaleTimeString('vi-VN',{hour:'2-digit',minute:'2-digit'});
 const left=d=>{const ms=d-new Date();if(ms<0)return 'đã quá hạn';const h=Math.floor(ms/36e5);return h>=24?`còn ${Math.floor(h/24)} ngày ${h%24} giờ`:`còn ${h} giờ`};
@@ -594,10 +598,11 @@ const homework=n=>{const w=hwOf(n),done=!!w.at,all=HW[n].flatMap(p=>p.items),au=
   if(it.type==='mc')body=`<div class="opts">${it.opts.map(o=>{let c=v===o?' sel':'';if(done&&o===it.a)c+=' ok';else if(done&&v===o)c+=' no';return `<button type="button" class="opt${c}${/[a-zāáǎàēéěèīíǐìōóǒòūúǔù]/.test(o)&&!/ /.test(o)||it.id>'q4'?'':''}" ${done?'disabled':''} data-opt="${n}|${it.id}|${esc(o)}">${esc(o)}</button>`}).join('')}</div>`;
   if(it.type==='fill')body=`<div class="sent zh">${esc(it.q).replace('___',`<span class="blank${v?' filled':''}${done?(v===it.a?' ok':' no'):''}">${v?esc(v):'&nbsp;'}</span>`)}</div>`;
   if(it.type==='order'){const pick=v||[];body=`<div class="sent zh ans">${pick.length?pick.map(i=>esc(it.tiles[i])).join(''):'<span class="hint">Chạm các thẻ theo thứ tự</span>'}</div>${done?'':`<div class="tiles">${it.tiles.map((t,j)=>`<button type="button" class="tile zh" ${pick.includes(j)?'disabled':''} data-tile="${n}|${it.id}|${j}">${esc(t)}</button>`).join('')}<button type="button" class="tile undo" data-untile="${n}|${it.id}">Xoá</button></div>`}`}
+  if(it.type==='py')body=`<div class="pyrow"><input class="pyin" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" data-txt="${n}|${it.id}" ${done?'disabled':''} placeholder="vd: tong2xue2" value="${esc(v||'')}"></div>`;
   if(it.type==='text'||it.type==='essay')body=`<textarea class="zh" rows="${it.type==='essay'?3:2}" data-txt="${n}|${it.id}" ${done?'disabled':''} placeholder="Gõ chữ Hán ở đây">${esc(v||'')}</textarea>`;
   if(it.type==='photo')body=`<div class="note">📘 Phần này em làm vào vở, chụp ảnh hoặc quay video rồi nộp trên <b>Google Classroom</b> của lớp nhé.</div>`;
   let fb='';if(done&&it.type!=='photo'){if(auto(it)){const ok=right(it,v);fb=`<div class="fb ${ok?'ok':'no'}"><b>${ok?'Đúng':'Chưa đúng'}</b>${ok?'':` · Đáp án: <span class="zh">${esc(it.a||it.acc[0])}</span>`}<br>${esc(it.ex)}</div>`}else fb=`<div class="fb wait">${it.ex?esc(it.ex)+'<br>':''}${w.ret?'':'Chờ cô chấm.'}</div>`}
-  return `<div class="q"><div class="qh"><span class="qn">${i}</span>${it.type==='mc'?`<span class="zh big">${esc(it.q)}</span>`:it.type==='fill'||it.type==='order'?'':esc(it.q)}</div>${body}${fb}</div>`};
+  return `<div class="q"><div class="qh"><span class="qn">${i}</span>${it.type==='mc'||it.type==='py'?`<span class="zh big">${esc(it.q)}</span>`:it.type==='fill'||it.type==='order'?'':esc(it.q)}</div>${body}${fb}</div>`};
  let i=0;
  return `<div class="due ${stCls}"><div><b>Hạn nộp:</b> ${dueTxt(n)}</div><span class="chip">${stTxt}</span></div>
  ${w.redo&&!done?`<div class="gram" style="border-color:var(--red)"><h3 style="font-family:'Noto Serif',serif;font-size:20px;color:var(--red)">Cô yêu cầu làm lại</h3><div>${esc(w.redo.note||'Em xem lại bài và nộp lần nữa nhé.')}</div></div>`:''}

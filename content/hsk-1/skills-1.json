@@ -27,10 +27,1305 @@
    "zh": "瑶瑶",
    "p": "Yáoyao",
    "vi": "YAOYAO",
-   "v": "F"
+   "v": "F2"
   }
  },
  "halls": {
+  "van-thanh": {
+   "cast": [
+    "wang",
+    "xiaoyu",
+    "xs"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "你好",
+       "opts": [
+        "xin chào",
+        "cảm ơn",
+        "tạm biệt",
+        "không có gì"
+       ],
+       "ans": 0,
+       "ex": "你好 nǐ hǎo: xin chào, chào bạn."
+      },
+      {
+       "type": "lw",
+       "w": "老师",
+       "opts": [
+        "học sinh",
+        "thầy giáo, cô giáo",
+        "bạn học",
+        "mọi người"
+       ],
+       "ans": 1,
+       "ex": "老师 lǎoshī: thầy giáo, cô giáo."
+      },
+      {
+       "type": "lw",
+       "w": "谢谢",
+       "opts": [
+        "tạm biệt",
+        "không có gì",
+        "cảm ơn",
+        "xin chào"
+       ],
+       "ans": 2,
+       "ex": "谢谢 xièxie: cảm ơn."
+      },
+      {
+       "type": "lw",
+       "w": "好",
+       "opts": [
+        "cảm ơn",
+        "mọi người",
+        "tạm biệt",
+        "tốt, khỏe"
+       ],
+       "ans": 3,
+       "ex": "好 hǎo: tốt, khỏe."
+      },
+      {
+       "type": "lw",
+       "w": "你们",
+       "opts": [
+        "các bạn",
+        "mọi người",
+        "ông, bà, thầy, cô (kính trọng)",
+        "bạn học"
+       ],
+       "ans": 0,
+       "ex": "你们 nǐmen: các bạn (số nhiều)."
+      },
+      {
+       "type": "lw",
+       "w": "王老师",
+       "opts": [
+        "Tiểu Ngữ",
+        "học sinh",
+        "cô Vương",
+        "các bạn"
+       ],
+       "ans": 2,
+       "ex": "王老师 Wáng lǎoshī: cô Vương."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem hình: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "再见",
+       "pic": {
+        "img": "media/1/c45d02c11e.webp",
+        "fit": 1,
+        "alt": "cánh cửa"
+       },
+       "ans": true,
+       "ex": "再见 zàijiàn: tạm biệt (ra về)."
+      },
+      {
+       "type": "ltf",
+       "w": "谢谢",
+       "pic": {
+        "img": "media/1/9852a5b3d6.webp",
+        "fit": 1,
+        "alt": "nhiều người"
+       },
+       "ans": false,
+       "ex": "Nghe 谢谢 (cảm ơn); hình nhiều người là 大家 (mọi người)."
+      },
+      {
+       "type": "ltf",
+       "w": "学生",
+       "pic": {
+        "img": "media/1/675b18146f.webp",
+        "alt": "các học sinh"
+       },
+       "ans": true,
+       "ex": "学生 xuéshēng: học sinh, sinh viên."
+      },
+      {
+       "type": "ltf",
+       "w": "老师",
+       "pic": {
+        "img": "media/1/397229c7f9.webp",
+        "alt": "các bạn học"
+       },
+       "ans": false,
+       "ex": "Nghe 老师 (cô giáo); ảnh là các bạn học 同学."
+      },
+      {
+       "type": "ltf",
+       "w": "你好",
+       "pic": {
+        "img": "media/1/0b24db9afa.webp",
+        "fit": 1,
+        "alt": "vẫy tay chào"
+       },
+       "ans": true,
+       "ex": "你好 nǐ hǎo: xin chào."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn hình",
+     "items": [
+      {
+       "type": "lpic",
+       "au": "media/1/k1-2.mp3",
+       "zh": "王老师，你好！",
+       "p": "Wáng lǎoshī, nǐ hǎo!",
+       "opts": [
+        {
+         "img": "media/1/bc902f1253.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/31e02b9631.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/e0c901e63c.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "Tiểu Ngữ chào cô Vương trong văn phòng."
+      },
+      {
+       "type": "lpic",
+       "au": "media/1/k3-4.mp3",
+       "zh": "老师，再见！",
+       "p": "Lǎoshī, zàijiàn!",
+       "opts": [
+        {
+         "img": "media/1/0b24db9afa.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/1/c45d02c11e.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/1/7a3cb8da9f.webp",
+         "fit": 1,
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "再见: tạm biệt (cánh cửa: ra về)."
+      },
+      {
+       "type": "lpic",
+       "au": "media/1/k2-3.mp3",
+       "zh": "你们好！",
+       "p": "Nǐmen hǎo!",
+       "opts": [
+        {
+         "img": "media/1/53ab4f4d3d.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/8af955b53a.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/a5ee276501.webp",
+         "fit": 1,
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "你们 = các bạn (nhiều người) → ảnh các bạn học sinh."
+      },
+      {
+       "type": "lpic",
+       "au": "media/1/k3-1.mp3",
+       "zh": "谢谢！",
+       "p": "Xièxie!",
+       "opts": [
+        {
+         "img": "media/1/015d1431ab.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/1/9852a5b3d6.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/1/3c943f12da.webp",
+         "fit": 1,
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "谢谢: cảm ơn (trái tim)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, trả lời câu hỏi",
+     "note": "Bấm ▶ nghe hội thoại (không nhìn chữ), rồi chọn câu trả lời.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "Chào hỏi nhau",
+        "Cảm ơn nhau",
+        "Tạm biệt nhau"
+       ],
+       "ans": 0,
+       "ex": "AI小语，你好！— 王老师，你好！: cô Vương và Tiểu Ngữ chào nhau.",
+       "q": "Hai người đang làm gì?",
+       "tts": [
+        {
+         "s": "wang",
+         "t": "AI小语，你好！",
+         "p": "AI Xiǎoyǔ, nǐ hǎo!",
+         "au": "media/1/k1-1.mp3"
+        },
+        {
+         "s": "xiaoyu",
+         "t": "王老师，你好！",
+         "p": "Wáng lǎoshī, nǐ hǎo!",
+         "au": "media/1/k1-2.mp3"
+        }
+       ],
+       "al": "Nghe hội thoại",
+       "vi": 1,
+       "au": "media/1/sk/dc6590c346d.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "Tiểu Ngữ",
+        "Các học sinh",
+        "Cô Vương"
+       ],
+       "ans": 1,
+       "ex": "大家好！(cô giáo) — 老师，您好！(các học sinh chào cô, dùng 您 kính trọng).",
+       "q": "Người nói câu thứ hai là ai?",
+       "tts": [
+        {
+         "s": "wang",
+         "t": "大家好！",
+         "p": "Dàjiā hǎo!",
+         "au": "media/1/k2-1.mp3"
+        },
+        {
+         "s": "xs",
+         "t": "老师，您好！",
+         "p": "Lǎoshī, nín hǎo!",
+         "au": "media/1/k2-2.mp3"
+        }
+       ],
+       "al": "Nghe hội thoại",
+       "vi": 1,
+       "au": "media/1/sk/dabed0a461d.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "Tạm biệt",
+        "Không có gì, đừng khách sáo",
+        "Xin chào"
+       ],
+       "ans": 1,
+       "ex": "谢谢！— 不客气！(không có gì).",
+       "q": "Người thứ hai trả lời thế nào?",
+       "tts": [
+        {
+         "s": "xs",
+         "t": "谢谢！",
+         "p": "Xièxie!",
+         "au": "media/1/k3-1.mp3"
+        },
+        {
+         "s": "xiaoyu",
+         "t": "不客气！",
+         "p": "Bú kèqi!",
+         "au": "media/1/k3-2.mp3"
+        }
+       ],
+       "al": "Nghe hội thoại",
+       "vi": 1,
+       "au": "media/1/sk/d00ef1dfd25.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "Đầu giờ học",
+        "Khi được giúp đỡ",
+        "Cuối giờ học"
+       ],
+       "ans": 2,
+       "ex": "同学们，再见！— 老师，再见！: chào tạm biệt khi hết giờ.",
+       "q": "Hội thoại diễn ra lúc nào?",
+       "tts": [
+        {
+         "s": "wang",
+         "t": "同学们，再见！",
+         "p": "Tóngxuémen, zàijiàn!",
+         "au": "media/1/k3-3.mp3"
+        },
+        {
+         "s": "xs",
+         "t": "老师，再见！",
+         "p": "Lǎoshī, zàijiàn!",
+         "au": "media/1/k3-4.mp3"
+        }
+       ],
+       "al": "Nghe hội thoại",
+       "vi": 1,
+       "au": "media/1/sk/d6c9334c4a2.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "您",
+        "们",
+        "大家",
+        "不客气",
+        "再见"
+       ],
+       "tts": [
+        {
+         "s": "xs",
+         "t": "王老师，您好！",
+         "p": "Wáng lǎoshī, nín hǎo!",
+         "gap": "您",
+         "au": "media/1/sk/fd4fc3723e.mp3"
+        },
+        {
+         "s": "wang",
+         "t": "同学们好！",
+         "p": "Tóngxuémen hǎo!",
+         "gap": "们",
+         "au": "media/1/sk/05b7b5a667.mp3"
+        },
+        {
+         "s": "wang",
+         "t": "谢谢大家！",
+         "p": "Xièxie dàjiā!",
+         "gap": "大家",
+         "au": "media/1/sk/11895d4744.mp3"
+        },
+        {
+         "s": "xs",
+         "t": "不客气！",
+         "p": "Bú kèqi!",
+         "gap": "不客气",
+         "au": "media/1/sk/afe2cd845f.mp3"
+        },
+        {
+         "s": "wang",
+         "t": "同学们，再见！",
+         "p": "Tóngxuémen, zàijiàn!",
+         "gap": "再见",
+         "au": "media/1/k3-3.mp3"
+        },
+        {
+         "s": "xs",
+         "t": "老师，再见！",
+         "p": "Lǎoshī, zàijiàn!",
+         "au": "media/1/k3-4.mp3"
+        }
+       ],
+       "ex": {
+        "您": "chào thầy cô dùng 您 (kính trọng)",
+        "们": "同学 + 们: các em, các bạn học",
+        "大家": "mọi người",
+        "不客气": "đáp lại lời cảm ơn",
+        "再见": "tạm biệt"
+       },
+       "au": "media/1/sk/d0706ed07fd.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "wang",
+    "xiaoyu",
+    "xs"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu (âm của sách) rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "王老师，你好！",
+       "p": "Wáng lǎoshī, nǐ hǎo!",
+       "vi": "Chào cô Vương!",
+       "au": "media/1/k1-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "大家好！",
+       "p": "Dàjiā hǎo!",
+       "vi": "Chào cả lớp!",
+       "au": "media/1/k2-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "老师，您好！",
+       "p": "Lǎoshī, nín hǎo!",
+       "vi": "Chào cô ạ!",
+       "au": "media/1/k2-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "你们好！",
+       "p": "Nǐmen hǎo!",
+       "vi": "Chào các bạn!",
+       "au": "media/1/k2-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "你好，小语！",
+       "p": "Nǐ hǎo, Xiǎoyǔ!",
+       "vi": "Chào Tiểu Ngữ!",
+       "au": "media/1/k2-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "谢谢！",
+       "p": "Xièxie!",
+       "vi": "Cảm ơn!",
+       "au": "media/1/k3-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "不客气！",
+       "p": "Bú kèqi!",
+       "vi": "Không có gì!",
+       "au": "media/1/k3-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "同学们，再见！",
+       "p": "Tóngxuémen, zàijiàn!",
+       "vi": "Tạm biệt các em!",
+       "au": "media/1/k3-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "老师，再见！",
+       "p": "Lǎoshī, zàijiàn!",
+       "vi": "Chào cô ạ! (ra về)",
+       "au": "media/1/k3-4.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO đóng vai, em nghe rồi bấm 🎤 đáp lại.",
+     "items": [
+      {
+       "type": "chat",
+       "q": "YAOYAO đóng vai cô giáo, chào cả lớp. Em chào lại cô.",
+       "zh": "同学们好！",
+       "p": "Tóngxuémen hǎo!",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "同学们好！",
+         "p": "Tóngxuémen hǎo!",
+         "au": "media/1/sk/d344f96141.mp3"
+        }
+       ],
+       "model": "老师好！/ 老师，您好！",
+       "mp": "Lǎoshī hǎo! / Lǎoshī, nín hǎo!",
+       "acc": [
+        "老师好",
+        "老师您好",
+        "王老师好",
+        "王老师您好",
+        "您好"
+       ],
+       "ex": "Chào thầy cô: 老师好！ hoặc 老师，您好！",
+       "au": "media/1/sk/d344f96141.mp3"
+      },
+      {
+       "type": "chat",
+       "q": "YAOYAO cảm ơn em. Em đáp lại.",
+       "zh": "谢谢！",
+       "p": "Xièxie!",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "谢谢！",
+         "p": "Xièxie!",
+         "au": "media/1/sk/3de27a9931.mp3"
+        }
+       ],
+       "model": "不客气！",
+       "mp": "Bú kèqi!",
+       "acc": [
+        "不客气"
+       ],
+       "ex": "谢谢！— 不客气！",
+       "au": "media/1/sk/3de27a9931.mp3"
+      },
+      {
+       "type": "chat",
+       "q": "YAOYAO là bạn học, chào em. Em chào lại.",
+       "zh": "你好！",
+       "p": "Nǐ hǎo!",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你好！",
+         "p": "Nǐ hǎo!",
+         "au": "media/1/sk/fa9cbd1af1.mp3"
+        }
+       ],
+       "model": "你好！",
+       "mp": "Nǐ hǎo!",
+       "acc": [
+        "你好"
+       ],
+       "ex": "Bạn chào 你好 thì em đáp 你好.",
+       "au": "media/1/sk/fa9cbd1af1.mp3"
+      },
+      {
+       "type": "chat",
+       "q": "YAOYAO đóng vai cô giáo, hết giờ học. Em chào tạm biệt cô.",
+       "zh": "同学们，再见！",
+       "p": "Tóngxuémen, zàijiàn!",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "同学们，再见！",
+         "p": "Tóngxuémen, zàijiàn!",
+         "au": "media/1/sk/8721af3b6e.mp3"
+        }
+       ],
+       "model": "老师，再见！",
+       "mp": "Lǎoshī, zàijiàn!",
+       "acc": [
+        "老师再见",
+        "王老师再见",
+        "再见"
+       ],
+       "ex": "Gọi người trước, rồi 再见: 老师，再见！",
+       "au": "media/1/sk/8721af3b6e.mp3"
+      },
+      {
+       "type": "chat",
+       "q": "YAOYAO đóng vai cô giáo, cảm ơn cả lớp. Em đáp lại.",
+       "zh": "谢谢大家！",
+       "p": "Xièxie dàjiā!",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "谢谢大家！",
+         "p": "Xièxie dàjiā!",
+         "au": "media/1/sk/795f91f78c.mp3"
+        }
+       ],
+       "model": "不客气！",
+       "mp": "Bú kèqi!",
+       "acc": [
+        "不客气",
+        "老师不客气"
+       ],
+       "ex": "谢谢大家！— 不客气！",
+       "au": "media/1/sk/795f91f78c.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "q": "Em là Tiểu Ngữ. Em chào cô Vương.",
+       "pic": {
+        "img": "media/1/31e02b9631.webp",
+        "alt": ""
+       },
+       "model": "王老师，你好！",
+       "mp": "Wáng lǎoshī, nǐ hǎo!",
+       "keys": [
+        [
+         "王老师",
+         "老师"
+        ],
+        [
+         "你好",
+         "您好",
+         "好"
+        ]
+       ],
+       "au": "media/1/k1-2.mp3"
+      },
+      {
+       "type": "picsay",
+       "q": "Em là cô giáo, bước vào lớp. Em chào cả lớp.",
+       "pic": {
+        "img": "media/1/bc902f1253.webp",
+        "alt": ""
+       },
+       "model": "大家好！",
+       "mp": "Dàjiā hǎo!",
+       "keys": [
+        [
+         "大家好",
+         "同学们好",
+         "你们好"
+        ]
+       ],
+       "au": "media/1/k2-1.mp3"
+      },
+      {
+       "type": "picsay",
+       "q": "Hết giờ học, em chào tạm biệt cô giáo.",
+       "pic": {
+        "img": "media/1/e0c901e63c.webp",
+        "alt": ""
+       },
+       "model": "老师，再见！",
+       "mp": "Lǎoshī, zàijiàn!",
+       "keys": [
+        [
+         "老师"
+        ],
+        [
+         "再见"
+        ]
+       ],
+       "au": "media/1/k3-4.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "wang",
+    "xiaoyu",
+    "xs"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ôn mặt chữ: chữ Hán ↔ phiên âm",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "学生",
+        "老师",
+        "同学",
+        "大家"
+       ],
+       "ans": 1,
+       "ex": "老师 lǎoshī: thầy giáo, cô giáo.",
+       "q": "Chữ Hán của: lǎoshī"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "再见",
+        "谢谢",
+        "你好",
+        "不客气"
+       ],
+       "ans": 0,
+       "ex": "再见 zàijiàn: tạm biệt.",
+       "q": "Chữ Hán của: zàijiàn"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "你们",
+        "大家",
+        "您",
+        "你好"
+       ],
+       "ans": 2,
+       "ex": "您 nín: ông, bà, thầy, cô (kính trọng).",
+       "q": "Chữ Hán của: nín"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "你们",
+        "同学",
+        "学生",
+        "大家"
+       ],
+       "ans": 3,
+       "ex": "大家 dàjiā: mọi người.",
+       "q": "Chữ Hán của: dàjiā"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "同学",
+        "学生",
+        "老师",
+        "谢谢"
+       ],
+       "ans": 0,
+       "ex": "同学 tóngxué: bạn học.",
+       "q": "Chữ Hán của: tóngxué"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "xuěshēng",
+        "xuéshēng",
+        "xuéshèng",
+        "xuēshēng"
+       ],
+       "ans": 1,
+       "ex": "学 thanh 2, 生 thanh 1.",
+       "q": "Phiên âm của 学生",
+       "zh": "学生",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "bù kèqi",
+        "bū kèqi",
+        "bú kèqi",
+        "bú kéqi"
+       ],
+       "ans": 2,
+       "ex": "不 đứng trước thanh 4 đọc thành bú; 气 thanh nhẹ.",
+       "q": "Phiên âm của 不客气",
+       "zh": "不客气",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "xièxiè",
+        "xiéxie",
+        "xiēxie",
+        "xièxie"
+       ],
+       "ans": 3,
+       "ex": "谢 thanh 4, chữ thứ hai đọc thanh nhẹ.",
+       "q": "Phiên âm của 谢谢",
+       "zh": "谢谢",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc hội thoại",
+     "note": "Bật/tắt phiên âm và nghĩa; nghe mẫu rồi tự đọc từng câu.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "同学们好！",
+       "lines": [
+        {
+         "s": "wang",
+         "t": "同学们好！",
+         "p": "Tóngxuémen hǎo!",
+         "vi": "Chào các em!",
+         "au": "media/1/sk/05b7b5a667.mp3"
+        },
+        {
+         "s": "xs",
+         "t": "王老师，您好！",
+         "p": "Wáng lǎoshī, nín hǎo!",
+         "vi": "Chúng em chào cô Vương ạ!",
+         "au": "media/1/sk/fd4fc3723e.mp3"
+        },
+        {
+         "s": "wang",
+         "t": "小语，你好！",
+         "p": "Xiǎoyǔ, nǐ hǎo!",
+         "vi": "Chào Tiểu Ngữ!",
+         "au": "media/1/sk/49f7ec542c.mp3"
+        },
+        {
+         "s": "xiaoyu",
+         "t": "王老师好！大家好！",
+         "p": "Wáng lǎoshī hǎo! Dàjiā hǎo!",
+         "vi": "Em chào cô Vương! Chào mọi người!",
+         "au": "media/1/sk/c451a5a371.mp3"
+        },
+        {
+         "s": "wang",
+         "t": "谢谢小语！",
+         "p": "Xièxie Xiǎoyǔ!",
+         "vi": "Cảm ơn Tiểu Ngữ!",
+         "au": "media/1/sk/56429c99c7.mp3"
+        },
+        {
+         "s": "xiaoyu",
+         "t": "不客气！",
+         "p": "Bú kèqi!",
+         "vi": "Không có gì ạ!",
+         "au": "media/1/k3-2.mp3"
+        },
+        {
+         "s": "wang",
+         "t": "同学们，再见！",
+         "p": "Tóngxuémen, zàijiàn!",
+         "vi": "Tạm biệt các em!",
+         "au": "media/1/k3-3.mp3"
+        },
+        {
+         "s": "xs",
+         "t": "老师，再见！小语，再见！",
+         "p": "Lǎoshī, zàijiàn! Xiǎoyǔ, zàijiàn!",
+         "vi": "Chào cô ạ! Tạm biệt Tiểu Ngữ!",
+         "au": "media/1/sk/d76d5b05ed.mp3"
+        }
+       ],
+       "au": "media/1/sk/dfd3634f48a.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc hội thoại, chọn câu trả lời",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "王老师",
+        "学生们",
+        "小语"
+       ],
+       "ans": 2,
+       "ex": "Cô Vương cảm ơn Tiểu Ngữ, Tiểu Ngữ đáp: 不客气！",
+       "q": "Ai nói 不客气？",
+       "op": [
+        "Wáng lǎoshī",
+        "xuéshēngmen",
+        "Xiǎoyǔ"
+       ]
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "大家",
+        "小语",
+        "学生们"
+       ],
+       "ans": 1,
+       "ex": "谢谢小语！",
+       "q": "Cô Vương cảm ơn ai?",
+       "op": [
+        "dàjiā",
+        "Xiǎoyǔ",
+        "xuéshēngmen"
+       ]
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "同学们好！",
+        "王老师，您好！",
+        "不客气！"
+       ],
+       "ans": 1,
+       "ex": "王老师，您好！(dùng 您 để kính trọng).",
+       "q": "Các học sinh chào cô Vương bằng câu nào?",
+       "op": [
+        "Tóngxuémen hǎo!",
+        "Wáng lǎoshī, nín hǎo!",
+        "Bú kèqi!"
+       ]
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "谢谢",
+        "你好",
+        "再见"
+       ],
+       "ans": 2,
+       "ex": "老师，再见！小语，再见！",
+       "q": "Câu cuối cùng, các học sinh nói gì?",
+       "op": [
+        "xièxie",
+        "nǐ hǎo",
+        "zàijiàn"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc câu, chọn tình huống",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "Chào thầy cô",
+        "Cảm ơn bạn",
+        "Tạm biệt bạn"
+       ],
+       "ans": 0,
+       "ex": "老师，您好！: chào thầy cô (kính trọng).",
+       "q": "Câu này dùng khi nào?",
+       "zh": "老师，您好！",
+       "qp": "Lǎoshī, nín hǎo!",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "Chào mọi người",
+        "Cảm ơn mọi người",
+        "Tạm biệt mọi người"
+       ],
+       "ans": 1,
+       "ex": "谢谢 + 大家: cảm ơn mọi người.",
+       "q": "Câu này có nghĩa là gì?",
+       "zh": "谢谢大家！",
+       "qp": "Xièxie dàjiā!",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "Học sinh nói với cô giáo",
+        "Cô giáo nói lúc đầu giờ",
+        "Cô giáo nói lúc hết giờ"
+       ],
+       "ans": 2,
+       "ex": "同学们，再见！: cô giáo chào tạm biệt các em.",
+       "q": "Ai nói câu này?",
+       "zh": "同学们，再见！",
+       "qp": "Tóngxuémen, zàijiàn!",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "Đáp lại lời cảm ơn",
+        "Chào hỏi",
+        "Tạm biệt"
+       ],
+       "ans": 0,
+       "ex": "不客气！: không có gì, đáp lại 谢谢.",
+       "q": "Câu này dùng khi nào?",
+       "zh": "不客气！",
+       "qp": "Bú kèqi!",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Đọc câu, gõ câu đáp lại (chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "谢谢你们！",
+       "p": "Xièxie nǐmen!",
+       "model": "不客气！",
+       "mp": "Bú kèqi!",
+       "keys": [
+        [
+         "不客气"
+        ]
+       ],
+       "ex": "Đáp lời cảm ơn: 不客气！"
+      },
+      {
+       "type": "rq",
+       "zh": "同学们好！",
+       "p": "Tóngxuémen hǎo!",
+       "model": "老师好！",
+       "mp": "Lǎoshī hǎo!",
+       "keys": [
+        [
+         "老师好",
+         "您好",
+         "老师，您好"
+        ]
+       ],
+       "ex": "Học sinh chào lại cô giáo: 老师好！/ 老师，您好！"
+      },
+      {
+       "type": "rq",
+       "zh": "老师，再见！",
+       "p": "Lǎoshī, zàijiàn!",
+       "model": "同学们，再见！",
+       "mp": "Tóngxuémen, zàijiàn!",
+       "keys": [
+        [
+         "再见"
+        ]
+       ],
+       "ex": "Cô giáo đáp: 同学们，再见！/ 再见！"
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”. Nhớ quy tắc: phẩy trước mác sau, trên trước dưới sau.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "大",
+       "p": "dà",
+       "vi": "to (大家) · nét phẩy 撇 trước, nét mác 捺 sau"
+      },
+      {
+       "type": "stroke",
+       "ch": "好",
+       "p": "hǎo",
+       "vi": "tốt, khỏe · bộ 女 có nét hất 提"
+      },
+      {
+       "type": "stroke",
+       "ch": "不",
+       "p": "bù",
+       "vi": "không (不客气) · có nét chấm 点"
+      },
+      {
+       "type": "stroke",
+       "ch": "学",
+       "p": "xué",
+       "vi": "học (学生, 同学) · viết từ trên xuống dưới"
+      },
+      {
+       "type": "stroke",
+       "ch": "老",
+       "p": "lǎo",
+       "vi": "già (老师)"
+      },
+      {
+       "type": "stroke",
+       "ch": "见",
+       "p": "jiàn",
+       "vi": "gặp (再见)"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "好",
+        "们",
+        "学生"
+       ],
+       "ans": "学生们好",
+       "ap": "Xuéshēngmen hǎo!",
+       "ex": "学生 + 们 = các học sinh; rồi 好.",
+       "as": "学生们好！"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "谢谢",
+        "老师",
+        "您"
+       ],
+       "ans": "老师谢谢您",
+       "ap": "Lǎoshī, xièxie nín!",
+       "ex": "Gọi người trước, rồi 谢谢 + 您.",
+       "as": "老师，谢谢您！",
+       "alt": [
+        "谢谢您老师"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "再见",
+        "小语"
+       ],
+       "ans": "小语再见",
+       "ap": "Xiǎoyǔ, zàijiàn!",
+       "ex": "Gọi tên + 再见.",
+       "as": "小语，再见！",
+       "alt": [
+        "再见小语"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "们",
+        "好",
+        "你"
+       ],
+       "ans": "你们好",
+       "ap": "Nǐmen hǎo!",
+       "ex": "你 + 们 = các bạn; rồi 好.",
+       "as": "你们好！"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "再见",
+        "大家"
+       ],
+       "ans": "大家再见",
+       "ap": "Dàjiā, zàijiàn!",
+       "ex": "Chào tạm biệt mọi người.",
+       "as": "大家，再见！",
+       "alt": [
+        "再见大家"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Chào mọi người!",
+       "model": "大家好！",
+       "mp": "Dàjiā hǎo!",
+       "keys": [
+        [
+         "大家好"
+        ]
+       ],
+       "ex": "大家 + 好."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Cảm ơn cô Vương!",
+       "model": "谢谢王老师！",
+       "mp": "Xièxie Wáng lǎoshī!",
+       "keys": [
+        [
+         "谢谢"
+        ],
+        [
+         "王老师"
+        ]
+       ],
+       "ex": "谢谢 + người được cảm ơn."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tạm biệt các em! (cô giáo nói)",
+       "model": "同学们，再见！",
+       "mp": "Tóngxuémen, zàijiàn!",
+       "keys": [
+        [
+         "同学们",
+         "学生们",
+         "大家"
+        ],
+        [
+         "再见"
+        ]
+       ],
+       "ex": "Cô giáo gọi các em: 同学们."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Không có gì!",
+       "model": "不客气！",
+       "mp": "Bú kèqi!",
+       "keys": [
+        [
+         "不客气"
+        ]
+       ],
+       "ex": "Đáp lời cảm ơn."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Em chào cô ạ! (kính trọng)",
+       "model": "老师，您好！",
+       "mp": "Lǎoshī, nín hǎo!",
+       "keys": [
+        [
+         "老师"
+        ],
+        [
+         "您好"
+        ]
+       ],
+       "ex": "Kính trọng dùng 您."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, viết câu",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Em là Tiểu Ngữ. Viết câu chào các bạn học sinh.",
+       "model": "你们好！",
+       "mp": "Nǐmen hǎo!",
+       "keys": [
+        [
+         "你们好",
+         "大家好",
+         "同学们好"
+        ]
+       ],
+       "ex": "Chào nhiều người: 你们好！/ 大家好！",
+       "pic": {
+        "img": "media/1/8af955b53a.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "picw",
+       "q": "Tiểu Ngữ giúp em. Viết câu cảm ơn Tiểu Ngữ.",
+       "model": "谢谢小语！",
+       "mp": "Xièxie Xiǎoyǔ!",
+       "keys": [
+        [
+         "谢谢"
+        ],
+        [
+         "小语"
+        ]
+       ],
+       "ex": "谢谢小语！/ 小语，谢谢！",
+       "pic": {
+        "img": "media/1/a5ee276501.webp",
+        "fit": 1,
+        "alt": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
   "on-co": {
    "cast": [
     "wang",
@@ -261,7 +1556,7 @@
         "Âm tiết đọc thật mạnh"
        ],
        "ans": 0,
-       "ex": "Thanh nhẹ: một số âm tiết mất thanh điệu, đọc nhẹ và ngắn, phiên âm không ghi dấu: xièxie, nǐmen, māma.",
+       "ex": "Thanh nhẹ: một số âm tiết mất thanh điệu, đọc nhẹ và ngắn, phiên âm không ghi dấu: xièxie, nǐmen.",
        "q": "Thanh nhẹ là gì?",
        "vi": 1
       }
@@ -823,14 +2118,14 @@
        "opts": [
         "大家",
         "您",
-        "我"
+        "谢谢"
        ],
        "ans": 0,
        "ex": "Cô giáo chào cả lớp: 大家好！(您 chỉ một người).",
        "op": [
         "dàjiā",
         "nín",
-        "wǒ"
+        "xièxie"
        ],
        "zh": "王老师（chào cả lớp）：___好！",
        "qp": "___ hǎo!"
