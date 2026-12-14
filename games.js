@@ -132,7 +132,7 @@
       var it = S.cur >= 0 ? list[S.cur] : null;
       body.innerHTML = '<div class="gq-wrap"><div class="gq-stage hq-stage">' +
         '<div class="gq-head"><b>Mở hộp quà</b> · Chọn một hộp, trả lời câu hỏi bên trong. Hộp may mắn được thưởng sao!</div>' +
-        '<div class="hq-grid">' + list.map(function (x, k) {
+        '<div class="hq-grid" style="' + (function () { var r = list.length <= 6 ? 2 : list.length <= 8 ? 2 : 3, c = Math.max(3, Math.ceil(list.length / r)); return 'grid-template-columns:repeat(' + c + ',1fr);grid-template-rows:repeat(' + r + ',1fr)'; })() + '">' + list.map(function (x, k) {
           var o = S.open[k];
           return '<button type="button" class="hq-box' + (o ? ' done' : '') + '" data-hq="' + k + '"><img src="g/hopqua.webp" alt=""><span>' + (k + 1) + '</span>' + (o ? '<i>' + (x.star ? stars(x.star) : '✓') + '</i>' : '') + '</button>';
         }).join('') + '</div>' +
