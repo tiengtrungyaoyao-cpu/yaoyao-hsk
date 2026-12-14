@@ -902,9 +902,13 @@ app.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b|
  if(b.dataset.export){exportCSV();return}
  if(b.dataset.fdl){const i=b.dataset.fdl.indexOf('|'),path=b.dataset.fdl.slice(0,i),name=b.dataset.fdl.slice(i+1);const{data,error}=await sb.storage.from('homework').createSignedUrl(path,600,{download:name});if(error){toast(errText(error));return}const a=document.createElement('a');a.href=data.signedUrl;a.rel='noopener';document.body.appendChild(a);a.click();a.remove();return}
  if(b.dataset.bulk){const bk=(document.getElementById('t_bk')||{}).value,on=b.dataset.bulk==='1',lb=(ALLBOOKS.find(x=>x[0]===bk)||[bk,bk])[1],list=TV.studs.filter(x=>x.role==='student');if(!bk||!list.length){toast('Lớp chưa có học viên.');return}
-  if(!confirm(`${on?'Mở':'Khóa'} ${lb} cho ${list.length} học viên lớp ${TV.cls}?`))return;let fail=0;b.disabled=true;
-  for(const st of list){const nb=setBook(st,bk,on);const{error}=await sb.from('profiles').update({books:nb}).eq('id',st.id);if(error)fail++;else st.books=nb}
-  b.disabled=false;toast(fail?`Có ${fail} học viên chưa đổi được, cô thử lại nhé.`:`Đã ${on?'mở':'khóa'} ${lb} cho cả lớp.`);rerender();return}
+  if(!confirm(`${on?'Mở':'Khóa'} ${lb} cho ${list.length} học viên lớp ${TV.cls}?`))return;let fail=0,err=null;b.disabled=true;
+  for(const st of list){const nb=setBook(st,bk,on),cur=Array.isArray(st.books)?st.books:[];
+   if(nb.length===cur.length&&nb.every(x=>cur.includes(x)))continue;   // đã đúng sẵn (ví dụ mở cuốn của lớp) thì không cần ghi
+   const{error}=await sb.from('profiles').update({books:nb}).eq('id',st.id);if(error){fail++;err=err||error}else st.books=nb}
+  b.disabled=false;
+  if(fail){const m=String(err&&err.message||'');toast(/books/.test(m)?'Chưa đổi được: cần chạy tệp SQL số 7 (7-cap-quyen-cuon.sql) trên Supabase trước.':`Có ${fail} học viên chưa đổi được: ${errText(err)}`)}
+  else toast(`Đã ${on?'mở':'khóa'} ${lb} cho cả lớp.`);rerender();return}
  if(b.dataset.active){const[id,v]=b.dataset.active.split('|');const{error}=await sb.from('profiles').update({active:v==='1'}).eq('id',id);if(error)toast(errText(error));else{TV.loaded=false;rerender()}}});
 app.addEventListener('change',async e=>{const t=e.target;if(!CLOUD)return;
  if(t.id==='t_cls'){TV.cls=t.value;TV.loaded=false;rerender()}
