@@ -91,13 +91,13 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 5. Khoa Cử dạng đề HSK 3.0 + HSKK; Cẩm Nang, BTVN, sảnh kỹ năng HSK 2.
 
 ## Khóa bài và cấp quyền cuốn (cô chốt 10/12/2026, cả web Boya và HSK)
-- **Web HSK (cô chốt 14/12/2026): các buổi phát âm p1–p4 và Bài 1 mở sẵn** (không cần làm phần phát âm), từ Bài 2 trở đi mới theo luật 3 gian (`unlocked`: `i<=PRE.length`). Web Boya chưa đổi.
+- **Web HSK (cô chốt 14/12/2026): các buổi phát âm p1–p4 và Bài 1 mở sẵn** (không cần làm phần phát âm), từ Bài 2 trở đi mới theo luật 3 gian (`unlocked`: `i<=PRE.length`). Web Boya đổi theo cùng ngày.
 - Mở buổi sau khi buổi trước xong **ít nhất 3 gian bất kỳ** trong nhóm Luyện kỹ năng + Củng cố & kiểm tra (`NEED=3`, `PRAC`, `unlocked`, `lockPage` trong page.html). Gian Trên lớp không tính. Ô bài chưa mở mờ + 🔒; vào thẳng link cũng ra trang "chưa mở". Giáo viên/admin mở hết. Không có nút mở tay từng bài (cô không cần).
 - Cấp quyền cuốn: Trang giáo viên có cột "Cuốn được mở" (ô tích Boya SC I…CC, HSK 1…6, lưu `profiles.books`); cuốn của lớp (`classes.book`) luôn mở sẵn. Chưa được cấp thì đăng nhập vẫn được nhưng mọi buổi khóa, nhắc liên hệ cô. `supabase/7-cap-quyen-cuon.sql` (cột books + guard_profile chặn học viên tự sửa) **cô đã chạy 10/12/2026**. Khóa cuốn (cô yêu cầu 10/12/2026): `profiles.books` chứa `'hsk-2'` = mở thêm, `'!hsk-1'` = khóa (khóa được cả cuốn của lớp; ô cuốn của lớp viền nét đứt '·lớp'); `booksOf`, `setBook`. Có thanh **"Cả lớp"** trên bảng học viên: chọn cuốn → Mở cho cả lớp / Khóa cả lớp (hỏi xác nhận). Cách cô chia lớp: mã kiểu `HY01-K01`, `HY01-K02`… (một nhóm học viên, mỗi khóa một mã lớp, lớp gắn với một cuốn); học xong khóa thì chuyển lớp ở cột "Lớp" — cùng một tài khoản, tiến độ từng cuốn giữ nguyên. Cô chốt (10/12/2026): học viên đăng ký bằng **mã lớp đầy đủ** (ví dụ `HY01-K01`, không viết thường/hoa cũng được); không làm kiểu chỉ gõ `HY01`; chưa làm chuyển lớp giữa web Boya và web HSK (muốn xem thêm cuốn thì tích ở "Cuốn được mở"). Web HSK: cột "Lớp" liệt kê mọi lớp HSK (`TV.allCls`) để chuyển HSK 1 → HSK 2.
 - Luyện nói (10/12/2026): sửa lỗi câu thứ hai trở đi không nhận (mỗi lượt một bộ nghe, bấm câu khác thì đóng lượt cũ, hẹn giờ cứu, Safari nghe từng đoạn rồi mở lại). Cô đã duyệt thiết kế lại Luận Đạo: câu mẫu tô màu từng chữ (đúng xanh, sai đỏ, bấm chữ đỏ nghe lại), nghe Giọng mẫu / Giọng em (ghi âm tại máy, KHÔNG lưu lên máy chủ), chấm 1–3 sao, Nói lại / Câu tiếp; Trò chuyện với YAOYAO dạng nhắn tin, chấm đúng ý theo từ khóa.
 
 ## Ghi chú trò chơi
-- Qua cầu (`guoqiao`) chỉ có **4 hòn đá** (STONES) → mỗi câu tối đa 4 thẻ, mỗi thẻ tối đa 3 chữ. Hộp quà: lưới tự chia theo số hộp (≤8: 2 hàng, 9–12: 3 hàng; sửa 14/12/2026, web Boya chưa chép).
+- Qua cầu (`guoqiao`) chỉ có **4 hòn đá** (STONES) → mỗi câu tối đa 4 thẻ, mỗi thẻ tối đa 3 chữ. Hộp quà: lưới tự chia theo số hộp (≤8: 2 hàng, 9–12: 3 hàng; sửa 14/12/2026, đã chép sang web Boya).
 
 ## Thử nghiệm
 - Chạy thử: `python3 build.py && cd dist && python3 -m http.server 8000`, chụp bằng Playwright.
