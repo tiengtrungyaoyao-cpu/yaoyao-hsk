@@ -405,8 +405,8 @@ const H={
 'khoa-cu':['科举殿','Khoa Cử Điện','Văn chương ứng thí, tài học tranh phong.','Kiểm tra'],
 'thanh-dang':['青灯阁','Thanh Đăng Các','Một ngọn đèn xanh, vạn trang sách mở.','Bài tập về nhà']};
 const GROUPS=[['Trên lớp','cô dẫn dắt',['giang-duong','loi-dai']],
-['Luyện kỹ năng','nghe · nói · đọc · viết · trò chơi',['van-thanh','luan-dao','tang-thu','han-mac','luyen-cong','du-nghe']],
-['Củng cố và kiểm tra','tự học sau buổi',['on-co','cam-nang','khoa-cu','thanh-dang']]];
+['Luyện kỹ năng','nghe · nói · đọc · viết',['van-thanh','luan-dao','tang-thu','han-mac','luyen-cong']],
+['Củng cố và kiểm tra','tự học sau buổi',['on-co','du-nghe','cam-nang','khoa-cu','thanh-dang']]];
 const ORDER=GROUPS.flatMap(g=>g[2]);
 const COUNTED=ORDER.filter(k=>k!=='loi-dai'); // Lôi Đài chơi trên lớp, không tính vào hoa
 /* Khóa đang học: 新HSK教程 2 (HSK 3.0). Thêm cấp khác: đổi BOOK, TOTAL, REV, BOOKI và thư mục content. */
@@ -532,7 +532,7 @@ const lesson=n=>{const d=S.done[n]||[];let i=0;
 const SEE=k=>k!=='loi-dai'||STAFF();   // Lôi Đài chỉ dành cho giáo viên (cô chốt 14/12/2026)
 const hallPage=(n,k)=>{const[z,v,q,t]=H[k],ok=(S.done[n]||[]).includes(k),idx=ORDER.indexOf(k),nx=ORDER.slice(idx+1).find(SEE);
  if(!SEE(k))return `<section class="band"><div class="wrap"><div class="crumb"><a href="#bai-${n}">‹ ${LS(n)}</a></div>${mascot('guide',`Lôi Đài là trò chơi cô dẫn trên lớp. Ở nhà em vào gian <b>${H['du-nghe'][1]}</b> để tự chơi ôn bài nhé.`)}<div class="row"><a class="btn" href="#bai-${n}-du-nghe">Vào ${H['du-nghe'][1]} ›</a></div></div></section>`;
- const body=k==='loi-dai'&&window.YaoGames?YaoGames.hub(n,wordsOf(n),revWords(n),prevLearn(n)?'Ôn '+LS(prevLearn(n)):'',LOIDAI[n]||{},LOIDAI[prevLearn(n)]||{}):k==='du-nghe'&&window.YaoPlay?joinBox()+YaoPlay.render(n):k==='giang-duong'?lecture(n):k==='cam-nang'?notebook(n):k==='thanh-dang'&&HW[n]?homework(n):(window.YaoSkills&&YaoSkills.HALLS.includes(k)&&YaoSkills.render(n,k))||`${mascot('guide',`Gian <b>${v}</b> của ${LS(n)} đang được cô soạn nội dung. Khi có bài, em làm xong và nộp, gian sẽ tự đánh dấu hoàn thành.`)}`;
+ const body=k==='loi-dai'&&window.YaoGames?YaoGames.hub(n,wordsOf(n),revWords(n),prevLearn(n)?'Ôn '+LS(prevLearn(n)):'',LOIDAI[n]||{},LOIDAI[prevLearn(n)]||{}):k==='du-nghe'&&window.YaoPlay?YaoPlay.render(n):k==='giang-duong'?lecture(n):k==='cam-nang'?notebook(n):k==='thanh-dang'&&HW[n]?homework(n):(window.YaoSkills&&YaoSkills.HALLS.includes(k)&&YaoSkills.render(n,k))||`${mascot('guide',`Gian <b>${v}</b> của ${LS(n)} đang được cô soạn nội dung. Khi có bài, em làm xong và nộp, gian sẽ tự đánh dấu hoàn thành.`)}`;
  return `<section class="band"><div class="wrap">
  <div class="crumb"><a href="#bai-${n}">‹ ${LS(n)}</a><span>· ${t}</span></div>
  <div class="hp"><img src="h/${k}.webp" alt=""><div><h1 class="cal">${z}</h1><div class="vi">${v}</div><p class="q">${q}</p>
@@ -953,7 +953,7 @@ if(window.YaoPlay)YaoPlay.init({CONTENT,S:()=>S,save:()=>save(),rerender:()=>rer
  list:n=>(LOIDAI[n]||{}).duNghe||null,index:n=>KEYS.indexOf(String(n)),
  markDone:(n,k,sc)=>{const a=S.done[n]||[];if(a.includes(k)){save();return}const before=status(n);S.done[n]=[...a,k];save();
   if(status(n)==='done'&&before!=='done'){toast(`Chúc mừng! Cây mai ${LS(n)} đã nở rộ.`);burst=120}else toast(`Hoàn thành ${H[k][1]}: ${sc}/100 điểm. Cây mai lớn thêm rồi!`)}});
-if(window.YaoGames)YaoGames.init({sb:typeof sb!=='undefined'?sb:null,get ME(){return ME},STAFF:()=>STAFF(),LS:k=>LS(k),CONTENT:CONTENT});
+if(window.YaoGames)YaoGames.init({sb:typeof sb!=='undefined'?sb:null,get ME(){return ME},STAFF:()=>STAFF(),idx:k=>NUMS.indexOf(String(k)),LS:k=>LS(k),CONTENT:CONTENT});
 addEventListener('hashchange',route);route();loadContent().then(()=>route());
 
 /* ---------- thời tiết theo mùa ---------- */

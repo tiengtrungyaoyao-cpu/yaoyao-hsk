@@ -459,6 +459,8 @@
   }
 
   /* ---------- trang Lôi Đài ---------- */
+  var PHONE_SETS = [['chuangguan', 'duicuo'], ['duicuo', 'bahe'], ['bahe', 'chuangguan']];
+  function phoneIdx(n) { var i = C && C.idx ? C.idx(n) : parseInt(n, 10); return isNaN(i) || i < 0 ? 0 : i; }
   function merge(a, b) { var o = {}; [a || {}, b || {}].forEach(function (x) { Object.keys(x).forEach(function (k) { o[k] = x[k]; }); }); return o; }
   function hubHTML(n, cur, prev, prevLabel, curX, prevX) {
     var group = function (title, sub, words, key) {
@@ -467,7 +469,10 @@
       if (key === 'prev' && !(X.hopqua && X.hopqua.length) && curX && curX.hopqua && curX.hopqua.length) X = merge(X, { hopqua: curX.hopqua });
       var hasOwn = ['hopqua', 'qieshuiguo', 'kantu'].some(function (g) { return X[g] && X[g].length; });
       if ((!words || words.length < 4) && !hasOwn) return '<div class="grp"><b>' + title + '</b><span>' + sub + '</span></div><div class="note">Chưa có từ vựng để chơi. Nội dung sẽ có khi cô soạn xong bài.</div>';
-      return '<div class="grp"><b>' + title + '</b><span>' + sub + (words && words.length ? ' · ' + words.length + ' từ' : '') + '</span></div><div class="gm-cards">' + Object.keys(GAMES).filter(function (g) { return GAMES[g].need ? (X[GAMES[g].need] && X[GAMES[g].need].length) : (words && words.length >= 4); }).map(function (g) {
+      return '<div class="grp"><b>' + title + '</b><span>' + sub + (words && words.length ? ' · ' + words.length + ' từ' : '') + '</span></div><div class="gm-cards">' + Object.keys(GAMES).filter(function (g) {
+        // Trò điện thoại chỉ ở phần Bài mới, mỗi bài 2 trò, đổi theo bài (cô chốt 14/12/2026); đặt riêng bằng loiDai.dienThoai
+        if (GAMES[g].mode === 'phone') { if (key === 'prev') return false; var dt = (curX && curX.dienThoai) || PHONE_SETS[phoneIdx(n) % PHONE_SETS.length]; if (dt.indexOf(g) < 0) return false; }
+        return GAMES[g].need ? (X[GAMES[g].need] && X[GAMES[g].need].length) : (words && words.length >= 4); }).map(function (g) {
         var G = GAMES[g], phone = G.mode === 'phone', can = !phone || C.STAFF();
         return '<div class="gm-gc"><div class="gm-gzh">' + G.zh + '</div><div class="gm-gvi">' + G.vi + '</div><span class="tag" style="background:' + (phone ? 'var(--jade)' : 'var(--red)') + '">' + (phone ? 'Điện thoại' : 'Màn chiếu') + '</span><p>' + G.d + '</p>' +
           (can ? '<button type="button" class="btn' + (phone ? ' jade' : '') + '" data-game="' + g + '|' + key + '">' + (phone ? 'Mở phòng chơi' : 'Chơi') + '</button>' : '<span class="small">Cô mở phòng trên lớp</span>') + '</div>';
