@@ -686,7 +686,7 @@ const NEED=3,PRAC=GROUPS.slice(1).flatMap(g=>g[2]);
 const pracOf=k=>CNT(k).filter(h=>PRAC.includes(h));
 const pracDone=k=>doneOf(k).filter(h=>PRAC.includes(h)).length;
 const needOf=k=>Math.min(NEED,pracOf(k).length);
-const unlocked=k=>{if(!ME||STAFF())return true;if(!canBook())return false;const i=KEYS.indexOf(String(k));return i<=0||pracDone(KEYS[i-1])>=needOf(KEYS[i-1])};
+const unlocked=k=>{if(!ME||STAFF())return true;if(!canBook())return false;const i=KEYS.indexOf(String(k));return i<=PRE.length||pracDone(KEYS[i-1])>=needOf(KEYS[i-1])};   // các buổi phát âm và Bài 1 mở sẵn (cô chốt 14/12/2026)
 const lockPage=n=>{const pv=KEYS[KEYS.indexOf(String(n))-1],nb=!canBook();return `<section class="band"><div class="wrap"><div class="crumb"><a href="#${BOOK}">‹ Mười lăm bài</a></div>
  <div class="lhead">${bud(n,'head')}<div class="t ser"><span class="cal">${LZH(n)}</span>${LS(n)} · chưa mở</div></div>
  ${nb?mascot('guide',`Đạo hữu chưa được mở cuốn <b>${BOOKZH}</b>. Học xong cuốn trước, cô sẽ cấp quyền mở cuốn này. Cần mở sớm thì nhắn cô nhé.`):mascot('guide',`<b>${LS(n)}</b> sẽ tự mở khi em làm xong ít nhất <b>${needOf(pv)} gian</b> phần luyện tập và kiểm tra của <b>${LS(pv)}</b> (đã xong ${pracDone(pv)}/${needOf(pv)}). Học tuần tự để chắc kiến thức nhé!`)}
