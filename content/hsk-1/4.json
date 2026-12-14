@@ -395,16 +395,172 @@
  ],
  "loiDai": {
   "onTap": {
+   "words": [
+    {
+     "h": "人",
+     "p": "rén",
+     "m": "người",
+     "a": "media/4/o3-ren.mp3"
+    },
+    {
+     "h": "的",
+     "p": "de",
+     "m": "của (dùng sau định ngữ)",
+     "a": "media/4/o3-de.mp3"
+    },
+    {
+     "h": "这",
+     "p": "zhè",
+     "m": "này, đây",
+     "a": "media/4/o3-zhe.mp3"
+    },
+    {
+     "h": "谁",
+     "p": "shéi",
+     "m": "ai",
+     "a": "media/4/o3-shei.mp3"
+    },
+    {
+     "h": "女朋友",
+     "p": "nǚpéngyou",
+     "m": "bạn gái, người yêu",
+     "a": "media/4/o3-nvpengyou.mp3"
+    },
+    {
+     "h": "哪",
+     "p": "nǎ",
+     "m": "nào",
+     "a": "media/4/o3-na.mp3"
+    },
+    {
+     "h": "国",
+     "p": "guó",
+     "m": "quốc gia, đất nước",
+     "a": "media/4/o3-guo.mp3"
+    },
+    {
+     "h": "她",
+     "p": "tā",
+     "m": "cô ấy, chị ấy, bạn ấy",
+     "a": "media/4/o3-ta.mp3"
+    },
+    {
+     "h": "喂",
+     "p": "wèi",
+     "m": "a lô",
+     "a": "media/4/o3-wei.mp3"
+    },
+    {
+     "h": "姐姐",
+     "p": "jiějie",
+     "m": "chị gái",
+     "a": "media/4/o3-jiejie.mp3"
+    },
+    {
+     "h": "工作",
+     "p": "gōngzuò",
+     "m": "công việc",
+     "a": "media/4/o3-gongzuo.mp3"
+    },
+    {
+     "h": "还",
+     "p": "hái",
+     "m": "vẫn",
+     "a": "media/4/o3-hai.mp3"
+    },
+    {
+     "h": "忙",
+     "p": "máng",
+     "m": "bận, bận rộn",
+     "a": "media/4/o3-mang.mp3"
+    },
+    {
+     "h": "吗",
+     "p": "ma",
+     "m": "… phải không? (cuối câu hỏi)",
+     "a": "media/4/o3-ma.mp3"
+    },
+    {
+     "h": "对",
+     "p": "duì",
+     "m": "đúng",
+     "a": "media/4/o3-dui.mp3"
+    },
+    {
+     "h": "太",
+     "p": "tài",
+     "m": "quá, lắm",
+     "a": "media/4/o3-tai.mp3"
+    },
+    {
+     "h": "我们",
+     "p": "wǒmen",
+     "m": "chúng tôi, chúng ta",
+     "a": "media/4/o3-women.mp3"
+    },
+    {
+     "h": "想",
+     "p": "xiǎng",
+     "m": "nhớ",
+     "a": "media/4/o3-xiang.mp3"
+    },
+    {
+     "h": "中国",
+     "p": "Zhōngguó",
+     "m": "Trung Quốc",
+     "a": "media/4/o3-zhongguo.mp3"
+    },
+    {
+     "h": "法国",
+     "p": "Fǎguó",
+     "m": "Pháp",
+     "a": "media/4/o3-faguo.mp3"
+    },
+    {
+     "h": "中文",
+     "p": "Zhōngwén",
+     "m": "tiếng Trung Quốc",
+     "a": "media/4/o3-zhongwen.mp3"
+    },
+    {
+     "h": "泰国",
+     "p": "Tàiguó",
+     "m": "Thái Lan",
+     "a": "media/4/o3-taiguo.mp3"
+    }
+   ],
    "kantu": [
+    {
+     "img": "content/hsk-1/media/4/cac-nuoc.webp",
+     "opts": [
+      "人",
+      "国",
+      "这",
+      "哪"
+     ],
+     "ans": 1,
+     "fb": "国  guó · quốc gia, đất nước"
+    },
+    {
+     "img": "content/hsk-1/media/4/nv-yaoyao.webp",
+     "opts": [
+      "她",
+      "的",
+      "人",
+      "想"
+     ],
+     "ans": 2,
+     "fb": "人  rén · người"
+    },
     {
      "m": "ai",
      "opts": [
       "哪",
-      "谁",
       "这",
-      "她"
+      "她",
+      "谁"
      ],
-     "ans": 1,
+     "ans": 3,
      "fb": "谁  shéi · ai"
     },
     {
@@ -419,47 +575,58 @@
      "fb": "哪  nǎ · nào"
     },
     {
-     "m": "cô ấy, chị ấy",
+     "m": "cô ấy, chị ấy, bạn ấy",
      "opts": [
       "他",
       "你",
-      "我",
-      "她"
+      "她",
+      "我"
      ],
-     "ans": 3,
-     "fb": "她  tā · cô ấy"
+     "ans": 2,
+     "fb": "她  tā · cô ấy, chị ấy"
     },
     {
      "m": "chị gái",
      "opts": [
-      "妈妈",
       "姐姐",
+      "妈妈",
       "女朋友",
-      "妹妹"
+      "老师"
      ],
-     "ans": 1,
+     "ans": 0,
      "fb": "姐姐  jiějie · chị gái"
     },
     {
-     "m": "công việc, làm việc",
+     "m": "bạn gái, người yêu",
      "opts": [
-      "工作",
+      "同学",
+      "姐姐",
+      "女朋友",
+      "老师"
+     ],
+     "ans": 2,
+     "fb": "女朋友  nǚpéngyou · bạn gái"
+    },
+    {
+     "m": "công việc",
+     "opts": [
       "中文",
+      "工作",
       "老师",
       "同学"
      ],
-     "ans": 0,
+     "ans": 1,
      "fb": "工作  gōngzuò · công việc"
     },
     {
-     "m": "bận",
+     "m": "bận, bận rộn",
      "opts": [
       "想",
       "太",
-      "忙",
-      "对"
+      "对",
+      "忙"
      ],
-     "ans": 2,
+     "ans": 3,
      "fb": "忙  máng · bận"
     },
     {
@@ -474,15 +641,26 @@
      "fb": "想  xiǎng · nhớ"
     },
     {
-     "m": "bạn gái",
+     "m": "vẫn",
      "opts": [
-      "同学",
-      "姐姐",
-      "老师",
-      "女朋友"
+      "还",
+      "太",
+      "对",
+      "吗"
      ],
-     "ans": 3,
-     "fb": "女朋友  nǚpéngyou · bạn gái"
+     "ans": 0,
+     "fb": "还  hái · vẫn"
+    },
+    {
+     "m": "Thái Lan",
+     "opts": [
+      "中国",
+      "法国",
+      "泰国",
+      "中文"
+     ],
+     "ans": 2,
+     "fb": "泰国  Tàiguó · Thái Lan"
     }
    ],
    "qieshuiguo": [
@@ -533,7 +711,7 @@
      "fb": "这是谁？"
     },
     {
-     "prompt": "我＿＿中文老师是中国人。",
+     "prompt": "白家月＿＿中文老师是中国人。",
      "fruits": [
       {
        "t": "是",
@@ -553,10 +731,10 @@
       }
      ],
      "ans": 3,
-     "fb": "我的中文老师是中国人。"
+     "fb": "白家月的中文老师是中国人。"
     },
     {
-     "prompt": "你工作忙＿＿？",
+     "prompt": "你是中国人＿＿？",
      "fruits": [
       {
        "t": "吗",
@@ -576,18 +754,60 @@
       }
      ],
      "ans": 0,
-     "fb": "你工作忙吗？"
+     "fb": "你是中国人吗？"
+    },
+    {
+     "prompt": "我＿＿是法国人。(Tôi không phải người Pháp.)",
+     "fruits": [
+      {
+       "t": "也",
+       "f": "cam"
+      },
+      {
+       "t": "不",
+       "f": "duahau"
+      },
+      {
+       "t": "很",
+       "f": "chuoi"
+      },
+      {
+       "t": "太",
+       "f": "kiwi"
+      }
+     ],
+     "ans": 1,
+     "fb": "我不是法国人。"
+    },
+    {
+     "prompt": "你工作＿＿忙吗？(vẫn bận à?)",
+     "fruits": [
+      {
+       "t": "太",
+       "f": "kiwi"
+      },
+      {
+       "t": "想",
+       "f": "tao"
+      },
+      {
+       "t": "还",
+       "f": "cam"
+      },
+      {
+       "t": "对",
+       "f": "dao"
+      }
+     ],
+     "ans": 2,
+     "fb": "你工作还忙吗？"
     },
     {
      "prompt": "我不＿＿忙。(Tôi không bận lắm.)",
      "fruits": [
       {
        "t": "还",
-       "f": "kiwi"
-      },
-      {
-       "t": "太",
-       "f": "duahau"
+       "f": "chuoi"
       },
       {
        "t": "很",
@@ -596,10 +816,37 @@
       {
        "t": "想",
        "f": "tao"
+      },
+      {
+       "t": "太",
+       "f": "duahau"
       }
      ],
-     "ans": 1,
+     "ans": 3,
      "fb": "我不太忙。"
+    },
+    {
+     "prompt": "我们很＿＿你。(nhớ)",
+     "fruits": [
+      {
+       "t": "想",
+       "f": "dao"
+      },
+      {
+       "t": "忙",
+       "f": "kiwi"
+      },
+      {
+       "t": "对",
+       "f": "cam"
+      },
+      {
+       "t": "喂",
+       "f": "tao"
+      }
+     ],
+     "ans": 0,
+     "fb": "我们很想你。"
     }
    ],
    "hopqua": [
@@ -617,12 +864,17 @@
      "a": "我的中文老师是……人。"
     },
     {
-     "q": "你工作忙吗？",
-     "p": "Nǐ gōngzuò máng ma?",
-     "a": "我很忙。/ 我不太忙。"
+     "q": "你是中国人吗？",
+     "p": "Nǐ shì Zhōngguó rén ma?",
+     "a": "不是，我是越南人。"
     },
     {
      "star": 2
+    },
+    {
+     "q": "你工作忙吗？",
+     "p": "Nǐ gōngzuò máng ma?",
+     "a": "我很忙。/ 我不太忙。"
     },
     {
      "q": "“Tôi không phải người Pháp.” nói thế nào?",
@@ -630,12 +882,17 @@
      "a": "我不是法国人。"
     },
     {
-     "q": "“Chúng tôi rất nhớ bạn.” nói thế nào?",
+     "q": "“Đây là chị gái tôi.” nói thế nào?",
      "p": "",
-     "a": "我们很想你。"
+     "a": "这是我姐姐。"
     },
     {
      "star": 3
+    },
+    {
+     "q": "“Chúng tôi rất nhớ bạn.” nói thế nào?",
+     "p": "",
+     "a": "我们很想你。"
     }
    ],
    "guoqiao": [
@@ -661,6 +918,15 @@
     },
     {
      "tiles": [
+      "这是",
+      "我的",
+      "女朋友"
+     ],
+     "p": "Zhè shì wǒ de nǚpéngyou.",
+     "vi": "Đây là bạn gái của tôi."
+    },
+    {
+     "tiles": [
       "你",
       "工作",
       "还",
@@ -668,6 +934,16 @@
      ],
      "p": "Nǐ gōngzuò hái máng ma?",
      "vi": "Công việc của em vẫn bận à?"
+    },
+    {
+     "tiles": [
+      "我",
+      "不",
+      "太",
+      "忙"
+     ],
+     "p": "Wǒ bú tài máng.",
+     "vi": "Tôi không bận lắm."
     },
     {
      "tiles": [

@@ -480,6 +480,8 @@ const nextHall=n=>HV(n).find(k=>k!=='loi-dai'&&!(S.done[n]||[]).includes(k))||'c
 
 const wordsOf=k=>{if(!k)return [];if(VOCAB[k])return VOCAB[k];const r=revOf(k);if(r){const hi=r[4],lo=r[5];let out=[];for(let i=lo;i<=hi;i++)out=out.concat(wordsOf(String(i)));return out}if(isFinal(k)){let out=[];NUMS.forEach(i=>{out=out.concat(VOCAB[i]||[])});return out}return (NOTE[k]&&NOTE[k].vocab||[]).map(v=>({h:v[0],p:v[1],m:v[2]}))};
 const prevLearn=k=>{let p=prevK(k);while(p&&revOf(p))p=prevK(p);return p};
+// Lôi Đài phần Ôn tập: từ của bài trước; bài trước chưa lên web thì dùng loiDai.onTap.words soạn sẵn trong bài này
+const revWords=n=>{const w=wordsOf(prevLearn(n));return w.length?w:(((LOIDAI[n]||{}).onTap||{}).words||[])};
 const joinBox=()=>`<form class="gm-join" id="gmJoin"><div><b>擂台 · Vào phòng chơi</b><span>Nhập mã phòng cô đưa trên màn chiếu</span></div><input id="gmCode" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="Mã 4 số" aria-label="Mã phòng" required><button class="btn jade" type="submit">Vào phòng</button></form>`;
 const home=()=>{const f=finished(),r=rank(),nr=nextRank();
  const L=S.last||{n:KEYS[0],k:'giang-duong'};const ln=KEYS.includes(String(L.n))?String(L.n):KEYS[0],lk=nextHall(ln);
@@ -525,7 +527,7 @@ const lesson=n=>{const d=S.done[n]||[];let i=0;
 </div></section>`};
 
 const hallPage=(n,k)=>{const[z,v,q,t]=H[k],ok=(S.done[n]||[]).includes(k),idx=ORDER.indexOf(k),nx=ORDER[idx+1];
- const body=k==='loi-dai'&&window.YaoGames?YaoGames.hub(n,wordsOf(n),wordsOf(prevLearn(n)),prevLearn(n)?'Ôn '+LS(prevLearn(n)):'',LOIDAI[n]||{},LOIDAI[prevLearn(n)]||{}):k==='giang-duong'?lecture(n):k==='cam-nang'?notebook(n):k==='thanh-dang'&&HW[n]?homework(n):(window.YaoSkills&&YaoSkills.HALLS.includes(k)&&YaoSkills.render(n,k))||`${mascot('guide',`Gian <b>${v}</b> của ${LS(n)} đang được cô soạn nội dung. Khi có bài, em làm xong và nộp, gian sẽ tự đánh dấu hoàn thành.`)}`;
+ const body=k==='loi-dai'&&window.YaoGames?YaoGames.hub(n,wordsOf(n),revWords(n),prevLearn(n)?'Ôn '+LS(prevLearn(n)):'',LOIDAI[n]||{},LOIDAI[prevLearn(n)]||{}):k==='giang-duong'?lecture(n):k==='cam-nang'?notebook(n):k==='thanh-dang'&&HW[n]?homework(n):(window.YaoSkills&&YaoSkills.HALLS.includes(k)&&YaoSkills.render(n,k))||`${mascot('guide',`Gian <b>${v}</b> của ${LS(n)} đang được cô soạn nội dung. Khi có bài, em làm xong và nộp, gian sẽ tự đánh dấu hoàn thành.`)}`;
  return `<section class="band"><div class="wrap">
  <div class="crumb"><a href="#bai-${n}">‹ ${LS(n)}</a><span>· ${t}</span></div>
  <div class="hp"><img src="h/${k}.webp" alt=""><div><h1 class="cal">${z}</h1><div class="vi">${v}</div><p class="q">${q}</p>
@@ -891,7 +893,7 @@ app.addEventListener('change',e=>{if(e.target.id==='th_f'){TQ.f=e.target.value;T
 app.addEventListener('input',e=>{const n=e.target.dataset.lnk;if(!n)return;const w=hwOf(n);w.ans=w.ans||{};const v=e.target.value.trim();if(v&&/^https:\/\//.test(v))w.ans._link=v.slice(0,300);else delete w.ans._link;save()});
 app.addEventListener('change',e=>{const n=e.target.dataset.photo;if(!n)return;const f=e.target.files[0];if(!f)return;const img=new Image(),u=URL.createObjectURL(f);img.onload=()=>{const sc=Math.min(1,900/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=img.width*sc;c.height=img.height*sc;c.getContext('2d').drawImage(img,0,0,c.width,c.height);hwOf(n).photo=c.toDataURL('image/jpeg',.72);URL.revokeObjectURL(u);save();rerender()};img.src=u});
 app.addEventListener('submit',e=>{if(e.target.id==='gmJoin'){e.preventDefault();const c=(document.getElementById('gmCode').value||'').replace(/\D/g,'');if(c.length===4&&window.YaoGames)YaoGames.join(c);return}});
-app.addEventListener('click',e=>{const b=e.target.closest('[data-game]');if(!b||!window.YaoGames)return;const[g,which]=b.dataset.game.split('|');const m=location.hash.match(/^#bai-(p\d|r\d|x\d|kt|\d+)-loi-dai$/);if(!m)return;const n=m[1],k=which==='prev'?prevLearn(n):n;const X=which==='prev'?Object.assign({},LOIDAI[k]||{},(LOIDAI[n]||{}).onTap||{}):(LOIDAI[n]||{});YaoGames.start(g,wordsOf(k),LS(k),X)});
+app.addEventListener('click',e=>{const b=e.target.closest('[data-game]');if(!b||!window.YaoGames)return;const[g,which]=b.dataset.game.split('|');const m=location.hash.match(/^#bai-(p\d|r\d|x\d|kt|\d+)-loi-dai$/);if(!m)return;const n=m[1],k=which==='prev'?prevLearn(n):n;const X=which==='prev'?Object.assign({},LOIDAI[k]||{},(LOIDAI[n]||{}).onTap||{}):(LOIDAI[n]||{});YaoGames.start(g,which==='prev'?revWords(n):wordsOf(k),LS(k),X)});
 app.addEventListener('submit',e=>{const g=e.target.dataset.grade;if(g){e.preventDefault();const w=hwOf(g);w.ret={score:e.target.querySelector('#gs').value.trim(),note:e.target.querySelector('#gn').value.trim()};save();toast('Đã trả bài cho học viên.');rerender();return}});
 app.addEventListener('submit',e=>{if(e.target.id!=='nameForm')return;e.preventDefault();const v=document.getElementById('nm').value.trim(),c=document.getElementById('cls').value.trim().toUpperCase();if(v&&c){S.name=v;S.cls=c;save();rerender()}});
 app.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||!CLOUD)return;
