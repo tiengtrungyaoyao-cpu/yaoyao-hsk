@@ -32,11 +32,11 @@ stamp=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7)))
 build=stamp.strftime('%d/%m %H:%M')+' · '+ref
 p=os.path.join(dist,'index.html');html=open(p,encoding='utf-8').read().replace('__BUILD__',build)
 # chống trình duyệt giữ bản cũ: gắn mã phiên bản vào tệp js/css
-for f in ['presenter.js','games.js','skills.js','games.css','skills.css']:
+for f in ['presenter.js','games.js','skills.js','games.css','skills.css','play.js','play.css']:
     html=html.replace('"'+f+'"','"'+f+'?v='+(ref or 'x')+stamp.strftime('%m%d%H%M')+'"')
 open(p,'w',encoding='utf-8').write(html)
 for d in ['img','h','m','icons','content','fonts','g','lib']: shutil.copytree(os.path.join(root,d),os.path.join(dist,d))
-for f in ['supabase.js','manifest.webmanifest','presenter.js','games.js','games.css','skills.js','skills.css']: shutil.copy(os.path.join(root,f),dist)
+for f in ['supabase.js','manifest.webmanifest','presenter.js','games.js','games.css','skills.js','skills.css','play.js','play.css']: shutil.copy(os.path.join(root,f),dist)
 # tiêu đề cache cho Cloudflare Pages
 open(os.path.join(dist,'_headers'),'w').write('''/index.html
   Cache-Control: no-cache

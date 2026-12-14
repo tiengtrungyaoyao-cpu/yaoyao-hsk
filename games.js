@@ -8,7 +8,7 @@
   var shuffle = function (a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; };
   var TEAMS = [['青龙', 'Thanh Long', '#2f7d70'], ['朱雀', 'Chu Tước', '#b02a22'], ['白虎', 'Bạch Hổ', '#6b7a8f'], ['玄武', 'Huyền Vũ', '#3d3a8c']];
   var GAMES = {
-    hopqua: { zh: '开礼物', vi: 'Mở hộp quà', mode: 'screen', need: 'hopqua', d: 'Chọn một hộp quà, trả lời câu hỏi bên trong. Có hộp may mắn được thưởng sao ⭐ (tích sao đổi quà).' },
+    hopqua: { zh: '开礼物', vi: 'Mở hộp quà', mode: 'screen', need: 'hopqua', d: 'Chọn một hộp quà, trả lời câu hỏi ôn bài cũ. Có hộp 1 sao, hộp 2 sao ⭐, hộp Qua lượt và hộp Gọi bạn khác.' },
     qieshuiguo: { zh: '切水果', vi: 'Chém hoa quả', mode: 'screen', need: 'qieshuiguo', d: 'Đọc yêu cầu, chém đúng quả có từ đúng. Chém sai thì thử lại.' },
     kantu: { zh: '看图选词', vi: 'Nhìn hình chọn từ', mode: 'screen', need: 'kantu', d: 'Nhìn hình hoặc đọc nghĩa, chọn từ đúng trong 4 đáp án A B C D.' },
     guoqiao: { zh: '过桥', vi: 'Qua cầu', mode: 'screen', need: 'guoqiao', d: 'Chọn hòn đá theo đúng thứ tự câu để YAOYAO bước qua cầu. Sai thì YAOYAO rơi về đầu cầu.' },
@@ -124,7 +124,13 @@
   }
 
   /* ---------- 开礼物 Mở hộp quà (màn chiếu) ---------- */
-  function hopqua(list, label) {
+  function hopqua(raw, label) {
+    // Cô chốt 14/12/2026: chỉ giữ 2 hộp sao (một hộp 1 sao, một hộp 2 sao), thêm 1 hộp Qua lượt và 1 hộp Gọi bạn khác
+    var qs = (raw || []).filter(function (x) { return x && x.q; }), list = qs.slice();
+    if (qs.length) {
+      var sp = [{ star: 1 }, { skip: 1 }, { star: 2 }, { call: 1 }], L = qs.length + sp.length;
+      sp.forEach(function (x, i) { list.splice(Math.min(list.length, Math.round((i + 1) * L / (sp.length + 1)) - 1), 0, x); });
+    }
     var body = openArena('开礼物 · Mở hộp quà · ' + esc(label));
     var S = { open: {}, cur: -1, show: false };
     var stars = function (n) { return new Array(n + 1).join('⭐'); };
@@ -134,10 +140,12 @@
         '<div class="gq-head"><b>Mở hộp quà</b> · Chọn một hộp, trả lời câu hỏi bên trong. Hộp may mắn được thưởng sao!</div>' +
         '<div class="hq-grid" style="' + (function () { var r = list.length <= 6 ? 2 : list.length <= 8 ? 2 : 3, c = Math.max(3, Math.ceil(list.length / r)); return 'grid-template-columns:repeat(' + c + ',1fr);grid-template-rows:repeat(' + r + ',1fr)'; })() + '">' + list.map(function (x, k) {
           var o = S.open[k];
-          return '<button type="button" class="hq-box' + (o ? ' done' : '') + '" data-hq="' + k + '"><img src="g/hopqua.webp" alt=""><span>' + (k + 1) + '</span>' + (o ? '<i>' + (x.star ? stars(x.star) : '✓') + '</i>' : '') + '</button>';
+          return '<button type="button" class="hq-box' + (o ? ' done' : '') + '" data-hq="' + k + '"><img src="g/hopqua.webp" alt=""><span>' + (k + 1) + '</span>' + (o ? '<i>' + (x.star ? stars(x.star) : x.skip ? '⏭' : x.call ? '📣' : '✓') + '</i>' : '') + '</button>';
         }).join('') + '</div>' +
         (it ? '<div class="hq-pop' + (it.star ? ' win' : '') + '">' + (it.star
           ? '<img src="g/phao-giay.webp" alt="" class="hq-conf"><img src="m/toss.webp" alt="" class="hq-yy"><div class="hq-star">🎉 +' + it.star + ' ⭐</div><div class="hq-sub">Hộp may mắn! Được cộng ' + it.star + ' ngôi sao.</div>'
+          : it.skip ? '<img src="m/sad.webp" alt="" class="hq-yy"><div class="hq-star">⏭ Qua lượt</div><div class="hq-sub">Ôi, mất lượt rồi! Mời bạn tiếp theo chọn hộp.</div>'
+          : it.call ? '<img src="m/fist.webp" alt="" class="hq-yy"><div class="hq-star">📣 Gọi bạn khác</div><div class="hq-sub">Em được chọn một bạn khác trả lời thay. Bạn ấy trả lời đúng thì cả hai cùng được khen!</div>'
           : '<div class="hq-q">' + esc(it.q) + '</div>' + (it.p ? '<div class="hq-p">' + esc(it.p) + '</div>' : '') +
             (S.show ? '<div class="hq-a">' + esc(it.a) + '</div>' : '<button type="button" class="gm-opt" data-hqa="1">Xem gợi ý trả lời</button>')) +
           '<button type="button" class="gm-go" data-hqc="1">Chọn hộp khác</button></div>' : '') +
@@ -145,7 +153,7 @@
     };
     arena.onbtn = function (b) {
       var d = b.dataset;
-      if (d.hq != null) { var k = +d.hq; if (S.open[k]) return; S.open[k] = 1; S.cur = k; S.show = false; if (list[k].star) { snd('gong'); } else snd('drum'); draw(); }
+      if (d.hq != null) { var k = +d.hq; if (S.open[k]) return; S.open[k] = 1; S.cur = k; S.show = false; if (list[k].star) { snd('gong'); } else if (list[k].skip) snd('no'); else snd('drum'); draw(); }
       else if (d.hqa) { S.show = true; snd('ok'); draw(); }
       else if (d.hqc) { S.cur = -1; draw(); }
       else if (d.hqr) { S.open = {}; S.cur = -1; draw(); }
@@ -454,7 +462,9 @@
   function merge(a, b) { var o = {}; [a || {}, b || {}].forEach(function (x) { Object.keys(x).forEach(function (k) { o[k] = x[k]; }); }); return o; }
   function hubHTML(n, cur, prev, prevLabel, curX, prevX) {
     var group = function (title, sub, words, key) {
-      var X = key === 'prev' ? merge(prevX, (curX || {}).onTap) : (curX || {});
+      var X = key === 'prev' ? merge(prevX, (curX || {}).onTap) : merge(curX, { hopqua: [] });
+      // Hộp quà cố định ở phần Ôn tập (cô chốt 14/12/2026): câu hỏi ôn bài trước; bài trước chưa có thì lấy câu của bài này
+      if (key === 'prev' && !(X.hopqua && X.hopqua.length) && curX && curX.hopqua && curX.hopqua.length) X = merge(X, { hopqua: curX.hopqua });
       var hasOwn = ['hopqua', 'qieshuiguo', 'kantu'].some(function (g) { return X[g] && X[g].length; });
       if ((!words || words.length < 4) && !hasOwn) return '<div class="grp"><b>' + title + '</b><span>' + sub + '</span></div><div class="note">Chưa có từ vựng để chơi. Nội dung sẽ có khi cô soạn xong bài.</div>';
       return '<div class="grp"><b>' + title + '</b><span>' + sub + (words && words.length ? ' · ' + words.length + ' từ' : '') + '</span></div><div class="gm-cards">' + Object.keys(GAMES).filter(function (g) { return GAMES[g].need ? (X[GAMES[g].need] && X[GAMES[g].need].length) : (words && words.length >= 4); }).map(function (g) {

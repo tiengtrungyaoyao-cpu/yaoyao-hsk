@@ -4,6 +4,7 @@
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="games.css">
 <link rel="stylesheet" href="skills.css">
+<link rel="stylesheet" href="play.css">
 <link rel="stylesheet" href="fonts/kai/kai.css">
 <link href="https://fonts.googleapis.com/css2?family=Rokkitt:wght@400;700&family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@500;700&family=Noto+Serif:wght@600;700&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -386,6 +387,7 @@ footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px;display
 <script src="presenter.js"></script>
 <script src="games.js"></script>
 <script src="skills.js"></script>
+<script src="play.js"></script>
 <script>
 {
 /* ---------- dữ liệu ---------- */
@@ -398,11 +400,12 @@ const H={
 'tang-thu':['藏书阁','Tàng Thư Các','Nghìn trang sách quý, vạn điều tinh hoa.','Luyện đọc'],
 'han-mac':['翰墨轩','Hàn Mặc Hiên','Mực thơm lưu dấu, nét bút thành văn.','Luyện viết'],
 'luyen-cong':['练功场','Luyện Công Trường','Mài chữ như mài kiếm, luyện tâm như luyện công.','Luyện tập'],
+'du-nghe':['游艺苑','Du Nghệ Uyển','Vừa chơi vừa học, ôn bài mà chẳng chán.','Trò chơi ôn tập'],
 'cam-nang':['锦囊','Cẩm Nang','Gói ghém tinh hoa, mang về tri thức.','Tổng kết bài'],
 'khoa-cu':['科举殿','Khoa Cử Điện','Văn chương ứng thí, tài học tranh phong.','Kiểm tra'],
 'thanh-dang':['青灯阁','Thanh Đăng Các','Một ngọn đèn xanh, vạn trang sách mở.','Bài tập về nhà']};
 const GROUPS=[['Trên lớp','cô dẫn dắt',['giang-duong','loi-dai']],
-['Luyện kỹ năng','nghe · nói · đọc · viết',['van-thanh','luan-dao','tang-thu','han-mac','luyen-cong']],
+['Luyện kỹ năng','nghe · nói · đọc · viết · trò chơi',['van-thanh','luan-dao','tang-thu','han-mac','luyen-cong','du-nghe']],
 ['Củng cố và kiểm tra','tự học sau buổi',['on-co','cam-nang','khoa-cu','thanh-dang']]];
 const ORDER=GROUPS.flatMap(g=>g[2]);
 const COUNTED=ORDER.filter(k=>k!=='loi-dai'); // Lôi Đài chơi trên lớp, không tính vào hoa
@@ -522,16 +525,18 @@ const lesson=n=>{const d=S.done[n]||[];let i=0;
  <div class="crumb"><a href="#${BOOK}">‹ Mười lăm bài</a></div>
  <div class="lhead">${bud(n,'head')}<div class="t ser"><span class="cal">${LZH(n)}</span>${spec(n)?(preOf(n)?'Nhập môn':LS(n)):'Bài '+n}</div><div style="color:var(--soft)">${doneOf(n).length}/${CNT(n).length} gian xong · ${spec(n)?LN(n):(TITLES[n]||'Tên bài sẽ cập nhật')}${POINTS[n]?`<br><span class="zh" style="font-size:16px">小语讲堂：${POINTS[n].map(esc).join(' · ')}</span>`:''}</div></div>
  ${status(n)==='done'?mascot('congrats',`Chúc mừng! Cây mai <b>${LS(n)}</b> đã nở rộ. Vào Cẩm Nang ôn lại${nextK(n)?`, hoặc sang ${LS(nextK(n))}`:''}.`):status(n)==='doing'?mascot('cheer',LINES.cheer()):mascot('guide',LINES.guide())}
- ${GROUPS.map(([g,s,ks])=>[g,s,ks.filter(x=>HV(n).includes(x))]).filter(x=>x[2].length).map(([g,s,ks])=>`<div class="grp"><b>${g}</b><span>${s}</span></div><div class="halls">${ks.map(k=>{i++;const[z,v,q,t]=H[k],ok=d.includes(k);return `<a class="hall${ok?' done':''}" href="#bai-${n}-${k}"><span class="step">${ok?'✓':i}</span>${window.YaoSkills&&YaoSkills.score(n,k)&&YaoSkills.score(n,k).best!=null?`<span class="sc">${YaoSkills.score(n,k).best}</span>`:''}<img src="h/${k}.webp" alt="" loading="lazy"><span class="zhn">${z}</span><span class="vi">${v}</span><span class="q">${q}</span><span class="tag">${t}</span></a>`}).join('')}</div>`).join('')}
+ ${GROUPS.map(([g,s,ks])=>[g,s,ks.filter(x=>HV(n).includes(x)&&SEE(x))]).filter(x=>x[2].length).map(([g,s,ks])=>`<div class="grp"><b>${g}</b><span>${s}</span></div><div class="halls">${ks.map(k=>{i++;const[z,v,q,t]=H[k],ok=d.includes(k);return `<a class="hall${ok?' done':''}" href="#bai-${n}-${k}"><span class="step">${ok?'✓':i}</span>${window.YaoSkills&&YaoSkills.score(n,k)&&YaoSkills.score(n,k).best!=null?`<span class="sc">${YaoSkills.score(n,k).best}</span>`:k==='du-nghe'&&window.YaoPlay&&YaoPlay.score(n)!=null?`<span class="sc">${YaoPlay.score(n)}</span>`:''}<img src="h/${k}.webp" alt="" loading="lazy"><span class="zhn">${z}</span><span class="vi">${v}</span><span class="q">${q}</span><span class="tag">${t}</span></a>`}).join('')}</div>`).join('')}
  <div class="pager">${prevK(n)?`<a href="#bai-${prevK(n)}">‹ ${LS(prevK(n))}</a>`:'<span></span>'}${nextK(n)?`<a href="#bai-${nextK(n)}">${LS(nextK(n))} ›</a>`:''}</div>
 </div></section>`};
 
-const hallPage=(n,k)=>{const[z,v,q,t]=H[k],ok=(S.done[n]||[]).includes(k),idx=ORDER.indexOf(k),nx=ORDER[idx+1];
- const body=k==='loi-dai'&&window.YaoGames?YaoGames.hub(n,wordsOf(n),revWords(n),prevLearn(n)?'Ôn '+LS(prevLearn(n)):'',LOIDAI[n]||{},LOIDAI[prevLearn(n)]||{}):k==='giang-duong'?lecture(n):k==='cam-nang'?notebook(n):k==='thanh-dang'&&HW[n]?homework(n):(window.YaoSkills&&YaoSkills.HALLS.includes(k)&&YaoSkills.render(n,k))||`${mascot('guide',`Gian <b>${v}</b> của ${LS(n)} đang được cô soạn nội dung. Khi có bài, em làm xong và nộp, gian sẽ tự đánh dấu hoàn thành.`)}`;
+const SEE=k=>k!=='loi-dai'||STAFF();   // Lôi Đài chỉ dành cho giáo viên (cô chốt 14/12/2026)
+const hallPage=(n,k)=>{const[z,v,q,t]=H[k],ok=(S.done[n]||[]).includes(k),idx=ORDER.indexOf(k),nx=ORDER.slice(idx+1).find(SEE);
+ if(!SEE(k))return `<section class="band"><div class="wrap"><div class="crumb"><a href="#bai-${n}">‹ ${LS(n)}</a></div>${mascot('guide',`Lôi Đài là trò chơi cô dẫn trên lớp. Ở nhà em vào gian <b>${H['du-nghe'][1]}</b> để tự chơi ôn bài nhé.`)}<div class="row"><a class="btn" href="#bai-${n}-du-nghe">Vào ${H['du-nghe'][1]} ›</a></div></div></section>`;
+ const body=k==='loi-dai'&&window.YaoGames?YaoGames.hub(n,wordsOf(n),revWords(n),prevLearn(n)?'Ôn '+LS(prevLearn(n)):'',LOIDAI[n]||{},LOIDAI[prevLearn(n)]||{}):k==='du-nghe'&&window.YaoPlay?joinBox()+YaoPlay.render(n):k==='giang-duong'?lecture(n):k==='cam-nang'?notebook(n):k==='thanh-dang'&&HW[n]?homework(n):(window.YaoSkills&&YaoSkills.HALLS.includes(k)&&YaoSkills.render(n,k))||`${mascot('guide',`Gian <b>${v}</b> của ${LS(n)} đang được cô soạn nội dung. Khi có bài, em làm xong và nộp, gian sẽ tự đánh dấu hoàn thành.`)}`;
  return `<section class="band"><div class="wrap">
  <div class="crumb"><a href="#bai-${n}">‹ ${LS(n)}</a><span>· ${t}</span></div>
  <div class="hp"><img src="h/${k}.webp" alt=""><div><h1 class="cal">${z}</h1><div class="vi">${v}</div><p class="q">${q}</p>
- <div class="row">${k==='loi-dai'||(k==='thanh-dang'&&HW[n])||(window.YaoSkills&&YaoSkills.has(n,k))?'':`<button class="btn${ok?' ghost':''}" type="button" data-mark="${n}|${k}">${ok?'✓ Đã hoàn thành · bỏ đánh dấu':'Đánh dấu hoàn thành'}</button>`}${nx?`<a class="btn ghost" href="#bai-${n}-${nx}">Gian tiếp: ${H[nx][1]} ›</a>`:''}</div></div></div>
+ <div class="row">${k==='loi-dai'||(k==='thanh-dang'&&HW[n])||(window.YaoSkills&&YaoSkills.has(n,k))||(k==='du-nghe'&&window.YaoPlay&&YaoPlay.has(n))?'':`<button class="btn${ok?' ghost':''}" type="button" data-mark="${n}|${k}">${ok?'✓ Đã hoàn thành · bỏ đánh dấu':'Đánh dấu hoàn thành'}</button>`}${nx?`<a class="btn ghost" href="#bai-${n}-${nx}">Gian tiếp: ${H[nx][1]} ›</a>`:''}</div></div></div>
  ${body}
 </div></section>`};
 
@@ -893,7 +898,7 @@ app.addEventListener('change',e=>{if(e.target.id==='th_f'){TQ.f=e.target.value;T
 app.addEventListener('input',e=>{const n=e.target.dataset.lnk;if(!n)return;const w=hwOf(n);w.ans=w.ans||{};const v=e.target.value.trim();if(v&&/^https:\/\//.test(v))w.ans._link=v.slice(0,300);else delete w.ans._link;save()});
 app.addEventListener('change',e=>{const n=e.target.dataset.photo;if(!n)return;const f=e.target.files[0];if(!f)return;const img=new Image(),u=URL.createObjectURL(f);img.onload=()=>{const sc=Math.min(1,900/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=img.width*sc;c.height=img.height*sc;c.getContext('2d').drawImage(img,0,0,c.width,c.height);hwOf(n).photo=c.toDataURL('image/jpeg',.72);URL.revokeObjectURL(u);save();rerender()};img.src=u});
 app.addEventListener('submit',e=>{if(e.target.id==='gmJoin'){e.preventDefault();const c=(document.getElementById('gmCode').value||'').replace(/\D/g,'');if(c.length===4&&window.YaoGames)YaoGames.join(c);return}});
-app.addEventListener('click',e=>{const b=e.target.closest('[data-game]');if(!b||!window.YaoGames)return;const[g,which]=b.dataset.game.split('|');const m=location.hash.match(/^#bai-(p\d|r\d|x\d|kt|\d+)-loi-dai$/);if(!m)return;const n=m[1],k=which==='prev'?prevLearn(n):n;const X=which==='prev'?Object.assign({},LOIDAI[k]||{},(LOIDAI[n]||{}).onTap||{}):(LOIDAI[n]||{});YaoGames.start(g,which==='prev'?revWords(n):wordsOf(k),LS(k),X)});
+app.addEventListener('click',e=>{const b=e.target.closest('[data-game]');if(!b||!window.YaoGames)return;const[g,which]=b.dataset.game.split('|');const m=location.hash.match(/^#bai-(p\d|r\d|x\d|kt|\d+)-loi-dai$/);if(!m)return;const n=m[1],k=which==='prev'?prevLearn(n):n;let X=which==='prev'?Object.assign({},LOIDAI[k]||{},(LOIDAI[n]||{}).onTap||{}):(LOIDAI[n]||{});if(which==='prev'&&!(X.hopqua&&X.hopqua.length))X={...X,hopqua:(LOIDAI[n]||{}).hopqua||[]};YaoGames.start(g,which==='prev'?revWords(n):wordsOf(k),LS(k),X)});
 app.addEventListener('submit',e=>{const g=e.target.dataset.grade;if(g){e.preventDefault();const w=hwOf(g);w.ret={score:e.target.querySelector('#gs').value.trim(),note:e.target.querySelector('#gn').value.trim()};save();toast('Đã trả bài cho học viên.');rerender();return}});
 app.addEventListener('submit',e=>{if(e.target.id!=='nameForm')return;e.preventDefault();const v=document.getElementById('nm').value.trim(),c=document.getElementById('cls').value.trim().toUpperCase();if(v&&c){S.name=v;S.cls=c;save();rerender()}});
 app.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||!CLOUD)return;
@@ -940,6 +945,12 @@ const LOIDAI={};
 async function loadContent(){try{const get=async f=>{const r=await fetch(CONTENT+f,{cache:'no-cache'});if(!r.ok)throw new Error(f+' '+r.status);return r.json()};const idx=await get('index.json');Object.entries(idx.titles||{}).forEach(([k,v])=>{TITLES[k]=v.title||'';if(v.points)POINTS[k]=v.points});
  await Promise.all(Object.entries(idx.lessons||{}).map(async([k,v])=>{try{const d=await get(v.file||k+'.json');TITLES[k]=v.title||d.title||TITLES[k]||'';SAMPLE[k]=!!d.sample;if(d.camNang)NOTE[k]=d.camNang;if(d.giangDuong)LECT[k]=d.giangDuong;if(d.loiDai)LOIDAI[k]=d.loiDai;if(Array.isArray(d.vocab))VOCAB[k]=d.vocab;if(d.homework&&d.homework.parts){HW[k]=d.homework.parts;if(!CLOUD&&d.homework.due_default)DUE[k]=new Date(d.homework.due_default)}}catch(e){console.warn('Nội dung',k,e)}}))}catch(e){console.warn('Không tải được danh sách nội dung',e)}}
 if(window.YaoSkills)YaoSkills.init({CONTENT,S:()=>S,save:()=>save(),vocab:n=>VOCAB[n]||[],toast:t=>toast(t),rerender:()=>rerender(),hallName:k=>H[k]?H[k][1]:k,
+ markDone:(n,k,sc)=>{const a=S.done[n]||[];if(a.includes(k)){save();return}const before=status(n);S.done[n]=[...a,k];save();
+  if(status(n)==='done'&&before!=='done'){toast(`Chúc mừng! Cây mai ${LS(n)} đã nở rộ.`);burst=120}else toast(`Hoàn thành ${H[k][1]}: ${sc}/100 điểm. Cây mai lớn thêm rồi!`)}});
+if(window.YaoPlay)YaoPlay.init({CONTENT,S:()=>S,save:()=>save(),rerender:()=>rerender(),vocab:n=>wordsOf(n),
+ learned:n=>{const i=KEYS.indexOf(String(n));let out=[];KEYS.slice(0,i).forEach(k=>{out=out.concat(VOCAB[k]||[])});return out},
+ loiDai:n=>{const L=LOIDAI[n]||{},T=L.onTap||{};const out={};['kantu','qieshuiguo','guoqiao'].forEach(g=>{out[g]=(L[g]||[]).concat(T[g]||[])});return out},
+ list:n=>(LOIDAI[n]||{}).duNghe||null,index:n=>KEYS.indexOf(String(n)),
  markDone:(n,k,sc)=>{const a=S.done[n]||[];if(a.includes(k)){save();return}const before=status(n);S.done[n]=[...a,k];save();
   if(status(n)==='done'&&before!=='done'){toast(`Chúc mừng! Cây mai ${LS(n)} đã nở rộ.`);burst=120}else toast(`Hoàn thành ${H[k][1]}: ${sc}/100 điểm. Cây mai lớn thêm rồi!`)}});
 if(window.YaoGames)YaoGames.init({sb:typeof sb!=='undefined'?sb:null,get ME(){return ME},STAFF:()=>STAFF(),LS:k=>LS(k),CONTENT:CONTENT});
