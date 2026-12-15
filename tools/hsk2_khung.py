@@ -944,7 +944,7 @@ def tam_biet(next_txt):
 def table_slide(title, label, ins, head, rows, tab='sc'):
     """bảng (vd 热身 2: điều tra), cột cuối ẩn, bấm hiện từng dòng"""
     s = base(title, tab, tabs=False); instr(s, label, ins)
-    n = len(head); ws = [24.0, 28.0, 38.0][:n]; x0 = (100 - sum(ws)) / 2; y = 30.0; rh = 11.0
+    n = len(head); ws = [24.0, 28.0, 38.0][:n]; x0 = (100 - sum(ws)) / 2; y = 30.0; rh = min(11.0, 56.0 / len(rows))
     for j, h in enumerate(head):
         s['els'].append(BOX(x0 + sum(ws[:j]), y, ws[j], 8.0, LGOLD, '#d9c08a', 0.0, lw=0.1))
         s['els'].append(T(x0 + sum(ws[:j]) + 0.6, y, ws[j] - 1.2, 8.0, [[run(h, 18.0, BROWN2, 'Calibri', b=1)]], al='ctr', wrap=False))

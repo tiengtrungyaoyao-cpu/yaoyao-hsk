@@ -1,0 +1,1796 @@
+{
+ "lesson": "3",
+ "noPy": true,
+ "cast": {
+  "wyx": {
+   "img": "content/hsk-2/media/3/av-wangyixue.webp",
+   "zh": "王一雪",
+   "vi": "Vương Nhất Tuyết",
+   "v": "F"
+  },
+  "liu": {
+   "img": "content/hsk-2/media/3/av-liuming.webp",
+   "zh": "刘明",
+   "vi": "Lưu Minh",
+   "v": "M"
+  },
+  "an": {
+   "img": "content/hsk-2/media/2/av-anni.webp",
+   "zh": "安妮",
+   "vi": "An Ni",
+   "v": "F2"
+  },
+  "lw": {
+   "img": "img/nv/mac.webp",
+   "zh": "李文",
+   "vi": "Lý Văn",
+   "v": "M"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "vi": "YAOYAO",
+   "v": "F"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "wyx",
+    "liu",
+    "an",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "回来",
+       "opts": [
+        "quay về",
+        "ra ngoài",
+        "cùng nhau",
+        "đưa"
+       ],
+       "ans": 0,
+       "ex": "回来: quay về."
+      },
+      {
+       "type": "lw",
+       "w": "累",
+       "opts": [
+        "vui",
+        "mệt",
+        "bận",
+        "đói"
+       ],
+       "ans": 1,
+       "ex": "累: mệt."
+      },
+      {
+       "type": "lw",
+       "w": "自己",
+       "opts": [
+        "cùng nhau",
+        "mỗi",
+        "tự mình",
+        "tại sao"
+       ],
+       "ans": 2,
+       "ex": "自己: tự mình."
+      },
+      {
+       "type": "lw",
+       "w": "不错",
+       "opts": [
+        "rất mệt",
+        "xong rồi",
+        "như thế này",
+        "không tồi, hay"
+       ],
+       "ans": 3,
+       "ex": "不错: không tồi."
+      },
+      {
+       "type": "lw",
+       "w": "洗",
+       "opts": [
+        "rửa, giặt",
+        "cầm, lấy",
+        "đưa",
+        "xong"
+       ],
+       "ans": 0,
+       "ex": "洗: rửa, giặt."
+      },
+      {
+       "type": "lw",
+       "w": "为什么",
+       "opts": [
+        "thế nào",
+        "tại sao",
+        "cái gì",
+        "ở đâu"
+       ],
+       "ans": 1,
+       "ex": "为什么: tại sao."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "洗",
+       "pic": {
+        "img": "media/3/h-xi.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "洗: rửa (rửa tay)."
+      },
+      {
+       "type": "ltf",
+       "w": "送",
+       "pic": {
+        "img": "media/3/h-lei.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 送 (đưa, tặng); ảnh là 累 (mệt)."
+      },
+      {
+       "type": "ltf",
+       "w": "拿",
+       "pic": {
+        "img": "media/3/h-na.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "拿: cầm, lấy."
+      },
+      {
+       "type": "ltf",
+       "w": "一起",
+       "pic": {
+        "img": "media/3/h-wan.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 一起 (cùng nhau); ảnh là 完 (đọc xong sách)."
+      },
+      {
+       "type": "ltf",
+       "w": "累",
+       "pic": {
+        "img": "media/3/h-lei.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "累: mệt."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "我去洗洗手。",
+         "au": "media/3/sk/a0c7649fba.mp3"
+        }
+       ],
+       "zh": "我去洗洗手。",
+       "opts": [
+        {
+         "img": "media/3/h-na.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-xi.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-song.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "洗手: rửa tay.",
+       "au": "media/3/sk/a0c7649fba.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "工作太多了，我很累。",
+         "au": "media/3/sk/166173a0dc.mp3"
+        }
+       ],
+       "zh": "工作太多了，我很累。",
+       "opts": [
+        {
+         "img": "media/3/h-lei.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-bucuo.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-yiqi.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "很累: rất mệt.",
+       "au": "media/3/sk/166173a0dc.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "an",
+         "t": "我们一起出去玩吧。",
+         "au": "media/3/sk/1a7da16997.mp3"
+        }
+       ],
+       "zh": "我们一起出去玩吧。",
+       "opts": [
+        {
+         "img": "media/3/h-shou.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-lei.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-yiqi.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "一起出去玩: cùng ra ngoài chơi.",
+       "au": "media/3/sk/1a7da16997.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "今天回来这么晚啊！",
+         "au": "media/3/sk/909dec76cc.mp3"
+        },
+        {
+         "s": "liu",
+         "t": "工作太多了，还没做完。",
+         "au": "media/3/sk/e9e1bf7616.mp3"
+        }
+       ],
+       "opts": [
+        "刘明今天工作很多。",
+        "刘明今天回来很早。",
+        "刘明今天没上班。"
+       ],
+       "ans": 0,
+       "ex": "工作太多了: nhiều việc quá.",
+       "au": "media/3/sk/d836459a56e.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "你想好去哪儿了吗？",
+         "au": "media/3/sk/f2abef1f73.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "我还没想好呢。",
+         "au": "media/3/sk/1f8ec11b73.mp3"
+        }
+       ],
+       "opts": [
+        "她想好了。",
+        "她还没想好。",
+        "她不想去。"
+       ],
+       "ans": 1,
+       "ex": "还没想好: vẫn chưa nghĩ xong.",
+       "au": "media/3/sk/d7a9741f852.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "你为什么想去西安？",
+         "au": "media/3/sk/f8c57fc671.mp3"
+        },
+        {
+         "s": "an",
+         "t": "我看了看网上的介绍，西安很不错。",
+         "au": "media/3/sk/b8474994cb.mp3"
+        }
+       ],
+       "opts": [
+        "安妮不想去西安。",
+        "李文想去西安。",
+        "安妮觉得西安很不错。"
+       ],
+       "ans": 2,
+       "ex": "西安很不错: Tây An rất hay.",
+       "au": "media/3/sk/db9f9919630.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "苹果在哪儿？",
+         "au": "media/3/sk/1850a1c4a6.mp3"
+        },
+        {
+         "s": "liu",
+         "t": "就在桌子上，你自己拿。",
+         "au": "media/3/sk/5adafdb63f.mp3"
+        }
+       ],
+       "opts": [
+        "苹果在桌子上。",
+        "苹果在手里。",
+        "刘明去拿苹果。"
+       ],
+       "ans": 0,
+       "ex": "就在桌子上: ở ngay trên bàn.",
+       "au": "media/3/sk/d9cee9b4185.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "送",
+        "回去",
+        "每",
+        "累",
+        "完"
+       ],
+       "tts": [
+        {
+         "s": "an",
+         "t": "你每天几点下班？",
+         "gap": "每",
+         "au": "media/3/sk/bd7e09049a.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "六点。但今天的工作没做完。",
+         "gap": "完",
+         "au": "media/3/sk/c10de7d758.mp3"
+        },
+        {
+         "s": "an",
+         "t": "你今天很累吧？",
+         "gap": "累",
+         "au": "media/3/sk/f655c5b255.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "是啊，我想早点儿回去休息。",
+         "gap": "回去",
+         "au": "media/3/sk/e31e3ebc43.mp3"
+        },
+        {
+         "s": "an",
+         "t": "那我开车送你吧。",
+         "gap": "送",
+         "au": "media/3/sk/88954739fb.mp3"
+        }
+       ],
+       "ex": {
+        "每": "每天: mỗi ngày",
+        "完": "V + 完: xong",
+        "累": "mệt",
+        "回去": "quay về",
+        "送": "đưa (ai đi đâu)"
+       },
+       "au": "media/3/sk/df6cfa25c81.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "wyx",
+    "liu",
+    "an",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "今天回来这么晚啊！",
+       "vi": "Hôm nay anh về muộn thế!",
+       "au": "media/3/k1-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我想休息一下，喝杯水。",
+       "vi": "Anh muốn nghỉ một lát, uống cốc nước.",
+       "au": "media/3/k1-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "你想去哪儿？",
+       "vi": "Em muốn đi đâu?",
+       "au": "media/3/k2-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我还没想好呢。",
+       "vi": "Em vẫn chưa nghĩ ra.",
+       "au": "media/3/k2-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "就在桌子上，你自己拿。",
+       "vi": "Ở trên bàn đấy, em tự lấy nhé.",
+       "au": "media/3/k3-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "为什么想去西安？",
+       "vi": "Sao em muốn đi Tây An?",
+       "au": "media/3/k3-5.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我看了看网上的介绍，这个时候去西安很不错！",
+       "vi": "Em xem qua giới thiệu trên mạng, thời điểm này đi Tây An rất tuyệt!",
+       "au": "media/3/k3-6.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình.",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "你吃完饭了吗？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你吃完饭了吗？",
+         "au": "media/3/sk/c176be0e28.mp3"
+        }
+       ],
+       "model": "我吃完饭了。/ 我还没吃完。",
+       "prefix": [
+        "吃完",
+        "没吃完",
+        "还没"
+       ],
+       "acc": [
+        "我吃完饭了",
+        "我还没吃完"
+       ],
+       "ex": "Dùng bổ ngữ kết quả 吃完.",
+       "au": "media/3/sk/c176be0e28.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你每天几点起床？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你每天几点起床？",
+         "au": "media/3/sk/db6111ec43.mp3"
+        }
+       ],
+       "model": "我每天早上七点起床。",
+       "prefix": [
+        "每天",
+        "点起床",
+        "我"
+       ],
+       "acc": [
+        "我每天早上七点起床"
+       ],
+       "ex": "每天 + thời gian + 起床.",
+       "au": "media/3/sk/db6111ec43.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你想去哪儿旅游？为什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你想去哪儿旅游？为什么？",
+         "au": "media/3/sk/1c89d91b33.mp3"
+        }
+       ],
+       "model": "我想去西安，网上说西安很不错。",
+       "prefix": [
+        "我想去",
+        "想去"
+       ],
+       "acc": [
+        "我想去西安",
+        "我想去北京"
+       ],
+       "ex": "Trả lời: 我想去…….",
+       "au": "media/3/sk/1c89d91b33.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "今天你累不累？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "今天你累不累？",
+         "au": "media/3/sk/2fcf9d2408.mp3"
+        }
+       ],
+       "model": "我有点儿累，想休息休息。",
+       "prefix": [
+        "累",
+        "不累",
+        "休息"
+       ],
+       "acc": [
+        "我有点儿累",
+        "我不累"
+       ],
+       "ex": "Có thể dùng 休息休息.",
+       "au": "media/3/sk/2fcf9d2408.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "星期六你想和谁一起出去玩？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "星期六你想和谁一起出去玩？",
+         "au": "media/3/sk/4a459aeb1a.mp3"
+        }
+       ],
+       "model": "我想和朋友一起出去玩。",
+       "prefix": [
+        "和",
+        "一起"
+       ],
+       "acc": [
+        "我想和朋友一起出去玩"
+       ],
+       "ex": "和 + người + 一起 + V.",
+       "au": "media/3/sk/4a459aeb1a.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/3/mt-3.webp",
+        "alt": ""
+       },
+       "model": "这本书她还没看完。",
+       "keys": [
+        [
+         "看完"
+        ],
+        [
+         "书"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "这本书她还没看完。",
+         "au": "media/3/sk/d96ab3b4aa.mp3"
+        }
+       ],
+       "au": "media/3/sk/d96ab3b4aa.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/3/mt-2.webp",
+        "alt": ""
+       },
+       "model": "他很累，想休息休息。",
+       "keys": [
+        [
+         "累",
+         "休息"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "他很累，想休息休息。",
+         "au": "media/3/sk/513d53347e.mp3"
+        }
+       ],
+       "au": "media/3/sk/513d53347e.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "an"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "回来",
+        "回去",
+        "出去",
+        "一起"
+       ],
+       "ans": 0,
+       "ex": "huílai = 回来.",
+       "q": "Chữ Hán của: huílai"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "这么",
+        "自己",
+        "每",
+        "不错"
+       ],
+       "ans": 1,
+       "ex": "zìjǐ = 自己.",
+       "q": "Chữ Hán của: zìjǐ"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "送",
+        "拿",
+        "累",
+        "洗"
+       ],
+       "ans": 2,
+       "ex": "lèi = 累.",
+       "q": "Chữ Hán của: lèi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "为什么",
+        "一起",
+        "回去",
+        "不错"
+       ],
+       "ans": 3,
+       "ex": "búcuò = 不错.",
+       "q": "Chữ Hán của: búcuò"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "yìqǐ",
+        "yīqǐ",
+        "yíqǐ",
+        "yìqì"
+       ],
+       "ans": 0,
+       "ex": "一 đứng trước thanh 3 đọc yì: yìqǐ.",
+       "q": "Phiên âm của 一起",
+       "zh": "一起",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "nà",
+        "ná",
+        "nǎ",
+        "nā"
+       ],
+       "ans": 1,
+       "ex": "拿 đọc ná (thanh 2).",
+       "q": "Phiên âm của 拿",
+       "zh": "拿",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "bùcuò",
+        "bùcuǒ",
+        "búcuò",
+        "bucuō"
+       ],
+       "ans": 2,
+       "ex": "不 đứng trước thanh 4 đọc bú: búcuò.",
+       "q": "Phiên âm của 不错",
+       "zh": "不错",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Nghe mẫu rồi tự đọc từng câu; bật nghĩa khi cần.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "我的爸爸",
+       "lines": [
+        {
+         "s": "an",
+         "t": "我爸爸每天都很忙。",
+         "vi": "Bố tôi ngày nào cũng rất bận.",
+         "au": "media/3/sk/eba8443cb6.mp3"
+        },
+        {
+         "s": "an",
+         "t": "早上，他开车送我去学校，然后去上班。",
+         "vi": "Buổi sáng, bố lái xe đưa tôi đến trường, rồi đi làm.",
+         "au": "media/3/sk/728951854c.mp3"
+        },
+        {
+         "s": "an",
+         "t": "晚上，他很晚才回来，有时工作还没做完。",
+         "vi": "Buổi tối, bố rất muộn mới về, có khi công việc vẫn chưa làm xong.",
+         "au": "media/3/sk/56b51c167f.mp3"
+        },
+        {
+         "s": "an",
+         "t": "我觉得爸爸太累了。",
+         "vi": "Tôi thấy bố mệt quá.",
+         "au": "media/3/sk/4a0a5b7cf8.mp3"
+        },
+        {
+         "s": "an",
+         "t": "昨天，我和妈妈想了想，",
+         "vi": "Hôm qua, tôi và mẹ suy nghĩ một chút,",
+         "au": "media/3/sk/0468fdeace.mp3"
+        },
+        {
+         "s": "an",
+         "t": "我们想和爸爸一起出去旅游，让他好好休息休息。",
+         "vi": "chúng tôi muốn cùng bố đi du lịch, để bố nghỉ ngơi cho tốt.",
+         "au": "media/3/sk/9a256cf590.mp3"
+        }
+       ],
+       "au": "media/3/sk/d9133ac86bc.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "爸爸每天开车送她去学校。",
+       "ans": true,
+       "ex": "早上，他开车送我去学校。"
+      },
+      {
+       "type": "rtf",
+       "zh": "爸爸每天很早就回来了。",
+       "ans": false,
+       "ex": "晚上，他很晚才回来。"
+      },
+      {
+       "type": "rtf",
+       "zh": "她觉得爸爸太累了。",
+       "ans": true,
+       "ex": "我觉得爸爸太累了。"
+      },
+      {
+       "type": "rtf",
+       "zh": "爸爸想一个人去旅游。",
+       "ans": false,
+       "ex": "Là cô ấy và mẹ muốn cùng bố đi du lịch."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc đoạn văn, trả lời câu hỏi (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "爸爸早上做什么？",
+       "model": "他开车送她去学校，然后去上班。",
+       "keys": [
+        [
+         "送",
+         "上班"
+        ]
+       ],
+       "ex": "早上，他开车送我去学校，然后去上班。"
+      },
+      {
+       "type": "rq",
+       "zh": "她觉得爸爸怎么样？",
+       "model": "她觉得爸爸太累了。",
+       "keys": [
+        [
+         "累"
+        ]
+       ],
+       "ex": "我觉得爸爸太累了。"
+      },
+      {
+       "type": "rq",
+       "zh": "她们为什么想和爸爸一起去旅游？",
+       "model": "她们想让爸爸休息休息。",
+       "keys": [
+        [
+         "休息"
+        ]
+       ],
+       "ex": "让他好好休息休息。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你为什么回来这么晚？",
+         "工作太多了。"
+        ],
+        [
+         "你想好去哪儿了吗？",
+         "还没想好呢。"
+        ],
+        [
+         "苹果洗好了吗？",
+         "洗好了，你自己拿。"
+        ],
+        [
+         "你累不累？",
+         "有点儿累。"
+        ]
+       ],
+       "ex": "为什么 → nguyên nhân; 想好了吗 → 还没想好; 洗好了吗 → 洗好了; 累不累 → 有点儿累."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "完",
+       "vi": "xong"
+      },
+      {
+       "type": "stroke",
+       "ch": "洗",
+       "vi": "rửa"
+      },
+      {
+       "type": "stroke",
+       "ch": "拿",
+       "vi": "cầm, lấy"
+      },
+      {
+       "type": "stroke",
+       "ch": "手",
+       "vi": "tay"
+      },
+      {
+       "type": "stroke",
+       "ch": "送",
+       "vi": "đưa, tặng"
+      },
+      {
+       "type": "stroke",
+       "ch": "累",
+       "vi": "mệt"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "做好了",
+        "菜",
+        "都"
+       ],
+       "ans": "菜都做好了",
+       "ex": "Bổ ngữ kết quả: 做好.",
+       "as": "菜都做好了。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "再",
+        "想一想",
+        "你",
+        "吧"
+       ],
+       "ans": "你再想一想吧",
+       "ex": "Động từ lặp lại A一A.",
+       "as": "你再想一想吧。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "看了看",
+        "我",
+        "网上的",
+        "介绍"
+       ],
+       "ans": "我看了看网上的介绍",
+       "ex": "A了A: việc đã xảy ra.",
+       "as": "我看了看网上的介绍。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "送",
+        "每天",
+        "妈妈",
+        "我去学校"
+       ],
+       "ans": "妈妈每天送我去学校",
+       "ex": "每天 đứng sau chủ ngữ.",
+       "as": "妈妈每天送我去学校。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "没",
+        "我",
+        "吃完饭",
+        "还"
+       ],
+       "ans": "我还没吃完饭",
+       "ex": "Phủ định: 没 + V + bổ ngữ (không có 了).",
+       "as": "我还没吃完饭。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi ăn cơm xong rồi.",
+       "model": "我吃完饭了。",
+       "keys": [
+        [
+         "吃完"
+        ],
+        [
+         "了"
+        ]
+       ],
+       "ex": "V + 完 + 了."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Sao bạn muốn đi Tây An?",
+       "model": "你为什么想去西安？",
+       "keys": [
+        [
+         "为什么"
+        ],
+        [
+         "西安"
+        ]
+       ],
+       "ex": "为什么 đứng trước động từ."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi hơi mệt, muốn nghỉ ngơi một chút.",
+       "model": "我有点儿累，想休息休息。",
+       "keys": [
+        [
+         "累"
+        ],
+        [
+         "休息"
+        ]
+       ],
+       "ex": "Động từ 2 âm tiết lặp lại ABAB."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Chúng mình cùng ra ngoài chơi đi.",
+       "model": "我们一起出去玩吧。",
+       "keys": [
+        [
+         "一起"
+        ],
+        [
+         "出去"
+        ]
+       ],
+       "ex": "一起 + 出去 + 玩."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn tranh, viết câu",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có bổ ngữ kết quả.",
+       "model": "饭菜做好了。",
+       "keys": [
+        [
+         "做好",
+         "好了"
+        ]
+       ],
+       "ex": "V + 好: làm xong.",
+       "pic": {
+        "img": "media/3/mt-4.webp",
+        "alt": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
+  "on-co": {
+   "cast": [
+    "wyx",
+    "liu",
+    "an",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ôn Bài 2: nghe từ, chọn nghĩa",
+     "k": "Từ vựng Bài 2",
+     "go": "Cẩm Nang Bài 2",
+     "items": [
+      {
+       "type": "lw",
+       "w": "车站",
+       "opts": [
+        "trạm xe",
+        "xe buýt",
+        "phòng học",
+        "vé"
+       ],
+       "ans": 0,
+       "ex": "车站: trạm xe.",
+       "au": "media/2/w-chezhan.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "远",
+       "opts": [
+        "gần",
+        "xa",
+        "rẻ",
+        "đắt"
+       ],
+       "ans": 1,
+       "ex": "远: xa.",
+       "au": "media/2/w-yuan.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "网上",
+       "opts": [
+        "nước ngoài",
+        "phòng học",
+        "trên mạng",
+        "trường học"
+       ],
+       "ans": 2,
+       "ex": "网上: trên mạng.",
+       "au": "media/2/w-wangshang.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "别",
+       "opts": [
+        "vé",
+        "nhưng",
+        "qua đây",
+        "đừng"
+       ],
+       "ans": 3,
+       "ex": "别: đừng.",
+       "au": "media/2/w-bie.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "打车",
+       "opts": [
+        "bắt taxi",
+        "xe buýt",
+        "lái xe",
+        "đi bộ"
+       ],
+       "ans": 0,
+       "ex": "打车: bắt taxi.",
+       "au": "media/2/w-dache.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "外国",
+       "opts": [
+        "trong nước",
+        "nước ngoài",
+        "trên mạng",
+        "thành phố"
+       ],
+       "ans": 1,
+       "ex": "外国: nước ngoài.",
+       "au": "media/2/w-waiguo.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ôn Bài 2: ngữ pháp",
+     "k": "还是……吧, 多, định ngữ",
+     "go": "Cẩm Nang Bài 2",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "还是",
+        "但",
+        "别"
+       ],
+       "ans": 0,
+       "ex": "还是……吧: thôi thì… đi.",
+       "zh": "太晚了，你＿＿明天去吧。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "十多个苹果",
+        "十个多苹果"
+       ],
+       "ans": 0,
+       "ex": "Số tròn chục + 多 + lượng từ.",
+       "q": "“Hơn 10 quả táo” viết thế nào?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "的",
+        "了",
+        "吧"
+       ],
+       "ans": 0,
+       "ex": "Định ngữ + 的 + danh từ.",
+       "zh": "妈妈做＿＿菜很好吃。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "名",
+        "间",
+        "万"
+       ],
+       "ans": 0,
+       "ex": "名: lượng từ chỉ người.",
+       "zh": "我们学校有二十＿＿老师。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ôn Bài 3: ngữ pháp",
+     "k": "Bổ ngữ kết quả, động từ lặp lại",
+     "go": "Cẩm Nang Bài 3",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "我没吃完饭了。",
+        "我没吃完饭。"
+       ],
+       "ans": 1,
+       "ex": "Phủ định bổ ngữ kết quả: 没 + V + bổ ngữ, không có 了.",
+       "q": "Câu phủ định nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "一",
+        "了",
+        "的"
+       ],
+       "ans": 0,
+       "ex": "A一A: 想一想.",
+       "zh": "你再想＿＿想吧。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "看",
+        "一",
+        "完"
+       ],
+       "ans": 0,
+       "ex": "A了A: 看了看 (việc đã xảy ra).",
+       "zh": "我看了＿＿网上的介绍。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "休息休息",
+        "休一休息",
+        "休休息"
+       ],
+       "ans": 0,
+       "ex": "Động từ 2 âm tiết: ABAB.",
+       "zh": "你累了，＿＿吧。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối Bài 2 với Bài 3",
+     "k": "Hỏi – đáp",
+     "go": "Giảng Đường Bài 2, Bài 3",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "车站远不远？",
+         "有点儿远，我们还是打车去吧。"
+        ],
+        [
+         "你为什么想去西安？",
+         "网上说那儿很不错。"
+        ],
+        [
+         "你是怎么知道的？",
+         "是网上说的。"
+        ],
+        [
+         "你吃完饭了吗？",
+         "吃完了。"
+        ]
+       ],
+       "ex": "远不远 → 还是打车; 为什么 → nguyên nhân; 怎么知道 → 网上; 吃完了吗 → 吃完了."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "还是",
+        "我们",
+        "一起",
+        "去吧"
+       ],
+       "ans": "我们还是一起去吧",
+       "ex": "还是……吧.",
+       "as": "我们还是一起去吧。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "做完",
+        "工作",
+        "没",
+        "我"
+       ],
+       "ans": "我没做完工作",
+       "ex": "没 + V + bổ ngữ.",
+       "as": "我没做完工作。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "送",
+        "我",
+        "朋友",
+        "的",
+        "这本书是"
+       ],
+       "ans": "这本书是朋友送我的",
+       "ex": "是……的 nhấn mạnh người làm.",
+       "as": "这本书是朋友送我的。"
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "wyx",
+    "liu",
+    "an",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "手",
+       "pic": {
+        "img": "media/3/h-shou.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "手: tay."
+      },
+      {
+       "type": "ltf",
+       "w": "洗",
+       "pic": {
+        "img": "media/3/h-song.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 洗 (rửa); ảnh là 送 (đưa, giao hàng)."
+      },
+      {
+       "type": "ltf",
+       "w": "每",
+       "pic": {
+        "img": "media/3/h-mei.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "每: mỗi (mỗi ngày đều đánh dấu)."
+      },
+      {
+       "type": "ltf",
+       "w": "拿",
+       "pic": {
+        "img": "media/3/h-bucuo.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 拿 (cầm, lấy); ảnh là 不错 (tuyệt)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "菜都做好了，你们来吃饭吧。",
+         "au": "media/3/sk/5c8dc13143.mp3"
+        }
+       ],
+       "zh": "菜都做好了，你们来吃饭吧。",
+       "opts": [
+        {
+         "img": "media/3/mt-4.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/mt-3.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-lei.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "饭菜做好了: cơm nấu xong rồi.",
+       "au": "media/3/sk/5c8dc13143.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "你吃苹果吗？我去给你洗洗。",
+         "au": "media/3/sk/33432893af.mp3"
+        }
+       ],
+       "zh": "你吃苹果吗？我去给你洗洗。",
+       "opts": [
+        {
+         "img": "media/3/mt-2.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/mt-1.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-mei.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "洗洗苹果: rửa táo.",
+       "au": "media/3/sk/33432893af.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "an",
+         "t": "这本书她还没看完。",
+         "au": "media/3/sk/c07ae86b26.mp3"
+        }
+       ],
+       "zh": "这本书她还没看完。",
+       "opts": [
+        {
+         "img": "media/3/h-shou.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/mt-2.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/mt-3.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "还没看完: vẫn chưa đọc xong.",
+       "au": "media/3/sk/c07ae86b26.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu hỏi, chọn câu trả lời",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "工作太多了，没做完。",
+        "我想去西安。",
+        "就在桌子上。"
+       ],
+       "ans": 0,
+       "ex": "为什么回来这么晚？→ 工作太多了。",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "今天为什么回来这么晚？",
+         "au": "media/3/sk/427f575695.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/3/sk/427f575695.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "好的。",
+        "我还没想好呢。",
+        "我很累。"
+       ],
+       "ans": 1,
+       "ex": "想好去哪儿了吗？→ 还没想好呢。",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "你想好去哪儿了吗？",
+         "au": "media/3/sk/f2abef1f73.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/3/sk/f2abef1f73.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我吃完了。",
+        "我很喜欢西安。",
+        "就在桌子上。"
+       ],
+       "ans": 2,
+       "ex": "苹果在哪儿？→ 就在桌子上。",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "苹果在哪儿？",
+         "au": "media/3/sk/1850a1c4a6.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/3/sk/1850a1c4a6.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "网上说那儿很不错。",
+        "我每天七点起床。",
+        "我去洗洗手。"
+       ],
+       "ans": 0,
+       "ex": "为什么想去？→ nguyên nhân.",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "你为什么想去西安？",
+         "au": "media/3/sk/f8c57fc671.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/3/sk/f8c57fc671.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "累",
+        "洗",
+        "送"
+       ],
+       "ans": 0,
+       "ex": "累: mệt.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/3/h-lei.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "拿",
+        "一起",
+        "手"
+       ],
+       "ans": 1,
+       "ex": "一起: cùng nhau.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/3/h-yiqi.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "回来",
+        "不错",
+        "送"
+       ],
+       "ans": 2,
+       "ex": "送: đưa, giao.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/3/h-song.webp",
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "这么",
+        "为什么",
+        "一起"
+       ],
+       "ans": 0,
+       "ex": "这么晚: muộn thế.",
+       "zh": "今天回来＿＿晚啊！"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "送",
+        "自己",
+        "每"
+       ],
+       "ans": 1,
+       "ex": "你自己拿: em tự lấy.",
+       "zh": "就在桌子上，你＿＿拿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "回来",
+        "一起",
+        "回去"
+       ],
+       "ans": 2,
+       "ex": "回去上班: quay về làm việc.",
+       "zh": "医院来电话了，让他＿＿上班。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "完",
+        "好",
+        "懂"
+       ],
+       "ans": 0,
+       "ex": "没做完: chưa làm xong.",
+       "zh": "工作太多了，下班的时候没做＿＿。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "我们找个时间去旅游，怎么样？",
+         "好啊，我也很想一起出去玩。"
+        ],
+        [
+         "菜都做好了。",
+         "好，我洗洗手就来。"
+        ],
+        [
+         "你累不累？",
+         "有点儿累，想休息休息。"
+        ],
+        [
+         "你每天怎么去学校？",
+         "妈妈开车送我去。"
+        ]
+       ],
+       "ex": "去旅游怎么样 → 好啊; 菜做好了 → 洗洗手; 累不累 → 有点儿累; 怎么去 → 送我去."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "note": "Sắp xếp thẻ thành câu; gõ chữ Hán.",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "一起",
+        "我们",
+        "去旅游吧",
+        "找个时间"
+       ],
+       "ans": "我们找个时间一起去旅游吧",
+       "ex": "一起 đứng trước động từ.",
+       "as": "我们找个时间一起去旅游吧。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "了",
+        "我",
+        "休息",
+        "一下"
+       ],
+       "ans": "我休息了一下",
+       "ex": "AB了一下: việc đã xảy ra.",
+       "as": "我休息了一下。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Cơm nấu xong rồi, ra ăn đi.",
+       "model": "饭做好了，过来吃饭吧。",
+       "keys": [
+        [
+         "做好"
+        ],
+        [
+         "吃饭"
+        ]
+       ],
+       "ex": "做好: làm xong."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Ngày nào mẹ tôi cũng rất mệt.",
+       "model": "我妈妈每天都很累。",
+       "keys": [
+        [
+         "每天"
+        ],
+        [
+         "累"
+        ]
+       ],
+       "ex": "每天 + 都."
+      },
+      {
+       "type": "rq",
+       "zh": "你想去哪儿旅游？为什么？",
+       "model": "我想去西安，网上说那儿很不错。",
+       "keys": [
+        [
+         "想去"
+        ]
+       ],
+       "ex": "Trả lời theo ý em."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
