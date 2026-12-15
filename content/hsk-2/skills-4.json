@@ -1,0 +1,1823 @@
+{
+ "lesson": "4",
+ "noPy": true,
+ "cast": {
+  "wyx": {
+   "img": "content/hsk-2/media/4/av-wangyixue.webp",
+   "zh": "王一雪",
+   "vi": "Vương Nhất Tuyết",
+   "v": "F"
+  },
+  "xx": {
+   "img": "content/hsk-2/media/4/av-liuxiaoxue.webp",
+   "zh": "刘小雪",
+   "vi": "Lưu Tiểu Tuyết",
+   "v": "F2"
+  },
+  "liu": {
+   "img": "content/hsk-2/media/3/av-liuming.webp",
+   "zh": "刘明",
+   "vi": "Lưu Minh",
+   "v": "M"
+  },
+  "an": {
+   "img": "content/hsk-2/media/2/av-anni.webp",
+   "zh": "安妮",
+   "vi": "An Ni",
+   "v": "F2"
+  },
+  "lw": {
+   "img": "img/nv/mac.webp",
+   "zh": "李文",
+   "vi": "Lý Văn",
+   "v": "M"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "vi": "YAOYAO",
+   "v": "F"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "wyx",
+    "xx",
+    "liu",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "商场",
+       "opts": [
+        "trung tâm thương mại",
+        "trường học",
+        "bệnh viện",
+        "nhà ga"
+       ],
+       "ans": 0,
+       "ex": "商场: trung tâm thương mại."
+      },
+      {
+       "type": "lw",
+       "w": "裤子",
+       "opts": [
+        "cặp sách",
+        "quần",
+        "quần áo",
+        "màu sắc"
+       ],
+       "ans": 1,
+       "ex": "裤子: quần."
+      },
+      {
+       "type": "lw",
+       "w": "试",
+       "opts": [
+        "mặc",
+        "mua",
+        "thử",
+        "bán"
+       ],
+       "ans": 2,
+       "ex": "试: thử."
+      },
+      {
+       "type": "lw",
+       "w": "颜色",
+       "opts": [
+        "màu đỏ",
+        "màu đen",
+        "màu trắng",
+        "màu sắc"
+       ],
+       "ans": 3,
+       "ex": "颜色: màu sắc."
+      },
+      {
+       "type": "lw",
+       "w": "因为",
+       "opts": [
+        "bởi vì",
+        "cho nên",
+        "tại sao",
+        "nhưng"
+       ],
+       "ans": 0,
+       "ex": "因为: bởi vì."
+      },
+      {
+       "type": "lw",
+       "w": "更",
+       "opts": [
+        "rất",
+        "càng, hơn",
+        "cũng",
+        "đều"
+       ],
+       "ans": 1,
+       "ex": "更: càng, hơn."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "书包",
+       "pic": {
+        "img": "media/4/h-shubao.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "书包: cặp sách."
+      },
+      {
+       "type": "ltf",
+       "w": "裤子",
+       "pic": {
+        "img": "media/4/h-shangchang.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 裤子 (quần); ảnh là 商场 (trung tâm thương mại)."
+      },
+      {
+       "type": "ltf",
+       "w": "绿色",
+       "pic": {
+        "img": "media/4/h-lvse.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "绿色: màu xanh lá."
+      },
+      {
+       "type": "ltf",
+       "w": "黑色",
+       "pic": {
+        "img": "media/4/h-baise.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 黑色 (màu đen); ảnh là 白色 (màu trắng)."
+      },
+      {
+       "type": "ltf",
+       "w": "试",
+       "pic": {
+        "img": "media/4/h-shi.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "试: thử (thử quần áo)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "xx",
+         "t": "我想买一条裤子。",
+         "au": "media/4/sk/09f1c3c8ee.mp3"
+        }
+       ],
+       "zh": "我想买一条裤子。",
+       "opts": [
+        {
+         "img": "media/4/h-shubao.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/h-kuzi.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/h-yanse.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "一条裤子: một cái quần.",
+       "au": "media/4/sk/09f1c3c8ee.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "我们过去看看吧。",
+         "au": "media/4/sk/3b8b9b5968.mp3"
+        }
+       ],
+       "zh": "我们过去看看吧。",
+       "opts": [
+        {
+         "img": "media/4/h-guoqu.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/h-shi.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/h-lvse.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "过去: đi sang (bên kia).",
+       "au": "media/4/sk/3b8b9b5968.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "这个书包是黑色的。",
+         "au": "media/4/sk/1d8801e127.mp3"
+        }
+       ],
+       "zh": "这个书包是黑色的。",
+       "opts": [
+        {
+         "img": "media/4/h-hongse.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/h-baise.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/h-heise.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "黑色的: màu đen.",
+       "au": "media/4/sk/1d8801e127.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "xx",
+         "t": "妈妈，你来过这个商场吗？",
+         "au": "media/4/sk/502363fac7.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "没来过，我们进去看看吧。",
+         "au": "media/4/sk/05c52127e2.mp3"
+        }
+       ],
+       "opts": [
+        "妈妈没来过这个商场。",
+        "妈妈来过这个商场。",
+        "她们不想进去。"
+       ],
+       "ans": 0,
+       "ex": "没来过: chưa từng đến.",
+       "au": "media/4/sk/d0281d7bd90.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "你为什么晚上不喝茶？",
+         "au": "media/4/sk/56989830ec.mp3"
+        },
+        {
+         "s": "liu",
+         "t": "因为我晚上想早点儿睡觉。",
+         "au": "media/4/sk/224ae089ba.mp3"
+        }
+       ],
+       "opts": [
+        "刘明晚上很喜欢喝茶。",
+        "刘明晚上想早点儿睡觉。",
+        "刘明不想睡觉。"
+       ],
+       "ans": 1,
+       "ex": "因为……: nói nguyên nhân.",
+       "au": "media/4/sk/d2b75078cdf.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "红色的、白色的，你想买哪个？",
+         "au": "media/4/sk/1c11cef25c.mp3"
+        },
+        {
+         "s": "xx",
+         "t": "白色的吧，我觉得白色的更好看。",
+         "au": "media/4/sk/26984e54fb.mp3"
+        }
+       ],
+       "opts": [
+        "她想买红色的。",
+        "她两个都想买。",
+        "她觉得白色的更好看。"
+       ],
+       "ans": 2,
+       "ex": "白色的更好看: màu trắng đẹp hơn.",
+       "au": "media/4/sk/d93cd60f88e.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "你去过西安吗？",
+         "au": "media/4/sk/d020510129.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "去过，所以我知道那儿很不错。",
+         "au": "media/4/sk/c6bce35021.mp3"
+        }
+       ],
+       "opts": [
+        "李文去过西安。",
+        "李文没去过西安。",
+        "李文不喜欢西安。"
+       ],
+       "ans": 0,
+       "ex": "去过: đã từng đi.",
+       "au": "media/4/sk/db334c6d098.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "过",
+        "颜色",
+        "试",
+        "更",
+        "所以"
+       ],
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "这条裤子的颜色很好看。",
+         "gap": "颜色",
+         "au": "media/4/sk/7c25689b72.mp3"
+        },
+        {
+         "s": "xx",
+         "t": "我没穿过红色的裤子。",
+         "gap": "过",
+         "au": "media/4/sk/96dce60952.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "那你试试吧。",
+         "gap": "试",
+         "au": "media/4/sk/13b3992a37.mp3"
+        },
+        {
+         "s": "xx",
+         "t": "妈妈，我觉得这条更好看。",
+         "gap": "更",
+         "au": "media/4/sk/3e2698496b.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "因为这几天东西很便宜，所以我们买两条吧。",
+         "gap": "所以",
+         "au": "media/4/sk/b82dcc518e.mp3"
+        }
+       ],
+       "ex": {
+        "颜色": "màu sắc",
+        "过": "V + 过: đã từng",
+        "试": "thử",
+        "更": "càng, hơn",
+        "所以": "因为……所以……"
+       },
+       "au": "media/4/sk/de2ecc12896.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "wyx",
+    "xx",
+    "liu",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "妈妈，我们来过这家商场吗？",
+       "vi": "Mẹ ơi, mình đã từng đến trung tâm này chưa ạ?",
+       "au": "media/4/k1-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我们进去看看吧。",
+       "vi": "Mình vào xem một chút nhé.",
+       "au": "media/4/k1-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我想买条裤子。",
+       "vi": "Con muốn mua một cái quần.",
+       "au": "media/4/k1-5.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "因为我喜欢白色啊！",
+       "vi": "Vì con thích màu trắng mà!",
+       "au": "media/4/k2-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "就是因为没穿过，所以要试试啊！",
+       "vi": "Chính vì chưa từng mặc nên mới phải thử chứ!",
+       "au": "media/4/k2-6.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "好，那边卖书包，我们过去看看吧。",
+       "vi": "Được, đằng kia bán cặp sách, mình sang đó xem nhé.",
+       "au": "media/4/k3-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "不错，我也觉得绿色的更好看。",
+       "vi": "Đẹp đấy, mẹ cũng thấy màu xanh lá đẹp hơn.",
+       "au": "media/4/k3-6.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình.",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "你去过中国吗？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你去过中国吗？",
+         "au": "media/4/sk/b19d4a0bb1.mp3"
+        }
+       ],
+       "model": "我去过中国。/ 我没去过中国。",
+       "prefix": [
+        "去过",
+        "没去过"
+       ],
+       "acc": [
+        "我去过中国",
+        "我没去过中国"
+       ],
+       "ex": "Dùng V + 过; phủ định 没 + V + 过.",
+       "au": "media/4/sk/b19d4a0bb1.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你喜欢什么颜色？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你喜欢什么颜色？",
+         "au": "media/4/sk/d1ff92a73f.mp3"
+        }
+       ],
+       "model": "我喜欢红色。",
+       "prefix": [
+        "喜欢",
+        "色"
+       ],
+       "acc": [
+        "我喜欢红色",
+        "我喜欢白色"
+       ],
+       "ex": "我喜欢 + màu.",
+       "au": "media/4/sk/d1ff92a73f.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你为什么学习汉语？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你为什么学习汉语？",
+         "au": "media/4/sk/5bef18ffe6.mp3"
+        }
+       ],
+       "model": "因为我喜欢中国，所以学习汉语。",
+       "prefix": [
+        "因为",
+        "喜欢"
+       ],
+       "acc": [
+        "因为我喜欢中国"
+       ],
+       "ex": "Trả lời bằng 因为……(所以……).",
+       "au": "media/4/sk/5bef18ffe6.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "红色的和黑色的，你觉得哪个更好看？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "红色的和黑色的，你觉得哪个更好看？",
+         "au": "media/4/sk/64227ec363.mp3"
+        }
+       ],
+       "model": "我觉得红色的更好看。",
+       "prefix": [
+        "更好看",
+        "的"
+       ],
+       "acc": [
+        "我觉得红色的更好看",
+        "我觉得黑色的更好看"
+       ],
+       "ex": "Cụm chữ 的 + 更好看.",
+       "au": "media/4/sk/64227ec363.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你吃过北京烤鸭吗？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你吃过北京烤鸭吗？",
+         "au": "media/4/sk/c6e7f03a0f.mp3"
+        }
+       ],
+       "model": "我吃过，很好吃。",
+       "prefix": [
+        "吃过",
+        "没吃过"
+       ],
+       "acc": [
+        "我吃过",
+        "我没吃过"
+       ],
+       "ex": "V + 过.",
+       "au": "media/4/sk/c6e7f03a0f.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/4/mt-2.webp",
+        "alt": ""
+       },
+       "model": "我喜欢红色的。",
+       "keys": [
+        [
+         "红色"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "我喜欢红色的。",
+         "au": "media/4/sk/ee0fe3aab7.mp3"
+        }
+       ],
+       "au": "media/4/sk/ee0fe3aab7.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/4/mt-3.webp",
+        "alt": ""
+       },
+       "model": "因为她生病了，所以没去上班。",
+       "keys": [
+        [
+         "因为",
+         "所以"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "因为她生病了，所以没去上班。",
+         "au": "media/4/sk/a1a8d7944c.mp3"
+        }
+       ],
+       "au": "media/4/sk/a1a8d7944c.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "xx"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "商场",
+        "书包",
+        "颜色",
+        "所以"
+       ],
+       "ans": 0,
+       "ex": "shāngchǎng = 商场.",
+       "q": "Chữ Hán của: shāngchǎng"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "过去",
+        "进去",
+        "出去",
+        "回去"
+       ],
+       "ans": 1,
+       "ex": "jìnqu = 进去.",
+       "q": "Chữ Hán của: jìnqu"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "因为",
+        "颜色",
+        "所以",
+        "裤子"
+       ],
+       "ans": 2,
+       "ex": "suǒyǐ = 所以.",
+       "q": "Chữ Hán của: suǒyǐ"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "红色",
+        "白色",
+        "绿色",
+        "黑色"
+       ],
+       "ans": 3,
+       "ex": "hēisè = 黑色.",
+       "q": "Chữ Hán của: hēisè"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "lǜsè",
+        "lùsè",
+        "lǚsè",
+        "lǜshè"
+       ],
+       "ans": 0,
+       "ex": "绿 đọc lǜ (có hai chấm trên u).",
+       "q": "Phiên âm của 绿色",
+       "zh": "绿色",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "diáo",
+        "tiáo",
+        "tiǎo",
+        "qiáo"
+       ],
+       "ans": 1,
+       "ex": "条 đọc tiáo (thanh 2).",
+       "q": "Phiên âm của 条",
+       "zh": "条",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "gēng",
+        "gěng",
+        "gèng",
+        "kèng"
+       ],
+       "ans": 2,
+       "ex": "更 (càng) đọc gèng (thanh 4).",
+       "q": "Phiên âm của 更",
+       "zh": "更",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Nghe mẫu rồi tự đọc từng câu; bật nghĩa khi cần.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "去商场",
+       "lines": [
+        {
+         "s": "xx",
+         "t": "星期六，我和朋友去了一家新开的商场。",
+         "vi": "Thứ Bảy, tôi và bạn đi một trung tâm thương mại mới mở.",
+         "au": "media/4/sk/1bfc0d2cac.mp3"
+        },
+        {
+         "s": "xx",
+         "t": "因为是新开的，所以东西都很便宜。",
+         "vi": "Vì mới mở nên đồ đều rất rẻ.",
+         "au": "media/4/sk/8cf04ce760.mp3"
+        },
+        {
+         "s": "xx",
+         "t": "我想买一个书包，朋友想买一条裤子。",
+         "vi": "Tôi muốn mua một chiếc cặp, bạn tôi muốn mua một chiếc quần.",
+         "au": "media/4/sk/197640636b.mp3"
+        },
+        {
+         "s": "xx",
+         "t": "书包有红色的、黑色的、绿色的，",
+         "vi": "Cặp có màu đỏ, màu đen, màu xanh lá,",
+         "au": "media/4/sk/c80a408ff4.mp3"
+        },
+        {
+         "s": "xx",
+         "t": "我觉得绿色的更好看。",
+         "vi": "tôi thấy màu xanh lá đẹp hơn.",
+         "au": "media/4/sk/fc449d7d17.mp3"
+        },
+        {
+         "s": "xx",
+         "t": "朋友没穿过白色的裤子，她试了试，",
+         "vi": "Bạn tôi chưa từng mặc quần trắng, bạn ấy thử một chút,",
+         "au": "media/4/sk/fb4214e197.mp3"
+        },
+        {
+         "s": "xx",
+         "t": "我们都觉得很好看。",
+         "vi": "chúng tôi đều thấy rất đẹp.",
+         "au": "media/4/sk/eaf7e19dc8.mp3"
+        }
+       ],
+       "au": "media/4/sk/d6d4d27c65d.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "她们星期六去了商场。",
+       "ans": true,
+       "ex": "星期六，我和朋友去了一家新开的商场。"
+      },
+      {
+       "type": "rtf",
+       "zh": "商场的东西很贵。",
+       "ans": false,
+       "ex": "因为是新开的，所以东西都很便宜。"
+      },
+      {
+       "type": "rtf",
+       "zh": "她觉得绿色的书包更好看。",
+       "ans": true,
+       "ex": "我觉得绿色的更好看。"
+      },
+      {
+       "type": "rtf",
+       "zh": "朋友穿过很多白色的裤子。",
+       "ans": false,
+       "ex": "朋友没穿过白色的裤子。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc đoạn văn, trả lời câu hỏi (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "商场的东西为什么很便宜？",
+       "model": "因为商场是新开的。",
+       "keys": [
+        [
+         "新开"
+        ]
+       ],
+       "ex": "因为是新开的，所以东西都很便宜。"
+      },
+      {
+       "type": "rq",
+       "zh": "朋友想买什么？",
+       "model": "她想买一条裤子。",
+       "keys": [
+        [
+         "裤子"
+        ]
+       ],
+       "ex": "朋友想买一条裤子。"
+      },
+      {
+       "type": "rq",
+       "zh": "书包有什么颜色的？",
+       "model": "有红色的、黑色的、绿色的。",
+       "keys": [
+        [
+         "红色"
+        ],
+        [
+         "黑色"
+        ],
+        [
+         "绿色"
+        ]
+       ],
+       "ex": "书包有红色的、黑色的、绿色的。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你来过这家商场吗？",
+         "没来过，这是新开的。"
+        ],
+        [
+         "你为什么还买白色的？",
+         "因为我喜欢白色啊！"
+        ],
+        [
+         "你想买哪个书包？",
+         "绿色的吧。"
+        ],
+        [
+         "红色的好看吗？",
+         "你试试就知道了。"
+        ]
+       ],
+       "ex": "来过吗 → 没来过; 为什么 → 因为; 哪个 → 绿色的; 好看吗 → 试试."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "红",
+       "vi": "đỏ"
+      },
+      {
+       "type": "stroke",
+       "ch": "白",
+       "vi": "trắng"
+      },
+      {
+       "type": "stroke",
+       "ch": "色",
+       "vi": "màu"
+      },
+      {
+       "type": "stroke",
+       "ch": "绿",
+       "vi": "xanh lá"
+      },
+      {
+       "type": "stroke",
+       "ch": "试",
+       "vi": "thử"
+      },
+      {
+       "type": "stroke",
+       "ch": "更",
+       "vi": "càng, hơn"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "中国",
+        "我",
+        "去过"
+       ],
+       "ans": "我去过中国",
+       "ex": "S + V + 过 + O.",
+       "as": "我去过中国。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "没",
+        "我",
+        "红色的裤子",
+        "穿过"
+       ],
+       "ans": "我没穿过红色的裤子",
+       "ex": "Phủ định: 没 + V + 过 (vẫn giữ 过).",
+       "as": "我没穿过红色的裤子。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "所以",
+        "因为",
+        "下雨了",
+        "我们没出去"
+       ],
+       "ans": "因为下雨了所以我们没出去",
+       "ex": "因为 + nguyên nhân, 所以 + kết quả.",
+       "as": "因为下雨了，所以我们没出去。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "更好看",
+        "我觉得",
+        "绿色的"
+       ],
+       "ans": "我觉得绿色的更好看",
+       "ex": "Cụm chữ 的 + 更 + tính từ.",
+       "as": "我觉得绿色的更好看。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "看看",
+        "我们",
+        "进去",
+        "吧"
+       ],
+       "ans": "我们进去看看吧",
+       "ex": "进去 + V lặp lại.",
+       "as": "我们进去看看吧。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi đã từng ăn sủi cảo.",
+       "model": "我吃过饺子。",
+       "keys": [
+        [
+         "吃过"
+        ],
+        [
+         "饺子"
+        ]
+       ],
+       "ex": "V + 过: đã từng."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi muốn mua một cái quần.",
+       "model": "我想买一条裤子。",
+       "keys": [
+        [
+         "条"
+        ],
+        [
+         "裤子"
+        ]
+       ],
+       "ex": "Lượng từ của quần: 条."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Vì tôi thích màu trắng nên tôi mua cái màu trắng.",
+       "model": "因为我喜欢白色，所以我买白色的。",
+       "keys": [
+        [
+         "因为"
+        ],
+        [
+         "所以"
+        ],
+        [
+         "白色"
+        ]
+       ],
+       "ex": "因为……所以……."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Bạn thử cái màu đỏ kia đi.",
+       "model": "你试试那个红色的吧。",
+       "keys": [
+        [
+         "试"
+        ],
+        [
+         "红色的"
+        ]
+       ],
+       "ex": "试试 + cụm chữ 的."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn tranh, viết câu",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “过”.",
+       "model": "她们去过北京。",
+       "keys": [
+        [
+         "过"
+        ],
+        [
+         "北京"
+        ]
+       ],
+       "ex": "V + 过: đã từng đi Bắc Kinh.",
+       "pic": {
+        "img": "media/4/mt-1.webp",
+        "alt": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
+  "on-co": {
+   "cast": [
+    "wyx",
+    "xx",
+    "liu",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ôn Bài 3: nghe từ, chọn nghĩa",
+     "k": "Từ vựng Bài 3",
+     "go": "Cẩm Nang Bài 3",
+     "items": [
+      {
+       "type": "lw",
+       "w": "回来",
+       "opts": [
+        "quay về",
+        "đi ra",
+        "đi vào",
+        "sang bên kia"
+       ],
+       "ans": 0,
+       "ex": "回来: quay về.",
+       "au": "media/3/w-huilai.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "累",
+       "opts": [
+        "vui",
+        "mệt",
+        "bận",
+        "rẻ"
+       ],
+       "ans": 1,
+       "ex": "累: mệt.",
+       "au": "media/3/w-lei.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "自己",
+       "opts": [
+        "cùng nhau",
+        "mỗi",
+        "tự mình",
+        "tại sao"
+       ],
+       "ans": 2,
+       "ex": "自己: tự mình.",
+       "au": "media/3/w-ziji.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "送",
+       "opts": [
+        "cầm, lấy",
+        "rửa",
+        "thử",
+        "đưa, tặng"
+       ],
+       "ans": 3,
+       "ex": "送: đưa, tặng.",
+       "au": "media/3/w-song.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "完",
+       "opts": [
+        "xong",
+        "càng",
+        "thử",
+        "tay"
+       ],
+       "ans": 0,
+       "ex": "完: xong.",
+       "au": "media/3/w-wan.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "为什么",
+       "opts": [
+        "thế nào",
+        "tại sao",
+        "cái gì",
+        "ở đâu"
+       ],
+       "ans": 1,
+       "ex": "为什么: tại sao.",
+       "au": "media/3/w-weishenme.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ôn Bài 3: ngữ pháp",
+     "k": "Bổ ngữ kết quả, động từ lặp lại",
+     "go": "Cẩm Nang Bài 3",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "我没做完工作了。",
+        "我没做完工作。"
+       ],
+       "ans": 1,
+       "ex": "Phủ định bổ ngữ kết quả: 没 + V + bổ ngữ, không có 了.",
+       "q": "Câu phủ định nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "一",
+        "了",
+        "过"
+       ],
+       "ans": 0,
+       "ex": "A一A: 想一想.",
+       "zh": "你再想＿＿想吧。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "休息休息",
+        "休一休息",
+        "休休息"
+       ],
+       "ans": 0,
+       "ex": "Động từ 2 âm tiết: ABAB.",
+       "zh": "你累了，＿＿吧。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "完",
+        "过",
+        "更"
+       ],
+       "ans": 0,
+       "ex": "吃完: ăn xong.",
+       "zh": "我吃＿＿饭了，我们出去玩吧。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ôn Bài 4: ngữ pháp",
+     "k": "过, 因为……所以……, cụm chữ 的",
+     "go": "Cẩm Nang Bài 4",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "我没去过北京。",
+        "我不去过北京。",
+        "我没去北京过。"
+       ],
+       "ans": 0,
+       "ex": "Phủ định: 没 + V + 过.",
+       "q": "Câu phủ định nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "过",
+        "完",
+        "了"
+       ],
+       "ans": 0,
+       "ex": "V + 过: kinh nghiệm đã từng.",
+       "zh": "我吃＿＿北京烤鸭，很好吃。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "所以",
+        "因为",
+        "但"
+       ],
+       "ans": 0,
+       "ex": "因为……所以…….",
+       "zh": "因为今天下雨，＿＿我没出去。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "红色的",
+        "红色",
+        "的红色"
+       ],
+       "ans": 0,
+       "ex": "Tính từ + 的 = cụm chữ 的, thay danh từ đã biết.",
+       "q": "“Cái màu đỏ” (đã biết là nói về cái quần) nói thế nào?"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối Bài 3 với Bài 4",
+     "k": "Hỏi – đáp",
+     "go": "Giảng Đường Bài 3, Bài 4",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你为什么回来这么晚？",
+         "因为工作太多了。"
+        ],
+        [
+         "你去过西安吗？",
+         "没去过，我很想去。"
+        ],
+        [
+         "你吃完饭了吗？",
+         "吃完了，我们进去看看吧。"
+        ],
+        [
+         "你想买哪条裤子？",
+         "我想试试黑色的。"
+        ]
+       ],
+       "ex": "为什么 → 因为; 去过吗 → 没去过; 吃完了吗 → 吃完了; 哪条 → cụm chữ 的."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "送",
+        "我",
+        "妈妈",
+        "去学校",
+        "每天"
+       ],
+       "ans": "妈妈每天送我去学校",
+       "ex": "每天 đứng sau chủ ngữ.",
+       "as": "妈妈每天送我去学校。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "过",
+        "我",
+        "没",
+        "那家商场",
+        "去"
+       ],
+       "ans": "我没去过那家商场",
+       "ex": "没 + V + 过.",
+       "as": "我没去过那家商场。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "所以",
+        "我很累",
+        "因为",
+        "没休息"
+       ],
+       "ans": "因为没休息所以我很累",
+       "ex": "因为 + nguyên nhân, 所以 + kết quả.",
+       "as": "因为没休息，所以我很累。"
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "wyx",
+    "xx",
+    "liu",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "商场",
+       "pic": {
+        "img": "media/4/h-shangchang.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "商场: trung tâm thương mại."
+      },
+      {
+       "type": "ltf",
+       "w": "红色",
+       "pic": {
+        "img": "media/4/h-lvse.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 红色 (màu đỏ); ảnh là 绿色 (màu xanh lá)."
+      },
+      {
+       "type": "ltf",
+       "w": "进去",
+       "pic": {
+        "img": "media/4/h-jinqu.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "进去: đi vào."
+      },
+      {
+       "type": "ltf",
+       "w": "书包",
+       "pic": {
+        "img": "media/4/h-kuzi.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 书包 (cặp sách); ảnh là 裤子 (quần)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "她们去过北京。",
+         "au": "media/4/sk/8d3553aa2d.mp3"
+        }
+       ],
+       "zh": "她们去过北京。",
+       "opts": [
+        {
+         "img": "media/4/mt-1.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/mt-3.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/mt-4.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "去过北京: đã từng đi Bắc Kinh.",
+       "au": "media/4/sk/8d3553aa2d.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "因为她生病了，所以没去上班。",
+         "au": "media/4/sk/eaa4fd4868.mp3"
+        }
+       ],
+       "zh": "因为她生病了，所以没去上班。",
+       "opts": [
+        {
+         "img": "media/4/mt-2.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/mt-3.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/mt-1.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "生病了: bị ốm.",
+       "au": "media/4/sk/eaa4fd4868.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "xx",
+         "t": "这里有很多颜色。",
+         "au": "media/4/sk/b00aed82fc.mp3"
+        }
+       ],
+       "zh": "这里有很多颜色。",
+       "opts": [
+        {
+         "img": "media/4/h-shubao.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/h-kuzi.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/h-yanse.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "很多颜色: nhiều màu.",
+       "au": "media/4/sk/b00aed82fc.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu hỏi, chọn câu trả lời",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "没来过，这是新开的。",
+        "我想买条裤子。",
+        "绿色的吧。"
+       ],
+       "ans": 0,
+       "ex": "来过吗？→ 没来过。",
+       "tts": [
+        {
+         "s": "xx",
+         "t": "我们来过这家商场吗？",
+         "au": "media/4/sk/fb17f2b425.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/4/sk/fb17f2b425.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "好啊！",
+        "因为我喜欢白色啊！",
+        "没问题。"
+       ],
+       "ans": 1,
+       "ex": "为什么？→ 因为…….",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "你为什么还买白色的？",
+         "au": "media/4/sk/78ef96b3d2.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/4/sk/78ef96b3d2.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我没穿过。",
+        "那边卖书包。",
+        "我想买红色的。"
+       ],
+       "ans": 2,
+       "ex": "想买哪个？→ 红色的.",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "红色的和黑色的，你想买哪个？",
+         "au": "media/4/sk/49fc1dafe7.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/4/sk/49fc1dafe7.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我想买个新书包。",
+        "我去过北京。",
+        "我不喜欢黑色。"
+       ],
+       "ans": 0,
+       "ex": "想买点儿什么？→ 想买…….",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "你想买点儿什么？",
+         "au": "media/4/sk/b1a378d2c0.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/4/sk/b1a378d2c0.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "试",
+        "过去",
+        "书包"
+       ],
+       "ans": 0,
+       "ex": "试: thử.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/4/h-shi.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "红色",
+        "黑色",
+        "白色"
+       ],
+       "ans": 1,
+       "ex": "黑色: màu đen.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/4/h-heise.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "进去",
+        "商场",
+        "过去"
+       ],
+       "ans": 2,
+       "ex": "过去: đi sang bên kia.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/4/h-guoqu.webp",
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "条",
+        "个",
+        "本"
+       ],
+       "ans": 0,
+       "ex": "一条裤子: lượng từ 条.",
+       "zh": "我想买一＿＿裤子。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "过",
+        "更",
+        "所以"
+       ],
+       "ans": 1,
+       "ex": "更好看: đẹp hơn.",
+       "zh": "我觉得绿色的＿＿好看。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "因为",
+        "颜色",
+        "所以"
+       ],
+       "ans": 2,
+       "ex": "因为……所以…….",
+       "zh": "因为是新开的，＿＿东西很便宜。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "过",
+        "完",
+        "的"
+       ],
+       "ans": 0,
+       "ex": "没穿过: chưa từng mặc.",
+       "zh": "我没穿＿＿红色的衣服。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "那边卖书包。",
+         "我们过去看看吧。"
+        ],
+        [
+         "这条红色的好看吗？",
+         "你试试就知道了。"
+        ],
+        [
+         "你喜欢什么颜色？",
+         "我喜欢绿色。"
+        ],
+        [
+         "你为什么没去上班？",
+         "因为我生病了。"
+        ]
+       ],
+       "ex": "卖书包 → 过去看看; 好看吗 → 试试; 什么颜色 → màu; 为什么 → 因为."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "note": "Sắp xếp thẻ thành câu; gõ chữ Hán.",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "过",
+        "这家商场",
+        "我们",
+        "来"
+       ],
+       "ans": "我们来过这家商场",
+       "ex": "V + 过 + O.",
+       "as": "我们来过这家商场。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "的",
+        "这个书包",
+        "是",
+        "红色"
+       ],
+       "ans": "这个书包是红色的",
+       "ex": "是 + cụm chữ 的.",
+       "as": "这个书包是红色的。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi chưa từng mặc quần màu trắng.",
+       "model": "我没穿过白色的裤子。",
+       "keys": [
+        [
+         "没"
+        ],
+        [
+         "穿过"
+        ],
+        [
+         "白色"
+        ]
+       ],
+       "ex": "没 + V + 过."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Vì hôm nay rất lạnh nên tôi không ra ngoài.",
+       "model": "因为今天很冷，所以我没出去。",
+       "keys": [
+        [
+         "因为"
+        ],
+        [
+         "所以"
+        ],
+        [
+         "冷"
+        ]
+       ],
+       "ex": "因为……所以……."
+      },
+      {
+       "type": "rq",
+       "zh": "你喜欢什么颜色？为什么？",
+       "model": "我喜欢绿色，因为绿色很好看。",
+       "keys": [
+        [
+         "喜欢"
+        ],
+        [
+         "色"
+        ]
+       ],
+       "ex": "Trả lời theo ý em."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
