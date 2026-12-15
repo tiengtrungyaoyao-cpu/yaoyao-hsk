@@ -130,7 +130,7 @@ function item(n,k,it,id,num){const s=st(n,k),a=s.a[id];const head=t=>`<div class
   ${a?`<div class="sk-model">Câu mẫu: <span class="zh">${esc(it.model)}</span> <small>${esc(it.mp||'')}</small></div>`:''}<div class="row sk-acts">${it.au?playBtn(C.CONTENT+it.au,'Giọng mẫu'):''}${mineBtn(id)}${micBtns(id,a?'Nói lại':'Nói')}${a?nextBtn(id):''}</div></div>`;
  case 'passage':{const show=VI[id],multi=new Set(it.lines.map(l=>l.s)).size>1;
   return `<div class="q sk-psg"><div class="qh"><span class="qn">${num}</span><span class="zh big">${esc(it.title||'')}</span></div>
-  <div class="row">${playBtn(au,'Đọc mẫu cả đoạn')}<button type="button" class="sk-tog${PY?' on':''}" data-sk-py="1">Phiên âm: ${PY?'bật':'tắt'}</button><button type="button" class="sk-tog${show?' on':''}" data-sk-vi="${id}">Nghĩa: ${show?'bật':'tắt'}</button></div>
+  <div class="row">${playBtn(au,'Đọc mẫu cả đoạn')}${DATA[n]&&DATA[n].noPy?'':`<button type="button" class="sk-tog${PY?' on':''}" data-sk-py="1">Phiên âm: ${PY?'bật':'tắt'}</button>`}<button type="button" class="sk-tog${show?' on':''}" data-sk-vi="${id}">Nghĩa: ${show?'bật':'tắt'}</button></div>
   <ol class="sk-lines">${it.lines.map((l,g)=>{const u=id+'-'+g,x=s.a[u];return `<li>${PY?`<div class="py">${esc(l.p)}</div>`:''}<div class="zh txt">${multi?`<span class="who">${esc(who(n,l.s))}：</span>`:''}${x&&x.heard!=null?marks(l.t,x.heard):esc(l.t)}</div>${show?`<div class="vi">${esc(l.vi)}</div>`:''}
    <div class="row">${playBtn(l.au?C.CONTENT+l.au:'','Mẫu')}${mineBtn(u)}${micBtns(u,x?'Đọc lại':'Em đọc')}</div>${x?`<div class="sk-res sm">${stars(x.sc,x.heard!=null&&/class="ch no"/.test(marks(l.t,x.heard)))}</div>`:''}</li>`}).join('')}</ol>
   ${CAN_REC?`<div class="sk-whole"><b>Ghi âm cả đoạn</b> để tự nghe lại: ${RECW===id?`<button type="button" class="sk-mic on" data-sk-recw="${id}">■ Dừng</button>`:`<button type="button" class="sk-mic" data-sk-recw="${id}">⏺ Ghi âm</button>`}${WHOLE[id]?`<audio controls src="${esc(WHOLE[id])}"></audio>`:''}</div>`:''}</div>`}
@@ -143,7 +143,7 @@ function item(n,k,it,id,num){const s=st(n,k),a=s.a[id];const head=t=>`<div class
   return `<div class="q">${head('Chọn câu trả lời (A–D) cho mỗi câu hỏi')}<div class="sk-ans">${ord.map((pi,j)=>`<div><b>${L[j]}</b> <span class="zh">${esc(it.pairs[pi][1])}</span>${PY&&it.pp?`<small class="py">${esc(it.pp[pi][1])}</small>`:''}</div>`).join('')}</div>
   ${it.pairs.map((p,qi)=>{const u=id+'-'+qi,x=s.a[u];return `<div class="sk-mq"><div><span class="zh">${qi+1}. ${esc(p[0])}</span>${PY&&it.pp?`<small class="py">${esc(it.pp[qi][0])}</small>`:''}</div><div class="sk-abc">${ord.map((pi,j)=>{let c='';if(x){if(pi===qi)c=' ok';else if(x.v===pi)c=' no'}return `<button type="button" class="opt${c}" ${x?'disabled':''} data-sk-pick="${u}|${pi}">${L[j]}</button>`}).join('')}</div></div>`}).join('')}
   ${it.pairs.every((_,qi)=>s.a[id+'-'+qi])?fb(it.pairs.every((_,qi)=>s.a[id+'-'+qi].sc===1),esc(it.ex||'')):''}</div>`}
- case 'stroke':return `<div class="q">${head(`<span class="zh big">${esc(it.ch)}</span> <span>${esc(it.p)} · ${esc(it.vi||'')}</span>`)}
+ case 'stroke':return `<div class="q">${head(`<span class="zh big">${esc(it.ch)}</span> <span>${it.p?esc(it.p)+' · ':''}${esc(it.vi||'')}</span>`)}
   <div class="sk-hz"><div class="sk-grid" id="hz-${esc(id)}" data-ch="${esc(it.ch)}"></div><div class="col"><button type="button" class="btn ghost" data-sk-anim="${id}">Xem nét</button><button type="button" class="btn" data-sk-quiz="${id}">Tự viết</button>
   ${a?fb(a.sc===1,`Sai ${a.v} nét · ${pct(a.sc)}/100${a.sc<1?'. Bấm “Tự viết” để luyện lại.':''}`,a.sc>=.6):'<small>Viết đúng thứ tự nét; nét sai sẽ được nhắc.</small>'}</div></div></div>`;
  case 'order':{const pick=(s.ord||{})[id]||[];
@@ -179,7 +179,7 @@ function body(n,k){const H=hallData(n,k);
  if(!H)return null;
  const s=st(n,k),r=scoreOf(n,k);
  const top=`<div class="sk-top"><div class="sk-score"><span class="cal">${r.done?r.score:'–'}</span><small>/100</small></div><div class="sk-prog"><div><b>${r.done}/${r.total}</b> câu đã làm${s.best!=null?` · Cao nhất: <b>${s.best}</b>`:''}</div><div class="bar"><i style="width:${r.total?r.done/r.total*100:0}%"></i></div></div>
-  <div class="sk-tools"><button type="button" class="sk-tog${SLOW?' on':''}" data-sk-slow="1">🐢 Nghe chậm</button>${k!=='han-mac'?`<button type="button" class="sk-tog${PY?' on':''}" data-sk-py="1">Phiên âm</button>`:''}${r.done?`<button type="button" class="sk-tog" data-sk-reset="${k}">↺ Làm lại</button>`:''}</div></div>`;
+  <div class="sk-tools"><button type="button" class="sk-tog${SLOW?' on':''}" data-sk-slow="1">🐢 Nghe chậm</button>${k!=='han-mac'&&!(DATA[n]&&DATA[n].noPy)?`<button type="button" class="sk-tog${PY?' on':''}" data-sk-py="1">Phiên âm</button>`:''}${r.done?`<button type="button" class="sk-tog" data-sk-reset="${k}">↺ Làm lại</button>`:''}</div></div>`;
  if(k==='luyen-cong')return `<div id="sk" data-n="${esc(n)}" data-k="${k}">${top}${mixBody(n)}</div>`;
  let num=0;
  return `<div id="sk" data-n="${esc(n)}" data-k="${k}">${top}${H.cast?castStrip(n,H.cast):''}

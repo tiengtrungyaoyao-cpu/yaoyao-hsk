@@ -42,7 +42,7 @@ def engine():
 
 def synth(text, voice, out_mp3):
     import soundfile as sf
-    a = engine().generate(text.replace('——', '，'), sid=0, speed=0.85)
+    a = engine().generate(text.replace('——', '，').replace('谁', '誰'), sid=0, speed=0.85)  # máy đọc nuốt chữ 谁 → đọc 誰
     wav = out_mp3[:-4] + '.wav'
     sf.write(wav, a.samples, a.sample_rate)
     f = VOICE.get(voice, 1.0)

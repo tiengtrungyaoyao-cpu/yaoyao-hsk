@@ -1,0 +1,1824 @@
+{
+ "lesson": "6",
+ "noPy": true,
+ "cast": {
+  "liu": {
+   "img": "content/hsk-2/media/6/av-liuming.webp",
+   "zh": "刘明",
+   "vi": "Lưu Minh",
+   "v": "M"
+  },
+  "wyx": {
+   "img": "content/hsk-2/media/6/av-wangyixue.webp",
+   "zh": "王一雪",
+   "vi": "Vương Nhất Tuyết",
+   "v": "F"
+  },
+  "xx": {
+   "img": "content/hsk-2/media/6/av-liuxiaoxue.webp",
+   "zh": "刘小雪",
+   "vi": "Lưu Tiểu Tuyết",
+   "v": "F2"
+  },
+  "xm": {
+   "img": "content/hsk-2/media/6/av-liuxiaoming.webp",
+   "zh": "刘小明",
+   "vi": "Lưu Tiểu Minh",
+   "v": "M2"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "vi": "YAOYAO",
+   "v": "F"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "liu",
+    "wyx",
+    "xx",
+    "xm"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "生日",
+       "opts": [
+        "quà",
+        "sinh nhật",
+        "bánh kem",
+        "vui vẻ"
+       ],
+       "ans": 1,
+       "ex": "生日: sinh nhật."
+      },
+      {
+       "type": "lw",
+       "w": "忘",
+       "opts": [
+        "quên",
+        "vẽ",
+        "mở ra",
+        "đón"
+       ],
+       "ans": 0,
+       "ex": "忘: quên."
+      },
+      {
+       "type": "lw",
+       "w": "快乐",
+       "opts": [
+        "thoải mái",
+        "nhanh",
+        "vui vẻ",
+        "dài"
+       ],
+       "ans": 2,
+       "ex": "快乐: vui vẻ."
+      },
+      {
+       "type": "lw",
+       "w": "舒服",
+       "opts": [
+        "vui vẻ",
+        "mệt",
+        "giường",
+        "thoải mái, dễ chịu"
+       ],
+       "ans": 3,
+       "ex": "舒服: thoải mái, dễ chịu."
+      },
+      {
+       "type": "lw",
+       "w": "打开",
+       "opts": [
+        "mở ra",
+        "mua",
+        "vẽ",
+        "quên"
+       ],
+       "ans": 0,
+       "ex": "打开: mở ra, bóc ra."
+      },
+      {
+       "type": "lw",
+       "w": "长",
+       "opts": [
+        "to",
+        "dài",
+        "nhỏ",
+        "nhiều"
+       ],
+       "ans": 1,
+       "ex": "长: dài."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "蛋糕",
+       "pic": {
+        "img": "media/6/h-dangao.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "蛋糕: bánh kem."
+      },
+      {
+       "type": "ltf",
+       "w": "鱼",
+       "pic": {
+        "img": "media/6/h-rou.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 鱼 (cá); ảnh là 肉 (thịt)."
+      },
+      {
+       "type": "ltf",
+       "w": "床",
+       "pic": {
+        "img": "media/6/h-chuang.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "床: giường."
+      },
+      {
+       "type": "ltf",
+       "w": "画笔",
+       "pic": {
+        "img": "media/6/h-shengri.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 画笔 (bút vẽ); ảnh là bánh sinh nhật."
+      },
+      {
+       "type": "ltf",
+       "w": "打开",
+       "pic": {
+        "img": "media/6/h-dakai.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "打开: mở ra (mở hộp quà)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "我喜欢吃鱼。",
+         "au": "media/6/sk/29e849d1d6.mp3"
+        }
+       ],
+       "zh": "我喜欢吃鱼。",
+       "opts": [
+        {
+         "img": "media/6/h-hua.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-yu.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-wang.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "鱼: cá.",
+       "au": "media/6/sk/29e849d1d6.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "她今天很快乐。",
+         "au": "media/6/sk/028e11643f.mp3"
+        }
+       ],
+       "zh": "她今天很快乐。",
+       "opts": [
+        {
+         "img": "media/6/h-kuaile.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-shufu.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-huabi.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "快乐: vui vẻ.",
+       "au": "media/6/sk/028e11643f.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "xx",
+         "t": "我们一起过生日。",
+         "au": "media/6/sk/40e1271d59.mp3"
+        }
+       ],
+       "zh": "我们一起过生日。",
+       "opts": [
+        {
+         "img": "media/6/h-chang.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-de.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/mt-4.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "过生日: đón sinh nhật.",
+       "au": "media/6/sk/40e1271d59.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "明天是谁的生日？",
+         "au": "media/6/sk/73fcbdea09.mp3"
+        },
+        {
+         "s": "liu",
+         "t": "明天是女儿的生日，我们给她买个蛋糕吧。",
+         "au": "media/6/sk/40f90ad669.mp3"
+        }
+       ],
+       "opts": [
+        "明天是女儿的生日。",
+        "明天是妈妈的生日。",
+        "今天是女儿的生日。"
+       ],
+       "ans": 0,
+       "ex": "明天是女儿的生日。",
+       "au": "media/6/sk/dcddb583ba9.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "xm",
+         "t": "姐姐，你喜欢这个礼物吗？",
+         "au": "media/6/sk/52fd8cb76a.mp3"
+        },
+        {
+         "s": "xx",
+         "t": "喜欢！我很喜欢画画。",
+         "au": "media/6/sk/dd783eead3.mp3"
+        }
+       ],
+       "opts": [
+        "姐姐不喜欢这个礼物。",
+        "姐姐喜欢画画。",
+        "姐姐想去买礼物。"
+       ],
+       "ans": 1,
+       "ex": "我很喜欢画画: chị rất thích vẽ.",
+       "au": "media/6/sk/de6524ac233.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "今天你想吃什么？",
+         "au": "media/6/sk/b2ddfc96e9.mp3"
+        },
+        {
+         "s": "xx",
+         "t": "我想吃鱼啊肉啊什么的。",
+         "au": "media/6/sk/e59d8a12a6.mp3"
+        }
+       ],
+       "opts": [
+        "小雪想吃面条儿。",
+        "小雪想吃蛋糕。",
+        "小雪想吃鱼和肉。"
+       ],
+       "ans": 2,
+       "ex": "鱼啊肉啊什么的: cá, thịt…",
+       "au": "media/6/sk/d30e3fef639.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "孩子们呢？",
+         "au": "media/6/sk/bb5507864b.mp3"
+        },
+        {
+         "s": "liu",
+         "t": "他们早早地上床了，明天不上学。",
+         "au": "media/6/sk/f1660eb3e8.mp3"
+        }
+       ],
+       "opts": [
+        "孩子们上床了。",
+        "孩子们出去玩了。",
+        "孩子们在吃饭。"
+       ],
+       "ans": 0,
+       "ex": "早早地上床了: lên giường từ sớm.",
+       "au": "media/6/sk/d9baf43bec5.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "忘",
+        "什么的",
+        "地",
+        "舒舒服服",
+        "打开"
+       ],
+       "tts": [
+        {
+         "s": "xm",
+         "t": "姐姐，明天是妈妈的生日，你没忘吧？",
+         "gap": "忘",
+         "au": "media/6/sk/6f8ced9577.mp3"
+        },
+        {
+         "s": "xx",
+         "t": "没忘。我给她买了蛋糕、苹果什么的。",
+         "gap": "什么的",
+         "au": "media/6/sk/5163329629.mp3"
+        },
+        {
+         "s": "xm",
+         "t": "我画了一张画，我妈妈会高高兴兴地看。",
+         "gap": "地",
+         "au": "media/6/sk/473b3ee911.mp3"
+        },
+        {
+         "s": "xx",
+         "t": "妈妈工作很累，明天让她舒舒服服休息一天吧。",
+         "gap": "舒舒服服",
+         "au": "media/6/sk/42a576b656.mp3"
+        },
+        {
+         "s": "xm",
+         "t": "好！明天早上让妈妈打开礼物。",
+         "gap": "打开",
+         "au": "media/6/sk/64f0e616fb.mp3"
+        }
+       ],
+       "ex": {
+        "忘": "没忘吧？: không quên chứ?",
+        "什么的": "liệt kê: A、B + 什么的",
+        "地": "tính từ lặp lại + 地 + động từ",
+        "舒舒服服": "舒服 lặp lại: AABB",
+        "打开": "打开礼物: mở quà"
+       },
+       "au": "media/6/sk/da9c4ce5b8d.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "liu",
+    "wyx",
+    "xx",
+    "xm"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "明天就是女儿的生日了。",
+       "vi": "Ngày mai là sinh nhật con gái rồi.",
+       "au": "media/6/k1-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "就送画笔吧！",
+       "vi": "Thế thì tặng bút vẽ nhé!",
+       "au": "media/6/k1-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "小雪，生日快乐！",
+       "vi": "Chúc mừng sinh nhật Tiểu Tuyết!",
+       "au": "media/6/k2-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "你打开看看喜欢不喜欢。",
+       "vi": "Con mở ra xem có thích không.",
+       "au": "media/6/k2-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "画笔！我很喜欢！",
+       "vi": "Bút vẽ ạ! Con rất thích!",
+       "au": "media/6/k2-5.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "长长的面条儿，大大的蛋糕。",
+       "vi": "Mì sợi dài dài, bánh kem to to.",
+       "au": "media/6/k3-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "过生日真好啊！",
+       "vi": "Sinh nhật thật tuyệt!",
+       "au": "media/6/k3-6.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình.",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "你的生日是什么时候？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你的生日是什么时候？",
+         "au": "media/6/sk/32399adc5d.mp3"
+        }
+       ],
+       "model": "我的生日是五月八号。",
+       "prefix": [
+        "我的生日是",
+        "我的生日"
+       ],
+       "acc": [
+        "我的生日是五月八号"
+       ],
+       "ex": "Trả lời: 我的生日是 + tháng + ngày。",
+       "au": "media/6/sk/32399adc5d.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "过生日的时候，你喜欢吃什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "过生日的时候，你喜欢吃什么？",
+         "au": "media/6/sk/59b8146247.mp3"
+        }
+       ],
+       "model": "我喜欢吃蛋糕、面条儿什么的。",
+       "prefix": [
+        "我喜欢吃",
+        "喜欢吃",
+        "我想吃"
+       ],
+       "acc": [
+        "我喜欢吃蛋糕",
+        "我喜欢吃鱼"
+       ],
+       "ex": "Có thể dùng 什么的 để liệt kê.",
+       "au": "media/6/sk/59b8146247.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你喜欢画画吗？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你喜欢画画吗？",
+         "au": "media/6/sk/4ce438a0ec.mp3"
+        }
+       ],
+       "model": "我很喜欢画画。/ 我不喜欢画画。",
+       "prefix": [
+        "我很喜欢",
+        "我喜欢",
+        "我不喜欢",
+        "喜欢"
+       ],
+       "acc": [
+        "我很喜欢画画",
+        "我不喜欢画画"
+       ],
+       "ex": "喜欢 + 画画.",
+       "au": "media/6/sk/4ce438a0ec.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "朋友过生日，你送他什么礼物？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "朋友过生日，你送他什么礼物？",
+         "au": "media/6/sk/78a2205aaf.mp3"
+        }
+       ],
+       "model": "我送他一本书。",
+       "prefix": [
+        "我送他",
+        "送他",
+        "我送",
+        "我给他"
+       ],
+       "acc": [
+        "我送他一本书",
+        "我送他画笔"
+       ],
+       "ex": "送 + người + quà.",
+       "au": "media/6/sk/78a2205aaf.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你家的床舒服吗？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你家的床舒服吗？",
+         "au": "media/6/sk/319cc969b0.mp3"
+        }
+       ],
+       "model": "我家的床很舒服。",
+       "prefix": [
+        "很舒服",
+        "不舒服",
+        "我家的床",
+        "舒服"
+       ],
+       "acc": [
+        "我家的床很舒服",
+        "很舒服"
+       ],
+       "ex": "很舒服 / 不太舒服.",
+       "au": "media/6/sk/319cc969b0.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/6/mt-1.webp",
+        "alt": ""
+       },
+       "model": "大家高高兴兴地给他过生日。",
+       "keys": [
+        [
+         "生日"
+        ],
+        [
+         "高兴"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "大家高高兴兴地给他过生日。",
+         "au": "media/6/sk/db99025268.mp3"
+        }
+       ],
+       "au": "media/6/sk/db99025268.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/6/mt-3.webp",
+        "alt": ""
+       },
+       "model": "奶奶做了长长的面条儿。",
+       "keys": [
+        [
+         "面条"
+        ],
+        [
+         "长"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "奶奶做了长长的面条儿。",
+         "au": "media/6/sk/bacfca9f4d.mp3"
+        }
+       ],
+       "au": "media/6/sk/bacfca9f4d.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "xm"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "生日",
+        "快乐",
+        "蛋糕",
+        "舒服"
+       ],
+       "ans": 0,
+       "ex": "shēngrì = 生日.",
+       "q": "Chữ Hán của: shēngrì"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "画笔",
+        "蛋糕",
+        "打开",
+        "生日"
+       ],
+       "ans": 1,
+       "ex": "dàngāo = 蛋糕.",
+       "q": "Chữ Hán của: dàngāo"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "长",
+        "肉",
+        "床",
+        "鱼"
+       ],
+       "ans": 2,
+       "ex": "chuáng = 床.",
+       "q": "Chữ Hán của: chuáng"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "画",
+        "过",
+        "地",
+        "忘"
+       ],
+       "ans": 3,
+       "ex": "wàng = 忘.",
+       "q": "Chữ Hán của: wàng"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "shūfú",
+        "shūfu",
+        "shǔfu",
+        "shūfū"
+       ],
+       "ans": 1,
+       "ex": "Chữ thứ hai đọc thanh nhẹ: shūfu.",
+       "q": "Phiên âm của 舒服",
+       "zh": "舒服",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "cháng",
+        "zhǎng",
+        "chǎng",
+        "chàng"
+       ],
+       "ans": 0,
+       "ex": "长 (dài) đọc cháng.",
+       "q": "Phiên âm của 长 (dài)",
+       "zh": "长",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "dì",
+        "de",
+        "dí",
+        "dē"
+       ],
+       "ans": 1,
+       "ex": "地 là trợ từ kết cấu thì đọc de (thanh nhẹ).",
+       "q": "Phiên âm của 地 trong 高兴地",
+       "zh": "地",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Nghe mẫu rồi tự đọc từng câu; bật nghĩa khi cần.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "我的生日",
+       "lines": [
+        {
+         "s": "xm",
+         "t": "今天是我的生日。",
+         "vi": "Hôm nay là sinh nhật tôi.",
+         "au": "media/6/sk/3cf4177b29.mp3"
+        },
+        {
+         "s": "xm",
+         "t": "早上，我姐姐送了我一些画笔。",
+         "vi": "Buổi sáng, chị gái tôi tặng tôi mấy chiếc bút vẽ.",
+         "au": "media/6/sk/c044645e60.mp3"
+        },
+        {
+         "s": "xm",
+         "t": "中午，妈妈做了长长的面条儿，还有鱼啊肉啊什么的。",
+         "vi": "Buổi trưa, mẹ nấu mì sợi dài, còn có cá, thịt…",
+         "au": "media/6/sk/2149b43f4f.mp3"
+        },
+        {
+         "s": "xm",
+         "t": "晚上，爸爸买回来一个大大的蛋糕。",
+         "vi": "Buổi tối, bố mua về một chiếc bánh kem thật to.",
+         "au": "media/6/sk/8d80349d06.mp3"
+        },
+        {
+         "s": "xm",
+         "t": "吃完蛋糕，我们一家人高高兴兴地出去玩了。",
+         "vi": "Ăn bánh xong, cả nhà vui vẻ đi chơi.",
+         "au": "media/6/sk/9e935d7f52.mp3"
+        },
+        {
+         "s": "xm",
+         "t": "回家后，我累了，舒舒服服地睡了一觉。",
+         "vi": "Về nhà, tôi mệt, ngủ một giấc thật thoải mái.",
+         "au": "media/6/sk/6699ec49ea.mp3"
+        },
+        {
+         "s": "xm",
+         "t": "今天我很快乐！",
+         "vi": "Hôm nay tôi rất vui!",
+         "au": "media/6/sk/f259bfb991.mp3"
+        }
+       ],
+       "au": "media/6/sk/dec64c6275d.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "姐姐送了他一些画笔。",
+       "ans": true,
+       "ex": "早上，我姐姐送了我一些画笔。"
+      },
+      {
+       "type": "rtf",
+       "zh": "中午妈妈做了蛋糕。",
+       "ans": false,
+       "ex": "Buổi trưa mẹ nấu mì; bánh kem là bố mua buổi tối."
+      },
+      {
+       "type": "rtf",
+       "zh": "吃完蛋糕，他们出去玩了。",
+       "ans": true,
+       "ex": "吃完蛋糕，我们一家人高高兴兴地出去玩了。"
+      },
+      {
+       "type": "rtf",
+       "zh": "回家后，他不想睡觉。",
+       "ans": false,
+       "ex": "他舒舒服服地睡了一觉。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc đoạn văn, trả lời câu hỏi (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "晚上谁买了蛋糕？",
+       "model": "爸爸买了蛋糕。",
+       "keys": [
+        [
+         "爸爸"
+        ]
+       ],
+       "ex": "晚上，爸爸买回来一个大大的蛋糕。"
+      },
+      {
+       "type": "rq",
+       "zh": "中午妈妈做了什么？",
+       "model": "妈妈做了长长的面条儿。",
+       "keys": [
+        [
+         "面条"
+        ]
+       ],
+       "ex": "妈妈做了长长的面条儿，还有鱼啊肉啊什么的。"
+      },
+      {
+       "type": "rq",
+       "zh": "他今天快乐吗？",
+       "model": "他今天很快乐。",
+       "keys": [
+        [
+         "快乐"
+        ]
+       ],
+       "forbid": [
+        "不快乐"
+       ],
+       "ex": "今天我很快乐！"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "今天是谁的生日？",
+         "是我妹妹的生日。"
+        ],
+        [
+         "你想吃什么？",
+         "鱼啊肉啊什么的。"
+        ],
+        [
+         "这个礼物你喜欢吗？",
+         "很喜欢，谢谢！"
+        ],
+        [
+         "这张床怎么样？",
+         "很舒服。"
+        ]
+       ],
+       "ex": "谁的生日 → 是……的生日; 吃什么 → 什么的; 喜欢吗 → 很喜欢; 怎么样 → 很舒服."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "忘",
+       "vi": "quên"
+      },
+      {
+       "type": "stroke",
+       "ch": "画",
+       "vi": "vẽ"
+      },
+      {
+       "type": "stroke",
+       "ch": "糕",
+       "vi": "bánh (蛋糕)"
+      },
+      {
+       "type": "stroke",
+       "ch": "乐",
+       "vi": "vui (快乐)"
+      },
+      {
+       "type": "stroke",
+       "ch": "鱼",
+       "vi": "cá"
+      },
+      {
+       "type": "stroke",
+       "ch": "床",
+       "vi": "giường"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "生日",
+        "明天",
+        "女儿的",
+        "是"
+       ],
+       "ans": "明天是女儿的生日",
+       "ex": "Thời gian + 是 + ……的生日.",
+       "as": "明天是女儿的生日。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "我",
+        "买了",
+        "大大的",
+        "蛋糕"
+       ],
+       "ans": "我买了大大的蛋糕",
+       "ex": "Tính từ lặp lại 大大的 đứng trước danh từ.",
+       "as": "我买了大大的蛋糕。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "地",
+        "高高兴兴",
+        "玩",
+        "我们"
+       ],
+       "ans": "我们高高兴兴地玩",
+       "ex": "Tính từ + 地 + động từ.",
+       "as": "我们高高兴兴地玩。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "桌子上",
+        "有",
+        "书和",
+        "画笔",
+        "什么的"
+       ],
+       "ans": "桌子上有书和画笔什么的",
+       "ex": "什么的 đứng cuối chuỗi liệt kê.",
+       "as": "桌子上有书和画笔什么的。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "快",
+        "打开",
+        "看看",
+        "你"
+       ],
+       "ans": "你快打开看看",
+       "ex": "快 + động từ: mau làm gì.",
+       "as": "你快打开看看。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Chúc mừng sinh nhật!",
+       "model": "生日快乐！",
+       "keys": [
+        [
+         "生日快乐"
+        ]
+       ],
+       "ex": "生日快乐！"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi quên rồi.",
+       "model": "我忘了。",
+       "keys": [
+        [
+         "忘"
+        ]
+       ],
+       "ex": "忘 + 了."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Cái giường này rất thoải mái.",
+       "model": "这张床很舒服。",
+       "keys": [
+        [
+         "床"
+        ],
+        [
+         "舒服"
+        ]
+       ],
+       "ex": "Lượng từ của 床 là 张."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Họ vui vẻ đi chơi.",
+       "model": "他们高高兴兴地出去玩。",
+       "keys": [
+        [
+         "高兴"
+        ],
+        [
+         "地"
+        ],
+        [
+         "玩"
+        ]
+       ],
+       "ex": "Tính từ lặp lại + 地 + động từ.",
+       "forbid": [
+        "高兴的玩"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn tranh, viết câu",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “什么的”.",
+       "model": "桌子上有电脑、杯子什么的。",
+       "keys": [
+        [
+         "什么的"
+        ],
+        [
+         "桌子",
+         "电脑",
+         "杯子"
+        ]
+       ],
+       "ex": "A、B + 什么的.",
+       "pic": {
+        "img": "media/6/mt-2.webp",
+        "alt": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
+  "on-co": {
+   "cast": [
+    "liu",
+    "wyx",
+    "xx",
+    "xm"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ôn Bài 5: nghe từ, chọn nghĩa",
+     "k": "Từ vựng Bài 5",
+     "go": "Cẩm Nang Bài 5",
+     "items": [
+      {
+       "type": "lw",
+       "w": "下来",
+       "opts": [
+        "lên",
+        "xuống (về phía người nói)",
+        "vào",
+        "về"
+       ],
+       "ans": 1,
+       "ex": "下来: xuống (hướng về phía người nói).",
+       "au": "media/6/o5-xialai.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "等",
+       "opts": [
+        "đợi",
+        "đi bộ",
+        "chuẩn bị",
+        "mua"
+       ],
+       "ans": 0,
+       "ex": "等: đợi.",
+       "au": "media/6/o5-deng.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "礼物",
+       "opts": [
+        "bánh kem",
+        "trà sữa",
+        "quà",
+        "sinh nhật"
+       ],
+       "ans": 2,
+       "ex": "礼物: quà.",
+       "au": "media/6/o5-liwu.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "准备",
+       "opts": [
+        "đợi",
+        "mở ra",
+        "quên",
+        "chuẩn bị"
+       ],
+       "ans": 3,
+       "ex": "准备: chuẩn bị.",
+       "au": "media/6/o5-zhunbei.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "奶茶",
+       "opts": [
+        "trà sữa",
+        "cà phê",
+        "nước",
+        "mì"
+       ],
+       "ans": 0,
+       "ex": "奶茶: trà sữa.",
+       "au": "media/6/o5-naicha.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "一会儿",
+       "opts": [
+        "một ngày",
+        "một lát",
+        "một lần",
+        "một chút"
+       ],
+       "ans": 1,
+       "ex": "一会儿: một lát.",
+       "au": "media/6/o5-yihuir.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ôn Bài 5: ngữ pháp",
+     "k": "Bổ ngữ xu hướng, 都……了",
+     "go": "Cẩm Nang Bài 5",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "来",
+        "去"
+       ],
+       "ans": 0,
+       "ex": "Hướng về phía người nói dùng 来: 下来.",
+       "q": "(Người nói ở dưới) Chọn từ đúng:",
+       "zh": "你快下＿＿吧，我在下面等你。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "来",
+        "去"
+       ],
+       "ans": 1,
+       "ex": "Rời xa người nghe đang ở trên → 上去: 我不上去了.",
+       "q": "(Người nói ở dưới, người nghe ở trên) Chọn từ đúng:",
+       "zh": "我不上＿＿了，就在下面等你。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "了",
+        "的",
+        "吗"
+       ],
+       "ans": 0,
+       "ex": "Cấu trúc 都……了: đã… rồi.",
+       "zh": "都十二点＿＿，你快睡觉吧。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "回家去",
+        "回去家",
+        "去回家"
+       ],
+       "ans": 0,
+       "ex": "Tân ngữ chỉ nơi chốn đặt trước 来/去: 回家去.",
+       "zh": "我们＿＿吧。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ôn Bài 6: ngữ pháp",
+     "k": "Tính từ lặp lại, 什么的, 地",
+     "go": "Cẩm Nang Bài 6",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "小小",
+        "小小小",
+        "很小小"
+       ],
+       "ans": 0,
+       "ex": "Tính từ một âm tiết lặp lại: AA → 小小的.",
+       "zh": "这只猫＿＿的，真让人喜欢。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "地",
+        "的",
+        "了"
+       ],
+       "ans": 0,
+       "ex": "Tính từ + 地 + động từ.",
+       "zh": "我们高高兴兴＿＿玩。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "什么的",
+        "什么",
+        "怎么样"
+       ],
+       "ans": 0,
+       "ex": "Liệt kê chưa hết: ……什么的.",
+       "zh": "桌子上有电脑、杯子＿＿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "舒服舒服",
+        "舒舒服服",
+        "舒服服"
+       ],
+       "ans": 1,
+       "ex": "Tính từ hai âm tiết AB lặp lại thành AABB.",
+       "zh": "明天不上学，我想＿＿地睡一觉。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối Bài 5 với Bài 6",
+     "k": "Hỏi – đáp",
+     "go": "Giảng Đường Bài 5, Bài 6",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你给妈妈准备了什么礼物？",
+         "画笔、书什么的。"
+        ],
+        [
+         "你在哪儿等我？",
+         "我在下面等你。"
+        ],
+        [
+         "蛋糕呢？",
+         "都吃完了。"
+        ],
+        [
+         "我们什么时候出去玩？",
+         "一会儿就去。"
+        ]
+       ],
+       "ex": "准备礼物 → 什么的; 在哪儿等 → 在下面等; 呢 → 都……了; 什么时候 → 一会儿."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "下来",
+        "你",
+        "吧",
+        "快"
+       ],
+       "ans": "你快下来吧",
+       "ex": "快 + động từ + 来 + 吧.",
+       "as": "你快下来吧。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "都",
+        "十点",
+        "了",
+        "睡觉吧",
+        "你快"
+       ],
+       "ans": "都十点了你快睡觉吧",
+       "ex": "都……了，……",
+       "as": "都十点了，你快睡觉吧。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "地",
+        "早早",
+        "上床了",
+        "孩子们"
+       ],
+       "ans": "孩子们早早地上床了",
+       "ex": "Tính từ lặp lại + 地 + động từ.",
+       "as": "孩子们早早地上床了。"
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "liu",
+    "wyx",
+    "xx",
+    "xm"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "鱼",
+       "pic": {
+        "img": "media/6/h-yu.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "鱼: cá."
+      },
+      {
+       "type": "ltf",
+       "w": "蛋糕",
+       "pic": {
+        "img": "media/6/h-chuang.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 蛋糕 (bánh kem); ảnh là 床 (giường)."
+      },
+      {
+       "type": "ltf",
+       "w": "画",
+       "pic": {
+        "img": "media/6/h-hua.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "画: vẽ."
+      },
+      {
+       "type": "ltf",
+       "w": "快乐",
+       "pic": {
+        "img": "media/6/h-wang.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 快乐 (vui vẻ); ảnh là 忘 (quên)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "xx",
+         "t": "妹妹在画画。",
+         "au": "media/6/sk/1e59481510.mp3"
+        }
+       ],
+       "zh": "妹妹在画画。",
+       "opts": [
+        {
+         "img": "media/6/ws-huahua.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-dakai.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-chang.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "画画: vẽ tranh.",
+       "au": "media/6/sk/1e59481510.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "我太累了，想舒舒服服地睡一觉。",
+         "au": "media/6/sk/f04b9d2b57.mp3"
+        }
+       ],
+       "zh": "我太累了，想舒舒服服地睡一觉。",
+       "opts": [
+        {
+         "img": "media/6/h-kuaile.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-shufu.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-huabi.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "舒舒服服地睡一觉: ngủ một giấc thoải mái.",
+       "au": "media/6/sk/f04b9d2b57.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "你看，这个礼物怎么样？",
+         "au": "media/6/sk/f9883609a2.mp3"
+        }
+       ],
+       "zh": "你看，这个礼物怎么样？",
+       "opts": [
+        {
+         "img": "media/6/h-rou.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/mt-2.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/ws-dakai.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "礼物: quà.",
+       "au": "media/6/sk/f9883609a2.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu hỏi, chọn câu trả lời",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "是我女儿的生日。",
+        "我很喜欢。",
+        "我们去买礼物。"
+       ],
+       "ans": 0,
+       "ex": "谁的生日？→ 是……的生日。",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "明天是谁的生日？",
+         "au": "media/6/sk/73fcbdea09.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/6/sk/73fcbdea09.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "明天上午。",
+        "很好，我很喜欢。",
+        "在床上。"
+       ],
+       "ans": 1,
+       "ex": "怎么样？→ 很好。",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "你觉得这个礼物怎么样？",
+         "au": "media/6/sk/cdacd20ac6.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/6/sk/cdacd20ac6.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "吃蛋糕。",
+        "很快乐。",
+        "出去玩。"
+       ],
+       "ans": 2,
+       "ex": "要做什么？→ 出去玩。",
+       "tts": [
+        {
+         "s": "xm",
+         "t": "他们吃完饭要做什么？",
+         "au": "media/6/sk/4d92f358b3.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/6/sk/4d92f358b3.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "画我们的家。",
+        "我忘了。",
+        "鱼和肉。"
+       ],
+       "ans": 0,
+       "ex": "想画什么？→ 画我们的家。",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "你想画什么？",
+         "au": "media/6/sk/4d11070834.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/6/sk/4d11070834.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "蛋糕",
+        "面条儿",
+        "肉"
+       ],
+       "ans": 0,
+       "ex": "蛋糕: bánh kem.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/6/h-dangao.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "床",
+        "画笔",
+        "鱼"
+       ],
+       "ans": 1,
+       "ex": "画笔: bút vẽ.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/6/h-huabi.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "忘",
+        "过",
+        "打开"
+       ],
+       "ans": 2,
+       "ex": "打开: mở ra.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/6/h-dakai.webp",
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "快乐",
+        "舒服",
+        "长"
+       ],
+       "ans": 0,
+       "ex": "生日快乐！",
+       "zh": "小雪，生日＿＿！"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "画",
+        "忘",
+        "过"
+       ],
+       "ans": 1,
+       "ex": "我还真忘了: tôi quên thật rồi.",
+       "zh": "你不说，我还真＿＿了。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "大",
+        "长",
+        "快乐"
+       ],
+       "ans": 1,
+       "ex": "裤子太长了: quần dài quá.",
+       "zh": "这条裤子太＿＿了，他不能穿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "的",
+        "地",
+        "了"
+       ],
+       "ans": 1,
+       "ex": "Tính từ + 地 + động từ (说).",
+       "zh": "孩子们高兴＿＿说：“谢谢！”"
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "明天是谁的生日？",
+         "是我妈妈的生日。"
+        ],
+        [
+         "你想画点儿什么？",
+         "画我们的家。"
+        ],
+        [
+         "桌子上有什么？",
+         "有电脑、书什么的。"
+        ],
+        [
+         "孩子们呢？",
+         "他们早早地上床了。"
+        ]
+       ],
+       "ex": "谁的生日 / 画什么 / 有什么 / ……呢."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "note": "Sắp xếp thẻ thành câu; gõ chữ Hán.",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "送",
+        "我们",
+        "画笔",
+        "她",
+        "吧"
+       ],
+       "ans": "我们送她画笔吧",
+       "ex": "送 + người + quà.",
+       "as": "我们送她画笔吧。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "长长的",
+        "面条儿",
+        "妈妈",
+        "做了"
+       ],
+       "ans": "妈妈做了长长的面条儿",
+       "ex": "长长的 + danh từ.",
+       "as": "妈妈做了长长的面条儿。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Bạn mở ra xem đi.",
+       "model": "你打开看看吧。",
+       "keys": [
+        [
+         "打开"
+        ],
+        [
+         "看看",
+         "看"
+        ]
+       ],
+       "ex": "打开 + 看看."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Hôm qua tôi đón sinh nhật rất vui.",
+       "model": "昨天我过了一个很快乐的生日。",
+       "keys": [
+        [
+         "过"
+        ],
+        [
+         "生日"
+        ],
+        [
+         "快乐"
+        ]
+       ],
+       "ex": "过生日: đón sinh nhật."
+      },
+      {
+       "type": "rq",
+       "zh": "过生日的时候，你想吃什么？",
+       "model": "我想吃蛋糕、面条儿什么的。",
+       "keys": [
+        [
+         "吃"
+        ]
+       ],
+       "ex": "Trả lời theo ý em, có thể dùng 什么的."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
