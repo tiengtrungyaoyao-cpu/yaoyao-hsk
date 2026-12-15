@@ -1,0 +1,1317 @@
+{
+ "lesson": "x1",
+ "title": "学习小结一 · Tổng kết 1 · Bài 1–3",
+ "giangDuong": {
+  "source": "tổng hợp Bài 1–3",
+  "slides": "slides-x1.json"
+ },
+ "vocab": [
+  {
+   "h": "就",
+   "p": "jiù",
+   "m": "chính là (nhấn mạnh)",
+   "a": "media/1/w-jiu.mp3"
+  },
+  {
+   "h": "给",
+   "p": "gěi",
+   "m": "cho, tới (ai)",
+   "a": "media/1/w-gei.mp3"
+  },
+  {
+   "h": "让",
+   "p": "ràng",
+   "m": "bảo, để, nhờ",
+   "a": "media/1/w-rang.mp3"
+  },
+  {
+   "h": "接",
+   "p": "jiē",
+   "m": "đón",
+   "a": "media/1/w-jie.mp3"
+  },
+  {
+   "h": "次",
+   "p": "cì",
+   "m": "lần",
+   "a": "media/1/w-ci.mp3"
+  },
+  {
+   "h": "旅游",
+   "p": "lǚyóu",
+   "m": "du lịch",
+   "a": "media/1/w-lvyou.mp3"
+  },
+  {
+   "h": "帮忙",
+   "p": "bāngmáng",
+   "m": "giúp đỡ",
+   "a": "media/1/w-bangmang.mp3"
+  },
+  {
+   "h": "不好意思",
+   "p": "bù hǎoyìsi",
+   "m": "xin lỗi, ngại quá",
+   "a": "media/1/w-buhaoyisi.mp3"
+  },
+  {
+   "h": "已经",
+   "p": "yǐjīng",
+   "m": "đã",
+   "a": "media/1/w-yijing.mp3"
+  },
+  {
+   "h": "那",
+   "p": "nà",
+   "m": "vậy thì, thế thì",
+   "a": "media/1/w-na.mp3"
+  },
+  {
+   "h": "介绍",
+   "p": "jièshào",
+   "m": "giới thiệu",
+   "a": "media/1/w-jieshao.mp3"
+  },
+  {
+   "h": "有时",
+   "p": "yǒushí",
+   "m": "có lúc, đôi khi",
+   "a": "media/1/w-youshi.mp3"
+  },
+  {
+   "h": "懂",
+   "p": "dǒng",
+   "m": "hiểu",
+   "a": "media/1/w-dong.mp3"
+  },
+  {
+   "h": "意思",
+   "p": "yìsi",
+   "m": "ý, ý nghĩa",
+   "a": "media/1/w-yisi.mp3"
+  },
+  {
+   "h": "北京烤鸭",
+   "p": "Běijīng Kǎoyā",
+   "m": "vịt quay Bắc Kinh",
+   "a": "media/1/w-kaoya.mp3"
+  },
+  {
+   "h": "公交车",
+   "p": "gōngjiāochē",
+   "m": "xe buýt",
+   "a": "media/2/w-gongjiaoche.mp3"
+  },
+  {
+   "h": "但",
+   "p": "dàn",
+   "m": "nhưng",
+   "a": "media/2/w-dan.mp3"
+  },
+  {
+   "h": "车站",
+   "p": "chēzhàn",
+   "m": "trạm xe, bến xe",
+   "a": "media/2/w-chezhan.mp3"
+  },
+  {
+   "h": "远",
+   "p": "yuǎn",
+   "m": "xa",
+   "a": "media/2/w-yuan.mp3"
+  },
+  {
+   "h": "打车",
+   "p": "dǎchē",
+   "m": "gọi taxi, bắt taxi",
+   "a": "media/2/w-dache.mp3"
+  },
+  {
+   "h": "还是",
+   "p": "háishi",
+   "m": "tốt hơn là, thôi thì",
+   "a": "media/2/w-haishi.mp3"
+  },
+  {
+   "h": "北京大学",
+   "p": "Běijīng Dàxué",
+   "m": "Đại học Bắc Kinh (北大)",
+   "a": "media/2/w-beida.mp3"
+  },
+  {
+   "h": "啊",
+   "p": "a",
+   "m": "quá, thật (cảm thán)",
+   "a": "media/2/w-a.mp3"
+  },
+  {
+   "h": "万",
+   "p": "wàn",
+   "m": "vạn, mười nghìn",
+   "a": "media/2/w-wan.mp3"
+  },
+  {
+   "h": "名",
+   "p": "míng",
+   "m": "(lượng từ chỉ người)",
+   "a": "media/2/w-ming.mp3"
+  },
+  {
+   "h": "网上",
+   "p": "wǎngshang",
+   "m": "trên mạng",
+   "a": "media/2/w-wangshang.mp3"
+  },
+  {
+   "h": "外国",
+   "p": "wàiguó",
+   "m": "nước ngoài",
+   "a": "media/2/w-waiguo.mp3"
+  },
+  {
+   "h": "间",
+   "p": "jiān",
+   "m": "gian, phòng (lượng từ)",
+   "a": "media/2/w-jian.mp3"
+  },
+  {
+   "h": "教室",
+   "p": "jiàoshì",
+   "m": "phòng học",
+   "a": "media/2/w-jiaoshi.mp3"
+  },
+  {
+   "h": "票",
+   "p": "piào",
+   "m": "vé",
+   "a": "media/2/w-piao.mp3"
+  },
+  {
+   "h": "别",
+   "p": "bié",
+   "m": "đừng",
+   "a": "media/2/w-bie.mp3"
+  },
+  {
+   "h": "过来",
+   "p": "guòlai",
+   "m": "qua đây, lại đây",
+   "a": "media/2/w-guolai.mp3"
+  },
+  {
+   "h": "回来",
+   "p": "huílai",
+   "m": "quay về, quay lại",
+   "a": "media/3/w-huilai.mp3"
+  },
+  {
+   "h": "这么",
+   "p": "zhème",
+   "m": "như vậy, thế này",
+   "a": "media/3/w-zheme.mp3"
+  },
+  {
+   "h": "完",
+   "p": "wán",
+   "m": "xong, hết",
+   "a": "media/3/w-wan.mp3"
+  },
+  {
+   "h": "一起",
+   "p": "yìqǐ",
+   "m": "cùng, cùng nhau",
+   "a": "media/3/w-yiqi.mp3"
+  },
+  {
+   "h": "出去",
+   "p": "chūqu",
+   "m": "đi ra, ra ngoài",
+   "a": "media/3/w-chuqu.mp3"
+  },
+  {
+   "h": "洗",
+   "p": "xǐ",
+   "m": "rửa, giặt",
+   "a": "media/3/w-xi.mp3"
+  },
+  {
+   "h": "自己",
+   "p": "zìjǐ",
+   "m": "tự, tự mình, bản thân",
+   "a": "media/3/w-ziji.mp3"
+  },
+  {
+   "h": "拿",
+   "p": "ná",
+   "m": "cầm, lấy",
+   "a": "media/3/w-na.mp3"
+  },
+  {
+   "h": "手",
+   "p": "shǒu",
+   "m": "tay",
+   "a": "media/3/w-shou.mp3"
+  },
+  {
+   "h": "为什么",
+   "p": "wèi shénme",
+   "m": "tại sao",
+   "a": "media/3/w-weishenme.mp3"
+  },
+  {
+   "h": "不错",
+   "p": "búcuò",
+   "m": "không tồi, hay",
+   "a": "media/3/w-bucuo.mp3"
+  },
+  {
+   "h": "送",
+   "p": "sòng",
+   "m": "đưa, tiễn, tặng",
+   "a": "media/3/w-song.mp3"
+  },
+  {
+   "h": "回去",
+   "p": "huíqu",
+   "m": "quay về, về",
+   "a": "media/3/w-huiqu.mp3"
+  },
+  {
+   "h": "每",
+   "p": "měi",
+   "m": "mỗi, hằng (ngày…)",
+   "a": "media/3/w-mei.mp3"
+  },
+  {
+   "h": "累",
+   "p": "lèi",
+   "m": "mệt",
+   "a": "media/3/w-lei.mp3"
+  },
+  {
+   "h": "西安",
+   "p": "Xī'ān",
+   "m": "Tây An (cố đô Trung Quốc)",
+   "a": "media/3/w-xian.mp3"
+  }
+ ],
+ "camNang": {
+  "vocab": [
+   [
+    "就",
+    "jiù",
+    "chính là (nhấn mạnh)",
+    "你们就是她的学生吧？"
+   ],
+   [
+    "给",
+    "gěi",
+    "cho, tới (ai)",
+    "一飞给我打电话了。"
+   ],
+   [
+    "让",
+    "ràng",
+    "bảo, để, nhờ",
+    "王老师让我们说中文。"
+   ],
+   [
+    "接",
+    "jiē",
+    "đón",
+    "一飞让我来接你们。"
+   ],
+   [
+    "次",
+    "cì",
+    "lần",
+    "你们是第一次来北京吗？"
+   ],
+   [
+    "旅游",
+    "lǚyóu",
+    "du lịch",
+    "我们是来旅游的。"
+   ],
+   [
+    "帮忙",
+    "bāngmáng",
+    "giúp đỡ",
+    "我想请你帮个忙。"
+   ],
+   [
+    "不好意思",
+    "bù hǎoyìsi",
+    "xin lỗi, ngại quá",
+    "不好意思，我来晚了。"
+   ],
+   [
+    "已经",
+    "yǐjīng",
+    "đã",
+    "我已经到北京了。"
+   ],
+   [
+    "那",
+    "nà",
+    "vậy thì, thế thì",
+    "那我给他打个电话。"
+   ],
+   [
+    "介绍",
+    "jièshào",
+    "giới thiệu",
+    "我给你介绍一下。"
+   ],
+   [
+    "有时",
+    "yǒushí",
+    "có lúc, đôi khi",
+    "我有时开车上班。"
+   ],
+   [
+    "懂",
+    "dǒng",
+    "hiểu",
+    "他听不懂中文。"
+   ],
+   [
+    "意思",
+    "yìsi",
+    "ý, ý nghĩa",
+    "这个字是什么意思？"
+   ],
+   [
+    "北京烤鸭",
+    "Běijīng Kǎoyā",
+    "vịt quay Bắc Kinh",
+    "她请我们吃了北京烤鸭。"
+   ],
+   [
+    "公交车",
+    "gōngjiāochē",
+    "xe buýt",
+    "这儿有到北京大学的公交车吗？"
+   ],
+   [
+    "但",
+    "dàn",
+    "nhưng",
+    "有，但车站有点儿远。"
+   ],
+   [
+    "车站",
+    "chēzhàn",
+    "trạm xe, bến xe",
+    "我在车站接你。"
+   ],
+   [
+    "远",
+    "yuǎn",
+    "xa",
+    "你家远不远？"
+   ],
+   [
+    "打车",
+    "dǎchē",
+    "gọi taxi, bắt taxi",
+    "这儿好打车吗？"
+   ],
+   [
+    "还是",
+    "háishi",
+    "tốt hơn là, thôi thì",
+    "我们还是打车去吧。"
+   ],
+   [
+    "北京大学",
+    "Běijīng Dàxué",
+    "Đại học Bắc Kinh (北大)",
+    "北京大学有四万多名学生。"
+   ],
+   [
+    "啊",
+    "a",
+    "quá, thật (cảm thán)",
+    "学校里人真多啊！"
+   ],
+   [
+    "万",
+    "wàn",
+    "vạn, mười nghìn",
+    "这个电脑一万多块钱。"
+   ],
+   [
+    "名",
+    "míng",
+    "(lượng từ chỉ người)",
+    "我们学校有二十名老师。"
+   ],
+   [
+    "网上",
+    "wǎngshang",
+    "trên mạng",
+    "妈妈喜欢在网上买东西。"
+   ],
+   [
+    "外国",
+    "wàiguó",
+    "nước ngoài",
+    "学校里有很多外国学生。"
+   ],
+   [
+    "间",
+    "jiān",
+    "gian, phòng (lượng từ)",
+    "那边就有一间教室。"
+   ],
+   [
+    "教室",
+    "jiàoshì",
+    "phòng học",
+    "老师在教室里。"
+   ],
+   [
+    "票",
+    "piào",
+    "vé",
+    "他们卖的电影票很便宜。"
+   ],
+   [
+    "别",
+    "bié",
+    "đừng",
+    "还是别看电影了。"
+   ],
+   [
+    "过来",
+    "guòlai",
+    "qua đây, lại đây",
+    "你过来一下。"
+   ],
+   [
+    "回来",
+    "huílai",
+    "quay về, quay lại",
+    "你什么时候回来？"
+   ],
+   [
+    "这么",
+    "zhème",
+    "như vậy, thế này",
+    "今天这么冷啊！"
+   ],
+   [
+    "完",
+    "wán",
+    "xong, hết",
+    "我吃完饭了。"
+   ],
+   [
+    "一起",
+    "yìqǐ",
+    "cùng, cùng nhau",
+    "我们一起去吃饭吧。"
+   ],
+   [
+    "出去",
+    "chūqu",
+    "đi ra, ra ngoài",
+    "天气很好，我们出去玩吧。"
+   ],
+   [
+    "洗",
+    "xǐ",
+    "rửa, giặt",
+    "妈妈在洗衣服。"
+   ],
+   [
+    "自己",
+    "zìjǐ",
+    "tự, tự mình, bản thân",
+    "这件衣服是我自己买的。"
+   ],
+   [
+    "拿",
+    "ná",
+    "cầm, lấy",
+    "就在桌子上，你自己拿。"
+   ],
+   [
+    "手",
+    "shǒu",
+    "tay",
+    "吃饭前要洗手。"
+   ],
+   [
+    "为什么",
+    "wèi shénme",
+    "tại sao",
+    "你为什么想去西安？"
+   ],
+   [
+    "不错",
+    "búcuò",
+    "không tồi, hay",
+    "这家饭店的菜很不错。"
+   ],
+   [
+    "送",
+    "sòng",
+    "đưa, tiễn, tặng",
+    "爸爸开车送我去学校。"
+   ],
+   [
+    "回去",
+    "huíqu",
+    "quay về, về",
+    "太晚了，我们回去吧。"
+   ],
+   [
+    "每",
+    "měi",
+    "mỗi, hằng (ngày…)",
+    "我每天早上七点起床。"
+   ],
+   [
+    "累",
+    "lèi",
+    "mệt",
+    "工作太多了，我很累。"
+   ],
+   [
+    "西安",
+    "Xī'ān",
+    "Tây An (cố đô Trung Quốc)",
+    "我想去西安旅游。"
+   ]
+  ],
+  "gram": [
+   {
+    "t": "Trợ từ “吧” (2): câu hỏi phỏng đoán",
+    "ex": [
+     [
+      "你们就是她的学生吧？",
+      "Các em chắc là học sinh của cô ấy nhỉ?"
+     ],
+     [
+      "北京现在很冷吧？",
+      "Bắc Kinh bây giờ chắc lạnh lắm nhỉ?"
+     ]
+    ],
+    "q": "吗 và 吧 ở cuối câu hỏi khác nhau thế nào?",
+    "a": "吗: hỏi thật, chưa biết. 吧: đã đoán trước, hỏi để xác nhận."
+   },
+   {
+    "t": "Câu “是……的”: nhấn mạnh thời gian, nơi chốn, cách thức, mục đích",
+    "ex": [
+     [
+      "我是今天早上到的。",
+      "Mình đến vào sáng nay."
+     ],
+     [
+      "我们不是坐出租车去的。",
+      "Chúng tôi không đi bằng taxi."
+     ]
+    ],
+    "q": "Câu phủ định của “是……的” có lược “是” được không?",
+    "a": "Không. Phủ định phải là 不是……的: 我们不是坐出租车去的。"
+   },
+   {
+    "t": "Câu kiêm ngữ: S + 请 / 让 / 叫 + O + V",
+    "ex": [
+     [
+      "我想请你帮个忙。",
+      "Mình muốn nhờ cậu giúp một việc."
+     ],
+     [
+      "妈妈叫孩子们回家。",
+      "Mẹ gọi bọn trẻ về nhà."
+     ]
+    ],
+    "q": "“Cô giáo bảo chúng tôi nói tiếng Trung” nói thế nào?",
+    "a": "老师让我们说中文。"
+   },
+   {
+    "t": "Mẫu “还是……吧”: chọn cách tốt hơn",
+    "ex": [
+     [
+      "车站有点儿远，我们还是打车去吧。",
+      "Trạm xe hơi xa, mình bắt taxi đi thôi."
+     ],
+     [
+      "明天有雨，我们还是今天去吧。",
+      "Mai có mưa, mình đi hôm nay thôi."
+     ]
+    ],
+    "q": "Phủ định của “还是……吧” nói thế nào?",
+    "a": "还是别……了: 还是别看电影了。"
+   },
+   {
+    "t": "Số ước lượng “多” (hơn…)",
+    "ex": [
+     [
+      "北京大学有四万多名学生。",
+      "Bắc Đại có hơn 40.000 sinh viên."
+     ],
+     [
+      "这两个苹果五块多钱。",
+      "Hai quả táo này hơn 5 tệ."
+     ]
+    ],
+    "q": "“Hơn 20 học sinh” nói thế nào?",
+    "a": "二十多个学生 (số tròn chục + 多 + lượng từ). Không nói 二十个多学生."
+   },
+   {
+    "t": "Định ngữ: cụm động từ / chủ vị + 的 + danh từ",
+    "ex": [
+     [
+      "他们卖的电影票很便宜。",
+      "Vé xem phim họ bán rất rẻ."
+     ],
+     [
+      "妈妈做的菜很好吃。",
+      "Món mẹ nấu rất ngon."
+     ]
+    ],
+    "q": "“Cái cốc bạn tặng tôi” nói thế nào?",
+    "a": "朋友给我的杯子 (định ngữ đứng trước danh từ)."
+   },
+   {
+    "t": "Bổ ngữ kết quả: V + 完 / 好 / 懂 / 对 / 晚",
+    "ex": [
+     [
+      "菜都做好了。",
+      "Cơm nấu xong rồi."
+     ],
+     [
+      "这几个字都写对了。",
+      "Mấy chữ này đều viết đúng."
+     ]
+    ],
+    "q": "Phủ định “Tôi chưa ăn xong” nói thế nào?",
+    "a": "我没吃完饭。 (没 + V + bổ ngữ, bỏ 了)"
+   },
+   {
+    "t": "Động từ lặp lại (1): A(一)A · ABAB · AAB",
+    "ex": [
+     [
+      "那你再想一想。",
+      "Vậy em nghĩ thêm chút nữa."
+     ],
+     [
+      "我想休息休息。",
+      "Tôi muốn nghỉ ngơi một chút."
+     ]
+    ],
+    "q": "帮忙 lặp lại thế nào?",
+    "a": "帮帮忙 (từ li hợp: AAB)."
+   },
+   {
+    "t": "Động từ lặp lại (2): việc đã xảy ra A了A · AB了一下",
+    "ex": [
+     [
+      "我看了看网上的介绍。",
+      "Em đã xem qua giới thiệu trên mạng."
+     ],
+     [
+      "我休息了一下。",
+      "Tôi đã nghỉ một lát."
+     ]
+    ],
+    "q": "“看看了” đúng hay sai?",
+    "a": "Sai. 了 đứng giữa: 看了看."
+   }
+  ],
+  "keys": [
+   "……吧？",
+   "(是)……的",
+   "请/让/叫",
+   "还是……吧",
+   "四万多",
+   "……的 + N",
+   "吃完 · 做好",
+   "想一想 · 看了看"
+  ]
+ },
+ "loiDai": {
+  "onTap": {
+   "hopqua": [
+    {
+     "k": "hoi",
+     "q": "你是第几次来北京？",
+     "p": "Nǐ shì dì-jǐ cì lái Běijīng?",
+     "a": "我是第一次来北京。",
+     "ap": "Wǒ shì dì-yī cì lái Běijīng."
+    },
+    {
+     "k": "dich",
+     "q": "Chúng tôi đến để du lịch.",
+     "a": "我们是来旅游的。",
+     "ap": "Wǒmen shì lái lǚyóu de."
+    },
+    {
+     "k": "doc",
+     "q": "她请我们吃了北京烤鸭。",
+     "a": "Tā qǐng wǒmen chīle Běijīng Kǎoyā.",
+     "ap": "Cô ấy mời chúng tôi ăn vịt quay Bắc Kinh."
+    },
+    {
+     "k": "chon",
+     "q": "你们就是她的学生___？（người hỏi đã đoán trước）",
+     "opts": [
+      "吧",
+      "吗",
+      "呢"
+     ],
+     "a": "A 吧 → 你们就是她的学生吧？"
+    },
+    {
+     "k": "hoi",
+     "q": "你们学校有多少学生？",
+     "p": "Nǐmen xuéxiào yǒu duōshao xuésheng?",
+     "a": "我们学校有两万多名学生。",
+     "ap": "Wǒmen xuéxiào yǒu liǎngwàn duō míng xuésheng."
+    },
+    {
+     "k": "dich",
+     "q": "Trạm xe hơi xa, mình bắt taxi đi thôi.",
+     "a": "车站有点儿远，我们还是打车去吧。",
+     "ap": "Chēzhàn yǒudiǎnr yuǎn, wǒmen háishi dǎchē qù ba."
+    },
+    {
+     "k": "doc",
+     "q": "他们卖的电影票也很便宜。",
+     "a": "Tāmen mài de diànyǐngpiào yě hěn piányi.",
+     "ap": "Vé xem phim họ bán cũng rất rẻ."
+    },
+    {
+     "k": "chon",
+     "q": "那边有一___教室。",
+     "opts": [
+      "间",
+      "名",
+      "万"
+     ],
+     "a": "A 间 → 那边有一间教室。"
+    },
+    {
+     "k": "hoi",
+     "q": "你为什么想去西安？",
+     "p": "Nǐ wèi shénme xiǎng qù Xī'ān?",
+     "a": "我看了看网上的介绍，西安很不错。",
+     "ap": "Wǒ kànle kàn wǎngshang de jièshào, Xī'ān hěn búcuò."
+    },
+    {
+     "k": "sua",
+     "q": "我没吃完饭了。",
+     "a": "我没吃完饭。",
+     "ap": "Phủ định bổ ngữ kết quả không có 了."
+    }
+   ]
+  },
+  "kantu": [
+   {
+    "img": "content/hsk-2/media/1/h-lvyou.webp",
+    "opts": [
+     "帮忙",
+     "旅游",
+     "介绍",
+     "接"
+    ],
+    "ans": 1,
+    "fb": "旅游  lǚyóu · du lịch"
+   },
+   {
+    "img": "content/hsk-2/media/1/h-bangmang.webp",
+    "opts": [
+     "帮忙",
+     "已经",
+     "懂",
+     "让"
+    ],
+    "ans": 0,
+    "fb": "帮忙  bāngmáng · giúp đỡ"
+   },
+   {
+    "img": "content/hsk-2/media/1/h-jieshao.webp",
+    "opts": [
+     "意思",
+     "有时",
+     "介绍",
+     "次"
+    ],
+    "ans": 2,
+    "fb": "介绍  jièshào · giới thiệu"
+   },
+   {
+    "img": "content/hsk-2/media/2/h-gongjiaoche.webp",
+    "opts": [
+     "公交车",
+     "车站",
+     "打车",
+     "教室"
+    ],
+    "ans": 0,
+    "fb": "公交车  gōngjiāochē · xe buýt"
+   },
+   {
+    "img": "content/hsk-2/media/2/h-dache.webp",
+    "opts": [
+     "车站",
+     "打车",
+     "过来",
+     "别"
+    ],
+    "ans": 1,
+    "fb": "打车  dǎchē · bắt taxi"
+   },
+   {
+    "img": "content/hsk-2/media/2/h-jiaoshi.webp",
+    "opts": [
+     "外国",
+     "网上",
+     "教室",
+     "车站"
+    ],
+    "ans": 2,
+    "fb": "教室  jiàoshì · phòng học"
+   },
+   {
+    "img": "content/hsk-2/media/3/h-xi.webp",
+    "opts": [
+     "洗",
+     "拿",
+     "送",
+     "累"
+    ],
+    "ans": 0,
+    "fb": "洗  xǐ · rửa"
+   },
+   {
+    "img": "content/hsk-2/media/3/h-lei.webp",
+    "opts": [
+     "不错",
+     "累",
+     "回来",
+     "手"
+    ],
+    "ans": 1,
+    "fb": "累  lèi · mệt"
+   },
+   {
+    "img": "content/hsk-2/media/3/h-na.webp",
+    "opts": [
+     "手",
+     "洗",
+     "拿",
+     "送"
+    ],
+    "ans": 2,
+    "fb": "拿  ná · cầm, lấy"
+   }
+  ],
+  "qieshuiguo": [
+   {
+    "prompt": "你们就是她的学生＿＿？",
+    "fruits": [
+     {
+      "t": "吗",
+      "f": "cam"
+     },
+     {
+      "t": "吧",
+      "f": "tao"
+     },
+     {
+      "t": "呢",
+      "f": "kiwi"
+     },
+     {
+      "t": "的",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 1,
+    "fb": "你们就是她的学生吧？"
+   },
+   {
+    "prompt": "我们是来旅游＿＿。",
+    "fruits": [
+     {
+      "t": "了",
+      "f": "dao"
+     },
+     {
+      "t": "吧",
+      "f": "duahau"
+     },
+     {
+      "t": "的",
+      "f": "cam"
+     },
+     {
+      "t": "吗",
+      "f": "tao"
+     }
+    ],
+    "ans": 2,
+    "fb": "我们是来旅游的。"
+   },
+   {
+    "prompt": "这是我第一＿＿来北京。",
+    "fruits": [
+     {
+      "t": "次",
+      "f": "kiwi"
+     },
+     {
+      "t": "个",
+      "f": "chuoi"
+     },
+     {
+      "t": "天",
+      "f": "dao"
+     },
+     {
+      "t": "年",
+      "f": "duahau"
+     }
+    ],
+    "ans": 0,
+    "fb": "这是我第一次来北京。"
+   },
+   {
+    "prompt": "北京大学有四万＿＿名学生。",
+    "fruits": [
+     {
+      "t": "少",
+      "f": "cam"
+     },
+     {
+      "t": "多",
+      "f": "tao"
+     },
+     {
+      "t": "个",
+      "f": "kiwi"
+     },
+     {
+      "t": "间",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 1,
+    "fb": "北京大学有四万多名学生。"
+   },
+   {
+    "prompt": "那边有一＿＿教室。",
+    "fruits": [
+     {
+      "t": "名",
+      "f": "dao"
+     },
+     {
+      "t": "万",
+      "f": "duahau"
+     },
+     {
+      "t": "间",
+      "f": "cam"
+     },
+     {
+      "t": "票",
+      "f": "tao"
+     }
+    ],
+    "ans": 2,
+    "fb": "那边有一间教室。"
+   },
+   {
+    "prompt": "车站太远了，我们＿＿打车去吧。",
+    "fruits": [
+     {
+      "t": "还是",
+      "f": "kiwi"
+     },
+     {
+      "t": "但",
+      "f": "chuoi"
+     },
+     {
+      "t": "别",
+      "f": "dao"
+     },
+     {
+      "t": "啊",
+      "f": "duahau"
+     }
+    ],
+    "ans": 0,
+    "fb": "车站太远了，我们还是打车去吧。"
+   },
+   {
+    "prompt": "我吃＿＿饭了。",
+    "fruits": [
+     {
+      "t": "每",
+      "f": "cam"
+     },
+     {
+      "t": "完",
+      "f": "tao"
+     },
+     {
+      "t": "送",
+      "f": "kiwi"
+     },
+     {
+      "t": "拿",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 1,
+    "fb": "我吃完饭了。"
+   },
+   {
+    "prompt": "你再想＿＿想吧。",
+    "fruits": [
+     {
+      "t": "了",
+      "f": "dao"
+     },
+     {
+      "t": "的",
+      "f": "duahau"
+     },
+     {
+      "t": "一",
+      "f": "cam"
+     },
+     {
+      "t": "吧",
+      "f": "tao"
+     }
+    ],
+    "ans": 2,
+    "fb": "你再想一想吧。"
+   }
+  ],
+  "guoqiao": [
+   {
+    "tiles": [
+     "一飞",
+     "让我",
+     "来接",
+     "你们"
+    ],
+    "p": "Yīfēi ràng wǒ lái jiē nǐmen.",
+    "vi": "Nhất Phi nhờ chị đến đón các em."
+   },
+   {
+    "tiles": [
+     "我们",
+     "是来",
+     "旅游的"
+    ],
+    "p": "Wǒmen shì lái lǚyóu de.",
+    "vi": "Chúng em đến để du lịch."
+   },
+   {
+    "tiles": [
+     "我们",
+     "还是",
+     "打车",
+     "去吧"
+    ],
+    "p": "Wǒmen háishi dǎchē qù ba.",
+    "vi": "Mình bắt taxi đi thôi."
+   },
+   {
+    "tiles": [
+     "车站",
+     "有点儿",
+     "远"
+    ],
+    "p": "Chēzhàn yǒudiǎnr yuǎn.",
+    "vi": "Trạm xe hơi xa."
+   },
+   {
+    "tiles": [
+     "菜",
+     "都",
+     "做好了"
+    ],
+    "p": "Cài dōu zuòhǎo le.",
+    "vi": "Cơm nấu xong rồi."
+   }
+  ]
+ },
+ "homework": {
+  "parts": [
+   {
+    "t": "1. Chọn đáp án đúng",
+    "items": [
+     {
+      "id": "q1",
+      "type": "mc",
+      "q": "你们就是王老师的学生___？（đã đoán trước）",
+      "opts": [
+       "吗",
+       "吧",
+       "呢"
+      ],
+      "a": "吧",
+      "ex": "吧 (2): câu hỏi phỏng đoán."
+     },
+     {
+      "id": "q2",
+      "type": "mc",
+      "q": "我们不___坐出租车来的。",
+      "opts": [
+       "是",
+       "在",
+       "有"
+      ],
+      "a": "是",
+      "ex": "Phủ định 是……的: 不是……的."
+     },
+     {
+      "id": "q3",
+      "type": "mc",
+      "q": "妈妈___我去买菜。",
+      "opts": [
+       "给",
+       "让",
+       "次"
+      ],
+      "a": "让",
+      "ex": "S + 让 + O + V."
+     },
+     {
+      "id": "q4",
+      "type": "mc",
+      "q": "车站太远了，我们___打车去吧。",
+      "opts": [
+       "但",
+       "还是",
+       "别"
+      ],
+      "a": "还是",
+      "ex": "还是……吧: thôi thì… đi."
+     },
+     {
+      "id": "q5",
+      "type": "mc",
+      "q": "“Hơn 20 học sinh” là:",
+      "opts": [
+       "二十多个学生",
+       "二十个多学生"
+      ],
+      "a": "二十多个学生",
+      "ex": "Số tròn chục + 多 + lượng từ."
+     },
+     {
+      "id": "q6",
+      "type": "mc",
+      "q": "他们卖___电影票很便宜。",
+      "opts": [
+       "的",
+       "了",
+       "吧"
+      ],
+      "a": "的",
+      "ex": "Định ngữ + 的 + danh từ."
+     },
+     {
+      "id": "q7",
+      "type": "mc",
+      "q": "我还没吃___饭。",
+      "opts": [
+       "完",
+       "每",
+       "送"
+      ],
+      "a": "完",
+      "ex": "Bổ ngữ kết quả 吃完."
+     },
+     {
+      "id": "q8",
+      "type": "mc",
+      "q": "我看了___网上的介绍。",
+      "opts": [
+       "看",
+       "一",
+       "完"
+      ],
+      "a": "看",
+      "ex": "A了A: 看了看."
+     }
+    ]
+   },
+   {
+    "t": "2. Viết câu tiếng Trung (gõ chữ Hán)",
+    "note": "Mỗi câu dùng đúng điểm ngữ pháp trong ngoặc.",
+    "items": [
+     {
+      "id": "q9",
+      "type": "text",
+      "q": "Tôi đến vào sáng nay. (是……的)",
+      "acc": [
+       "我是今天早上到的。",
+       "我是今天早上到的",
+       "我今天早上到的。"
+      ],
+      "a": "我是今天早上到的。",
+      "ex": "是 + thời gian + V + 的."
+     },
+     {
+      "id": "q10",
+      "type": "text",
+      "q": "Mình muốn nhờ bạn giúp một việc. (请)",
+      "acc": [
+       "我想请你帮个忙。",
+       "我想请你帮忙。",
+       "我想请你帮个忙"
+      ],
+      "a": "我想请你帮个忙。",
+      "ex": "S + 请 + O + V."
+     },
+     {
+      "id": "q11",
+      "type": "text",
+      "q": "Trường có hơn 3.000 sinh viên nước ngoài. (多)",
+      "acc": [
+       "学校有三千多名外国学生。",
+       "学校有三千多个外国学生。"
+      ],
+      "a": "学校有三千多名外国学生。",
+      "ex": "Số + 多 + 名."
+     },
+     {
+      "id": "q12",
+      "type": "text",
+      "q": "Tôi hơi mệt, muốn nghỉ ngơi một chút. (ABAB)",
+      "acc": [
+       "我有点儿累，想休息休息。",
+       "我有点累，想休息休息。",
+       "我有点儿累，我想休息休息。"
+      ],
+      "a": "我有点儿累，想休息休息。",
+      "ex": "休息休息."
+     }
+    ]
+   },
+   {
+    "t": "3. Tự đánh giá (学习小结 · sách tr.028)",
+    "items": [
+     {
+      "id": "x1-tdg",
+      "type": "photo",
+      "q": "Chép vào vở bảng tự đánh giá của sách: những từ em đã nhớ / chưa nhớ; 8 điểm ngữ pháp — đánh dấu “Đã hiểu”, “Đã biết dùng”; ghi những điểm em cần cố gắng. Nộp ảnh trên Google Classroom."
+     }
+    ]
+   }
+  ]
+ }
+}

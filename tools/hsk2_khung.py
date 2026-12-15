@@ -986,7 +986,7 @@ def finish(out):
             if e.get('tx'):
                 for p in e['tx']['p']:
                     for r in p['runs']:
-                        if re.fullmatch(r'Bài \d+ · \d+', r.get('t', '')): r['t'] = f'Bài {KEY} · {k + 1}'
+                        if re.fullmatch(r'Bài \d+ · \d+', r.get('t', '')): r['t'] = os.environ.get('YY_LABEL', f'Bài {KEY}') + f' · {k + 1}'
         seen = set()
         for e in s['els']:
             if e['id'] in seen: e['id'] = nid('d')
