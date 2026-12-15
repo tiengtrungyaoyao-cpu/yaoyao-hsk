@@ -1,0 +1,1826 @@
+{
+ "lesson": "1",
+ "noPy": true,
+ "cast": {
+  "bjy": {
+   "img": "content/hsk-2/media/1/av-baijiayue.webp",
+   "zh": "白家月",
+   "vi": "Bạch Gia Nguyệt",
+   "v": "F2"
+  },
+  "wyx": {
+   "img": "content/hsk-2/media/1/av-wangyixue.webp",
+   "zh": "王一雪",
+   "vi": "Vương Nhất Tuyết",
+   "v": "F"
+  },
+  "an": {
+   "img": "content/hsk-2/media/1/av-anni.webp",
+   "zh": "安妮",
+   "vi": "An Ni",
+   "v": "F2"
+  },
+  "ctz": {
+   "img": "content/hsk-2/media/1/av-chentianzhong.webp",
+   "zh": "陈天中",
+   "vi": "Trần Thiên Trung",
+   "v": "M"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "vi": "YAOYAO",
+   "v": "F"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "bjy",
+    "wyx",
+    "an",
+    "ctz"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "接",
+       "opts": [
+        "đón",
+        "cho",
+        "bảo, nhờ",
+        "lần"
+       ],
+       "ans": 0,
+       "ex": "接: đón."
+      },
+      {
+       "type": "lw",
+       "w": "旅游",
+       "opts": [
+        "giúp đỡ",
+        "du lịch",
+        "giới thiệu",
+        "hiểu"
+       ],
+       "ans": 1,
+       "ex": "旅游: du lịch."
+      },
+      {
+       "type": "lw",
+       "w": "已经",
+       "opts": [
+        "có lúc",
+        "ý nghĩa",
+        "đã",
+        "chính là"
+       ],
+       "ans": 2,
+       "ex": "已经: đã."
+      },
+      {
+       "type": "lw",
+       "w": "懂",
+       "opts": [
+        "đón",
+        "lần",
+        "giới thiệu",
+        "hiểu"
+       ],
+       "ans": 3,
+       "ex": "懂: hiểu."
+      },
+      {
+       "type": "lw",
+       "w": "不好意思",
+       "opts": [
+        "ngại quá, xin lỗi",
+        "không có gì",
+        "cảm ơn",
+        "không sao"
+       ],
+       "ans": 0,
+       "ex": "不好意思: ngại quá, xin lỗi."
+      },
+      {
+       "type": "lw",
+       "w": "介绍",
+       "opts": [
+        "du lịch",
+        "giới thiệu",
+        "giúp đỡ",
+        "đã"
+       ],
+       "ans": 1,
+       "ex": "介绍: giới thiệu."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "旅游",
+       "pic": {
+        "img": "media/1/h-lvyou.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "旅游: du lịch."
+      },
+      {
+       "type": "ltf",
+       "w": "帮忙",
+       "pic": {
+        "img": "media/1/h-jieshao.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 帮忙 (giúp đỡ); ảnh là 介绍 (giới thiệu)."
+      },
+      {
+       "type": "ltf",
+       "w": "北京烤鸭",
+       "pic": {
+        "img": "media/1/h-kaoya.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "北京烤鸭: vịt quay Bắc Kinh."
+      },
+      {
+       "type": "ltf",
+       "w": "接",
+       "pic": {
+        "img": "media/1/h-buhaoyisi.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 接 (đón); ảnh là 不好意思 (ngại quá)."
+      },
+      {
+       "type": "ltf",
+       "w": "懂",
+       "pic": {
+        "img": "media/1/h-dong.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "懂: hiểu."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "我们是来旅游的。",
+         "au": "media/1/sk/b69ce3a04c.mp3"
+        }
+       ],
+       "zh": "我们是来旅游的。",
+       "opts": [
+        {
+         "img": "media/1/h-bangmang.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/h-lvyou.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/h-jie.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "旅游: du lịch.",
+       "au": "media/1/sk/b69ce3a04c.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "ctz",
+         "t": "我给你介绍一下，这是我朋友。",
+         "au": "media/1/sk/a1a8cd2326.mp3"
+        }
+       ],
+       "zh": "我给你介绍一下，这是我朋友。",
+       "opts": [
+        {
+         "img": "media/1/h-jieshao.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/h-kaoya.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/h-dong.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "介绍: giới thiệu.",
+       "au": "media/1/sk/a1a8cd2326.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bjy",
+         "t": "她请我们吃了北京烤鸭。",
+         "au": "media/1/sk/5fe19bd9d8.mp3"
+        }
+       ],
+       "zh": "她请我们吃了北京烤鸭。",
+       "opts": [
+        {
+         "img": "media/1/h-lvyou.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/h-bangmang.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/h-kaoya.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "北京烤鸭: vịt quay Bắc Kinh.",
+       "au": "media/1/sk/5fe19bd9d8.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "你是第几次来北京？",
+         "au": "media/1/sk/dd19f28388.mp3"
+        },
+        {
+         "s": "an",
+         "t": "我是第一次来，我是来旅游的。",
+         "au": "media/1/sk/7fbee03b58.mp3"
+        }
+       ],
+       "opts": [
+        "安妮是第一次来北京。",
+        "安妮是来学中文的。",
+        "安妮是来学中文的。"
+       ],
+       "ans": 0,
+       "ex": "我是第一次来: lần đầu đến.",
+       "au": "media/1/sk/d3de7eaa1c0.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "ctz",
+         "t": "你是什么时候到的？",
+         "au": "media/1/sk/23f7e7bafd.mp3"
+        },
+        {
+         "s": "bjy",
+         "t": "我是今天早上到的。",
+         "au": "media/1/sk/82356c3f26.mp3"
+        }
+       ],
+       "opts": [
+        "白家月是昨天到的。",
+        "白家月是今天早上到的。",
+        "白家月今天下午到。"
+       ],
+       "ans": 1,
+       "ex": "是今天早上到的: đến vào sáng nay.",
+       "au": "media/1/sk/dfd264d28ba.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "bjy",
+         "t": "谁来接你们？",
+         "au": "media/1/sk/9a6b574fa9.mp3"
+        },
+        {
+         "s": "an",
+         "t": "王老师让她姐姐来接我们。",
+         "au": "media/1/sk/b018d41389.mp3"
+        }
+       ],
+       "opts": [
+        "王老师来接她们。",
+        "安妮去接王老师。",
+        "王老师的姐姐来接她们。"
+       ],
+       "ans": 2,
+       "ex": "让她姐姐来接我们: nhờ chị gái đến đón.",
+       "au": "media/1/sk/d1838561af3.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "ctz",
+         "t": "你明天有时间吗？我想请你帮个忙。",
+         "au": "media/1/sk/131f22251e.mp3"
+        },
+        {
+         "s": "bjy",
+         "t": "不好意思，我明天很忙。",
+         "au": "media/1/sk/824ca5000e.mp3"
+        }
+       ],
+       "opts": [
+        "白家月明天很忙。",
+        "白家月明天有时间。",
+        "陈天中明天很忙。"
+       ],
+       "ans": 0,
+       "ex": "我明天很忙: mai mình rất bận.",
+       "au": "media/1/sk/def398ee06e.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "次",
+        "吧",
+        "已经",
+        "给",
+        "意思"
+       ],
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "你们是第一次来中国吧？",
+         "gap": "吧",
+         "au": "media/1/sk/fb54d400bc.mp3"
+        },
+        {
+         "s": "an",
+         "t": "不是，这是我第二次来。",
+         "gap": "次",
+         "au": "media/1/sk/b825709f83.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "你们今天去哪儿了？",
+         "gap": null,
+         "au": "media/1/sk/da3471c0c0.mp3"
+        },
+        {
+         "s": "an",
+         "t": "我们已经吃了北京烤鸭，王老师的姐姐还给我们介绍了很多东西。",
+         "gap": "已经",
+         "au": "media/1/sk/dd1f186800.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "她说的你们都懂吗？",
+         "gap": null,
+         "au": "media/1/sk/d0254e9876.mp3"
+        },
+        {
+         "s": "an",
+         "t": "有时不太懂她的意思。",
+         "gap": "意思",
+         "au": "media/1/sk/fe3dcbe5a3.mp3"
+        }
+       ],
+       "ex": {
+        "吧": "câu hỏi phỏng đoán + 吧",
+        "次": "第二次: lần thứ hai",
+        "已经": "已经 + V + 了: đã…",
+        "意思": "懂……的意思: hiểu ý ai",
+        "给": "给 + người + V"
+       },
+       "au": "media/1/sk/d2f56a98701.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "bjy",
+    "wyx",
+    "an",
+    "ctz"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "是的，你们就是她的学生吧？",
+       "vi": "Đúng rồi. Các em chắc là học sinh của cô ấy nhỉ?",
+       "au": "media/1/k1-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "对。我是白家月，她是安妮。",
+       "vi": "Vâng. Em là Bạch Gia Nguyệt, bạn ấy là An Ni.",
+       "au": "media/1/k1-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "你们是第一次来北京吗？",
+       "vi": "Các em đến Bắc Kinh lần đầu à?",
+       "au": "media/1/k2-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "不是，我们是来旅游的。",
+       "vi": "Không ạ, chúng em đến để du lịch.",
+       "au": "media/1/k2-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "你是什么时候到的？",
+       "vi": "Cậu đến lúc nào thế?",
+       "au": "media/1/k3-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "好的，那我给他打个电话。",
+       "vi": "Được, vậy mình gọi cho cậu ấy.",
+       "au": "media/1/k3-5.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我们的中文不太好，有时不太懂她的意思。",
+       "vi": "Tiếng Trung của chúng em chưa tốt, có lúc không hiểu lắm ý chị ấy.",
+       "au": "media/1/k4-3.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình.",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "你是第几次来河内？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你是第几次来河内？",
+         "au": "media/1/sk/e9a088936e.mp3"
+        }
+       ],
+       "model": "我是第一次来河内。",
+       "prefix": [
+        "我是第",
+        "第一次",
+        "第二次",
+        "我是"
+       ],
+       "acc": [
+        "我是第一次来河内"
+       ],
+       "ex": "Trả lời: 我是第……次来……。",
+       "au": "media/1/sk/e9a088936e.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你是来做什么的？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你是来做什么的？",
+         "au": "media/1/sk/ecd5d4033f.mp3"
+        }
+       ],
+       "model": "我是来旅游的。",
+       "prefix": [
+        "我是来",
+        "是来",
+        "我来"
+       ],
+       "acc": [
+        "我是来旅游的",
+        "我是来学中文的"
+       ],
+       "ex": "Dùng 是……的 nói mục đích: 我是来……的。",
+       "au": "media/1/sk/ecd5d4033f.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你是怎么来学校的？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你是怎么来学校的？",
+         "au": "media/1/sk/0f1e2acb43.mp3"
+        }
+       ],
+       "model": "我是坐车来的。",
+       "prefix": [
+        "我是",
+        "坐",
+        "开车"
+       ],
+       "acc": [
+        "我是坐车来的",
+        "我是开车来的"
+       ],
+       "ex": "Dùng 是……的 nói cách thức: 我是坐……来的。",
+       "au": "media/1/sk/0f1e2acb43.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你今天是几点起床的？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你今天是几点起床的？",
+         "au": "media/1/sk/decc805789.mp3"
+        }
+       ],
+       "model": "我是七点起床的。",
+       "prefix": [
+        "我是",
+        "点起床"
+       ],
+       "acc": [
+        "我是七点起床的"
+       ],
+       "ex": "Dùng 是……的 nói thời gian.",
+       "au": "media/1/sk/decc805789.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你懂我的意思吗？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你懂我的意思吗？",
+         "au": "media/1/sk/d20b382594.mp3"
+        }
+       ],
+       "model": "我懂你的意思。/ 不好意思，我不太懂。",
+       "prefix": [
+        "我懂",
+        "懂",
+        "不太懂",
+        "不懂",
+        "不好意思"
+       ],
+       "acc": [
+        "我懂你的意思",
+        "我不太懂"
+       ],
+       "ex": "懂 + 意思.",
+       "au": "media/1/sk/d20b382594.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/1/mt-2.webp",
+        "alt": ""
+       },
+       "model": "爸爸来学校接女儿。",
+       "keys": [
+        [
+         "接"
+        ],
+        [
+         "爸爸",
+         "女儿"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "爸爸来学校接女儿。",
+         "au": "media/1/sk/068d78735b.mp3"
+        }
+       ],
+       "au": "media/1/sk/068d78735b.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/1/h-bangmang.webp",
+        "alt": ""
+       },
+       "model": "孩子们给爸爸帮忙。",
+       "keys": [
+        [
+         "帮忙"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "孩子们给爸爸帮忙。",
+         "au": "media/1/sk/0692e6930f.mp3"
+        }
+       ],
+       "au": "media/1/sk/0692e6930f.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "an"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "旅游",
+        "帮忙",
+        "介绍",
+        "已经"
+       ],
+       "ans": 0,
+       "ex": "lǚyóu = 旅游.",
+       "q": "Chữ Hán của: lǚyóu"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "意思",
+        "介绍",
+        "有时",
+        "不好意思"
+       ],
+       "ans": 1,
+       "ex": "jièshào = 介绍.",
+       "q": "Chữ Hán của: jièshào"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "给",
+        "让",
+        "接",
+        "就"
+       ],
+       "ans": 2,
+       "ex": "jiē = 接.",
+       "q": "Chữ Hán của: jiē"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "有时",
+        "意思",
+        "旅游",
+        "已经"
+       ],
+       "ans": 3,
+       "ex": "yǐjīng = 已经.",
+       "q": "Chữ Hán của: yǐjīng"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "yìsi",
+        "yìsī",
+        "yísi",
+        "yǐsi"
+       ],
+       "ans": 0,
+       "ex": "Chữ thứ hai đọc thanh nhẹ: yìsi.",
+       "q": "Phiên âm của 意思",
+       "zh": "意思",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "bú hǎoyìsi",
+        "bù hǎoyìsi",
+        "bù hǎoyìsī",
+        "bú hǎoyísi"
+       ],
+       "ans": 1,
+       "ex": "不 đứng trước thanh 3 (好) vẫn đọc bù.",
+       "q": "Phiên âm của 不好意思",
+       "zh": "不好意思",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "jǐ",
+        "gēi",
+        "gěi",
+        "gèi"
+       ],
+       "ans": 2,
+       "ex": "给 đọc gěi (thanh 3).",
+       "q": "Phiên âm của 给",
+       "zh": "给",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Nghe mẫu rồi tự đọc từng câu; bật nghĩa khi cần.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "我第一次来北京",
+       "lines": [
+        {
+         "s": "an",
+         "t": "这是我第一次来北京。",
+         "vi": "Đây là lần đầu tôi đến Bắc Kinh.",
+         "au": "media/1/sk/51f8e50445.mp3"
+        },
+        {
+         "s": "an",
+         "t": "我是昨天晚上到的，是我的中国朋友李文来接的我。",
+         "vi": "Tôi đến tối hôm qua, là bạn Trung Quốc của tôi Lý Văn ra đón tôi.",
+         "au": "media/1/sk/f03aa59e62.mp3"
+        },
+        {
+         "s": "an",
+         "t": "今天中午，他请我吃了北京烤鸭，非常好吃！",
+         "vi": "Trưa nay, Lý Văn mời tôi ăn vịt quay Bắc Kinh, ngon lắm!",
+         "au": "media/1/sk/a06ce0620f.mp3"
+        },
+        {
+         "s": "an",
+         "t": "他还给我介绍了很多北京的东西。",
+         "vi": "Bạn ấy còn giới thiệu cho tôi nhiều thứ ở Bắc Kinh.",
+         "au": "media/1/sk/a5539b243f.mp3"
+        },
+        {
+         "s": "an",
+         "t": "我的中文不太好，有时不懂他的意思，",
+         "vi": "Tiếng Trung của tôi chưa tốt, có lúc không hiểu ý bạn ấy,",
+         "au": "media/1/sk/dd0bcdfd63.mp3"
+        },
+        {
+         "s": "an",
+         "t": "他就再说一次。",
+         "vi": "bạn ấy liền nói lại một lần nữa.",
+         "au": "media/1/sk/ffddcf9ef8.mp3"
+        },
+        {
+         "s": "an",
+         "t": "明天我想请他帮个忙，和我去买东西。",
+         "vi": "Ngày mai tôi muốn nhờ bạn ấy giúp, đi mua đồ với tôi.",
+         "au": "media/1/sk/75813db0a8.mp3"
+        }
+       ],
+       "au": "media/1/sk/d6101bb7c59.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "她是第二次来北京。",
+       "ans": false,
+       "ex": "这是我第一次来北京。"
+      },
+      {
+       "type": "rtf",
+       "zh": "李文去接了她。",
+       "ans": true,
+       "ex": "是我的中国朋友李文来接的我。"
+      },
+      {
+       "type": "rtf",
+       "zh": "她请李文吃了北京烤鸭。",
+       "ans": false,
+       "ex": "Là Lý Văn mời cô ấy ăn: 李文请我吃了北京烤鸭。"
+      },
+      {
+       "type": "rtf",
+       "zh": "她有时不懂李文的意思。",
+       "ans": true,
+       "ex": "我的中文不太好，有时不懂他的意思。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc đoạn văn, trả lời câu hỏi (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "她是什么时候到北京的？",
+       "model": "她是昨天晚上到的。",
+       "keys": [
+        [
+         "昨天晚上"
+        ]
+       ],
+       "ex": "我是昨天晚上到的。"
+      },
+      {
+       "type": "rq",
+       "zh": "谁请她吃了北京烤鸭？",
+       "model": "李文请她吃了北京烤鸭。",
+       "keys": [
+        [
+         "李文"
+        ]
+       ],
+       "ex": "李文请我吃了北京烤鸭。"
+      },
+      {
+       "type": "rq",
+       "zh": "明天她想请李文做什么？",
+       "model": "她想请李文帮个忙，和她去买东西。",
+       "keys": [
+        [
+         "买东西",
+         "帮"
+        ]
+       ],
+       "ex": "明天我想请他帮个忙，和我去买东西。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你是第几次来北京？",
+         "第一次。"
+        ],
+        [
+         "你们是来做什么的？",
+         "我们是来旅游的。"
+        ],
+        [
+         "谁来接你们？",
+         "王老师的姐姐。"
+        ],
+        [
+         "你懂我的意思吗？",
+         "不好意思，我不太懂。"
+        ]
+       ],
+       "ex": "第几次 → 第一次; 来做什么 → 是来……的; 谁来接 → người; 懂吗 → 懂 / 不太懂."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "接",
+       "vi": "đón"
+      },
+      {
+       "type": "stroke",
+       "ch": "次",
+       "vi": "lần"
+      },
+      {
+       "type": "stroke",
+       "ch": "让",
+       "vi": "bảo, nhờ"
+      },
+      {
+       "type": "stroke",
+       "ch": "忙",
+       "vi": "bận (帮忙)"
+      },
+      {
+       "type": "stroke",
+       "ch": "已",
+       "vi": "đã (已经)"
+      },
+      {
+       "type": "stroke",
+       "ch": "懂",
+       "vi": "hiểu"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "我们",
+        "旅游的",
+        "是来"
+       ],
+       "ans": "我们是来旅游的",
+       "ex": "Câu 是……的 nói mục đích.",
+       "as": "我们是来旅游的。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "让",
+        "我",
+        "来接",
+        "你们",
+        "王老师"
+       ],
+       "ans": "王老师让我来接你们",
+       "ex": "S + 让 + O + V.",
+       "as": "王老师让我来接你们。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "吧",
+        "学生",
+        "你们",
+        "是"
+       ],
+       "ans": "你们是学生吧",
+       "ex": "Câu hỏi phỏng đoán + 吧.",
+       "as": "你们是学生吧？"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "已经",
+        "我",
+        "到北京",
+        "了"
+       ],
+       "ans": "我已经到北京了",
+       "ex": "已经 + V + 了.",
+       "as": "我已经到北京了。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "介绍",
+        "我",
+        "一下",
+        "给你"
+       ],
+       "ans": "我给你介绍一下",
+       "ex": "给 + người + 介绍一下.",
+       "as": "我给你介绍一下。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Đây là lần đầu tôi đến Trung Quốc.",
+       "model": "这是我第一次来中国。",
+       "keys": [
+        [
+         "第一次"
+        ],
+        [
+         "中国"
+        ]
+       ],
+       "ex": "第一次 + V."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi đến vào sáng nay.",
+       "model": "我是今天早上到的。",
+       "keys": [
+        [
+         "今天早上"
+        ],
+        [
+         "到的"
+        ]
+       ],
+       "ex": "Câu 是……的 nhấn mạnh thời gian."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Ngại quá, tôi không hiểu ý bạn.",
+       "model": "不好意思，我不懂你的意思。",
+       "keys": [
+        [
+         "不好意思"
+        ],
+        [
+         "懂"
+        ],
+        [
+         "意思"
+        ]
+       ],
+       "ex": "不懂 + 你的意思."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Mẹ bảo tôi về nhà.",
+       "model": "妈妈让我回家。",
+       "keys": [
+        [
+         "让",
+         "叫"
+        ],
+        [
+         "回家"
+        ]
+       ],
+       "ex": "S + 让/叫 + O + V."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn tranh, viết câu",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “是……的”.",
+       "model": "她是开车来的。",
+       "keys": [
+        [
+         "是"
+        ],
+        [
+         "开车"
+        ],
+        [
+         "的"
+        ]
+       ],
+       "ex": "是 + cách thức + V + 的.",
+       "pic": {
+        "img": "media/1/mt-1.webp",
+        "alt": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
+  "on-co": {
+   "cast": [
+    "bjy",
+    "wyx",
+    "an",
+    "ctz"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ôn HSK 1: nghe từ, chọn nghĩa",
+     "k": "Từ vựng HSK 1",
+     "go": "Cẩm Nang HSK 1",
+     "items": [
+      {
+       "type": "lw",
+       "w": "朋友",
+       "opts": [
+        "bạn học",
+        "bạn bè",
+        "thầy giáo",
+        "chị gái"
+       ],
+       "ans": 1,
+       "ex": "朋友: bạn bè.",
+       "au": "media/1/o0-pengyou.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "学校",
+       "opts": [
+        "trường học",
+        "học sinh",
+        "lớp học",
+        "bệnh viện"
+       ],
+       "ans": 0,
+       "ex": "学校: trường học.",
+       "au": "media/1/o0-xuexiao.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "打电话",
+       "opts": [
+        "xem điện thoại",
+        "nhắn tin",
+        "gọi điện thoại",
+        "xem TV"
+       ],
+       "ans": 2,
+       "ex": "打电话: gọi điện thoại.",
+       "au": "media/1/o0-dadianhua.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "早上",
+       "opts": [
+        "buổi tối",
+        "buổi trưa",
+        "hôm qua",
+        "buổi sáng"
+       ],
+       "ans": 3,
+       "ex": "早上: buổi sáng.",
+       "au": "media/1/o0-zaoshang.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "认识",
+       "opts": [
+        "quen biết",
+        "nói",
+        "nhìn thấy",
+        "hiểu"
+       ],
+       "ans": 0,
+       "ex": "认识: quen biết.",
+       "au": "media/1/o0-renshi.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "东西",
+       "opts": [
+        "phía đông",
+        "đồ, thứ",
+        "món ăn",
+        "phía tây"
+       ],
+       "ans": 1,
+       "ex": "东西: đồ vật, thứ.",
+       "au": "media/1/o0-dongxi.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ôn HSK 1: ngữ pháp",
+     "k": "Câu hỏi 吗/呢, 了, 在",
+     "go": "Cẩm Nang HSK 1",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "吗",
+        "呢",
+        "的"
+       ],
+       "ans": 0,
+       "ex": "Câu hỏi có/không dùng 吗.",
+       "zh": "你是王老师的学生＿＿？"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "吗",
+        "呢",
+        "了"
+       ],
+       "ans": 1,
+       "ex": "……，你呢？: còn bạn thì sao?",
+       "zh": "我是越南人，你＿＿？"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "了",
+        "吗",
+        "的"
+       ],
+       "ans": 0,
+       "ex": "Việc đã xảy ra: V + 了.",
+       "zh": "昨天我给妈妈打电话＿＿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "在",
+        "是",
+        "有"
+       ],
+       "ans": 0,
+       "ex": "Nơi chốn: 在 + nơi.",
+       "zh": "他还＿＿学校呢。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ôn Bài 1: ngữ pháp",
+     "k": "吧, 是……的, 请/让/叫",
+     "go": "Cẩm Nang Bài 1",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "吗",
+        "吧"
+       ],
+       "ans": 1,
+       "ex": "Câu hỏi phỏng đoán dùng 吧.",
+       "q": "Người hỏi đã đoán trước, chọn từ đúng:",
+       "zh": "你们就是她的学生＿＿？"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "是",
+        "在",
+        "有"
+       ],
+       "ans": 0,
+       "ex": "Câu 是……的 nhấn mạnh thời gian.",
+       "zh": "我＿＿今天早上到的。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我们不坐出租车去的。",
+        "我们不是坐出租车去的。"
+       ],
+       "ans": 1,
+       "ex": "Phủ định 是……的: không được lược 是.",
+       "q": "Câu phủ định nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "让",
+        "给",
+        "接"
+       ],
+       "ans": 0,
+       "ex": "S + 让 + O + V: bảo ai làm gì.",
+       "zh": "王老师＿＿我们说中文。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối HSK 1 với Bài 1",
+     "k": "Hỏi – đáp",
+     "go": "Giảng Đường Bài 1",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你是哪国人？",
+         "我是越南人。"
+        ],
+        [
+         "你是什么时候到的？",
+         "今天早上。"
+        ],
+        [
+         "你认识他吗？",
+         "认识，他是我朋友。"
+        ],
+        [
+         "谁来接你？",
+         "我姐姐。"
+        ]
+       ],
+       "ex": "哪国人 → 国家; 什么时候 → thời gian; 认识吗 → 认识; 谁 → người."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "我",
+        "打电话",
+        "给妈妈"
+       ],
+       "ans": "我给妈妈打电话",
+       "ex": "给 + người + 打电话.",
+       "as": "我给妈妈打电话。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "是",
+        "的",
+        "我",
+        "坐车来"
+       ],
+       "ans": "我是坐车来的",
+       "ex": "是 + cách thức + V + 的.",
+       "as": "我是坐车来的。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "叫",
+        "妈妈",
+        "回家",
+        "我"
+       ],
+       "ans": "妈妈叫我回家",
+       "ex": "S + 叫 + O + V.",
+       "as": "妈妈叫我回家。"
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "bjy",
+    "wyx",
+    "an",
+    "ctz"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "介绍",
+       "pic": {
+        "img": "media/1/h-jieshao.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "介绍: giới thiệu."
+      },
+      {
+       "type": "ltf",
+       "w": "旅游",
+       "pic": {
+        "img": "media/1/h-bangmang.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 旅游 (du lịch); ảnh là 帮忙 (giúp đỡ)."
+      },
+      {
+       "type": "ltf",
+       "w": "接",
+       "pic": {
+        "img": "media/1/h-jie.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "接: đón."
+      },
+      {
+       "type": "ltf",
+       "w": "北京烤鸭",
+       "pic": {
+        "img": "media/1/h-lvyou.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 北京烤鸭; ảnh là 旅游 (du lịch)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "她是开车来的。",
+         "au": "media/1/sk/1a4c1edfc1.mp3"
+        }
+       ],
+       "zh": "她是开车来的。",
+       "opts": [
+        {
+         "img": "media/1/mt-1.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/mt-4.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/h-lvyou.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "开车来的: lái xe đến.",
+       "au": "media/1/sk/1a4c1edfc1.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "ctz",
+         "t": "他们是去旅游的。",
+         "au": "media/1/sk/51a7c5a6e7.mp3"
+        }
+       ],
+       "zh": "他们是去旅游的。",
+       "opts": [
+        {
+         "img": "media/1/h-jie.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/mt-3.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/h-kaoya.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "去旅游: đi du lịch.",
+       "au": "media/1/sk/51a7c5a6e7.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bjy",
+         "t": "她已经起床了。",
+         "au": "media/1/sk/a1b68f7a0a.mp3"
+        }
+       ],
+       "zh": "她已经起床了。",
+       "opts": [
+        {
+         "img": "media/1/h-jieshao.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/h-dong.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/mt-4.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "已经起床了: đã dậy rồi.",
+       "au": "media/1/sk/a1b68f7a0a.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu hỏi, chọn câu trả lời",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "我是今天早上到的。",
+        "我是来旅游的。",
+        "我是白家月。"
+       ],
+       "ans": 0,
+       "ex": "什么时候到的？→ thời gian.",
+       "tts": [
+        {
+         "s": "ctz",
+         "t": "你是什么时候到的？",
+         "au": "media/1/sk/23f7e7bafd.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/1/sk/23f7e7bafd.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "是王一雪。",
+        "我们是来旅游的。",
+        "第一次。"
+       ],
+       "ans": 1,
+       "ex": "来做什么？→ 是来……的。",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "你们是来北京做什么的？",
+         "au": "media/1/sk/a20bd1a0cd.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/1/sk/a20bd1a0cd.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "不客气。",
+        "我已经到了。",
+        "第一次来。"
+       ],
+       "ans": 2,
+       "ex": "第几次来？→ 第一次来。",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "你是第几次来北京？",
+         "au": "media/1/sk/dd19f28388.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/1/sk/dd19f28388.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "好，我给他打电话。",
+        "是她的学生。",
+        "北京烤鸭。"
+       ],
+       "ans": 0,
+       "ex": "你可以叫李文帮忙 → 好，我给他打电话。",
+       "tts": [
+        {
+         "s": "bjy",
+         "t": "你有事可以叫李文帮忙。",
+         "au": "media/1/sk/a450b85457.mp3"
+        }
+       ],
+       "al": "Nghe câu",
+       "au": "media/1/sk/a450b85457.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "旅游",
+        "介绍",
+        "帮忙"
+       ],
+       "ans": 0,
+       "ex": "旅游: du lịch.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/1/h-lvyou.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "接",
+        "帮忙",
+        "懂"
+       ],
+       "ans": 1,
+       "ex": "帮忙: giúp đỡ.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/1/h-bangmang.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "已经",
+        "旅游",
+        "介绍"
+       ],
+       "ans": 2,
+       "ex": "介绍: giới thiệu.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/1/h-jieshao.webp",
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "次",
+        "个",
+        "天"
+       ],
+       "ans": 0,
+       "ex": "第一次: lần thứ nhất.",
+       "zh": "这是我第一＿＿来北京。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "让",
+        "给",
+        "就"
+       ],
+       "ans": 1,
+       "ex": "给 + người + 打电话.",
+       "zh": "一飞＿＿我打电话了。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "有时",
+        "已经",
+        "意思"
+       ],
+       "ans": 1,
+       "ex": "已经……了: đã… rồi.",
+       "zh": "我＿＿到北京了。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "介绍",
+        "意思",
+        "帮忙"
+       ],
+       "ans": 1,
+       "ex": "懂……的意思: hiểu ý.",
+       "zh": "我们有时不太懂她的＿＿。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你们就是她的学生吧？",
+         "对，我是白家月。"
+        ],
+        [
+         "谢谢您来接我们。",
+         "不客气。"
+        ],
+        [
+         "我想请你帮个忙。",
+         "不好意思，我很忙。"
+        ],
+        [
+         "你是怎么来的？",
+         "我是开车来的。"
+        ]
+       ],
+       "ex": "……吧？→ 对; 谢谢 → 不客气; 请你帮忙 → 不好意思; 怎么来的 → cách thức."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "note": "Sắp xếp thẻ thành câu; gõ chữ Hán.",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "请",
+        "我们",
+        "她",
+        "吃了",
+        "北京烤鸭"
+       ],
+       "ans": "她请我们吃了北京烤鸭",
+       "ex": "S + 请 + O + V.",
+       "as": "她请我们吃了北京烤鸭。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "不太懂",
+        "有时",
+        "我",
+        "她的意思"
+       ],
+       "ans": "我有时不太懂她的意思",
+       "ex": "有时 đứng sau chủ ngữ.",
+       "as": "我有时不太懂她的意思。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Các bạn đến để du lịch à?",
+       "model": "你们是来旅游的吗？",
+       "keys": [
+        [
+         "是来"
+        ],
+        [
+         "旅游"
+        ],
+        [
+         "的"
+        ]
+       ],
+       "ex": "Câu 是……的 hỏi mục đích."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi muốn nhờ bạn giúp một việc.",
+       "model": "我想请你帮个忙。",
+       "keys": [
+        [
+         "请你"
+        ],
+        [
+         "帮个忙",
+         "帮忙"
+        ]
+       ],
+       "ex": "请 + người + 帮个忙."
+      },
+      {
+       "type": "rq",
+       "zh": "你是第几次学中文？",
+       "model": "我是第一次学中文。",
+       "keys": [
+        [
+         "第"
+        ]
+       ],
+       "ex": "Trả lời theo ý em: 我是第……次……。"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

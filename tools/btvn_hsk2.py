@@ -85,8 +85,11 @@ def cat_am(key, mp3, firsts, prefix='sbt', parts=None, verbose=True):
     Trả về [đường dẫn âm]. Mỗi đoạn: từ lúc đọc số câu tới hết lần đọc thứ hai."""
     segs = segments(mp3)
     idx = []; j = 0
+    prev = None
     for t in firsts:
-        while j < len(segs) and sim(segs[j][2], t) < 0.5: j += 1
+        # bỏ qua lần đọc thứ hai của câu trước (giống câu trước hơn câu đang tìm)
+        while j < len(segs) and (sim(segs[j][2], t) < 0.5 or (prev and sim(segs[j][2], prev) > sim(segs[j][2], t))): j += 1
+        prev = t
         if j >= len(segs): raise SystemExit(f'!! không thấy câu nghe: {t}')
         idx.append(j); j += 1
     heads = [k for k, s in enumerate(segs) if '部分' in s[2] or '现在开始' in s[2] or '例如' in s[2]]
