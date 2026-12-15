@@ -1,0 +1,1804 @@
+{
+ "lesson": "2",
+ "noPy": true,
+ "cast": {
+  "bjy": {
+   "img": "content/hsk-2/media/2/av-baijiayue.webp",
+   "zh": "白家月",
+   "vi": "Bạch Gia Nguyệt",
+   "v": "F2"
+  },
+  "an": {
+   "img": "content/hsk-2/media/2/av-anni.webp",
+   "zh": "安妮",
+   "vi": "An Ni",
+   "v": "F2"
+  },
+  "fwy": {
+   "img": "content/hsk-2/media/2/av-fuwuyuan.webp",
+   "zh": "服务员",
+   "vi": "Nhân viên",
+   "v": "F"
+  },
+  "lw": {
+   "img": "img/nv/mac.webp",
+   "zh": "李文",
+   "vi": "Lý Văn",
+   "v": "M"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "vi": "YAOYAO",
+   "v": "F"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "bjy",
+    "an",
+    "fwy",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "公交车",
+       "opts": [
+        "xe buýt",
+        "taxi",
+        "tàu hỏa",
+        "xe đạp"
+       ],
+       "ans": 0,
+       "ex": "公交车: xe buýt."
+      },
+      {
+       "type": "lw",
+       "w": "远",
+       "opts": [
+        "gần",
+        "xa",
+        "to",
+        "nhỏ"
+       ],
+       "ans": 1,
+       "ex": "远: xa."
+      },
+      {
+       "type": "lw",
+       "w": "还是",
+       "opts": [
+        "nhưng",
+        "đừng",
+        "tốt hơn là, thôi thì",
+        "đã"
+       ],
+       "ans": 2,
+       "ex": "还是: tốt hơn là, thôi thì."
+      },
+      {
+       "type": "lw",
+       "w": "网上",
+       "opts": [
+        "nước ngoài",
+        "phòng học",
+        "trạm xe",
+        "trên mạng"
+       ],
+       "ans": 3,
+       "ex": "网上: trên mạng."
+      },
+      {
+       "type": "lw",
+       "w": "外国",
+       "opts": [
+        "nước ngoài",
+        "trong nước",
+        "trên mạng",
+        "trường học"
+       ],
+       "ans": 0,
+       "ex": "外国: nước ngoài."
+      },
+      {
+       "type": "lw",
+       "w": "别",
+       "opts": [
+        "vé",
+        "đừng",
+        "nhưng",
+        "qua đây"
+       ],
+       "ans": 1,
+       "ex": "别: đừng."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "打车",
+       "pic": {
+        "img": "media/2/h-dache.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "打车: bắt taxi."
+      },
+      {
+       "type": "ltf",
+       "w": "教室",
+       "pic": {
+        "img": "media/2/h-piao.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 教室 (phòng học); ảnh là 票 (vé)."
+      },
+      {
+       "type": "ltf",
+       "w": "车站",
+       "pic": {
+        "img": "media/2/h-chezhan.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "车站: trạm xe."
+      },
+      {
+       "type": "ltf",
+       "w": "公交车",
+       "pic": {
+        "img": "media/2/h-jiaoshi.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 公交车 (xe buýt); ảnh là 教室 (phòng học)."
+      },
+      {
+       "type": "ltf",
+       "w": "票",
+       "pic": {
+        "img": "media/2/h-piao.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "票: vé."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bjy",
+         "t": "我们还是打车去吧。",
+         "au": "media/2/sk/0b3b07c4f3.mp3"
+        }
+       ],
+       "zh": "我们还是打车去吧。",
+       "opts": [
+        {
+         "img": "media/2/h-jiaoshi.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-dache.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-piao.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "打车: bắt taxi.",
+       "au": "media/2/sk/0b3b07c4f3.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "an",
+         "t": "老师在教室里。",
+         "au": "media/2/sk/bb0e21bb18.mp3"
+        }
+       ],
+       "zh": "老师在教室里。",
+       "opts": [
+        {
+         "img": "media/2/h-jiaoshi.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-gongjiaoche.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-yuan.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "教室: phòng học.",
+       "au": "media/2/sk/bb0e21bb18.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "an",
+         "t": "你买电影票了吗？",
+         "au": "media/2/sk/36826f3203.mp3"
+        }
+       ],
+       "zh": "你买电影票了吗？",
+       "opts": [
+        {
+         "img": "media/2/h-chezhan.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-wangshang.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-piao.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "电影票: vé xem phim.",
+       "au": "media/2/sk/36826f3203.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "bjy",
+         "t": "请问，这儿有到北京大学的公交车吗？",
+         "au": "media/2/sk/b59e254f47.mp3"
+        },
+        {
+         "s": "fwy",
+         "t": "有，但车站有点儿远。",
+         "au": "media/2/sk/c6907819bb.mp3"
+        }
+       ],
+       "opts": [
+        "车站有点儿远。",
+        "车站不远。",
+        "没有公交车。"
+       ],
+       "ans": 0,
+       "ex": "但车站有点儿远: nhưng trạm hơi xa.",
+       "au": "media/2/sk/d6618cac5e5.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "an",
+         "t": "北京大学有多少学生？",
+         "au": "media/2/sk/6352866f5d.mp3"
+        },
+        {
+         "s": "bjy",
+         "t": "有四万多名学生，外国学生有三千多名。",
+         "au": "media/2/sk/24ca3e920c.mp3"
+        }
+       ],
+       "opts": [
+        "北京大学有三千多名学生。",
+        "北京大学有四万多名学生。",
+        "北京大学有四万多名外国学生。"
+       ],
+       "ans": 1,
+       "ex": "四万多名学生: hơn 40.000 sinh viên.",
+       "au": "media/2/sk/df5cbb4ce20.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "我们去看电影吧。",
+         "au": "media/2/sk/627b808290.mp3"
+        },
+        {
+         "s": "an",
+         "t": "电影票有点儿贵，我们还是别看了。",
+         "au": "media/2/sk/24fdce8a6d.mp3"
+        }
+       ],
+       "opts": [
+        "安妮想看电影。",
+        "电影票很便宜。",
+        "安妮不想看电影了。"
+       ],
+       "ans": 2,
+       "ex": "还是别看了: thôi đừng xem nữa.",
+       "au": "media/2/sk/d8e2ff16ebb.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "bjy",
+         "t": "你是怎么知道的？",
+         "au": "media/2/sk/d66fc28f6a.mp3"
+        },
+        {
+         "s": "an",
+         "t": "是网上说的。",
+         "au": "media/2/sk/85753aa59a.mp3"
+        }
+       ],
+       "opts": [
+        "安妮是在网上看的。",
+        "安妮是听老师说的。",
+        "安妮不知道。"
+       ],
+       "ans": 0,
+       "ex": "是网上说的: trên mạng nói.",
+       "au": "media/2/sk/d1f21859115.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "远",
+        "还是",
+        "名",
+        "间",
+        "过来"
+       ],
+       "tts": [
+        {
+         "s": "lw",
+         "t": "你们学校远吗？",
+         "gap": "远",
+         "au": "media/2/sk/0cc6b06070.mp3"
+        },
+        {
+         "s": "an",
+         "t": "有点儿远，你还是打车来吧。",
+         "gap": "还是",
+         "au": "media/2/sk/857c44ed6b.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "你们学校有多少学生？",
+         "gap": null,
+         "au": "media/2/sk/d596a5a689.mp3"
+        },
+        {
+         "s": "an",
+         "t": "有一万多名学生，还有二十多间教室。",
+         "gap": "名",
+         "au": "media/2/sk/e75cdbe715.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "那我明天过来看看。",
+         "gap": "过来",
+         "au": "media/2/sk/eed79265ae.mp3"
+        }
+       ],
+       "ex": {
+        "远": "远: xa",
+        "还是": "还是……吧: thôi thì… đi",
+        "名": "lượng từ chỉ người",
+        "间": "lượng từ của phòng",
+        "过来": "qua đây"
+       },
+       "au": "media/2/sk/d65e65f6618.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "bjy",
+    "an",
+    "fwy",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "有，但车站有点儿远。",
+       "vi": "Có, nhưng trạm xe hơi xa.",
+       "au": "media/2/k1-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "这儿好打车吗？",
+       "vi": "Ở đây có dễ bắt taxi không?",
+       "au": "media/2/k1-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "学校里人真多啊！",
+       "vi": "Trong trường đông người thật!",
+       "au": "media/2/k2-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "你是怎么知道的？",
+       "vi": "Sao cậu biết?",
+       "au": "media/2/k2-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我也想来这儿学习。",
+       "vi": "Mình cũng muốn đến đây học.",
+       "au": "media/2/k2-5.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "他们卖的电影票也很便宜。",
+       "vi": "Vé xem phim họ bán cũng rẻ lắm.",
+       "au": "media/2/k3-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "那你想不想去看个电影？",
+       "vi": "Vậy cậu có muốn đi xem phim không?",
+       "au": "media/2/k3-5.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình.",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "你们学校有多少学生？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你们学校有多少学生？",
+         "au": "media/2/sk/c3168d70d1.mp3"
+        }
+       ],
+       "model": "我们学校有两万多名学生。",
+       "prefix": [
+        "我们学校有",
+        "学校有",
+        "有"
+       ],
+       "acc": [
+        "我们学校有两万多名学生"
+       ],
+       "ex": "Dùng số + 多 + 名学生.",
+       "au": "media/2/sk/c3168d70d1.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你家远不远？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你家远不远？",
+         "au": "media/2/sk/7da7b325ff.mp3"
+        }
+       ],
+       "model": "我家有点儿远。/ 我家不远。",
+       "prefix": [
+        "有点儿远",
+        "不远",
+        "很远",
+        "我家"
+       ],
+       "acc": [
+        "我家有点儿远",
+        "我家不远"
+       ],
+       "ex": "远 / 不远 / 有点儿远.",
+       "au": "media/2/sk/7da7b325ff.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你怎么去学校？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你怎么去学校？",
+         "au": "media/2/sk/323d7a3e6e.mp3"
+        }
+       ],
+       "model": "我坐公交车去学校。",
+       "prefix": [
+        "我坐",
+        "坐",
+        "打车",
+        "我"
+       ],
+       "acc": [
+        "我坐公交车去学校",
+        "我打车去学校"
+       ],
+       "ex": "坐公交车 / 打车 + 去.",
+       "au": "media/2/sk/323d7a3e6e.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "今天下雨，我们还去吗？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "今天下雨，我们还去吗？",
+         "au": "media/2/sk/51f843cb7d.mp3"
+        }
+       ],
+       "model": "我们还是明天去吧。",
+       "prefix": [
+        "还是",
+        "别去",
+        "我们"
+       ],
+       "acc": [
+        "我们还是明天去吧",
+        "还是别去了"
+       ],
+       "ex": "Dùng 还是……吧 / 还是别……了.",
+       "au": "media/2/sk/51f843cb7d.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你喜欢在网上买东西吗？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你喜欢在网上买东西吗？",
+         "au": "media/2/sk/0bff793e19.mp3"
+        }
+       ],
+       "model": "我很喜欢在网上买东西。",
+       "prefix": [
+        "喜欢",
+        "不喜欢",
+        "网上"
+       ],
+       "acc": [
+        "我很喜欢在网上买东西",
+        "我不喜欢在网上买东西"
+       ],
+       "ex": "在网上 + 买东西.",
+       "au": "media/2/sk/0bff793e19.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/2/mt-2.webp",
+        "alt": ""
+       },
+       "model": "这件衣服两百多块钱。",
+       "keys": [
+        [
+         "多"
+        ],
+        [
+         "钱",
+         "块"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "这件衣服两百多块钱。",
+         "au": "media/2/sk/c5fb8c400c.mp3"
+        }
+       ],
+       "au": "media/2/sk/c5fb8c400c.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/2/mt-3.webp",
+        "alt": ""
+       },
+       "model": "他在学习，我们还是别去找他玩了。",
+       "keys": [
+        [
+         "还是"
+        ],
+        [
+         "别"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "他在学习，我们还是别去找他玩了。",
+         "au": "media/2/sk/9a164bb734.mp3"
+        }
+       ],
+       "au": "media/2/sk/9a164bb734.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "an"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "车站",
+        "打车",
+        "教室",
+        "公交车"
+       ],
+       "ans": 0,
+       "ex": "chēzhàn = 车站.",
+       "q": "Chữ Hán của: chēzhàn"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "网上",
+        "外国",
+        "万",
+        "过来"
+       ],
+       "ans": 1,
+       "ex": "wàiguó = 外国.",
+       "q": "Chữ Hán của: wàiguó"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "别",
+        "间",
+        "票",
+        "名"
+       ],
+       "ans": 2,
+       "ex": "piào = 票.",
+       "q": "Chữ Hán của: piào"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "远",
+        "但",
+        "别",
+        "还是"
+       ],
+       "ans": 3,
+       "ex": "háishi = 还是.",
+       "q": "Chữ Hán của: háishi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "wǎngshang",
+        "wǎngshàng",
+        "wàngshang",
+        "wángshang"
+       ],
+       "ans": 0,
+       "ex": "上 trong 网上 đọc thanh nhẹ: wǎngshang.",
+       "q": "Phiên âm của 网上",
+       "zh": "网上",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "jiàn",
+        "jiān",
+        "jiǎn",
+        "qiān"
+       ],
+       "ans": 1,
+       "ex": "间 (lượng từ) đọc jiān.",
+       "q": "Phiên âm của 间",
+       "zh": "间",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "yīwàn",
+        "yìwàn",
+        "yíwàn",
+        "yǐwàn"
+       ],
+       "ans": 2,
+       "ex": "一 đứng trước thanh 4 đọc yí: yíwàn.",
+       "q": "Phiên âm của 一万",
+       "zh": "一万",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Nghe mẫu rồi tự đọc từng câu; bật nghĩa khi cần.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "我的学校",
+       "lines": [
+        {
+         "s": "an",
+         "t": "我的学校在河内，有点儿远。",
+         "vi": "Trường tôi ở Hà Nội, hơi xa.",
+         "au": "media/2/sk/9f69fcac9e.mp3"
+        },
+        {
+         "s": "an",
+         "t": "学校有到我家的公交车，但车站有点儿远，",
+         "vi": "Trường có xe buýt đến nhà tôi, nhưng trạm xe hơi xa,",
+         "au": "media/2/sk/3d535e4349.mp3"
+        },
+        {
+         "s": "an",
+         "t": "我还是打车去学校。",
+         "vi": "tôi bắt taxi đến trường thì hơn.",
+         "au": "media/2/sk/7a68112bb7.mp3"
+        },
+        {
+         "s": "an",
+         "t": "我们学校有一万多名学生，还有五百多名外国学生。",
+         "vi": "Trường tôi có hơn 10.000 sinh viên, còn có hơn 500 sinh viên nước ngoài.",
+         "au": "media/2/sk/cde663da5f.mp3"
+        },
+        {
+         "s": "an",
+         "t": "学校里有三十多间教室，还有一家电影院。",
+         "vi": "Trong trường có hơn 30 phòng học, còn có một rạp chiếu phim.",
+         "au": "media/2/sk/4ebb162b4e.mp3"
+        },
+        {
+         "s": "an",
+         "t": "学校卖的电影票很便宜，有的还不到十块钱。",
+         "vi": "Vé xem phim trường bán rất rẻ, có vé chưa tới 10 tệ.",
+         "au": "media/2/sk/73b50768a3.mp3"
+        }
+       ],
+       "au": "media/2/sk/d5afa8fc1aa.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "她的学校不远。",
+       "ans": false,
+       "ex": "我的学校在河内，有点儿远。"
+      },
+      {
+       "type": "rtf",
+       "zh": "她打车去学校。",
+       "ans": true,
+       "ex": "我还是打车去学校。"
+      },
+      {
+       "type": "rtf",
+       "zh": "学校有一万多名外国学生。",
+       "ans": false,
+       "ex": "Hơn 10.000 là tổng số sinh viên; sinh viên nước ngoài hơn 500."
+      },
+      {
+       "type": "rtf",
+       "zh": "学校里有电影院。",
+       "ans": true,
+       "ex": "学校里有三十多间教室，还有一家电影院。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc đoạn văn, trả lời câu hỏi (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "她怎么去学校？",
+       "model": "她打车去学校。",
+       "keys": [
+        [
+         "打车"
+        ]
+       ],
+       "ex": "我还是打车去学校。"
+      },
+      {
+       "type": "rq",
+       "zh": "学校里有多少间教室？",
+       "model": "有三十多间教室。",
+       "keys": [
+        [
+         "三十多"
+        ]
+       ],
+       "ex": "学校里有三十多间教室。"
+      },
+      {
+       "type": "rq",
+       "zh": "学校的电影票贵不贵？",
+       "model": "不贵，很便宜。",
+       "keys": [
+        [
+         "便宜",
+         "不贵"
+        ]
+       ],
+       "ex": "学校卖的电影票很便宜。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "这儿好打车吗？",
+         "好打车。"
+        ],
+        [
+         "你们学校有多少学生？",
+         "一万多名。"
+        ],
+        [
+         "你是怎么知道的？",
+         "是网上说的。"
+        ],
+        [
+         "你想不想去看电影？",
+         "还是别看了。"
+        ]
+       ],
+       "ex": "好打车吗 → 好打车; 多少学生 → 一万多名; 怎么知道 → 网上说的; 想不想 → 还是别……了."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "远",
+       "vi": "xa"
+      },
+      {
+       "type": "stroke",
+       "ch": "站",
+       "vi": "trạm (车站)"
+      },
+      {
+       "type": "stroke",
+       "ch": "万",
+       "vi": "vạn"
+      },
+      {
+       "type": "stroke",
+       "ch": "间",
+       "vi": "gian, phòng"
+      },
+      {
+       "type": "stroke",
+       "ch": "票",
+       "vi": "vé"
+      },
+      {
+       "type": "stroke",
+       "ch": "别",
+       "vi": "đừng"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "还是",
+        "我们",
+        "打车去",
+        "吧"
+       ],
+       "ans": "我们还是打车去吧",
+       "ex": "还是 + cách tốt hơn + 吧.",
+       "as": "我们还是打车去吧。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "有",
+        "四万多",
+        "学校",
+        "名学生"
+       ],
+       "ans": "学校有四万多名学生",
+       "ex": "Số + 多 + lượng từ.",
+       "as": "学校有四万多名学生。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "卖的",
+        "电影票",
+        "他们",
+        "很便宜"
+       ],
+       "ans": "他们卖的电影票很便宜",
+       "ex": "Định ngữ (S+V+的) đứng trước danh từ.",
+       "as": "他们卖的电影票很便宜。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "别",
+        "还是",
+        "去了"
+       ],
+       "ans": "还是别去了",
+       "ex": "Phủ định: 还是别……了.",
+       "as": "还是别去了。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "有点儿",
+        "车站",
+        "远"
+       ],
+       "ans": "车站有点儿远",
+       "ex": "有点儿 + tính từ.",
+       "as": "车站有点儿远。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Trạm xe hơi xa.",
+       "model": "车站有点儿远。",
+       "keys": [
+        [
+         "车站"
+        ],
+        [
+         "远"
+        ]
+       ],
+       "ex": "有点儿 + 远."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Mình bắt taxi đi thôi.",
+       "model": "我们还是打车去吧。",
+       "keys": [
+        [
+         "还是"
+        ],
+        [
+         "打车"
+        ]
+       ],
+       "ex": "还是……吧."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Trường có hơn 3.000 sinh viên nước ngoài.",
+       "model": "学校有三千多名外国学生。",
+       "keys": [
+        [
+         "三千多"
+        ],
+        [
+         "外国"
+        ]
+       ],
+       "ex": "Số tròn + 多 + 名."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Món mẹ nấu rất ngon.",
+       "model": "妈妈做的菜很好吃。",
+       "keys": [
+        [
+         "妈妈做的"
+        ],
+        [
+         "好吃"
+        ]
+       ],
+       "ex": "Định ngữ: 妈妈做的 + 菜."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn tranh, viết câu",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “还是……吧”.",
+       "model": "你还是在家吃早饭吧。",
+       "keys": [
+        [
+         "还是"
+        ],
+        [
+         "吧"
+        ]
+       ],
+       "ex": "还是……吧: khuyên chọn cách tốt hơn.",
+       "pic": {
+        "img": "media/2/mt-1.webp",
+        "alt": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
+  "on-co": {
+   "cast": [
+    "bjy",
+    "an",
+    "fwy",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ôn Bài 1: nghe từ, chọn nghĩa",
+     "k": "Từ vựng Bài 1",
+     "go": "Cẩm Nang Bài 1",
+     "items": [
+      {
+       "type": "lw",
+       "w": "接",
+       "opts": [
+        "đón",
+        "cho",
+        "gửi",
+        "gọi"
+       ],
+       "ans": 0,
+       "ex": "接: đón.",
+       "au": "media/1/w-jie.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "旅游",
+       "opts": [
+        "học",
+        "du lịch",
+        "làm việc",
+        "giúp đỡ"
+       ],
+       "ans": 1,
+       "ex": "旅游: du lịch.",
+       "au": "media/1/w-lvyou.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "已经",
+       "opts": [
+        "có lúc",
+        "chính là",
+        "đã",
+        "lần"
+       ],
+       "ans": 2,
+       "ex": "已经: đã.",
+       "au": "media/1/w-yijing.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "介绍",
+       "opts": [
+        "hiểu",
+        "đón",
+        "du lịch",
+        "giới thiệu"
+       ],
+       "ans": 3,
+       "ex": "介绍: giới thiệu.",
+       "au": "media/1/w-jieshao.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "懂",
+       "opts": [
+        "hiểu",
+        "ý nghĩa",
+        "nhờ",
+        "cho"
+       ],
+       "ans": 0,
+       "ex": "懂: hiểu.",
+       "au": "media/1/w-dong.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "帮忙",
+       "opts": [
+        "ngại quá",
+        "giúp đỡ",
+        "gọi điện",
+        "đón"
+       ],
+       "ans": 1,
+       "ex": "帮忙: giúp đỡ.",
+       "au": "media/1/w-bangmang.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ôn Bài 1: ngữ pháp",
+     "k": "吧, 是……的, 请/让/叫",
+     "go": "Cẩm Nang Bài 1",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "吧",
+        "吗"
+       ],
+       "ans": 0,
+       "ex": "Câu hỏi phỏng đoán dùng 吧.",
+       "q": "Người hỏi đã đoán trước, chọn từ đúng:",
+       "zh": "你就是李文＿＿？"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "是",
+        "在",
+        "有"
+       ],
+       "ans": 0,
+       "ex": "Câu 是……的 nhấn mạnh cách thức.",
+       "zh": "我＿＿坐公交车来的。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "让",
+        "给",
+        "次"
+       ],
+       "ans": 0,
+       "ex": "S + 让 + O + V.",
+       "zh": "妈妈＿＿我去买东西。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "次",
+        "个",
+        "名"
+       ],
+       "ans": 0,
+       "ex": "第一次: lần đầu.",
+       "zh": "这是我第一＿＿来北京。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ôn Bài 2: ngữ pháp",
+     "k": "还是……吧, 多, định ngữ",
+     "go": "Cẩm Nang Bài 2",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "还是",
+        "但",
+        "别"
+       ],
+       "ans": 0,
+       "ex": "还是……吧: thôi thì… đi.",
+       "zh": "车站太远了，我们＿＿打车去吧。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "二十多个学生",
+        "二十个多学生"
+       ],
+       "ans": 0,
+       "ex": "Số tròn chục + 多 + lượng từ.",
+       "q": "“Hơn 20 học sinh” viết thế nào?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "五多块钱",
+        "五块多钱"
+       ],
+       "ans": 1,
+       "ex": "Số 1–9: số + lượng từ + 多.",
+       "q": "“Hơn 5 tệ” viết thế nào?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "的",
+        "了",
+        "吧"
+       ],
+       "ans": 0,
+       "ex": "Định ngữ + 的 + danh từ.",
+       "zh": "他们卖＿＿电影票很便宜。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối Bài 1 với Bài 2",
+     "k": "Hỏi – đáp",
+     "go": "Giảng Đường Bài 1, Bài 2",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你们是来旅游的吗？",
+         "是的，我们想去北京大学。"
+        ],
+        [
+         "这儿好打车吗？",
+         "好打车。"
+        ],
+        [
+         "谁来接你们？",
+         "王老师的姐姐。"
+        ],
+        [
+         "你们学校有多少学生？",
+         "有两万多名。"
+        ]
+       ],
+       "ex": "来旅游 → 去北京大学; 好打车吗 → 好打车; 谁来接 → người; 多少 → 两万多."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "是",
+        "的",
+        "我们",
+        "打车来"
+       ],
+       "ans": "我们是打车来的",
+       "ex": "是 + cách thức + V + 的.",
+       "as": "我们是打车来的。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "让",
+        "老师",
+        "我们",
+        "去教室"
+       ],
+       "ans": "老师让我们去教室",
+       "ex": "S + 让 + O + V.",
+       "as": "老师让我们去教室。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "还是",
+        "你",
+        "明天来",
+        "吧"
+       ],
+       "ans": "你还是明天来吧",
+       "ex": "还是……吧.",
+       "as": "你还是明天来吧。"
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "bjy",
+    "an",
+    "fwy",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "公交车",
+       "pic": {
+        "img": "media/2/h-gongjiaoche.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "公交车: xe buýt."
+      },
+      {
+       "type": "ltf",
+       "w": "票",
+       "pic": {
+        "img": "media/2/h-dache.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 票 (vé); ảnh là 打车 (bắt taxi)."
+      },
+      {
+       "type": "ltf",
+       "w": "教室",
+       "pic": {
+        "img": "media/2/h-jiaoshi.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "教室: phòng học."
+      },
+      {
+       "type": "ltf",
+       "w": "远",
+       "pic": {
+        "img": "media/2/h-chezhan.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 远 (xa); ảnh là 车站 (trạm xe)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "an",
+         "t": "这件衣服两百多块钱。",
+         "au": "media/2/sk/aadbc7bd3a.mp3"
+        }
+       ],
+       "zh": "这件衣服两百多块钱。",
+       "opts": [
+        {
+         "img": "media/2/mt-2.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/mt-4.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-piao.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "衣服两百多块钱.",
+       "au": "media/2/sk/aadbc7bd3a.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "新来的这个老师二十多岁。",
+         "au": "media/2/sk/c0c35a2d3f.mp3"
+        }
+       ],
+       "zh": "新来的这个老师二十多岁。",
+       "opts": [
+        {
+         "img": "media/2/mt-3.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/mt-4.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-gongjiaoche.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "老师二十多岁: thầy/cô hơn 20 tuổi.",
+       "au": "media/2/sk/c0c35a2d3f.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bjy",
+         "t": "他在学习，我们还是别去找他了。",
+         "au": "media/2/sk/8a0917c258.mp3"
+        }
+       ],
+       "zh": "他在学习，我们还是别去找他了。",
+       "opts": [
+        {
+         "img": "media/2/mt-1.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-dache.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/mt-3.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "他在学习: cậu ấy đang học.",
+       "au": "media/2/sk/8a0917c258.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu hỏi, chọn câu trả lời",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "有，但车站有点儿远。",
+        "我是打车来的。",
+        "四万多名。"
+       ],
+       "ans": 0,
+       "ex": "有……公交车吗？→ 有，但……",
+       "tts": [
+        {
+         "s": "bjy",
+         "t": "请问，这儿有到北京大学的公交车吗？",
+         "au": "media/2/sk/b59e254f47.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/2/sk/b59e254f47.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "好打车。",
+        "有四万多名学生。",
+        "是网上说的。"
+       ],
+       "ans": 1,
+       "ex": "多少学生？→ 四万多名学生。",
+       "tts": [
+        {
+         "s": "an",
+         "t": "北京大学有多少学生？",
+         "au": "media/2/sk/6352866f5d.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/2/sk/6352866f5d.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "好，没问题。",
+        "电影院不小。",
+        "是网上说的。"
+       ],
+       "ans": 2,
+       "ex": "怎么知道的？→ 是网上说的。",
+       "tts": [
+        {
+         "s": "bjy",
+         "t": "你是怎么知道的？",
+         "au": "media/2/sk/d66fc28f6a.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/2/sk/d66fc28f6a.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "还是别看了。",
+        "有一间教室。",
+        "车站不远。"
+       ],
+       "ans": 0,
+       "ex": "想不想去看电影？→ 还是别看了。",
+       "tts": [
+        {
+         "s": "an",
+         "t": "你想不想去看个电影？",
+         "au": "media/2/sk/6f45caa773.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/2/sk/6f45caa773.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "打车",
+        "车站",
+        "票"
+       ],
+       "ans": 0,
+       "ex": "打车: bắt taxi.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/2/h-dache.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "教室",
+        "票",
+        "外国"
+       ],
+       "ans": 1,
+       "ex": "票: vé.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/2/h-piao.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "公交车",
+        "网上",
+        "教室"
+       ],
+       "ans": 2,
+       "ex": "教室: phòng học.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/2/h-jiaoshi.webp",
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "但",
+        "还是",
+        "别"
+       ],
+       "ans": 0,
+       "ex": "有，但……: có, nhưng…",
+       "zh": "有，＿＿车站有点儿远。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "间",
+        "名",
+        "万"
+       ],
+       "ans": 1,
+       "ex": "名: lượng từ chỉ người.",
+       "zh": "北京大学有四万多＿＿学生。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "名",
+        "万",
+        "间"
+       ],
+       "ans": 2,
+       "ex": "一间教室: một phòng học.",
+       "zh": "那边就有一＿＿教室。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "网上",
+        "外国",
+        "教室"
+       ],
+       "ans": 0,
+       "ex": "在网上买: mua trên mạng.",
+       "zh": "妈妈喜欢在＿＿买东西。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "学校里人真多啊！",
+         "是啊，有四万多名学生呢！"
+        ],
+        [
+         "我们怎么去？",
+         "还是打车去吧。"
+        ],
+        [
+         "电影票贵吗？",
+         "不贵，有的还不到二十块钱。"
+        ],
+        [
+         "你家远不远？",
+         "不远，十多分钟就到了。"
+        ]
+       ],
+       "ex": "人真多啊 → 四万多名学生; 怎么去 → 打车; 贵吗 → 不贵; 远不远 → 不远."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "note": "Sắp xếp thẻ thành câu; gõ chữ Hán.",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "外国学生",
+        "有",
+        "学校",
+        "三千多名"
+       ],
+       "ans": "学校有三千多名外国学生",
+       "ex": "Số + 多 + 名 + danh từ.",
+       "as": "学校有三千多名外国学生。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "还是",
+        "别",
+        "看电影",
+        "了"
+       ],
+       "ans": "还是别看电影了",
+       "ex": "还是别……了.",
+       "as": "还是别看电影了。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Ở đây có dễ bắt taxi không?",
+       "model": "这儿好打车吗？",
+       "keys": [
+        [
+         "好打车"
+        ]
+       ],
+       "ex": "好 + 打车: dễ bắt taxi."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Vé xem phim họ bán rất rẻ.",
+       "model": "他们卖的电影票很便宜。",
+       "keys": [
+        [
+         "卖的"
+        ],
+        [
+         "电影票"
+        ],
+        [
+         "便宜"
+        ]
+       ],
+       "ex": "Định ngữ: 他们卖的 + 电影票."
+      },
+      {
+       "type": "rq",
+       "zh": "你们学校有多少学生？",
+       "model": "我们学校有两万多名学生。",
+       "keys": [
+        [
+         "多"
+        ]
+       ],
+       "ex": "Trả lời theo ý em, dùng số + 多."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
