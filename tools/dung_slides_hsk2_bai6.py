@@ -856,6 +856,62 @@ def ext_cards(title, items):
     return s
 
 
+
+def compound_slide(title, ask, groups):
+    """3 khung: hai từ đã học (trên) → từ ghép mới (dưới, chữ cam), bấm hiện từ mới."""
+    s = base(title, 'sc', tabs=False)
+    s['els'].append(T(5.0, 17.0, 90.0, 7.0, [[run(ask, 20.0, BROWN, 'Calibri')]], al='ctr', wrap=False, n='Câu hỏi'))
+    W, G = 28.0, 3.0; x0 = (100 - 3 * W - 2 * G) / 2
+    for k, (a, b, c) in enumerate(groups):
+        x = x0 + k * (W + G)
+        s['els'].append(BOX(x, 28.0, W, 54.0, CREAM, GOLD, 0.12, n='Khung'))
+        for j, (h, p) in enumerate((a, b)):
+            xx = x + 1.0 + j * (W - 2) / 2
+            s['els'].append(T(xx, 31.0, (W - 2) / 2, 5.0, [[run(p, 17.0, BROWN2, 'Calibri')]], al='ctr', wrap=False))
+            s['els'].append(T(xx, 36.0, (W - 2) / 2, 10.0, [[run(h, 36.0, INK, 'KaiTi')]], al='ctr', wrap=False))
+        s['els'].append(T(x + 2, 48.5, W - 4, 4.0, [[run('↓', 24.0, GOLD, 'Calibri')]], al='ctr', wrap=False))
+        e = T(x + 1, 55.0, W - 2, 25.0, [[run(c[1], 18.0, '#d9822b', 'Calibri')], [run(c[0], 44.0, '#d9822b', 'KaiTi', b=1)], [run(c[2], 19.0, INK, 'Calibri')]],
+              al='ctr', hid=True, n='Từ mới ' + c[0])
+        s['els'].append(e); s['steps'].append(show(e['id']))
+    return s
+
+
+def passage(title, ten, mo_ta, img_rel, full_audio, sents):
+    """Bài khóa dạng ĐOẠN VĂN (cô chốt 15/12/2026): cột trái như slide bài khóa; bên phải một khung đoạn văn (chữ Hán ẩn,
+    nút Hiện chữ Hán / Hiện nghĩa — không phiên âm), loa từng câu đánh số ở dưới."""
+    T0 = copy.deepcopy(B1[7]); by = {e['id']: e for e in T0['els']}
+    s = {'els': [copy.deepcopy(by[i]) for i in ['2', '3', '4', '18', '19', '20', '22', '23', '24', '6']], 'trg': {}}
+    E = {e['id']: e for e in s['els']}
+    set_text(E['3'], title); E['4']['w'] = max(14.3, X(tw(title, 29) + 20))
+    set_text(E['22'], ten); set_text(E['23'], mo_ta)
+    E['19']['h'] = 92.6 - E['19']['y']
+    E['24']['audio'] = full_audio; s['trg']['24'] = [{'id': '24', 'a': 'play'}]
+    nb = E['20']; img = E['6']
+    img.update(fit_img(CB + img_rel, nb['x'] + 1, nb['y'] + 1.5, nb['w'] - 2, nb['h'] - 3)); img['img'] = img_rel
+    bx, by_, bw, bh = 38.6, 15.0, 54.4, 66.0
+    s['els'].append(BOX(bx, by_, bw, bh, '#ffffff', '#e6d3a6', 0.05, n='Khung đoạn văn'))
+    zh = '　　' + ''.join(x[0] for x in sents)
+    sz = 30.0
+    while sz > 20 and (tw(zh, sz) / ((bw - 4) * 9.6) + 1) * sz * 1.45 > bh * 5.4 * 0.62: sz -= 1
+    c = T(bx + 2, by_ + 2, bw - 4, bh * 0.64, [[run(zh, sz, INK, 'KaiTi')]], anchor='t', hid=True, n='Đoạn văn')
+    v = T(bx + 2, by_ + bh * 0.66, bw - 4, bh * 0.33, [[run(' '.join(x[1] for x in sents), 16.5, BROWN, 'Calibri')]], anchor='t', hid=True, n='Nghĩa đoạn văn')
+    s['els'] += [c, v]
+    tl = by['31']
+    s['els'].append(T(bx, 82.8, 12.0, 5.0, [[run('Nghe từng câu:', 15.0, BROWN, 'Calibri')]], wrap=False))
+    for k, (_, _, a) in enumerate(sents, 1):
+        lo = copy.deepcopy(tl); lo['id'] = f'lo{k}'; lo['n'] = f'Loa câu {k}'; lo['audio'] = a
+        x = bx + 12.5 + (k - 1) * 6.6
+        lo.update(w=X(30), h=Y(30), x=x, y=82.2)
+        s['els'].append(lo); s['trg'][lo['id']] = [{'id': lo['id'], 'a': 'play'}]
+        s['els'].append(T(x + X(30), 83.0, 2.8, 4.5, [[run(str(k), 15.0, GOLD, 'Calibri', b=1)]], wrap=False))
+    for i in ('an_ch', 'hi_ch', '62', '63'): s['els'].append(copy.deepcopy(by[i]))
+    for hi, an, ids in (('hi_ch', 'an_ch', [c['id']]), ('63', '62', [v['id']])):
+        s['trg'][hi] = [{'id': i, 'a': 'show'} for i in ids] + [{'id': hi, 'a': 'hide'}]
+        s['trg'][an] = [{'id': i, 'a': 'hide'} for i in ids] + [{'id': hi, 'a': 'show'}]
+    return s
+
+P4 = [(''.join(l['zh']), ' '.join(l['vi']), l['a']) for l in K4]
+
 # ================= DỰNG =================
 for h in V: V_MEAN[h] = V[h][2]
 out = []
@@ -954,7 +1010,7 @@ out.append(den_luot2('Hai bạn một nhóm: hỏi nhau sinh nhật muốn ăn g
                      [('liuming', '过生日的时候，你想吃什么？'), ('liuxiaoxue', '我想吃___、___什么的。')], '我想吃长长的面条儿、大大的蛋糕什么的。',
                      ['Sinh nhật, bạn muốn ăn gì?', 'Mình muốn ăn ___, ___…'], 'Mình muốn ăn mì sợi dài, bánh kem thật to…'))
 # 7. bài khóa 4 (nhật ký)
-out += bk('Bài khóa 4', BK4, K4, (2, 4))
+out.append(passage('Bài khóa 4 · Đoạn văn', *BK4[:2], BK4[2], BK4[3], P4))
 out.append(word_cards_n('Từ mới (4)', TM4, M + 'tm4.mp3'))
 for h in TM4:
     out.append(vocab_slide(h, '生词 · Từ mới'))
@@ -963,7 +1019,7 @@ out.append(noi_tu('Bài khóa 4 · Nối từ', [(V[h][0], h) for h in ('床', '
 out += flash_slides(TM4 + ['长'], 'Bài khóa 4', 9)
 out.append(qa_slide('Bài khóa 4', '听后判断', 'Nghe bài khóa, câu sau đúng hay sai?',
                     [('女儿学会做面条儿了。', '✗ 不对。是他们给女儿做了面条儿。'), ('王一雪今天高高兴兴地过了个生日。', '✗ 不对。今天是女儿的生日。')], audio=BK4[3]))
-out += bk('Đọc phân vai · Bài khóa 4', BK4, K4, (2, 4))
+out.append(passage('Đọc to · Bài khóa 4', *BK4[:2], BK4[2], BK4[3], P4))
 # 8. luyện tập
 out.append(fill_slide('Bài tập tổng hợp · 练习', '选词填空 · Điền từ', 'Chọn từ điền vào chỗ trống.', ['忘', '快乐', '打开', '画', '床'],
                       [('明天10点去小雪家，你别', '忘', '了。'), ('衣服在', '床', '上，你看看想穿哪一件？'), ('看，这是我妹妹', '画', '的，漂亮不漂亮？'),
@@ -1002,7 +1058,7 @@ out.append(order_slide('Ngữ pháp · 语法 · 连词成句', [(['大大的', 
                                                    (['什么的', '鱼啊', '有', '肉啊'], '有鱼啊肉啊什么的。', 'Có cá, thịt…')]))
 # bộ thủ
 s = T2(81)
-rows = [('打', '扌 + 丁', '→ dǎ'), ('快', '忄 + 夬', '→ kuài'), ('忘', '亡 + 心', '→ wàng'), ('床', '广 + 木', '→ chuáng')]
+rows = [('笔', '⺮ + 毛', '→ bǐ'), ('第', '⺮ + 弟', '→ dì'), ('快', '忄 + 夬', '→ kuài'), ('忙', '忄 + 亡', '→ máng')]  # theo SBT Bài 6 (竹字头, 竖心旁)
 txt_els = sorted([e for e in s['els'] if e.get('tx') and 24 <= e['y'] < 70 and e['x'] < 64], key=lambda e: (round(e['y']), e['x']))
 by_row = {}
 for e in txt_els: by_row.setdefault(round(e['y']), []).append(e)
@@ -1012,24 +1068,21 @@ for (yk, es), (a, b, c) in zip(sorted(by_row.items()), rows):
     for e, v in zip(es, vals): e['tx']['p'][0]['runs'][0]['t'] = v
 for e in s['els']:
     t = text_of(e)
-    if t.startswith('?|'): e['tx']['p'][1]['runs'][0]['t'] = 'Các chữ có 扌 / 忄(心) liên quan đến gì?'
-    elif t == '讠  口': set_text(e, '扌  忄')
-    elif t.startswith('yánzìpáng'): set_text(e, 'tíshǒupáng · shùxīnpáng')
-    elif t.startswith('讠:'): set_text(e, '扌: tay, hành động bằng tay (打) · 忄/心: lòng, tình cảm (快, 忘).')
+    if t.startswith('?|'): e['tx']['p'][1]['runs'][0]['t'] = 'Các chữ có ⺮ / 忄 liên quan đến gì?'
+    elif t == '讠  口': set_text(e, '⺮  忄')
+    elif t.startswith('yánzìpáng'): set_text(e, 'zhúzìtóu · shùxīnpáng')
+    elif t.startswith('讠:'): set_text(e, '⺮ (竹字头): tre, trúc — 笔, 第 · 忄 (竖心旁): lòng, tình cảm — 快, 忙.')
 out.append(s)
 # tập viết
-out.append(tap_viet([('生', 'shēng', '生日', '今天是我的生日。'), ('忘', 'wàng', '忘', '你别忘了。'), ('画', 'huà', '画画', '我喜欢画画。'), ('笔', 'bǐ', '画笔', '我有很多画笔。')]))
-out.append(tap_viet([('蛋', 'dàn', '蛋糕', '我喜欢吃蛋糕。'), ('乐', 'lè', '快乐', '生日快乐！'), ('开', 'kāi', '打开', '请打开看看。'), ('长', 'cháng', '长', '这条裤子太长了。')]))
-out.append(tap_viet([('鱼', 'yú', '鱼', '哥哥喜欢吃鱼。'), ('肉', 'ròu', '肉', '我喜欢吃肉。'), ('床', 'chuáng', '床', '我家的床很大。'), ('舒', 'shū', '舒服', '这张床很舒服。')]))
-# mở rộng từ
-s = T2(86)
-W8 = [('shēngrì kuàilè', '生日快乐'), ('shēngrì dàngāo', '生日蛋糕'), ('guò shēngrì', '过生日'), ('dǎkāi lǐwù', '打开礼物'),
-      ('chángcháng de', '长长的'), ('shūshūfūfū', '舒舒服服'), ('huà huà', '画画'), ('gāogāoxìngxìng', '高高兴兴')]
-pys_ = sorted([e for e in s['els'] if e.get('tx') and e['n'] == 'TextBox 6' and not re.search(r'[一-鿿]', text_of(e))], key=lambda e: (round(e['y']), e['x']))
-hzs_ = sorted([e for e in s['els'] if e.get('tx') and re.search(r'[一-鿿]', text_of(e)) and e['y'] > 15 and e['n'] != 'Header title'], key=lambda e: (round(e['y']), e['x']))
-for e, (p, h) in zip(pys_, W8): set_text(e, p); e['tx']['p'][0]['runs'][0]['sz'] = fit_sz(p, 30.0, e['w'] - 4, 17)
-for e, (p, h) in zip(hzs_, W8): set_text(e, h)
-out.append(s)
+out.append(tap_viet([('笔', 'bǐ', '画笔', '桌子上有书、画笔什么的。'), ('第', 'dì', '第二', '你再好好地写一下第二个字。'),
+                     ('快', 'kuài', '快乐', '我们每天都要快快乐乐的。'), ('忙', 'máng', '很忙', '他很忙，早早地去工作了。')]))  # chữ + câu theo SBT Bài 6
+# mở rộng từ (字词拓展 của SBT Bài 6): 打开+手机→开机 · 鸡蛋+肉→鸡肉 · 红色+画笔→红笔
+out.append(compound_slide('Mở rộng từ · 字词拓展', 'Hai từ đã biết ghép thành từ mới — 开、鸡、红、笔 nghĩa là gì?',
+                          [(('打开', 'dǎkāi'), ('手机', 'shǒujī'), ('开机', 'kāijī', 'mở máy, bật máy')),
+                           (('鸡蛋', 'jīdàn'), ('肉', 'ròu'), ('鸡肉', 'jīròu', 'thịt gà')),
+                           (('红色', 'hóngsè'), ('画笔', 'huàbǐ'), ('红笔', 'hóng bǐ', 'bút đỏ'))]))
+out.append(fill_slide('Mở rộng từ · 字词拓展', '做一做', 'Dùng từ mới vừa học hoàn thành câu.', ['开机', '鸡肉', '红笔'],
+                      [('我很喜欢吃', '鸡肉', '，你呢？'), ('你有', '红笔', '吗？我想写几个字。'), ('我的手机不能', '开机', '了，你能帮忙看看吗？')]))
 # từ vựng mở rộng: sinh nhật của người Trung Quốc (小语助力 + 小语的彩蛋 của sách)
 out.append(ext_cards('Từ vựng mở rộng · Sinh nhật', [('长寿面', 'chángshòumiàn', 'mì trường thọ', 'mr-changshoumian.webp'),
                                                    ('蜡烛', 'làzhú', 'nến', 'mr-lazhu.webp'), ('生日帽', 'shēngrìmào', 'mũ sinh nhật', 'mr-shengrimao.webp')]))

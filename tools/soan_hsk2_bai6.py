@@ -81,6 +81,9 @@ d['loiDai'] = {
     {'tiles': ['这张床', '很', '舒服'], 'p': 'Zhè zhāng chuáng hěn shūfu.', 'vi': 'Cái giường này rất thoải mái.'},
  ],
 }
+if os.path.exists(C + '6.json'):
+    old = json.load(open(C + '6.json', encoding='utf-8'))
+    if 'homework' in old: d['homework'] = old['homework']  # BTVN do btvn_hsk2_bai6.py ghi
 json.dump(d, open(C + '6.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 idx = json.load(open(C + 'index.json', encoding='utf-8'))
 L = idx.setdefault('lessons', {})
