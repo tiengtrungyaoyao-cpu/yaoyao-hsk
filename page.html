@@ -699,8 +699,8 @@ const needOf=k=>Math.min(NEED,pracOf(k).length);
 const unlocked=k=>{if(!ME||STAFF())return true;if(!canBook())return false;const i=KEYS.indexOf(String(k));return i<=PRE.length||pracDone(KEYS[i-1])>=needOf(KEYS[i-1])};   // các buổi phát âm và Bài 1 mở sẵn (cô chốt 14/12/2026)
 const lockPage=n=>{const pv=KEYS[KEYS.indexOf(String(n))-1],nb=!canBook();return `<section class="band"><div class="wrap"><div class="crumb"><a href="#${BOOK}">‹ Mười lăm bài</a></div>
  <div class="lhead">${bud(n,'head')}<div class="t ser"><span class="cal">${LZH(n)}</span>${LS(n)} · chưa mở</div></div>
- ${nb?mascot('guide',`Đạo hữu chưa được mở cuốn <b>${BOOKZH}</b>. Học xong cuốn trước, cô sẽ cấp quyền mở cuốn này. Cần mở sớm thì nhắn cô nhé.`):mascot('guide',`<b>${LS(n)}</b> sẽ tự mở khi em làm xong ít nhất <b>${needOf(pv)} gian</b> phần luyện tập và kiểm tra của <b>${LS(pv)}</b> (đã xong ${pracDone(pv)}/${needOf(pv)}). Học tuần tự để chắc kiến thức nhé!`)}
- <div class="row">${nb?`<a class="btn" href="#">Về trang chủ</a>`:`<a class="btn" href="#bai-${pv}">Học tiếp ${LS(pv)}</a>`}</div></div></section>`};
+ ${nb?mascot('guide',`Đạo hữu chưa được mở cuốn <b>${BOOKZH}</b>. Học xong cuốn trước, cô sẽ cấp quyền mở cuốn này. Cần mở sớm thì nhắn cô nhé.`):mascot('guide',`<b>${LS(n)}</b> sẽ tự mở khi em làm xong ít nhất <b>${needOf(pv)} gian</b> phần luyện tập và kiểm tra của <b>${LS(pv)}</b> (đã xong ${pracDone(pv)}/${needOf(pv)}). Học tuần tự để chắc kiến thức nhé!`+(LECT[n]?`<br>Riêng <b>Giảng Đường</b> của bài này em vẫn vào xem trước được.`:''))}
+ <div class="row">${nb?`<a class="btn" href="#">Về trang chủ</a>`:`<a class="btn" href="#bai-${pv}">Học tiếp ${LS(pv)}</a>${LECT[n]?` <a class="btn" href="#bai-${n}-giang-duong">Vào Giảng Đường ${LS(n)}</a>`:''}`}</div></div></section>`};
 const DEF=()=>({done:{},last:null,name:'',cls:'',star:[],known:[],wx:S.wx,hw:{}});
 const errText=e=>{const m=String((e&&(e.message||e.error_description||e.msg))||e||'');
  if(/MA_LOP_SAI|Database error saving new user/i.test(m))return 'Mã lớp không đúng. Em hỏi lại cô mã lớp nhé.';
@@ -836,7 +836,7 @@ const route=()=>{const h=location.hash.slice(1);let m,sec='';
  if(CLOUD&&AUTH!=='in'){app.innerHTML=AUTH==='loading'?`<section class="band"><div class="wrap" style="text-align:center;padding-block:80px"><div class="cal" style="font-size:48px;color:var(--gold)">瑶瑶仙门</div><p>Đang mở cửa tiên môn…</p></div></section>`:loginView();return}
  if(ME&&ME.active===false){app.innerHTML=lockedView();return}
  if(h==='giao-vien'&&cur!==h)TV.loaded=false;
- if(m=h.match(/^bai-(p\d|r\d|x\d|kt|\d+)-([a-z-]+)$/)){const n=m[1];if(KEYS.includes(n)&&H[m[2]]){if(cur!==h){tab='vocab';fi=0;flip=false}if(unlocked(n)){app.innerHTML=hallPage(n,m[2]);S.last={n,k:m[2]};save()}else app.innerHTML=lockPage(n);sec=BOOK}else app.innerHTML=home()}
+ if(m=h.match(/^bai-(p\d|r\d|x\d|kt|\d+)-([a-z-]+)$/)){const n=m[1];if(KEYS.includes(n)&&H[m[2]]){if(cur!==h){tab='vocab';fi=0;flip=false}if(unlocked(n)||(m[2]==='giang-duong'&&canBook())){app.innerHTML=hallPage(n,m[2]);S.last={n,k:m[2]};save()}else app.innerHTML=lockPage(n);sec=BOOK}else app.innerHTML=home()}
  else if(m=h.match(/^bai-(p\d|r\d|x\d|kt|\d+)$/)){const n=m[1];app.innerHTML=KEYS.includes(n)?(unlocked(n)?lesson(n):lockPage(n)):home();sec=BOOK}
  else if(/^hsk-\d$/.test(h)&&h!==BOOK&&BOOKS_CFG[h]){try{localStorage.setItem('yy-hsk-book',h)}catch(e){}location.reload();return}
  else if(h===BOOK){app.innerHTML=lessons();sec=h}
