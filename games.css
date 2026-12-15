@@ -175,3 +175,13 @@
 .kt-o.bad{border-color:#c0453a;opacity:.7;animation:ktshake .35s}.kt-o.bad i{background:#c0453a}
 .kt-fb{grid-column:1/-1;border-radius:14px;padding:1.4cqh 2cqw;color:#fff;text-align:center;animation:hqpop .3s ease-out}
 @keyframes ktshake{0%,100%{transform:none}25%{transform:translateX(-4%)}75%{transform:translateX(4%)}}
+
+/* Hộp quà nhiều dạng nhiệm vụ (15/12/2026) */
+.hq-kind{padding:.6cqh 2.4cqw;border-radius:999px;background:#f6e4b0;color:#8a5a2b;font-weight:700;font-size:4.2cqh}
+.hq-q.vi{font-family:inherit;font-size:6.5cqh}
+.hq-img{display:block;max-height:28cqh;max-width:50%;object-fit:contain}
+.hq-tiles{display:flex;flex-wrap:wrap;gap:1.4cqh 1.4cqw;justify-content:center}
+.hq-tiles span{padding:.8cqh 1.6cqw;border:2px solid #b8862a;border-radius:10px;background:#fff;font-size:7cqh}
+.hq-opts{display:flex;flex-wrap:wrap;gap:1.4cqh 3cqw;justify-content:center;font-family:"KaiTi","STKaiti","YaoKai",serif;font-size:7cqh}
+.hq-opts b{color:#b02a22;margin-right:.6cqw;font-family:Calibri,Carlito,sans-serif}
+.hq-a small{display:block;font-size:.6em;opacity:.8;margin-top:.6cqh}

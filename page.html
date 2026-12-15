@@ -955,10 +955,10 @@ if(window.YaoSkills)YaoSkills.init({CONTENT,S:()=>S,save:()=>save(),vocab:n=>VOC
 if(window.YaoPlay)YaoPlay.init({CONTENT,S:()=>S,save:()=>save(),rerender:()=>rerender(),vocab:n=>wordsOf(n),
  learned:n=>{const i=KEYS.indexOf(String(n));let out=[];KEYS.slice(0,i).forEach(k=>{out=out.concat(VOCAB[k]||[])});return out},
  loiDai:n=>{const L=LOIDAI[n]||{},T=L.onTap||{};const out={};['kantu','qieshuiguo','guoqiao'].forEach(g=>{out[g]=(L[g]||[]).concat(T[g]||[])});return out},
- list:n=>(LOIDAI[n]||{}).duNghe||null,index:n=>KEYS.indexOf(String(n)),
+ list:n=>(LOIDAI[n]||{}).duNghe||null,keys:()=>KEYS,index:n=>KEYS.indexOf(String(n)),
  markDone:(n,k,sc)=>{const a=S.done[n]||[];if(a.includes(k)){save();return}const before=status(n);S.done[n]=[...a,k];save();
   if(status(n)==='done'&&before!=='done'){toast(`Chúc mừng! Cây mai ${LS(n)} đã nở rộ.`);burst=120}else toast(`Hoàn thành ${H[k][1]}: ${sc}/100 điểm. Cây mai lớn thêm rồi!`)}});
-if(window.YaoGames)YaoGames.init({sb:typeof sb!=='undefined'?sb:null,get ME(){return ME},STAFF:()=>STAFF(),idx:k=>NUMS.indexOf(String(k)),LS:k=>LS(k),CONTENT:CONTENT});
+if(window.YaoGames)YaoGames.init({idx:k=>NUMS.indexOf(String(k)),keys:()=>KEYS,ld:k=>LOIDAI[k]||{},words:k=>wordsOf(k),sb:typeof sb!=='undefined'?sb:null,get ME(){return ME},STAFF:()=>STAFF(),LS:k=>LS(k),CONTENT:CONTENT});
 addEventListener('hashchange',route);route();loadContent().then(()=>route());
 
 /* ---------- thời tiết theo mùa ---------- */

@@ -124,5 +124,10 @@
    ]
   }
  },
- "lessons": {}
+ "lessons": {
+  "6": {
+   "title": "小雪，生日快乐！ · Chúc mừng sinh nhật Tiểu Tuyết!",
+   "file": "6.json"
+  }
+ }
 }

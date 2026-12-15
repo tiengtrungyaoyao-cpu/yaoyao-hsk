@@ -124,6 +124,19 @@
   }
 
   /* ---------- 开礼物 Mở hộp quà (màn chiếu) ---------- */
+  /* Hộp quà: mỗi hộp một dạng nhiệm vụ (cô chốt 15/12/2026) — k: hoi (trả lời câu hỏi), dich (dịch sang tiếng Trung),
+     doc (đọc to / đọc phiên âm), dien (điền chỗ trống), xep (sắp xếp thành câu: tiles), chon (chọn đáp án: opts),
+     sua (tìm và sửa lỗi sai), datcau (đặt câu với từ), hinh (nhìn hình nói: img), hoidap (đặt câu hỏi cho câu trả lời). */
+  var HQK = { hoi: '❓ Trả lời câu hỏi', dich: '🔁 Dịch sang tiếng Trung', doc: '📖 Đọc to', dien: '✏️ Điền vào chỗ trống', xep: '🧩 Sắp xếp thành câu',
+    chon: '🔠 Chọn đáp án đúng', sua: '🔍 Tìm và sửa lỗi sai', datcau: '💬 Đặt câu với từ', hinh: '🖼️ Nhìn hình nói', hoidap: '🙋 Đặt câu hỏi' };
+  function qbody(it) {
+    var k = it.k || 'hoi', h = '<div class="hq-kind">' + (HQK[k] || HQK.hoi) + '</div>';
+    if (it.img) h += '<img class="hq-img" src="' + esc((C && C.CONTENT && it.img.indexOf('content/') !== 0 && it.img.indexOf('img/') !== 0 && it.img.indexOf('g/') !== 0 ? C.CONTENT : '') + it.img) + '" alt="">';
+    if (it.tiles) h += '<div class="hq-tiles">' + it.tiles.map(function (t) { return '<span class="zh">' + esc(t) + '</span>'; }).join('') + '</div>';
+    h += '<div class="hq-q' + (/[\u4e00-\u9fff]/.test(it.q || '') ? '' : ' vi') + '">' + esc(it.q) + '</div>' + (it.p ? '<div class="hq-p">' + esc(it.p) + '</div>' : '');
+    if (it.opts) h += '<div class="hq-opts">' + it.opts.map(function (o, i) { return '<span><b>' + 'ABCD'[i] + '</b> ' + esc(o) + '</span>'; }).join('') + '</div>';
+    return h;
+  }
   function hopqua(raw, label) {
     // Cô chốt 14/12/2026: chỉ giữ 2 hộp sao (một hộp 1 sao, một hộp 2 sao), thêm 1 hộp Qua lượt và 1 hộp Gọi bạn khác
     var qs = (raw || []).filter(function (x) { return x && x.q; }), list = qs.slice();
@@ -137,7 +150,7 @@
     var draw = function () {
       var it = S.cur >= 0 ? list[S.cur] : null;
       body.innerHTML = '<div class="gq-wrap"><div class="gq-stage hq-stage">' +
-        '<div class="gq-head"><b>Mở hộp quà</b> · Chọn một hộp, trả lời câu hỏi bên trong. Hộp may mắn được thưởng sao!</div>' +
+        '<div class="gq-head"><b>Mở hộp quà</b> · Chọn một hộp, làm nhiệm vụ bên trong. Hộp may mắn được thưởng sao!</div>' +
         '<div class="hq-grid" style="' + (function () { var r = list.length <= 6 ? 2 : list.length <= 8 ? 2 : 3, c = Math.max(3, Math.ceil(list.length / r)); return 'grid-template-columns:repeat(' + c + ',1fr);grid-template-rows:repeat(' + r + ',1fr)'; })() + '">' + list.map(function (x, k) {
           var o = S.open[k];
           return '<button type="button" class="hq-box' + (o ? ' done' : '') + '" data-hq="' + k + '"><img src="g/hopqua.webp" alt=""><span>' + (k + 1) + '</span>' + (o ? '<i>' + (x.star ? stars(x.star) : x.skip ? '⏭' : x.call ? '📣' : '✓') + '</i>' : '') + '</button>';
@@ -146,8 +159,8 @@
           ? '<img src="g/phao-giay.webp" alt="" class="hq-conf"><img src="m/toss.webp" alt="" class="hq-yy"><div class="hq-star">🎉 +' + it.star + ' ⭐</div><div class="hq-sub">Hộp may mắn! Được cộng ' + it.star + ' ngôi sao.</div>'
           : it.skip ? '<img src="m/sad.webp" alt="" class="hq-yy"><div class="hq-star">⏭ Qua lượt</div><div class="hq-sub">Ôi, mất lượt rồi! Mời bạn tiếp theo chọn hộp.</div>'
           : it.call ? '<img src="m/fist.webp" alt="" class="hq-yy"><div class="hq-star">📣 Gọi bạn khác</div><div class="hq-sub">Em được chọn một bạn khác trả lời thay. Bạn ấy trả lời đúng thì cả hai cùng được khen!</div>'
-          : '<div class="hq-q">' + esc(it.q) + '</div>' + (it.p ? '<div class="hq-p">' + esc(it.p) + '</div>' : '') +
-            (S.show ? '<div class="hq-a">' + esc(it.a) + '</div>' : '<button type="button" class="gm-opt" data-hqa="1">Xem gợi ý trả lời</button>')) +
+          : qbody(it) +
+            (S.show ? '<div class="hq-a">' + esc(it.a) + (it.ap ? '<small>' + esc(it.ap) + '</small>' : '') + '</div>' : '<button type="button" class="gm-opt" data-hqa="1">' + (it.k && it.k !== 'hoi' ? 'Xem đáp án' : 'Xem gợi ý trả lời') + '</button>')) +
           '<button type="button" class="gm-go" data-hqc="1">Chọn hộp khác</button></div>' : '') +
         '</div>' + (Object.keys(S.open).length === list.length ? '<div class="gm-row gm-ctl"><button type="button" class="gm-go" data-hqr="1">Chơi lại</button></div>' : '') + '</div>';
     };
@@ -458,33 +471,78 @@
     };
   }
 
-  /* ---------- trang Lôi Đài ---------- */
-  var PHONE_SETS = [['chuangguan', 'duicuo'], ['duicuo', 'bahe'], ['bahe', 'chuangguan']];
-  function phoneIdx(n) { var i = C && C.idx ? C.idx(n) : parseInt(n, 10); return isNaN(i) || i < 0 ? 0 : i; }
+  /* ---------- trang Lôi Đài ----------
+     Cô chốt 15/12/2026 (cả 2 web): mỗi bài Lôi Đài chỉ có 1 trò ôn tập (开礼物 Mở hộp quà) + 2 trò trên lớp cho bài mới.
+     2 trò bài mới lấy lần lượt từ kho 7 trò, bài sau tiếp nối bài trước → chưa dùng hết kho thì không lặp; hết vòng thì
+     xếp lại thứ tự khác (để các cặp cũng khác). Đặt riêng một bài: `loiDai.lopHoc: ["kantu", "bahe"]`. */
+  var NEW_POOL = ['kantu', 'chuangguan', 'qieshuiguo', 'duicuo', 'guoqiao', 'bahe', 'qiangda'];
+  function cycle(pool, c) { // vòng 0 giữ thứ tự gốc; các vòng sau trộn cố định theo số vòng
+    var a = pool.slice(); if (!c) return a; var x = c * 9301 + 49297;
+    for (var i = a.length - 1; i > 0; i--) { x = (x * 9301 + 49297) % 233280; var j = Math.floor(x / 233280 * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+  /* Xếp trò lần lượt qua các bài (theo thứ tự buổi học): mỗi bài lấy k trò chưa dùng trong vòng hiện tại;
+     dùng hết kho mới sang vòng mới (thứ tự khác). Bài chưa có nội dung thì không "tiêu" trò. */
+  function seqPlan(pool, keys, k, okFor, avoidFor, fixedFor) {
+    var res = {}, used = {}, round = 0;
+    keys.forEach(function (key) {
+      var fixed = fixedFor && fixedFor(key);
+      if (fixed && fixed.length) { res[key] = fixed.slice(); fixed.forEach(function (g) { used[g] = 1; }); return; }
+      var cand = pool.filter(function (g) { return okFor(key, g); }), out = [], av = (avoidFor && avoidFor(key)) || [];
+      if (!cand.length) { res[key] = []; return; }
+      var take = function (strictUsed, strictAvoid) {
+        cycle(pool, round).forEach(function (g) {
+          if (out.length >= k || out.indexOf(g) >= 0 || cand.indexOf(g) < 0) return;
+          if (strictUsed && used[g]) return; if (strictAvoid && av.indexOf(g) >= 0) return;
+          out.push(g);
+        });
+      };
+      take(true, true);
+      if (out.length < k && cand.some(function (g) { return used[g]; })) { // hết trò mới → vòng mới
+        if (pool.every(function (g) { return used[g] || cand.indexOf(g) < 0; })) { used = {}; round++; }
+        take(true, true);
+      }
+      take(true, false); take(false, true); take(false, false);
+      out.forEach(function (g) { used[g] = 1; });
+      res[key] = out;
+    });
+    return res;
+  }
+  function okLD(key, g) {
+    var X = merge(C.ld ? C.ld(key) : {}, { hopqua: [] }), W = C.words ? C.words(key) : [];
+    return GAMES[g].need ? !!(X[GAMES[g].need] && X[GAMES[g].need].length) : !!(W && W.length >= 4);
+  }
+  function ldPlan() {
+    var keys = C.keys ? C.keys() : [];
+    return seqPlan(NEW_POOL, keys, 2, okLD, null, function (key) { return (C.ld && C.ld(key) || {}).lopHoc; });
+  }
+  function newSet(n, ok, X) { if (X && X.lopHoc) return X.lopHoc; var P = ldPlan(); return P[String(n)] || []; }
   function merge(a, b) { var o = {}; [a || {}, b || {}].forEach(function (x) { Object.keys(x).forEach(function (k) { o[k] = x[k]; }); }); return o; }
   function hubHTML(n, cur, prev, prevLabel, curX, prevX) {
-    var group = function (title, sub, words, key) {
-      var X = key === 'prev' ? merge(prevX, (curX || {}).onTap) : merge(curX, { hopqua: [] });
-      // Hộp quà cố định ở phần Ôn tập (cô chốt 14/12/2026): câu hỏi ôn bài trước; bài trước chưa có thì lấy câu của bài này
-      if (key === 'prev' && !(X.hopqua && X.hopqua.length) && curX && curX.hopqua && curX.hopqua.length) X = merge(X, { hopqua: curX.hopqua });
-      var hasOwn = ['hopqua', 'qieshuiguo', 'kantu'].some(function (g) { return X[g] && X[g].length; });
-      if ((!words || words.length < 4) && !hasOwn) return '<div class="grp"><b>' + title + '</b><span>' + sub + '</span></div><div class="note">Chưa có từ vựng để chơi. Nội dung sẽ có khi cô soạn xong bài.</div>';
-      return '<div class="grp"><b>' + title + '</b><span>' + sub + (words && words.length ? ' · ' + words.length + ' từ' : '') + '</span></div><div class="gm-cards">' + Object.keys(GAMES).filter(function (g) {
-        // Trò điện thoại chỉ ở phần Bài mới, mỗi bài 2 trò, đổi theo bài (cô chốt 14/12/2026); đặt riêng bằng loiDai.dienThoai
-        if (GAMES[g].mode === 'phone') { if (key === 'prev') return false; var dt = (curX && curX.dienThoai) || PHONE_SETS[phoneIdx(n) % PHONE_SETS.length]; if (dt.indexOf(g) < 0) return false; }
-        return GAMES[g].need ? (X[GAMES[g].need] && X[GAMES[g].need].length) : (words && words.length >= 4); }).map(function (g) {
-        var G = GAMES[g], phone = G.mode === 'phone', can = !phone || C.STAFF();
-        return '<div class="gm-gc"><div class="gm-gzh">' + G.zh + '</div><div class="gm-gvi">' + G.vi + '</div><span class="tag" style="background:' + (phone ? 'var(--jade)' : 'var(--red)') + '">' + (phone ? 'Điện thoại' : 'Màn chiếu') + '</span><p>' + G.d + '</p>' +
-          (can ? '<button type="button" class="btn' + (phone ? ' jade' : '') + '" data-game="' + g + '|' + key + '">' + (phone ? 'Mở phòng chơi' : 'Chơi') + '</button>' : '<span class="small">Cô mở phòng trên lớp</span>') + '</div>';
-      }).join('') + '</div>';
+    var card = function (g, key) {
+      var G = GAMES[g], phone = G.mode === 'phone', can = !phone || C.STAFF();
+      return '<div class="gm-gc"><div class="gm-gzh">' + G.zh + '</div><div class="gm-gvi">' + G.vi + '</div><span class="tag" style="background:' + (phone ? 'var(--jade)' : 'var(--red)') + '">' + (phone ? 'Điện thoại' : 'Màn chiếu') + '</span><p>' + G.d + '</p>' +
+        (can ? '<button type="button" class="btn' + (phone ? ' jade' : '') + '" data-game="' + g + '|' + key + '">' + (phone ? 'Mở phòng chơi' : 'Chơi') + '</button>' : '<span class="small">Cô mở phòng trên lớp</span>') + '</div>';
     };
+    var grp = function (title, sub, inner) { return '<div class="grp"><b>' + title + '</b><span>' + sub + '</span></div>' + inner; };
+    var none = '<div class="note">Chưa có nội dung để chơi. Trò sẽ có khi cô soạn xong bài.</div>';
+    // 复习: chỉ Mở hộp quà — câu hỏi ôn bài trước; bài trước chưa có thì lấy câu của bài này
+    var PX = merge(prevX, (curX || {}).onTap);
+    if (!(PX.hopqua && PX.hopqua.length) && curX && curX.hopqua && curX.hopqua.length) PX = merge(PX, { hopqua: curX.hopqua });
+    var rev = PX.hopqua && PX.hopqua.length ? '<div class="gm-cards">' + card('hopqua', 'prev') + '</div>' : none;
+    // 新课: 2 trò
+    var CX = merge(curX, { hopqua: [] });
+    var ok = function (g) { return GAMES[g].need ? !!(CX[GAMES[g].need] && CX[GAMES[g].need].length) : !!(cur && cur.length >= 4); };
+    var L = newSet(n, ok, curX).filter(function (g) { return GAMES[g]; });
+    var nw = L.length ? '<div class="gm-cards">' + L.map(function (g) { return card(g, 'cur'); }).join('') + '</div>' : none;
     return '<form class="gm-join" id="gmJoin"><div><b>Vào phòng chơi</b><span>Nhập mã phòng cô đưa trên màn chiếu</span></div><input id="gmCode" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="Mã 4 số" aria-label="Mã phòng" required><button class="btn jade" type="submit">Vào phòng</button></form>' +
-      group('复习 · Ôn tập', prevLabel || 'bài trước', prev, 'prev') + group('新课 · Bài mới', C.LS(n), cur, 'cur');
+      grp('复习 · Ôn tập', (prevLabel || 'bài trước') + ' · 1 trò', rev) + grp('新课 · Bài mới', C.LS(n) + ' · 2 trò', nw);
   }
 
   window.YaoGames = {
     init: function (ctx) { C = ctx; },
     hub: hubHTML,
+    seqPlan: seqPlan, ldPlan: function () { return ldPlan(); },
     start: function (game, words, label, extra) { var X = extra || {}; if (game === 'qiangda') qiangda(words, label); else if (game === 'guoqiao') guoqiao(X.guoqiao || [], label); else if (game === 'hopqua') hopqua(X.hopqua || [], label); else if (game === 'qieshuiguo') qieshuiguo(X.qieshuiguo || [], label); else if (game === 'kantu') kantu(X.kantu || [], label); else host(game, words, label); },
     join: join,
     close: closeArena

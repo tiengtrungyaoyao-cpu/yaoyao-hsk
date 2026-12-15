@@ -40,10 +40,21 @@
     if (g === 'xepcau') return (x.guoqiao || []).length >= 2;
     return false;
   }
+  // Cô chốt 15/12/2026: mỗi bài 4 trò, nối tiếp bài trước trong kho 8 trò (hết kho mới lặp, vòng sau đổi thứ tự),
+  // tránh trùng dạng với 2 trò Lôi Đài của chính bài đó (闯关~vượt ải, 对错~đúng sai, 看图~nhìn hình, 切水果~điền từ, 过桥~xếp câu).
+  var TWIN = { chuangguan: 'vuotai', duicuo: 'dungsai', kantu: 'nhinhinh', qieshuiguo: 'dientu', guoqiao: 'xepcau' };
   function list(n) {
     var own = C.list(n); if (own && own.length) return own.filter(function (g) { return INFO[g] && has(n, g); });
+    var G = window.YaoGames;
+    if (G && G.seqPlan && C.keys) {
+      var LD = G.ldPlan ? G.ldPlan() : {};
+      var P = G.seqPlan(POOL, C.keys(), 4, function (k, g) { return has(k, g); },
+        function (k) { return (LD[k] || []).map(function (g) { return TWIN[g]; }).filter(Boolean); },
+        function (k) { var o = C.list(k); return o && o.length ? o : null; });
+      return P[String(n)] || [];
+    }
     var i = Math.max(0, C.index(n)), out = [];
-    for (var k = 0; k < POOL.length && out.length < 4; k++) { var g = POOL[(i * 3 + k) % POOL.length]; if (has(n, g)) out.push(g); }
+    for (var k = 0; k < POOL.length && out.length < 4; k++) { var g = POOL[(i * 4 + k) % POOL.length]; if (has(n, g)) out.push(g); }
     return out;
   }
   function st(n) { var S = C.S(); S.play = S.play || {}; S.play[n] = S.play[n] || {}; return S.play[n]; }
