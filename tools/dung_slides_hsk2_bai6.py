@@ -130,7 +130,7 @@ LEX = {
  '小雪': 'Xiǎoxuě', '刘明': 'Liú Míng', '王一雪': 'Wáng Yīxuě', '刘小雪': 'Liú Xiǎoxuě', '刘小明': 'Liú Xiǎomíng', '明明': 'Míngming',
  '生日': 'shēngrì', '快乐': 'kuàilè', '忘': 'wàng', '画': 'huà', '画画': 'huà huà', '画笔': 'huàbǐ', '蛋糕': 'dàngāo', '打开': 'dǎkāi',
  '长': 'cháng', '长长的': 'chángcháng de', '鱼': 'yú', '肉': 'ròu', '过': 'guò', '地': 'de', '床': 'chuáng', '舒服': 'shūfu',
- '舒舒服服': 'shūshūfūfū', '高高兴兴': 'gāogāoxìngxìng', '漂漂亮亮': 'piàopiàoliàngliàng', '大大的': 'dàdà de', '小小的': 'xiǎoxiǎo de',
+ '舒舒服服': 'shūshūfūfū', '高高兴兴': 'gāogāoxìngxìng', '漂漂亮亮': 'piàopiàoliàngliàng', '一雪': 'Yīxuě', '小明': 'Xiǎomíng', '条': 'tiáo', '一条': 'yì tiáo', '裤子': 'kùzi', '不能': 'bù néng', '让人': 'ràng rén', '真让人': 'zhēn ràng rén', '休息的时候': 'xiūxi de shíhou', '的时候': 'de shíhou', '回家了': 'huí jiā le', '打开了': 'dǎkāile', '妈妈送的': 'māma sòng de', '这个': 'zhège', '时间长': 'shíjiān cháng', '不快乐': 'bú kuàilè', '大大的': 'dàdà de', '小小的': 'xiǎoxiǎo de',
  '早早': 'zǎozǎo', '好好': 'hǎohǎo', '快快': 'kuàikuài', '什么的': 'shénmede', '什么': 'shénme', '明天': 'míngtiān', '今天': 'jīntiān',
  '就是': 'jiù shì', '女儿': "nǚ'ér", '的': 'de', '了': 'le', '不': 'bù', '说': 'shuō', '还': 'hái', '真': 'zhēn', '我们': 'wǒmen',
  '给': 'gěi', '她': 'tā', '他': 'tā', '准备': 'zhǔnbèi', '个': 'gè', '一个': 'yí gè', '礼物': 'lǐwù', '呢': 'ne', '喜欢': 'xǐhuan',
@@ -191,33 +191,33 @@ REVIEW_TITLE = 'Ôn tập · 复习 Bài 5'
 # ví dụ, cụm từ chỉ dùng từ đã học (HSK 1, HSK 2 Bài 1–5) + từ đứng TRƯỚC nó trong bài
 V = {
  '生日': ('shēngrì', 'dt.', 'sinh nhật', 'shengri', [('生', 'Bộ sinh: sinh ra'), ('日', 'Bộ nhật: mặt trời, ngày')], ['我的生日', '生日礼物'],
-         ['今天是我的生日。', '明天是妈妈的生日。'], 'h-shengri.webp'),
+         ['爸爸给小雪买了个生日礼物。', '今天是我的生日。'], 'h-shengri.webp'),
  '忘': ('wàng', 'đgt.', 'quên', 'wang', [('亡', 'vong: mất đi (phần trên)'), ('心', 'Bộ tâm: lòng, tim')], ['别忘了', '忘了'],
-       ['你的生日是什么时候？我忘了。', '妈妈每年都不忘给我买生日礼物。'], 'h-wang.webp'),
- '画': ('huà', 'đgt./dt.', 'vẽ; tranh', 'hua', [('田', 'Bộ điền: ruộng'), ('凵', 'Bộ khảm: há miệng')], ['画画', '一张画'],
+       ['小明的生日是什么时候？我忘了。', '妈妈每年都不忘给我买生日礼物。'], 'h-wang.webp'),
+ '画': ('huà', 'đgt./dt.', 'vẽ; tranh', 'hua', [('田', 'Bộ điền: ruộng'), ('凵', 'Bộ khảm: há miệng')], ['画画'],
        ['我喜欢画画。', '你画的是什么？'], 'h-hua.webp'),
  '画笔': ('huàbǐ', 'dt.', 'bút màu, bút vẽ', 'huabi', [('田', 'Bộ điền (画)'), ('⺮', 'Bộ trúc: tre (笔)')], ['我的画笔'],
          ['我有很多画笔。', '谢谢你送我画笔。'], 'h-huabi.webp'),
- '蛋糕': ('dàngāo', 'dt.', 'bánh kem', 'dangao', [('虫', 'Bộ trùng: sâu bọ (蛋)'), ('米', 'Bộ mễ: gạo (糕)')], ['生日蛋糕', '一块蛋糕'],
+ '蛋糕': ('dàngāo', 'dt.', 'bánh kem', 'dangao', [('虫', 'Bộ trùng: sâu bọ (蛋)'), ('米', 'Bộ mễ: gạo (糕)')], ['一块蛋糕', '生日蛋糕'],
          ['朋友给我买了一块蛋糕。', '我喜欢吃蛋糕。'], 'h-dangao.webp'),
- '快乐': ('kuàilè', 'tt.', 'vui vẻ', 'kuaile', [('忄', 'Bộ tâm đứng: lòng (快)'), ('丿', 'Bộ phiệt: nét phẩy (乐)')], ['生日快乐', '很快乐'],
+ '快乐': ('kuàilè', 'tt.', 'vui vẻ', 'kuaile', [('忄', 'Bộ tâm đứng: lòng (快)'), ('丿', 'Bộ phiệt: nét phẩy (乐)')], ['很快乐', '不快乐'],
          ['他每天都很快乐。', '妹妹是一个快乐的孩子。'], 'h-kuaile.webp'),
  '打开': ('dǎkāi', 'đgt.', 'mở ra, bóc ra', 'dakai', [('扌', 'Bộ thủ: tay (打)'), ('廾', 'Bộ củng: chắp tay (开)')], ['打开礼物', '打开看看'],
-         ['你打开看看，喜欢不喜欢？', '请帮我打开。'], 'h-dakai.webp'),
- '长': ('cháng', 'tt.', 'dài', 'chang', [('长', 'Bộ trường: dài'), ('丿', 'Bộ phiệt: nét phẩy')], ['很长', '长长的'],
-       ['这件衣服太长了。', '长长的面条儿，大大的蛋糕。'], 'h-chang.webp'),
- '鱼': ('yú', 'dt.', 'cá', 'yu', [('鱼', 'Bộ ngư: cá'), ('田', 'Bộ điền (phần giữa)')], ['吃鱼', '大鱼'],
-       ['哥哥非常喜欢吃鱼。', '妈妈买了很多鱼。'], 'h-yu.webp'),
- '肉': ('ròu', 'dt.', 'thịt', 'rou', [('冂', 'Bộ quynh: vùng biên'), ('人', 'Bộ nhân: người')], ['吃肉', '鱼和肉'],
+         ['打开看看，你喜欢这个礼物吗？', '我打开了妈妈送的礼物。'], 'h-dakai.webp'),
+ '长': ('cháng', 'tt.', 'dài', 'chang', [('长', 'Bộ trường: dài'), ('丿', 'Bộ phiệt: nét phẩy')], ['很长', '时间长'],
+       ['这条裤子太长了，他不能穿。', '妹妹的裤子很长。'], 'h-chang.webp'),
+ '鱼': ('yú', 'dt.', 'cá', 'yu', [('鱼', 'Bộ ngư: cá'), ('田', 'Bộ điền (phần giữa)')], ['一条鱼'],
+       ['这条鱼真好看。', '哥哥非常喜欢吃鱼。'], 'h-yu.webp'),
+ '肉': ('ròu', 'dt.', 'thịt', 'rou', [('冂', 'Bộ quynh: vùng biên'), ('人', 'Bộ nhân: người')], ['吃肉'],
        ['我喜欢吃肉。', '今天妈妈买了很多肉。'], 'h-rou.webp'),
  '过': ('guò', 'đgt.', 'trải qua, đón (sinh nhật)', 'guo', [('辶', 'Bộ sước: đi lại'), ('寸', 'Bộ thốn: tấc')], ['过生日'],
-       ['我很喜欢过生日。', '爸爸、妈妈和我一起过生日。'], 'nhom-bia.webp'),
- '地': ('de', 'trợ từ', 'trợ từ kết cấu', 'de', [('土', 'Bộ thổ: đất'), ('也', 'dã (phần phải)')], ['高兴地', '快快地'],
-       ['他高兴地说：“谢谢！”', '我们快快地吃完了饭。'], 'nv-yaoyao.webp'),
+       ['我很喜欢过生日。', '爸爸、妈妈和弟弟一起和我过生日。'], 'nhom-bia.webp'),
+ '地': ('de', 'trợ từ', 'trợ từ kết cấu', 'de', [('土', 'Bộ thổ: đất'), ('也', 'dã (phần phải)')], ['高兴地'],
+       ['孩子们高兴地说：“谢谢！”', '他高高兴兴地回家了。'], 'nv-yaoyao.webp'),
  '床': ('chuáng', 'dt.', 'giường', 'chuang', [('广', 'Bộ nghiễm: mái nhà'), ('木', 'Bộ mộc: cây, gỗ')], ['上床', '起床'],
-       ['我家的床很大。', '妈妈正在床上睡觉。'], 'h-chuang.webp'),
- '舒服': ('shūfu', 'tt.', 'thoải mái, dễ chịu', 'shufu', [('舌', 'Bộ thiệt: lưỡi (舒)'), ('月', 'Bộ nguyệt (服)')], ['很舒服', '舒舒服服'],
-         ['这张床很舒服。', '今天天气很舒服，我们出去走走吧。'], 'h-shufu.webp'),
+       ['我家的床很大。', '妈妈在床上睡觉。'], 'h-chuang.webp'),
+ '舒服': ('shūfu', 'tt.', 'thoải mái, dễ chịu', 'shufu', [('舌', 'Bộ thiệt: lưỡi (舒)'), ('月', 'Bộ nguyệt (服)')], ['舒舒服服', '很舒服'],
+         ['我太累了，想舒舒服服睡一觉。', '今天天气很舒服，我们出去走走吧。'], 'h-shufu.webp'),
 }
 PROPER = []
 TM1 = ['生日', '忘', '画', '画笔', '蛋糕']; TM2 = ['快乐', '打开']; TM3 = ['长', '鱼', '肉', '过', '地']; TM4 = ['床', '舒服']
@@ -899,8 +899,8 @@ for h in TM1:
     out.append(vocab_slide(h, '生词 · Từ mới'))
 out.append(gram_list('Ngữ pháp · 语法 · Tính từ lặp lại', 'Tính từ 1 âm tiết A → AA, 2 âm tiết AB → AABB: mức độ cao, tình cảm yêu thích.',
                      [('我再给她买个大大的生日蛋糕。', ['大大的'], 'Anh mua thêm cho con chiếc bánh sinh nhật thật to.'),
-                      ('这只猫小小的，我很喜欢。', ['小小的'], 'Con mèo này nho nhỏ, tôi rất thích.'),
-                      ('妹妹每天都漂漂亮亮的。', ['漂漂亮亮'], 'Em gái ngày nào cũng xinh xắn.'),
+                      ('这只猫小小的，真让人喜欢。', ['小小的'], 'Con mèo này nho nhỏ, thật đáng yêu.'),
+                      ('一雪的女儿每天都漂漂亮亮的。', ['漂漂亮亮'], 'Con gái Nhất Tuyết ngày nào cũng xinh xắn.'),
                       ('他每天都高高兴兴的。', ['高高兴兴'], 'Ngày nào anh ấy cũng vui vẻ.')],
                      note='A → AA (的)：大大的 · 小小的　　AB → AABB (的)：高高兴兴 · 漂漂亮亮'))
 out.append(noi_tu('Bài khóa 1 · Nối từ', [(V[h][0], h) for h in TM1], ['bút màu, bút vẽ', 'sinh nhật', 'bánh kem', 'quên', 'vẽ; tranh']))
@@ -990,7 +990,7 @@ out.append(fill_slide('Ngữ pháp · 语法 · Tính từ lặp lại', '完成
 out.append(choice_slide('Ngữ pháp · 语法 · ……什么的', '完成对话', 'Chọn câu trả lời dùng “什么的” cho đúng.',
                         [('A：你爱吃什么？　B：___，我都爱吃。', ['鱼、肉什么的', '什么的鱼、肉'], 0, '鱼、肉什么的'),
                          ('A：那间教室里有些什么？　B：有___。', ['什么的桌子、电脑', '桌子、电脑什么的'], 1, '桌子、电脑什么的'),
-                         ('A：休息时做什么？B：___。', ['画画、看电影什么的', '画画什么的、看电影'], 0, '画画、看电影什么的')],
+                         ('A：休息的时候做什么？B：___。', ['画画、看电影什么的', '画画什么的、看电影'], 0, '画画、看电影什么的')],
                         grammar=True, below=True))
 out.append(fill_slide('Ngữ pháp · 语法 · 地', '完成对话', 'Dùng từ trong ngoặc + 地 hoàn thành câu.', [],
                       [('她生病了，', '早早地', '回房间休息了。（早）'), ('你回家', '好好地', '睡一觉，明天也别来上班了。（好）'),
@@ -1017,7 +1017,7 @@ for e in s['els']:
 out.append(s)
 # tập viết
 out.append(tap_viet([('生', 'shēng', '生日', '今天是我的生日。'), ('忘', 'wàng', '忘', '你别忘了。'), ('画', 'huà', '画画', '我喜欢画画。'), ('笔', 'bǐ', '画笔', '我有很多画笔。')]))
-out.append(tap_viet([('蛋', 'dàn', '蛋糕', '我喜欢吃蛋糕。'), ('乐', 'lè', '快乐', '生日快乐！'), ('开', 'kāi', '打开', '请打开看看。'), ('长', 'cháng', '长', '这件衣服太长了。')]))
+out.append(tap_viet([('蛋', 'dàn', '蛋糕', '我喜欢吃蛋糕。'), ('乐', 'lè', '快乐', '生日快乐！'), ('开', 'kāi', '打开', '请打开看看。'), ('长', 'cháng', '长', '这条裤子太长了。')]))
 out.append(tap_viet([('鱼', 'yú', '鱼', '哥哥喜欢吃鱼。'), ('肉', 'ròu', '肉', '我喜欢吃肉。'), ('床', 'chuáng', '床', '我家的床很大。'), ('舒', 'shū', '舒服', '这张床很舒服。')]))
 # mở rộng từ
 s = T2(86)
