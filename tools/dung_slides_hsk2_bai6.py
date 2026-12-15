@@ -58,6 +58,7 @@ def sent(s, x, y, w, zh, sz=36, c=INK, hl=(), hlc=GOLD, pysz=None, hid=False, py
         runs.append(run(part, sz, hlc if (hl and part in hl) else c, 'KaiTi'))
     e = T(x, y, w, h or Y(sz * 1.3), [runs], anchor=anchor, hid=hid, wrap=False, n=nm)
     s['els'].append(e)
+    if NO_PY: return e, []  # HSK 2: ví dụ, bài luyện tập KHÔNG có phiên âm (cô chốt 15/12/2026)
     words = []
     for wd, p in py_words(zh):
         col = hlc if any(wd in k or k in wd for k in hl) and hl else py_color
@@ -186,6 +187,7 @@ def py_words(zh, cap=True):
 MISS = set()
 
 REVIEW_TITLE = 'Ôn tập · 复习 Bài 5'
+NO_PY = True  # cô chốt 15/12/2026: HSK 2 bỏ hết phiên âm ở ví dụ và bài luyện tập (bài khóa, thẻ từ, 生词表 vẫn có)
 
 # (pinyin, từ loại, nghĩa, âm, [bộ thủ], [cụm từ], [ví dụ], hình) — thứ tự giảng = thứ tự PPT = thứ tự sách
 # ví dụ, cụm từ chỉ dùng từ đã học (HSK 1, HSK 2 Bài 1–5) + từ đứng TRƯỚC nó trong bài
@@ -624,7 +626,7 @@ def luyen_noi(title, l1, l2, zh):
     insert_after(s, '23', [n2])
     E['24'].update(y=75.0); set_text(E['24'], zh)
     s['steps'] = [show('23'), show('23b'), show('24')]
-    new = pinyin_over(s, E['24'], [(w, p, None) for w, p in py_words(zh.replace('……', ''))], sz=19.8, ids_prefix='lp', hid=True)
+    new = [] if NO_PY else pinyin_over(s, E['24'], [(w, p, None) for w, p in py_words(zh.replace('……', ''))], sz=19.8, ids_prefix='lp', hid=True)
     s['steps'][2] += show(*[x['id'] for x in new])
     return s
 
@@ -710,7 +712,7 @@ def add_reveal(s, py_ids, vi_ids, x_py=71.0, x_vi=84.6):
         s['steps'] = [st for st in s['steps'] if st]
     by = {e['id']: e for e in T2(15)['els']}
     t = s.setdefault('trg', {})
-    for i in ('65', '64', '62', '63'):
+    for i in (('65', '64', '62', '63') if py_ids else ('62', '63')):
         b = copy.deepcopy(by[i]); b['x'] = x_py if i in ('64', '65') else x_vi; b['id'] = 'rv' + i; s['els'].append(b)
     t['rv64'] = show(*py_ids) + [{'id': 'rv64', 'a': 'hide'}]
     t['rv65'] = [{'id': i, 'a': 'hide'} for i in py_ids] + [{'id': 'rv64', 'a': 'show'}]
@@ -1091,6 +1093,7 @@ for s in out:
 
 # ================= toàn bài =================
 for k, s in enumerate(out):
+    if s.get('steps'): s['steps'] = [st for st in s['steps'] if st]
     recolor(s); label_pills(s); fit_pill(s)
     for e in s['els']:
         if e['n'] == 'Header mascot': e['img'] = M + 'header.webp'
