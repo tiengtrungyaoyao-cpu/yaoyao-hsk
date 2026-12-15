@@ -29,12 +29,13 @@ TEN = ('学习小结一', 'Xuéxí xiǎojié yī', 'Tổng kết 1 · Bài 1–3
 out.append(cover_hsk2('学习小结', '学习小结一', 'Tổng kết 1 · Ôn tập Bài 1–3'))
 out.append(banner(B1, '结', TEN[0], TEN[1], TEN[2], M + 'b1-nhom-bia.webp'))
 for e in out[1]['els']:
-    if text_of(e) == 'Bài': set_text(e, 'Tổng kết')
+    if text_of(e) == 'Bài': set_text(e, 'Tổng kết'); e['tx']['wrap'] = False; e['tx']['p'][0]['runs'][0]['sz'] = 22.0; e.update(w=14.0)
 fit_titles(out[0], out[1])
 out.append(objectives(TEN[0], TEN[2], TEN[1], [('48 từ mới', 'Ôn lại từ vựng Bài 1–3'), ('8 điểm ngữ pháp', 'Đã hiểu? Đã biết dùng?'),
                                               ('综合练习', 'Bài tập tổng hợp'), ('说一说', 'Nói về chuyến đi của em')]))
 for e in out[-1]['els']:
     if text_of(e) == KEY: set_text(e, '结')
+    if text_of(e) == 'Bài': set_text(e, 'Tổng kết'); e['tx']['wrap'] = False; e['tx']['p'][0]['runs'][0]['sz'] = 20.0; e.update(w=13.0)
 # 1. ôn từ từng bài
 NT = {'1': (['接', '旅游', '帮忙', '已经', '介绍'], ['giới thiệu', 'đã', 'đón', 'du lịch', 'giúp đỡ']),
       '2': (['车站', '远', '还是', '外国', '票'], ['vé', 'xa', 'nước ngoài', 'trạm xe, bến xe', 'tốt hơn là, thôi thì']),
