@@ -231,14 +231,18 @@ function listen(n,k,id,btn){
  const LIMIT=Math.min(40000,8000+tl*700),t0=Date.now();
  /* Safari iPhone đôi khi trả đoạn sau đã gồm cả đoạn trước: ghép mà không lặp */
  const join=a=>a.reduce((o,t)=>o&&t.startsWith(o)?t:o+t,'');
- let done=[],finals=[],interim='',quiet=0,over=false,rec=null;
+ let done=[],finals=[],interim='',quiet=0,over=false,rec=null,stopping=false,tries=0;
+ try{if(AU)AU.pause();speechSynthesis.cancel()}catch(e){}
  btn.classList.add('on');btn.innerHTML=btn.classList.contains('big')?'<span aria-hidden="true">■</span>':'<span aria-hidden="true">●</span> Đang nghe… nói xong bấm để dừng';
  const live=()=>{if(btn.parentNode.parentNode.querySelector('.sk-live'))return;const h=document.createElement('div');h.className='sk-live';h.innerHTML='<i></i><i></i><i></i> <span>Máy đang nghe em…</span>';btn.parentNode.after(h)};live();
  const DUAL=CAN_REC&&!IOS&&!/Android|Mobi/i.test(navigator.userAgent);let mr=null,chunks=[];
  if(DUAL)navigator.mediaDevices.getUserMedia({audio:true}).then(sm=>{if(over){sm.getTracks().forEach(t=>t.stop());return}mr=new MediaRecorder(sm);mr.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};
   mr.onstop=()=>{sm.getTracks().forEach(t=>t.stop());if(chunks.length&&!mr._cancel){if(MINE[id])URL.revokeObjectURL(MINE[id]);MINE[id]=URL.createObjectURL(new Blob(chunks,{type:mr.mimeType||'audio/webm'}));refresh()}};mr.start()}).catch(()=>{});
  const S={id,end:null};LISTEN=S;
- const finish=(cancel)=>{if(over)return;over=true;clearTimeout(to);clearTimeout(quiet);clearTimeout(rescue);
+ const finish=(cancel)=>{if(over)return;
+  /* iPhone thường chỉ trả chữ khi đã dừng nghe: dừng rồi chờ tối đa 1,5 giây lấy kết quả cuối (18/12/2026) */
+  if(!cancel&&rec&&!stopping){stopping=true;clearTimeout(quiet);rec.onend=()=>finish(false);rec.onerror=null;try{rec.stop()}catch(e){}setTimeout(()=>finish(false),1500);return}
+  over=true;clearTimeout(to);clearTimeout(quiet);clearTimeout(rescue);
   if(mr&&mr.state==='recording'){mr._cancel=!!cancel;try{mr.stop()}catch(e){}}
   if(rec){rec.onresult=rec.onerror=rec.onend=null;try{cancel?rec.abort():rec.stop()}catch(e){}}
   if(LISTEN===S)LISTEN=null;
@@ -267,7 +271,7 @@ function listen(n,k,id,btn){
   rec.onend=()=>{if(over)return;
    /* Safari dừng sau mỗi đoạn: giữ đoạn đã nghe, mở lại nếu còn thời gian và chưa im lặng đủ lâu */
    done=done.concat(finals);finals=[];
-   if(SAFARI&&Date.now()-t0<LIMIT-1000&&(done.length||interim)){const keep=interim;interim='';try{start();if(keep)done.push([keep])}catch(e){finish(false)}}
+   if(SAFARI&&Date.now()-t0<LIMIT-1000&&(done.length||interim||tries<8)){tries++;const keep=interim;interim='';try{start();if(keep)done.push([keep])}catch(e){finish(false)}}
    else finish(false)};
   rec.start()};
  try{start()}catch(e){finish(true)}}

@@ -736,6 +736,8 @@ async function boot(session){
  const{data:p,error}=await sb.from('profiles').select('*').eq('id',uid).maybeSingle();
  if(error||!p){authMsg=error?errText(error):'Tài khoản chưa có hồ sơ. Em nhắn cô nhé.';await sb.auth.signOut();return}
  {const{data:cb}=await sb.from('classes').select('book').eq('code',p.class_code).maybeSingle();p._clsBook=cb&&cb.book||null}
+ /* Học viên mở web mà cuốn đang xem không phải cuốn được cấp (vd. lớp HSK 2 nhưng web mặc định HSK 1) → tự chuyển sang cuốn của em (18/12/2026) */
+ if(p.role!=='teacher'&&p.role!=='admin'){const own=booksOf(p,p._clsBook).filter(b=>BOOKS_CFG[b]);if(own.length&&!own.includes(BOOK)){const nb=own.includes(p._clsBook)?p._clsBook:own[own.length-1];try{localStorage.setItem('yy-hsk-book',nb)}catch(e){}history.replaceState(null,'',location.pathname+location.search+'#'+nb);location.reload();return}}
  ME=p;LKEY=KEY+':'+uid;let loc={};try{loc=JSON.parse(localStorage.getItem(LKEY)||'{}')}catch(e){}
  S={...DEF(),...loc,wx:S.wx};
  const[pr,dl,su]=await Promise.all([sb.from('progress_book').select('data').eq('user_id',uid).eq('book',BOOK).maybeSingle(),sb.from('deadlines').select('lesson,hall,due_at').eq('class_code',p.class_code),sb.from('submissions').select('*').eq('user_id',uid).order('submitted_at',{ascending:true})]);
