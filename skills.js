@@ -222,6 +222,8 @@ function refresh(){const el=document.getElementById('sk');if(!el){if(location.ha
 const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const SAFARI=IOS||(/Safari/.test(navigator.userAgent)&&!/Chrome|Chromium|Android|Edg/.test(navigator.userAgent));
 let LISTEN=null;
+/* iPhone: bộ nghe trước phải tắt hẳn mới mở được bộ nghe mới (câu thứ hai không nhận) — 18/12/2026 */
+let LASTREC=null,LASTEND=0;
 function listen(n,k,id,btn){
  if(LISTEN){const same=LISTEN.id===id;LISTEN.end(!same);if(same)return}
  const it=find(n,k,id.split('-').length>2&&k!=='luyen-cong'?id.split('-').slice(0,2).join('-'):id);if(!it)return;
@@ -260,7 +262,7 @@ function listen(n,k,id,btn){
  const to=setTimeout(()=>finish(false),LIMIT);
  const rescue=setTimeout(()=>finish(false),LIMIT+4000);
  const start=()=>{
-  rec=new SR();rec.lang='zh-CN';rec.interimResults=true;rec.maxAlternatives=3;rec.continuous=!SAFARI;
+  rec=new SR();const me=rec;LASTREC=me;me.addEventListener('end',()=>{LASTEND=Date.now();if(LASTREC===me)LASTREC=null});rec.lang='zh-CN';rec.interimResults=true;rec.maxAlternatives=3;rec.continuous=!SAFARI;
   rec.onresult=e=>{finals=[];interim='';
    for(let i=0;i<e.results.length;i++){const R=e.results[i];if(R.isFinal){const alts=[];for(let j=0;j<R.length;j++)alts.push(R[j].transcript);finals.push(alts)}else interim+=R[0].transcript}
    
@@ -271,10 +273,13 @@ function listen(n,k,id,btn){
   rec.onend=()=>{if(over)return;
    /* Safari dừng sau mỗi đoạn: giữ đoạn đã nghe, mở lại nếu còn thời gian và chưa im lặng đủ lâu */
    done=done.concat(finals);finals=[];
-   if(SAFARI&&Date.now()-t0<LIMIT-1000&&(done.length||interim||tries<8)){tries++;const keep=interim;interim='';try{start();if(keep)done.push([keep])}catch(e){finish(false)}}
+   if(SAFARI&&Date.now()-t0<LIMIT-1000&&(done.length||interim||tries<25)){tries++;const keep=interim;interim='';if(keep)done.push([keep]);setTimeout(()=>{if(over)return;try{start()}catch(e){finish(false)}},IOS?300:0)}
    else finish(false)};
   rec.start()};
- try{start()}catch(e){finish(true)}}
+ const go=()=>{if(over||rec)return;try{start()}catch(e){finish(true)}};
+ const wait=LASTREC?700:Math.max(0,400-(Date.now()-LASTEND));
+ if(LASTREC){const old=LASTREC;old.addEventListener('end',()=>setTimeout(go,150),{once:true});try{old.abort()}catch(e){}setTimeout(()=>{if(!rec)go()},wait)}
+ else if(IOS&&wait>0)setTimeout(go,wait);else go()}
 
 /* ---------- ghi âm (máy không có nhận dạng) ---------- */
 let REC=null,RECW=null,MR=null;const WHOLE={};
