@@ -1,0 +1,2142 @@
+{
+ "lesson": "5",
+ "cast": {
+  "liu": {
+   "img": "content/hsk-1/media/5/av-liuming.webp",
+   "zh": "刘明",
+   "p": "Liú Míng",
+   "vi": "Lưu Minh",
+   "v": "M"
+  },
+  "wyx": {
+   "img": "content/hsk-1/media/5/av-wangyixue.webp",
+   "zh": "王一雪",
+   "p": "Wáng Yīxuě",
+   "vi": "Vương Nhất Tuyết",
+   "v": "F"
+  },
+  "yang": {
+   "img": "content/hsk-1/media/5/av-yangtongle.webp",
+   "zh": "杨同乐",
+   "p": "Yáng Tónglè",
+   "vi": "Dương Đồng Lạc",
+   "v": "M2"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "p": "Yáoyao",
+   "vi": "YAOYAO",
+   "v": "F2"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "liu",
+    "wyx",
+    "yang"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "今天",
+       "opts": [
+        "ngày mai",
+        "năm nay",
+        "hôm nay",
+        "tháng"
+       ],
+       "ans": 2,
+       "ex": "今天 jīntiān: hôm nay (今年 là năm nay)."
+      },
+      {
+       "type": "lw",
+       "w": "休息",
+       "opts": [
+        "nghỉ, nghỉ ngơi",
+        "tan làm",
+        "nấu ăn",
+        "thích"
+       ],
+       "ans": 0,
+       "ex": "休息 xiūxi: nghỉ ngơi."
+      },
+      {
+       "type": "lw",
+       "w": "会",
+       "opts": [
+        "có",
+        "biết, có thể",
+        "làm, nấu",
+        "là"
+       ],
+       "ans": 1,
+       "ex": "会 huì: biết (làm gì)."
+      },
+      {
+       "type": "lw",
+       "w": "下班",
+       "opts": [
+        "đi làm",
+        "nghỉ ngơi",
+        "công việc",
+        "tan làm"
+       ],
+       "ans": 3,
+       "ex": "下班 xiàbān: tan làm."
+      },
+      {
+       "type": "lw",
+       "w": "好看",
+       "opts": [
+        "ngon",
+        "tốt",
+        "đẹp",
+        "mới"
+       ],
+       "ans": 2,
+       "ex": "好看 hǎokàn: đẹp."
+      },
+      {
+       "type": "lw",
+       "w": "电脑",
+       "opts": [
+        "máy tính",
+        "điện thoại",
+        "sách",
+        "món ăn"
+       ],
+       "ans": 0,
+       "ex": "电脑 diànnǎo: máy tính."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "饺子",
+       "pic": {
+        "img": "media/5/ws-jiaozi.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "饺子 jiǎozi: sủi cảo."
+      },
+      {
+       "type": "ltf",
+       "w": "电脑",
+       "pic": {
+        "img": "media/5/h-xin.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 电脑 (máy tính); ảnh là sách."
+      },
+      {
+       "type": "ltf",
+       "w": "休息",
+       "pic": {
+        "img": "media/5/ws-xiuxi.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "休息 xiūxi: nghỉ ngơi."
+      },
+      {
+       "type": "ltf",
+       "w": "面条儿",
+       "pic": {
+        "img": "media/5/h-jiaozi.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 面条儿 (mì); ảnh là 饺子 (sủi cảo)."
+      },
+      {
+       "type": "ltf",
+       "w": "做饭",
+       "pic": {
+        "img": "media/5/ws-zuofan.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "做饭 zuò fàn: nấu ăn."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "我会做面条儿。",
+         "p": "Wǒ huì zuò miàntiáor.",
+         "au": "media/5/sk/cdfc20d76d.mp3"
+        }
+       ],
+       "zh": "我会做面条儿。",
+       "p": "Wǒ huì zuò miàntiáor.",
+       "opts": [
+        {
+         "img": "media/5/h-jiaozi.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-cai.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-miantiaor.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "面条儿 miàntiáor: mì.",
+       "au": "media/5/sk/cdfc20d76d.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "今天我休息。",
+         "p": "Jīntiān wǒ xiūxi.",
+         "au": "media/5/sk/8d2809a084.mp3"
+        }
+       ],
+       "zh": "今天我休息。",
+       "p": "Jīntiān wǒ xiūxi.",
+       "opts": [
+        {
+         "img": "media/5/ws-xiuxi.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-xiaban.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/ws-diannao.webp",
+         "fit": 1,
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "休息: nghỉ ngơi.",
+       "au": "media/5/sk/8d2809a084.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "yang",
+         "t": "这是我的新电脑。",
+         "p": "Zhè shì wǒ de xīn diànnǎo.",
+         "au": "media/5/sk/4b601db60e.mp3"
+        }
+       ],
+       "zh": "这是我的新电脑。",
+       "p": "Zhè shì wǒ de xīn diànnǎo.",
+       "opts": [
+        {
+         "img": "media/5/h-xin.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/ws-diannao.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-ta.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "电脑: máy tính.",
+       "au": "media/5/sk/4b601db60e.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "今天几号？",
+         "p": "Jīntiān jǐ hào?",
+         "au": "media/5/sk/a572574514.mp3"
+        },
+        {
+         "s": "liu",
+         "t": "今天十月一号，星期三。",
+         "p": "Jīntiān shí yuè yī hào, xīngqīsān.",
+         "au": "media/5/sk/f1b0243822.mp3"
+        }
+       ],
+       "opts": [
+        "今天十一号。",
+        "今天星期三。",
+        "今天星期日。"
+       ],
+       "op": [
+        "Jīntiān shíyī hào.",
+        "Jīntiān xīngqīsān.",
+        "Jīntiān xīngqīrì."
+       ],
+       "ans": 1,
+       "ex": "十月一号 (1/10), 星期三 (thứ Tư).",
+       "au": "media/5/sk/dc032d5836d.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "你会做饺子吗？",
+         "p": "Nǐ huì zuò jiǎozi ma?",
+         "au": "media/5/sk/88934743ae.mp3"
+        },
+        {
+         "s": "yang",
+         "t": "我不会做饺子，我会做面条儿。",
+         "p": "Wǒ bú huì zuò jiǎozi, wǒ huì zuò miàntiáor.",
+         "au": "media/5/sk/3a3eb4c9e1.mp3"
+        }
+       ],
+       "opts": [
+        "杨同乐会做面条儿。",
+        "杨同乐会做饺子。",
+        "杨同乐不会做饭。"
+       ],
+       "op": [
+        "Yáng Tónglè huì zuò miàntiáor.",
+        "Yáng Tónglè huì zuò jiǎozi.",
+        "Yáng Tónglè bú huì zuò fàn."
+       ],
+       "ans": 0,
+       "ex": "不会做饺子, 会做面条儿.",
+       "au": "media/5/sk/d4c088feced.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "yang",
+         "t": "今天星期六，你休息吗？",
+         "p": "Jīntiān xīngqīliù, nǐ xiūxi ma?",
+         "au": "media/5/sk/1e2f24f876.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "我不休息，我星期天休息。",
+         "p": "Wǒ bù xiūxi, wǒ xīngqītiān xiūxi.",
+         "au": "media/5/sk/4cb72e62b3.mp3"
+        }
+       ],
+       "opts": [
+        "王一雪今天休息。",
+        "王一雪星期六休息。",
+        "王一雪星期天休息。"
+       ],
+       "op": [
+        "Wáng Yīxuě jīntiān xiūxi.",
+        "Wáng Yīxuě xīngqīliù xiūxi.",
+        "Wáng Yīxuě xīngqītiān xiūxi."
+       ],
+       "ans": 2,
+       "ex": "Hôm nay thứ Bảy cô ấy không nghỉ; Chủ nhật mới nghỉ.",
+       "au": "media/5/sk/d742afeb01e.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "这是你的电脑吗？",
+         "p": "Zhè shì nǐ de diànnǎo ma?",
+         "au": "media/5/sk/5e8cdf2a79.mp3"
+        },
+        {
+         "s": "liu",
+         "t": "不是，这是我女儿的电脑。",
+         "p": "Bú shì, zhè shì wǒ nǚ'ér de diànnǎo.",
+         "au": "media/5/sk/1a02e40ce6.mp3"
+        }
+       ],
+       "opts": [
+        "这是刘明的电脑。",
+        "这是刘明女儿的电脑。",
+        "这是王一雪的电脑。"
+       ],
+       "op": [
+        "Zhè shì Liú Míng de diànnǎo.",
+        "Zhè shì Liú Míng nǚ'ér de diànnǎo.",
+        "Zhè shì Wáng Yīxuě de diànnǎo."
+       ],
+       "ans": 1,
+       "ex": "我女儿的电脑: máy tính của con gái tôi.",
+       "au": "media/5/sk/db2497d441a.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "号",
+        "星期",
+        "会",
+        "一些",
+        "喜欢"
+       ],
+       "tts": [
+        {
+         "s": "yang",
+         "t": "今天几号？",
+         "p": "Jīntiān jǐ hào?",
+         "gap": "号",
+         "au": "media/5/sk/1344a01253.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "今天九月八号，星期日。",
+         "p": "Jīntiān jiǔ yuè bā hào, xīngqīrì.",
+         "gap": "星期",
+         "au": "media/5/sk/ace3bd772b.mp3"
+        },
+        {
+         "s": "yang",
+         "t": "你会做饭吗？",
+         "p": "Nǐ huì zuò fàn ma?",
+         "gap": "会",
+         "au": "media/5/sk/72f87df439.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "我会做一些菜。",
+         "p": "Wǒ huì zuò yìxiē cài.",
+         "gap": "一些",
+         "au": "media/5/sk/58142b6adb.mp3"
+        },
+        {
+         "s": "yang",
+         "t": "我很喜欢做饭。",
+         "p": "Wǒ hěn xǐhuan zuò fàn.",
+         "gap": "喜欢",
+         "au": "media/5/sk/99d81e5cc7.mp3"
+        }
+       ],
+       "ex": {
+        "号": "几号: ngày mấy",
+        "星期": "星期日: Chủ nhật",
+        "会": "会 + V: biết làm gì",
+        "一些": "一些 + danh từ: một vài",
+        "喜欢": "喜欢 + V/N: thích"
+       },
+       "au": "media/5/sk/d990da1f7c1.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "liu",
+    "wyx",
+    "yang"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "今天几号？",
+       "p": "Jīntiān jǐ hào?",
+       "vi": "Hôm nay ngày mấy?",
+       "au": "media/5/k1-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "今天9月8号。",
+       "p": "Jīntiān jiǔ yuè bā hào.",
+       "vi": "Hôm nay ngày 8 tháng 9.",
+       "au": "media/5/k1-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "星期日。今天我休息。",
+       "p": "Xīngqīrì. Jīntiān wǒ xiūxi.",
+       "vi": "Chủ nhật. Hôm nay tôi được nghỉ.",
+       "au": "media/5/k1-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "你会做饭吗？",
+       "p": "Nǐ huì zuò fàn ma?",
+       "vi": "Bạn có biết nấu ăn không?",
+       "au": "media/5/k2-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "你会做什么？",
+       "p": "Nǐ huì zuò shénme?",
+       "vi": "Bạn biết nấu món gì?",
+       "au": "media/5/k2-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "这是你的新电脑吗？",
+       "p": "Zhè shì nǐ de xīn diànnǎo ma?",
+       "vi": "Đây là máy tính mới của bạn à?",
+       "au": "media/5/k3-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我也很喜欢它。",
+       "p": "Wǒ yě hěn xǐhuan tā.",
+       "vi": "Tôi cũng rất thích nó.",
+       "au": "media/5/k3-6.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình (nói thật về em).",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "今天几月几号？",
+       "p": "Jīntiān jǐ yuè jǐ hào?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "今天几月几号？",
+         "p": "Jīntiān jǐ yuè jǐ hào?",
+         "au": "media/5/sk/07f97c498d.mp3"
+        }
+       ],
+       "model": "今天十二月十九号。",
+       "mp": "Jīntiān shí'èr yuè shíjiǔ hào.",
+       "prefix": [
+        "今天"
+       ],
+       "acc": [
+        "今天十二月十九号",
+        "今天十二月二十号"
+       ],
+       "ex": "Trả lời: 今天 + … 月 + … 号。",
+       "au": "media/5/sk/07f97c498d.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "今天星期几？",
+       "p": "Jīntiān xīngqī jǐ?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "今天星期几？",
+         "p": "Jīntiān xīngqī jǐ?",
+         "au": "media/5/sk/37ac8091d4.mp3"
+        }
+       ],
+       "model": "今天星期六。",
+       "mp": "Jīntiān xīngqīliù.",
+       "prefix": [
+        "今天星期",
+        "星期"
+       ],
+       "acc": [
+        "今天星期六",
+        "今天星期五",
+        "今天星期日"
+       ],
+       "ex": "Trả lời: 今天星期 + số (日/天 cho Chủ nhật).",
+       "au": "media/5/sk/37ac8091d4.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你会做饭吗？",
+       "p": "Nǐ huì zuò fàn ma?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你会做饭吗？",
+         "p": "Nǐ huì zuò fàn ma?",
+         "au": "media/5/sk/46280a3fa9.mp3"
+        }
+       ],
+       "model": "我会做饭。/ 我不会做饭。",
+       "mp": "Wǒ huì zuò fàn. / Wǒ bú huì zuò fàn.",
+       "prefix": [
+        "我会",
+        "我不会",
+        "会",
+        "不会"
+       ],
+       "acc": [
+        "我会做饭",
+        "我不会做饭"
+       ],
+       "ex": "Biết: 我会做饭。Không biết: 我不会做饭。",
+       "au": "media/5/sk/46280a3fa9.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你会做什么？",
+       "p": "Nǐ huì zuò shénme?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你会做什么？",
+         "p": "Nǐ huì zuò shénme?",
+         "au": "media/5/sk/a2a1f22490.mp3"
+        }
+       ],
+       "model": "我会做面条儿。",
+       "mp": "Wǒ huì zuò miàntiáor.",
+       "prefix": [
+        "我会做",
+        "会做"
+       ],
+       "acc": [
+        "我会做面条儿",
+        "我会做饺子",
+        "我会做一些菜"
+       ],
+       "ex": "Trả lời: 我会做 + món ăn。",
+       "au": "media/5/sk/a2a1f22490.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "星期天你休息吗？",
+       "p": "Xīngqītiān nǐ xiūxi ma?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "星期天你休息吗？",
+         "p": "Xīngqītiān nǐ xiūxi ma?",
+         "au": "media/5/sk/abbc33bbb5.mp3"
+        }
+       ],
+       "model": "我休息。/ 我不休息。",
+       "mp": "Wǒ xiūxi. / Wǒ bù xiūxi.",
+       "prefix": [
+        "我休息",
+        "我不休息",
+        "休息"
+       ],
+       "acc": [
+        "我休息",
+        "我不休息"
+       ],
+       "ex": "Trả lời: 我休息。/ 我不休息。",
+       "au": "media/5/sk/abbc33bbb5.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/5/mt-2.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "model": "杨同乐会做饭。",
+       "mp": "Yáng Tónglè huì zuò fàn.",
+       "keys": [
+        [
+         "会"
+        ],
+        [
+         "做饭",
+         "做菜"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "杨同乐会做饭。",
+         "p": "Yáng Tónglè huì zuò fàn.",
+         "au": "media/5/sk/7c873648d3.mp3"
+        }
+       ],
+       "au": "media/5/sk/7c873648d3.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/5/mt-1.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "model": "今天九月七号，星期日。",
+       "mp": "Jīntiān jiǔ yuè qī hào, xīngqīrì.",
+       "keys": [
+        [
+         "九月"
+        ],
+        [
+         "七号",
+         "七日"
+        ],
+        [
+         "星期日",
+         "星期天"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "今天九月七号，星期日。",
+         "p": "Jīntiān jiǔ yuè qī hào, xīngqīrì.",
+         "au": "media/5/sk/8fa32b5ba0.mp3"
+        }
+       ],
+       "au": "media/5/sk/8fa32b5ba0.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "wyx"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "休息",
+        "下班",
+        "喜欢",
+        "星期"
+       ],
+       "ans": 0,
+       "ex": "休息 xiūxi: nghỉ ngơi.",
+       "q": "Chữ Hán của: xiūxi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "孩子",
+        "面条儿",
+        "饺子",
+        "儿子"
+       ],
+       "ans": 2,
+       "ex": "饺子 jiǎozi: sủi cảo.",
+       "q": "Chữ Hán của: jiǎozi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "休息",
+        "喜欢",
+        "好看",
+        "下班"
+       ],
+       "ans": 1,
+       "ex": "喜欢 xǐhuan: thích.",
+       "q": "Chữ Hán của: xǐhuan"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "电脑",
+        "今天",
+        "一些",
+        "星期"
+       ],
+       "ans": 0,
+       "ex": "电脑 diànnǎo: máy tính.",
+       "q": "Chữ Hán của: diànnǎo"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "xīngqītiān",
+        "xīngqìtiān",
+        "xìngqītiān",
+        "xīngqītián"
+       ],
+       "ans": 0,
+       "ex": "星 xīng, 期 qī, 天 tiān — đều thanh 1.",
+       "q": "Phiên âm của 星期天",
+       "zh": "星期天",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "bù huì",
+        "bú huì",
+        "bǔ huì",
+        "bū huì"
+       ],
+       "ans": 1,
+       "ex": "不 trước thanh 4 đọc bú.",
+       "q": "Phiên âm của 不会",
+       "zh": "不会",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "yī xiē",
+        "yí xiē",
+        "yǐ xiē",
+        "yìxiē"
+       ],
+       "ans": 3,
+       "ex": "一 trước thanh 1 đọc yì: yìxiē.",
+       "q": "Phiên âm của 一些",
+       "zh": "一些",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Bật/tắt phiên âm và nghĩa; nghe mẫu rồi tự đọc từng câu.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "我们的星期天",
+       "lines": [
+        {
+         "s": "wyx",
+         "t": "今天是十月五号，星期天。",
+         "p": "Jīntiān shì shí yuè wǔ hào, xīngqītiān.",
+         "vi": "Hôm nay là Chủ nhật, ngày 5 tháng 10.",
+         "au": "media/5/sk/52ac40e77d.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "我和姐姐今天休息。",
+         "p": "Wǒ hé jiějie jīntiān xiūxi.",
+         "vi": "Hôm nay tôi và chị gái được nghỉ.",
+         "au": "media/5/sk/5dc28c4c30.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "我姐姐很会做饭。",
+         "p": "Wǒ jiějie hěn huì zuò fàn.",
+         "vi": "Chị gái tôi nấu ăn rất giỏi.",
+         "au": "media/5/sk/fe47168c46.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "她会做面条儿，也会做饺子。",
+         "p": "Tā huì zuò miàntiáor, yě huì zuò jiǎozi.",
+         "vi": "Chị ấy biết nấu mì, cũng biết làm sủi cảo.",
+         "au": "media/5/sk/97de56fadf.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "我不会做饺子，我会做一些菜。",
+         "p": "Wǒ bú huì zuò jiǎozi, wǒ huì zuò yìxiē cài.",
+         "vi": "Tôi không biết làm sủi cảo, tôi biết nấu một vài món.",
+         "au": "media/5/sk/5a7e32603a.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "她有一个新电脑，它真好看。",
+         "p": "Tā yǒu yí gè xīn diànnǎo, tā zhēn hǎokàn.",
+         "vi": "Chị ấy có một chiếc máy tính mới, nó đẹp thật.",
+         "au": "media/5/sk/a388fbdbad.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "我也很喜欢它。",
+         "p": "Wǒ yě hěn xǐhuan tā.",
+         "vi": "Tôi cũng rất thích nó.",
+         "au": "media/5/k3-6.mp3"
+        }
+       ],
+       "au": "media/5/sk/d115117b821.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "今天是星期六。",
+       "p": "Jīntiān shì xīngqīliù.",
+       "ans": false,
+       "ex": "今天是……星期天 — Chủ nhật, không phải thứ Bảy."
+      },
+      {
+       "type": "rtf",
+       "zh": "“我”的姐姐会做饺子。",
+       "p": "“Wǒ” de jiějie huì zuò jiǎozi.",
+       "ans": true,
+       "ex": "她……也会做饺子."
+      },
+      {
+       "type": "rtf",
+       "zh": "“我”会做饺子。",
+       "p": "“Wǒ” huì zuò jiǎozi.",
+       "ans": false,
+       "ex": "我不会做饺子."
+      },
+      {
+       "type": "rtf",
+       "zh": "姐姐的电脑是新的。",
+       "p": "Jiějie de diànnǎo shì xīn de.",
+       "ans": true,
+       "ex": "姐姐有一个新电脑."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc đoạn văn, trả lời câu hỏi (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "今天几月几号？",
+       "p": "Jīntiān jǐ yuè jǐ hào?",
+       "model": "今天十月五号。",
+       "mp": "Jīntiān shí yuè wǔ hào.",
+       "keys": [
+        [
+         "十月",
+         "10月"
+        ],
+        [
+         "五号",
+         "五日",
+         "5号"
+        ]
+       ],
+       "ex": "今天是十月五号."
+      },
+      {
+       "type": "rq",
+       "zh": "姐姐会做什么？",
+       "p": "Jiějie huì zuò shénme?",
+       "model": "她会做面条儿和饺子。",
+       "mp": "Tā huì zuò miàntiáor hé jiǎozi.",
+       "keys": [
+        [
+         "面条",
+         "饺子"
+        ]
+       ],
+       "ex": "她会做面条儿，也会做饺子."
+      },
+      {
+       "type": "rq",
+       "zh": "姐姐的新电脑好看吗？",
+       "p": "Jiějie de xīn diànnǎo hǎokàn ma?",
+       "model": "它真好看。",
+       "mp": "Tā zhēn hǎokàn.",
+       "keys": [
+        [
+         "好看"
+        ]
+       ],
+       "ex": "它真好看."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "今天几号？",
+         "今天八号。"
+        ],
+        [
+         "今天星期几？",
+         "今天星期一。"
+        ],
+        [
+         "你会做饭吗？",
+         "我不会。"
+        ],
+        [
+         "这是你的新电脑吗？",
+         "是的。"
+        ]
+       ],
+       "pp": [
+        [
+         "Jīntiān jǐ hào?",
+         "Jīntiān bā hào."
+        ],
+        [
+         "Jīntiān xīngqī jǐ?",
+         "Jīntiān xīngqīyī."
+        ],
+        [
+         "Nǐ huì zuò fàn ma?",
+         "Wǒ bú huì."
+        ],
+        [
+         "Zhè shì nǐ de xīn diànnǎo ma?",
+         "Shì de."
+        ]
+       ],
+       "ex": "几号 → số + 号; 星期几 → 星期 + số; 会……吗 → 会/不会; 是……吗 → 是的."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "月",
+       "p": "yuè",
+       "vi": "tháng"
+      },
+      {
+       "type": "stroke",
+       "ch": "日",
+       "p": "rì",
+       "vi": "ngày"
+      },
+      {
+       "type": "stroke",
+       "ch": "休",
+       "p": "xiū",
+       "vi": "nghỉ (休息)"
+      },
+      {
+       "type": "stroke",
+       "ch": "会",
+       "p": "huì",
+       "vi": "biết"
+      },
+      {
+       "type": "stroke",
+       "ch": "菜",
+       "p": "cài",
+       "vi": "món ăn"
+      },
+      {
+       "type": "stroke",
+       "ch": "新",
+       "p": "xīn",
+       "vi": "mới"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "今天",
+        "九月",
+        "八号"
+       ],
+       "ans": "今天九月八号",
+       "ap": "Jīntiān jiǔ yuè bā hào.",
+       "ex": "Tháng trước, ngày sau.",
+       "as": "今天九月八号。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "会",
+        "我",
+        "做饭",
+        "不"
+       ],
+       "ans": "我不会做饭",
+       "ap": "Wǒ bú huì zuò fàn.",
+       "ex": "不 đứng trước 会.",
+       "as": "我不会做饭。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "做",
+        "你",
+        "什么",
+        "会"
+       ],
+       "ans": "你会做什么",
+       "ap": "Nǐ huì zuò shénme?",
+       "ex": "S + 会 + V + 什么？",
+       "as": "你会做什么？"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "它",
+        "很喜欢",
+        "我",
+        "也"
+       ],
+       "ans": "我也很喜欢它",
+       "ap": "Wǒ yě hěn xǐhuan tā.",
+       "ex": "也 + 很 + 喜欢 + tân ngữ.",
+       "as": "我也很喜欢它。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "星期天",
+        "我",
+        "休息"
+       ],
+       "ans": "星期天我休息",
+       "ap": "Xīngqītiān wǒ xiūxi.",
+       "ex": "Thời gian có thể đứng đầu câu hoặc sau chủ ngữ.",
+       "as": "星期天我休息。",
+       "alt": [
+        "我星期天休息"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Hôm nay là thứ Hai.",
+       "model": "今天星期一。",
+       "mp": "Jīntiān xīngqīyī.",
+       "keys": [
+        [
+         "今天"
+        ],
+        [
+         "星期一"
+        ]
+       ],
+       "ex": "Câu vị ngữ danh từ: 今天(是)星期一。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Hôm nay ngày 1 tháng 10.",
+       "model": "今天十月一号。",
+       "mp": "Jīntiān shí yuè yī hào.",
+       "keys": [
+        [
+         "今天"
+        ],
+        [
+         "十月",
+         "10月"
+        ],
+        [
+         "一号",
+         "1号",
+         "一日",
+         "1日"
+        ]
+       ],
+       "ex": "Tháng trước, ngày sau."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi không biết nấu ăn.",
+       "model": "我不会做饭。",
+       "mp": "Wǒ bú huì zuò fàn.",
+       "keys": [
+        [
+         "不会"
+        ],
+        [
+         "做饭"
+        ]
+       ],
+       "ex": "不 đứng trước 会.",
+       "forbid": [
+        "会不做"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Máy tính của bạn đẹp thật!",
+       "model": "你的电脑真好看！",
+       "mp": "Nǐ de diànnǎo zhēn hǎokàn!",
+       "keys": [
+        [
+         "电脑"
+        ],
+        [
+         "真"
+        ],
+        [
+         "好看"
+        ]
+       ],
+       "ex": "真 + tính từ: thật là…."
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
+  "on-co": {
+   "cast": [
+    "liu",
+    "wyx",
+    "yang"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "k": "Nghe hiểu từ vựng",
+     "go": "Giảng Đường: thẻ Từ mới",
+     "items": [
+      {
+       "type": "lw",
+       "w": "月",
+       "opts": [
+        "ngày",
+        "tháng",
+        "tuần",
+        "năm"
+       ],
+       "ans": 1,
+       "ex": "月 yuè: tháng."
+      },
+      {
+       "type": "lw",
+       "w": "星期",
+       "opts": [
+        "tháng",
+        "hôm nay",
+        "thứ, tuần",
+        "ngày"
+       ],
+       "ans": 2,
+       "ex": "星期 xīngqī: thứ, tuần."
+      },
+      {
+       "type": "lw",
+       "w": "菜",
+       "opts": [
+        "món ăn, rau",
+        "mì",
+        "sủi cảo",
+        "cơm"
+       ],
+       "ans": 0,
+       "ex": "菜 cài: món ăn, rau."
+      },
+      {
+       "type": "lw",
+       "w": "新",
+       "opts": [
+        "đẹp",
+        "cũ",
+        "thật",
+        "mới"
+       ],
+       "ans": 3,
+       "ex": "新 xīn: mới."
+      },
+      {
+       "type": "lw",
+       "w": "它",
+       "opts": [
+        "anh ấy",
+        "nó (đồ vật, con vật)",
+        "cô ấy",
+        "bạn"
+       ],
+       "ans": 1,
+       "ex": "它 tā: nó (đồ vật, con vật)."
+      },
+      {
+       "type": "lw",
+       "w": "一些",
+       "opts": [
+        "một cái",
+        "mấy",
+        "một vài",
+        "rất nhiều"
+       ],
+       "ans": 2,
+       "ex": "一些 yìxiē: một vài, một số."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Biến điệu 不 và 一",
+     "k": "Phiên âm, biến điệu",
+     "go": "Giảng Đường: slide ngữ âm",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "bù shì",
+        "bú shì",
+        "bǔ shì"
+       ],
+       "ans": 1,
+       "ex": "不 + thanh 4 → bú.",
+       "q": "不是 đọc là:",
+       "zh": "不是",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "bù máng",
+        "bú máng",
+        "bū máng"
+       ],
+       "ans": 0,
+       "ex": "不 trước thanh 2 giữ nguyên bù.",
+       "q": "不忙 đọc là:",
+       "zh": "不忙",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "yī gè",
+        "yì gè",
+        "yí gè"
+       ],
+       "ans": 2,
+       "ex": "一 + thanh 4 → yí.",
+       "q": "一个 đọc là:",
+       "zh": "一个",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "yì nián",
+        "yí nián",
+        "yī nián"
+       ],
+       "ans": 0,
+       "ex": "一 + thanh 2 → yì.",
+       "q": "一年 đọc là:",
+       "zh": "一年",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ngày tháng",
+     "k": "Cách nói ngày tháng",
+     "go": "Cẩm Nang: 时间的表达",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "星期四",
+        "星期三",
+        "星期五"
+       ],
+       "ans": 1,
+       "ex": "星期三: thứ Tư (星期 + 三).",
+       "q": "“Thứ Tư” là:"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "星期七",
+        "星期一",
+        "星期天"
+       ],
+       "ans": 2,
+       "ex": "Chủ nhật: 星期天 / 星期日 (không nói 星期七).",
+       "q": "“Chủ nhật” là:"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "九月八号",
+        "八月九号",
+        "八号九月"
+       ],
+       "ans": 0,
+       "ex": "Tháng trước, ngày sau: 九月八号.",
+       "q": "“Ngày 8 tháng 9” là:"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "今天星期二，十月一号。",
+        "今天十月一号，星期二。",
+        "今天一号十月，星期二。"
+       ],
+       "ans": 1,
+       "ex": "Tháng → ngày → thứ.",
+       "q": "Câu đúng thứ tự:"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Ngữ pháp: chọn từ đúng",
+     "k": "Ngữ pháp",
+     "go": "Cẩm Nang: 名词谓语句, 会",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "不会",
+        "会不",
+        "没有"
+       ],
+       "ans": 0,
+       "ex": "不 đứng trước 会: 不会 + V.",
+       "op": [
+        "bú huì",
+        "huì bù",
+        "méiyǒu"
+       ],
+       "zh": "我姐姐＿＿做饭。",
+       "qp": "Wǒ jiějie ＿＿ zuò fàn."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "不",
+        "没",
+        "不是"
+       ],
+       "ans": 2,
+       "ex": "Phủ định câu vị ngữ danh từ dùng 不是.",
+       "op": [
+        "bù",
+        "méi",
+        "bú shì"
+       ],
+       "zh": "今天＿＿星期日。",
+       "qp": "Jīntiān ＿＿ xīngqīrì."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "号",
+        "岁",
+        "口"
+       ],
+       "ans": 0,
+       "ex": "Ngày: số + 号.",
+       "op": [
+        "hào",
+        "suì",
+        "kǒu"
+       ],
+       "zh": "今天几＿＿？",
+       "qp": "Jīntiān jǐ ＿＿?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "他",
+        "她",
+        "它"
+       ],
+       "ans": 2,
+       "ex": "Đồ vật dùng 它.",
+       "op": [
+        "tā",
+        "tā",
+        "tā"
+       ],
+       "zh": "这是我的电脑，我很喜欢＿＿。",
+       "qp": "Zhè shì wǒ de diànnǎo, wǒ hěn xǐhuan ＿＿."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "很",
+        "真",
+        "会"
+       ],
+       "ans": 1,
+       "ex": "真 + tính từ: thật là….",
+       "op": [
+        "hěn",
+        "zhēn",
+        "huì"
+       ],
+       "zh": "你的电脑＿＿好看！（đẹp thật!）",
+       "qp": "Nǐ de diànnǎo ＿＿ hǎokàn!"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Ôn Bài 4: chọn đúng",
+     "k": "Ôn Bài 4",
+     "go": "Bài 4: Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "没有",
+        "不有",
+        "不是"
+       ],
+       "ans": 0,
+       "ex": "Phủ định của 有 là 没有.",
+       "op": [
+        "méiyǒu",
+        "bù yǒu",
+        "bú shì"
+       ],
+       "zh": "我＿＿哥哥。",
+       "qp": "Wǒ ＿＿ gēge."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "个",
+        "口",
+        "岁"
+       ],
+       "ans": 1,
+       "ex": "Người trong nhà dùng 口.",
+       "op": [
+        "gè",
+        "kǒu",
+        "suì"
+       ],
+       "zh": "我家有四＿＿人。",
+       "qp": "Wǒ jiā yǒu sì ＿＿ rén."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "几岁",
+        "多少",
+        "多大"
+       ],
+       "ans": 2,
+       "ex": "Người lớn hỏi 多大.",
+       "op": [
+        "jǐ suì",
+        "duōshao",
+        "duō dà"
+       ],
+       "zh": "你妈妈今年＿＿？",
+       "qp": "Nǐ māma jīnnián ＿＿?"
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "星期三",
+        "今天",
+        "十月一号"
+       ],
+       "ans": "今天十月一号星期三",
+       "ap": "Jīntiān shí yuè yī hào, xīngqīsān.",
+       "ex": "Tháng → ngày → thứ.",
+       "as": "今天十月一号，星期三。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "会",
+        "她",
+        "饺子",
+        "做"
+       ],
+       "ans": "她会做饺子",
+       "ap": "Tā huì zuò jiǎozi.",
+       "ex": "S + 会 + V + O.",
+       "as": "她会做饺子。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "好看",
+        "真",
+        "你的电脑"
+       ],
+       "ans": "你的电脑真好看",
+       "ap": "Nǐ de diànnǎo zhēn hǎokàn!",
+       "ex": "真 + tính từ.",
+       "as": "你的电脑真好看！"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "我",
+        "两个",
+        "有",
+        "孩子"
+       ],
+       "ans": "我有两个孩子",
+       "ap": "Wǒ yǒu liǎng gè háizi.",
+       "ex": "Ôn Bài 4: 有 + số + 个 + N.",
+       "as": "我有两个孩子。"
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "liu",
+    "wyx",
+    "yang"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "电脑",
+       "pic": {
+        "img": "media/5/ws-diannao.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "电脑 diànnǎo: máy tính."
+      },
+      {
+       "type": "ltf",
+       "w": "饺子",
+       "pic": {
+        "img": "media/5/h-miantiaor.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 饺子 (sủi cảo); ảnh là 面条儿 (mì)."
+      },
+      {
+       "type": "ltf",
+       "w": "喜欢",
+       "pic": {
+        "img": "media/5/h-xihuan.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "喜欢 xǐhuan: thích."
+      },
+      {
+       "type": "ltf",
+       "w": "休息",
+       "pic": {
+        "img": "media/5/ws-zuofan.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 休息 (nghỉ); ảnh là 做饭 (nấu ăn)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "yang",
+         "t": "我会做一些菜。",
+         "p": "Wǒ huì zuò yìxiē cài.",
+         "au": "media/5/sk/72a0f681c5.mp3"
+        }
+       ],
+       "zh": "我会做一些菜。",
+       "p": "Wǒ huì zuò yìxiē cài.",
+       "opts": [
+        {
+         "img": "media/5/h-diannao.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-cai.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-xiuxi.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "菜 cài: món ăn.",
+       "au": "media/5/sk/72a0f681c5.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "今天星期日。",
+         "p": "Jīntiān xīngqīrì.",
+         "au": "media/5/sk/f1e8f2e943.mp3"
+        }
+       ],
+       "zh": "今天星期日。",
+       "p": "Jīntiān xīngqīrì.",
+       "opts": [
+        {
+         "img": "media/5/h-xingqiri.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/ws-xingqiyi.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-xiaban.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "星期日: Chủ nhật (SUNDAY).",
+       "au": "media/5/sk/f1e8f2e943.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "这是我的新电脑。",
+         "p": "Zhè shì wǒ de xīn diànnǎo.",
+         "au": "media/5/sk/7db47b7cf6.mp3"
+        }
+       ],
+       "zh": "这是我的新电脑。",
+       "p": "Zhè shì wǒ de xīn diànnǎo.",
+       "opts": [
+        {
+         "img": "media/5/h-jiaozi.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-xin.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/ws-diannao.webp",
+         "fit": 1,
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "电脑: máy tính.",
+       "au": "media/5/sk/7db47b7cf6.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu hỏi, chọn câu trả lời",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "我会做。",
+        "今天9月8号。",
+        "下班。"
+       ],
+       "ans": 1,
+       "ex": "今天几号？→ 今天9月8号。",
+       "op": [
+        "Wǒ huì zuò.",
+        "Jīntiān jiǔ yuè bā hào.",
+        "Xiàbān."
+       ],
+       "au": "media/5/k1-1.mp3",
+       "al": "Nghe câu hỏi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "星期日。",
+        "是的。",
+        "我会做。"
+       ],
+       "ans": 2,
+       "ex": "你会做饭吗？→ 我会做。",
+       "op": [
+        "Xīngqīrì.",
+        "Shì de.",
+        "Wǒ huì zuò."
+       ],
+       "au": "media/5/k2-1.mp3",
+       "al": "Nghe câu hỏi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "星期日。",
+        "9月8号。",
+        "我会做面条儿。"
+       ],
+       "ans": 0,
+       "ex": "星期几？→ 星期日。",
+       "op": [
+        "Xīngqīrì.",
+        "Jiǔ yuè bā hào.",
+        "Wǒ huì zuò miàntiáor."
+       ],
+       "au": "media/5/k1-3.mp3",
+       "al": "Nghe câu hỏi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "今天我休息。",
+        "是的，是我的新电脑。",
+        "我会做一些菜。"
+       ],
+       "ans": 1,
+       "ex": "这是你的新电脑吗？→ 是的，是我的新电脑。",
+       "op": [
+        "Jīntiān wǒ xiūxi.",
+        "Shì de, shì wǒ de xīn diànnǎo.",
+        "Wǒ huì zuò yìxiē cài."
+       ],
+       "au": "media/5/k3-3.mp3",
+       "al": "Nghe câu hỏi"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "下班",
+        "休息",
+        "做饭"
+       ],
+       "ans": 0,
+       "ex": "下班 xiàbān: tan làm.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "xiàbān",
+        "xiūxi",
+        "zuò fàn"
+       ],
+       "pic": {
+        "img": "media/5/h-xiaban.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "菜",
+        "饺子",
+        "面条儿"
+       ],
+       "ans": 2,
+       "ex": "面条儿 miàntiáor: mì.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "cài",
+        "jiǎozi",
+        "miàntiáor"
+       ],
+       "pic": {
+        "img": "media/5/h-miantiaor.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "新",
+        "它",
+        "好看"
+       ],
+       "ans": 1,
+       "ex": "它 tā: nó (con chó).",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "xīn",
+        "tā",
+        "hǎokàn"
+       ],
+       "pic": {
+        "img": "media/5/h-ta.webp",
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "几",
+        "号",
+        "星期"
+       ],
+       "ans": 2,
+       "ex": "星期 + 几: thứ mấy.",
+       "op": [
+        "jǐ",
+        "hào",
+        "xīngqī"
+       ],
+       "zh": "今天＿＿几？",
+       "qp": "Jīntiān ＿＿ jǐ?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "会",
+        "是",
+        "有"
+       ],
+       "ans": 0,
+       "ex": "会 + V: biết làm gì.",
+       "op": [
+        "huì",
+        "shì",
+        "yǒu"
+       ],
+       "zh": "你＿＿做饺子吗？",
+       "qp": "Nǐ ＿＿ zuò jiǎozi ma?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "一些",
+        "一个",
+        "几"
+       ],
+       "ans": 0,
+       "ex": "一些 + 菜: một vài món.",
+       "op": [
+        "yìxiē",
+        "yí gè",
+        "jǐ"
+       ],
+       "zh": "我会做＿＿菜。",
+       "qp": "Wǒ huì zuò ＿＿ cài."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "好看",
+        "新",
+        "喜欢"
+       ],
+       "ans": 2,
+       "ex": "很 + 喜欢 + O.",
+       "op": [
+        "hǎokàn",
+        "xīn",
+        "xǐhuan"
+       ],
+       "zh": "我很＿＿做饭。",
+       "qp": "Wǒ hěn ＿＿ zuò fàn."
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "今天几月几号？",
+         "十月一号。"
+        ],
+        [
+         "你会做什么？",
+         "我会做面条儿。"
+        ],
+        [
+         "同乐，下班吗？",
+         "下班。"
+        ],
+        [
+         "你的电脑真好看！",
+         "我也很喜欢它。"
+        ]
+       ],
+       "pp": [
+        [
+         "Jīntiān jǐ yuè jǐ hào?",
+         "Shí yuè yī hào."
+        ],
+        [
+         "Nǐ huì zuò shénme?",
+         "Wǒ huì zuò miàntiáor."
+        ],
+        [
+         "Tónglè, xiàbān ma?",
+         "Xiàbān."
+        ],
+        [
+         "Nǐ de diànnǎo zhēn hǎokàn!",
+         "Wǒ yě hěn xǐhuan tā."
+        ]
+       ],
+       "ex": "几月几号 / 会做什么 / 下班吗 / khen → đáp."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "note": "Sắp xếp thẻ thành câu; gõ chữ Hán.",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "休息",
+        "今天",
+        "我"
+       ],
+       "ans": "今天我休息",
+       "ap": "Jīntiān wǒ xiūxi.",
+       "ex": "Thời gian + chủ ngữ + động từ.",
+       "as": "今天我休息。",
+       "alt": [
+        "我今天休息"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "做",
+        "会",
+        "你",
+        "饭吗"
+       ],
+       "ans": "你会做饭吗",
+       "ap": "Nǐ huì zuò fàn ma?",
+       "ex": "S + 会 + V + 吗？",
+       "as": "你会做饭吗？"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Hôm nay là Chủ nhật.",
+       "model": "今天星期天。",
+       "mp": "Jīntiān xīngqītiān.",
+       "keys": [
+        [
+         "今天"
+        ],
+        [
+         "星期天",
+         "星期日"
+        ]
+       ],
+       "ex": "Câu vị ngữ danh từ."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Mẹ tôi biết làm sủi cảo.",
+       "model": "我妈妈会做饺子。",
+       "mp": "Wǒ māma huì zuò jiǎozi.",
+       "keys": [
+        [
+         "妈妈"
+        ],
+        [
+         "会"
+        ],
+        [
+         "饺子"
+        ]
+       ],
+       "ex": "S + 会 + V + O."
+      },
+      {
+       "type": "rq",
+       "zh": "你会做饭吗？",
+       "p": "Nǐ huì zuò fàn ma?",
+       "model": "我会做饭。",
+       "mp": "Wǒ huì zuò fàn.",
+       "keys": [
+        [
+         "会"
+        ]
+       ],
+       "forbid": [
+        "吗"
+       ],
+       "ex": "Trả lời thật: 我会做饭。/ 我不会做饭。"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
