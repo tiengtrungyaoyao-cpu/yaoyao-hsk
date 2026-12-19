@@ -28,7 +28,7 @@ LEX.update({
  '今年': 'jīnnián', '女儿': "nǚ'ér", '儿子': 'érzi', '孩子': 'háizi', '是': 'shì', '你': 'nǐ', '我': 'wǒ', '这': 'zhè', '这是': 'zhè shì', '几': 'jǐ',
  '大': 'dà', '多大': 'duō dà', '一': 'yī', '二': 'èr', '三': 'sān', '四': 'sì', '五': 'wǔ', '六': 'liù', '七': 'qī', '八': 'bā', '九': 'jiǔ', '十': 'shí',
  '岁': 'suì', '个': 'gè', '口': 'kǒu', '人': 'rén', '新同学': 'xīn tóngxué', '新老师': 'xīn lǎoshī', '真忙': 'zhēn máng', '真好': 'zhēn hǎo',
- '真好看': 'zhēn hǎokàn', '很好看': 'hěn hǎokàn', '喜欢它': 'xǐhuan tā', '做菜': 'zuò cài', '会做': 'huì zuò', '想': 'xiǎng',
+ '真好看': 'zhēn hǎokàn', '很好看': 'hěn hǎokàn', '喜欢它': 'xǐhuan tā', '做菜': 'zuò cài', '会做': 'huì zuò', '想': 'xiǎng', '包子': 'bāozi', '炒饭': 'chǎofàn', '米饭': 'mǐfàn', '鸡蛋汤': 'jīdàn tāng', '鸡蛋': 'jīdàn', '汤': 'tāng',
 })
 REVIEW_TITLE = 'Ôn tập · 复习 Bài 4'
 R = lambda a, b: (a, b)
@@ -471,6 +471,16 @@ out.append(bo_thu([('饭', '饣 + 反', '→ fàn'), ('饺', '饣 + 交', '→ j
                   '饣: ăn uống (饭, 饺) · 亻: người (休, 做)'))
 out.append(tap_viet([('休', 'xiū', '休息', '今天我休息。'), ('饭', 'fàn', '做饭', '我会做饭。'), ('菜', 'cài', '做菜', '我会做一些菜。'),
                      ('新', 'xīn', '新电脑', '这是我的新电脑。')]))
+# từ vựng mở rộng theo chủ đề: MÓN ĂN (cô chọn 19/12/2026). Ảnh media/5/mr-<tên>.webp — chưa có thì tạm YAOYAO (chờ cô gửi ảnh)
+MON = [('米饭', 'mǐfàn', 'cơm', 'mifan'), ('包子', 'bāozi', 'bánh bao', 'baozi'), ('炒饭', 'chǎofàn', 'cơm rang', 'chaofan'), ('馒头', 'mántou', 'màn thầu', 'mantou'),
+       ('鸡蛋', 'jīdàn', 'trứng gà', 'jidan'), ('汤', 'tāng', 'canh, súp', 'tang'), ('苹果', 'píngguǒ', 'quả táo', 'pingguo'), ('面包', 'miànbāo', 'bánh mì', 'mianbao')]
+_mi = lambda f: f'mr-{f}.webp' if os.path.exists(CB + M + f'mr-{f}.webp') else 'nv-yaoyao.webp'
+out.append(ext_cards('Từ vựng mở rộng · Món ăn (1/2)', [(h, p, m, _mi(f)) for h, p, m, f in MON[:4]]))
+out.append(ext_cards('Từ vựng mở rộng · Món ăn (2/2)', [(h, p, m, _mi(f)) for h, p, m, f in MON[4:]]))
+out.append(speak_slide('Từ vựng mở rộng · Món ăn', 'Nói một câu', 'Dùng món ăn vừa học, nói em biết nấu món gì, thích món gì.',
+                       [('我会做炒饭。', 'Tôi biết làm cơm rang.'), ('我妈妈会做包子。', 'Mẹ tôi biết làm bánh bao.'),
+                        ('我很喜欢鸡蛋汤。', 'Tôi rất thích canh trứng.'), ('星期天我做米饭和一些菜。', 'Chủ nhật tôi nấu cơm và vài món.')],
+                       box_title='Câu mẫu', rh=12.4, y0=26.0, zsz=30))
 # 8. tổng kết, 生词表, BTVN, tạm biệt
 out.append(tong_ket(SACH1, SACH2 + SACH3, [('年 → 月 → 日/号 → 星期', '今天九月八号，星期日。'), ('S + N (名词谓语句)', '今天星期日。'),
                                           ('S + 会 / 不会 + V', '我会做饭。')], 'Bài khóa 1', 'Bài 2–3', ' '))
