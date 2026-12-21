@@ -1,0 +1,903 @@
+{
+ "lesson": "2",
+ "title": "我叫李文 · Mình tên là Lý Văn",
+ "giangDuong": {
+  "source": "Bài 2 (PPT vàng của cô)",
+  "slides": "slides-2.json"
+ },
+ "vocab": [
+  {
+   "h": "请问",
+   "p": "qǐngwèn",
+   "m": "xin hỏi",
+   "a": "media/2/w-qingwen.mp3"
+  },
+  {
+   "h": "你",
+   "p": "nǐ",
+   "m": "bạn, anh, chị, em...",
+   "a": "media/2/w-ni.mp3"
+  },
+  {
+   "h": "叫",
+   "p": "jiào",
+   "m": "gọi là, tên là",
+   "a": "media/2/w-jiao.mp3"
+  },
+  {
+   "h": "什么",
+   "p": "shénme",
+   "m": "gì, cái gì",
+   "a": "media/2/w-shenme.mp3"
+  },
+  {
+   "h": "名字",
+   "p": "míngzi",
+   "m": "tên",
+   "a": "media/2/w-mingzi.mp3"
+  },
+  {
+   "h": "我",
+   "p": "wǒ",
+   "m": "tôi, mình...",
+   "a": "media/2/w-wo.mp3"
+  },
+  {
+   "h": "不",
+   "p": "bù",
+   "m": "không",
+   "a": "media/2/w-bu.mp3"
+  },
+  {
+   "h": "是",
+   "p": "shì",
+   "m": "là",
+   "a": "media/2/w-shi.mp3"
+  },
+  {
+   "h": "对不起",
+   "p": "duìbuqǐ",
+   "m": "xin lỗi",
+   "a": "media/2/w-duibuqi.mp3"
+  },
+  {
+   "h": "没关系",
+   "p": "méi guānxi",
+   "m": "không sao",
+   "a": "media/2/w-meiguanxi.mp3"
+  },
+  {
+   "h": "没事",
+   "p": "méishì",
+   "m": "không sao",
+   "a": "media/2/w-meishi.mp3"
+  },
+  {
+   "h": "很",
+   "p": "hěn",
+   "m": "rất",
+   "a": "media/2/w-hen.mp3"
+  },
+  {
+   "h": "高兴",
+   "p": "gāoxìng",
+   "m": "vui, vui vẻ",
+   "a": "media/2/w-gaoxing.mp3"
+  },
+  {
+   "h": "认识",
+   "p": "rènshi",
+   "m": "quen, làm quen",
+   "a": "media/2/w-renshi.mp3"
+  },
+  {
+   "h": "也",
+   "p": "yě",
+   "m": "cũng",
+   "a": "media/2/w-ye.mp3"
+  },
+  {
+   "h": "王一飞",
+   "p": "Wáng Yīfēi",
+   "m": "Vương Nhất Phi (tên người)",
+   "a": "media/2/w-wangyifei.mp3"
+  },
+  {
+   "h": "陈天中",
+   "p": "Chén Tiānzhōng",
+   "m": "Trần Thiên Trung (tên người)",
+   "a": "media/2/w-chentianzhong.mp3"
+  },
+  {
+   "h": "安妮",
+   "p": "Ānní",
+   "m": "Annie (tên người)",
+   "a": "media/2/w-anni.mp3"
+  },
+  {
+   "h": "白家月",
+   "p": "Bái Jiāyuè",
+   "m": "Bạch Gia Nguyệt (tên người)",
+   "a": "media/2/w-baijiayue.mp3"
+  },
+  {
+   "h": "李文",
+   "p": "Lǐ Wén",
+   "m": "Lý Văn (tên người)",
+   "a": "media/2/w-liwen.mp3"
+  }
+ ],
+ "camNang": {
+  "vocab": [
+   [
+    "请问",
+    "qǐngwèn",
+    "xin hỏi",
+    "请问，你叫什么名字？"
+   ],
+   [
+    "你",
+    "nǐ",
+    "bạn, anh, chị, em...",
+    "你好，安妮！"
+   ],
+   [
+    "叫",
+    "jiào",
+    "gọi là, tên là",
+    "我叫李文。"
+   ],
+   [
+    "什么",
+    "shénme",
+    "gì, cái gì",
+    "你叫什么名字？"
+   ],
+   [
+    "名字",
+    "míngzi",
+    "tên",
+    "老师叫什么名字？"
+   ],
+   [
+    "我",
+    "wǒ",
+    "tôi, mình...",
+    "我叫陈天中。"
+   ],
+   [
+    "不",
+    "bù",
+    "không",
+    "我不是安妮。"
+   ],
+   [
+    "是",
+    "shì",
+    "là",
+    "我是白家月。"
+   ],
+   [
+    "对不起",
+    "duìbuqǐ",
+    "xin lỗi",
+    "对不起！"
+   ],
+   [
+    "没关系",
+    "méi guānxi",
+    "không sao",
+    "没关系！"
+   ],
+   [
+    "没事",
+    "méishì",
+    "không sao",
+    "没事，没事！"
+   ],
+   [
+    "很",
+    "hěn",
+    "rất",
+    "我很好。"
+   ],
+   [
+    "高兴",
+    "gāoxìng",
+    "vui, vui vẻ",
+    "我也很高兴。"
+   ],
+   [
+    "认识",
+    "rènshi",
+    "quen, làm quen",
+    "很高兴认识你。"
+   ],
+   [
+    "也",
+    "yě",
+    "cũng",
+    "我也是学生。"
+   ],
+   [
+    "王一飞",
+    "Wáng Yīfēi",
+    "Vương Nhất Phi (tên người)",
+    "王一飞是老师。"
+   ],
+   [
+    "陈天中",
+    "Chén Tiānzhōng",
+    "Trần Thiên Trung (tên người)",
+    "我叫陈天中。"
+   ],
+   [
+    "安妮",
+    "Ānní",
+    "Annie (tên người)",
+    "你好，安妮！"
+   ],
+   [
+    "白家月",
+    "Bái Jiāyuè",
+    "Bạch Gia Nguyệt (tên người)",
+    "我是白家月。"
+   ],
+   [
+    "李文",
+    "Lǐ Wén",
+    "Lý Văn (tên người)",
+    "你好！我叫李文。"
+   ]
+  ],
+  "gram": [
+   {
+    "t": "Trật tự cơ bản của câu: Chủ ngữ + Vị ngữ + Tân ngữ (S + V + O)",
+    "ex": [
+     [
+      "我叫陈天中。",
+      "Em tên là Trần Thiên Trung."
+     ],
+     [
+      "我是白家月。",
+      "Mình là Bạch Gia Nguyệt."
+     ],
+     [
+      "你叫什么名字？",
+      "Bạn tên là gì?"
+     ]
+    ],
+    "q": "Sắp xếp: 名字 / 你 / 什么 / 叫",
+    "a": "你叫什么名字？ — câu hỏi giữ nguyên trật tự S + V + O, 什么 đứng ở chỗ cần hỏi."
+   },
+   {
+    "t": "Biến điệu của “不”: bù → bú trước thanh 4",
+    "ex": [
+     [
+      "不好 bù hǎo",
+      "không tốt"
+     ],
+     [
+      "不是 bú shì",
+      "không phải"
+     ],
+     [
+      "我不是安妮。",
+      "Mình không phải là Annie."
+     ]
+    ],
+    "q": "不客气 đọc là bù kèqi hay bú kèqi?",
+    "a": "bú kèqi — 客 thanh 4 nên 不 đổi thành thanh 2."
+   },
+   {
+    "t": "Phó từ “也”: S + 也 + V / S + 也 + 很 + tính từ",
+    "ex": [
+     [
+      "我也是学生。",
+      "Tôi cũng là học sinh."
+     ],
+     [
+      "认识你我也很高兴。",
+      "Mình cũng rất vui được làm quen với bạn."
+     ]
+    ],
+    "q": "Câu nào đúng: 也我是学生 / 我也是学生 / 我是也学生?",
+    "a": "我也是学生。 — 也 đứng sau chủ ngữ, trước động từ."
+   }
+  ],
+  "keys": [
+   "Hỏi tên: 请问，你叫什么名字？ — Trả lời: 我叫……。",
+   "Xin lỗi: 对不起！ — Đáp: 没关系！/ 没事！",
+   "Làm quen: 很高兴认识你。 — 认识你我也很高兴。",
+   "“不” đứng TRƯỚC động từ / tính từ: 我不是安妮。",
+   "Họ tên người Trung Quốc = 姓 (họ) + 名 (tên): 王一飞 = 王 + 一飞."
+  ]
+ },
+ "loiDai": {
+  "onTap": {
+   "hopqua": [
+    {
+     "k": "chon",
+     "q": "Cô giáo vào lớp nói “同学们好！”. Cả lớp đáp lại thế nào?",
+     "opts": [
+      "老师好！",
+      "再见！",
+      "不客气！"
+     ],
+     "a": "老师好！",
+     "ap": "Lǎoshī hǎo!"
+    },
+    {
+     "k": "dich",
+     "q": "Em cảm ơn cô ạ!",
+     "a": "谢谢老师！",
+     "ap": "Xièxie lǎoshī!"
+    },
+    {
+     "k": "doc",
+     "q": "Đọc to: 大家好 · 不客气 · 同学们，再见！",
+     "a": "大家好 · 不客气 · 同学们，再见！",
+     "ap": "dàjiā hǎo · bú kèqi · tóngxuémen, zàijiàn!"
+    },
+    {
+     "k": "hoidap",
+     "q": "Đặt câu nói trước để bạn đáp lại: “不客气！”",
+     "a": "谢谢！",
+     "ap": "Xièxie!"
+    }
+   ]
+  },
+  "kantu": [
+   {
+    "img": "content/hsk-1/media/2/h-renshi.webp",
+    "opts": [
+     "认识",
+     "高兴",
+     "名字",
+     "什么"
+    ],
+    "ans": 0,
+    "fb": "认识  rènshi · quen, làm quen"
+   },
+   {
+    "img": "content/hsk-1/media/2/h-duibuqi.webp",
+    "opts": [
+     "请问",
+     "对不起",
+     "没关系",
+     "谢谢"
+    ],
+    "ans": 1,
+    "fb": "对不起  duìbuqǐ · xin lỗi"
+   },
+   {
+    "img": "content/hsk-1/media/2/h-gaoxing.webp",
+    "opts": [
+     "名字",
+     "认识",
+     "高兴",
+     "对不起"
+    ],
+    "ans": 2,
+    "fb": "高兴  gāoxìng · vui, vui vẻ"
+   },
+   {
+    "img": "content/hsk-1/media/2/h-mingzi.webp",
+    "opts": [
+     "什么",
+     "我",
+     "你",
+     "名字"
+    ],
+    "ans": 3,
+    "fb": "名字  míngzi · tên"
+   },
+   {
+    "img": "content/hsk-1/media/2/h-meiguanxi.webp",
+    "opts": [
+     "没关系",
+     "不客气",
+     "再见",
+     "请问"
+    ],
+    "ans": 0,
+    "fb": "没关系  méi guānxi · không sao"
+   },
+   {
+    "img": "content/hsk-1/media/2/h-jiao.webp",
+    "opts": [
+     "是",
+     "叫",
+     "也",
+     "很"
+    ],
+    "ans": 1,
+    "fb": "叫  jiào · gọi là, tên là"
+   },
+   {
+    "m": "xin hỏi",
+    "opts": [
+     "请问",
+     "什么",
+     "认识",
+     "叫"
+    ],
+    "ans": 0,
+    "fb": "请问  qǐngwèn · xin hỏi"
+   },
+   {
+    "m": "cũng",
+    "opts": [
+     "很",
+     "也",
+     "不",
+     "是"
+    ],
+    "ans": 1,
+    "fb": "也  yě · cũng"
+   },
+   {
+    "m": "rất",
+    "opts": [
+     "也",
+     "不",
+     "很",
+     "是"
+    ],
+    "ans": 2,
+    "fb": "很  hěn · rất"
+   },
+   {
+    "m": "tạm biệt (Bài 1)",
+    "opts": [
+     "谢谢",
+     "你好",
+     "不客气",
+     "再见"
+    ],
+    "ans": 3,
+    "fb": "Ôn Bài 1 · 再见  zàijiàn · tạm biệt"
+   },
+   {
+    "m": "bạn học (Bài 1)",
+    "opts": [
+     "老师",
+     "同学",
+     "学生",
+     "大家"
+    ],
+    "ans": 1,
+    "fb": "Ôn Bài 1 · 同学  tóngxué · bạn học"
+   }
+  ],
+  "qieshuiguo": [
+   {
+    "prompt": "你叫＿＿名字？",
+    "fruits": [
+     {
+      "t": "什么",
+      "f": "cam"
+     },
+     {
+      "t": "请问",
+      "f": "tao"
+     },
+     {
+      "t": "很",
+      "f": "kiwi"
+     },
+     {
+      "t": "也",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 0,
+    "fb": "你叫什么名字？"
+   },
+   {
+    "prompt": "A：对不起！　B：＿＿！",
+    "fruits": [
+     {
+      "t": "谢谢",
+      "f": "dao"
+     },
+     {
+      "t": "再见",
+      "f": "duahau"
+     },
+     {
+      "t": "没关系",
+      "f": "cam"
+     },
+     {
+      "t": "高兴",
+      "f": "tao"
+     }
+    ],
+    "ans": 2,
+    "fb": "没关系！"
+   },
+   {
+    "prompt": "认识你我＿＿很高兴。",
+    "fruits": [
+     {
+      "t": "不",
+      "f": "kiwi"
+     },
+     {
+      "t": "也",
+      "f": "chuoi"
+     },
+     {
+      "t": "是",
+      "f": "dao"
+     },
+     {
+      "t": "叫",
+      "f": "duahau"
+     }
+    ],
+    "ans": 1,
+    "fb": "认识你我也很高兴。"
+   },
+   {
+    "prompt": "我＿＿是安妮，我是白家月。",
+    "fruits": [
+     {
+      "t": "很",
+      "f": "tao"
+     },
+     {
+      "t": "也",
+      "f": "cam"
+     },
+     {
+      "t": "叫",
+      "f": "kiwi"
+     },
+     {
+      "t": "不",
+      "f": "dao"
+     }
+    ],
+    "ans": 3,
+    "fb": "我不是安妮，我是白家月。"
+   },
+   {
+    "prompt": "(Bài 1) Cô giáo vào lớp, chào cả lớp:",
+    "fruits": [
+     {
+      "t": "大家好",
+      "f": "duahau"
+     },
+     {
+      "t": "谢谢",
+      "f": "chuoi"
+     },
+     {
+      "t": "再见",
+      "f": "tao"
+     },
+     {
+      "t": "不客气",
+      "f": "cam"
+     }
+    ],
+    "ans": 0,
+    "fb": "大家好！"
+   },
+   {
+    "prompt": "(Bài 1) Học sinh chào cô giáo:",
+    "fruits": [
+     {
+      "t": "你们好",
+      "f": "kiwi"
+     },
+     {
+      "t": "您好",
+      "f": "dao"
+     },
+     {
+      "t": "再见",
+      "f": "cam"
+     },
+     {
+      "t": "谢谢",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 1,
+    "fb": "老师，您好！"
+   },
+   {
+    "prompt": "(Bài 1) Bạn nói “谢谢！”, em đáp:",
+    "fruits": [
+     {
+      "t": "谢谢",
+      "f": "tao"
+     },
+     {
+      "t": "你好",
+      "f": "duahau"
+     },
+     {
+      "t": "不客气",
+      "f": "kiwi"
+     },
+     {
+      "t": "再见",
+      "f": "dao"
+     }
+    ],
+    "ans": 2,
+    "fb": "不客气！"
+   },
+   {
+    "prompt": "(Bài 1) Tan học, em chào cô ra về:",
+    "fruits": [
+     {
+      "t": "你好",
+      "f": "chuoi"
+     },
+     {
+      "t": "谢谢",
+      "f": "cam"
+     },
+     {
+      "t": "大家好",
+      "f": "tao"
+     },
+     {
+      "t": "再见",
+      "f": "duahau"
+     }
+    ],
+    "ans": 3,
+    "fb": "老师，再见！"
+   }
+  ],
+  "guoqiao": [
+   {
+    "tiles": [
+     "我",
+     "叫",
+     "李文"
+    ],
+    "p": "Wǒ jiào Lǐ Wén.",
+    "vi": "Mình tên là Lý Văn."
+   },
+   {
+    "tiles": [
+     "你",
+     "叫",
+     "什么",
+     "名字"
+    ],
+    "p": "Nǐ jiào shénme míngzi?",
+    "vi": "Bạn tên là gì?"
+   },
+   {
+    "tiles": [
+     "我",
+     "不是",
+     "安妮"
+    ],
+    "p": "Wǒ bú shì Ānní.",
+    "vi": "Mình không phải là Annie."
+   },
+   {
+    "tiles": [
+     "我",
+     "也",
+     "是",
+     "学生"
+    ],
+    "p": "Wǒ yě shì xuésheng.",
+    "vi": "Mình cũng là học sinh."
+   },
+   {
+    "tiles": [
+     "很",
+     "高兴",
+     "认识",
+     "你"
+    ],
+    "p": "Hěn gāoxìng rènshi nǐ.",
+    "vi": "Rất vui được làm quen với bạn."
+   }
+  ]
+ },
+ "homework": {
+  "parts": [
+   {
+    "t": "Phần 1 · Sắp xếp các từ sau thành câu hoàn chỉnh",
+    "note": "Chạm các thẻ theo thứ tự.",
+    "items": [
+     {
+      "id": "q1",
+      "type": "order",
+      "q": "(1)",
+      "tiles": [
+       "叫",
+       "我",
+       "陈天中"
+      ],
+      "a": "我叫陈天中",
+      "ex": "我叫陈天中。"
+     },
+     {
+      "id": "q2",
+      "type": "order",
+      "q": "(2)",
+      "tiles": [
+       "名字",
+       "你",
+       "什么",
+       "叫"
+      ],
+      "a": "你叫什么名字",
+      "ex": "你叫什么名字？"
+     },
+     {
+      "id": "q3",
+      "type": "order",
+      "q": "(3)",
+      "tiles": [
+       "不",
+       "我",
+       "是",
+       "王老师"
+      ],
+      "a": "我不是王老师",
+      "ex": "我不是王老师。"
+     },
+     {
+      "id": "q4",
+      "type": "order",
+      "q": "(4)",
+      "tiles": [
+       "很",
+       "认识",
+       "高兴",
+       "你"
+      ],
+      "a": "很高兴认识你",
+      "ex": "很高兴认识你。"
+     },
+     {
+      "id": "q5",
+      "type": "order",
+      "q": "(5)",
+      "tiles": [
+       "也",
+       "我",
+       "学生",
+       "是"
+      ],
+      "a": "我也是学生",
+      "ex": "我也是学生。"
+     }
+    ]
+   },
+   {
+    "t": "Phần 2 · Viết lại câu theo yêu cầu trong ngoặc (gõ chữ Hán)",
+    "items": [
+     {
+      "id": "q6",
+      "type": "text",
+      "q": "(1) 我是学生。（chuyển sang câu phủ định）",
+      "acc": [
+       "我不是学生"
+      ],
+      "ex": "我不是学生。 — Phủ định: 不 đứng trước 是."
+     },
+     {
+      "id": "q7",
+      "type": "text",
+      "q": "(2) 李文是学生。（dùng “也”, chủ ngữ là 陈天中）",
+      "acc": [
+       "陈天中也是学生"
+      ],
+      "ex": "陈天中也是学生。 — 也 đứng sau chủ ngữ, trước động từ."
+     },
+     {
+      "id": "q8",
+      "type": "text",
+      "q": "(3) 安妮不是老师。（dùng “也”, chủ ngữ là 我）",
+      "acc": [
+       "我也不是老师"
+      ],
+      "ex": "我也不是老师。 — 也 đứng trước 不: 我也不是老师。"
+     },
+     {
+      "id": "q9",
+      "type": "text",
+      "q": "(4) 我很高兴。（dùng “也”, chủ ngữ là 白家月）",
+      "acc": [
+       "白家月也很高兴"
+      ],
+      "ex": "白家月也很高兴。 — 也 đứng trước 很."
+     }
+    ]
+   },
+   {
+    "t": "Phần 3 · Viết phiên âm (chú ý biến điệu của 不)",
+    "note": "Gõ dấu thanh hoặc số (bu2 shi4).",
+    "items": [
+     {
+      "id": "q10",
+      "type": "py",
+      "q": "不是",
+      "acc": [
+       "bú shì",
+       "bu2 shi4",
+       "bushi",
+       "bú shi"
+      ],
+      "ex": "bú shì（不 trước thanh 4 → bú）"
+     },
+     {
+      "id": "q11",
+      "type": "py",
+      "q": "不好",
+      "acc": [
+       "bù hǎo",
+       "bu4 hao3"
+      ],
+      "ex": "bù hǎo"
+     },
+     {
+      "id": "q12",
+      "type": "py",
+      "q": "认识",
+      "acc": [
+       "rènshi",
+       "ren4shi",
+       "rèn shi",
+       "ren4 shi"
+      ],
+      "ex": "rènshi"
+     },
+     {
+      "id": "q13",
+      "type": "py",
+      "q": "对不起",
+      "acc": [
+       "duìbuqǐ",
+       "dui4buqi3",
+       "duì bu qǐ",
+       "dui4 bu qi3"
+      ],
+      "ex": "duìbuqǐ"
+     }
+    ]
+   },
+   {
+    "t": "Phần 4 · Viết đoạn tự giới thiệu",
+    "items": [
+     {
+      "id": "q14",
+      "type": "essay",
+      "q": "Đọc đoạn mẫu rồi viết đoạn tự giới thiệu của em (thay tên, giữ cấu trúc). Mẫu: 老师好！同学们好！我叫陈天中。我是学生。认识你们，我很高兴。",
+      "ex": "Tham khảo: 老师好！同学们好！我叫＿＿。我是学生。认识你们，我很高兴。"
+     }
+    ]
+   },
+   {
+    "t": "Phần 5 · Nộp trên Google Classroom",
+    "items": [
+     {
+      "id": "q15",
+      "type": "photo",
+      "q": "Quay video tự giới thiệu: 大家好！我叫……。我是学生。很高兴认识你们！"
+     },
+     {
+      "id": "q16",
+      "type": "photo",
+      "q": "BT SBT bài 2: làm vào sách, chụp ảnh nộp."
+     }
+    ]
+   }
+  ]
+ }
+}
