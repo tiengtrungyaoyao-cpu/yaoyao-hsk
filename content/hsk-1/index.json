@@ -129,6 +129,10 @@
   "5": {
    "title": "今天我休息 · Hôm nay anh được nghỉ",
    "file": "5.json"
+  },
+  "6": {
+   "title": "你的手机号是多少？ · Số điện thoại di động của bạn là bao nhiêu?",
+   "file": "6.json"
   }
  }
 }

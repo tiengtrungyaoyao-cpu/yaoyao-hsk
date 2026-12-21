@@ -741,7 +741,7 @@ def pic_fill(title, label, ins, items):
                 rows[-1].append((t, True)); wcur += need
             else:
                 for ch in t:
-                    if wcur + tw(ch, sz) > maxw: rows.append([]); wcur = 0
+                    if wcur + tw(ch, sz) > maxw and ch not in '，。？！、；：': rows.append([]); wcur = 0
                     if rows[-1] and not rows[-1][-1][1]: rows[-1][-1] = (rows[-1][-1][0] + ch, False)
                     else: rows[-1].append((ch, False))
                     wcur += tw(ch, sz)
@@ -1006,7 +1006,7 @@ def finish(out):
             continue
         dst = f'm{sub}-{f}'; sp = src_of(sub, f)
         if sp is None: print('!! không tìm thấy', sub, f); bad += 1; continue
-        shutil.copy(sp, CB + M + dst)
+        if os.path.abspath(sp) != os.path.abspath(CB + M + dst): shutil.copy(sp, CB + M + dst)
         js = js.replace(f'"{kind}/{sub}/{f}"' if kind == 'media' else f'"mau{sub}/{f}"', f'"{M}{dst}"')
     open(P, 'w').write(js)
     print(f'HSK 2 · Bài {KEY}:', len(out), 'slide')
