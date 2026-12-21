@@ -719,20 +719,21 @@ def proper_slide(h):
 
 
 def pic_fill(title, label, ins, items):
-    """Nhìn tranh hoàn thành câu (2×2): items = [(ảnh, trước, đáp án, sau)] — tranh hiện sẵn, bấm hiện đáp án trong chỗ trống."""
+    """Nhìn tranh hoàn thành câu (2×2): items = [(ảnh, trước, đáp án, sau)] hoặc nhiều chỗ trống (ảnh, chữ, đáp án, chữ, đáp án, chữ) — tranh hiện sẵn, bấm hiện đáp án trong chỗ trống."""
     s = base(title, 'sc', tabs=False)
     instr(s, label, ins)
     W, H, G = 44.5, 35.0, 2.0
-    for k, (img, a, ans, b) in enumerate(items):
+    for k, it in enumerate(items):
+        img, segs = it[0], list(it[1:])
         r, c = divmod(k, 2); x = 4.5 + c * (W + G); y = 26.5 + r * (H + 1.8)
         s['els'].append(BOX(x, y, W, H, CREAM, '#e6d3a6', 0.06, n='Khung tranh'))
         s['els'].append(IMG(M + img, x + 1.0, y + 1.2, 17.0, H - 2.4, n='Tranh'))
         sz = 26.0; xa = x + 19.0; yy = y + H / 2 - 4.5
-        line = a + ans + b
+        line = ''.join(segs)
         while tw(line, sz) > (W - 20.5) * 9.6 * 2 and sz > 17: sz -= 1
         # chia 2 dòng nếu dài
         maxw = (W - 20.5) * 9.6
-        parts = [(a, False), (ans, True), (b, False)]
+        parts = [(t, j % 2 == 1) for j, t in enumerate(segs)]
         rows, cur, wcur = [[]], 0, 0.0
         for t, isans in parts:
             if isans:

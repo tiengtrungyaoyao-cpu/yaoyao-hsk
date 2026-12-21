@@ -317,12 +317,14 @@ def fill_multi(title, label, ins, opts, items, grammar=False):
         lab = f'{"ABCDEFG"[k]}  {o}'; w = X(tw(lab, 27.0) + 26)
         s['els'] += [BOX(x, 27.6, w, 8.2, CREAM, GOLD, 0.5, n='Lựa chọn'), T(x, 27.6, w, 8.2, [[run(lab, 27.0, GOLD, 'KaiTi')]], al='ctr')]
         x += w + 1.8
-    n = len(items); top = 39.5; step = min(12.5, (93.0 - top) / n); sz = 32.0
+    nl = sum(1 + segs.count('|') for segs in items); top = 39.5; step = min(12.5, (93.0 - top) / nl); sz = 32.0
+    y = top - step
     for k, segs in enumerate(items):
-        y = top + k * step
+        y += step
         s['els'].append(T(6.8, y, 5.3, 9.0, f'{k + 1}.', sz, GOLD, 'Calibri', n='Số'))
         xa = 12.1; ids = []
         for j, t in enumerate(segs):
+            if t == '|': y += step; xa = 12.1; continue  # xuống dòng (ở vị trí chữ)
             if j % 2 == 0:
                 if t: s['els'].append(T(xa, y, X(tw(t, sz)) + 0.4, 9.0, [[run(t, sz, INK, 'KaiTi')]], wrap=False)); xa += X(tw(t, sz)) + 0.4
             else:
@@ -503,9 +505,9 @@ out += bk('Đọc phân vai · Bài khóa 3', BK3, K3, (3,))
 # 7. LUYỆN TẬP
 out.append(fill_multi('Bài tập tổng hợp · 综合练习', '选词填空', 'Chọn từ thích hợp điền vào chỗ trống.', ['多少', '买', '米饭', '坐', '去'],
                       [['我想', '去', '超市', '买', '牛奶。'], ['我们', '坐', '出租车去西安饭店吃晚饭。'], ['妈妈：你想吃什么？　孩子：我想吃', '米饭', '。'],
-                       ['老师：你的手机号是', '多少', '？']]))
+                       ['老师：你的手机号是', '多少', '？', '|', '学生：我的手机号是13126975002。']]))
 out.append(pic_fill('Bài tập tổng hợp · 综合练习', '看图说话', 'Dùng từ và điểm ngữ pháp của bài, miêu tả các tranh (bấm để xem gợi ý).',
-                    [('mt-1.webp', '她的', '手机号', '是多少？'), ('mt-2.webp', '我想', '去超市买', '牛奶。'),
+                    [('mt-1.webp', '她的', '手机号', '是多少？'), ('mt-2.webp', '我想', '去', '超市', '买', '牛奶。'),
                      ('mt-3.webp', '王一雪想', '坐出租车', '去超市。'), ('mt-4.webp', '这些包子非常', '好吃', '。')]))
 out.append(pair_slide('Luyện tập bài khóa', 'Luyện nói theo cặp', 'Hai người một nhóm, hỏi đáp theo tình hình thực tế:',
                       'Hỏi số điện thoại di động của bạn:', '你的手机号是多少？', 'Số điện thoại di động của bạn là bao nhiêu?'))
