@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Tạo âm thanh đọc cho bài luyện kỹ năng (content/hsk-2/skills-<N>.json).
+"""Tạo âm thanh đọc cho bài luyện kỹ năng (content/<sách>/skills-<N>.json — dùng chung web Boya và web HSK).
 
 Cách dùng:
-    python3 tools/skills_audio.py content/hsk-2/skills-1.json
+    python3 tools/skills_audio.py content/boya-1/skills-1.json
 
 Cần mô hình đọc tiếng Trung (Matcha zh-baker của sherpa-onnx + vocoder vocos, không để trong repo):
     pip install --break-system-packages sherpa-onnx soundfile
@@ -15,13 +15,13 @@ Kiểm tra lại bằng nhận dạng giọng nói (paraformer-zh-small) trướ
 
 Mỗi câu thoại ("tts": [{"s": nhân vật, "t": câu}]) thành một tệp mp3 trong media/<bài>/sk/,
 tên tệp là mã băm của giọng + câu nên chạy lại không tạo trùng. Giọng lấy từ cast[nhân vật].v:
-F (nữ), F2 (nữ cao hơn), M (nam), M2 (nam trẻ). Kết quả ghi "au" vào JSON.
+F (nữ), F2 (nữ cao hơn), F3 (nữ trẻ, 中村), M (nam), M2 (nam trẻ). Kết quả ghi "au" vào JSON.
 """
 import hashlib, json, os, subprocess, sys
 
 TTS_DIR = os.environ.get('TTS_DIR', '/tmp/tts/matcha-icefall-zh-baker/')
 VOCODER = os.environ.get('TTS_VOCODER', '/tmp/tts/vocos-22khz-univ.onnx')
-VOICE = {'F': 1.0, 'F2': 1.07, 'M': 0.80, 'M2': 0.87}
+VOICE = {'F': 1.0, 'F2': 1.07, 'F3': 1.04, 'M': 0.80, 'M2': 0.87}
 _tts = None
 
 
@@ -40,9 +40,20 @@ def engine():
     return _tts
 
 
+DIG = dict(zip('0123456789', '零幺二三四五六七八九'))
+
+
+def doc_so(text):
+    """Dãy số (số phòng, số điện thoại, tuyến xe 3 chữ số trở lên) đọc TỪNG chữ số, 1 = 幺 yāo (Bài 8, 19/12/2026);
+    số 1–2 chữ số (21路, 5号楼) để máy đọc như số đếm."""
+    import re
+    return re.sub(r'\d{3,}', lambda m: ''.join(DIG[c] for c in m.group()), text)
+
+
 def synth(text, voice, out_mp3):
     import soundfile as sf
-    a = engine().generate(text.replace('——', '，').replace('谁', '誰'), sid=0, speed=0.85)  # máy đọc nuốt chữ 谁 → đọc 誰
+    # 谁 trong câu bị máy đọc nuốt mất; viết dạng phồn thể 誰 thì đọc rõ (kiểm ASR 12/12/2026)
+    a = engine().generate(doc_so(text).replace('——', '，').replace('谁', '誰'), sid=0, speed=0.85)
     wav = out_mp3[:-4] + '.wav'
     sf.write(wav, a.samples, a.sample_rate)
     f = VOICE.get(voice, 1.0)
@@ -78,7 +89,7 @@ def main(path):
     def line_file(line):
         nonlocal made
         if line.get('au') and '/sk/' not in line['au'] and os.path.exists(os.path.join(base, line['au'])):
-            return line['au']          # âm thật của sách (k1-1.mp3, w-*.mp3…) thì giữ nguyên
+            return line['au']          # âm thật của sách (k1-1.mp3, w-*.mp3…) thì giữ nguyên (web HSK, 14/12/2026)
         v = cast.get(line.get('s'), {}).get('v', 'F')
         h = hashlib.sha1((v + '|' + line['t']).encode()).hexdigest()[:10]
         rel = f'media/{n}/sk/{h}.mp3'
@@ -103,7 +114,7 @@ def main(path):
             for it in part['items']:
                 if 'tts' in it:
                     it['au'] = group(it['tts'])
-                if 'lines' in it:
+                if 'lines' in it and it.get('type') != 'seq':
                     it['au'] = group(it['lines'])
                 if isinstance(it.get('q'), dict):
                     it['q']['au'] = line_file(it['q'])

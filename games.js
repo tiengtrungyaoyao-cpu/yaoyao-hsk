@@ -536,7 +536,7 @@
     var L = newSet(n, ok, curX).filter(function (g) { return GAMES[g]; });
     var nw = L.length ? '<div class="gm-cards">' + L.map(function (g) { return card(g, 'cur'); }).join('') + '</div>' : none;
     return '<form class="gm-join" id="gmJoin"><div><b>Vào phòng chơi</b><span>Nhập mã phòng cô đưa trên màn chiếu</span></div><input id="gmCode" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="Mã 4 số" aria-label="Mã phòng" required><button class="btn jade" type="submit">Vào phòng</button></form>' +
-      grp('复习 · Ôn tập', (prevLabel || 'bài trước') + ' · 1 trò', rev) + grp('新课 · Bài mới', C.LS(n) + ' · 2 trò', nw);
+      grp('复习 · Ôn tập', (/^r\d$/.test(String(n)) ? 'Ôn ngữ pháp cả chặng' : (prevLabel || 'bài trước')) + ' · 1 trò', rev) + grp(/^r\d$/.test(String(n)) ? '复习 · Ôn tổng hợp' : '新课 · Bài mới', C.LS(n) + ' · ' + (L.length || 2) + ' trò', nw);
   }
 
   window.YaoGames = {

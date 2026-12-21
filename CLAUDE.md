@@ -133,3 +133,14 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 ## Thử nghiệm
 - Chạy thử: `python3 build.py && cd dist && python3 -m http.server 8000`, chụp bằng Playwright.
 - Không có Supabase thì web chạy chế độ offline (`CLOUD=false`), lưu localStorage.
+
+## Đồng bộ hai web (cô yêu cầu 21/12/2026: "đối chiếu và lưu các thay đổi gần đây của cả hai web giống nhau")
+- Các tệp khung DÙNG CHUNG, giữ GIỐNG HỆT nhau ở 瑶瑶书院 (yaoyao-shuyuan) và 瑶瑶仙门 (yaoyao-hsk), chỉ khác dòng tiêu đề đầu tệp: `presenter.js` (vòng quay, đồng hồ đếm ngược, giấy ô, xếp câu `ord`, trắc nghiệm `mcq` trên slide), `games.js`/`games.css` (nhãn bài ôn tập r1–r3), `play.js`/`play.css`, `skills.js`/`skills.css` (hợp nhất: Khoa Cử chế độ thi `test`, dạng mc/tr/rw/seq/ask/card/scene của Boya + mcq, ảnh thật `pic:{img}` không kèm nhân vật, bảng kết quả theo phần khi part có `k`, `noPy`, passage nhiều người nói, order `as`/`alt`, chat có `q` của HSK), `tools/skills_audio.py` (đọc dãy số từng chữ số 1 = yāo, giọng F3, giữ âm sách `au` không nằm trong `/sk/`), `tools/kiem_am.py` (web HSK chạy với `YY_BOOK_DIR=content/hsk-1`). Sửa ở web nào thì chép NGAY sang web kia trong cùng lần làm.
+- `page.html` (phần chung đã thống nhất 21/12/2026): web HSK có thêm Quên mật khẩu / Đổi mật khẩu / Đặt lại MK cho học viên + bảng yêu cầu đặt lại ở trang giáo viên (dùng chung `supabase/8-dat-lai-mat-khau.sql` của web Boya), `OPENALL` (tài khoản đăng ký bằng mã GIAOVIEN mở hết bài); web Boya có thêm BTVN nhận `au`/`img`/`zh` ở câu và `img`/`ex` ở phần, `revWords` (Lôi Đài ôn tập dùng `loiDai.onTap.words` khi bài trước chưa có từ). Phần riêng từng web (nhiều cuốn HSK, progress_book, tiền tố `hsk-N:` ở bài nộp, tên, phẩm cấp) giữ riêng.
+
+## Quy định mới cô chốt 21/12/2026 (cả hai web, các bài làm từ nay)
+- NGỮ PHÁP: BỎ slide câu hỏi giáo viên sau slide ví dụ (cô tự hỏi). Mỗi điểm ngữ pháp: slide VÍ DỤ → slide giải thích/công thức. Không dùng `hoi_slide` nữa.
+- Mở hộp quà đầu giờ (Lôi Đài 复习): TỔNG 8 hộp = 4 hộp câu hỏi (mỗi hộp một dạng) + 4 hộp đặc biệt games.js tự chèn (1 sao, 2 sao, Qua lượt, Gọi bạn khác) → dữ liệu `loiDai.onTap.hopqua` chỉ 4 câu.
+- Bài ôn tập, trò chơi (hộp quà, Lôi Đài, Du Nghệ, Ôn Cố) nên trộn cả kiến thức CŨ của các bài trước, không chỉ ôn bài đang học.
+- Bài tập 选词填空 và 看图说话 (nhìn tranh nói) của sách giáo khoa làm Y NGUYÊN sách (đủ câu, đúng chỗ trống, cả lời đáp có trong sách).
+- Web HSK: bỏ các slide ngữ âm/phiên âm ở đầu bài; thứ tự đầu bài: bìa → tên bài → Mục tiêu → Ôn tập → Khởi động → vào bài mới.

@@ -231,6 +231,7 @@ h2 .cal{color:var(--gold);font-size:1.2em;margin-right:10px}
 .qh{display:flex;align-items:center;gap:10px;margin-bottom:8px;font-weight:600}
 .qn{flex:none;width:30px;height:30px;border-radius:50%;background:var(--seal);border:1px solid var(--gold);display:grid;place-items:center;font-size:14px;color:var(--gold)}
 .qh .big{font-size:30px;font-weight:500}
+.hwnote{margin:-4px 0 10px;color:var(--soft);font-size:15px}
 .hwimg{display:block;max-width:100%;max-height:340px;margin:6px auto 10px;border-radius:8px;border:1px solid #eadcbc;background:#fff}
 .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 @media(min-width:720px){.opts{grid-template-columns:repeat(4,minmax(0,1fr))}}
@@ -495,7 +496,7 @@ const home=()=>{const f=finished(),r=rank(),nr=nextRank();
  <div class="plaque"><div class="seal cal">瑶</div><h1 class="cal">瑶瑶仙门</h1><div class="sub"><span class="zh">${BOOKZH} · ${RANKS[BOOKI][1]}</span><br>${BOOKVI} · HSK 3.0</div>
  <a class="btn" href="#bai-${ln}-${lk}">${S.last?'Học tiếp':'Bắt đầu'} · ${LS(ln)}</a></div></section>
 <section class="band"><div class="wrap">
- ${mascot('welcome',LINES.welcome(S.name)+(S.name?(S.cls?`<div style="margin-top:6px;font-size:15px;color:var(--soft)">Lớp <b>${esc(S.cls)}</b> · ${ME?`<button type="button" class="link" data-logout="1">đăng xuất</button>${STAFF()?` · <a href="#giao-vien" style="color:var(--jade)">Trang giáo viên</a>`:''}`:`<button type="button" class="link" data-rename="1">đổi tên</button>`}</div>`:''):`<form class="namebox" id="nameForm"><div class="nb-note">Xưng danh để vào học: điền <b>tên của bạn</b> và <b>mã lớp</b> cô đã gửi.</div><input id="nm" aria-label="Tên của bạn" placeholder="Tên của bạn" maxlength="24" required><input id="cls" aria-label="Mã lớp" placeholder="Mã lớp, ví dụ HSK1-K01" maxlength="20" required><button class="btn jade" type="submit">Xưng danh</button></form>`))}
+ ${mascot('welcome',LINES.welcome(S.name)+(S.name?(S.cls?`<div style="margin-top:6px;font-size:15px;color:var(--soft)">Lớp <b>${esc(S.cls)}</b> · ${ME?`<button type="button" class="link" data-pw="1">đổi mật khẩu</button> · <button type="button" class="link" data-logout="1">đăng xuất</button>${STAFF()?` · <a href="#giao-vien" style="color:var(--jade)">Trang giáo viên</a>`:''}`:`<button type="button" class="link" data-rename="1">đổi tên</button>`}</div>`:''):`<form class="namebox" id="nameForm"><div class="nb-note">Xưng danh để vào học: điền <b>tên của bạn</b> và <b>mã lớp</b> cô đã gửi.</div><input id="nm" aria-label="Tên của bạn" placeholder="Tên của bạn" maxlength="24" required><input id="cls" aria-label="Mã lớp" placeholder="Mã lớp, ví dụ HSK1-K01" maxlength="20" required><button class="btn jade" type="submit">Xưng danh</button></form>`))}
  ${Object.keys(HW).map(n=>{const[t,c]=hwStatus(n);return `<a class="due ${c}" href="#bai-${n}-thanh-dang" style="text-decoration:none"><div><b>Bài cần nộp:</b> Thanh Đăng Các Bài ${n}<br><span>Hạn: ${dueTxt(n)}</span></div><span class="chip">${t}</span></a>`}).join('')}
  ${joinBox()}
  <div class="dash">
@@ -531,7 +532,7 @@ const lesson=n=>{const d=S.done[n]||[];let i=0;
  <div class="pager">${prevK(n)?`<a href="#bai-${prevK(n)}">‹ ${LS(prevK(n))}</a>`:'<span></span>'}${nextK(n)?`<a href="#bai-${nextK(n)}">${LS(nextK(n))} ›</a>`:''}</div>
 </div></section>`};
 
-const SEE=k=>k!=='loi-dai'||STAFF();   // Lôi Đài chỉ dành cho giáo viên (cô chốt 14/12/2026)
+const SEE=k=>k!=='loi-dai'||OPENALL();   // Lôi Đài chỉ dành cho giáo viên (cô chốt 14/12/2026)
 const hallPage=(n,k)=>{const[z,v,q,t]=H[k],ok=(S.done[n]||[]).includes(k),idx=ORDER.indexOf(k),nx=ORDER.slice(idx+1).find(SEE);
  if(!SEE(k))return `<section class="band"><div class="wrap"><div class="crumb"><a href="#bai-${n}">‹ ${LS(n)}</a></div>${mascot('guide',`Lôi Đài là trò chơi cô dẫn trên lớp. Ở nhà em vào gian <b>${H['du-nghe'][1]}</b> để tự chơi ôn bài nhé.`)}<div class="row"><a class="btn" href="#bai-${n}-du-nghe">Vào ${H['du-nghe'][1]} ›</a></div></div></section>`;
  const body=k==='loi-dai'&&window.YaoGames?YaoGames.hub(n,wordsOf(n),revWords(n),prevLearn(n)?'Ôn '+LS(prevLearn(n)):'',LOIDAI[n]||{},LOIDAI[prevLearn(n)]||{}):k==='du-nghe'&&window.YaoPlay?YaoPlay.render(n):k==='giang-duong'?lecture(n):k==='cam-nang'?notebook(n):k==='thanh-dang'&&HW[n]?homework(n):(window.YaoSkills&&YaoSkills.HALLS.includes(k)&&YaoSkills.render(n,k))||`${mascot('guide',`Gian <b>${v}</b> của ${LS(n)} đang được cô soạn nội dung. Khi có bài, em làm xong và nộp, gian sẽ tự đánh dấu hoàn thành.`)}`;
@@ -688,23 +689,28 @@ const isAdmin=()=>!!ME&&ME.role==='admin';
    học viên mở được cuốn có trong profiles.books (cô tích ở Trang giáo viên) hoặc cuốn của lớp mình;
    trong cuốn, xong cả các sảnh tính tiến độ của buổi trước (bông mai nở) mới mở buổi sau. Giáo viên/admin mở hết. */
 const ALLBOOKS=[['boya-1','Boya SC I'],['boya-2','Boya SC II'],['boya-3','Boya TC I'],['boya-4','Boya TC II'],['boya-5','Boya CC'],['hsk-1','HSK 1'],['hsk-2','HSK 2'],['hsk-3','HSK 3'],['hsk-4','HSK 4'],['hsk-5','HSK 5'],['hsk-6','HSK 6']];
+/* Mở hết bài cho giáo viên (cô yêu cầu 12/12/2026): tài khoản vai trò giáo viên/quản trị, hoặc đăng ký bằng mã GIAOVIEN mà quản trị chưa kịp đặt vai trò */
+const OPENALL=()=>STAFF()||(!!ME&&String(ME.class_code||'').trim().toUpperCase()==='GIAOVIEN');
 const clsBook=code=>{const c=(typeof TV!=='undefined'&&(TV.allCls||TV.classes)||[]).find(x=>x.code===code);return c?c.book:null};
 /* profiles.books: 'hsk-2' = cô mở thêm; '!hsk-1' = cô khóa (kể cả cuốn của lớp). Cuốn của lớp mở sẵn nếu không bị khóa. */
 const booksOf=(p,cb)=>{const a=Array.isArray(p.books)?p.books:[],off=a.filter(x=>x[0]==='!').map(x=>x.slice(1));return [...new Set([...a.filter(x=>x[0]!=='!'),...(cb?[cb]:[])])].filter(b=>!off.includes(b))};
 const setBook=(st,b,on)=>{const cb=clsBook(st.class_code);let a=(Array.isArray(st.books)?st.books:[]).filter(x=>x!==b&&x!=='!'+b);if(on){if(b!==cb)a.push(b)}else if(b===cb)a.push('!'+b);return a};
-const canBook=()=>!ME||STAFF()||booksOf(ME,ME._clsBook).includes(BOOK);
+const canBook=()=>!ME||OPENALL()||booksOf(ME,ME._clsBook).includes(BOOK);
 /* Mở buổi sau khi buổi trước xong ít nhất 3 gian bất kỳ trong nhóm Luyện kỹ năng + Củng cố & kiểm tra (cô chốt 10/12/2026) */
 const NEED=3,PRAC=GROUPS.slice(1).flatMap(g=>g[2]);
 const pracOf=k=>CNT(k).filter(h=>PRAC.includes(h));
 const pracDone=k=>doneOf(k).filter(h=>PRAC.includes(h)).length;
 const needOf=k=>Math.min(NEED,pracOf(k).length);
-const unlocked=k=>{if(!ME||STAFF())return true;if(!canBook())return false;const i=KEYS.indexOf(String(k));return i<=PRE.length||pracDone(KEYS[i-1])>=needOf(KEYS[i-1])};   // các buổi phát âm và Bài 1 mở sẵn (cô chốt 14/12/2026)
+const unlocked=k=>{if(!ME||OPENALL())return true;if(!canBook())return false;const i=KEYS.indexOf(String(k));return i<=PRE.length||pracDone(KEYS[i-1])>=needOf(KEYS[i-1])};   // các buổi phát âm và Bài 1 mở sẵn (cô chốt 14/12/2026)
 const lockPage=n=>{const pv=KEYS[KEYS.indexOf(String(n))-1],nb=!canBook();return `<section class="band"><div class="wrap"><div class="crumb"><a href="#${BOOK}">‹ Mười lăm bài</a></div>
  <div class="lhead">${bud(n,'head')}<div class="t ser"><span class="cal">${LZH(n)}</span>${LS(n)} · chưa mở</div></div>
  ${nb?mascot('guide',`Đạo hữu chưa được mở cuốn <b>${BOOKZH}</b>. Học xong cuốn trước, cô sẽ cấp quyền mở cuốn này. Cần mở sớm thì nhắn cô nhé.`):mascot('guide',`<b>${LS(n)}</b> sẽ tự mở khi em làm xong ít nhất <b>${needOf(pv)} gian</b> phần luyện tập và kiểm tra của <b>${LS(pv)}</b> (đã xong ${pracDone(pv)}/${needOf(pv)}). Học tuần tự để chắc kiến thức nhé!`+(LECT[n]?`<br>Riêng <b>Giảng Đường</b> của bài này em vẫn vào xem trước được.`:''))}
  <div class="row">${nb?`<a class="btn" href="#">Về trang chủ</a>`:`<a class="btn" href="#bai-${pv}">Học tiếp ${LS(pv)}</a>${LECT[n]?` <a class="btn" href="#bai-${n}-giang-duong">Vào Giảng Đường ${LS(n)}</a>`:''}`}</div></div></section>`};
 const DEF=()=>({done:{},last:null,name:'',cls:'',star:[],known:[],wx:S.wx,hw:{}});
 const errText=e=>{const m=String((e&&(e.message||e.error_description||e.msg))||e||'');
+ if(/KHONG_DU_QUYEN/.test(m))return 'Tài khoản này không đặt lại được mật khẩu cho người đó.';
+ if(/MAT_KHAU_NGAN|Password should be at least/i.test(m))return 'Mật khẩu cần ít nhất 6 ký tự.';
+ if(/request_password_reset|staff_reset_password|password_requests/.test(m))return 'Chức năng đặt lại mật khẩu chưa bật. Cô chạy tệp supabase/8-dat-lai-mat-khau.sql trong Supabase nhé.';
  if(/MA_LOP_SAI|Database error saving new user/i.test(m))return 'Mã lớp không đúng. Em hỏi lại cô mã lớp nhé.';
  if(/DA_NOP/.test(m))return 'Bài này em đã nộp rồi.';
  if(/SAI_SDT/.test(m))return 'Số điện thoại chưa đúng. Nhập 10 số, ví dụ 0912345678, hoặc nhập email.';
@@ -751,7 +757,7 @@ async function submitCloud(n){const w=hwOf(n),au=HW[n].flatMap(p=>p.items).filte
  if(w.photo&&w.photo.startsWith('data:')){const blob=await(await fetch(w.photo)).blob();photo_path=`${ME.id}/${BOOK}-${n}-${Date.now()}.jpg`;const{error}=await sb.storage.from('homework').upload(photo_path,blob,{contentType:'image/jpeg'});if(error)throw error}
  const{data,error}=await sb.from('submissions').insert({lesson:LP(n),hall:'thanh-dang',answers:w.ans,auto_score:got,auto_total:au.length,photo_path,files:w.files||[]}).select().single();
  if(error)throw error;w.at=data.submitted_at;w.id=data.id;w.redo=null}
-const loginView=()=>{const up=authTab==='up';return `<section class="band"><div class="wrap auth">
+const loginView=()=>{const up=authTab==='up',fg=authTab==='forgot';if(fg)return forgotView();return `<section class="band"><div class="wrap auth">
  <div class="authpic"><img src="img/chibi.webp" alt="Linh vật YAOYAO"><div class="cal">瑶瑶仙门</div><p>Tiên môn luyện HSK của lớp cô Quỳnh Giao. Đăng nhập để nhập môn.</p></div>
  <div class="authbox"><div class="tabs" role="tablist"><button type="button" role="tab" aria-selected="${!up}" data-auth="in">Đăng nhập</button><button type="button" role="tab" aria-selected="${up}" data-auth="up">Đăng ký</button></div>
  <form id="authForm" class="aform">
@@ -761,8 +767,38 @@ const loginView=()=>{const up=authTab==='up';return `<section class="band"><div 
  ${up?`<label for="a_cls">Mã lớp</label><input id="a_cls" required maxlength="20" autocomplete="off" placeholder="Cô gửi trong nhóm lớp" value="${esc(AF.cls)}" style="text-transform:uppercase">`:''}
  ${authMsg?`<div class="fb no">${esc(authMsg)}</div>`:''}${authInfo?`<div class="fb ok">${esc(authInfo)}</div>`:''}
  <button class="btn" type="submit" ${authBusy?'disabled':''}>${authBusy?'Đang xử lý…':up?'Tạo tài khoản':'Vào học'}</button>
- <p class="small">${up?'Mỗi học viên dùng một tài khoản riêng, không chia sẻ cho người khác.':'Quên mật khẩu? Em nhắn cô để được đặt lại.'}</p>
+ <p class="small">${up?'Mỗi học viên dùng một tài khoản riêng, không chia sẻ cho người khác.':'<button type="button" class="link" data-auth="forgot">Quên mật khẩu?</button>'}</p>
  </form></div></div></section>`};
+const forgotView=()=>`<section class="band"><div class="wrap auth">
+ <div class="authpic"><img src="img/chibi.webp" alt="Linh vật YAOYAO"><div class="cal">瑶瑶仙门</div><p>Quên mật khẩu cũng không sao. Em gửi yêu cầu, cô sẽ đặt mật khẩu mới và nhắn cho em.</p></div>
+ <div class="authbox"><h3 class="ser" style="margin:0 0 6px">Quên mật khẩu</h3>
+ <form id="forgotForm" class="aform">
+ <label for="f_mail">Số điện thoại (hoặc email) đã đăng ký</label><input id="f_mail" type="text" inputmode="email" required autocomplete="username" placeholder="Ví dụ 0912345678" value="${esc(AF.mail)}">
+ <label for="f_name">Họ tên</label><input id="f_name" required maxlength="40" autocomplete="name" value="${esc(AF.name)}">
+ ${authMsg?`<div class="fb no">${esc(authMsg)}</div>`:''}${authInfo?`<div class="fb ok">${esc(authInfo)}</div>`:''}
+ <button class="btn" type="submit" ${authBusy?'disabled':''}>${authBusy?'Đang gửi…':'Gửi yêu cầu đặt lại'}</button>
+ <p class="small"><button type="button" class="link" data-auth="in">‹ Quay lại đăng nhập</button></p>
+ </form></div></div></section>`;
+/* Đổi / đặt lại mật khẩu (15/12/2026): hộp thoại riêng gắn vào body */
+function pwModal(inner){const old=document.getElementById('pwm');if(old)old.remove();const d=document.createElement('div');d.id='pwm';d.className='modal';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');
+ d.innerHTML=`<div class="mbox">${inner}</div>`;document.body.appendChild(d);d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-pwx]'))d.remove()});return d}
+function pwBox(){const d=pwModal(`<h3 class="ser">Đổi mật khẩu</h3><form id="pwf" class="aform"><label for="pw1">Mật khẩu mới (ít nhất 6 ký tự)</label><input id="pw1" type="password" minlength="6" required autocomplete="new-password">
+ <label for="pw2">Nhập lại mật khẩu mới</label><input id="pw2" type="password" minlength="6" required autocomplete="new-password"><div id="pwmsg"></div>
+ <div class="row"><button class="btn" type="submit">Lưu mật khẩu</button><button class="btn ghost" type="button" data-pwx="1">Huỷ</button></div></form>`);
+ const f=d.querySelector('#pwf');f.querySelector('#pw1').focus();
+ f.addEventListener('submit',async e=>{e.preventDefault();const a=f.querySelector('#pw1').value,b=f.querySelector('#pw2').value,m=f.querySelector('#pwmsg');
+  if(a!==b){m.innerHTML='<div class="fb no">Hai lần nhập chưa giống nhau.</div>';return}
+  const{error}=await sb.auth.updateUser({password:a});if(error){m.innerHTML=`<div class="fb no">${esc(errText(error))}</div>`;return}
+  d.remove();toast('Đã đổi mật khẩu. Lần sau em đăng nhập bằng mật khẩu mới.')})}
+async function resetPw(id,nm){if(!confirmPw(nm))return;const pw=String(Math.floor(100000+Math.random()*900000));
+ const{error}=await sb.rpc('staff_reset_password',{p_user:id,p_pass:pw});if(error){toast(errText(error));return}
+ const s=TV.studs.find(x=>x.id===id)||{};
+ pwModal(`<h3 class="ser">Đã đặt lại mật khẩu</h3><p>Học viên <b>${esc(nm)}</b>${s.contact?` · ${esc(s.contact)}`:''}</p><p>Mật khẩu mới: <b style="font-size:28px;letter-spacing:3px">${pw}</b></p>
+ <p class="small">Cô nhắn mật khẩu này cho học viên. Đăng nhập xong học viên bấm “đổi mật khẩu” để đặt mật khẩu của riêng mình. Mật khẩu chỉ hiện một lần.</p>
+ <div class="row"><button class="btn jade" type="button" id="pwcp">Sao chép tin nhắn</button><button class="btn ghost" type="button" data-pwx="1">Đóng</button></div>`);
+ const cp=document.getElementById('pwcp');cp.onclick=async()=>{const t=`Chào ${nm}, mật khẩu mới vào web 瑶瑶仙门 (${location.host}) của em là: ${pw}. Em đăng nhập bằng số điện thoại ${s.contact||''} rồi bấm "đổi mật khẩu" để đặt mật khẩu riêng nhé.`;try{await navigator.clipboard.writeText(t);cp.textContent='Đã sao chép ✓'}catch(e){cp.textContent='Không sao chép được'}};
+ TV.loaded=false;rerender()}
+const confirmPw=nm=>window.confirm(`Đặt lại mật khẩu cho ${nm}? Mật khẩu cũ sẽ không dùng được nữa.`);
 const lockedView=()=>`<section class="band"><div class="wrap">${mascot('guide',`Tài khoản <b>${esc(ME.name)}</b> đang tạm khoá. Em nhắn cô để được mở lại nhé.<div class="row" style="margin-top:10px"><button class="btn ghost" type="button" data-logout="1">Đăng xuất</button></div>`)}</div></section>`;
 const toLocal=iso=>{const d=new Date(iso),p=x=>String(x).padStart(2,'0');return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}T${p(d.getHours())}:${p(d.getMinutes())}`};
 let TV={loaded:false,busy:false,classes:[],cls:'',studs:[],prog:{},subs:[],urls:{},dl:{},filter:'submitted'};
@@ -773,7 +809,8 @@ async function loadTeacher(){TV.busy=true;
  /* chuyển lớp được sang mọi lớp HSK (ví dụ HY01-K01 HSK 1 → HY01-K02 HSK 2) */
  TV.allCls=(cl||[]).filter(c=>(String(c.book||'').startsWith('hsk-')||c.code==='GIAOVIEN')&&mine(c));
  if(!TV.classes.find(c=>c.code===TV.cls))TV.cls=((TV.classes.find(c=>c.code!=='GIAOVIEN')||TV.classes[0])||{}).code||'';
- TV.studs=[];TV.subs=[];TV.prog={};TV.dl={};TV.urls={};TV.staff=[];
+ TV.studs=[];TV.subs=[];TV.prog={};TV.dl={};TV.urls={};TV.staff=[];TV.reqs=[];
+ {const{data:rq}=await sb.from('password_requests').select('*').is('done_at',null).order('created_at');TV.reqs=rq||[]}
  if(isAdmin()){const{data:sf}=await sb.from('profiles').select('id,name,role').in('role',['teacher','admin']).order('name');TV.staff=sf||[]}
  if(TV.cls){const{data:st}=await sb.from('profiles').select('*').eq('class_code',TV.cls).order('name');TV.studs=st||[];const ids=TV.studs.map(s=>s.id);
   const[pr,su,dl]=await Promise.all([ids.length?sb.from('progress_book').select('user_id,data').eq('book',BOOK).in('user_id',ids):{data:[]},ids.length?sb.from('submissions').select('*').in('user_id',ids).order('submitted_at',{ascending:false}):{data:[]},sb.from('deadlines').select('*').eq('class_code',TV.cls)]);
@@ -817,7 +854,7 @@ const teacherCloud=()=>{if(!STAFF())return `<section class="band"><div class="wr
  const nameOf=id=>(TV.studs.find(s=>s.id===id)||{}).name||'Học viên',subs=TV.subs.filter(x=>TV.filter==='all'||x.status===TV.filter),wait=TV.subs.filter(x=>x.status==='submitted').length;
  return `<section class="band"><div class="wrap">
  <h2><span class="cal">先生</span>Trang giáo viên</h2>
- <p class="lead">${esc(ME.name)} · ${ROLE[ME.role]} · <button type="button" class="link" data-logout="1">Đăng xuất</button></p>
+ <p class="lead">${esc(ME.name)} · ${ROLE[ME.role]} · <button type="button" class="link" data-pw="1">Đổi mật khẩu</button> · <button type="button" class="link" data-logout="1">Đăng xuất</button></p>
  <div class="tpanel"><label for="t_cls" class="lab">Đang xem lớp</label>${TV.classes.length?`<select id="t_cls">${TV.classes.map(c=>`<option value="${esc(c.code)}" ${c.code===TV.cls?'selected':''}>${esc(c.code)}${c.name?' · '+esc(c.name):''}</option>`).join('')}</select>`:'<p>Chưa có lớp nào. Tạo lớp đầu tiên bên dưới.</p>'}
  <form id="newCls" class="namebox"><div class="nb-note">Tạo lớp mới. Mã lớp chỉ gồm chữ không dấu, số và dấu gạch, ví dụ HSK1-K01.</div><input id="nc_code" aria-label="Mã lớp mới" placeholder="Mã lớp" maxlength="20" required pattern="[A-Za-z0-9-]{3,20}" style="text-transform:uppercase"><input id="nc_name" aria-label="Tên lớp" placeholder="Tên lớp, ví dụ HSK 1 tối 2-4-6" maxlength="60">${isAdmin()?`<select id="nc_t" aria-label="Giáo viên phụ trách">${TV.staff.map(t=>`<option value="${t.id}" ${t.id===ME.id?'selected':''}>GV: ${esc(t.name)}</option>`).join('')}</select>`:''}<button class="btn jade" type="submit">Tạo lớp</button></form></div>
  ${isAdmin()&&TV.classes.length?`<div class="grp"><b>Các lớp và giáo viên phụ trách</b><span>chỉ quản trị thấy</span></div><div class="scroll"><table class="vocab tt"><thead><tr><th>Mã lớp</th><th>Tên lớp</th><th>Giáo viên phụ trách</th></tr></thead><tbody>${TV.classes.filter(c=>c.code!=='GIAOVIEN').map(c=>`<tr><td><b>${esc(c.code)}</b></td><td>${esc(c.name||'')}</td><td><select data-cteach="${esc(c.code)}" aria-label="Giáo viên lớp ${esc(c.code)}"><option value="">Chưa giao</option>${TV.staff.map(t=>`<option value="${t.id}" ${t.id===c.teacher_id?'selected':''}>${esc(t.name)} · ${ROLE[t.role]}</option>`).join('')}</select></td></tr>`).join('')}</tbody></table></div>`:''}
@@ -825,7 +862,8 @@ const teacherCloud=()=>{if(!STAFF())return `<section class="band"><div class="wr
  <div class="tpanel">${Object.keys(HW).map(n=>{const v=TV.dl[n+'|thanh-dang'];return `<form class="namebox" data-dl="${n}"><span style="flex:1 1 160px;align-self:center"><b>${LS(n)}</b> · Thanh Đăng Các</span><input type="datetime-local" name="due" aria-label="Hạn nộp ${LS(n)}" value="${v?toLocal(v):''}" required><button class="btn jade" type="submit">Lưu hạn</button></form>`}).join('')}</div>
  <div class="grp"><b>Học viên</b><span>${TV.studs.length} người · học viên đăng ký bằng mã <b>${esc(TV.cls)}</b></span></div>
  <div class="namebox bulk"><span style="flex:1 1 200px;align-self:center"><b>Cả lớp ${esc(TV.cls)}</b> · mở hoặc khóa một cuốn cho tất cả học viên trong lớp</span><select id="t_bk" aria-label="Chọn cuốn">${ALLBOOKS.map(([b,l])=>`<option value="${b}"${b===BOOK?' selected':''}>${l}</option>`).join('')}</select><button class="btn jade" type="button" data-bulk="1">Mở cho cả lớp</button><button class="btn ghost" type="button" data-bulk="0">Khóa cả lớp</button></div>
- <div class="scroll"><table class="vocab tt"><thead><tr><th>Tên</th><th>Liên hệ</th><th>Cuốn được mở</th><th>Lớp</th><th>Buổi xong</th><th>Đã nộp</th><th>Trạng thái</th>${isAdmin()?'<th>Vai trò</th>':''}</tr></thead><tbody>${TV.studs.map(s=>{const d=(TV.prog[s.id]||{}).done||{},fin=KEYS.filter(k=>(d[k]||[]).filter(x=>CNT(k).includes(x)).length>=CNT(k).length).length,ns=TV.subs.filter(x=>x.user_id===s.id).length;return `<tr><td>${esc(s.name)}</td><td style="white-space:nowrap">${esc(s.contact||'')}</td><td>${bookCell(s)}</td><td>${s.id===ME.id?esc(s.class_code):`<select data-move="${s.id}" aria-label="Chuyển lớp cho ${esc(s.name)}">${(TV.allCls||TV.classes).filter(c=>isAdmin()||c.code!=='GIAOVIEN').map(c=>`<option value="${esc(c.code)}" ${c.code===s.class_code?'selected':''}>${esc(c.code)}</option>`).join('')}</select>`}</td><td>${fin}/${ALL}</td><td>${ns}</td><td>${isAdmin()&&s.id!==ME.id?`<button type="button" class="chip" data-active="${s.id}|${s.active?0:1}">${s.active?'Đang học · khoá':'Đã khoá · mở'}</button>`:`<span class="chip">${s.active?'Đang học':'Đã khoá'}</span>`}</td>${isAdmin()?`<td>${s.id===ME.id?ROLE[s.role]:`<select data-role="${s.id}" aria-label="Vai trò của ${esc(s.name)}">${Object.keys(ROLE).map(r=>`<option value="${r}" ${s.role===r?'selected':''}>${ROLE[r]}</option>`).join('')}</select>`}</td>`:''}</tr>`}).join('')||`<tr><td colspan="7">Chưa có học viên. Gửi mã lớp <b>${esc(TV.cls)}</b> để học viên tự đăng ký.</td></tr>`}</tbody></table></div>
+ ${(TV.reqs||[]).length?`<div class="grp"><b>Yêu cầu đặt lại mật khẩu</b><span>${TV.reqs.length} yêu cầu chờ xử lý</span></div><div class="scroll"><table class="vocab tt"><thead><tr><th>Họ tên học viên ghi</th><th>Liên hệ</th><th>Gửi lúc</th><th></th></tr></thead><tbody>${TV.reqs.map(r=>`<tr><td>${esc(r.name||'')}</td><td>${esc(r.contact||'')}</td><td>${new Date(r.created_at).toLocaleString('vi-VN')}</td><td><button type="button" class="btn jade" data-reset="${r.user_id}|${esc(r.name||r.contact||'học viên')}">Đặt lại</button></td></tr>`).join('')}</tbody></table></div>`:''}
+ <div class="scroll"><table class="vocab tt"><thead><tr><th>Tên</th><th>Liên hệ</th><th>Cuốn được mở</th><th>Lớp</th><th>Buổi xong</th><th>Đã nộp</th><th>Trạng thái</th>${isAdmin()?'<th>Vai trò</th>':''}</tr></thead><tbody>${TV.studs.map(s=>{const d=(TV.prog[s.id]||{}).done||{},fin=KEYS.filter(k=>(d[k]||[]).filter(x=>CNT(k).includes(x)).length>=CNT(k).length).length,ns=TV.subs.filter(x=>x.user_id===s.id).length;return `<tr><td>${esc(s.name)}</td><td style="white-space:nowrap">${esc(s.contact||'')}</td><td>${bookCell(s)}</td><td>${s.id===ME.id?esc(s.class_code):`<select data-move="${s.id}" aria-label="Chuyển lớp cho ${esc(s.name)}">${(TV.allCls||TV.classes).filter(c=>isAdmin()||c.code!=='GIAOVIEN').map(c=>`<option value="${esc(c.code)}" ${c.code===s.class_code?'selected':''}>${esc(c.code)}</option>`).join('')}</select>`}</td><td>${fin}/${ALL}</td><td>${ns}</td><td>${s.id!==ME.id&&(s.role==='student'||isAdmin())?`<button type="button" class="chip" data-reset="${s.id}|${esc(s.name)}" title="Đặt lại mật khẩu">🔑 Đặt lại MK</button> `:''}${isAdmin()&&s.id!==ME.id?`<button type="button" class="chip" data-active="${s.id}|${s.active?0:1}">${s.active?'Đang học · khoá':'Đã khoá · mở'}</button>`:`<span class="chip">${s.active?'Đang học':'Đã khoá'}</span>`}</td>${isAdmin()?`<td>${s.id===ME.id?ROLE[s.role]:`<select data-role="${s.id}" aria-label="Vai trò của ${esc(s.name)}">${Object.keys(ROLE).map(r=>`<option value="${r}" ${s.role===r?'selected':''}>${ROLE[r]}</option>`).join('')}</select>`}</td>`:''}</tr>`}).join('')||`<tr><td colspan="7">Chưa có học viên. Gửi mã lớp <b>${esc(TV.cls)}</b> để học viên tự đăng ký.</td></tr>`}</tbody></table></div>
  ${reportHTML()}
  <div class="grp"><b>Bài nộp</b><span>${wait} bài chờ chấm · bài nộp và nhận xét chỉ học viên đó và giáo viên xem được</span></div>
  <select id="t_f" aria-label="Lọc bài nộp" style="margin-bottom:12px">${[['submitted','Chờ chấm'],['returned','Đã trả'],['redo','Yêu cầu làm lại'],['all','Tất cả']].map(([v,l])=>`<option value="${v}" ${TV.filter===v?'selected':''}>${l}</option>`).join('')}</select>
@@ -911,6 +949,8 @@ app.addEventListener('click',e=>{const b=e.target.closest('[data-game]');if(!b||
 app.addEventListener('submit',e=>{const g=e.target.dataset.grade;if(g){e.preventDefault();const w=hwOf(g);w.ret={score:e.target.querySelector('#gs').value.trim(),note:e.target.querySelector('#gn').value.trim()};save();toast('Đã trả bài cho học viên.');rerender();return}});
 app.addEventListener('submit',e=>{if(e.target.id!=='nameForm')return;e.preventDefault();const v=document.getElementById('nm').value.trim(),c=document.getElementById('cls').value.trim().toUpperCase();if(v&&c){S.name=v;S.cls=c;save();rerender()}});
 app.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||!CLOUD)return;
+ if(b.dataset.pw){pwBox();return}
+ if(b.dataset.reset){const[id,nm]=b.dataset.reset.split('|');resetPw(id,nm);return}
  if(b.dataset.auth){authTab=b.dataset.auth;authMsg='';authInfo='';route()}
  if(b.dataset.logout){await sb.auth.signOut()}
  if(b.dataset.export){exportCSV();return}
@@ -932,6 +972,12 @@ app.addEventListener('change',async e=>{const t=e.target;if(!CLOUD)return;
  if(t.dataset.cteach){const{error}=await sb.from('classes').update({teacher_id:t.value||null}).eq('code',t.dataset.cteach);if(error)toast(errText(error));else{toast('Đã giao lớp '+t.dataset.cteach+'.');TV.loaded=false;rerender()}}
  if(t.dataset.role){const{error}=await sb.from('profiles').update({role:t.value}).eq('id',t.dataset.role);if(error)toast(errText(error));else{toast('Đã đổi vai trò.');TV.loaded=false;rerender()}}});
 app.addEventListener('submit',async e=>{const f=e.target;if(!CLOUD)return;
+ if(f.id==='forgotForm'){e.preventDefault();if(authBusy)return;AF.mail=f.querySelector('#f_mail').value.trim();AF.name=f.querySelector('#f_name').value.trim();
+  const LG=toLogin(AF.mail);authMsg='';authInfo='';
+  if(!LG){authMsg=errText('SAI_SDT');route();return}
+  authBusy=true;route();const{error}=await sb.rpc('request_password_reset',{p_email:LG.email,p_name:AF.name});authBusy=false;
+  if(error)authMsg=errText(error);else authInfo='Đã gửi yêu cầu. Cô sẽ đặt mật khẩu mới và nhắn cho em qua Zalo / điện thoại. Đăng nhập xong em nhớ đổi mật khẩu của riêng mình nhé.';
+  route();return}
  if(f.id==='authForm'){e.preventDefault();if(authBusy)return;const g=id=>(document.getElementById(id)||{}).value||'';
   AF={name:g('a_name').trim()||AF.name,mail:g('a_mail').trim(),cls:g('a_cls').trim().toUpperCase()||AF.cls};const pass=g('a_pass');
   authBusy=true;authMsg='';authInfo='';const btn=f.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Đang xử lý…';

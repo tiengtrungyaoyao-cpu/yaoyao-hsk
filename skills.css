@@ -133,6 +133,28 @@ button.blank{font:inherit;background:none;border-width:0 0 3px;cursor:pointer}
 .sk-chat .bub.me .vd{font-size:14px;font-weight:700}
 .sk-chat .bub.me .sk-model{font-size:14px;text-align:right;margin-top:4px}
 
+/* dạng câu mới (11/12/2026): trắc nghiệm chung, dịch, viết lại câu, xếp hội thoại, Khoa Cử */
+.sk-task{font-size:15px;color:var(--soft)}
+.sk-vi{font-size:18px;font-weight:600}
+.sk-mq-t{margin:6px 0 10px;line-height:1.6;font-size:26px}
+.sk-mq-t .blank{display:inline-block;min-width:2.4em;border-bottom:2px solid var(--gold);margin:0 4px}
+.sk-seq{display:grid;gap:6px;margin:6px 0 10px;padding:10px;border:1px dashed var(--gold);border-radius:10px;min-height:44px}
+.sk-seq .hint{color:var(--soft)}
+#sk .opt.sel{border:2px solid var(--gold);background:var(--seal);font-weight:600}
+#sk .sk-pbtn.sel{outline:3px solid var(--gold)}
+
+.sk-pic .obj{position:absolute;top:8px;left:8px;height:46px;max-height:46px;width:auto;max-width:72px;object-fit:contain;filter:drop-shadow(0 1px 2px rgba(0,0,0,.25))}
+
+.sk-card{margin:6px 0 14px;padding:12px 14px;border-radius:14px;background:var(--seal);border:1px solid var(--gold)}
+.sk-card-h{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--soft);margin-bottom:6px}
+.sk-card-h img{width:34px;height:34px;border-radius:50%}
+.sk-card-t{font-size:22px;line-height:1.7}
+.sk-card .vi{margin-top:6px;font-size:15px}
+
+.sk-pic.scene{padding:6px;align-items:center;background:var(--paper)}
+.sk-pic.scene img.sc{height:auto;width:100%;max-width:100%;max-height:220px;object-fit:contain;border-radius:8px}
+.sk-pbtn .sk-pic.scene img.sc{max-height:120px}
+
 /* ảnh thật (HSK) và bảng kết quả Ôn Cố / Khoa Cử */
 .sk-pic.ph{padding:0;align-items:center;min-height:0;background:var(--paper)}
 .sk-pic.ph img{width:100%;height:200px;max-width:none;object-fit:contain;background:#fff}
@@ -147,7 +169,5 @@ button.blank{font:inherit;background:none;border-width:0 0 3px;cursor:pointer}
 .sk-parts tr.no .bar i{background:var(--red)}.sk-parts tr.no td:last-child{color:var(--red)}
 .sk-lv{display:inline-block;padding:1px 10px;border-radius:999px;color:#fff;font-size:15px}
 .sk-lv.g{background:var(--jade)}.sk-lv.d{background:var(--gold)}.sk-lv.m{background:#c77a1a}.sk-lv.c{background:var(--red)}
-
-.sk-task{font-size:15px;color:var(--soft)}
 .sk-thread .sk-task{margin:10px 0 4px}
 .sk-lines .who{color:var(--red);margin-right:2px}
