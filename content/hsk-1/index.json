@@ -133,6 +133,10 @@
   "6": {
    "title": "你的手机号是多少？ · Số điện thoại di động của bạn là bao nhiêu?",
    "file": "6.json"
+  },
+  "7": {
+   "title": "我晚上六点半下班 · Em tan làm lúc 6 rưỡi tối",
+   "file": "7.json"
   }
  }
 }
