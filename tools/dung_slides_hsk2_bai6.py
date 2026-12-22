@@ -1036,11 +1036,21 @@ out.append(speak_slide('Luyện nói · 课堂活动', 'Đóng vai', 'Ba bạn m
                         ('你想吃什么？', 'Bạn muốn ăn gì?'),
                         ('我想吃蛋糕、面条儿什么的。', 'Mình muốn ăn bánh kem, mì…'), ('吃完饭我们高高兴兴地出去玩吧！', 'Ăn xong chúng mình vui vẻ đi chơi nhé!')],
                        side=M + 'nhom-k3.webp', box_title='Hội thoại mẫu', rh=10.6, y0=26.0, zsz=28))
-out.append(speak_slide('Luyện nói · 说一说', 'Bài nói mẫu', 'Kể về sinh nhật của em (dùng 什么的, 地, tính từ lặp lại).',
-                       [('今天是我的生日。', 'Hôm nay là sinh nhật tôi.'), ('妈妈给我买了一个大大的蛋糕。', 'Mẹ mua cho tôi một chiếc bánh kem thật to.'),
-                        ('还做了鱼啊肉啊什么的。', 'Còn nấu cá, thịt…'), ('朋友们送了我画笔、书什么的。', 'Các bạn tặng tôi bút vẽ, sách…'),
-                        ('我们高高兴兴地过了生日。', 'Chúng tôi đón sinh nhật thật vui vẻ.')],
-                       side=M + 'nhom-k4.webp', box_title='Bài nói mẫu', rh=10.6, y0=26.0))
+# bài nói mẫu dạng đoạn văn (22/12/2026): dùng bai_noi của tools/hsk2_khung.py
+_kh = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hsk2_khung.py')).read()
+exec(_kh[_kh.index('def bai_noi('):_kh.index('def pair_slide(')])
+DOAN = [
+ ('大家好！今天我想跟大家说说我的生日。我的生日是六月八号。我非常喜欢过生日，因为那天家人和朋友们都跟我在一起。',
+  'Chào cả lớp! Hôm nay mình muốn kể với mọi người về sinh nhật của mình. Sinh nhật mình là ngày 8 tháng 6. Mình rất thích đón sinh nhật, vì hôm đó gia đình và bạn bè đều ở bên mình.'),
+ ('今年生日那天是星期六，我早早地就起床了。我问妈妈：“今天是几月几号？”妈妈说：“六月八号，你的生日，我们没忘！”爸爸送给我一条长长的裤子，是黑色的。我试了一下，非常舒服。',
+  'Sinh nhật năm nay rơi vào thứ Bảy, mình dậy từ rất sớm. Mình hỏi mẹ: “Hôm nay là ngày mấy tháng mấy ạ?” Mẹ nói: “Mùng 8 tháng 6, sinh nhật con, bố mẹ không quên đâu!” Bố tặng mình một chiếc quần dài màu đen. Mình mặc thử, rất thoải mái.'),
+ ('上午，妈妈和奶奶在家准备午饭。她们做了很多好吃的菜，有鱼啊、肉啊、饺子什么的，奶奶还给我做了长长的面条儿。爸爸去商店给我买了一个大大的蛋糕。',
+  'Buổi sáng, mẹ và bà ở nhà chuẩn bị bữa trưa. Mẹ và bà nấu rất nhiều món ngon, nào là cá, thịt, sủi cảo…, bà còn nấu cho mình món mì sợi dài thật dài. Bố ra cửa hàng mua cho mình một chiếc bánh kem thật to.'),
+ ('中午，朋友们都来了。他们高高兴兴地对我说：“生日快乐！”他们送了我很多礼物，有书、杯子、画笔什么的。画笔是小雪送的，因为她知道我喜欢画画。她说：“你快打开看看，喜欢不喜欢？”我高兴地说：“太漂亮了，谢谢你！”',
+  'Buổi trưa, các bạn đều đến. Các bạn vui vẻ nói với mình: “Chúc mừng sinh nhật!” Các bạn tặng mình rất nhiều quà, nào là sách, cốc, bút vẽ… Bút vẽ là Tiểu Tuyết tặng, vì bạn ấy biết mình thích vẽ. Bạn ấy nói: “Bạn mau mở ra xem có thích không?” Mình vui mừng nói: “Đẹp quá, cảm ơn bạn!”'),
+ ('吃完饭，我们一起吃蛋糕、唱歌，下午还去看了电影。晚上回家后，我有点儿累，但非常快乐。我舒舒服服地睡了一觉。这就是我的生日。你们的生日是什么时候？你们喜欢怎么过生日？谢谢大家！',
+  'Ăn cơm xong, bọn mình cùng ăn bánh kem, hát hò, buổi chiều còn đi xem phim. Tối về nhà mình hơi mệt nhưng rất vui. Mình đã ngủ một giấc thật thoải mái. Đó là sinh nhật của mình. Sinh nhật của các bạn là khi nào? Các bạn thích đón sinh nhật thế nào? Cảm ơn mọi người!')]
+out += bai_noi('我的生日 · Sinh nhật của mình', 'Kể về sinh nhật của em trong 1,5–2 phút.', DOAN)
 # bài tập ngữ pháp (小语讲堂 của sách)
 out.append(fill_slide('Ngữ pháp · 语法 · Tính từ lặp lại', '完成对话', 'Hoàn thành hội thoại bằng tính từ lặp lại.', [],
                       [('A：今天买的苹果', '大大的', '，很好吃。'), ('A：这家饭店的饺子', '小小的', '，我能吃二十个。'),
