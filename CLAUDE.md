@@ -98,6 +98,7 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - **Bài 8 (我爸爸也在医院工作) đủ các gian (22/12/2026)** — chưa có PPT vàng → theo sách tr.054–060 + ảnh PPT NXB. Từ Bài 8 dùng BỘ KHUNG GỌN: `tools/chuan_bi_hsk1.py` (hàm `chuan_bi`, `ghep` ghép ảnh) + `tools/cat_am_hsk1.py` (TỰ cắt âm sách theo văn bản, tự kiểm bằng nhận dạng giọng nói) + `tools/hsk1_khung.py` (`lo, bai_khoa, noi5, ket, xong, kiem_vd, kiem_noi`) + `soan_hsk1.py` + `ky_nang_hsk1.py`; mỗi bài 4 script ngắn `chuan_bi_/dung_slides_/soan_/soan_ky_nang_hsk1_baiN.py`, chạy lần lượt rồi `skills_audio.py`, `kiem_am.py`, `hz_data.py`. Tư liệu chép về `/home/claude/bNh1/{src,img}`. `tu_hsk1.py` đã có bảng từ Bài 1–15. Từ vựng mở rộng theo chủ đề lấy từ bảng của cô `YAOYAO_HSK1_Tu_vung_theo_chu_de.xlsx` (Bài 8: 职业, 地点).
 - **Bài 9 (我明天上午在学校学习) đủ các gian (22/12/2026)** — theo sách + ảnh PPT NXB, khung gọn như Bài 8. Mở rộng chủ đề: 爱好, 学校. BTVN = phiếu tự luận Bài 9.
 - **Bài 10 (这儿的苹果真便宜！) đủ các gian (22/12/2026)** — theo sách + ảnh PPT NXB, khung gọn như Bài 8. Mở rộng chủ đề: 衣服, 颜色; có slide tiền Trung Quốc. BTVN = phiếu tự luận Bài 10.
+- **Bài 11 (我读大学呢) đủ các gian (22/12/2026)** — theo sách + ảnh PPT NXB, khung gọn như Bài 8. Mở rộng chủ đề: 交通, hoạt động hằng ngày. BTVN = phiếu tự luận Bài 11.
 - SBT Bài 1 (学练手册 tr.001–004) chỉ có ngữ âm + 听读练 (bài 5: nhìn tranh chọn hội thoại); 模拟测练 bắt đầu từ Bài 4. Chữ Hán của buổi 5 theo lộ trình: SBT bài 9 (汉字书写二) — chưa làm (thuộc Hàn Mặc).
 
 ## HSK 2 · tiến độ nội dung (15/12/2026)

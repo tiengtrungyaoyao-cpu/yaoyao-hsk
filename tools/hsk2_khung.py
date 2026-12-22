@@ -710,6 +710,8 @@ def bai_noi(tieu, de, doan, tab='Luyện nói · 说一说'):
                 elif j > i: w = z[i:j] + w
                 ws.append(w); i = j + len(z[j:j + len(w)]) if z[j:j + len(w)] == w else z.index(w, i) + len(w)
             if i < len(z): ws[-1] += z[i:]
+            for q in range(len(ws) - 1):  # dấu “ đi với từ sau
+                if ws[q].endswith('“'): ws[q] = ws[q][:-1]; ws[q + 1] = '“' + ws[q + 1]
             cur = '　　'
             for w in ws:
                 if X(tw(cur + w, sz)) > W: dongs.append(cur); cur = w

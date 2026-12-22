@@ -1,0 +1,906 @@
+{
+ "lesson": "11",
+ "title": "我读大学呢 · Em đang học đại học",
+ "giangDuong": {
+  "source": "Bài 11",
+  "slides": "slides-11.json"
+ },
+ "vocab": [
+  {
+   "h": "时候",
+   "p": "shíhou",
+   "m": "lúc, khi",
+   "a": "media/11/w-shihou.mp3"
+  },
+  {
+   "h": "饭店",
+   "p": "fàndiàn",
+   "m": "nhà hàng, khách sạn",
+   "a": "media/11/w-fandian.mp3"
+  },
+  {
+   "h": "知道",
+   "p": "zhīdào",
+   "m": "biết, nhận ra",
+   "a": "media/11/w-zhidao.mp3"
+  },
+  {
+   "h": "正在",
+   "p": "zhèngzài",
+   "m": "đang (làm gì)",
+   "a": "media/11/w-zhengzai.mp3"
+  },
+  {
+   "h": "找",
+   "p": "zhǎo",
+   "m": "tìm, kiếm",
+   "a": "media/11/w-zhao.mp3"
+  },
+  {
+   "h": "开车",
+   "p": "kāi chē",
+   "m": "lái xe (ô tô)",
+   "a": "media/11/w-kaiche.mp3"
+  },
+  {
+   "h": "车",
+   "p": "chē",
+   "m": "xe",
+   "a": "media/11/w-che.mp3"
+  },
+  {
+   "h": "在",
+   "p": "zài",
+   "m": "đang",
+   "a": "media/11/w-zai.mp3"
+  },
+  {
+   "h": "读",
+   "p": "dú",
+   "m": "học, đọc",
+   "a": "media/11/w-du.mp3"
+  },
+  {
+   "h": "大学",
+   "p": "dàxué",
+   "m": "đại học",
+   "a": "media/11/w-daxue.mp3"
+  },
+  {
+   "h": "大学生",
+   "p": "dàxuéshēng",
+   "m": "sinh viên",
+   "a": "media/11/w-daxuesheng.mp3"
+  },
+  {
+   "h": "学",
+   "p": "xué",
+   "m": "học",
+   "a": "media/11/w-xue.mp3"
+  },
+  {
+   "h": "医",
+   "p": "yī",
+   "m": "y, y học, y khoa",
+   "a": "media/11/w-yi.mp3"
+  },
+  {
+   "h": "弟弟",
+   "p": "dìdi",
+   "m": "em trai",
+   "a": "media/11/w-didi.mp3"
+  },
+  {
+   "h": "起床",
+   "p": "qǐ chuáng",
+   "m": "thức dậy, ngủ dậy",
+   "a": "media/11/w-qichuang.mp3"
+  },
+  {
+   "h": "睡觉",
+   "p": "shuì jiào",
+   "m": "ngủ",
+   "a": "media/11/w-shuijiao.mp3"
+  },
+  {
+   "h": "睡",
+   "p": "shuì",
+   "m": "ngủ",
+   "a": "media/11/w-shui.mp3"
+  },
+  {
+   "h": "那里",
+   "p": "nàlǐ",
+   "m": "ở kia, chỗ đó",
+   "a": "media/11/w-nali.mp3"
+  },
+  {
+   "h": "哪里",
+   "p": "nǎlǐ",
+   "m": "đâu, chỗ nào, nơi nào",
+   "a": "media/11/w-nali3.mp3"
+  },
+  {
+   "h": "昨天",
+   "p": "zuótiān",
+   "m": "hôm qua",
+   "a": "media/11/w-zuotian.mp3"
+  },
+  {
+   "h": "问",
+   "p": "wèn",
+   "m": "hỏi",
+   "a": "media/11/w-wen.mp3"
+  },
+  {
+   "h": "对",
+   "p": "duì",
+   "m": "với, đối với",
+   "a": "media/11/w-dui.mp3"
+  },
+  {
+   "h": "说",
+   "p": "shuō",
+   "m": "nói",
+   "a": "media/11/w-shuo.mp3"
+  },
+  {
+   "h": "要",
+   "p": "yào",
+   "m": "cần, muốn, phải",
+   "a": "media/11/w-yao.mp3"
+  },
+  {
+   "h": "小朋友",
+   "p": "xiǎopéngyǒu",
+   "m": "bạn nhỏ",
+   "a": "media/11/w-xiaopengyou.mp3"
+  }
+ ],
+ "camNang": {
+  "vocab": [
+   [
+    "时候",
+    "shíhou",
+    "lúc, khi",
+    "你什么时候去学校？"
+   ],
+   [
+    "饭店",
+    "fàndiàn",
+    "nhà hàng, khách sạn",
+    "那家饭店的菜很好吃。"
+   ],
+   [
+    "知道",
+    "zhīdào",
+    "biết, nhận ra",
+    "我不知道。"
+   ],
+   [
+    "正在",
+    "zhèngzài",
+    "đang (làm gì)",
+    "他正在吃饭呢。"
+   ],
+   [
+    "找",
+    "zhǎo",
+    "tìm, kiếm",
+    "我正在找我的书。"
+   ],
+   [
+    "开车",
+    "kāi chē",
+    "lái xe (ô tô)",
+    "爸爸会开车。"
+   ],
+   [
+    "车",
+    "chē",
+    "xe",
+    "我坐车去学校。"
+   ],
+   [
+    "在",
+    "zài",
+    "đang",
+    "你在做什么？"
+   ],
+   [
+    "读",
+    "dú",
+    "học, đọc",
+    "你还在读大学吗？"
+   ],
+   [
+    "大学",
+    "dàxué",
+    "đại học",
+    "那个大学很漂亮。"
+   ],
+   [
+    "大学生",
+    "dàxuéshēng",
+    "sinh viên",
+    "我哥哥是大学生。"
+   ],
+   [
+    "学",
+    "xué",
+    "học",
+    "我在学中文呢。"
+   ],
+   [
+    "医",
+    "yī",
+    "y, y học, y khoa",
+    "我哥哥学医。"
+   ],
+   [
+    "弟弟",
+    "dìdi",
+    "em trai",
+    "我有一个弟弟。"
+   ],
+   [
+    "起床",
+    "qǐ chuáng",
+    "thức dậy, ngủ dậy",
+    "你几点起床？"
+   ],
+   [
+    "睡觉",
+    "shuì jiào",
+    "ngủ",
+    "我晚上十点睡觉。"
+   ],
+   [
+    "睡",
+    "shuì",
+    "ngủ",
+    "他还在睡吗？"
+   ],
+   [
+    "那里",
+    "nàlǐ",
+    "ở kia, chỗ đó",
+    "你的书在那里。"
+   ],
+   [
+    "哪里",
+    "nǎlǐ",
+    "đâu, chỗ nào, nơi nào",
+    "你在哪里？"
+   ],
+   [
+    "昨天",
+    "zuótiān",
+    "hôm qua",
+    "昨天我没去学校。"
+   ],
+   [
+    "问",
+    "wèn",
+    "hỏi",
+    "我去问老师。"
+   ],
+   [
+    "对",
+    "duì",
+    "với, đối với",
+    "他对我说，他不去。"
+   ],
+   [
+    "说",
+    "shuō",
+    "nói",
+    "你说什么？"
+   ],
+   [
+    "要",
+    "yào",
+    "cần, muốn, phải",
+    "我明天要去学校。"
+   ],
+   [
+    "小朋友",
+    "xiǎopéngyǒu",
+    "bạn nhỏ",
+    "小朋友们在外边玩呢。"
+   ]
+  ],
+  "gram": [
+   {
+    "t": "Câu hỏi chính phản: V + 不 / 没 + V？ · Adj + 不 + Adj？",
+    "ex": [
+     [
+      "你去不去超市？",
+      "Bạn có đi siêu thị không?"
+     ],
+     [
+      "你开车没开车？",
+      "Bạn có lái xe không?"
+     ],
+     [
+      "这件衣服贵不贵？",
+      "Chiếc áo này có đắt không?"
+     ]
+    ],
+    "q": "Sửa câu: 你去不去学校吗？",
+    "a": "你去不去学校？ — đã dùng câu hỏi chính phản thì không thêm 吗."
+   },
+   {
+    "t": "Phó từ “在 / 正在” (……呢): đang làm gì",
+    "ex": [
+     [
+      "你还在读大学吗？",
+      "Bạn vẫn đang học đại học à?"
+     ],
+     [
+      "学生们正在上课呢。",
+      "Học sinh đang lên lớp."
+     ],
+     [
+      "我没在看电视。",
+      "Mình không phải đang xem ti vi."
+     ]
+    ],
+    "q": "Phủ định của 我在看电视 là gì?",
+    "a": "我没在看电视。/ 我没看电视。 — dùng 没, không dùng 不."
+   },
+   {
+    "t": "Động từ năng nguyện “要”: muốn, định làm gì",
+    "ex": [
+     [
+      "他今天要和小朋友玩。",
+      "Hôm nay cậu bé muốn chơi với các bạn."
+     ],
+     [
+      "妈妈要去超市。",
+      "Mẹ định đi siêu thị."
+     ]
+    ],
+    "q": "“Tôi không muốn đi.” nói thế nào?",
+    "a": "我不想去。 — phủ định của 要 (muốn) thường dùng 不想."
+   }
+  ],
+  "keys": [
+   "Hỏi khi nào: 你什么时候……？",
+   "开车: lái xe · 坐车: đi xe (ngồi xe).",
+   "对 + ai + 说: nói với ai — 他对我说，他不去。",
+   "这里 = 这儿 · 那里 = 那儿 · 哪里 = 哪儿.",
+   "还没……呢: vẫn chưa … — 弟弟还没起床呢。"
+  ]
+ },
+ "loiDai": {
+  "onTap": {
+   "hopqua": [
+    {
+     "k": "chon",
+     "q": "“Quần áo ở đây rẻ thật!” nói thế nào?",
+     "a": "这儿的衣服真便宜！",
+     "ap": "Zhèr de yīfu zhēn piányi!",
+     "opts": [
+      "这儿的衣服是便宜！",
+      "这儿便宜的衣服真！",
+      "这儿的衣服真便宜！"
+     ]
+    },
+    {
+     "k": "dich",
+     "q": "Táo bao nhiêu tiền một cân?",
+     "a": "苹果多少钱一斤？",
+     "ap": "Píngguǒ duōshao qián yì jīn?"
+    },
+    {
+     "k": "doc",
+     "q": "Đọc số tiền: 12,8 元 · 2,05 元",
+     "a": "十二块八 · 两块零五分",
+     "ap": "shí'èr kuài bā · liǎng kuài líng wǔ fēn"
+    },
+    {
+     "k": "xep",
+     "q": "Xếp thành câu:",
+     "a": "我和朋友去唱歌。",
+     "ap": "Wǒ hé péngyou qù chàng gē.",
+     "tiles": [
+      "去",
+      "我和",
+      "唱歌",
+      "朋友"
+     ]
+    }
+   ]
+  },
+  "kantu": [
+   {
+    "img": "content/hsk-1/media/11/h-kaiche.webp",
+    "opts": [
+     "开车",
+     "坐",
+     "睡觉",
+     "找"
+    ],
+    "ans": 0,
+    "fb": "开车  kāi chē · lái xe (ô tô)"
+   },
+   {
+    "img": "content/hsk-1/media/11/h-shuijiao.webp",
+    "opts": [
+     "起床",
+     "休息",
+     "学习",
+     "睡觉"
+    ],
+    "ans": 3,
+    "fb": "睡觉  shuì jiào · ngủ"
+   },
+   {
+    "img": "content/hsk-1/media/11/h-qichuang.webp",
+    "opts": [
+     "睡觉",
+     "起床",
+     "开车",
+     "上班"
+    ],
+    "ans": 1,
+    "fb": "起床  qǐ chuáng · thức dậy, ngủ dậy"
+   },
+   {
+    "img": "content/hsk-1/media/11/h-fandian.webp",
+    "opts": [
+     "饭店",
+     "商店",
+     "医院",
+     "书店"
+    ],
+    "ans": 0,
+    "fb": "饭店  fàndiàn · nhà hàng, khách sạn"
+   },
+   {
+    "img": "content/hsk-1/media/11/h-che.webp",
+    "opts": [
+     "饭",
+     "书",
+     "车",
+     "钱"
+    ],
+    "ans": 2,
+    "fb": "车  chē · xe"
+   },
+   {
+    "img": "content/hsk-1/media/11/h-zhao.webp",
+    "opts": [
+     "问",
+     "找",
+     "说",
+     "学"
+    ],
+    "ans": 1,
+    "fb": "找  zhǎo · tìm, kiếm"
+   },
+   {
+    "img": "content/hsk-1/media/11/h-daxuesheng.webp",
+    "opts": [
+     "小朋友",
+     "医生",
+     "售货员",
+     "大学生"
+    ],
+    "ans": 3,
+    "fb": "大学生  dàxuéshēng · sinh viên"
+   },
+   {
+    "img": "content/hsk-1/media/11/h-xiaopengyou.webp",
+    "opts": [
+     "大学生",
+     "弟弟",
+     "小朋友",
+     "老师"
+    ],
+    "ans": 2,
+    "fb": "小朋友  xiǎopéngyǒu · bạn nhỏ"
+   },
+   {
+    "img": "content/hsk-1/media/11/h-wen.webp",
+    "opts": [
+     "问",
+     "找",
+     "读",
+     "睡"
+    ],
+    "ans": 0,
+    "fb": "问  wèn · hỏi"
+   },
+   {
+    "img": "content/hsk-1/media/11/h-zuotian.webp",
+    "opts": [
+     "今天",
+     "明天",
+     "白天",
+     "昨天"
+    ],
+    "ans": 3,
+    "fb": "昨天  zuótiān · hôm qua"
+   },
+   {
+    "img": "content/hsk-1/media/10/h-yifu.webp",
+    "opts": [
+     "杯子",
+     "衣服",
+     "水果",
+     "椅子"
+    ],
+    "ans": 1,
+    "fb": "Ôn Bài 10 · 衣服  yīfu · quần áo"
+   },
+   {
+    "img": "content/hsk-1/media/10/h-pingguo.webp",
+    "opts": [
+     "苹果",
+     "水果",
+     "包子",
+     "杯子"
+    ],
+    "ans": 0,
+    "fb": "Ôn Bài 10 · 苹果  píngguǒ · táo"
+   }
+  ],
+  "qieshuiguo": [
+   {
+    "prompt": "你＿＿超市？",
+    "fruits": [
+     {
+      "t": "去吗",
+      "f": "kiwi"
+     },
+     {
+      "t": "不去吗",
+      "f": "chuoi"
+     },
+     {
+      "t": "去不去",
+      "f": "dao"
+     },
+     {
+      "t": "什么去",
+      "f": "duahau"
+     }
+    ],
+    "ans": 2,
+    "fb": "你去不去超市？"
+   },
+   {
+    "prompt": "弟弟＿＿睡觉呢。",
+    "fruits": [
+     {
+      "t": "很",
+      "f": "chuoi"
+     },
+     {
+      "t": "正在",
+      "f": "dao"
+     },
+     {
+      "t": "是",
+      "f": "duahau"
+     },
+     {
+      "t": "太",
+      "f": "cam"
+     }
+    ],
+    "ans": 1,
+    "fb": "弟弟正在睡觉呢。"
+   },
+   {
+    "prompt": "你什么＿＿能到？",
+    "fruits": [
+     {
+      "t": "点",
+      "f": "dao"
+     },
+     {
+      "t": "号",
+      "f": "duahau"
+     },
+     {
+      "t": "件",
+      "f": "cam"
+     },
+     {
+      "t": "时候",
+      "f": "tao"
+     }
+    ],
+    "ans": 3,
+    "fb": "你什么时候能到？"
+   },
+   {
+    "prompt": "我没＿＿，坐车呢。",
+    "fruits": [
+     {
+      "t": "起床",
+      "f": "duahau"
+     },
+     {
+      "t": "知道",
+      "f": "cam"
+     },
+     {
+      "t": "开车",
+      "f": "tao"
+     },
+     {
+      "t": "大学",
+      "f": "kiwi"
+     }
+    ],
+    "ans": 2,
+    "fb": "我没开车，坐车呢。"
+   },
+   {
+    "prompt": "他＿＿我说，他不去。",
+    "fruits": [
+     {
+      "t": "对",
+      "f": "cam"
+     },
+     {
+      "t": "在",
+      "f": "tao"
+     },
+     {
+      "t": "问",
+      "f": "kiwi"
+     },
+     {
+      "t": "的",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 0,
+    "fb": "他对我说，他不去。"
+   },
+   {
+    "prompt": "我明天＿＿去学校学习。",
+    "fruits": [
+     {
+      "t": "呢",
+      "f": "tao"
+     },
+     {
+      "t": "吗",
+      "f": "kiwi"
+     },
+     {
+      "t": "正在",
+      "f": "chuoi"
+     },
+     {
+      "t": "要",
+      "f": "dao"
+     }
+    ],
+    "ans": 3,
+    "fb": "我明天要去学校学习。"
+   },
+   {
+    "prompt": "(Bài 10) 这件衣服＿＿？——一百块。",
+    "fruits": [
+     {
+      "t": "怎么样",
+      "f": "kiwi"
+     },
+     {
+      "t": "多少钱",
+      "f": "chuoi"
+     },
+     {
+      "t": "在哪儿",
+      "f": "dao"
+     },
+     {
+      "t": "几点",
+      "f": "duahau"
+     }
+    ],
+    "ans": 1,
+    "fb": "这件衣服多少钱？——一百块。"
+   },
+   {
+    "prompt": "(Bài 9) 椅子上有一＿＿书。",
+    "fruits": [
+     {
+      "t": "本",
+      "f": "chuoi"
+     },
+     {
+      "t": "件",
+      "f": "dao"
+     },
+     {
+      "t": "斤",
+      "f": "duahau"
+     },
+     {
+      "t": "家",
+      "f": "cam"
+     }
+    ],
+    "ans": 0,
+    "fb": "椅子上有一本书。"
+   }
+  ],
+  "guoqiao": [
+   {
+    "tiles": [
+     "弟弟",
+     "正在",
+     "睡觉",
+     "呢"
+    ],
+    "p": "Dìdi zhèngzài shuì jiào ne.",
+    "vi": "Em trai đang ngủ."
+   },
+   {
+    "tiles": [
+     "你",
+     "去不去",
+     "超市"
+    ],
+    "p": "Nǐ qù bu qù chāoshì?",
+    "vi": "Bạn có đi siêu thị không?"
+   },
+   {
+    "tiles": [
+     "我",
+     "明天",
+     "要",
+     "去学校"
+    ],
+    "p": "Wǒ míngtiān yào qù xuéxiào.",
+    "vi": "Mai mình phải đến trường."
+   },
+   {
+    "tiles": [
+     "我",
+     "在",
+     "学",
+     "中文呢"
+    ],
+    "p": "Wǒ zài xué Zhōngwén ne.",
+    "vi": "Mình đang học tiếng Trung."
+   },
+   {
+    "tiles": [
+     "苹果",
+     "多少钱",
+     "一斤"
+    ],
+    "p": "Píngguǒ duōshao qián yì jīn?",
+    "vi": "Táo bao nhiêu tiền một cân?"
+   }
+  ]
+ },
+ "homework": {
+  "parts": [
+   {
+    "t": "Phần 1 · Chuyển câu hỏi “吗” thành câu hỏi chính phản (正反问)",
+    "items": [
+     {
+      "type": "text",
+      "q": "(1) 你去超市吗？",
+      "acc": [
+       "你去不去超市",
+       "你去超市不去"
+      ],
+      "ex": "你去不去超市？",
+      "id": "q1"
+     },
+     {
+      "type": "text",
+      "q": "(2) 这件衣服贵吗？",
+      "acc": [
+       "这件衣服贵不贵"
+      ],
+      "ex": "这件衣服贵不贵？",
+      "id": "q2"
+     },
+     {
+      "type": "text",
+      "q": "(3) 你有弟弟吗？",
+      "acc": [
+       "你有没有弟弟",
+       "你有弟弟没有"
+      ],
+      "ex": "你有没有弟弟？（有 → 有没有）",
+      "id": "q3"
+     },
+     {
+      "type": "text",
+      "q": "(4) 你知道他的手机号吗？",
+      "acc": [
+       "你知不知道他的手机号",
+       "你知道不知道他的手机号"
+      ],
+      "ex": "你知不知道他的手机号？",
+      "id": "q4"
+     },
+     {
+      "type": "text",
+      "q": "(5) 你喜欢这个电影吗？",
+      "acc": [
+       "你喜欢不喜欢这个电影",
+       "你喜不喜欢这个电影"
+      ],
+      "ex": "你喜欢不喜欢这个电影？",
+      "id": "q5"
+     }
+    ]
+   },
+   {
+    "t": "Phần 2 · Dùng từ trong ngoặc trả lời câu hỏi",
+    "items": [
+     {
+      "type": "essay",
+      "q": "(1) A：弟弟起床没起床？　B：没起床呢，＿＿＿＿。（还在……呢）",
+      "ex": "Tham khảo: 他还在睡觉呢。",
+      "id": "q6"
+     },
+     {
+      "type": "essay",
+      "q": "(2) A：妈妈在做什么呢？　B：＿＿＿＿。（正在……呢）",
+      "ex": "Tham khảo: 她正在做饭呢。",
+      "id": "q7"
+     },
+     {
+      "type": "essay",
+      "q": "(3) A：你明天要做什么？　B：＿＿＿＿。（要）",
+      "ex": "Tham khảo: 我明天要去超市买东西。",
+      "id": "q8"
+     },
+     {
+      "type": "essay",
+      "q": "(4) A：你看不看电视？　B：不看，＿＿＿＿。（正在）",
+      "ex": "Tham khảo: 我正在学习呢。",
+      "id": "q9"
+     },
+     {
+      "type": "essay",
+      "q": "(5) A：小朋友们在哪儿呢？　B：＿＿＿＿。（在……呢）",
+      "ex": "Tham khảo: 小朋友们在外边玩呢。",
+      "id": "q10"
+     }
+    ]
+   },
+   {
+    "t": "Phần 3 · Viết đoạn văn",
+    "items": [
+     {
+      "type": "essay",
+      "q": "Viết đoạn văn khoảng 50 chữ: Tối nay, mọi người trong nhà em đang làm gì? Gợi ý: 晚上、在家、正在、……呢、要、睡觉、读书",
+      "ex": "Tham khảo: 今天晚上我们在家。爸爸正在看电视，妈妈在做饭呢。弟弟在学习呢，他明天要上课。我在读书呢。我们十点要睡觉。",
+      "id": "q11"
+     }
+    ]
+   },
+   {
+    "t": "Phần 4 · Nộp trên Google Classroom",
+    "items": [
+     {
+      "type": "photo",
+      "q": "Quay video: 现在是晚上……点，我爸爸在……呢，我妈妈正在……。我在……。明天我要……。",
+      "id": "q12"
+     },
+     {
+      "type": "photo",
+      "q": "BT SBT bài 11: làm vào sách, chụp ảnh nộp.",
+      "id": "q13"
+     }
+    ]
+   }
+  ]
+ }
+}

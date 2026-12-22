@@ -115,6 +115,8 @@ def _so(n):
 for _n in range(11, 1000):
     if _n % 100 or _n < 1000: _z, _p = _so(_n); LEX1[_z] = _p
 LEX1.update({'两百': 'liǎngbǎi', '一元': 'yì yuán', '七块钱': 'qī kuài qián', '零两分': 'líng liǎng fēn', '女孩子': 'nǚ háizi', '男孩子': 'nán háizi', '售货员': 'shòuhuòyuán', '真不少': 'zhēn bù shǎo', '不少': 'bù shǎo', '不贵': 'bú guì', '不太': 'bú tài', '便宜': 'piányi', '怎么样': 'zěnmeyàng', '一件': 'yí jiàn', '那些': 'nàxiē', '这儿': 'zhèr', '几块': 'jǐ kuài'})
+LEX1.update({'小朋友': 'xiǎopéngyǒu', '小朋友们': 'xiǎopéngyǒumen', '大学生': 'dàxuéshēng', '小学生': 'xiǎoxuéshēng', '中学生': 'zhōngxuéshēng', '开车没开车': 'kāi chē méi kāi chē', '去没去': 'qù méi qù', '吃没吃': 'chī méi chī', '好看不好看': 'hǎokàn bu hǎokàn', '大不大': 'dà bu dà', '学不学': 'xué bu xué', '什么时候': 'shénme shíhou', '时候': 'shíhou', '还是': 'hái shì', '那里': 'nàlǐ', '买不买': 'mǎi bu mǎi', '在不在': 'zài bu zài', '便宜不便宜': 'piányi bu piányi', '漂亮不漂亮': 'piàoliang bu piàoliang', '起没起床': 'qǐ méi qǐ chuáng', '唱不唱': 'chàng bu chàng', '高兴不高兴': 'gāoxìng bu gāoxìng', '多不多': 'duō bu duō', '学医': 'xué yī', '起床没起床': 'qǐ chuáng méi qǐ chuáng'})
+LEX1.update({'学生们': 'xuéshengmen', '老师们': 'lǎoshīmen'})
 LA = set()
 PUNC = {'，': ', ', '。': '. ', '？': '? ', '！': '! ', '、': ', ', '：': ': ', '；': '; ', '“': '“', '”': '”', '…': '…', '＿': '＿', '（': ' (', '）': ') '}
 
