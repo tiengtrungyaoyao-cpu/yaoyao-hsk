@@ -12,7 +12,7 @@ from PIL import Image
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 C = ROOT + 'content/hsk-2/'
-SBT = '/mnt/user-data/uploads/HSK2_SỔ_TAY_HỌC_VÀ_LUYỆN_TẬP.pdf'
+SBT = next((p for p in ('/mnt/user-data/uploads/HSK2/FILE SÁCH HSK2/HSK2 SỔ TAY HỌC VÀ LUYỆN TẬP.pdf',) if os.path.exists(p)), '/mnt/user-data/uploads/HSK2_SỔ_TAY_HỌC_VÀ_LUYỆN_TẬP.pdf')
 TMP = '/tmp/sbt-hsk2/'
 
 

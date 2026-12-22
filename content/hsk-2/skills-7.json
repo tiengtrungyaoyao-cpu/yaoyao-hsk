@@ -1,0 +1,1855 @@
+{
+ "lesson": "7",
+ "noPy": true,
+ "cast": {
+  "tz": {
+   "img": "content/hsk-2/media/7/av-chentianzhong.webp",
+   "zh": "陈天中",
+   "vi": "Trần Thiên Trung",
+   "v": "M2"
+  },
+  "an": {
+   "img": "content/hsk-2/media/7/av-anni.webp",
+   "zh": "安妮",
+   "vi": "Annie",
+   "v": "F"
+  },
+  "bj": {
+   "img": "content/hsk-2/media/7/av-baijiayue.webp",
+   "zh": "白家月",
+   "vi": "Bạch Gia Nguyệt",
+   "v": "F2"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "vi": "YAOYAO",
+   "v": "F"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "tz",
+    "an",
+    "bj"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "运动",
+       "opts": [
+        "sở thích",
+        "bắt đầu",
+        "thể thao, vận động",
+        "bơi"
+       ],
+       "ans": 2,
+       "ex": "运动: thể thao, vận động."
+      },
+      {
+       "type": "lw",
+       "w": "开始",
+       "opts": [
+        "bắt đầu",
+        "mở ra",
+        "chạy",
+        "kết thúc"
+       ],
+       "ans": 0,
+       "ex": "开始: bắt đầu."
+      },
+      {
+       "type": "lw",
+       "w": "爱好",
+       "opts": [
+        "yêu",
+        "sở thích",
+        "vui vẻ",
+        "bóng rổ"
+       ],
+       "ans": 1,
+       "ex": "爱好 (àihào): sở thích."
+      },
+      {
+       "type": "lw",
+       "w": "足球",
+       "opts": [
+        "bóng rổ",
+        "chạy bộ",
+        "quả bóng",
+        "bóng đá"
+       ],
+       "ans": 3,
+       "ex": "足球: bóng đá."
+      },
+      {
+       "type": "lw",
+       "w": "往",
+       "opts": [
+        "về phía",
+        "từ",
+        "cùng",
+        "đến"
+       ],
+       "ans": 0,
+       "ex": "往: hướng tới, về phía."
+      },
+      {
+       "type": "lw",
+       "w": "踢",
+       "opts": [
+        "đánh",
+        "đá",
+        "chạy",
+        "bơi"
+       ],
+       "ans": 1,
+       "ex": "踢: đá."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "篮球",
+       "pic": {
+        "img": "media/7/ws-lanqiu.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "篮球: bóng rổ."
+      },
+      {
+       "type": "ltf",
+       "w": "游泳",
+       "pic": {
+        "img": "media/7/ws-paobu.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 游泳 (bơi); ảnh là 跑步 (chạy bộ)."
+      },
+      {
+       "type": "ltf",
+       "w": "跑步",
+       "pic": {
+        "img": "media/7/h-pao.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "跑步: chạy bộ."
+      },
+      {
+       "type": "ltf",
+       "w": "足球",
+       "pic": {
+        "img": "media/7/h-lanqiu.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 足球 (bóng đá); ảnh là 篮球 (bóng rổ)."
+      },
+      {
+       "type": "ltf",
+       "w": "踢",
+       "pic": {
+        "img": "media/7/h-ti.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "踢: đá."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "今天很热，我们去游泳吧。",
+         "au": "media/7/sk/f521143119.mp3"
+        }
+       ],
+       "zh": "今天很热，我们去游泳吧。",
+       "opts": [
+        {
+         "img": "media/7/h-da.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/7/h-youyong.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/7/h-pao.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "游泳: bơi.",
+       "au": "media/7/sk/f521143119.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "tz",
+         "t": "他一有时间就去踢球。",
+         "au": "media/7/sk/16de51d83f.mp3"
+        }
+       ],
+       "zh": "他一有时间就去踢球。",
+       "opts": [
+        {
+         "img": "media/7/h-ti.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/7/mt-2.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/7/ws-paobu.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "踢球: đá bóng.",
+       "au": "media/7/sk/16de51d83f.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "an",
+         "t": "她画画画得很好。",
+         "au": "media/7/sk/1379fd3498.mp3"
+        }
+       ],
+       "zh": "她画画画得很好。",
+       "opts": [
+        {
+         "img": "media/7/mt-3.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/7/nhom-k4.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/7/mt-1.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "画得很好: vẽ rất đẹp.",
+       "au": "media/7/sk/1379fd3498.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "an",
+         "t": "天中，你是从哪儿回来的？",
+         "au": "media/7/sk/9154491643.mp3"
+        },
+        {
+         "s": "tz",
+         "t": "我是从学校回来的，今天没去打球。",
+         "au": "media/7/sk/1663f42bbd.mp3"
+        }
+       ],
+       "opts": [
+        "天中去打球了。",
+        "天中是从学校回来的。",
+        "天中要去学校。"
+       ],
+       "ans": 1,
+       "ex": "我是从学校回来的.",
+       "au": "media/7/sk/d34feb8b1a7.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "tz",
+         "t": "家月，你跑得快不快？",
+         "au": "media/7/sk/8f18bbc1ed.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "我跑得不快，但我喜欢跑步。",
+         "au": "media/7/sk/a9af1e04a6.mp3"
+        }
+       ],
+       "opts": [
+        "家月跑得很快。",
+        "家月不喜欢跑步。",
+        "家月喜欢跑步。"
+       ],
+       "ans": 2,
+       "ex": "跑得不快，但喜欢跑步.",
+       "au": "media/7/sk/d86ba19dc68.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "你的爱好是什么？",
+         "au": "media/7/sk/c8c4137a7d.mp3"
+        },
+        {
+         "s": "tz",
+         "t": "我喜欢运动，足球、篮球什么的都喜欢。",
+         "au": "media/7/sk/32284880fc.mp3"
+        }
+       ],
+       "opts": [
+        "他的爱好是运动。",
+        "他不喜欢足球。",
+        "他想去买篮球。"
+       ],
+       "ans": 0,
+       "ex": "我喜欢运动: sở thích là thể thao.",
+       "au": "media/7/sk/d8a3ac4fe6e.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "an",
+         "t": "我们什么时候开始上课？",
+         "au": "media/7/sk/e9fead503a.mp3"
+        },
+        {
+         "s": "tz",
+         "t": "九点开始，你别来晚了。",
+         "au": "media/7/sk/ee5097cf65.mp3"
+        }
+       ],
+       "opts": [
+        "他们九点下课。",
+        "他们九点开始上课。",
+        "他们现在上课。"
+       ],
+       "ans": 1,
+       "ex": "九点开始.",
+       "au": "media/7/sk/df0ae171387.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "一",
+        "从",
+        "游得",
+        "爱好",
+        "开始"
+       ],
+       "tts": [
+        {
+         "s": "an",
+         "t": "天中，你的爱好是什么？",
+         "gap": "爱好",
+         "au": "media/7/sk/adb6793067.mp3"
+        },
+        {
+         "s": "tz",
+         "t": "我喜欢游泳，我一有时间就去游泳。",
+         "gap": "一",
+         "au": "media/7/sk/13e8d3584a.mp3"
+        },
+        {
+         "s": "an",
+         "t": "你游泳游得怎么样？",
+         "gap": "游得",
+         "au": "media/7/sk/4952024df1.mp3"
+        },
+        {
+         "s": "tz",
+         "t": "还可以。我是从小学开始学游泳的。",
+         "gap": "从",
+         "au": "media/7/sk/2e38a27de6.mp3"
+        },
+        {
+         "s": "an",
+         "t": "我也想学，今天就开始吧！",
+         "gap": "开始",
+         "au": "media/7/sk/61339ee7c9.mp3"
+        }
+       ],
+       "ex": {
+        "爱好": "你的爱好是什么？",
+        "一": "一……就……: hễ… là…",
+        "游得": "游泳游得 + tính từ",
+        "从": "从小学开始: từ hồi tiểu học",
+        "开始": "bắt đầu"
+       },
+       "au": "media/7/sk/d869eec4f8d.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "tz",
+    "an",
+    "bj"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "安妮，你是什么时候从北京回来的？",
+       "vi": "Annie, bạn từ Bắc Kinh về khi nào vậy?",
+       "au": "media/7/k1-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我跟同学说好了，一起去打篮球。",
+       "vi": "Mình hẹn với các bạn rồi, cùng đi chơi bóng rổ.",
+       "au": "media/7/k1-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "你还喜欢什么运动？",
+       "vi": "Bạn còn thích môn thể thao nào khác?",
+       "au": "media/7/k2-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我还喜欢踢足球，一到星期天就跟朋友们去踢球。",
+       "vi": "Mình còn thích đá bóng, cứ đến Chủ nhật là đi đá bóng với bạn bè.",
+       "au": "media/7/k2-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我踢得还可以。",
+       "vi": "Mình đá cũng tàm tạm.",
+       "au": "media/7/k2-6.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我跑得不快，也不太喜欢跑步。",
+       "vi": "Mình chạy không nhanh, cũng không thích chạy bộ lắm.",
+       "au": "media/7/k3-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我一有时间就去运动。",
+       "vi": "Hễ có thời gian là tôi đi chơi thể thao.",
+       "au": "media/7/k4-4.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình.",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "你的爱好是什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你的爱好是什么？",
+         "au": "media/7/sk/fa160cd644.mp3"
+        }
+       ],
+       "model": "我的爱好是运动。",
+       "prefix": [
+        "我的爱好是",
+        "我的爱好",
+        "我喜欢",
+        "我爱"
+       ],
+       "acc": [
+        "我的爱好是运动",
+        "我喜欢旅游"
+       ],
+       "ex": "我的爱好是 + sở thích。",
+       "au": "media/7/sk/fa160cd644.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你喜欢什么运动？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你喜欢什么运动？",
+         "au": "media/7/sk/55fe32a40d.mp3"
+        }
+       ],
+       "model": "我喜欢游泳。",
+       "prefix": [
+        "我喜欢",
+        "喜欢",
+        "我不喜欢"
+       ],
+       "acc": [
+        "我喜欢游泳",
+        "我喜欢打篮球",
+        "我喜欢踢足球",
+        "我喜欢跑步"
+       ],
+       "ex": "我喜欢 + 打篮球 / 踢足球 / 游泳 / 跑步。",
+       "au": "media/7/sk/55fe32a40d.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你跑步跑得快不快？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你跑步跑得快不快？",
+         "au": "media/7/sk/396ccb97a5.mp3"
+        }
+       ],
+       "model": "我跑得很快。/ 我跑得不快。",
+       "prefix": [
+        "跑得",
+        "我跑步跑得",
+        "我跑得"
+       ],
+       "acc": [
+        "我跑得很快",
+        "我跑得不快",
+        "不太快"
+       ],
+       "ex": "跑得 + 很快 / 不快 / 还可以。",
+       "au": "media/7/sk/396ccb97a5.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你一下课就做什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你一下课就做什么？",
+         "au": "media/7/sk/4917fc1236.mp3"
+        }
+       ],
+       "model": "我一下课就回家。",
+       "prefix": [
+        "我一下课就",
+        "一下课就",
+        "我一下课"
+       ],
+       "acc": [
+        "我一下课就回家",
+        "我一下课就去打球"
+       ],
+       "ex": "我一下课就 + động từ。",
+       "au": "media/7/sk/4917fc1236.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你中文说得怎么样？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你中文说得怎么样？",
+         "au": "media/7/sk/61b8bc2838.mp3"
+        }
+       ],
+       "model": "我中文说得还可以。",
+       "prefix": [
+        "我中文说得",
+        "说得",
+        "我说得",
+        "还可以"
+       ],
+       "acc": [
+        "我中文说得还可以",
+        "我中文说得不太好",
+        "我说得很好"
+       ],
+       "ex": "中文说得 + 很好 / 还可以 / 不太好。",
+       "au": "media/7/sk/61b8bc2838.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/7/h-da.webp",
+        "alt": ""
+       },
+       "model": "孩子们在打篮球，他们打得很高兴。",
+       "keys": [
+        [
+         "篮球",
+         "打球"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "孩子们在打篮球，他们打得很高兴。",
+         "au": "media/7/sk/3eef514906.mp3"
+        }
+       ],
+       "au": "media/7/sk/3eef514906.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/7/mt-2.webp",
+        "alt": ""
+       },
+       "model": "她一有时间就去游泳。",
+       "keys": [
+        [
+         "游泳",
+         "游"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "她一有时间就去游泳。",
+         "au": "media/7/sk/dbe1bb34d1.mp3"
+        }
+       ],
+       "au": "media/7/sk/dbe1bb34d1.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "bj"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "开始",
+        "爱好",
+        "跑步",
+        "运动"
+       ],
+       "ans": 3,
+       "ex": "yùndòng = 运动.",
+       "q": "Chữ Hán của: yùndòng"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "篮球",
+        "足球",
+        "踢球",
+        "打球"
+       ],
+       "ans": 0,
+       "ex": "lánqiú = 篮球.",
+       "q": "Chữ Hán của: lánqiú"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "往",
+        "从",
+        "跟",
+        "得"
+       ],
+       "ans": 1,
+       "ex": "cóng = 从.",
+       "q": "Chữ Hán của: cóng"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "踢",
+        "走",
+        "跑",
+        "很"
+       ],
+       "ans": 2,
+       "ex": "pǎo = 跑.",
+       "q": "Chữ Hán của: pǎo"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "àihǎo",
+        "àihào",
+        "áihào",
+        "āihǎo"
+       ],
+       "ans": 1,
+       "ex": "好 trong 爱好 đọc hào (thanh 4).",
+       "q": "Phiên âm của 爱好",
+       "zh": "爱好",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "dé",
+        "děi",
+        "de",
+        "dì"
+       ],
+       "ans": 2,
+       "ex": "得 là trợ từ thì đọc de (thanh nhẹ).",
+       "q": "Phiên âm của 得 trong 跑得很快",
+       "zh": "得",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "yóuyǒng",
+        "yǒuyǒng",
+        "yóuyòng",
+        "yòuyǒng"
+       ],
+       "ans": 0,
+       "ex": "游泳: yóuyǒng.",
+       "q": "Phiên âm của 游泳",
+       "zh": "游泳",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Nghe mẫu rồi tự đọc từng câu; bật nghĩa khi cần.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "我的爱好",
+       "lines": [
+        {
+         "s": "bj",
+         "t": "大家好！我是白家月。",
+         "vi": "Chào mọi người! Mình là Bạch Gia Nguyệt.",
+         "au": "media/7/sk/6aad561997.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "我的爱好是游泳。",
+         "vi": "Sở thích của mình là bơi.",
+         "au": "media/7/sk/5f5f26c363.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "从八岁开始，妈妈就让我去学游泳。",
+         "vi": "Từ năm 8 tuổi, mẹ đã cho mình đi học bơi.",
+         "au": "media/7/sk/4f3dde5d7d.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "现在我游泳游得很快。",
+         "vi": "Bây giờ mình bơi rất nhanh.",
+         "au": "media/7/sk/21bf83943d.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "我哥哥不喜欢游泳，他一下班就去打篮球。",
+         "vi": "Anh trai mình không thích bơi, anh ấy vừa tan làm là đi chơi bóng rổ.",
+         "au": "media/7/sk/2c7b96e410.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "他篮球打得不错，足球踢得还可以。",
+         "vi": "Anh ấy chơi bóng rổ khá tốt, đá bóng cũng tàm tạm.",
+         "au": "media/7/sk/4390cd3509.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "一到星期天，我们一家人就一起出去运动。",
+         "vi": "Cứ đến Chủ nhật là cả nhà mình cùng ra ngoài tập thể thao.",
+         "au": "media/7/sk/153de9934b.mp3"
+        }
+       ],
+       "au": "media/7/sk/d5bcc981a15.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "白家月从八岁开始学游泳。",
+       "ans": true,
+       "ex": "从八岁开始，妈妈就让我去学游泳。"
+      },
+      {
+       "type": "rtf",
+       "zh": "她哥哥也喜欢游泳。",
+       "ans": false,
+       "ex": "我哥哥不喜欢游泳."
+      },
+      {
+       "type": "rtf",
+       "zh": "她哥哥足球踢得很好。",
+       "ans": false,
+       "ex": "他篮球打得不错，足球踢得还可以。"
+      },
+      {
+       "type": "rtf",
+       "zh": "星期天，他们一家人一起去运动。",
+       "ans": true,
+       "ex": "一到星期天，我们一家人就一起出去运动。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc đoạn văn, trả lời câu hỏi (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "白家月的爱好是什么？",
+       "model": "她的爱好是游泳。",
+       "keys": [
+        [
+         "游泳"
+        ]
+       ],
+       "ex": "我的爱好是游泳。"
+      },
+      {
+       "type": "rq",
+       "zh": "她游泳游得怎么样？",
+       "model": "她游泳游得很快。",
+       "keys": [
+        [
+         "快"
+        ]
+       ],
+       "forbid": [
+        "不快"
+       ],
+       "ex": "现在我游泳游得很快。"
+      },
+      {
+       "type": "rq",
+       "zh": "哥哥一下班就去做什么？",
+       "model": "他一下班就去打篮球。",
+       "keys": [
+        [
+         "篮球"
+        ]
+       ],
+       "ex": "他一下班就去打篮球。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你会踢足球吗？",
+         "会，但踢得不太好。"
+        ],
+        [
+         "你是从哪儿来的？",
+         "我是从法国来的。"
+        ],
+        [
+         "电影几点开始？",
+         "晚上七点。"
+        ],
+        [
+         "她唱歌唱得怎么样？",
+         "唱得很好听。"
+        ]
+       ],
+       "ex": "会……吗 → 会; 从哪儿来 → 从……来; 几点 → 七点; 怎么样 → 唱得很好听."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "跑",
+       "vi": "chạy"
+      },
+      {
+       "type": "stroke",
+       "ch": "踢",
+       "vi": "đá"
+      },
+      {
+       "type": "stroke",
+       "ch": "往",
+       "vi": "về phía"
+      },
+      {
+       "type": "stroke",
+       "ch": "从",
+       "vi": "từ"
+      },
+      {
+       "type": "stroke",
+       "ch": "球",
+       "vi": "bóng"
+      },
+      {
+       "type": "stroke",
+       "ch": "得",
+       "vi": "trợ từ de"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "就",
+        "我",
+        "回家",
+        "一下课"
+       ],
+       "ans": "我一下课就回家",
+       "ex": "S + 一 + V₁ + 就 + V₂.",
+       "as": "我一下课就回家。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "打得",
+        "他",
+        "很好",
+        "篮球"
+       ],
+       "ans": "他篮球打得很好",
+       "ex": "O + V + 得 + tính từ.",
+       "as": "他篮球打得很好。",
+       "alt": [
+        "篮球他打得很好"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "不快",
+        "她",
+        "游得",
+        "游泳"
+       ],
+       "ans": "她游泳游得不快",
+       "ex": "游泳 là từ li hợp: lặp lại 游.",
+       "as": "她游泳游得不快。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "北京",
+        "从",
+        "回来了",
+        "安妮"
+       ],
+       "ans": "安妮从北京回来了",
+       "ex": "从 + nơi chốn + động từ.",
+       "as": "安妮从北京回来了。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "走",
+        "前",
+        "往",
+        "你"
+       ],
+       "ans": "你往前走",
+       "ex": "往 + phương hướng + động từ.",
+       "as": "你往前走。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Sở thích của tôi là chạy bộ.",
+       "model": "我的爱好是跑步。",
+       "keys": [
+        [
+         "爱好"
+        ],
+        [
+         "跑步"
+        ]
+       ],
+       "ex": "我的爱好是 + …."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Anh ấy chạy rất nhanh.",
+       "model": "他跑得很快。",
+       "keys": [
+        [
+         "跑得"
+        ],
+        [
+         "快"
+        ]
+       ],
+       "ex": "V + 得 + 很 + tính từ.",
+       "forbid": [
+        "跑的",
+        "跑地",
+        "不快"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Hễ có thời gian là tôi đi bơi.",
+       "model": "我一有时间就去游泳。",
+       "keys": [
+        [
+         "一有时间"
+        ],
+        [
+         "就"
+        ],
+        [
+         "游泳"
+        ]
+       ],
+       "ex": "一……就……: hễ… là…."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Bạn chơi bóng rổ thế nào?",
+       "model": "你篮球打得怎么样？",
+       "keys": [
+        [
+         "篮球"
+        ],
+        [
+         "打得"
+        ],
+        [
+         "怎么样"
+        ]
+       ],
+       "ex": "篮球打得 / 打篮球打得 + 怎么样？",
+       "forbid": [
+        "打的"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn tranh, viết câu",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “V + 得”.",
+       "model": "她画画画得很漂亮。",
+       "keys": [
+        [
+         "画"
+        ],
+        [
+         "得"
+        ]
+       ],
+       "ex": "画画画得 + tính từ, hoặc 画得 + tính từ.",
+       "pic": {
+        "img": "media/7/mt-1.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “从” hoặc “往”.",
+       "model": "你们往前走，那边很漂亮。",
+       "keys": [
+        [
+         "往",
+         "从"
+        ]
+       ],
+       "ex": "往前走 / 从这里往前走.",
+       "pic": {
+        "img": "media/7/mt-4.webp",
+        "alt": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
+  "on-co": {
+   "cast": [
+    "tz",
+    "an",
+    "bj"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ôn Bài 5–6: nghe từ, chọn nghĩa",
+     "k": "Từ vựng Bài 5–6",
+     "go": "Cẩm Nang Bài 5, Bài 6",
+     "items": [
+      {
+       "type": "lw",
+       "w": "舒服",
+       "opts": [
+        "vui vẻ",
+        "thoải mái",
+        "dài",
+        "quên"
+       ],
+       "ans": 1,
+       "ex": "舒服: thoải mái.",
+       "au": "media/6/w-shufu.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "礼物",
+       "opts": [
+        "quà",
+        "bánh kem",
+        "trà sữa",
+        "khách sạn"
+       ],
+       "ans": 0,
+       "ex": "礼物: quà.",
+       "au": "media/5/w-liwu.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "忘",
+       "opts": [
+        "vẽ",
+        "đợi",
+        "chuẩn bị",
+        "quên"
+       ],
+       "ans": 3,
+       "ex": "忘: quên.",
+       "au": "media/6/w-wang.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "一会儿",
+       "opts": [
+        "một lần",
+        "một chút",
+        "một lát",
+        "cùng nhau"
+       ],
+       "ans": 2,
+       "ex": "一会儿: một lát.",
+       "au": "media/5/w-yihuir.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "打开",
+       "opts": [
+        "mở ra",
+        "bắt đầu",
+        "gọi xe",
+        "chơi bóng"
+       ],
+       "ans": 0,
+       "ex": "打开: mở ra. (So với 开始: bắt đầu)",
+       "au": "media/6/w-dakai.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ôn Bài 4–6: ngữ pháp",
+     "k": "过, bổ ngữ xu hướng, 地",
+     "go": "Cẩm Nang Bài 4–6",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "过",
+        "了",
+        "的"
+       ],
+       "ans": 0,
+       "ex": "V + 过: đã từng. 没 + V + 过: chưa từng.",
+       "zh": "我没去＿＿西安，很想去看看。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "进去",
+        "进来",
+        "出来"
+       ],
+       "ans": 1,
+       "ex": "Hướng về phía người nói → 进来.",
+       "q": "(Người nói ở trong phòng) Chọn từ đúng:",
+       "zh": "外边很冷，你快＿＿吧。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "得",
+        "的",
+        "地"
+       ],
+       "ans": 2,
+       "ex": "Tính từ + 地 + động từ.",
+       "zh": "孩子们高高兴兴＿＿去学校了。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "都",
+        "就",
+        "一"
+       ],
+       "ans": 0,
+       "ex": "都……了: đã… rồi.",
+       "zh": "＿＿十一点了，你怎么还不睡觉？"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ôn Bài 7: ngữ pháp",
+     "k": "一……就……, bổ ngữ trạng thái",
+     "go": "Cẩm Nang Bài 7",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "都",
+        "就",
+        "也"
+       ],
+       "ans": 1,
+       "ex": "一……就……: vừa… đã….",
+       "zh": "他一到家＿＿开始做饭。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "不跑得快",
+        "跑不得快",
+        "跑得不快"
+       ],
+       "ans": 2,
+       "ex": "不 đứng trước tính từ: 跑得不快.",
+       "zh": "我＿＿，你等等我。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "打篮球打得很好",
+        "打篮球得很好",
+        "打得篮球很好"
+       ],
+       "ans": 0,
+       "ex": "得 đứng ngay sau động từ: lặp lại 打.",
+       "zh": "我哥哥＿＿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "从",
+        "往",
+        "跟"
+       ],
+       "ans": 1,
+       "ex": "往 + phương hướng: 往前走.",
+       "zh": "你＿＿前走，车站就在那边。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối bài cũ với bài mới",
+     "k": "Hỏi – đáp",
+     "go": "Giảng Đường Bài 5–7",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你生日的时候想要什么礼物？",
+         "我想要一个篮球。"
+        ],
+        [
+         "他们玩得怎么样？",
+         "玩得很高兴。"
+        ],
+        [
+         "你怎么还不下来？",
+         "我一会儿就下去。"
+        ],
+        [
+         "你为什么不喜欢跑步？",
+         "因为我跑得不快。"
+        ]
+       ],
+       "ex": "礼物 → 篮球; 玩得怎么样 → 玩得很高兴; 下来 → 下去; 为什么 → 因为."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "快",
+        "你们",
+        "来吧",
+        "进教室"
+       ],
+       "ans": "你们快进教室来吧",
+       "ex": "V + nơi chốn + 来 (Bài 5).",
+       "as": "你们快进教室来吧。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "地",
+        "她",
+        "高兴",
+        "打开礼物"
+       ],
+       "ans": "她高兴地打开礼物",
+       "ex": "Tính từ + 地 + động từ (Bài 6).",
+       "as": "她高兴地打开礼物。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "星期天",
+        "就",
+        "我",
+        "一到",
+        "去踢球"
+       ],
+       "ans": "我一到星期天就去踢球",
+       "ex": "一到……就…… (Bài 7).",
+       "as": "我一到星期天就去踢球。",
+       "alt": [
+        "一到星期天我就去踢球"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "得",
+        "说",
+        "她",
+        "很好",
+        "中文"
+       ],
+       "ans": "她中文说得很好",
+       "ex": "O + V + 得 + tính từ (Bài 7).",
+       "as": "她中文说得很好。",
+       "alt": [
+        "中文她说得很好"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "tz",
+    "an",
+    "bj"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "打",
+       "pic": {
+        "img": "media/7/h-da.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "打（篮球）: chơi (bóng rổ)."
+      },
+      {
+       "type": "ltf",
+       "w": "篮球",
+       "pic": {
+        "img": "media/7/h-zuqiu.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 篮球; ảnh là 足球."
+      },
+      {
+       "type": "ltf",
+       "w": "跑步",
+       "pic": {
+        "img": "media/7/ws-youyong.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 跑步; ảnh là 游泳."
+      },
+      {
+       "type": "ltf",
+       "w": "运动",
+       "pic": {
+        "img": "media/7/h-yundong.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "运动: vận động, thể thao."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "爷爷、奶奶的爱好是唱歌。",
+         "au": "media/7/sk/181e487311.mp3"
+        }
+       ],
+       "zh": "爷爷、奶奶的爱好是唱歌。",
+       "opts": [
+        {
+         "img": "media/7/mt-1.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/7/mt-3.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/7/h-aihao.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "唱歌: hát.",
+       "au": "media/7/sk/181e487311.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "tz",
+         "t": "他每天早上都去跑步。",
+         "au": "media/7/sk/c5da7a0d01.mp3"
+        }
+       ],
+       "zh": "他每天早上都去跑步。",
+       "opts": [
+        {
+         "img": "media/7/h-ti.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/7/h-youyong.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/7/ws-paobu.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "跑步: chạy bộ.",
+       "au": "media/7/sk/c5da7a0d01.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "an",
+         "t": "他开始写汉字了。",
+         "au": "media/7/sk/cec27217e9.mp3"
+        }
+       ],
+       "zh": "他开始写汉字了。",
+       "opts": [
+        {
+         "img": "media/7/nhom-k4.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/7/h-da.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/7/mt-4.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "写汉字: viết chữ Hán.",
+       "au": "media/7/sk/cec27217e9.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu hỏi, chọn câu trả lời",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "昨天下午。",
+        "从北京。",
+        "去打篮球。"
+       ],
+       "ans": 0,
+       "ex": "什么时候？→ 昨天下午。",
+       "tts": [
+        {
+         "s": "tz",
+         "t": "你是什么时候回来的？",
+         "au": "media/7/sk/8948a83158.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/7/sk/8948a83158.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我喜欢足球。",
+        "还可以。",
+        "星期天踢。"
+       ],
+       "ans": 1,
+       "ex": "踢得怎么样？→ 还可以。",
+       "tts": [
+        {
+         "s": "an",
+         "t": "你足球踢得怎么样？",
+         "au": "media/7/sk/e0c72bdcfa.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/7/sk/e0c72bdcfa.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我是从家里来的。",
+        "我八点来的。",
+        "我跟朋友来的。"
+       ],
+       "ans": 0,
+       "ex": "从哪儿来？→ 从家里来。",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "你是从哪儿来的？",
+         "au": "media/7/sk/3287f49f22.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/7/sk/3287f49f22.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "很快。",
+        "在学校。",
+        "打篮球、游泳什么的。"
+       ],
+       "ans": 2,
+       "ex": "什么运动？→ 打篮球、游泳什么的。",
+       "tts": [
+        {
+         "s": "an",
+         "t": "你还喜欢什么运动？",
+         "au": "media/7/sk/266c23101d.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/7/sk/266c23101d.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "篮球",
+        "画笔",
+        "足球"
+       ],
+       "ans": 2,
+       "ex": "足球: bóng đá.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/7/ws-zuqiu.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "游泳",
+        "睡觉",
+        "跑步"
+       ],
+       "ans": 0,
+       "ex": "游泳: bơi.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/7/h-youyong.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "快乐",
+        "开始",
+        "舒服"
+       ],
+       "ans": 1,
+       "ex": "开始: bắt đầu (vạch xuất phát).",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/7/h-kaishi.webp",
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "开始",
+        "爱好",
+        "运动"
+       ],
+       "ans": 1,
+       "ex": "他的爱好是……: sở thích của anh ấy là….",
+       "zh": "他的＿＿是旅游，他去过北京和西安。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "从",
+        "往",
+        "给"
+       ],
+       "ans": 0,
+       "ex": "从……开始: bắt đầu từ….",
+       "zh": "＿＿明天开始，我每天跑步。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "地",
+        "的",
+        "得"
+       ],
+       "ans": 2,
+       "ex": "V + 得 + tính từ.",
+       "zh": "昨天晚上我睡＿＿不太好。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "还",
+        "一",
+        "都"
+       ],
+       "ans": 1,
+       "ex": "一……就……: vừa… đã….",
+       "zh": "小猫＿＿看见鱼就跑过来了。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "我们一起去打篮球吧！",
+         "没问题，走吧。"
+        ],
+        [
+         "车站在哪儿？",
+         "往前走就是。"
+        ],
+        [
+         "妹妹会写汉字吗？",
+         "会，写得很漂亮。"
+        ],
+        [
+         "你每天什么时候开始工作？",
+         "早上八点半。"
+        ]
+       ],
+       "ex": "……吧 → 没问题; 在哪儿 → 往前走; 会……吗 → 会; 什么时候 → 八点半."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "note": "Sắp xếp thẻ thành câu; gõ chữ Hán.",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "怎么",
+        "往外跑",
+        "你",
+        "一下课就"
+       ],
+       "ans": "你怎么一下课就往外跑",
+       "ex": "怎么 đứng trước 一……就…….",
+       "as": "你怎么一下课就往外跑？"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "跑步",
+        "很快",
+        "我弟弟",
+        "跑得"
+       ],
+       "ans": "我弟弟跑步跑得很快",
+       "ex": "跑步跑得 + tính từ.",
+       "as": "我弟弟跑步跑得很快。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi bơi không nhanh.",
+       "model": "我游泳游得不快。",
+       "keys": [
+        [
+         "游得"
+        ],
+        [
+         "不快",
+         "不太快"
+        ]
+       ],
+       "ex": "游泳游得 + 不快.",
+       "forbid": [
+        "游的"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Bạn thích môn thể thao nào?",
+       "model": "你喜欢什么运动？",
+       "keys": [
+        [
+         "喜欢"
+        ],
+        [
+         "什么运动"
+        ]
+       ],
+       "ex": "什么 + danh từ."
+      },
+      {
+       "type": "rq",
+       "zh": "你一有时间就做什么？",
+       "model": "我一有时间就去踢足球。",
+       "keys": [
+        [
+         "就"
+        ],
+        [
+         "一有时间",
+         "一"
+        ]
+       ],
+       "ex": "Trả lời theo ý em: 我一有时间就……。"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

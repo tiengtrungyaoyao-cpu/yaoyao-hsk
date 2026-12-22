@@ -5,7 +5,7 @@ from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 C = ROOT + 'content/hsk-2/'
 MP3 = '/mnt/user-data/uploads/HSK2/MP3 GIÁO TRÌNH NEW HSK2 3.0/'
-SCR = '/tmp/claude-0/s/915496547701/scratchpad/'
+SCR = os.environ.get('YY_TMP', '/tmp/yy-hsk2/')  # cần fonts/msz, fonts/ds (npm pack @fontsource/ma-shan-zheng, @fontsource/dancing-script)
 
 
 def cut(key, src, a, b, name, pad=0.18):

@@ -960,6 +960,97 @@ def table_slide(title, label, ins, head, rows, tab='sc'):
     return s
 
 
+# ---------- hàm slide mới theo quy định 21/12/2026 (tách từ dung_slides_hsk1_bai7.py) ----------
+def vd_slide(title, rows):
+    """Ngữ pháp bước 1 — ví dụ dẫn dắt: câu + pinyin hiện sẵn, trọng điểm tô đỏ; bấm hiện nghĩa từng câu."""
+    s = base(title, 'yf')
+    instr(s, '看一看', 'Đọc và quan sát các ví dụ.')
+    n = len(rows); top = 27.0; step = (88.0 - top) / n
+    for k, (zh, hl, vi) in enumerate(rows):
+        y = top + k * step
+        sz = fit_sz(zh, 36.0, 57.0, 24)
+        e, pys = sent(s, 7.4, y + step / 2 - 3.2, 57.0, zh, sz=sz, hl=hl, hlc=RED, pysz=19.0)
+        v = T(65.0, y + step / 2 - 3.2, 31.0, Y(sz * 1.3), vi, 19.0, BROWN, 'Calibri', 'r', hid=True, n='Nghĩa')
+        s['els'].append(v); s['steps'].append(show(v['id']))
+        if k < n - 1: s['els'].append(LINE(4.5, y + step - 0.6, 91.0))
+    return s
+
+
+def mr_slide(title, img, rows, note=None):
+    """Mở rộng ngay sau từ: ảnh bên trái, mỗi dòng (chữ, pinyin, nghĩa, ví dụ) bấm hiện lần lượt."""
+    s = base(title, 'sc')
+    s['els'].append(IMG(M + img, 4.5, 20.0, 34.0, 62.0, n='Ảnh'))
+    y = 20.5; rh = min(16.0, 64.0 / len(rows))
+    for h, p, m, ex in rows:
+        s['els'] += [BOX(41.0, y, 55.0, rh - 2.0, CREAM, '#e6d3a6', 0.15, n='Khung ' + h)]
+        hs, ps = 34.0, 20.0
+        while X(tw(h, hs) + tw('  ' + p + '  ' + m, ps)) > 50.0 and ps > 13: hs -= 1.0; ps -= 0.6  # không xuống dòng
+        t = T(42.5, y, 53.0, rh - 2.0, [[run(h, hs, INK, 'KaiTi'), run('  ' + p, ps, BROWN2, 'Calibri'), run('  ' + m, ps, INK, 'Calibri')],
+                                         [run(ex, 22.0, GOLD, 'KaiTi')]], hid=True, n='Từ ' + h)
+        s['els'].append(t); s['steps'].append(show(t['id'])); y += rh
+    if note: s['els'].append(T(4.5, 84.0, 91.5, 6.0, note, 18, BROWN, 'Calibri', 'ctr', n='Ghi chú'))
+    return s
+
+
+def fill_multi(title, label, ins, opts, items, grammar=False):
+    """Điền từ nhiều chỗ trống: items = [[chữ, đáp án, chữ, đáp án, chữ…]]; đáp án hiện trong chỗ trống theo cú bấm (mỗi câu một bấm)."""
+    s = base(title, 'sc', tabs=False)
+    instr(s, label, ins)
+    x = 6.8
+    for k, o in enumerate(opts):
+        lab = f'{"ABCDEFG"[k]}  {o}'; w = X(tw(lab, 27.0) + 26)
+        s['els'] += [BOX(x, 27.6, w, 8.2, CREAM, GOLD, 0.5, n='Lựa chọn'), T(x, 27.6, w, 8.2, [[run(lab, 27.0, GOLD, 'KaiTi')]], al='ctr')]
+        x += w + 1.8
+    nl = sum(1 + segs.count('|') for segs in items); top = 39.5; step = min(12.5, (93.0 - top) / nl); sz = 32.0
+    y = top - step
+    for k, segs in enumerate(items):
+        y += step
+        s['els'].append(T(6.8, y, 5.3, 9.0, f'{k + 1}.', sz, GOLD, 'Calibri', n='Số'))
+        xa = 12.1; ids = []
+        for j, t in enumerate(segs):
+            if t == '|': y += step; xa = 12.1; continue  # xuống dòng (ở vị trí chữ)
+            if j % 2 == 0:
+                if t: s['els'].append(T(xa, y, X(tw(t, sz)) + 0.4, 9.0, [[run(t, sz, INK, 'KaiTi')]], wrap=False)); xa += X(tw(t, sz)) + 0.4
+            else:
+                bw = max(X(tw(t, sz)) + 3.0, 7.0)
+                s['els'].append(LINE(xa, y + 7.7, bw, BROWN, 'Chỗ trống'))
+                e = T(xa, y, bw, 9.0, [[run(t, sz, RED, 'KaiTi')]], al='ctr', hid=True, wrap=False, n='Đáp án')
+                s['els'].append(e); ids.append(e['id']); xa += bw
+        s['steps'].append(show(*ids))
+    if grammar: corner_label(s)
+    return s
+
+
+def np_(name, rows):
+    """Ngữ pháp (cô chốt 21/12/2026): CHỈ slide ví dụ, không slide câu hỏi."""
+    return vd_slide(f'Ngữ pháp · {name} · Ví dụ', rows)
+
+
+def nghe_chon(title, items, audio, label='听后选择', ins='Nghe hội thoại hai lần, chọn đáp án đúng.', chu=True):
+    """Bài nghe chọn đáp án của sách (A/B/C): bấm khoanh đáp án; nút Nghe bài khóa ở góc."""
+    s = choice_slide(title, label, ins, [(q, [f'{"ABC"[j]}  {o}' for j, o in enumerate(opts)] if chu else opts, ok, '') for q, opts, ok in items], below=True)
+    b = copy.deepcopy([e for e in B1[55]['els'] if e['n'] == 'Nghe bài khóa'][0]); b['id'] = 'ngbk'; b['audio'] = audio
+    s['els'].append(b); s.setdefault('trg', {})['ngbk'] = [{'id': 'ngbk', 'a': 'play'}]
+    return s
+
+
+def survey_slide(title, label, ins, head, ws, nrow, vd):
+    """Khảo sát theo nhóm (课堂活动): bảng trống để cô/học viên điền bằng bút + lời mẫu của sách."""
+    s = base(title, 'kw', tabs=False); instr(s, label, ins)
+    x0 = (100 - sum(ws)) / 2; y = 28.0
+    for j, h_ in enumerate(head):
+        x = x0 + sum(ws[:j])
+        s['els'] += [BOX(x, y, ws[j], 9.0, LGOLD, '#d9c08a', 0.0, lw=0.1), T(x, y, ws[j], 9.0, [[run(h_ or ' ', 25.0, BROWN2, 'KaiTi', b=1)]], al='ctr', wrap=False)]
+        for i in range(nrow):
+            yy = y + 9.0 + i * 11.0
+            s['els'].append(BOX(x, yy, ws[j], 11.0, '#ffffff' if i % 2 else CREAM, '#d9c08a', 0.0, lw=0.1))
+            if j == 0: s['els'].append(T(x, yy, ws[j], 11.0, str(i + 1), 24.0, BROWN2, 'Calibri', 'ctr'))
+    yy = y + 9.0 + nrow * 11.0 + 3.0
+    s['els'].append(BOX(x0, yy, sum(ws), 4.0 + len(vd) * 6.6, CREAM, '#e6d3a6', 0.1, n='Khung mẫu'))
+    for k, z in enumerate(vd): s['els'].append(T(x0 + 3, yy + 2.0 + k * 6.6, sum(ws) - 6, 6.6, [[run(z, 28.0, INK, 'KaiTi')]], wrap=False))
+    return s
+
+
 def finish(out):
     for s_ in out:  # thẻ tên người nói (tên dài) không tràn mép phải
         for e in s_['els']:
