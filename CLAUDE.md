@@ -73,7 +73,7 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - Chữ nét: `python3 tools/hz_data.py <thư mục hanzi-writer-data>` chép dữ liệu nét cho mọi chữ trong content/.
 - Chưa làm: bảng điểm kỹ năng cho giáo viên; nội dung bài 2–30 và p1–p4.
 
-## HSK 1 · tiến độ nội dung (10/12/2026)
+## HSK 1 · tiến độ nội dung (22/12/2026: đủ Bài 1–15; chưa có p1–p4, x1–x5, r1, r2, kt)
 - Cuốn HSK 1 có **4 buổi nhập môn p1–p4 như Boya** (Phát âm 1–3, Chữ Hán · Số đếm; `PRE` trong page.html chỉ cho hsk-1) → 27 buổi. p1–p4 chưa có nội dung (chờ cô).
 - **Bài 1 (AI小语，你好！) đã dựng Giảng Đường theo FORM CHUẨN**: `python3 tools/pptx2web.py "bài 1.pptx" content/hsk-1 1` rồi `python3 tools/sua_slides_bai1.py` (mặc định YY_BOOK_DIR=content/hsk-1). Script có sẵn `vocab_slide` (dựng slide từng từ từ khung slide 18 Boya Bài 2), `flash_slides` (thẻ lật trộn vị trí), `spread` (pinyin không chồng); khung mẫu ở `tools/mau-boya/slides-2-mau.json` (tu, the, btvn, ket) + `tools/mau-boya/media/2`. Bài 2 trở đi: chép script này làm khung.
 - Âm Bài 1: w-*.mp3 từng từ, k1-*/k2-*/k3-* từng câu (cắt từ 1-1…1-6 của PPT, kiểm ASR). PPT không có âm cho 4 bài luyện phát âm (slide 7–10 "听录音…") → xin cô file nghe.
@@ -102,6 +102,7 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - **Bài 12 (昨天下雪了) đủ các gian (22/12/2026)** — theo sách + ảnh PPT NXB, khung gọn như Bài 8. Mở rộng chủ đề: thời tiết – bốn mùa, sức khỏe. Từ 天 dạy hai lần trong sách (trời / ngày) → gộp một thẻ. BTVN = phiếu tự luận Bài 12.
 - **Bài 13 (请给我一杯茶) đủ các gian (22/12/2026)** — theo sách + ảnh PPT NXB, khung gọn như Bài 8. Mở rộng chủ đề: đồ uống, đồ ăn. BTVN = phiếu tự luận Bài 13.
 - **Bài 14 (我看了一个电影) đủ các gian (22/12/2026)** — theo sách + ảnh PPT NXB, khung gọn như Bài 8. Mở rộng chủ đề: thời gian, học tập. Từ 上 dạy hai lần trong sách (lên xe / đi học) → gộp một thẻ. cat_am_hsk1.py nay thử nhiều ngưỡng để tách được tệp âm có tiếng ồn nền. BTVN = phiếu tự luận Bài 14.
+- **Bài 15 (大兴机场见！) đủ các gian (22/12/2026)** — theo sách + ảnh PPT NXB, khung gọn như Bài 8. Mở rộng chủ đề: đi du lịch, thành phố – danh thắng. BTVN = phiếu tự luận Bài 15.
 - SBT Bài 1 (学练手册 tr.001–004) chỉ có ngữ âm + 听读练 (bài 5: nhìn tranh chọn hội thoại); 模拟测练 bắt đầu từ Bài 4. Chữ Hán của buổi 5 theo lộ trình: SBT bài 9 (汉字书写二) — chưa làm (thuộc Hàn Mặc).
 
 ## HSK 2 · tiến độ nội dung (15/12/2026)
