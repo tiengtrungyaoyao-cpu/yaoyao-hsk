@@ -1,0 +1,854 @@
+{
+ "lesson": "13",
+ "title": "请给我一杯茶 · Cho tôi một cốc trà",
+ "giangDuong": {
+  "source": "Bài 13",
+  "slides": "slides-13.json"
+ },
+ "vocab": [
+  {
+   "h": "可以",
+   "p": "kěyǐ",
+   "m": "có thể, được",
+   "a": "media/13/w-keyi.mp3"
+  },
+  {
+   "h": "再",
+   "p": "zài",
+   "m": "lại, thêm lần nữa",
+   "a": "media/13/w-zai.mp3"
+  },
+  {
+   "h": "问题",
+   "p": "wèntí",
+   "m": "câu hỏi, vấn đề",
+   "a": "media/13/w-wenti.mp3"
+  },
+  {
+   "h": "卖",
+   "p": "mài",
+   "m": "bán",
+   "a": "media/13/w-mai.mp3"
+  },
+  {
+   "h": "打电话",
+   "p": "dǎ diànhuà",
+   "m": "gọi điện thoại",
+   "a": "media/13/w-dadianhua.mp3"
+  },
+  {
+   "h": "一下",
+   "p": "yíxià",
+   "m": "một chút, thử (sau động từ)",
+   "a": "media/13/w-yixia.mp3"
+  },
+  {
+   "h": "服务员",
+   "p": "fúwùyuán",
+   "m": "nhân viên phục vụ",
+   "a": "media/13/w-fuwuyuan.mp3"
+  },
+  {
+   "h": "女士",
+   "p": "nǚshì",
+   "m": "bà, cô, quý bà, quý cô",
+   "a": "media/13/w-nvshi.mp3"
+  },
+  {
+   "h": "请",
+   "p": "qǐng",
+   "m": "mời, xin, hãy",
+   "a": "media/13/w-qing.mp3"
+  },
+  {
+   "h": "坐",
+   "p": "zuò",
+   "m": "ngồi",
+   "a": "media/13/w-zuo.mp3"
+  },
+  {
+   "h": "给",
+   "p": "gěi",
+   "m": "đưa cho, cho",
+   "a": "media/13/w-gei.mp3"
+  },
+  {
+   "h": "杯",
+   "p": "bēi",
+   "m": "ly, cốc, tách",
+   "a": "media/13/w-bei.mp3"
+  },
+  {
+   "h": "要",
+   "p": "yào",
+   "m": "cần, muốn (gọi món)",
+   "a": "media/13/w-yao.mp3"
+  },
+  {
+   "h": "早饭",
+   "p": "zǎofàn",
+   "m": "bữa sáng",
+   "a": "media/13/w-zaofan.mp3"
+  },
+  {
+   "h": "这个",
+   "p": "zhège",
+   "m": "cái này",
+   "a": "media/13/w-zhege.mp3"
+  },
+  {
+   "h": "面包",
+   "p": "miànbāo",
+   "m": "bánh mì",
+   "a": "media/13/w-mianbao.mp3"
+  },
+  {
+   "h": "鸡蛋",
+   "p": "jīdàn",
+   "m": "trứng gà",
+   "a": "media/13/w-jidan.mp3"
+  },
+  {
+   "h": "先生",
+   "p": "xiānsheng",
+   "m": "anh, ông, quý ông",
+   "a": "media/13/w-xiansheng.mp3"
+  },
+  {
+   "h": "一半",
+   "p": "yíbàn",
+   "m": "một nửa",
+   "a": "media/13/w-yiban.mp3"
+  },
+  {
+   "h": "茶",
+   "p": "chá",
+   "m": "trà, chè",
+   "a": "media/13/w-cha.mp3"
+  }
+ ],
+ "camNang": {
+  "vocab": [
+   [
+    "可以",
+    "kěyǐ",
+    "có thể, được",
+    "我可以看你的书吗？"
+   ],
+   [
+    "再",
+    "zài",
+    "lại, thêm lần nữa",
+    "我想再看一个电影。"
+   ],
+   [
+    "问题",
+    "wèntí",
+    "câu hỏi, vấn đề",
+    "我有一个问题。"
+   ],
+   [
+    "卖",
+    "mài",
+    "bán",
+    "这家店卖水果。"
+   ],
+   [
+    "打电话",
+    "dǎ diànhuà",
+    "gọi điện thoại",
+    "妈妈在打电话呢。"
+   ],
+   [
+    "一下",
+    "yíxià",
+    "một chút, thử (sau động từ)",
+    "你看一下吧。"
+   ],
+   [
+    "服务员",
+    "fúwùyuán",
+    "nhân viên phục vụ",
+    "她是饭店的服务员。"
+   ],
+   [
+    "女士",
+    "nǚshì",
+    "bà, cô, quý bà, quý cô",
+    "女士，您想买什么？"
+   ],
+   [
+    "请",
+    "qǐng",
+    "mời, xin, hãy",
+    "老师，请喝水。"
+   ],
+   [
+    "坐",
+    "zuò",
+    "ngồi",
+    "女士，请坐！"
+   ],
+   [
+    "给",
+    "gěi",
+    "đưa cho, cho",
+    "妈妈给我一本书。"
+   ],
+   [
+    "杯",
+    "bēi",
+    "ly, cốc, tách",
+    "请给我一杯水。"
+   ],
+   [
+    "要",
+    "yào",
+    "cần, muốn (gọi món)",
+    "我要一杯热水。"
+   ],
+   [
+    "早饭",
+    "zǎofàn",
+    "bữa sáng",
+    "你吃早饭了吗？"
+   ],
+   [
+    "这个",
+    "zhège",
+    "cái này",
+    "这个多少钱？"
+   ],
+   [
+    "面包",
+    "miànbāo",
+    "bánh mì",
+    "我要两个面包。"
+   ],
+   [
+    "鸡蛋",
+    "jīdàn",
+    "trứng gà",
+    "请给我一个鸡蛋。"
+   ],
+   [
+    "先生",
+    "xiānsheng",
+    "anh, ông, quý ông",
+    "先生，您要什么？"
+   ],
+   [
+    "一半",
+    "yíbàn",
+    "một nửa",
+    "面包太大了，我吃一半。"
+   ],
+   [
+    "茶",
+    "chá",
+    "trà, chè",
+    "您喜欢喝茶吗？"
+   ]
+  ],
+  "gram": [
+   {
+    "t": "Động từ năng nguyện “可以”: có thể, được phép",
+    "ex": [
+     [
+      "你们可以看这本书。",
+      "Các em có thể đọc quyển sách này."
+     ],
+     [
+      "我可以坐这儿吗？",
+      "Tôi ngồi đây được không?"
+     ],
+     [
+      "这儿不可以打电话。",
+      "Ở đây không được gọi điện thoại."
+     ]
+    ],
+    "q": "Xin phép xem sách của bạn thế nào?",
+    "a": "我可以看一下你的书吗？"
+   },
+   {
+    "t": "Động từ + 一下: làm thử, làm nhanh một chút",
+    "ex": [
+     [
+      "你可以打电话问一下。",
+      "Bạn có thể gọi điện hỏi xem."
+     ],
+     [
+      "请休息一下。",
+      "Mời nghỉ một chút."
+     ]
+    ],
+    "q": "Sửa câu: 你可以一下看这本书。",
+    "a": "你可以看一下这本书。 — 一下 đứng ngay sau động từ."
+   },
+   {
+    "t": "Câu có hai tân ngữ (1): 给 / 问 + người + vật / việc",
+    "ex": [
+     [
+      "请给我一杯牛奶。",
+      "Cho tôi một cốc sữa."
+     ],
+     [
+      "我问老师两个问题。",
+      "Tôi hỏi cô giáo hai câu hỏi."
+     ]
+    ],
+    "q": "Sửa câu: 请给一杯茶我。",
+    "a": "请给我一杯茶。 — người đứng trước, vật đứng sau."
+   }
+  ],
+  "keys": [
+   "买 mǎi: mua · 卖 mài: bán.",
+   "Gọi món: 我要…… / 请给我……。",
+   "Hỏi khách: 您要什么？ 您喝什么？ 您还要什么？",
+   "半斤 = 250 g · 一斤 = 500 g · 一半: một nửa.",
+   "没问题: không vấn đề gì."
+  ]
+ },
+ "loiDai": {
+  "onTap": {
+   "hopqua": [
+    {
+     "k": "dich",
+     "q": "Hôm nay lạnh quá!",
+     "a": "今天太冷了！",
+     "ap": "Jīntiān tài lěng le!"
+    },
+    {
+     "k": "chon",
+     "q": "“Hôm qua anh ấy không đến.” nói thế nào?",
+     "a": "他昨天没来。",
+     "ap": "Tā zuótiān méi lái.",
+     "opts": [
+      "他昨天没来了。",
+      "他昨天不来了。",
+      "他昨天没来。"
+     ]
+    },
+    {
+     "k": "xep",
+     "q": "Xếp thành câu:",
+     "a": "我想喝一点儿水。",
+     "ap": "Wǒ xiǎng hē yìdiǎnr shuǐ.",
+     "tiles": [
+      "喝",
+      "我想",
+      "水",
+      "一点儿"
+     ]
+    },
+    {
+     "k": "hoidap",
+     "q": "Trả lời: 你什么时候起床？ (Bài 11)",
+     "a": "我早上……点起床。",
+     "ap": "Nói giờ: 六点、六点半……"
+    }
+   ]
+  },
+  "kantu": [
+   {
+    "img": "content/hsk-1/media/13/h-cha.webp",
+    "opts": [
+     "茶",
+     "水",
+     "药",
+     "饭"
+    ],
+    "ans": 0,
+    "fb": "茶  chá · trà, chè"
+   },
+   {
+    "img": "content/hsk-1/media/13/h-mianbao.webp",
+    "opts": [
+     "鸡蛋",
+     "包子",
+     "苹果",
+     "面包"
+    ],
+    "ans": 3,
+    "fb": "面包  miànbāo · bánh mì"
+   },
+   {
+    "img": "content/hsk-1/media/13/h-jidan.webp",
+    "opts": [
+     "面包",
+     "鸡蛋",
+     "牛奶",
+     "饺子"
+    ],
+    "ans": 1,
+    "fb": "鸡蛋  jīdàn · trứng gà"
+   },
+   {
+    "img": "content/hsk-1/media/13/h-fuwuyuan.webp",
+    "opts": [
+     "服务员",
+     "老师",
+     "医生",
+     "大学生"
+    ],
+    "ans": 0,
+    "fb": "服务员  fúwùyuán · nhân viên phục vụ"
+   },
+   {
+    "img": "content/hsk-1/media/13/h-dadianhua.webp",
+    "opts": [
+     "看电视",
+     "开车",
+     "打电话",
+     "看书"
+    ],
+    "ans": 2,
+    "fb": "打电话  dǎ diànhuà · gọi điện thoại"
+   },
+   {
+    "img": "content/hsk-1/media/13/h-yiban.webp",
+    "opts": [
+     "一下",
+     "一半",
+     "一点儿",
+     "一个"
+    ],
+    "ans": 1,
+    "fb": "一半  yíbàn · một nửa"
+   },
+   {
+    "img": "content/hsk-1/media/13/h-zuo.webp",
+    "opts": [
+     "给",
+     "喝",
+     "买",
+     "坐"
+    ],
+    "ans": 3,
+    "fb": "坐  zuò · ngồi"
+   },
+   {
+    "img": "content/hsk-1/media/13/h-zaofan.webp",
+    "opts": [
+     "晚饭",
+     "药",
+     "早饭",
+     "水果"
+    ],
+    "ans": 2,
+    "fb": "早饭  zǎofàn · bữa sáng"
+   },
+   {
+    "img": "content/hsk-1/media/13/h-gei.webp",
+    "opts": [
+     "给",
+     "请",
+     "问",
+     "找"
+    ],
+    "ans": 0,
+    "fb": "给  gěi · đưa cho, cho"
+   },
+   {
+    "img": "content/hsk-1/media/13/h-mai.webp",
+    "opts": [
+     "喝",
+     "睡",
+     "读",
+     "卖"
+    ],
+    "ans": 3,
+    "fb": "卖  mài · bán"
+   },
+   {
+    "img": "content/hsk-1/media/12/h-xue.webp",
+    "opts": [
+     "雨",
+     "雪",
+     "水",
+     "天"
+    ],
+    "ans": 1,
+    "fb": "Ôn Bài 12 · 雪  xuě · tuyết"
+   },
+   {
+    "img": "content/hsk-1/media/12/h-he.webp",
+    "opts": [
+     "喝",
+     "吃",
+     "说",
+     "看"
+    ],
+    "ans": 0,
+    "fb": "Ôn Bài 12 · 喝  hē · uống"
+   }
+  ],
+  "qieshuiguo": [
+   {
+    "prompt": "请＿＿我一杯茶。",
+    "fruits": [
+     {
+      "t": "问",
+      "f": "kiwi"
+     },
+     {
+      "t": "要",
+      "f": "chuoi"
+     },
+     {
+      "t": "给",
+      "f": "dao"
+     },
+     {
+      "t": "卖",
+      "f": "duahau"
+     }
+    ],
+    "ans": 2,
+    "fb": "请给我一杯茶。"
+   },
+   {
+    "prompt": "我可以问你一个＿＿吗？",
+    "fruits": [
+     {
+      "t": "面包",
+      "f": "chuoi"
+     },
+     {
+      "t": "问题",
+      "f": "dao"
+     },
+     {
+      "t": "电话",
+      "f": "duahau"
+     },
+     {
+      "t": "先生",
+      "f": "cam"
+     }
+    ],
+    "ans": 1,
+    "fb": "我可以问你一个问题吗？"
+   },
+   {
+    "prompt": "你看＿＿吧。",
+    "fruits": [
+     {
+      "t": "一半",
+      "f": "dao"
+     },
+     {
+      "t": "一杯",
+      "f": "duahau"
+     },
+     {
+      "t": "一个",
+      "f": "cam"
+     },
+     {
+      "t": "一下",
+      "f": "tao"
+     }
+    ],
+    "ans": 3,
+    "fb": "你看一下吧。"
+   },
+   {
+    "prompt": "这家店＿＿水果。",
+    "fruits": [
+     {
+      "t": "坐",
+      "f": "duahau"
+     },
+     {
+      "t": "喝",
+      "f": "cam"
+     },
+     {
+      "t": "卖",
+      "f": "tao"
+     },
+     {
+      "t": "再",
+      "f": "kiwi"
+     }
+    ],
+    "ans": 2,
+    "fb": "这家店卖水果。"
+   },
+   {
+    "prompt": "我＿＿坐这儿吗？",
+    "fruits": [
+     {
+      "t": "可以",
+      "f": "cam"
+     },
+     {
+      "t": "一下",
+      "f": "tao"
+     },
+     {
+      "t": "一半",
+      "f": "kiwi"
+     },
+     {
+      "t": "问题",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 0,
+    "fb": "我可以坐这儿吗？"
+   },
+   {
+    "prompt": "你明天＿＿来吧。",
+    "fruits": [
+     {
+      "t": "太",
+      "f": "tao"
+     },
+     {
+      "t": "了",
+      "f": "kiwi"
+     },
+     {
+      "t": "给",
+      "f": "chuoi"
+     },
+     {
+      "t": "再",
+      "f": "dao"
+     }
+    ],
+    "ans": 3,
+    "fb": "你明天再来吧。"
+   },
+   {
+    "prompt": "(Bài 12) 昨天下雨＿＿。",
+    "fruits": [
+     {
+      "t": "吗",
+      "f": "kiwi"
+     },
+     {
+      "t": "了",
+      "f": "chuoi"
+     },
+     {
+      "t": "的",
+      "f": "dao"
+     },
+     {
+      "t": "很",
+      "f": "duahau"
+     }
+    ],
+    "ans": 1,
+    "fb": "昨天下雨了。"
+   },
+   {
+    "prompt": "(Bài 11) 他正在睡觉＿＿。",
+    "fruits": [
+     {
+      "t": "呢",
+      "f": "chuoi"
+     },
+     {
+      "t": "了",
+      "f": "dao"
+     },
+     {
+      "t": "吗",
+      "f": "duahau"
+     },
+     {
+      "t": "不",
+      "f": "cam"
+     }
+    ],
+    "ans": 0,
+    "fb": "他正在睡觉呢。"
+   }
+  ],
+  "guoqiao": [
+   {
+    "tiles": [
+     "请",
+     "给我",
+     "一杯",
+     "茶"
+    ],
+    "p": "Qǐng gěi wǒ yì bēi chá.",
+    "vi": "Cho tôi một cốc trà."
+   },
+   {
+    "tiles": [
+     "我",
+     "可以",
+     "坐这儿",
+     "吗"
+    ],
+    "p": "Wǒ kěyǐ zuò zhèr ma?",
+    "vi": "Tôi ngồi đây được không?"
+   },
+   {
+    "tiles": [
+     "你",
+     "问一下",
+     "老师",
+     "吧"
+    ],
+    "p": "Nǐ wèn yíxià lǎoshī ba.",
+    "vi": "Bạn hỏi thầy cô thử xem."
+   },
+   {
+    "tiles": [
+     "我要",
+     "两个",
+     "面包"
+    ],
+    "p": "Wǒ yào liǎng gè miànbāo.",
+    "vi": "Tôi muốn hai cái bánh mì."
+   },
+   {
+    "tiles": [
+     "今天",
+     "有点儿",
+     "冷"
+    ],
+    "p": "Jīntiān yǒudiǎnr lěng.",
+    "vi": "Hôm nay hơi lạnh."
+   }
+  ]
+ },
+ "homework": {
+  "parts": [
+   {
+    "t": "Phần 1 · Mỗi câu có một lỗi sai. Tìm lỗi và viết lại câu đúng",
+    "items": [
+     {
+      "type": "text",
+      "q": "(1) 请给一杯茶我。",
+      "acc": [
+       "请给我一杯茶"
+      ],
+      "ex": "请给我一杯茶。 — 给 + người + vật.",
+      "id": "q1"
+     },
+     {
+      "type": "text",
+      "q": "(2) 我问一个问题老师。",
+      "acc": [
+       "我问老师一个问题"
+      ],
+      "ex": "我问老师一个问题。 — 问 + người + việc.",
+      "id": "q2"
+     },
+     {
+      "type": "text",
+      "q": "(3) 你可以一下看这本书。",
+      "acc": [
+       "你可以看一下这本书"
+      ],
+      "ex": "你可以看一下这本书。 — 一下 đứng sau động từ.",
+      "id": "q3"
+     },
+     {
+      "type": "text",
+      "q": "(4) 这儿卖不卖面包吗？",
+      "acc": [
+       "这儿卖不卖面包",
+       "这儿卖面包吗"
+      ],
+      "ex": "这儿卖不卖面包？ — câu chính phản không dùng 吗.",
+      "id": "q4"
+     },
+     {
+      "type": "text",
+      "q": "(5) 白家月给安妮苹果一个。",
+      "acc": [
+       "白家月给安妮一个苹果"
+      ],
+      "ex": "白家月给安妮一个苹果。 — số lượng từ đứng trước danh từ.",
+      "id": "q5"
+     }
+    ]
+   },
+   {
+    "t": "Phần 2 · Dùng các từ 请 · 一下 · 给 · 要 · 可以 hoàn thành hội thoại",
+    "items": [
+     {
+      "type": "text",
+      "q": "(1) 服务员：先生，＿＿坐！您喝什么？",
+      "acc": [
+       "请"
+      ],
+      "ex": "请坐: mời ngồi.",
+      "id": "q6"
+     },
+     {
+      "type": "text",
+      "q": "(2) 先生：我看＿＿。",
+      "acc": [
+       "一下"
+      ],
+      "ex": "V + 一下.",
+      "id": "q7"
+     },
+     {
+      "type": "text",
+      "q": "(3) 先生：请＿＿我一杯茶。",
+      "acc": [
+       "给"
+      ],
+      "ex": "给 + người + vật.",
+      "id": "q8"
+     },
+     {
+      "type": "text",
+      "q": "(4) 服务员：好的。您还＿＿什么？",
+      "acc": [
+       "要"
+      ],
+      "ex": "您还要什么？",
+      "id": "q9"
+     },
+     {
+      "type": "text",
+      "q": "(5) 先生：我还没吃早饭，我要一个面包和两个鸡蛋。我＿＿在这儿打电话吗？　服务员：可以。",
+      "acc": [
+       "可以"
+      ],
+      "ex": "Hỏi 可以……吗？ — đáp 可以。",
+      "id": "q10"
+     }
+    ]
+   },
+   {
+    "t": "Phần 3 · Viết đoạn văn",
+    "items": [
+     {
+      "type": "essay",
+      "q": "Viết đoạn văn (khoảng 50 chữ) kể lại một lần em đi ăn sáng ở quán. Gợi ý: 早上、早饭、服务员、请、给、一杯、可以、问",
+      "ex": "Tham khảo: 今天早上，我和妈妈去饭店吃早饭。服务员请我们坐。妈妈要一杯茶，我要一杯牛奶。我还想吃鸡蛋，我问服务员：“可以给我两个鸡蛋吗？”服务员说：“可以。”",
+      "id": "q11"
+     }
+    ]
+   },
+   {
+    "t": "Phần 4 · Nộp trên Google Classroom",
+    "items": [
+     {
+      "type": "photo",
+      "q": "Quay video gọi món: 您好！请给我……。我还要……。……多少钱？",
+      "id": "q12"
+     },
+     {
+      "type": "photo",
+      "q": "BT SBT bài 13: làm vào sách, chụp ảnh nộp.",
+      "id": "q13"
+     }
+    ]
+   }
+  ]
+ }
+}

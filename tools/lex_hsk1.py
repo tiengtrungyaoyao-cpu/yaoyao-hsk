@@ -118,6 +118,7 @@ LEX1.update({'两百': 'liǎngbǎi', '一元': 'yì yuán', '七块钱': 'qī ku
 LEX1.update({'小朋友': 'xiǎopéngyǒu', '小朋友们': 'xiǎopéngyǒumen', '大学生': 'dàxuéshēng', '小学生': 'xiǎoxuéshēng', '中学生': 'zhōngxuéshēng', '开车没开车': 'kāi chē méi kāi chē', '去没去': 'qù méi qù', '吃没吃': 'chī méi chī', '好看不好看': 'hǎokàn bu hǎokàn', '大不大': 'dà bu dà', '学不学': 'xué bu xué', '什么时候': 'shénme shíhou', '时候': 'shíhou', '还是': 'hái shì', '那里': 'nàlǐ', '买不买': 'mǎi bu mǎi', '在不在': 'zài bu zài', '便宜不便宜': 'piányi bu piányi', '漂亮不漂亮': 'piàoliang bu piàoliang', '起没起床': 'qǐ méi qǐ chuáng', '唱不唱': 'chàng bu chàng', '高兴不高兴': 'gāoxìng bu gāoxìng', '多不多': 'duō bu duō', '学医': 'xué yī', '起床没起床': 'qǐ chuáng méi qǐ chuáng'})
 LEX1.update({'学生们': 'xuéshengmen', '老师们': 'lǎoshīmen'})
 LEX1.update({'看看': 'kànkan', '半天': 'bàntiān', '两天': 'liǎng tiān', '热水': 'rè shuǐ', '大雨': 'dà yǔ', '大雪': 'dà xuě', '不冷': 'bù lěng', '不热': 'bú rè', '来没来': 'lái méi lái', '病了': 'bìng le', '好了': 'hǎo le', '医生': 'yīshēng', '头疼': 'tóu téng', '晴天': 'qíngtiān', '阴天': 'yīntiān', '再说': 'zài shuō', '喝不喝': 'hē bu hē', '公司里': 'gōngsī li', '冷了': 'lěng le', '热了': 'rè le'})
+LEX1.update({'可不可以': 'kě bu kěyǐ', '不可以': 'bù kěyǐ', '半斤': 'bàn jīn', '四十个': 'sìshí gè', '二十个': 'èrshí gè', '请坐': 'qǐng zuò', '没问题': 'méi wèntí', '小店': 'xiǎo diàn', '王先生': 'Wáng xiānsheng', '红茶': 'hóngchá', '两杯': 'liǎng bēi', '一半': 'yíbàn', '不客气': 'bú kèqi', '给不给': 'gěi bu gěi', '一斤': 'yì jīn', '要不要': 'yào bu yào'})
 LA = set()
 PUNC = {'，': ', ', '。': '. ', '？': '? ', '！': '! ', '、': ', ', '：': ': ', '；': '; ', '“': '“', '”': '”', '…': '…', '＿': '＿', '（': ' (', '）': ') '}
 
