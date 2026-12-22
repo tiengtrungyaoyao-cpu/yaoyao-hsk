@@ -101,6 +101,7 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - **Bài 11 (我读大学呢) đủ các gian (22/12/2026)** — theo sách + ảnh PPT NXB, khung gọn như Bài 8. Mở rộng chủ đề: 交通, hoạt động hằng ngày. BTVN = phiếu tự luận Bài 11.
 - **Bài 12 (昨天下雪了) đủ các gian (22/12/2026)** — theo sách + ảnh PPT NXB, khung gọn như Bài 8. Mở rộng chủ đề: thời tiết – bốn mùa, sức khỏe. Từ 天 dạy hai lần trong sách (trời / ngày) → gộp một thẻ. BTVN = phiếu tự luận Bài 12.
 - **Bài 13 (请给我一杯茶) đủ các gian (22/12/2026)** — theo sách + ảnh PPT NXB, khung gọn như Bài 8. Mở rộng chủ đề: đồ uống, đồ ăn. BTVN = phiếu tự luận Bài 13.
+- **Bài 14 (我看了一个电影) đủ các gian (22/12/2026)** — theo sách + ảnh PPT NXB, khung gọn như Bài 8. Mở rộng chủ đề: thời gian, học tập. Từ 上 dạy hai lần trong sách (lên xe / đi học) → gộp một thẻ. cat_am_hsk1.py nay thử nhiều ngưỡng để tách được tệp âm có tiếng ồn nền. BTVN = phiếu tự luận Bài 14.
 - SBT Bài 1 (学练手册 tr.001–004) chỉ có ngữ âm + 听读练 (bài 5: nhìn tranh chọn hội thoại); 模拟测练 bắt đầu từ Bài 4. Chữ Hán của buổi 5 theo lộ trình: SBT bài 9 (汉字书写二) — chưa làm (thuộc Hàn Mặc).
 
 ## HSK 2 · tiến độ nội dung (15/12/2026)

@@ -68,7 +68,7 @@ def ket(SACHS, proper, grams, btvn, ke):
     per = 28; n = (len(allw) + per - 1) // per
     for i in range(n): r.append(vocab_table(f'生词表 · Tổng hợp từ vựng ({i + 1}/{n})' if n > 1 else '生词表 · Tổng hợp từ vựng', allw[i * per:(i + 1) * per], i * per + 1))
     r.append(btvn_slide(['★ Bài tập bắt buộc', '1.  Làm bài ở gian Thanh Đăng (BTVN) trên web', f'2.  Làm SBT Bài {KEY}, chụp ảnh nộp Google Classroom', '3.  ' + btvn[0], '☆ Bài tập khuyến khích', '1.  Chơi các trò ở gian Du Nghệ Uyển', '2.  ' + btvn[1]]))
-    r.append(tam_biet(f'Tan học! Hẹn gặp lại cả lớp ở Bài {ke}')); return r
+    r.append(tam_biet(ke if isinstance(ke, str) else f'Tan học! Hẹn gặp lại cả lớp ở Bài {ke}')); return r
 
 
 def xong(out):

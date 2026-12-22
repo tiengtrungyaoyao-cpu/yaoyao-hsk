@@ -37,18 +37,24 @@ class CatAm:
         return [s for s in out if s[1] - s[0] > 0.09]
 
     def thoai(self, f, k, loi):
-        x = self.load(f); S = self.doan(x, 0.010, 0.22); i = 0; T = [self.nghe(x[int(a * 16000):int(b * 16000)]) for a, b in S]
-        # quy hoạch động: chia dãy đoạn S thành len(loi) nhóm liên tiếp giống nhất
-        m, n = len(loi), len(S); sc = {}
-        def s(a, b, j): return giong(''.join(T[a:b]), loi[j]) * (len(khoa(loi[j])) + 2)
-        best = [[-1e9] * (n + 1) for _ in range(m + 1)]; bk = [[0] * (n + 1) for _ in range(m + 1)]; best[0][0] = 0
-        for j in range(1, m + 1):
-            for b in range(j, n + 1):
-                for a in range(max(j - 1, b - 8), b):
-                    v = best[j - 1][a] + s(a, b, j - 1)
-                    if v > best[j][b]: best[j][b] = v; bk[j][b] = a
-        b = n; cuts = []
-        for j in range(m, 0, -1): a = bk[j][b]; cuts.append((a, b)); b = a
+        x = self.load(f); m = len(loi); tot = None
+        for thr in (0.010, 0.020, 0.030):  # tệp có tiếng ồn nền thì ngưỡng cao hơn mới tách được
+            S0 = self.doan(x, thr, 0.22); n = len(S0)
+            if n < m: continue
+            T = [self.nghe(x[int(a * 16000):int(b * 16000)]) for a, b in S0]
+            # quy hoạch động: chia dãy đoạn S thành len(loi) nhóm liên tiếp giống nhất
+            def s(a, b, j): return giong(''.join(T[a:b]), loi[j]) * (len(khoa(loi[j])) + 2)
+            best = [[-1e9] * (n + 1) for _ in range(m + 1)]; bk = [[0] * (n + 1) for _ in range(m + 1)]; best[0][0] = 0
+            for j in range(1, m + 1):
+                for b in range(j, n + 1):
+                    for a in range(max(j - 1, b - 8), b):
+                        v = best[j - 1][a] + s(a, b, j - 1)
+                        if v > best[j][b]: best[j][b] = v; bk[j][b] = a
+            if tot is None or best[m][n] > tot[0] * 1.02:
+                b = n; cuts = []
+                for j in range(m, 0, -1): a = bk[j][b]; cuts.append((a, b)); b = a
+                tot = (best[m][n], S0, cuts)
+        _, S, cuts = tot
         for j, ((a, b), l) in enumerate(zip(cuts[::-1], loi), 1):
             t0, t1 = S[a][0], S[b - 1][1]; cb.cut(self.n, f'{self.src}/{f}.mp3', t0, t1, f'{k}-{j}')
             got = self.nghe(x[int(max(0, t0 - .05) * 16000):int((t1 + .1) * 16000)]); g = giong(got, l)

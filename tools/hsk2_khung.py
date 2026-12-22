@@ -263,6 +263,7 @@ def word_cards_n(title, words, all_audio):
             card = copy.deepcopy(by['21']); card.update(id=f't{k}', n='Thẻ ' + h, x=x, y=y, w=cwid)
             ch = copy.deepcopy(by['22']); ch.update(id=f'h{k}', n='Chữ ' + h, x=x, y=y + 5.4, w=cwid); set_text(ch, h); ch['tx']['p'][0]['runs'][0]['sz'] = round(szc, 1)
             py = copy.deepcopy(by['23']); py.update(id=f'p{k}', n='Pinyin ' + h, x=x, y=y + 18.9, w=cwid); set_text(py, p)
+            if len(p) > 11: py['tx']['p'][0]['runs'][0]['sz'] = min(py['tx']['p'][0]['runs'][0].get('sz', 20), 16.0)
             hit = copy.deepcopy(by['24']); hit.update(id=f'b{k}', n='Bấm lật ' + h, x=x, y=y, w=cwid)
             mm = copy.deepcopy(by['25']); mm.update(id=f'm{k}', n='Nghĩa ' + h, x=x + 0.8, y=y + 24.2, w=cwid - 4.6); set_text(mm, mn)
             room = (cwid - 4.6) * 9.6 - 14
