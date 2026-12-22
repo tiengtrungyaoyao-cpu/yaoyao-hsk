@@ -25,10 +25,10 @@ V = {
          ['你喜欢什么运动？', '爸爸每天早上都去运动。'], 'h-yundong.webp'),
  '踢': ('tī', 'đgt.', 'đá', 'ti', [('⻊', 'Bộ túc: chân'), ('易', 'yì (phần phải)')], ['踢足球'],
        ['我还喜欢踢足球。', '请不要踢桌子。'], 'h-ti.webp'),
- '足球': ('zúqiú', 'dt.', 'bóng đá', 'zuqiu', [('足', 'Bộ túc: chân'), ('王', 'Bộ ngọc (球)')], ['踢足球'],
-         ['你喜欢踢足球吗？', '弟弟每个星期天都踢足球。'], 'h-zuqiu.webp'),
- '球': ('qiú', 'dt.', 'quả bóng', 'qiu', [('王', 'Bộ ngọc'), ('求', 'qiú (gợi âm)')], ['打球', '踢球'],
-       ['这个球是谁的？', '我跟朋友们去踢球。'], 'h-qiu.webp'),
+ '足球': ('zúqiú', 'dt.', 'bóng đá', 'zuqiu', [('足', 'Bộ túc: chân'), ('王', 'Bộ ngọc (球)')], [],
+         ['你喜欢足球吗？'], 'h-zuqiu.webp'),
+ '球': ('qiú', 'dt.', 'quả bóng', 'qiu', [('王', 'Bộ ngọc'), ('求', 'qiú (gợi âm)')], ['打球'],
+       ['这个球是谁的？', '下课后我们去打球吧。'], 'h-qiu.webp'),
  '得': ('de', 'trợ.', 'trợ từ nối bổ ngữ', 'de', [('彳', 'Bộ xích: bước đi'), ('日', 'Bộ nhật: mặt trời')], ['跑得很快', '踢得不错'],
        ['哥哥跑得很快。', '他踢得很好。'], 'nv-yaoyao.webp'),
  '跑步': ('pǎobù', 'đgt.', 'chạy bộ', 'paobu', [('⻊', 'Bộ túc: chân (跑)'), ('止', 'Bộ chỉ: dừng (步)')], ['去跑步'],
@@ -43,7 +43,7 @@ V = {
          ['他每天九点开始工作。', '从今天开始，我要学游泳。'], 'h-kaishi.webp'),
 }
 TM1 = ['从', '往', '跑', '打', '篮球']; TM2 = ['运动', '踢', '足球', '球', '得']; TM3 = ['跑步', '游泳', '游']; TM4 = ['爱好', '开始']
-ALLW = TM1 + TM2 + TM3 + TM4
+ALLW = TM1 + ['运动', '足球', '球', '踢', '得'] + TM3 + TM4
 for i, h in enumerate(ALLW):  # ví dụ không vượt từ đã học
     for z in V[h][5] + V[h][6]:
         bad = kiem(z, 7, ALLW[:i + 1] + ['篮球', '足球', '跑步', '游泳'])
@@ -103,17 +103,17 @@ out.append(table_slide('Khởi động · 热身 2', '说一说', 'Làm xong cá
 out += bk('Bài khóa 1', BK1, K1, (2,))
 out.append(word_cards_n('Từ mới (1)', TM1, M + 'tm1.mp3'))
 for h in TM1:
-    out.append(vocab_slide(h, '生词 · Từ mới'))
+    out.append(vocab_slide(h, '生词 · Từ mới', to=h == '篮球'))
     if h == '从':
         out.append(mr_slide('Mở rộng · 从……到……', 'h-cong.webp', [('从家到学校', 'cóng jiā dào xuéxiào', 'từ nhà đến trường', '从我家到学校很远。'),
                             ('从八点到十点', 'cóng bā diǎn dào shí diǎn', 'từ 8 đến 10 giờ', '我从八点到十点上课。'), ('从早到晚', 'cóng zǎo dào wǎn', 'từ sáng đến tối', '妈妈从早到晚都很忙。')],
-                            note='从 + điểm bắt đầu (nơi chốn / thời gian) + 到 + điểm kết thúc'))
+                            note='从 + A + 到 + B'))
     if h == '往':
         out.append(mr_slide('Mở rộng · 往 + phương hướng + V', 'h-wang.webp', [('往前走', 'wǎng qián zǒu', 'đi về phía trước', '你往前走，车站就在那边。'),
-                            ('往里走', 'wǎng lǐ zǒu', 'đi vào trong', '往里走就是我们的教室。'), ('往下看', 'wǎng xià kàn', 'nhìn xuống dưới', '你往下看，我在下面呢。')]))
+                            ('往里走', 'wǎng lǐ zǒu', 'đi vào trong', '往里走就是我们的教室。'), ('往下看', 'wǎng xià kàn', 'nhìn xuống dưới', '你往下看，我在下面呢。')], note='往 + 前 / 后 / 里 / 外 / 上 / 下 + V'))
     if h == '打':
         out.append(mr_slide('Mở rộng · 打 + …', 'h-da.webp', [('打篮球', 'dǎ lánqiú', 'chơi bóng rổ', '我们去打篮球吧。'), ('打电话', 'dǎ diànhuà', 'gọi điện thoại', '我在给妈妈打电话呢。'),
-                            ('打车', 'dǎchē', 'gọi / bắt taxi', '下雨了，我们打车回家吧。')], note='打 + môn chơi bằng tay · 打 còn có nghĩa: gọi (điện, xe)'))
+                            ('打车', 'dǎchē', 'gọi / bắt taxi', '下雨了，我们打车回家吧。')], note='打 + 篮球 / 电话 / 车'))
 out.append(np_('一……就……', [('你怎么一下课就往外跑？', ['一', '就'], 'Sao vừa tan học bạn đã chạy ra ngoài vậy?'), ('我一到家，妈妈就打来电话了。', ['一', '就'], 'Tôi vừa về đến nhà thì mẹ gọi điện đến.'),
                             ('一到星期六，陈天中就跟同学去打篮球。', ['一', '就'], 'Cứ đến thứ Bảy là Trần Thiên Trung đi chơi bóng rổ với bạn.'),
                             ('他一累就想睡觉。', ['一', '就'], 'Cứ mệt là anh ấy muốn ngủ.')]))
@@ -132,14 +132,14 @@ out += bk('Đọc phân vai · Bài khóa 1', BK1, K1, (2,))
 # 5. bài khóa 2
 out += bk('Bài khóa 2', BK2, K2, (3,))
 out.append(word_cards_n('Từ mới (2)', TM2, M + 'tm2.mp3'))
-for h in TM2:
-    out.append(vocab_slide(h, '生词 · Từ mới'))
+for h in ['运动', '足球', '球', '踢', '得']:  # cô chốt 22/12/2026: 足球, 球 giảng trước 踢
+    out.append(vocab_slide(h, '生词 · Từ mới', to=h in ('运动', '足球', '球')))
     if h == '运动':
         out.append(mr_slide('Mở rộng · 运动', 'h-yundong.webp', [('去运动', 'qù yùndòng', 'đi tập thể thao', '我们一起去运动吧。'), ('做运动', 'zuò yùndòng', 'tập thể dục', '爷爷每天都做运动。'),
-                            ('运动运动', 'yùndong yùndong', 'vận động một chút', '别睡了，出去运动运动吧。')], note='运动 vừa là danh từ (môn thể thao), vừa là động từ (vận động)'))
-    if h == '球':
+                            ('运动运动', 'yùndong yùndong', 'vận động một chút', '别睡了，出去运动运动吧。')], note='去 / 做 + 运动'))
+    if h == '踢':
         out.append(mr_slide('Mở rộng · 球', 'h-qiu.webp', [('打球', 'dǎ qiú', 'chơi bóng (bằng tay)', '下课后我们去打球吧。'), ('踢球', 'tī qiú', 'đá bóng (bằng chân)', '他们在外边踢球呢。'),
-                            ('看球', 'kàn qiú', 'xem bóng', '我爸爸很爱看球。')], note='Chơi bằng TAY dùng 打 · chơi bằng CHÂN dùng 踢'))
+                            ('看球', 'kàn qiú', 'xem bóng', '我爸爸很爱看球。')], note='打 + 篮球　·　踢 + 足球'))
 out.append(np_('Bổ ngữ trạng thái (1)', [('我踢得还可以。', ['得', '还可以'], 'Tôi đá cũng tàm tạm.'), ('他们玩得很高兴。', ['得', '很高兴'], 'Họ chơi rất vui.'), ('白家月跑得不快。', ['得', '不快'], 'Bạch Gia Nguyệt chạy không nhanh.')]))
 out.append(vd_slide('Ngữ pháp · Bổ ngữ trạng thái (1) · Câu hỏi', [('你跑得快吗？', ['快吗'], 'Bạn chạy có nhanh không?'), ('他来得早不早？', ['早不早'], 'Anh ấy đến có sớm không?'), ('他们玩得怎么样？', ['怎么样'], 'Họ chơi thế nào?')]))
 out.append(boxes('Ngữ pháp · 状态补语 (1)', 'Đứng sau động từ, nói rõ động tác diễn ra NHƯ THẾ NÀO.',

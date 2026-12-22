@@ -151,6 +151,11 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 ## Ảnh từ sách / SBT (cô chốt 22/12/2026)
 - Lấy bản ẢNH NÉT NHẤT nhưng phải ĐỐI CHIẾU đúng bài tập với sách (cùng tranh, cùng thứ tự, cùng chỗ trống). HSK 2: tranh SBT cắt từ `FILE SÁCH HSK2/New HSK Course Workbook 2 (HSK3.0).pdf` (trang PDF = trang in + 2), tranh sách cắt từ `PPT NEW HSK2/新HSK2教程.pdf` (trang in + 16, một số trang ngược → xoay 180); hàm `crop_net` trong `tools/btvn_hsk2.py`; slide 看图说话 tranh ngang dùng `pic_fill_ngang` (tranh to ở trên, câu ở dưới như sách). Bản Việt chỉ dùng để đối chiếu và lấy nghĩa. Bài 7 đã làm; Bài 1–6 vẫn dùng tranh bản Việt (mờ hơn).
 
+## Cô chốt 22/12/2026 (HSK 2)
+- Nối từ ÔN TẬP đầu giờ: chỉ chữ Hán, KHÔNG phiên âm (đã sửa Bài 1–7; `noi_tu` tự bỏ khi tiêu đề bắt đầu "Ôn tập" và `NO_PY`). Nối từ sau mỗi bài khóa giữ nguyên.
+- Slide Mở rộng (`mr_slide`, HSK 2 dùng `_mr_to`): chữ to, cân đối, KHÔNG nghĩa tiếng Việt, công thức IN ĐẬM ở thanh dưới (viết ngắn: 从 + A + 到 + B). Công thức trong khung ngữ pháp (`boxes`) cũng in đậm.
+- Slide từ vựng khi ảnh nhỏ: `vocab_slide(h, title, to=True)` = ảnh to, ví dụ lùi sang phải, bỏ cột cụm từ (Bài 7: 篮球, 运动, 足球, 球). Bài 7: 足球, 球 giảng TRƯỚC 踢; 足球 chỉ một ví dụ 你喜欢足球吗？.
+
 ## Quy định mới cô chốt 21/12/2026 (cả hai web, các bài làm từ nay)
 - NGỮ PHÁP: BỎ slide câu hỏi giáo viên sau slide ví dụ (cô tự hỏi). Mỗi điểm ngữ pháp: slide VÍ DỤ → slide giải thích/công thức. Không dùng `hoi_slide` nữa.
 - Mở hộp quà đầu giờ (Lôi Đài 复习): TỔNG 8 hộp = 4 hộp câu hỏi (mỗi hộp một dạng) + 4 hộp đặc biệt games.js tự chèn (1 sao, 2 sao, Qua lượt, Gọi bạn khác) → dữ liệu `loiDai.onTap.hopqua` chỉ 4 câu.
