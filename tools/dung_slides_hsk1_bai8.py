@@ -54,11 +54,11 @@ out.append(review_qa('你早上几点上课？', '我早上……点上课。', 
 out.append(review_qa('下课后你想去哪儿？', '下课后我想去……。', ('mac', 'yaoyao')))
 out.append(guess([('小猫', 'xiǎo māo'), ('学校', 'xuéxiào'), ('书店', 'shūdiàn'), ('医生', 'yīshēng'), ('桌子', 'zhuōzi'), ('房间', 'fángjiān')],
                  [(2, M + 'ws-1.webp'), (5, M + 'ws-2.webp'), (1, M + 'ws-3.webp'), (0, M + 'ws-4.webp'), (3, M + 'ws-5.webp'), (4, M + 'ws-6.webp')]))
-out += [word_cards_n('Danh từ riêng · 专有名词', ['胡医生'], M + 'w-huyisheng.mp3'), proper_slide('胡医生')]
+out += [word_cards_n('Danh từ riêng · 专有名词', ['胡医生'], M + 'w-huyisheng.mp3'), proper2('胡医生')]
 sau1 = {
- '只': [mr_slide('Mở rộng · 这 / 那 / 几 + 只', 'h-zhi.webp', [('一只', 'yì zhī', 'một con', '一只小猫'), ('这只', 'zhè zhī', 'con này', '这只小猫真好看。'), ('几只', 'jǐ zhī', 'mấy con', '你家有几只猫？')], note='Lượng từ đi thẳng với 这: 这只, 这个')],
- '没': [mr_slide('Mở rộng · 没 · 不', 'h-mei.webp', [('没去', 'méi qù', 'đã không đi / chưa đi', '我今天没去超市。'), ('不去', 'bú qù', 'không đi (không muốn, không định)', '我明天不去超市。'), ('还没……呢', 'hái méi… ne', 'vẫn chưa…', '我还没下班呢。')], note='没 + động từ: chuyện chưa / không xảy ra')],
- '下': [grid_slide('Mở rộng · Phương vị từ', [('上 · 上边', 'shàng · shàngbian', 'trên'), ('里 · 里边', 'lǐ · lǐbian', 'trong'), ('前 · 前边', 'qián · qiánbian', 'trước'), ('下 · 下边', 'xià · xiàbian', 'dưới'), ('外 · 外边', 'wài · wàibian', 'ngoài'), ('后 · 后边', 'hòu · hòubian', 'sau')], 3, note='Danh từ + phương vị từ: 桌子上 · 房间里 · 学校外')],
+ '只': [mr_slide('Mở rộng · 这 / 那 / 几 + 只', 'h-zhi.webp', [('一只', 'yì zhī', 'một con', '一只小猫'), ('这只', 'zhè zhī', 'con này', '这只小猫真好看。'), ('几只', 'jǐ zhī', 'mấy con', '你家有几只猫？')], note='这 / 那 / 几 + 只 + N')],
+ '没': [mr_slide('Mở rộng · 没 · 不', 'h-mei.webp', [('没去', 'méi qù', 'đã không đi / chưa đi', '我今天没去超市。'), ('不去', 'bú qù', 'không đi (không muốn, không định)', '我明天不去超市。'), ('还没……呢', 'hái méi… ne', 'vẫn chưa…', '我还没下班呢。')], note='S + 没 + V　·　S + 还没 + V + 呢')],
+ '下': [grid_slide('Mở rộng · Phương vị từ', [('上 · 上边', 'shàng · shàngbian', 'trên'), ('里 · 里边', 'lǐ · lǐbian', 'trong'), ('前 · 前边', 'qián · qiánbian', 'trước'), ('下 · 下边', 'xià · xiàbian', 'dưới'), ('外 · 外边', 'wài · wàibian', 'ngoài'), ('后 · 后边', 'hòu · hòubian', 'sau')], 3, note='N + 上 / 下 / 里 / 外 / 前 / 后')],
 }
 gr1 = [np_('Phương vị từ', [('房间里有一只小猫。', ['里'], 'Trong phòng có một con mèo nhỏ.'), ('我们去书店外吧。', ['外'], 'Chúng ta ra ngoài hiệu sách đi. (书店 shūdiàn: hiệu sách)'), ('小雪的手机在桌子上呢。', ['上'], 'Điện thoại của Tiểu Tuyết ở trên bàn đấy.')]),
        boxes('Ngữ pháp · 方位词', 'Chỉ phương hướng, vị trí: 上、下、里、外、前、后、外边.', [{'h': 'N + 上/下/里/外…', 'f': 'Danh từ đứng TRƯỚC', 'm': 'trên bàn = 桌子上 (bàn + trên)', 'ex': ['桌子上', '房间外'], 'hl': ['上', '外']},
@@ -81,22 +81,24 @@ out += bai_khoa(2, BK2, K2, (), SACH2, sau2, ['学校', '书店', '前', '能', 
 sau3 = {
  '大': [mr_slide('Mở rộng · 大 ⟷ 小', 'h-xiao.webp', [('大', 'dà', 'lớn, to', '这个房间很大。'), ('小', 'xiǎo', 'nhỏ, bé', '我的房间很小。'), ('大不大', 'dà bu dà', 'to không', '你家大不大？')], note='大 ⟷ 小')],
  '多': [mr_slide('Mở rộng · 多 ⟷ 少', 'h-duo.webp', [('很多', 'hěn duō', 'rất nhiều', '学校里有很多学生。'), ('很少', 'hěn shǎo', 'rất ít', '今天病人很少。')], note='多 (nhiều) ⟷ 少 (shǎo: ít)')],
- '医生': [mr_slide('Mở rộng · 小 / 老师 / 医生 + họ', 'av-huyisheng.webp', [('胡医生', 'Hú yīshēng', 'bác sĩ Hồ', '胡医生非常忙。'), ('王老师', 'Wáng lǎoshī', 'cô Vương', '王老师在学校。'), ('小胡', 'Xiǎo Hú', 'Tiểu Hồ (thân mật)', '小胡，你好！')], note='Họ + nghề nghiệp　·　小 + họ: người ít tuổi hơn, thân mật')],
+ '医生': [mr_slide('Mở rộng · Cách xưng hô', 'av-huyisheng.webp', [('胡医生', 'Hú yīshēng', 'bác sĩ Hồ', '胡医生非常忙。'), ('王老师', 'Wáng lǎoshī', 'cô Vương', '王老师在学校。'), ('小胡', 'Xiǎo Hú', 'Tiểu Hồ (thân mật)', '小胡，你好！')], note='họ + 医生 / 老师　·　小 + họ')],
 }
 out += bai_khoa(3, BK3, K3, (3,), SACH3, sau3, ['饭', '病人', '多', '医生', '工作'], chon=[('大医院里___。', ['人很少', '病人多', '医生不忙'], 1), ('胡医生家有___医生。', ['一个', '两个', '三个'], 1)],
                 hoi=[('胡医生的爸爸在哪儿工作？', '他在医院工作。'), ('胡医生的爸爸工作忙吗？', '他工作非常忙。')])
 TH = 'Bài tập tổng hợp · 综合练习'
 out.append(fill_multi(TH, '选词填空', 'Chọn từ thích hợp điền vào chỗ trống.', ['哪儿', '在', '桌子', '书店', '能'],
-                      [['胡医生的爸爸', '在', '医院工作。'], ['我下午两点', '能', '到学校。'], ['陈天中：小猫在', '哪儿', '呢？　白家月：小猫在', '桌子', '下。'], ['白家月：我们去', '书店', '，你去吗？　李文：我现在有事，不能去。']]))
+                      [['胡医生的爸爸', '在', '医院工作。'], ['我下午两点', '能', '到学校。'], ['陈天中：小猫在', '哪儿', '呢？　白家月：小猫在', '桌子', '下。'], ['白家月：我们去', '书店', '，你去吗？', '|', '李　文：我现在有事，不能去。']]))
 out.append(pic_fill_ngang(TH, '看图说话', 'Dùng từ và điểm ngữ pháp của bài, miêu tả các tranh (bấm để xem gợi ý).', [('mt-1.webp', '医生', '非常忙', '。'), ('mt-2.webp', '我们在', '书店', '见吧。'), ('mt-3.webp', '你', '能', '去', '超市', '吗？'), ('mt-4.webp', '桌子上', '有一只猫', '。')]))
 LN = ('Luyện tập bài khóa', 'Luyện nói theo cặp')
 out.append(pair_slide(*LN, 'Hai người một nhóm, chọn một đồ vật, hỏi đáp vị trí của đồ vật đó:', '在 + danh từ + 上 / 下 / 里 / 外', '你的手机在哪儿？——我的手机在桌子上。', 'Điện thoại của bạn ở đâu? — Điện thoại của mình ở trên bàn.'))
 out.append(pair_slide(*LN, 'Hai người một nhóm, hẹn gặp nhau theo tình huống thực tế:', 'Hỏi nơi gặp, giờ gặp, dùng 在 và 能', '我们在哪儿见？——在学校前见吧。', 'Chúng mình gặp nhau ở đâu? — Gặp ở trước trường nhé.'))
 out.append(pair_slide('Luyện nói · 课堂活动', 'Hoạt động hai người', 'Dùng các từ sau để hội thoại:', '哪儿 · 东西 · 呢 · 下 · 小猫 · 吃 · 在', '你的手机呢？——我的手机在家里。', 'Còn điện thoại của bạn? — Điện thoại của mình ở trong nhà.'))
-out += noi_mau([('我叫阮文安，我家有四口人。', 'Mình tên là Nguyễn Văn An, nhà mình có bốn người.'), ('我爸爸是医生，他在大医院工作。', 'Bố mình là bác sĩ, bố làm việc ở bệnh viện lớn.'), ('医院里病人很多，他非常忙。', 'Trong bệnh viện rất đông bệnh nhân, bố cực kỳ bận.'), ('我妈妈在书店工作。', 'Mẹ mình làm việc ở hiệu sách.'),
-                ('书店在我们学校外边。', 'Hiệu sách ở bên ngoài trường mình.'), ('我在学校上课，在学校吃午饭。', 'Mình học ở trường, ăn trưa ở trường.'), ('晚上我们在家吃饭。', 'Buổi tối nhà mình ăn cơm ở nhà.'), ('妈妈做的菜非常好吃。', 'Món mẹ nấu cực kỳ ngon.'),
-                ('我家还有一只小猫。', 'Nhà mình còn có một con mèo nhỏ.'), ('它很小，也很漂亮。', 'Nó rất bé và cũng rất xinh.'), ('现在它在桌子下呢。', 'Bây giờ nó đang ở dưới bàn.'), ('我非常喜欢它！', 'Mình thích nó lắm!')],
-               'Giới thiệu gia đình: ai làm nghề gì, làm việc ở đâu.', '我的家人 · Gia đình mình')
+DOAN = [('大家好！我叫阮文安，我是学生。我家有四口人，爸爸、妈妈、妹妹和我。', 'Chào mọi người! Mình tên là Nguyễn Văn An, mình là học sinh. Nhà mình có bốn người: bố, mẹ, em gái và mình.'),
+        ('我爸爸是医生，他在一个大医院工作。医院里病人很多，他非常忙。我妈妈在书店工作，书店在我们学校外边。', 'Bố mình là bác sĩ, bố làm việc ở một bệnh viện lớn. Trong bệnh viện rất đông bệnh nhân, bố cực kỳ bận. Mẹ mình làm việc ở hiệu sách, hiệu sách ở bên ngoài trường mình.'),
+        ('我和妹妹早上八点上课，在学校吃午饭，下午四点半下课。晚上我们在家吃饭，妈妈做的菜非常好吃。', 'Mình và em gái 8 giờ sáng vào học, ăn trưa ở trường, 4 rưỡi chiều tan học. Buổi tối nhà mình ăn cơm ở nhà, món mẹ nấu cực kỳ ngon.'),
+        ('我家还有一只小猫，它很小，也很漂亮。你看，它在桌子下呢！我们很喜欢它。', 'Nhà mình còn có một con mèo nhỏ, nó rất bé và cũng rất xinh. Bạn nhìn kìa, nó đang ở dưới bàn đấy! Cả nhà mình rất thích nó.')]
+kiem_noi([z for z, _ in DOAN], ('阮文安',))
+out += bai_noi('我的家人 · Gia đình mình', 'Giới thiệu gia đình trong khoảng 1 phút: ai làm nghề gì, làm việc ở đâu.', DOAN, tab='Luyện nói · 课堂活动')
 GR = 'Ngữ pháp · 语法 · '
 out.append(fill_multi(GR + '在 · 能 · 没 · 不', '选词填空', 'Chọn từ thích hợp điền vào chỗ trống.', ['在', '能', '没', '不'], [['我哥哥', '在', '学校工作。'], ['我今天有课，', '不', '能去看电影。'], ['我', '没', '看见你的小猫。'], ['明天早上八点你', '能', '到医院吗？']], grammar=True))
 out.append(order_slide(GR + '连词成句', [(['在', '工作', '爸爸', '医院'], '爸爸在医院工作。', 'Bố làm việc ở bệnh viện.'), (['下', '小猫', '桌子', '在'], '小猫在桌子下。', 'Con mèo ở dưới bàn.'), (['到', '你', '吗', '能', '两点'], '你两点能到吗？', '2 giờ bạn đến được không?'), (['有', '房间里', '两只', '猫'], '房间里有两只猫。', 'Trong phòng có hai con mèo.')]))

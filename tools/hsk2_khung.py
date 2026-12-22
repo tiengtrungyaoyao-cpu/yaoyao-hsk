@@ -713,7 +713,7 @@ def bai_noi(tieu, de, doan, tab='Luyện nói · 说一说'):
                 if X(tw(cur + w, sz)) > W: dongs.append(cur); cur = w
                 else: cur += w
             dongs.append(cur)
-        moi = 5; ns = -(-len(dongs) // moi)
+        ns = -(-len(dongs) // 5); moi = -(-len(dongs) // ns)
         for i in range(ns):
             s = khung(f'{tab} ({i + 1}/{ns})' if ns > 1 else tab); ids = []
             for k, d in enumerate(dongs[i * moi:(i + 1) * moi]):
@@ -1177,22 +1177,23 @@ def cover_hsk1(so_zh, ten_zh, ten_vi):
 
 
 def grid_slide(title, cells, cols, note=None, zsz=34.0):
-    """Lưới từ (tháng, thứ): chữ Hán + pinyin hiện sẵn, bấm hiện nghĩa tiếng Việt."""
+    """Lưới từ: chữ Hán + pinyin hiện sẵn, bấm hiện nghĩa tiếng Việt; ô tự to theo số hàng. note = công thức (đậm, đỏ)."""
     s = base(title, 'sc')
-    rows_ = (len(cells) + cols - 1) // cols; G = 1.6
-    W = (91.0 - (cols - 1) * G) / cols; H = min(19.0, (66.0 - (rows_ - 1) * G) / rows_)
+    rows_ = (len(cells) + cols - 1) // cols; G = 1.8
+    W = (91.0 - (cols - 1) * G) / cols; H = min(30.0, (64.0 - (rows_ - 1) * G) / rows_); k_ = min(1.45, max(1.0, H / 19.0))
+    zs = min(fit_sz(z, zsz * k_, W - 1.5, 20) for z, _, _ in cells); ps = min([19.0 * k_] + [fit_sz(p, 19.0 * k_, W - 1.0, 14) for _, p, _ in cells]); vs = min([18.0 * k_] + [fit_sz(v, 18.0 * k_, W - 1.0, 13) for _, _, v in cells])
     ids = []
-    for k, (zh, py, vi) in enumerate(cells):
-        r, c = divmod(k, cols); x = 4.5 + c * (W + G); y = 19.0 + r * (H + G)
+    for k, (zh, py_, vi) in enumerate(cells):
+        r, c = divmod(k, cols); x = 4.5 + c * (W + G); y = 18.5 + r * (H + G)
         s['els'].append(BOX(x, y, W, H, CREAM if (r + c) % 2 == 0 else '#ffffff', '#e6d3a6', 0.12, n='Ô ' + zh))
-        s['els'].append(T(x, y + 0.6, W, H * 0.28, [[run(py, 18.0, BROWN2, 'Calibri')]], al='ctr', wrap=False, n='Pinyin'))
-        s['els'].append(T(x, y + H * 0.28, W, H * 0.42, [[run(zh, fit_sz(zh, zsz, W - 1.5, 20), INK, 'KaiTi')]], al='ctr', wrap=False, n='Chữ'))
-        v = T(x, y + H * 0.70, W, H * 0.28, [[run(vi, 17.0, BROWN, 'Calibri')]], al='ctr', hid=True, wrap=False, n='Nghĩa')
+        s['els'].append(T(x, y + H * 0.04, W, H * 0.26, [[run(py_, ps, BROWN2, 'Calibri')]], al='ctr', wrap=False, n='Pinyin'))
+        s['els'].append(T(x, y + H * 0.29, W, H * 0.42, [[run(zh, zs, INK, 'KaiTi')]], al='ctr', wrap=False, n='Chữ'))
+        v = T(x, y + H * 0.70, W, H * 0.27, [[run(vi, vs, BROWN, 'Calibri')]], al='ctr', hid=True, wrap=False, n='Nghĩa')
         s['els'].append(v); ids.append(v['id'])
     s['steps'] = [show(*ids)]
     if note:
-        b = BOX(4.5, 86.0, 91.0, 7.0, LGOLD, None, 0.3, hid=True, n='Ghi nhớ')
-        t = T(6.0, 86.0, 88.0, 7.0, [[run(x, 22.0, BROWN2, 'KaiTi' if re.search('[一-鿿]', x) else 'Calibri') for x in re.split(r'(\S*[一-鿿]\S*)', note) if x]], al='ctr', hid=True)
+        b = BOX(4.5, 84.0, 87.0, 8.0, LGOLD, None, 0.3, hid=True, n='Công thức')
+        t = T(5.5, 84.0, 85.0, 8.0, [[run(x, fit_sz(note, 28.0, 83.0, 17), RED, 'KaiTi' if re.search('[一-鿿…]', x) else 'Calibri', b=1) for x in re.split('([一-鿿…]+)', note) if x]], al='ctr', hid=True)
         s['els'] += [b, t]; s['steps'].append(show(b['id'], t['id']))
     return s
 

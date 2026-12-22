@@ -19,4 +19,4 @@ if __name__ == '__main__':
               'h-zai': 's027-3', 'h-xuexiao': 's028-4', 'h-shudian': 's028-5', 'h-qian': 's015-6', 'h-neng': 's030-3', 'h-dao': 's031-3', 'h-wufan': 's032-4',
               'h-fan': 's047-3', 'h-da': 's009-4', 'h-bingren': 's049-6', 'h-duo': 's050-3', 'h-yisheng': 's002-6', 'h-gongzuo': 's051-4',
               'mt-1': 's057-2', 'mt-2': 's058-2', 'mt-3': 's059-2', 'mt-4': 's060-2'},
-             ('一分耕耘，一分收获。', 'Gieo bao nhiêu, gặt bấy nhiêu.'), them_chu='上后里胡', am='--anh' not in sys.argv)
+             ('一分耕耘，一分收获。', 'Gieo bao nhiêu, gặt bấy nhiêu.'), them_chu='胡', am='--anh' not in sys.argv)

@@ -39,6 +39,9 @@ LEX1 = {
  '什么名字': 'shénme míngzi', '认识你们': 'rènshi nǐmen', '泰国': 'Tàiguó', '越南': 'Yuènán', '中文': 'Zhōngwén', '女朋友': 'nǚpéngyou', '哪': 'nǎ', '国': 'guó',
  '哪国人': 'nǎ guó rén', '不太': 'bú tài', '她们': 'tāmen', '多': 'duō',
 }
+for _n, _p in (('学校', 'xuéxiào'), ('书店', 'shūdiàn'), ('房间', 'fángjiān'), ('桌子', 'zhuōzi'), ('椅子', 'yǐzi'), ('医院', 'yīyuàn'), ('商店', 'shāngdiàn'), ('家', 'jiā'), ('饭店', 'fàndiàn'), ('公司', 'gōngsī'), ('电影院', 'diànyǐngyuàn'), ('超市', 'chāoshì')):
+    for _b, _q in (('外边', 'wàibian'), ('前边', 'qiánbian'), ('后边', 'hòubian'), ('里边', 'lǐbian'), ('上边', 'shàngbian'), ('下边', 'xiàbian')): LEX1[_n + _b] = _p + ' ' + _q
+LEX1.update({'小雪': 'Xiǎoxuě', '小明': 'Xiǎomíng', '一雪': 'Yīxuě'})
 LEX1.update({  # Bài 8–15 + bảng từ theo chủ đề của cô
  '请': 'qǐng', '不好意思': 'bù hǎoyìsi', '介绍': 'jièshào', '快乐': 'kuàilè', '欢迎': 'huānyíng', '晚安': "wǎn'ān", '祝': 'zhù', '恭喜': 'gōngxǐ', '加油': 'jiāyóu',
  '它们': 'tāmen', '姓名': 'xìngmíng', '自己': 'zìjǐ', '外国': 'wàiguó', '越南人': 'Yuènán rén', '越南语': 'Yuènányǔ', '河内': 'Hénèi', '胡志明市': 'Húzhìmíng Shì',
