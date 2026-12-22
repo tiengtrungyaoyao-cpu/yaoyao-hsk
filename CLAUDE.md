@@ -97,6 +97,7 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - **Bộ hàm chung cho các bài HSK 1 từ Bài 3 (22/12/2026)**: `tools/lex_hsk1.py` (từ điển phiên âm `LEX1` + `py(câu)`, tự biến điệu 不), `tools/soan_hsk1.py` (ghi N.json: `tu_vung, kt, cq, qc, hop, ghi`), `tools/ky_nang_hsk1.py` (ghi skills-N.json: `lw, ltf, lpic, mcq, ldq, order, say, chat, tr, rq, match…, ket_thuc`). Phương án ĐÚNG luôn viết đầu tiên, hàm tự dời vị trí. Phiên âm 安妮 theo sách là **Ānnī** (đã sửa Bài 2).
 - **Bài 8 (我爸爸也在医院工作) đủ các gian (22/12/2026)** — chưa có PPT vàng → theo sách tr.054–060 + ảnh PPT NXB. Từ Bài 8 dùng BỘ KHUNG GỌN: `tools/chuan_bi_hsk1.py` (hàm `chuan_bi`, `ghep` ghép ảnh) + `tools/cat_am_hsk1.py` (TỰ cắt âm sách theo văn bản, tự kiểm bằng nhận dạng giọng nói) + `tools/hsk1_khung.py` (`lo, bai_khoa, noi5, ket, xong, kiem_vd, kiem_noi`) + `soan_hsk1.py` + `ky_nang_hsk1.py`; mỗi bài 4 script ngắn `chuan_bi_/dung_slides_/soan_/soan_ky_nang_hsk1_baiN.py`, chạy lần lượt rồi `skills_audio.py`, `kiem_am.py`, `hz_data.py`. Tư liệu chép về `/home/claude/bNh1/{src,img}`. `tu_hsk1.py` đã có bảng từ Bài 1–15. Từ vựng mở rộng theo chủ đề lấy từ bảng của cô `YAOYAO_HSK1_Tu_vung_theo_chu_de.xlsx` (Bài 8: 职业, 地点).
 - **Bài 9 (我明天上午在学校学习) đủ các gian (22/12/2026)** — theo sách + ảnh PPT NXB, khung gọn như Bài 8. Mở rộng chủ đề: 爱好, 学校. BTVN = phiếu tự luận Bài 9.
+- **Bài 10 (这儿的苹果真便宜！) đủ các gian (22/12/2026)** — theo sách + ảnh PPT NXB, khung gọn như Bài 8. Mở rộng chủ đề: 衣服, 颜色; có slide tiền Trung Quốc. BTVN = phiếu tự luận Bài 10.
 - SBT Bài 1 (学练手册 tr.001–004) chỉ có ngữ âm + 听读练 (bài 5: nhìn tranh chọn hội thoại); 模拟测练 bắt đầu từ Bài 4. Chữ Hán của buổi 5 theo lộ trình: SBT bài 9 (汉字书写二) — chưa làm (thuộc Hàn Mặc).
 
 ## HSK 2 · tiến độ nội dung (15/12/2026)
@@ -162,6 +163,8 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - **Sắp xếp câu** (`order_slide`): bấm từ theo đúng thứ tự → nhảy xuống dòng câu, bấm sai → chữ lắc; KHÔNG nghĩa tiếng Việt, KHÔNG ghi giải thích chữ lắc.
 - **HSK 2**: nối từ ÔN TẬP đầu giờ chỉ chữ Hán, không phiên âm (đã sửa Bài 1–7).
 - Bài 7 HSK 2: 足球, 球 giảng TRƯỚC 踢; 足球 chỉ một ví dụ 你喜欢足球吗？.
+
+- **Phông chữ Khải của web** (`fonts/kai`, AR PL UKai): các chữ 真 慎 填 镇 颠 vốn là nét kiểu cũ (眞) → đã thay bằng nét giản thể chuẩn lấy từ LXGW WenKai (`x771F.woff2`… cuối `kai.css`, 22/12/2026). Máy có sẵn phông KaiTi (Windows) không bị ảnh hưởng. Web Boya cần chép sang.
 
 ## Quy định mới cô chốt 21/12/2026 (cả hai web, các bài làm từ nay)
 - NGỮ PHÁP: BỎ slide câu hỏi giáo viên sau slide ví dụ (cô tự hỏi). Mỗi điểm ngữ pháp: slide VÍ DỤ → slide giải thích/công thức. Không dùng `hoi_slide` nữa.

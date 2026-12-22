@@ -101,6 +101,20 @@ LEX1.update({'读书': 'dú shū', '唱歌': 'chàng gē', '起床': 'qǐ chuán
               '下班': 'xià bān', '上学': 'shàng xué', '说话': 'shuō huà', '开车': 'kāi chē', '下雨': 'xià yǔ', '下雪': 'xià xuě', '跑步': 'pǎo bù', '游泳': 'yóu yǒng', '跳舞': 'tiào wǔ', '上网': 'shàng wǎng', '聊天': 'liáo tiān', '学医': 'xué yī'})
 for _a, _p in (('很', 'hěn'), ('真', 'zhēn'), ('不', 'bù'), ('非常', 'fēicháng'), ('也很', 'yě hěn')):
     for _b, _q in (('好听', 'hǎotīng'), ('好看', 'hǎokàn'), ('好吃', 'hǎochī'), ('好喝', 'hǎohē'), ('好玩儿', 'hǎowánr')): LEX1[_a + _b] = _p + ' ' + _q
+def _so(n):
+    D = '零一二三四五六七八九'; Y = ['líng', 'yī', 'èr', 'sān', 'sì', 'wǔ', 'liù', 'qī', 'bā', 'jiǔ']
+    z, y = '', []
+    if n >= 100: z += D[n // 100] + '百'; y.append('yìbǎi' if n // 100 == 1 else Y[n // 100] + 'bǎi'); n %= 100; tram = True
+    else: tram = False
+    if tram and 0 < n < 10: return z + '零' + D[n], ' '.join(y) + ' líng ' + Y[n]
+    if n >= 10:
+        c = n // 10; z += ('' if c == 1 and not tram else D[c]) + '十'; w = ('' if c == 1 and not tram else Y[c]) + 'shí'
+        if n % 10: z += D[n % 10]; w += ("'" if n % 10 in (2,) else '') + Y[n % 10]
+        y.append(w)
+    return z, ' '.join(y)
+for _n in range(11, 1000):
+    if _n % 100 or _n < 1000: _z, _p = _so(_n); LEX1[_z] = _p
+LEX1.update({'两百': 'liǎngbǎi', '一元': 'yì yuán', '七块钱': 'qī kuài qián', '零两分': 'líng liǎng fēn', '女孩子': 'nǚ háizi', '男孩子': 'nán háizi', '售货员': 'shòuhuòyuán', '真不少': 'zhēn bù shǎo', '不少': 'bù shǎo', '不贵': 'bú guì', '不太': 'bú tài', '便宜': 'piányi', '怎么样': 'zěnmeyàng', '一件': 'yí jiàn', '那些': 'nàxiē', '这儿': 'zhèr', '几块': 'jǐ kuài'})
 LA = set()
 PUNC = {'，': ', ', '。': '. ', '？': '? ', '！': '! ', '、': ', ', '：': ': ', '；': '; ', '“': '“', '”': '”', '…': '…', '＿': '＿', '（': ' (', '）': ') '}
 

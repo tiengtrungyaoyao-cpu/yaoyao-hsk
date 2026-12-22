@@ -193,17 +193,19 @@ def vocab_slide(h, title='Bài khóa 1 · 生词', extra=False, to=True):
     s = T2(18); E = {e['id']: e for e in s['els']}
     set_title(s, title)
     n = len(h)
-    hz_w = 18.3 if n <= 2 else (21.0 if n == 3 else 24.0)
-    hz_sz = 67.0 if n <= 2 else (50.0 if n == 3 else 40.0)
+    hz_w = 18.3 if n <= 2 else (17.0 if n == 3 else 20.0)
+    hz_sz = 67.0 if n <= 2 else (44.0 if n == 3 else 38.0)
     py_w = max(11.2, X(tw(p, 33.5)) + 4.0); cl_w = max(8.0, X(tw(cl, 24.5)) + 3.2)
     right = {1: 84.6, 2: 73.4, 3: 72.0, 4: 72.0}[n]
     x0 = 5.61
     mn_w = right - (x0 + hz_w + py_w + cl_w)
     E['15'].update(x=x0, w=hz_w); E['16'].update(x=x0, w=hz_w); set_text(E['16'], h); E['16']['tx']['p'][0]['runs'][0]['sz'] = hz_sz
+    if n > 2: py_w = max(9.0, X(tw(p, 27.0)) + 3.0); mn_w = right - (x0 + hz_w + py_w + cl_w)
     E['17'].update(x=x0 + hz_w, w=py_w); set_text(E['17'], p)
+    if n > 2: E['17']['tx']['p'][0]['runs'][0]['sz'] = 27.0
     E['18'].update(x=x0 + hz_w + py_w, w=cl_w); set_text(E['18'], cl)
     E['19'].update(x=x0 + hz_w + py_w + cl_w, w=mn_w); set_text(E['19'], mn)
-    E['19']['tx']['p'][0]['runs'][0]['sz'] = fit_sz(mn, 40.5, mn_w - 2.5, 22)
+    E['19']['tx']['p'][0]['runs'][0]['sz'] = fit_sz(mn, 40.5, mn_w - 2.0, 15)
     E['14'].update(w=hz_w + py_w); E['13'].update(w=hz_w + py_w + cl_w); E['12'].update(w=right - x0)
     # bút thuận
     remove(s, ['20', '21'])
@@ -953,6 +955,13 @@ def fit_titles(*slides):
                 for x in r: x['sz'] = sz
 
 
+def so2(e):
+    """số bài hai chữ số: thu nhỏ cho nằm trên một dòng"""
+    if len(text_of(e)) > 1:
+        for r in e['tx']['p'][0]['runs']: r['sz'] = round(r['sz'] * 0.62, 1)
+        e['tx']['wrap'] = False
+
+
 def objectives(ten_zh, ten_vi, ten_py, rows):
     s = T2(3)
     for e in s['els']:
@@ -960,7 +969,7 @@ def objectives(ten_zh, ten_vi, ten_py, rows):
         if t == '你是哪国人？': set_text(e, ten_zh)
         elif t == 'Bạn là người nước nào?': set_text(e, ten_vi)
         elif t == 'Nǐ shì nǎ guó rén?': set_text(e, ten_py)
-        elif t == '2': set_text(e, KEY)
+        elif t == '2': set_text(e, KEY); so2(e)
         elif t.startswith(' >'):
             e['tx']['p'] = []
             for zh, vi in rows:

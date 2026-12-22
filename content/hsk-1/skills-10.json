@@ -1,0 +1,2063 @@
+{
+ "lesson": "10",
+ "cast": {
+  "xue": {
+   "img": "content/hsk-1/media/10/av-wangyixue.webp",
+   "zh": "王一雪",
+   "p": "Wáng Yīxuě",
+   "vi": "Vương Nhất Tuyết",
+   "v": "F"
+  },
+  "ban": {
+   "img": "content/hsk-1/media/10/av-shouhuoyuan.webp",
+   "zh": "售货员",
+   "p": "shòuhuòyuán",
+   "vi": "cô bán hàng",
+   "v": "F2"
+  },
+  "ban2": {
+   "img": "content/hsk-1/media/10/av-shouhuoyuan2.webp",
+   "zh": "售货员",
+   "p": "shòuhuòyuán",
+   "vi": "chú bán hoa quả",
+   "v": "M2"
+  },
+  "liu": {
+   "img": "content/hsk-1/media/10/av-liuming.webp",
+   "zh": "刘明",
+   "p": "Liú Míng",
+   "vi": "Lưu Minh",
+   "v": "M"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "p": "Yáoyao",
+   "vi": "YAOYAO",
+   "v": "F2"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "xue",
+    "ban",
+    "ban2",
+    "liu"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "便宜",
+       "opts": [
+        "đắt",
+        "xinh đẹp",
+        "rẻ",
+        "ít"
+       ],
+       "ans": 2,
+       "ex": "便宜 piányi: rẻ."
+      },
+      {
+       "type": "lw",
+       "w": "衣服",
+       "opts": [
+        "quần áo",
+        "cái cốc",
+        "hoa quả",
+        "cửa hàng"
+       ],
+       "ans": 0,
+       "ex": "衣服 yīfu: quần áo."
+      },
+      {
+       "type": "lw",
+       "w": "售货员",
+       "opts": [
+        "bác sĩ",
+        "bệnh nhân",
+        "giáo viên",
+        "nhân viên bán hàng"
+       ],
+       "ans": 3,
+       "ex": "售货员 shòuhuòyuán: nhân viên bán hàng."
+      },
+      {
+       "type": "lw",
+       "w": "水果",
+       "opts": [
+        "quả táo",
+        "hoa quả, trái cây",
+        "thức ăn",
+        "sữa bò"
+       ],
+       "ans": 1,
+       "ex": "水果 shuǐguǒ: hoa quả, trái cây."
+      },
+      {
+       "type": "lw",
+       "w": "怎么样",
+       "opts": [
+        "bao nhiêu",
+        "thế nào, như thế nào",
+        "ở đâu",
+        "cái gì"
+       ],
+       "ans": 1,
+       "ex": "怎么样 zěnmeyàng: thế nào, như thế nào."
+      },
+      {
+       "type": "lw",
+       "w": "这些",
+       "opts": [
+        "những cái kia",
+        "cái này",
+        "bên này",
+        "những cái này"
+       ],
+       "ans": 3,
+       "ex": "这些 zhèxiē: những cái này."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "苹果",
+       "pic": {
+        "img": "media/10/h-pingguo.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": true,
+       "ex": "苹果 píngguǒ: táo."
+      },
+      {
+       "type": "ltf",
+       "w": "衣服",
+       "pic": {
+        "img": "media/10/h-beizi.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": false,
+       "ex": "Từ nghe là 衣服 (quần áo); ảnh là 杯子 (cốc, ly)."
+      },
+      {
+       "type": "ltf",
+       "w": "商店",
+       "pic": {
+        "img": "media/10/h-shangdian.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": true,
+       "ex": "商店 shāngdiàn: cửa hàng."
+      },
+      {
+       "type": "ltf",
+       "w": "钱",
+       "pic": {
+        "img": "media/10/h-pingguo.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": false,
+       "ex": "Từ nghe là 钱 (tiền); ảnh là 苹果 (táo)."
+      },
+      {
+       "type": "ltf",
+       "w": "电视",
+       "pic": {
+        "img": "media/9/h-dianshi.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": true,
+       "ex": "电视 diànshì: ti vi, vô tuyến.",
+       "au": "media/9/w-dianshi.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "xue",
+         "t": "这些杯子真漂亮！",
+         "p": "Zhèxiē bēizi zhēn piàoliang!",
+         "au": "media/10/sk/12c68b512e.mp3"
+        }
+       ],
+       "zh": "这些杯子真漂亮！",
+       "p": "Zhèxiē bēizi zhēn piàoliang!",
+       "opts": [
+        {
+         "img": "media/10/mt-1.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/10/mt-3.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/10/mt-4.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 1,
+       "ex": "杯子: cái cốc.",
+       "au": "media/10/sk/12c68b512e.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "ban",
+         "t": "这件衣服八十块。",
+         "p": "Zhè jiàn yīfu bāshí kuài.",
+         "au": "media/10/sk/6c895181c0.mp3"
+        }
+       ],
+       "zh": "这件衣服八十块。",
+       "p": "Zhè jiàn yīfu bāshí kuài.",
+       "opts": [
+        {
+         "img": "media/10/mt-4.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/10/h-pingguo.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/10/h-beizi.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 0,
+       "ex": "衣服: quần áo.",
+       "au": "media/10/sk/6c895181c0.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "ban2",
+         "t": "苹果三块五一斤。",
+         "p": "Píngguǒ sān kuài wǔ yì jīn.",
+         "au": "media/10/sk/ac0f27f25f.mp3"
+        }
+       ],
+       "zh": "苹果三块五一斤。",
+       "p": "Píngguǒ sān kuài wǔ yì jīn.",
+       "opts": [
+        {
+         "img": "media/10/mt-3.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/10/h-shangdian.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/10/mt-1.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 2,
+       "ex": "苹果: táo.",
+       "au": "media/10/sk/ac0f27f25f.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "xue",
+         "t": "这个杯子多少钱？",
+         "p": "Zhège bēizi duōshao qián?",
+         "au": "media/10/sk/cd839554a2.mp3"
+        },
+        {
+         "s": "ban",
+         "t": "十五块钱。",
+         "p": "Shíwǔ kuài qián.",
+         "au": "media/10/sk/a305eee34a.mp3"
+        }
+       ],
+       "opts": [
+        "杯子五块钱。",
+        "杯子五十块钱。",
+        "杯子十五块钱。"
+       ],
+       "op": [
+        "Bēizi wǔ kuài qián.",
+        "Bēizi wǔshí kuài qián.",
+        "Bēizi shíwǔ kuài qián."
+       ],
+       "ans": 2,
+       "ex": "十五块钱: 15 đồng.",
+       "au": "media/10/sk/d7093f3a66d.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "ban2",
+         "t": "您想买什么？",
+         "p": "Nín xiǎng mǎi shénme?",
+         "au": "media/10/sk/e8155e28c5.mp3"
+        },
+        {
+         "s": "liu",
+         "t": "我买三斤苹果。",
+         "p": "Wǒ mǎi sān jīn píngguǒ.",
+         "au": "media/10/sk/453e771138.mp3"
+        }
+       ],
+       "opts": [
+        "刘明想买苹果。",
+        "刘明想买杯子。",
+        "刘明想买衣服。"
+       ],
+       "op": [
+        "Liú Míng xiǎng mǎi píngguǒ.",
+        "Liú Míng xiǎng mǎi bēizi.",
+        "Liú Míng xiǎng mǎi yīfu."
+       ],
+       "ans": 0,
+       "ex": "我买三斤苹果.",
+       "au": "media/10/sk/d76e4606250.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "xue",
+         "t": "这件衣服怎么样？",
+         "p": "Zhè jiàn yīfu zěnmeyàng?",
+         "au": "media/10/sk/ace6f4408b.mp3"
+        },
+        {
+         "s": "liu",
+         "t": "很好看，也不贵。",
+         "p": "Hěn hǎokàn, yě bú guì.",
+         "au": "media/10/sk/5d8f71c560.mp3"
+        }
+       ],
+       "opts": [
+        "衣服很贵。",
+        "衣服不贵。",
+        "衣服不好看。"
+       ],
+       "op": [
+        "Yīfu hěn guì.",
+        "Yīfu bú guì.",
+        "Yīfu bù hǎokàn."
+       ],
+       "ans": 1,
+       "ex": "很好看，也不贵.",
+       "au": "media/10/sk/d7fdd14d99f.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "男孩子的衣服在哪儿？",
+         "p": "Nán háizi de yīfu zài nǎr?",
+         "au": "media/10/sk/315f205b28.mp3"
+        },
+        {
+         "s": "ban",
+         "t": "在那边，这边是女孩子的衣服。",
+         "p": "Zài nàbiān, zhèbiān shì nǚ háizi de yīfu.",
+         "au": "media/10/sk/354783f821.mp3"
+        }
+       ],
+       "opts": [
+        "男孩子的衣服在这边。",
+        "男孩子的衣服在那边。",
+        "女孩子的衣服在那边。"
+       ],
+       "op": [
+        "Nán háizi de yīfu zài zhèbiān.",
+        "Nán háizi de yīfu zài nàbiān.",
+        "Nǚ háizi de yīfu zài nàbiān."
+       ],
+       "ans": 1,
+       "ex": "男孩子的在那边.",
+       "au": "media/10/sk/d79d7e5418e.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "水果",
+        "斤",
+        "块",
+        "便宜"
+       ],
+       "tts": [
+        {
+         "s": "xue",
+         "t": "您这儿的水果真多！",
+         "p": "Nín zhèr de shuǐguǒ zhēn duō!",
+         "gap": "水果",
+         "au": "media/10/sk/a0e29ed9ce.mp3"
+        },
+        {
+         "s": "ban2",
+         "t": "您买几斤苹果？",
+         "p": "Nín mǎi jǐ jīn píngguǒ?",
+         "gap": "斤",
+         "au": "media/10/sk/92ce5a0ecb.mp3"
+        },
+        {
+         "s": "xue",
+         "t": "两斤，多少块钱？",
+         "p": "Liǎng jīn, duōshao kuài qián?",
+         "gap": "块",
+         "au": "media/10/sk/6244b81afa.mp3"
+        },
+        {
+         "s": "ban2",
+         "t": "七块钱，很便宜。",
+         "p": "Qī kuài qián, hěn piányi.",
+         "gap": "便宜",
+         "au": "media/10/sk/86d7f474a0.mp3"
+        }
+       ],
+       "ex": {
+        "水果": "水果: hoa quả",
+        "斤": "两斤: hai cân",
+        "块": "块钱: đồng",
+        "便宜": "便宜: rẻ"
+       },
+       "au": "media/10/sk/d47b2e4c418.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "xue",
+    "ban",
+    "ban2",
+    "liu"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "请问，有杯子吗？",
+       "p": "Qǐngwèn, yǒu bēizi ma?",
+       "vi": "Xin hỏi, ở đây có bán cốc không?",
+       "au": "media/10/k1-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "多少钱一个？",
+       "p": "Duōshao qián yí gè?",
+       "vi": "Bao nhiêu tiền một chiếc vậy?",
+       "au": "media/10/k1-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "这些五块钱一个，那些十块钱一个。",
+       "p": "Zhèxiē wǔ kuài qián yí gè, nàxiē shí kuài qián yí gè.",
+       "vi": "Những chiếc này 5 đồng một chiếc, những chiếc kia 10 đồng một chiếc.",
+       "au": "media/10/k1-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我想买两斤苹果。",
+       "p": "Wǒ xiǎng mǎi liǎng jīn píngguǒ.",
+       "vi": "Tôi muốn mua hai cân táo.",
+       "au": "media/10/k2-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "好的，这儿的苹果真便宜！",
+       "p": "Hǎo de, zhèr de píngguǒ zhēn piányi!",
+       "vi": "Vâng, táo ở đây rẻ thật!",
+       "au": "media/10/k2-5.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "这家商店衣服真多！这件一百元，怎么样？",
+       "p": "Zhè jiā shāngdiàn yīfu zhēn duō! Zhè jiàn yìbǎi yuán, zěnmeyàng?",
+       "vi": "Cửa hàng này nhiều quần áo thật! Chiếc này 100 đồng, anh thấy thế nào?",
+       "au": "media/10/k3-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "好看，也不贵。",
+       "p": "Hǎokàn, yě bú guì.",
+       "vi": "Đẹp đấy, mà cũng không đắt.",
+       "au": "media/10/k3-2.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO nói, em đáp lại bằng câu của mình.",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "你喜欢吃什么水果？",
+       "p": "Nǐ xǐhuan chī shénme shuǐguǒ?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你喜欢吃什么水果？",
+         "p": "Nǐ xǐhuan chī shénme shuǐguǒ?",
+         "au": "media/10/sk/d0d521fb3f.mp3"
+        }
+       ],
+       "model": "我喜欢吃苹果。",
+       "mp": "Wǒ xǐhuan chī píngguǒ.",
+       "prefix": [
+        "我喜欢",
+        "苹果"
+       ],
+       "acc": [
+        "我喜欢吃",
+        "喜欢吃苹果"
+       ],
+       "ex": "我喜欢吃 + hoa quả.",
+       "au": "media/10/sk/d0d521fb3f.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你的手机多少钱？",
+       "p": "Nǐ de shǒujī duōshao qián?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你的手机多少钱？",
+         "p": "Nǐ de shǒujī duōshao qián?",
+         "au": "media/10/sk/8a7b623852.mp3"
+        }
+       ],
+       "model": "我的手机两千块。",
+       "mp": "Wǒ de shǒujī liǎng qiān kuài.",
+       "prefix": [
+        "我的手机",
+        "块",
+        "千"
+       ],
+       "acc": [
+        "块钱",
+        "千块",
+        "百块"
+       ],
+       "ex": "số + 块(钱).",
+       "au": "media/10/sk/8a7b623852.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "我们去商店买衣服，怎么样？",
+       "p": "Wǒmen qù shāngdiàn mǎi yīfu, zěnmeyàng?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "我们去商店买衣服，怎么样？",
+         "p": "Wǒmen qù shāngdiàn mǎi yīfu, zěnmeyàng?",
+         "au": "media/10/sk/851d314a47.mp3"
+        }
+       ],
+       "model": "好的，我们去吧。",
+       "mp": "Hǎo de, wǒmen qù ba.",
+       "prefix": [
+        "好的",
+        "好",
+        "不好",
+        "我不"
+       ],
+       "acc": [
+        "好的",
+        "好",
+        "不好",
+        "我不想去"
+       ],
+       "ex": "好的。/ 我不想去。",
+       "au": "media/10/sk/851d314a47.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "这个杯子怎么样？",
+       "p": "Zhège bēizi zěnmeyàng?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "这个杯子怎么样？",
+         "p": "Zhège bēizi zěnmeyàng?",
+         "au": "media/10/sk/828cab5a1d.mp3"
+        }
+       ],
+       "model": "很好看，也不贵。",
+       "mp": "Hěn hǎokàn, yě bú guì.",
+       "prefix": [
+        "很",
+        "不",
+        "真"
+       ],
+       "acc": [
+        "很好看",
+        "不好看",
+        "很漂亮",
+        "我很喜欢"
+       ],
+       "ex": "很好看。/ 不太好看。",
+       "au": "media/10/sk/828cab5a1d.mp3"
+      },
+      {
+       "q": "Ôn Bài 9",
+       "type": "chat",
+       "zh": "星期天你做什么？",
+       "p": "Xīngqītiān nǐ zuò shénme?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "星期天你做什么？",
+         "p": "Xīngqītiān nǐ zuò shénme?",
+         "au": "media/10/sk/31c58de9eb.mp3"
+        }
+       ],
+       "model": "我和朋友去看电影。",
+       "mp": "Wǒ hé péngyou qù kàn diànyǐng.",
+       "prefix": [
+        "我",
+        "星期天"
+       ],
+       "acc": [
+        "我在家",
+        "我和朋友",
+        "我去"
+       ],
+       "ex": "Ôn Bài 9: 我在……/ 我和……去……。",
+       "au": "media/10/sk/31c58de9eb.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/10/mt-1.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "model": "这些苹果很便宜。",
+       "mp": "Zhèxiē píngguǒ hěn piányi.",
+       "keys": [
+        [
+         "苹果"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "这些苹果很便宜。",
+         "p": "Zhèxiē píngguǒ hěn piányi.",
+         "au": "media/10/sk/272bad04bf.mp3"
+        }
+       ],
+       "au": "media/10/sk/272bad04bf.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/10/mt-4.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "model": "这件衣服很漂亮。",
+       "mp": "Zhè jiàn yīfu hěn piàoliang.",
+       "keys": [
+        [
+         "衣服"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "这件衣服很漂亮。",
+         "p": "Zhè jiàn yīfu hěn piàoliang.",
+         "au": "media/10/sk/b95d23feb6.mp3"
+        }
+       ],
+       "au": "media/10/sk/b95d23feb6.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/10/mt-3.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "model": "这些杯子五块钱一个。",
+       "mp": "Zhèxiē bēizi wǔ kuài qián yí gè.",
+       "keys": [
+        [
+         "杯子"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "这些杯子五块钱一个。",
+         "p": "Zhèxiē bēizi wǔ kuài qián yí gè.",
+         "au": "media/10/sk/d309583bba.mp3"
+        }
+       ],
+       "au": "media/10/sk/d309583bba.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "xue"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "钱",
+        "块",
+        "件",
+        "贵"
+       ],
+       "ans": 0,
+       "ex": "钱 qián: tiền.",
+       "q": "Chữ Hán của: qián"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "女",
+        "穿",
+        "男",
+        "元"
+       ],
+       "ans": 2,
+       "ex": "男 nán: nam, con trai.",
+       "q": "Chữ Hán của: nán"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "商店",
+        "苹果",
+        "衣服",
+        "水果"
+       ],
+       "ans": 2,
+       "ex": "衣服 yīfu: quần áo.",
+       "q": "Chữ Hán của: yīfu"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "这儿",
+        "那儿",
+        "这些",
+        "那些"
+       ],
+       "ans": 0,
+       "ex": "这儿 zhèr: ở đây, chỗ này.",
+       "q": "Chữ Hán của: zhèr"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "piányí",
+        "biányi",
+        "piānyi",
+        "piányi"
+       ],
+       "ans": 3,
+       "ex": "便宜 piányi.",
+       "q": "Phiên âm của 便宜",
+       "zh": "便宜",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "bēizǐ",
+        "bēizi",
+        "béizi",
+        "pēizi"
+       ],
+       "ans": 1,
+       "ex": "杯子 bēizi.",
+       "q": "Phiên âm của 杯子",
+       "zh": "杯子",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "zhěnmeyàng",
+        "zěnmeyàng",
+        "zěnmeyāng",
+        "zènmeyàng"
+       ],
+       "ans": 1,
+       "ex": "怎么样 zěnmeyàng.",
+       "q": "Phiên âm của 怎么样",
+       "zh": "怎么样",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Bật/tắt phiên âm và nghĩa; nghe mẫu rồi tự đọc từng câu.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "去商店",
+       "lines": [
+        {
+         "s": "xue",
+         "t": "我家前边有一家商店，那儿的东西很便宜。",
+         "p": "Wǒ jiā qiánbian yǒu yì jiā shāngdiàn, nàr de dōngxi hěn piányi.",
+         "vi": "Trước nhà mình có một cửa hàng, đồ ở đó rất rẻ.",
+         "au": "media/10/sk/c048f86d0e.mp3"
+        },
+        {
+         "s": "xue",
+         "t": "今天下午我和刘明去买东西。",
+         "p": "Jīntiān xiàwǔ wǒ hé Liú Míng qù mǎi dōngxi.",
+         "vi": "Chiều nay mình và Lưu Minh đi mua đồ.",
+         "au": "media/10/sk/4505bbbb28.mp3"
+        },
+        {
+         "s": "xue",
+         "t": "我买两个杯子，五块钱一个。",
+         "p": "Wǒ mǎi liǎng gè bēizi, wǔ kuài qián yí gè.",
+         "vi": "Mình mua hai cái cốc, 5 đồng một cái.",
+         "au": "media/10/sk/9c875cc13a.mp3"
+        },
+        {
+         "s": "xue",
+         "t": "刘明想买一件衣服，一百二十块，不太贵。",
+         "p": "Liú Míng xiǎng mǎi yí jiàn yīfu, yìbǎi èrshí kuài, bú tài guì.",
+         "vi": "Lưu Minh muốn mua một chiếc áo, 120 đồng, không đắt lắm.",
+         "au": "media/10/sk/74d4f89a05.mp3"
+        },
+        {
+         "s": "xue",
+         "t": "商店外边有很多水果，苹果三块五一斤。",
+         "p": "Shāngdiàn wàibian yǒu hěn duō shuǐguǒ, píngguǒ sān kuài wǔ yì jīn.",
+         "vi": "Bên ngoài cửa hàng có rất nhiều hoa quả, táo 3,5 đồng một cân.",
+         "au": "media/10/sk/ffc5749779.mp3"
+        },
+        {
+         "s": "xue",
+         "t": "孩子们喜欢吃苹果，我们买四斤。",
+         "p": "Háizimen xǐhuan chī píngguǒ, wǒmen mǎi sì jīn.",
+         "vi": "Các con thích ăn táo, chúng mình mua bốn cân.",
+         "au": "media/10/sk/d797f0ec6d.mp3"
+        }
+       ],
+       "au": "media/10/sk/d6372dde22b.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "商店的东西很便宜。",
+       "p": "Shāngdiàn de dōngxi hěn piányi.",
+       "ans": true,
+       "ex": "那儿的东西很便宜."
+      },
+      {
+       "type": "rtf",
+       "zh": "杯子十块钱一个。",
+       "p": "Bēizi shí kuài qián yí gè.",
+       "ans": false,
+       "ex": "五块钱一个."
+      },
+      {
+       "type": "rtf",
+       "zh": "那件衣服一百二十块。",
+       "p": "Nà jiàn yīfu yìbǎi èrshí kuài.",
+       "ans": true,
+       "ex": "一百二十块."
+      },
+      {
+       "type": "rtf",
+       "zh": "孩子们不喜欢吃苹果。",
+       "p": "Háizimen bù xǐhuan chī píngguǒ.",
+       "ans": false,
+       "ex": "孩子们喜欢吃苹果."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc đoạn văn, trả lời câu hỏi (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "苹果多少钱一斤？",
+       "p": "Píngguǒ duōshao qián yì jīn?",
+       "model": "苹果三块五一斤。",
+       "mp": "Píngguǒ sān kuài wǔ yì jīn.",
+       "keys": [
+        [
+         "三块五"
+        ]
+       ],
+       "ex": "苹果三块五一斤."
+      },
+      {
+       "type": "rq",
+       "zh": "刘明想买什么？",
+       "p": "Liú Míng xiǎng mǎi shénme?",
+       "model": "他想买一件衣服。",
+       "mp": "Tā xiǎng mǎi yí jiàn yīfu.",
+       "keys": [
+        [
+         "衣服"
+        ]
+       ],
+       "ex": "刘明想买一件衣服."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "多少钱一斤？",
+         "三块五一斤。"
+        ],
+        [
+         "这件衣服怎么样？",
+         "很好看。"
+        ],
+        [
+         "您想买什么？",
+         "我想买两个杯子。"
+        ],
+        [
+         "那是谁的书？",
+         "是我朋友的。"
+        ]
+       ],
+       "pp": [
+        [
+         "Duōshao qián yì jīn?",
+         "Sān kuài wǔ yì jīn."
+        ],
+        [
+         "Zhè jiàn yīfu zěnmeyàng?",
+         "Hěn hǎokàn."
+        ],
+        [
+         "Nín xiǎng mǎi shénme?",
+         "Wǒ xiǎng mǎi liǎng gè bēizi."
+        ],
+        [
+         "Nà shì shéi de shū?",
+         "Shì wǒ péngyou de."
+        ]
+       ],
+       "ex": "多少钱 → giá; 怎么样 → nhận xét; 买什么 → đồ vật; 谁的 (Bài 9) → 我朋友的."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "钱",
+       "p": "qián",
+       "vi": "tiền"
+      },
+      {
+       "type": "stroke",
+       "ch": "块",
+       "p": "kuài",
+       "vi": "đồng"
+      },
+      {
+       "type": "stroke",
+       "ch": "少",
+       "p": "shǎo",
+       "vi": "ít"
+      },
+      {
+       "type": "stroke",
+       "ch": "女",
+       "p": "nǚ",
+       "vi": "nữ"
+      },
+      {
+       "type": "stroke",
+       "ch": "男",
+       "p": "nán",
+       "vi": "nam"
+      },
+      {
+       "type": "stroke",
+       "ch": "件",
+       "p": "jiàn",
+       "vi": "chiếc (áo)"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "一斤",
+        "苹果",
+        "多少钱"
+       ],
+       "ans": "苹果多少钱一斤",
+       "ap": "Píngguǒ duōshao qián yì jīn?",
+       "ex": "N + 多少钱 + 一 + lượng từ.",
+       "as": "苹果多少钱一斤？",
+       "alt": [
+        "多少钱一斤苹果"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "真",
+        "水果",
+        "这儿的",
+        "不少"
+       ],
+       "ans": "这儿的水果真不少",
+       "ap": "Zhèr de shuǐguǒ zhēn bù shǎo!",
+       "ex": "真 + tính từ.",
+       "as": "这儿的水果真不少！"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "两件",
+        "想",
+        "衣服",
+        "我",
+        "买"
+       ],
+       "ans": "我想买两件衣服",
+       "ap": "Wǒ xiǎng mǎi liǎng jiàn yīfu.",
+       "ex": "想 + 买 + số lượng + N.",
+       "as": "我想买两件衣服。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "怎么样",
+        "电影",
+        "这个"
+       ],
+       "ans": "这个电影怎么样",
+       "ap": "Zhège diànyǐng zěnmeyàng?",
+       "ex": "怎么样 đứng cuối.",
+       "as": "这个电影怎么样？"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "五块钱",
+        "杯子",
+        "一个",
+        "这些"
+       ],
+       "ans": "这些杯子五块钱一个",
+       "ap": "Zhèxiē bēizi wǔ kuài qián yí gè.",
+       "ex": "giá + 一个.",
+       "as": "这些杯子五块钱一个。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Cái cốc này bao nhiêu tiền?",
+       "model": "这个杯子多少钱？",
+       "mp": "Zhège bēizi duōshao qián?",
+       "keys": [
+        [
+         "杯子"
+        ],
+        [
+         "多少钱"
+        ]
+       ],
+       "ex": "……多少钱？"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Mình muốn mua hai cân táo.",
+       "model": "我想买两斤苹果。",
+       "mp": "Wǒ xiǎng mǎi liǎng jīn píngguǒ.",
+       "keys": [
+        [
+         "想买",
+         "要买"
+        ],
+        [
+         "两斤"
+        ],
+        [
+         "苹果"
+        ]
+       ],
+       "ex": "两斤 (không dùng 二斤 khi nói thường)."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Chiếc áo này thế nào?",
+       "model": "这件衣服怎么样？",
+       "mp": "Zhè jiàn yīfu zěnmeyàng?",
+       "keys": [
+        [
+         "这件衣服"
+        ],
+        [
+         "怎么样"
+        ]
+       ],
+       "ex": "……怎么样？"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Hoa quả ở đây rất rẻ.",
+       "model": "这儿的水果很便宜。",
+       "mp": "Zhèr de shuǐguǒ hěn piányi.",
+       "keys": [
+        [
+         "这儿",
+         "这里"
+        ],
+        [
+         "水果"
+        ],
+        [
+         "便宜"
+        ]
+       ],
+       "ex": "S + 很 + Adj (không dùng 是).",
+       "forbid": [
+        "是便宜"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn tranh viết câu (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Viết một câu về giá những chiếc cốc này (5 đồng một chiếc).",
+       "pic": {
+        "img": "media/10/mt-3.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "model": "这些杯子五块钱一个。",
+       "mp": "Zhèxiē bēizi wǔ kuài qián yí gè.",
+       "keys": [
+        [
+         "杯子"
+        ],
+        [
+         "五块",
+         "五元"
+        ]
+       ],
+       "ex": "Ví dụ: 这些杯子五块钱一个。"
+      },
+      {
+       "type": "picw",
+       "q": "Bạn muốn rủ bạn xem phim này. Viết câu hỏi có 怎么样.",
+       "pic": {
+        "img": "media/10/mt-2.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "model": "这个电影怎么样？",
+       "mp": "Zhège diànyǐng zěnmeyàng?",
+       "keys": [
+        [
+         "电影"
+        ],
+        [
+         "怎么样"
+        ]
+       ],
+       "ex": "Ví dụ: 我们去看这个电影，怎么样？"
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
+  "on-co": {
+   "cast": [
+    "xue",
+    "liu",
+    "ban"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ôn Bài 7–9: nghe từ, chọn nghĩa",
+     "k": "Ôn từ vựng cũ",
+     "go": "Cẩm Nang Bài 7, 8, 9",
+     "items": [
+      {
+       "type": "lw",
+       "w": "外边",
+       "opts": [
+        "phía trước",
+        "bên trên",
+        "bên này",
+        "phía ngoài, bên ngoài"
+       ],
+       "ans": 3,
+       "ex": "外边 wàibian: phía ngoài, bên ngoài.",
+       "au": "media/9/w-waibian.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "学校",
+       "opts": [
+        "trường học",
+        "bệnh viện",
+        "siêu thị",
+        "cửa hàng"
+       ],
+       "ans": 0,
+       "ex": "学校 xuéxiào: trường học.",
+       "au": "media/8/w-xuexiao.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "白天",
+       "opts": [
+        "buổi tối",
+        "hôm nay",
+        "ban ngày",
+        "chủ nhật"
+       ],
+       "ans": 2,
+       "ex": "白天 báitiān: ban ngày.",
+       "au": "media/9/w-baitian.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "看见",
+       "opts": [
+        "nghe hay",
+        "gặp mặt",
+        "nhìn thấy, trông thấy",
+        "xem ti vi"
+       ],
+       "ans": 2,
+       "ex": "看见 kànjiàn: nhìn thấy, trông thấy.",
+       "au": "media/8/w-kanjian.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ôn Bài 8–9: chọn đúng",
+     "k": "Ôn Bài 8–9",
+     "go": "Giảng Đường Bài 9",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "有",
+        "在",
+        "能"
+       ],
+       "ans": 0,
+       "ex": "Nơi chốn + 有 + N.",
+       "op": [
+        "yǒu",
+        "zài",
+        "néng"
+       ],
+       "zh": "椅子上＿＿一本书。",
+       "qp": "Yǐzi shang ＿＿ yì běn shū."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "个",
+        "本",
+        "第"
+       ],
+       "ans": 2,
+       "ex": "第 + số.",
+       "op": [
+        "gè",
+        "běn",
+        "dì"
+       ],
+       "zh": "这是我的＿＿一个手机。",
+       "qp": "Zhè shì wǒ de ＿＿ yí gè shǒujī."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我们在学校外边七点见。",
+        "我们见七点在学校外边。",
+        "我们七点在学校外边见。"
+       ],
+       "ans": 2,
+       "ex": "Thời gian đứng trước nơi chốn.",
+       "q": "Câu nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "能",
+        "在",
+        "有"
+       ],
+       "ans": 0,
+       "ex": "不能 + V.",
+       "op": [
+        "néng",
+        "zài",
+        "yǒu"
+       ],
+       "zh": "我有事，不＿＿去。",
+       "qp": "Wǒ yǒu shì, bù ＿＿ qù."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Bài 10: chọn đúng",
+     "k": "Ngữ pháp Bài 10",
+     "go": "Cẩm Nang Bài 10",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "三五块",
+        "三块五",
+        "五块三"
+       ],
+       "ans": 1,
+       "ex": "块 trước, 毛 sau.",
+       "q": "“3,5 元” đọc là:",
+       "op": [
+        "sān wǔ kuài",
+        "sān kuài wǔ",
+        "wǔ kuài sān"
+       ]
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "苹果是便宜。",
+        "苹果很便宜。",
+        "苹果便宜很。"
+       ],
+       "ans": 1,
+       "ex": "Tính từ làm vị ngữ không dùng 是.",
+       "q": "Câu nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "件",
+        "斤",
+        "本"
+       ],
+       "ans": 0,
+       "ex": "一件衣服.",
+       "op": [
+        "jiàn",
+        "jīn",
+        "běn"
+       ],
+       "zh": "我买一＿＿衣服。",
+       "qp": "Wǒ mǎi yī ＿＿ yīfu."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "多少",
+        "几",
+        "怎么样"
+       ],
+       "ans": 2,
+       "ex": "Hỏi ý kiến: 怎么样.",
+       "op": [
+        "duōshao",
+        "jǐ",
+        "zěnmeyàng"
+       ],
+       "zh": "我们去吃面条儿，＿＿？",
+       "qp": "Wǒmen qù chī miàntiáor, ＿＿?"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối các bài: sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "商店",
+        "前边",
+        "一家",
+        "学校",
+        "有"
+       ],
+       "ans": "学校前边有一家商店",
+       "ap": "Xuéxiào qiánbian yǒu yì jiā shāngdiàn.",
+       "ex": "Câu tồn hiện (Bài 9).",
+       "as": "学校前边有一家商店。",
+       "alt": [
+        "商店前边有一家学校"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "妈妈",
+        "去",
+        "水果",
+        "超市",
+        "买"
+       ],
+       "ans": "妈妈去超市买水果",
+       "ap": "Māma qù chāoshì mǎi shuǐguǒ.",
+       "ex": "去 + nơi chốn + V (Bài 6).",
+       "as": "妈妈去超市买水果。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "和",
+        "姐姐",
+        "我",
+        "衣服",
+        "买",
+        "去"
+       ],
+       "ans": "我和姐姐去买衣服",
+       "ap": "Wǒ hé jiějie qù mǎi yīfu.",
+       "ex": "和 + ai + V (Bài 9).",
+       "as": "我和姐姐去买衣服。",
+       "alt": [
+        "姐姐和我去买衣服"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "xue",
+    "ban",
+    "ban2",
+    "liu"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "杯子",
+       "pic": {
+        "img": "media/10/h-beizi.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": true,
+       "ex": "杯子 bēizi: cốc, ly."
+      },
+      {
+       "type": "ltf",
+       "w": "水果",
+       "pic": {
+        "img": "media/10/h-yifu.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": false,
+       "ex": "Từ nghe là 水果 (hoa quả, trái cây); ảnh là 衣服 (quần áo)."
+      },
+      {
+       "type": "ltf",
+       "w": "售货员",
+       "pic": {
+        "img": "media/10/h-shouhuoyuan.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": true,
+       "ex": "售货员 shòuhuòyuán: nhân viên bán hàng."
+      },
+      {
+       "type": "ltf",
+       "w": "苹果",
+       "pic": {
+        "img": "media/10/h-qian.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": false,
+       "ex": "Từ nghe là 苹果 (táo); ảnh là 钱 (tiền)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "xue",
+         "t": "我想买一件衣服。",
+         "p": "Wǒ xiǎng mǎi yí jiàn yīfu.",
+         "au": "media/10/sk/ff930f2cad.mp3"
+        }
+       ],
+       "zh": "我想买一件衣服。",
+       "p": "Wǒ xiǎng mǎi yí jiàn yīfu.",
+       "opts": [
+        {
+         "img": "media/10/h-shuiguo.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/10/h-beizi.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/10/h-yifu.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 2,
+       "ex": "衣服: quần áo.",
+       "au": "media/10/sk/ff930f2cad.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "这家商店真大！",
+         "p": "Zhè jiā shāngdiàn zhēn dà!",
+         "au": "media/10/sk/4bee77d179.mp3"
+        }
+       ],
+       "zh": "这家商店真大！",
+       "p": "Zhè jiā shāngdiàn zhēn dà!",
+       "opts": [
+        {
+         "img": "media/10/ws-5.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/10/ws-3.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/10/ws-1.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 0,
+       "ex": "商店: cửa hàng.",
+       "au": "media/10/sk/4bee77d179.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "ban2",
+         "t": "这儿的水果很便宜。",
+         "p": "Zhèr de shuǐguǒ hěn piányi.",
+         "au": "media/10/sk/01b0e02761.mp3"
+        }
+       ],
+       "zh": "这儿的水果很便宜。",
+       "p": "Zhèr de shuǐguǒ hěn piányi.",
+       "opts": [
+        {
+         "img": "media/10/h-yifu.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/10/h-shuiguo.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/10/h-qian.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 1,
+       "ex": "水果: hoa quả.",
+       "au": "media/10/sk/01b0e02761.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn câu đáp lại",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "我买两个。",
+        "五块钱一个。",
+        "在这边。"
+       ],
+       "ans": 1,
+       "ex": "多少钱一个？→ giá.",
+       "op": [
+        "Wǒ mǎi liǎng gè.",
+        "Wǔ kuài qián yí gè.",
+        "Zài zhèbiān."
+       ],
+       "au": "media/10/k1-3.mp3",
+       "al": "Nghe câu"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我想买两斤苹果。",
+        "三块五一斤。",
+        "我是售货员。"
+       ],
+       "ans": 0,
+       "ex": "您想买什么？→ 我想买…….",
+       "op": [
+        "Wǒ xiǎng mǎi liǎng jīn píngguǒ.",
+        "Sān kuài wǔ yì jīn.",
+        "Wǒ shì shòuhuòyuán."
+       ],
+       "au": "media/10/k2-2.mp3",
+       "al": "Nghe câu"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "杯子不贵。",
+        "我不喜欢杯子。",
+        "有，杯子在这边。"
+       ],
+       "ans": 2,
+       "ex": "有杯子吗？→ 有.",
+       "op": [
+        "Bēizi bú guì.",
+        "Wǒ bù xǐhuan bēizi.",
+        "Yǒu, bēizi zài zhèbiān."
+       ],
+       "au": "media/10/k1-1.mp3",
+       "al": "Nghe câu"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "不客气！",
+        "对不起！",
+        "谢谢！"
+       ],
+       "ans": 2,
+       "ex": "Ôn Bài 9: 你唱歌很好听。→ 谢谢！",
+       "op": [
+        "Bú kèqi!",
+        "Duìbuqǐ!",
+        "Xièxie!"
+       ],
+       "au": "media/9/k3-3.mp3",
+       "al": "Nghe câu"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "苹果",
+        "水果",
+        "杯子"
+       ],
+       "ans": 0,
+       "ex": "苹果 píngguǒ: táo.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "píngguǒ",
+        "shuǐguǒ",
+        "bēizi"
+       ],
+       "pic": {
+        "img": "media/10/ws-1.webp",
+        "alt": "",
+        "fit": 1
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "学校",
+        "商店",
+        "医院"
+       ],
+       "ans": 1,
+       "ex": "商店 shāngdiàn: cửa hàng.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "xuéxiào",
+        "shāngdiàn",
+        "yīyuàn"
+       ],
+       "pic": {
+        "img": "media/10/h-shangdian.webp",
+        "alt": "",
+        "fit": 1
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "买",
+        "穿",
+        "看"
+       ],
+       "ans": 1,
+       "ex": "穿 chuān: mặc.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "mǎi",
+        "chuān",
+        "kàn"
+       ],
+       "pic": {
+        "img": "media/10/ws-4.webp",
+        "alt": "",
+        "fit": 1
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "贵",
+        "少",
+        "男"
+       ],
+       "ans": 0,
+       "ex": "贵: đắt.",
+       "op": [
+        "guì",
+        "shǎo",
+        "nán"
+       ],
+       "zh": "那个电脑八千块，真＿＿！",
+       "qp": "Nàge diànnǎo bā qiān kuài, zhēn ＿＿!"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "件",
+        "只",
+        "斤"
+       ],
+       "ans": 2,
+       "ex": "两斤苹果.",
+       "op": [
+        "jiàn",
+        "zhī",
+        "jīn"
+       ],
+       "zh": "妈妈想买两＿＿苹果。",
+       "qp": "Māma xiǎng mǎi liǎng ＿＿ píngguǒ."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "几",
+        "怎么",
+        "多少"
+       ],
+       "ans": 2,
+       "ex": "多少钱.",
+       "op": [
+        "jǐ",
+        "zěnme",
+        "duōshao"
+       ],
+       "zh": "请问，这本书＿＿钱？",
+       "qp": "Qǐngwèn, zhè běn shū ＿＿ qián?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "和",
+        "的",
+        "第"
+       ],
+       "ans": 0,
+       "ex": "Ôn Bài 9: 和 + ai.",
+       "op": [
+        "hé",
+        "de",
+        "dì"
+       ],
+       "zh": "我＿＿朋友去唱歌。",
+       "qp": "Wǒ ＿＿ péngyou qù chàng gē."
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "这个菜怎么样？",
+         "不太好吃。"
+        ],
+        [
+         "这些多少钱？",
+         "七块二。"
+        ],
+        [
+         "男孩子的衣服在哪儿？",
+         "在那儿。"
+        ],
+        [
+         "你明天上午在哪儿？",
+         "我在学校学习。"
+        ]
+       ],
+       "pp": [
+        [
+         "Zhège cài zěnmeyàng?",
+         "Bú tài hǎochī."
+        ],
+        [
+         "Zhèxiē duōshao qián?",
+         "Qī kuài èr."
+        ],
+        [
+         "Nán háizi de yīfu zài nǎr?",
+         "Zài nàr."
+        ],
+        [
+         "Nǐ míngtiān shàngwǔ zài nǎr?",
+         "Wǒ zài xuéxiào xuéxí."
+        ]
+       ],
+       "ex": "怎么样 → nhận xét; 多少钱 → giá; 在哪儿 → 在那儿; Bài 9: 在学校学习."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "note": "Sắp xếp thẻ thành câu; gõ chữ Hán.",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "很",
+        "新衣服",
+        "好看",
+        "你的"
+       ],
+       "ans": "你的新衣服很好看",
+       "ap": "Nǐ de xīn yīfu hěn hǎokàn.",
+       "ex": "S + 很 + Adj.",
+       "as": "你的新衣服很好看。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "杯子",
+        "在",
+        "这边",
+        "的",
+        "她"
+       ],
+       "ans": "她的杯子在这边",
+       "ap": "Tā de bēizi zài zhèbiān.",
+       "ex": "N + 在 + nơi chốn.",
+       "as": "她的杯子在这边。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Quần áo ở đây rất đắt.",
+       "model": "这儿的衣服很贵。",
+       "mp": "Zhèr de yīfu hěn guì.",
+       "keys": [
+        [
+         "这儿",
+         "这里"
+        ],
+        [
+         "衣服"
+        ],
+        [
+         "贵"
+        ]
+       ],
+       "ex": "S + 很 + Adj.",
+       "forbid": [
+        "是贵"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Táo bao nhiêu tiền một cân?",
+       "model": "苹果多少钱一斤？",
+       "mp": "Píngguǒ duōshao qián yì jīn?",
+       "keys": [
+        [
+         "苹果"
+        ],
+        [
+         "多少钱"
+        ],
+        [
+         "一斤"
+        ]
+       ],
+       "ex": "多少钱一斤？"
+      },
+      {
+       "type": "rq",
+       "zh": "你想买什么？",
+       "p": "Nǐ xiǎng mǎi shénme?",
+       "model": "我想买一件衣服。",
+       "mp": "Wǒ xiǎng mǎi yí jiàn yīfu.",
+       "keys": [
+        [
+         "买",
+         "要",
+         "想"
+        ]
+       ],
+       "ex": "Trả lời thật: 我想买……。",
+       "forbid": [
+        "什么"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -208,7 +208,11 @@ def banner(B1, so, ten_zh, py, vi, nhom_rel):
     for e in s['els']:
         t = text_of(e)
         if t == '你好': set_text(e, ten_zh)
-        elif t == '1': set_text(e, str(so))
+        elif t == '1':
+            set_text(e, str(so))
+            if len(str(so)) > 1:  # số bài hai chữ số: thu nhỏ, không xuống dòng
+                for r in e['tx']['p'][0]['runs']: r['sz'] = round(r['sz'] * 0.7, 1)
+                e['tx']['wrap'] = False
         elif t == 'Xin chào': set_text(e, vi)
         elif t == 'Nǐ hǎo': set_text(e, py)
         elif e.get('img'): swap_img(e, nhom_rel)
