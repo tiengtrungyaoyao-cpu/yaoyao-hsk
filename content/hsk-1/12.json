@@ -1,0 +1,881 @@
+{
+ "lesson": "12",
+ "title": "昨天下雪了 · Hôm qua tuyết rơi rồi",
+ "giangDuong": {
+  "source": "Bài 12",
+  "slides": "slides-12.json"
+ },
+ "vocab": [
+  {
+   "h": "天气",
+   "p": "tiānqì",
+   "m": "thời tiết",
+   "a": "media/12/w-tianqi.mp3"
+  },
+  {
+   "h": "这里",
+   "p": "zhèlǐ",
+   "m": "ở đây, chỗ này",
+   "a": "media/12/w-zheli.mp3"
+  },
+  {
+   "h": "天",
+   "p": "tiān",
+   "m": "trời, thời tiết; ngày",
+   "a": "media/12/w-tian.mp3"
+  },
+  {
+   "h": "下雨",
+   "p": "xià yǔ",
+   "m": "mưa, mưa rơi",
+   "a": "media/12/w-xiayu.mp3"
+  },
+  {
+   "h": "了",
+   "p": "le",
+   "m": "trợ từ cuối câu: có thay đổi mới",
+   "a": "media/12/w-le.mp3"
+  },
+  {
+   "h": "雨",
+   "p": "yǔ",
+   "m": "mưa",
+   "a": "media/12/w-yu.mp3"
+  },
+  {
+   "h": "有点儿",
+   "p": "yǒudiǎnr",
+   "m": "hơi, hơi… một chút",
+   "a": "media/12/w-youdianr.mp3"
+  },
+  {
+   "h": "觉得",
+   "p": "juéde",
+   "m": "cảm thấy, thấy",
+   "a": "media/12/w-juede.mp3"
+  },
+  {
+   "h": "冷",
+   "p": "lěng",
+   "m": "lạnh",
+   "a": "media/12/w-leng.mp3"
+  },
+  {
+   "h": "下",
+   "p": "xià",
+   "m": "(mưa, tuyết…) rơi",
+   "a": "media/12/w-xia.mp3"
+  },
+  {
+   "h": "雪",
+   "p": "xuě",
+   "m": "tuyết",
+   "a": "media/12/w-xue.mp3"
+  },
+  {
+   "h": "来",
+   "p": "lái",
+   "m": "đến",
+   "a": "media/12/w-lai.mp3"
+  },
+  {
+   "h": "公司",
+   "p": "gōngsī",
+   "m": "công ty",
+   "a": "media/12/w-gongsi.mp3"
+  },
+  {
+   "h": "生病",
+   "p": "shēng bìng",
+   "m": "ốm, bị ốm, bị bệnh",
+   "a": "media/12/w-shengbing.mp3"
+  },
+  {
+   "h": "看病",
+   "p": "kàn bìng",
+   "m": "khám bệnh",
+   "a": "media/12/w-kanbing.mp3"
+  },
+  {
+   "h": "病",
+   "p": "bìng",
+   "m": "ốm, bị ốm, bị bệnh",
+   "a": "media/12/w-bing.mp3"
+  },
+  {
+   "h": "一点儿",
+   "p": "yìdiǎnr",
+   "m": "một chút, một ít",
+   "a": "media/12/w-yidianr.mp3"
+  },
+  {
+   "h": "药",
+   "p": "yào",
+   "m": "thuốc",
+   "a": "media/12/w-yao.mp3"
+  },
+  {
+   "h": "回",
+   "p": "huí",
+   "m": "về, quay về",
+   "a": "media/12/w-hui.mp3"
+  },
+  {
+   "h": "再",
+   "p": "zài",
+   "m": "rồi mới, sau đó; lại",
+   "a": "media/12/w-zai.mp3"
+  },
+  {
+   "h": "喝",
+   "p": "hē",
+   "m": "uống",
+   "a": "media/12/w-he.mp3"
+  },
+  {
+   "h": "热",
+   "p": "rè",
+   "m": "nóng, ấm",
+   "a": "media/12/w-re.mp3"
+  },
+  {
+   "h": "水",
+   "p": "shuǐ",
+   "m": "nước",
+   "a": "media/12/w-shui.mp3"
+  }
+ ],
+ "camNang": {
+  "vocab": [
+   [
+    "天气",
+    "tiānqì",
+    "thời tiết",
+    "今天天气怎么样？"
+   ],
+   [
+    "这里",
+    "zhèlǐ",
+    "ở đây, chỗ này",
+    "这里的天气真好。"
+   ],
+   [
+    "天",
+    "tiān",
+    "trời, thời tiết; ngày",
+    "这里的天不太好。"
+   ],
+   [
+    "下雨",
+    "xià yǔ",
+    "mưa, mưa rơi",
+    "外边在下雨呢。"
+   ],
+   [
+    "了",
+    "le",
+    "trợ từ cuối câu: có thay đổi mới",
+    "八点了，我们去上课吧。"
+   ],
+   [
+    "雨",
+    "yǔ",
+    "mưa",
+    "外边的雨很大。"
+   ],
+   [
+    "有点儿",
+    "yǒudiǎnr",
+    "hơi, hơi… một chút",
+    "这件衣服有点儿贵。"
+   ],
+   [
+    "觉得",
+    "juéde",
+    "cảm thấy, thấy",
+    "你觉得这个菜怎么样？"
+   ],
+   [
+    "冷",
+    "lěng",
+    "lạnh",
+    "你觉得冷吗？"
+   ],
+   [
+    "下",
+    "xià",
+    "(mưa, tuyết…) rơi",
+    "雨还在下呢。"
+   ],
+   [
+    "雪",
+    "xuě",
+    "tuyết",
+    "外边下雪了。"
+   ],
+   [
+    "来",
+    "lái",
+    "đến",
+    "他明天来我家。"
+   ],
+   [
+    "公司",
+    "gōngsī",
+    "công ty",
+    "他今天没来公司。"
+   ],
+   [
+    "生病",
+    "shēng bìng",
+    "ốm, bị ốm, bị bệnh",
+    "你生病了吗？"
+   ],
+   [
+    "看病",
+    "kàn bìng",
+    "khám bệnh",
+    "他去医院看病了。"
+   ],
+   [
+    "病",
+    "bìng",
+    "ốm, bị ốm, bị bệnh",
+    "医生，我病了。"
+   ],
+   [
+    "一点儿",
+    "yìdiǎnr",
+    "một chút, một ít",
+    "我想买一点儿水果。"
+   ],
+   [
+    "药",
+    "yào",
+    "thuốc",
+    "你吃药了吗？"
+   ],
+   [
+    "回",
+    "huí",
+    "về, quay về",
+    "你几点回家？"
+   ],
+   [
+    "再",
+    "zài",
+    "rồi mới, sau đó; lại",
+    "下雨了，我们明天再去吧。"
+   ],
+   [
+    "喝",
+    "hē",
+    "uống",
+    "你想喝什么？"
+   ],
+   [
+    "热",
+    "rè",
+    "nóng, ấm",
+    "今天太热了！"
+   ],
+   [
+    "水",
+    "shuǐ",
+    "nước",
+    "我想喝水。"
+   ]
+  ],
+  "gram": [
+   {
+    "t": "Câu phi chủ vị: câu chỉ có một từ hoặc cụm từ",
+    "ex": [
+     [
+      "下雨了。",
+      "Mưa rồi."
+     ],
+     [
+      "真漂亮！",
+      "Đẹp thật!"
+     ],
+     [
+      "没关系！",
+      "Không sao!"
+     ]
+    ],
+    "q": "Nói “Vào học rồi.” thế nào?",
+    "a": "上课了。 — không cần chủ ngữ."
+   },
+   {
+    "t": "Trợ từ ngữ khí “了 (1)”: có thay đổi, tình huống mới",
+    "ex": [
+     [
+      "昨天下雪了。",
+      "Hôm qua tuyết rơi rồi."
+     ],
+     [
+      "十二点了，吃午饭吧。",
+      "12 giờ rồi, ăn trưa thôi."
+     ],
+     [
+      "弟弟没起床。",
+      "Em trai chưa dậy."
+     ]
+    ],
+    "q": "Sửa câu: 他昨天没来公司了。",
+    "a": "他昨天没来公司。 — đã có 没 thì bỏ 了."
+   },
+   {
+    "t": "“太……了！”: … quá!",
+    "ex": [
+     [
+      "太冷了！",
+      "Lạnh quá!"
+     ],
+     [
+      "这个杯子太小了。",
+      "Cái cốc này nhỏ quá."
+     ]
+    ],
+    "q": "“Không lạnh lắm.” nói thế nào?",
+    "a": "不太冷。 — phủ định dùng 不太, không có 了."
+   }
+  ],
+  "keys": [
+   "有点儿 + tính từ: hơi… (有点儿冷) · động từ + 一点儿 + danh từ: một ít… (喝一点儿水).",
+   "来: đến (về phía người nói) · 去: đi (tới nơi khác).",
+   "Uống thuốc: 吃药.",
+   "看看: xem một chút (động từ lặp lại — làm nhanh).",
+   "回 + nơi chốn: 回家, 回学校, 回公司."
+  ]
+ },
+ "loiDai": {
+  "onTap": {
+   "hopqua": [
+    {
+     "k": "chon",
+     "q": "“Em trai đang ngủ.” nói thế nào?",
+     "a": "弟弟正在睡觉呢。",
+     "ap": "Dìdi zhèngzài shuì jiào ne.",
+     "opts": [
+      "弟弟睡觉正在呢。",
+      "正在弟弟睡觉呢。",
+      "弟弟正在睡觉呢。"
+     ]
+    },
+    {
+     "k": "dich",
+     "q": "Khi nào bạn đến trường? (Hỏi: khi nào)",
+     "a": "你什么时候去学校？",
+     "ap": "Nǐ shénme shíhou qù xuéxiào?"
+    },
+    {
+     "k": "sua",
+     "q": "Sửa câu sai: 你去不去超市吗？",
+     "a": "你去不去超市？",
+     "ap": "Đã dùng 去不去 thì không thêm 吗."
+    },
+    {
+     "k": "hoidap",
+     "q": "Trả lời: 你家有几口人？ (Bài 4)",
+     "a": "我家有……口人。",
+     "ap": "Đếm người trong nhà: 口."
+    }
+   ]
+  },
+  "kantu": [
+   {
+    "img": "content/hsk-1/media/12/h-leng.webp",
+    "opts": [
+     "冷",
+     "热",
+     "雨",
+     "雪"
+    ],
+    "ans": 0,
+    "fb": "冷  lěng · lạnh"
+   },
+   {
+    "img": "content/hsk-1/media/12/h-re.webp",
+    "opts": [
+     "冷",
+     "水",
+     "药",
+     "热"
+    ],
+    "ans": 3,
+    "fb": "热  rè · nóng, ấm"
+   },
+   {
+    "img": "content/hsk-1/media/12/h-xue.webp",
+    "opts": [
+     "雨",
+     "雪",
+     "水",
+     "天"
+    ],
+    "ans": 1,
+    "fb": "雪  xuě · tuyết"
+   },
+   {
+    "img": "content/hsk-1/media/12/h-xiayu.webp",
+    "opts": [
+     "下雨",
+     "下课",
+     "看病",
+     "喝水"
+    ],
+    "ans": 0,
+    "fb": "下雨  xià yǔ · mưa, mưa rơi"
+   },
+   {
+    "img": "content/hsk-1/media/12/h-yao.webp",
+    "opts": [
+     "水",
+     "饭",
+     "药",
+     "雪"
+    ],
+    "ans": 2,
+    "fb": "药  yào · thuốc"
+   },
+   {
+    "img": "content/hsk-1/media/12/h-shui.webp",
+    "opts": [
+     "药",
+     "水",
+     "雨",
+     "车"
+    ],
+    "ans": 1,
+    "fb": "水  shuǐ · nước"
+   },
+   {
+    "img": "content/hsk-1/media/12/h-he.webp",
+    "opts": [
+     "吃",
+     "说",
+     "读",
+     "喝"
+    ],
+    "ans": 3,
+    "fb": "喝  hē · uống"
+   },
+   {
+    "img": "content/hsk-1/media/12/h-kanbing.webp",
+    "opts": [
+     "看书",
+     "开车",
+     "看病",
+     "上课"
+    ],
+    "ans": 2,
+    "fb": "看病  kàn bìng · khám bệnh"
+   },
+   {
+    "img": "content/hsk-1/media/12/h-shengbing.webp",
+    "opts": [
+     "生病",
+     "睡觉",
+     "起床",
+     "休息"
+    ],
+    "ans": 0,
+    "fb": "生病  shēng bìng · ốm, bị ốm, bị bệnh"
+   },
+   {
+    "img": "content/hsk-1/media/12/h-gongsi.webp",
+    "opts": [
+     "医院",
+     "商店",
+     "学校",
+     "公司"
+    ],
+    "ans": 3,
+    "fb": "公司  gōngsī · công ty"
+   },
+   {
+    "img": "content/hsk-1/media/11/h-kaiche.webp",
+    "opts": [
+     "坐",
+     "开车",
+     "找",
+     "睡觉"
+    ],
+    "ans": 1,
+    "fb": "Ôn Bài 11 · 开车  kāi chē · lái xe (ô tô)"
+   },
+   {
+    "img": "content/hsk-1/media/10/h-pingguo.webp",
+    "opts": [
+     "苹果",
+     "水果",
+     "包子",
+     "杯子"
+    ],
+    "ans": 0,
+    "fb": "Ôn Bài 10 · 苹果  píngguǒ · táo"
+   }
+  ],
+  "qieshuiguo": [
+   {
+    "prompt": "昨天下雪＿＿。",
+    "fruits": [
+     {
+      "t": "吗",
+      "f": "kiwi"
+     },
+     {
+      "t": "的",
+      "f": "chuoi"
+     },
+     {
+      "t": "了",
+      "f": "dao"
+     },
+     {
+      "t": "很",
+      "f": "duahau"
+     }
+    ],
+    "ans": 2,
+    "fb": "昨天下雪了。"
+   },
+   {
+    "prompt": "今天＿＿冷。",
+    "fruits": [
+     {
+      "t": "一点儿",
+      "f": "chuoi"
+     },
+     {
+      "t": "有点儿",
+      "f": "dao"
+     },
+     {
+      "t": "了",
+      "f": "duahau"
+     },
+     {
+      "t": "是",
+      "f": "cam"
+     }
+    ],
+    "ans": 1,
+    "fb": "今天有点儿冷。"
+   },
+   {
+    "prompt": "我想喝＿＿水。",
+    "fruits": [
+     {
+      "t": "有点儿",
+      "f": "dao"
+     },
+     {
+      "t": "很",
+      "f": "duahau"
+     },
+     {
+      "t": "太",
+      "f": "cam"
+     },
+     {
+      "t": "一点儿",
+      "f": "tao"
+     }
+    ],
+    "ans": 3,
+    "fb": "我想喝一点儿水。"
+   },
+   {
+    "prompt": "＿＿冷了！",
+    "fruits": [
+     {
+      "t": "很",
+      "f": "duahau"
+     },
+     {
+      "t": "不",
+      "f": "cam"
+     },
+     {
+      "t": "太",
+      "f": "tao"
+     },
+     {
+      "t": "有",
+      "f": "kiwi"
+     }
+    ],
+    "ans": 2,
+    "fb": "太冷了！"
+   },
+   {
+    "prompt": "他昨天＿＿来公司。",
+    "fruits": [
+     {
+      "t": "没",
+      "f": "cam"
+     },
+     {
+      "t": "了",
+      "f": "tao"
+     },
+     {
+      "t": "太",
+      "f": "kiwi"
+     },
+     {
+      "t": "的",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 0,
+    "fb": "他昨天没来公司。"
+   },
+   {
+    "prompt": "你＿＿这个菜怎么样？",
+    "fruits": [
+     {
+      "t": "看病",
+      "f": "tao"
+     },
+     {
+      "t": "知道",
+      "f": "kiwi"
+     },
+     {
+      "t": "来",
+      "f": "chuoi"
+     },
+     {
+      "t": "觉得",
+      "f": "dao"
+     }
+    ],
+    "ans": 3,
+    "fb": "你觉得这个菜怎么样？"
+   },
+   {
+    "prompt": "(Bài 11) 你什么＿＿起床？",
+    "fruits": [
+     {
+      "t": "天",
+      "f": "kiwi"
+     },
+     {
+      "t": "时候",
+      "f": "chuoi"
+     },
+     {
+      "t": "点",
+      "f": "dao"
+     },
+     {
+      "t": "号",
+      "f": "duahau"
+     }
+    ],
+    "ans": 1,
+    "fb": "你什么时候起床？"
+   },
+   {
+    "prompt": "(Bài 10) 苹果多少钱一＿＿？",
+    "fruits": [
+     {
+      "t": "斤",
+      "f": "chuoi"
+     },
+     {
+      "t": "件",
+      "f": "dao"
+     },
+     {
+      "t": "本",
+      "f": "duahau"
+     },
+     {
+      "t": "口",
+      "f": "cam"
+     }
+    ],
+    "ans": 0,
+    "fb": "苹果多少钱一斤？"
+   }
+  ],
+  "guoqiao": [
+   {
+    "tiles": [
+     "昨天",
+     "下雪",
+     "了"
+    ],
+    "p": "Zuótiān xià xuě le.",
+    "vi": "Hôm qua tuyết rơi rồi."
+   },
+   {
+    "tiles": [
+     "我",
+     "觉得",
+     "有点儿",
+     "冷"
+    ],
+    "p": "Wǒ juéde yǒudiǎnr lěng.",
+    "vi": "Mình thấy hơi lạnh."
+   },
+   {
+    "tiles": [
+     "他",
+     "去医院",
+     "看病",
+     "了"
+    ],
+    "p": "Tā qù yīyuàn kàn bìng le.",
+    "vi": "Anh ấy đi viện khám bệnh rồi."
+   },
+   {
+    "tiles": [
+     "我们",
+     "明天",
+     "再去吧"
+    ],
+    "p": "Wǒmen míngtiān zài qù ba.",
+    "vi": "Mai chúng mình hãy đi nhé."
+   },
+   {
+    "tiles": [
+     "弟弟",
+     "正在",
+     "喝",
+     "牛奶呢"
+    ],
+    "p": "Dìdi zhèngzài hē niúnǎi ne.",
+    "vi": "Em trai đang uống sữa."
+   }
+  ]
+ },
+ "homework": {
+  "parts": [
+   {
+    "t": "Phần 1 · Chọn từ thích hợp điền vào chỗ trống (有点儿 · 一点儿 · 了 · 太 · 没 · 再 — mỗi từ một lần)",
+    "items": [
+     {
+      "type": "text",
+      "q": "(1) 我＿＿冷，我们回家吧。",
+      "acc": [
+       "有点儿"
+      ],
+      "ex": "有点儿 + tính từ.",
+      "id": "q1"
+     },
+     {
+      "type": "text",
+      "q": "(2) 医生：你吃＿＿药，今天休息吧。",
+      "acc": [
+       "一点儿"
+      ],
+      "ex": "động từ + 一点儿 + danh từ.",
+      "id": "q2"
+     },
+     {
+      "type": "text",
+      "q": "(3) 下雪＿＿，外边很冷。",
+      "acc": [
+       "了"
+      ],
+      "ex": "了: tình huống mới.",
+      "id": "q3"
+     },
+     {
+      "type": "text",
+      "q": "(4) 这个苹果＿＿贵了！",
+      "acc": [
+       "太"
+      ],
+      "ex": "太……了！",
+      "id": "q4"
+     },
+     {
+      "type": "text",
+      "q": "(5) 他昨天＿＿来公司，他生病了。",
+      "acc": [
+       "没"
+      ],
+      "ex": "Phủ định: 没 + V, không có 了.",
+      "id": "q5"
+     },
+     {
+      "type": "text",
+      "q": "(6) 我今天不能去，我们明天＿＿去看电影吧。",
+      "acc": [
+       "再"
+      ],
+      "ex": "明天再去: mai hãy đi.",
+      "id": "q6"
+     }
+    ]
+   },
+   {
+    "t": "Phần 2 · Hoàn thành hội thoại, dùng từ trong ngoặc",
+    "items": [
+     {
+      "type": "essay",
+      "q": "(1) A：今天天气怎么样？　B：＿＿＿＿。（下雨）",
+      "ex": "Tham khảo: 下雨了。",
+      "id": "q7"
+     },
+     {
+      "type": "essay",
+      "q": "(2) A：你觉得冷吗？　B：＿＿＿＿。（有点儿）",
+      "ex": "Tham khảo: 我有点儿冷。",
+      "id": "q8"
+     },
+     {
+      "type": "essay",
+      "q": "(3) A：你昨天怎么没来公司？　B：＿＿＿＿。（生病）",
+      "ex": "Tham khảo: 我生病了。",
+      "id": "q9"
+     },
+     {
+      "type": "essay",
+      "q": "(4) A：你去医院了吗？　B：＿＿＿＿。（看病）",
+      "ex": "Tham khảo: 去了，我去医院看病了。",
+      "id": "q10"
+     },
+     {
+      "type": "essay",
+      "q": "(5) A：你现在怎么样？　B：＿＿＿＿。（不……了）",
+      "ex": "Tham khảo: 我今天不冷了。",
+      "id": "q11"
+     }
+    ]
+   },
+   {
+    "t": "Phần 3 · Viết đoạn văn theo mẫu",
+    "items": [
+     {
+      "type": "essay",
+      "q": "Đoạn mẫu: 昨天下雨了，天气有点儿冷。我生病了，没去公司。我去医院看病，医生说我要喝热水，回家休息。今天天气很好，我也不冷了。 — Viết lại đoạn mới: hôm qua tuyết rơi, trời quá lạnh; em là học sinh, bị ốm nên không đến trường; em đi khám bệnh… (giữ cấu trúc đoạn mẫu).",
+      "ex": "Tham khảo: 昨天下雪了，天气太冷了。我生病了，没去学校。我去医院看病，医生说我要喝热水，回家休息。今天天气很好，我也不冷了。",
+      "id": "q12"
+     }
+    ]
+   },
+   {
+    "t": "Phần 4 · Nộp trên Google Classroom",
+    "items": [
+     {
+      "type": "photo",
+      "q": "Quay video: 今天天气……，昨天天气……。我觉得……。",
+      "id": "q13"
+     },
+     {
+      "type": "photo",
+      "q": "BT SBT bài 12: làm vào sách, chụp ảnh nộp.",
+      "id": "q14"
+     }
+    ]
+   }
+  ]
+ }
+}
