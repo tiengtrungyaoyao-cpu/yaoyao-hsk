@@ -178,3 +178,6 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - Bài ôn tập, trò chơi (hộp quà, Lôi Đài, Du Nghệ, Ôn Cố) nên trộn cả kiến thức CŨ của các bài trước, không chỉ ôn bài đang học.
 - Bài tập 选词填空 và 看图说话 (nhìn tranh nói) của sách giáo khoa làm Y NGUYÊN sách (đủ câu, đúng chỗ trống, cả lời đáp có trong sách).
 - Web HSK: bỏ các slide ngữ âm/phiên âm ở đầu bài; thứ tự đầu bài: bìa → tên bài → Mục tiêu → Ôn tập → Khởi động → vào bài mới.
+
+## Từ vựng mở rộng không trùng nhau (cô chốt 22/12/2026, cả hai web)
+- Từ vựng mở rộng theo chủ đề của các bài trong cùng một cuốn KHÔNG được trùng nhau. Trước khi đề xuất danh sách cho cô, chạy `python3 tools/kiem_mo_rong.py content/<cuốn> <các từ định thêm>` để xem từ nào đã dùng.
