@@ -13,7 +13,7 @@ NO_PY = False
 LEX.update({
  '请问': 'qǐngwèn', '你': 'nǐ', '叫': 'jiào', '什么': 'shénme', '名字': 'míngzi', '我': 'wǒ', '不': 'bù', '不是': 'bú shì', '是': 'shì',
  '对不起': 'duìbuqǐ', '没关系': 'méi guānxi', '没事': 'méishì', '很': 'hěn', '高兴': 'gāoxìng', '认识': 'rènshi', '也': 'yě',
- '王一飞': 'Wáng Yīfēi', '陈天中': 'Chén Tiānzhōng', '安妮': 'Ānní', '白家月': 'Bái Jiāyuè', '李文': 'Lǐ Wén', '王老师': 'Wáng lǎoshī',
+ '王一飞': 'Wáng Yīfēi', '陈天中': 'Chén Tiānzhōng', '安妮': 'Ānnī', '白家月': 'Bái Jiāyuè', '李文': 'Lǐ Wén', '王老师': 'Wáng lǎoshī',
  '你好': 'nǐ hǎo', '您好': 'nín hǎo', '大家': 'dàjiā', '大家好': 'dàjiā hǎo', '好': 'hǎo', '学生': 'xuésheng', '老师': 'lǎoshī', '您': 'nín',
  '你们': 'nǐmen', '我们': 'wǒmen', '们': 'men', '谢谢': 'xièxie', '不客气': 'bú kèqi', '同学': 'tóngxué', '同学们': 'tóngxuémen', '再见': 'zàijiàn',
  '很好': 'hěn hǎo', '不好': 'bù hǎo', '不高兴': 'bù gāoxìng', '也是': 'yě shì', '也很': 'yě hěn', '我们好': 'wǒmen hǎo', '老师好': 'lǎoshī hǎo',
@@ -26,7 +26,7 @@ PROPER = '王一飞 陈天中 安妮 白家月 李文'.split()
 V = {
  '王一飞': ('Wáng Yīfēi', 'dt. riêng', 'Vương Nhất Phi', 'wangyifei', [('王', 'Bộ ngọc: ngọc (王)'), ('飞', 'Bộ phi: bay (飞)')], [], [], 'av-wangyifei.webp'),
  '陈天中': ('Chén Tiānzhōng', 'dt. riêng', 'Trần Thiên Trung', 'chentianzhong', [('阝', 'Bộ phụ: gò đất (陈)'), ('大', 'Bộ đại: to lớn (天)')], [], [], 'av-chentianzhong.webp'),
- '安妮': ('Ānní', 'dt. riêng', 'An Ni (Annie)', 'anni', [('宀', 'Bộ miên: mái nhà (安)'), ('女', 'Bộ nữ: phụ nữ (妮)')], [], [], 'av-anni.webp'),
+ '安妮': ('Ānnī', 'dt. riêng', 'An Ni (Annie)', 'anni', [('宀', 'Bộ miên: mái nhà (安)'), ('女', 'Bộ nữ: phụ nữ (妮)')], [], [], 'av-anni.webp'),
  '白家月': ('Bái Jiāyuè', 'dt. riêng', 'Bạch Gia Nguyệt', 'baijiayue', [('白', 'Bộ bạch: trắng (白)'), ('宀', 'Bộ miên: mái nhà (家)')], [], [], 'av-baijiayue.webp'),
  '李文': ('Lǐ Wén', 'dt. riêng', 'Lý Văn', 'liwen', [('木', 'Bộ mộc: cây (李)'), ('文', 'Bộ văn: chữ viết (文)')], [], [], 'av-liwen.webp'),
  '请问': ('qǐngwèn', 'đgt.', 'xin hỏi', 'qingwen', [('讠', 'Bộ ngôn: lời nói (请)'), ('门', 'Bộ môn: cửa (问)')], ['请问'], ['请问，你叫什么名字？'], 'h-qingwen.webp'),
@@ -65,8 +65,8 @@ def L(s, zh, py, vi, a):
 
 K1 = [L('王一飞', '请问，你叫什么名字？', 'Qǐngwèn, nǐ jiào shénme míngzi?', 'Xin hỏi, em tên là gì?', 'k1-1'),
       L('陈天中', '我叫陈天中。', 'Wǒ jiào Chén Tiānzhōng.', 'Em tên là Trần Thiên Trung ạ.', 'k1-2')]
-K2 = [L('陈天中', '你好，安妮！', 'Nǐ hǎo, Ānní!', 'Chào Annie!', 'k2-1'),
-      L('白家月', ['你好，陈天中！', '我不是安妮，我是白家月。'], ['Nǐ hǎo, Chén Tiānzhōng!', 'Wǒ bú shì Ānní, wǒ shì Bái Jiāyuè.'],
+K2 = [L('陈天中', '你好，安妮！', 'Nǐ hǎo, Ānnī!', 'Chào Annie!', 'k2-1'),
+      L('白家月', ['你好，陈天中！', '我不是安妮，我是白家月。'], ['Nǐ hǎo, Chén Tiānzhōng!', 'Wǒ bú shì Ānnī, wǒ shì Bái Jiāyuè.'],
         ['Chào Trần Thiên Trung!', 'Mình không phải là Annie, mình là Bạch Gia Nguyệt.'], 'k2-2'),
       L('陈天中', '对不起！', 'Duìbuqǐ!', 'Xin lỗi bạn!', 'k2-3'),
       L('白家月', '没关系！', 'Méi guānxi!', 'Không sao đâu!', 'k2-4')]
@@ -341,7 +341,7 @@ out.append(noi_tu('Ôn tập · 复习 · Nối từ (Bài 1)', [('lǎoshī', '�
 out.append(review_qa('谢谢！', '不客气！', ('hong', 'yaoyao')))
 out.append(review_qa('同学们，再见！', '老师，再见！', ('mac', 'yaoyao')))
 # 2. khởi động: làm quen nhân vật (danh từ riêng)
-out.append(guess([('王一飞', 'Wáng Yīfēi'), ('陈天中', 'Chén Tiānzhōng'), ('安妮', 'Ānní'), ('白家月', 'Bái Jiāyuè'), ('李文', 'Lǐ Wén')],
+out.append(guess([('王一飞', 'Wáng Yīfēi'), ('陈天中', 'Chén Tiānzhōng'), ('安妮', 'Ānnī'), ('白家月', 'Bái Jiāyuè'), ('李文', 'Lǐ Wén')],
                  [(3, M + 'av-baijiayue.webp'), (0, M + 'av-wangyifei.webp'), (4, M + 'av-liwen.webp'), (2, M + 'av-anni.webp'), (1, M + 'av-chentianzhong.webp')]))
 for e in out[-1]['els']:
     if e['id'] == '20': e['tx']['p'][0]['runs'][0]['t'] = 'Làm quen nhân vật: đoán xem mỗi bạn tên là gì?'
@@ -427,8 +427,8 @@ out.append(pair_slide('Luyện tập bài khóa', 'Luyện nói theo cặp', 'Ha
 out.append(pair_slide('Luyện tập bài khóa', 'Luyện nói theo cặp', 'Hai người một nhóm, tự giới thiệu bằng tên thật:',
                       'Làm quen:', '你好！我叫……。很高兴认识你。——认识你我也很高兴。', 'Chào bạn! Mình tên là … Rất vui được làm quen. — Mình cũng rất vui.'))
 MR1 = [L('王一飞', '你好！请问，你叫什么名字？', 'Nǐ hǎo! Qǐngwèn, nǐ jiào shénme míngzi?', 'Chào em! Xin hỏi, em tên là gì?', 't1-1'),
-      L('安妮', '老师，您好！我叫安妮。', 'Lǎoshī, nín hǎo! Wǒ jiào Ānní.', 'Em chào cô ạ! Em tên là Annie.', 't1-2'),
-      L('王一飞', '你好，安妮！很高兴认识你。', 'Nǐ hǎo, Ānní! Hěn gāoxìng rènshi nǐ.', 'Chào Annie! Rất vui được làm quen với em.', 't1-3'),
+      L('安妮', '老师，您好！我叫安妮。', 'Lǎoshī, nín hǎo! Wǒ jiào Ānnī.', 'Em chào cô ạ! Em tên là Annie.', 't1-2'),
+      L('王一飞', '你好，安妮！很高兴认识你。', 'Nǐ hǎo, Ānnī! Hěn gāoxìng rènshi nǐ.', 'Chào Annie! Rất vui được làm quen với em.', 't1-3'),
       L('安妮', '认识您，我也很高兴。', 'Rènshi nín, wǒ yě hěn gāoxìng.', 'Em cũng rất vui được làm quen với cô.', 't1-4')]
 MR2 = [L('王一飞', '你好，白家月！', 'Nǐ hǎo, Bái Jiāyuè!', 'Chào Bạch Gia Nguyệt!', 't2-1'),
       L('李文', '老师，我不是白家月，我是李文。', 'Lǎoshī, wǒ bú shì Bái Jiāyuè, wǒ shì Lǐ Wén.', 'Thưa cô, em không phải Bạch Gia Nguyệt, em là Lý Văn.', 't2-2'),

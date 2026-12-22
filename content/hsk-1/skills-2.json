@@ -18,7 +18,7 @@
   "an": {
    "img": "content/hsk-1/media/2/av-anni.webp",
    "zh": "安妮",
-   "p": "Ānní",
+   "p": "Ānnī",
    "vi": "Annie",
    "v": "F3"
   },
@@ -235,12 +235,12 @@
         {
          "s": "bai",
          "t": "我不是安妮，我是白家月。",
-         "p": "Wǒ bú shì Ānní, wǒ shì Bái Jiāyuè.",
+         "p": "Wǒ bú shì Ānnī, wǒ shì Bái Jiāyuè.",
          "au": "media/2/sk/ecdc10be5f.mp3"
         }
        ],
        "zh": "我不是安妮，我是白家月。",
-       "p": "Wǒ bú shì Ānní, wǒ shì Bái Jiāyuè.",
+       "p": "Wǒ bú shì Ānnī, wǒ shì Bái Jiāyuè.",
        "opts": [
         {
          "img": "media/2/av-anni.webp",
@@ -342,7 +342,7 @@
         {
          "s": "an",
          "t": "我不是白家月，我是安妮。",
-         "p": "Wǒ bú shì Bái Jiāyuè, wǒ shì Ānní.",
+         "p": "Wǒ bú shì Bái Jiāyuè, wǒ shì Ānnī.",
          "au": "media/2/sk/ab714f4f4d.mp3"
         }
        ],
@@ -352,9 +352,9 @@
         "陈天中是安妮。"
        ],
        "op": [
-        "Ānní jiào Bái Jiāyuè.",
-        "Ānní bú shì Bái Jiāyuè.",
-        "Chén Tiānzhōng shì Ānní."
+        "Ānnī jiào Bái Jiāyuè.",
+        "Ānnī bú shì Bái Jiāyuè.",
+        "Chén Tiānzhōng shì Ānnī."
        ],
        "ans": 1,
        "ex": "我不是白家月，我是安妮.",
@@ -414,7 +414,7 @@
        "op": [
         "Chén Tiānzhōng yě hěn gāoxìng.",
         "Chén Tiānzhōng bù gāoxìng.",
-        "Ānní bù gāoxìng."
+        "Ānnī bù gāoxìng."
        ],
        "ans": 0,
        "ex": "我也很高兴.",
@@ -445,14 +445,14 @@
         {
          "s": "an",
          "t": "我叫安妮。",
-         "p": "Wǒ jiào Ānní.",
+         "p": "Wǒ jiào Ānnī.",
          "gap": "叫",
          "au": "media/2/sk/a8bedd97fc.mp3"
         },
         {
          "s": "li",
          "t": "安妮，很高兴认识你。",
-         "p": "Ānní, hěn gāoxìng rènshi nǐ.",
+         "p": "Ānnī, hěn gāoxìng rènshi nǐ.",
          "gap": "认识",
          "au": "media/2/sk/f78a3b2967.mp3"
         },
@@ -505,7 +505,7 @@
       {
        "type": "say",
        "zh": "你好，安妮！",
-       "p": "Nǐ hǎo, Ānní!",
+       "p": "Nǐ hǎo, Ānnī!",
        "vi": "Chào Annie!",
        "au": "media/2/k2-1.mp3"
       },
@@ -570,17 +570,17 @@
       {
        "type": "chat",
        "zh": "你好，安妮！",
-       "p": "Nǐ hǎo, Ānní!",
+       "p": "Nǐ hǎo, Ānnī!",
        "tts": [
         {
          "s": "yy",
          "t": "你好，安妮！",
-         "p": "Nǐ hǎo, Ānní!",
+         "p": "Nǐ hǎo, Ānnī!",
          "au": "media/2/sk/ae4cd09a14.mp3"
         }
        ],
        "model": "我不是安妮，我是……。",
-       "mp": "Wǒ bú shì Ānní, wǒ shì …",
+       "mp": "Wǒ bú shì Ānnī, wǒ shì …",
        "prefix": [
         "我不是安妮",
         "我不是",
@@ -1001,7 +1001,7 @@
        "pp": [
         [
          "Nǐ jiào shénme míngzi?",
-         "Wǒ jiào Ānní."
+         "Wǒ jiào Ānnī."
         ],
         [
          "Duìbuqǐ!",
@@ -1102,7 +1102,7 @@
         "安妮"
        ],
        "ans": "我不是安妮",
-       "ap": "Wǒ bú shì Ānní.",
+       "ap": "Wǒ bú shì Ānnī.",
        "ex": "不 đứng trước 是.",
        "as": "我不是安妮。"
       },
@@ -1160,7 +1160,7 @@
        "type": "picw",
        "q": "Dịch sang tiếng Trung: Mình không phải là Annie.",
        "model": "我不是安妮。",
-       "mp": "Wǒ bú shì Ānní.",
+       "mp": "Wǒ bú shì Ānnī.",
        "keys": [
         [
          "不是"
@@ -1417,7 +1417,7 @@
         "hěn"
        ],
        "zh": "我＿＿是安妮，我是白家月。",
-       "qp": "Wǒ ＿＿ shì Ānní, wǒ shì Bái Jiāyuè."
+       "qp": "Wǒ ＿＿ shì Ānnī, wǒ shì Bái Jiāyuè."
       },
       {
        "type": "mcq",
@@ -1581,12 +1581,12 @@
         {
          "s": "an",
          "t": "我叫安妮。",
-         "p": "Wǒ jiào Ānní.",
+         "p": "Wǒ jiào Ānnī.",
          "au": "media/2/sk/a8bedd97fc.mp3"
         }
        ],
        "zh": "我叫安妮。",
-       "p": "Wǒ jiào Ānní.",
+       "p": "Wǒ jiào Ānnī.",
        "opts": [
         {
          "img": "media/2/av-baijiayue.webp",
@@ -1727,7 +1727,7 @@
        "ex": "很高兴认识你。→ 认识你我也很高兴。",
        "op": [
         "Zàijiàn!",
-        "Wǒ bú shì Ānní.",
+        "Wǒ bú shì Ānnī.",
         "Rènshi nǐ wǒ yě hěn gāoxìng."
        ],
        "au": "media/2/k3-3.mp3",
@@ -1931,8 +1931,8 @@
          "Wǒ jiào Bái Jiāyuè."
         ],
         [
-         "Nǐ hǎo, Ānní!",
-         "Wǒ bú shì Ānní, wǒ shì Bái Jiāyuè."
+         "Nǐ hǎo, Ānnī!",
+         "Wǒ bú shì Ānnī, wǒ shì Bái Jiāyuè."
         ],
         [
          "Duìbuqǐ!",

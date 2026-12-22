@@ -12,7 +12,7 @@ K = lambda f: M + f + '.mp3'
 cast = {
     'wang': {'img': 'content/hsk-1/' + M + 'av-wangyifei.webp', 'zh': '王一飞', 'p': 'Wáng Yīfēi', 'vi': 'cô Vương Nhất Phi', 'v': 'F'},
     'chen': {'img': 'content/hsk-1/' + M + 'av-chentianzhong.webp', 'zh': '陈天中', 'p': 'Chén Tiānzhōng', 'vi': 'Trần Thiên Trung', 'v': 'M'},
-    'an': {'img': 'content/hsk-1/' + M + 'av-anni.webp', 'zh': '安妮', 'p': 'Ānní', 'vi': 'Annie', 'v': 'F3'},
+    'an': {'img': 'content/hsk-1/' + M + 'av-anni.webp', 'zh': '安妮', 'p': 'Ānnī', 'vi': 'Annie', 'v': 'F3'},
     'bai': {'img': 'content/hsk-1/' + M + 'av-baijiayue.webp', 'zh': '白家月', 'p': 'Bái Jiāyuè', 'vi': 'Bạch Gia Nguyệt', 'v': 'F2'},
     'li': {'img': 'content/hsk-1/' + M + 'av-liwen.webp', 'zh': '李文', 'p': 'Lǐ Wén', 'vi': 'Lý Văn', 'v': 'M2'},
     'yy': {'img': 'img/nv/yaoyao.webp', 'zh': '瑶瑶', 'p': 'Yáoyao', 'vi': 'YAOYAO', 'v': 'F2'},
@@ -59,22 +59,22 @@ van_thanh = {'cast': ['wang', 'chen', 'an', 'bai', 'li'], 'parts': [
         ltf('老师', AV('wangyifei'), True, 'Ôn Bài 1 · 老师 lǎoshī: cô giáo (王一飞).')]},
     {'t': 'Phần 3 · Nghe câu, chọn ảnh', 'items': [
         lpic('chen', '我叫陈天中。', 'Wǒ jiào Chén Tiānzhōng.', [AV('chentianzhong'), AV('liwen'), AV('baijiayue')], 0, 'Người nói tên là 陈天中.'),
-        lpic('bai', '我不是安妮，我是白家月。', 'Wǒ bú shì Ānní, wǒ shì Bái Jiāyuè.', [AV('anni'), AV('baijiayue'), AV('wangyifei')], 1, '我是白家月 — không phải 安妮.'),
+        lpic('bai', '我不是安妮，我是白家月。', 'Wǒ bú shì Ānnī, wǒ shì Bái Jiāyuè.', [AV('anni'), AV('baijiayue'), AV('wangyifei')], 1, '我是白家月 — không phải 安妮.'),
         lpic('li', '对不起！', 'Duìbuqǐ!', [IMG('h-gaoxing.webp', True), IMG('h-mingzi.webp', True), IMG('h-duibuqi.webp', True)], 2, '对不起: xin lỗi.')]},
     {'t': 'Phần 4 · Nghe hội thoại, chọn câu đúng', 'items': [
         ldq([('wang', '请问，你叫什么名字？', 'Qǐngwèn, nǐ jiào shénme míngzi?'), ('li', '我叫李文。', 'Wǒ jiào Lǐ Wén.')],
             ['学生叫李文。', '学生叫陈天中。', '老师叫李文。'], ['Xuésheng jiào Lǐ Wén.', 'Xuésheng jiào Chén Tiānzhōng.', 'Lǎoshī jiào Lǐ Wén.'], 0, '我叫李文.'),
-        ldq([('chen', '你好，白家月！', 'Nǐ hǎo, Bái Jiāyuè!'), ('an', '我不是白家月，我是安妮。', 'Wǒ bú shì Bái Jiāyuè, wǒ shì Ānní.')],
-            ['安妮叫白家月。', '安妮不是白家月。', '陈天中是安妮。'], ['Ānní jiào Bái Jiāyuè.', 'Ānní bú shì Bái Jiāyuè.', 'Chén Tiānzhōng shì Ānní.'], 1, '我不是白家月，我是安妮.'),
+        ldq([('chen', '你好，白家月！', 'Nǐ hǎo, Bái Jiāyuè!'), ('an', '我不是白家月，我是安妮。', 'Wǒ bú shì Bái Jiāyuè, wǒ shì Ānnī.')],
+            ['安妮叫白家月。', '安妮不是白家月。', '陈天中是安妮。'], ['Ānnī jiào Bái Jiāyuè.', 'Ānnī bú shì Bái Jiāyuè.', 'Chén Tiānzhōng shì Ānnī.'], 1, '我不是白家月，我是安妮.'),
         ldq([('li', '对不起！', 'Duìbuqǐ!'), ('bai', '没事，没事！', 'Méishì, méishì!')],
             ['谢谢 — 不客气', '你好 — 你好', '对不起 — 没事'], ['xièxie — bú kèqi', 'nǐ hǎo — nǐ hǎo', 'duìbuqǐ — méishì'], 2, '对不起 → 没事 / 没关系.'),
         ldq([('an', '很高兴认识你。', 'Hěn gāoxìng rènshi nǐ.'), ('chen', '认识你我也很高兴。', 'Rènshi nǐ wǒ yě hěn gāoxìng.')],
-            ['陈天中也很高兴。', '陈天中不高兴。', '安妮不高兴。'], ['Chén Tiānzhōng yě hěn gāoxìng.', 'Chén Tiānzhōng bù gāoxìng.', 'Ānní bù gāoxìng.'], 0, '我也很高兴.')]},
+            ['陈天中也很高兴。', '陈天中不高兴。', '安妮不高兴。'], ['Chén Tiānzhōng yě hěn gāoxìng.', 'Chén Tiānzhōng bù gāoxìng.', 'Ānnī bù gāoxìng.'], 0, '我也很高兴.')]},
     {'t': 'Phần 5 · Nghe hội thoại, điền từ', 'note': 'Nghe cả đoạn, chạm chỗ trống rồi chọn từ.', 'items': [
         dict(type='lfill', bank=['请问', '叫', '认识', '也'],
              tts=[dict(s='li', t='请问，你叫什么名字？', p='Qǐngwèn, nǐ jiào shénme míngzi?', gap='请问'),
-                  dict(s='an', t='我叫安妮。', p='Wǒ jiào Ānní.', gap='叫'),
-                  dict(s='li', t='安妮，很高兴认识你。', p='Ānní, hěn gāoxìng rènshi nǐ.', gap='认识'),
+                  dict(s='an', t='我叫安妮。', p='Wǒ jiào Ānnī.', gap='叫'),
+                  dict(s='li', t='安妮，很高兴认识你。', p='Ānnī, hěn gāoxìng rènshi nǐ.', gap='认识'),
                   dict(s='an', t='认识你我也很高兴。', p='Rènshi nǐ wǒ yě hěn gāoxìng.', gap='也')],
              ex={'请问': '请问: xin hỏi', '叫': '我叫……: tôi tên là…', '认识': '很高兴认识你: rất vui được làm quen', '也': '我也很高兴: tôi cũng rất vui'})]},
 ]}
@@ -84,14 +84,14 @@ luan_dao = {'cast': ['wang', 'chen', 'bai', 'li'], 'parts': [
     {'t': 'Phần 1 · Nói theo bài khóa', 'note': 'Nghe giọng mẫu rồi bấm 🎤 nói theo.', 'items': [
         say('请问，你叫什么名字？', 'Qǐngwèn, nǐ jiào shénme míngzi?', 'Xin hỏi, em tên là gì?', K('k1-1')),
         say('我叫陈天中。', 'Wǒ jiào Chén Tiānzhōng.', 'Em tên là Trần Thiên Trung.', K('k1-2')),
-        say('你好，安妮！', 'Nǐ hǎo, Ānní!', 'Chào Annie!', K('k2-1')),
+        say('你好，安妮！', 'Nǐ hǎo, Ānnī!', 'Chào Annie!', K('k2-1')),
         say('对不起！', 'Duìbuqǐ!', 'Xin lỗi bạn!', K('k2-3')),
         say('没关系！', 'Méi guānxi!', 'Không sao đâu!', K('k2-4')),
         say('很高兴认识你。', 'Hěn gāoxìng rènshi nǐ.', 'Rất vui được làm quen với bạn.', K('k3-3')),
         say('认识你我也很高兴。', 'Rènshi nǐ wǒ yě hěn gāoxìng.', 'Mình cũng rất vui được làm quen với bạn.', K('k3-4'))]},
     {'t': 'Phần 2 · Trò chuyện cùng YAOYAO', 'note': 'YAOYAO nói, em đáp lại bằng câu của mình (dùng tên thật của em).', 'items': [
         chat('请问，你叫什么名字？', 'Qǐngwèn, nǐ jiào shénme míngzi?', '我叫阮文安。', "Wǒ jiào Ruǎn Wén'ān.", ['我叫', '叫'], ['我叫李文'], 'Trả lời: 我叫 + tên của em。'),
-        chat('你好，安妮！', 'Nǐ hǎo, Ānní!', '我不是安妮，我是……。', 'Wǒ bú shì Ānní, wǒ shì …', ['我不是安妮', '我不是', '不是'], ['我不是安妮'],
+        chat('你好，安妮！', 'Nǐ hǎo, Ānnī!', '我不是安妮，我是……。', 'Wǒ bú shì Ānnī, wǒ shì …', ['我不是安妮', '我不是', '不是'], ['我不是安妮'],
              'Em không phải Annie: 我不是安妮，我是 + tên em。'),
         chat('对不起！', 'Duìbuqǐ!', '没关系！', 'Méi guānxi!', ['没关系', '没事'], ['没关系', '没事', '没事没事'], 'Đáp: 没关系！/ 没事！'),
         chat('很高兴认识你。', 'Hěn gāoxìng rènshi nǐ.', '认识你我也很高兴。', 'Rènshi nǐ wǒ yě hěn gāoxìng.', ['认识你', '我也很高兴', '也很高兴'], ['认识你我也很高兴', '我也很高兴'],
@@ -133,7 +133,7 @@ tang_thu = {'cast': ['bai'], 'parts': [
              ex='Trả lời theo đoạn văn: 我叫白家月。 (hoặc tên của em)')]},
     {'t': 'Phần 5 · Nối câu với câu đáp', 'items': [
         dict(type='match', pairs=[['你叫什么名字？', '我叫安妮。'], ['对不起！', '没关系！'], ['很高兴认识你。', '认识你我也很高兴。'], ['谢谢！', '不客气！']],
-             pp=[['Nǐ jiào shénme míngzi?', 'Wǒ jiào Ānní.'], ['Duìbuqǐ!', 'Méi guānxi!'], ['Hěn gāoxìng rènshi nǐ.', 'Rènshi nǐ wǒ yě hěn gāoxìng.'],
+             pp=[['Nǐ jiào shénme míngzi?', 'Wǒ jiào Ānnī.'], ['Duìbuqǐ!', 'Méi guānxi!'], ['Hěn gāoxìng rènshi nǐ.', 'Rènshi nǐ wǒ yě hěn gāoxìng.'],
                  ['Xièxie!', 'Bú kèqi!']],
              ex='Hỏi tên → 我叫……; 对不起 → 没关系; làm quen → 我也很高兴; 谢谢 (Bài 1) → 不客气.')]},
 ]}
@@ -146,12 +146,12 @@ han_mac = {'parts': [
     {'t': 'Phần 2 · Sắp xếp thành câu', 'items': [
         order(['叫', '李文', '我'], '我叫李文', '我叫李文。', 'Wǒ jiào Lǐ Wén.', 'S + 叫 + tên.'),
         order(['什么', '叫', '你', '名字'], '你叫什么名字', '你叫什么名字？', 'Nǐ jiào shénme míngzi?', '什么名字 đứng sau 叫.'),
-        order(['不是', '我', '安妮'], '我不是安妮', '我不是安妮。', 'Wǒ bú shì Ānní.', '不 đứng trước 是.'),
+        order(['不是', '我', '安妮'], '我不是安妮', '我不是安妮。', 'Wǒ bú shì Ānnī.', '不 đứng trước 是.'),
         order(['高兴', '也', '我', '很'], '我也很高兴', '我也很高兴。', 'Wǒ yě hěn gāoxìng.', '也 đứng trước 很.'),
         order(['同学', '是', '我们', '也'], '我们也是同学', '我们也是同学。', 'Wǒmen yě shì tóngxué.', 'Ôn Bài 1 (们, 同学) + 也.')]},
     {'t': 'Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)', 'note': 'Bật bàn phím tiếng Trung (pinyin) để gõ.', 'items': [
         tr('Xin hỏi, bạn tên là gì?', '请问，你叫什么名字？', 'Qǐngwèn, nǐ jiào shénme míngzi?', [['请问'], ['叫'], ['什么名字']], 'Hỏi tên: 请问，你叫什么名字？'),
-        tr('Mình không phải là Annie.', '我不是安妮。', 'Wǒ bú shì Ānní.', [['不是'], ['安妮']], '不 đứng trước 是.', forbid=['是不']),
+        tr('Mình không phải là Annie.', '我不是安妮。', 'Wǒ bú shì Ānnī.', [['不是'], ['安妮']], '不 đứng trước 是.', forbid=['是不']),
         tr('Rất vui được làm quen với bạn.', '很高兴认识你。', 'Hěn gāoxìng rènshi nǐ.', [['高兴'], ['认识']], '很高兴认识你。'),
         tr('Mình cũng là học sinh.', '我也是学生。', 'Wǒ yě shì xuésheng.', [['也是'], ['学生']], '也 đứng sau chủ ngữ, trước 是.', forbid=['也我'])]},
     {'t': 'Phần 4 · Nhìn tranh viết câu (gõ chữ Hán)', 'items': [
@@ -174,7 +174,7 @@ on_co = {'cast': ['wang', 'an', 'li'], 'parts': [
         mcq('Cô giáo chào: “同学们好！”. Cả lớp đáp:', ['老师好！', '大家好！', '谢谢！'], 0, 'Học sinh chào cô: 老师好！', op=['Lǎoshī hǎo!', 'Dàjiā hǎo!', 'Xièxie!']),
         mcq(None, ['们', '你', '好'], 0, '同学 + 们 = các bạn học.', op=['men', 'nǐ', 'hǎo'], zh='同学＿＿，再见！', qp='Tóngxué＿＿, zàijiàn!')]},
     {'t': 'Phần 3 · Bài 2: chọn đúng', 'k': 'Ngữ pháp Bài 2', 'go': 'Cẩm Nang Bài 2', 'items': [
-        mcq(None, ['不', '也', '很'], 0, '不 phủ định, đứng trước 是.', op=['bù', 'yě', 'hěn'], zh='我＿＿是安妮，我是白家月。', qp='Wǒ ＿＿ shì Ānní, wǒ shì Bái Jiāyuè.'),
+        mcq(None, ['不', '也', '很'], 0, '不 phủ định, đứng trước 是.', op=['bù', 'yě', 'hěn'], zh='我＿＿是安妮，我是白家月。', qp='Wǒ ＿＿ shì Ānnī, wǒ shì Bái Jiāyuè.'),
         mcq(None, ['也', '很', '不'], 1, '也 + 很 + tính từ.', op=['yě', 'hěn', 'bù'], zh='认识你我也＿＿高兴。', qp='Rènshi nǐ wǒ yě ＿＿ gāoxìng.'),
         mcq('Câu nào đúng?', ['也我是学生。', '我是也学生。', '我也是学生。'], 2, '也 đứng sau chủ ngữ, trước động từ.'),
         mcq('不是 đọc là:', ['bù shì', 'bú shì', 'bǔ shì'], 1, '不 trước thanh 4 đổi thành bú.', vi=True)]},
@@ -192,13 +192,13 @@ khoa_cu = {'cast': ['wang', 'chen', 'an', 'bai', 'li'], 'parts': [
         ltf('对不起', IMG('h-duibuqi.webp', True), True, '对不起 duìbuqǐ: xin lỗi.'),
         ltf('认识', IMG('h-gaoxing.webp', True), False, 'Câu nghe là 认识; ảnh là 高兴 (vui).')]},
     {'t': 'Phần 2 · Nghe câu, chọn ảnh', 'hsk': 'HSK · Nghe phần 2', 'k': 'Nghe: câu và hình', 'go': 'Vấn Thanh Đường', 'items': [
-        lpic('an', '我叫安妮。', 'Wǒ jiào Ānní.', [AV('baijiayue'), AV('anni'), AV('chentianzhong')], 1, '我叫安妮.'),
+        lpic('an', '我叫安妮。', 'Wǒ jiào Ānnī.', [AV('baijiayue'), AV('anni'), AV('chentianzhong')], 1, '我叫安妮.'),
         lpic('wang', '同学们，再见！', 'Tóngxuémen, zàijiàn!', [IMG('sbt-2.webp', True), IMG('sbt-1.webp', True), IMG('sbt-4.webp', True)], 0, 'Ôn Bài 1: 再见 — chào tạm biệt.'),
         lpic('li', '很高兴认识你。', 'Hěn gāoxìng rènshi nǐ.', [IMG('sbt-4.webp', True), IMG('sbt-3.webp', True), IMG('sbt-1.webp', True)], 2, 'Bắt tay làm quen: 很高兴认识你.')]},
     {'t': 'Phần 3 · Nghe câu, chọn câu đáp lại', 'hsk': 'HSK · Nghe phần 3', 'k': 'Nghe: hỏi – đáp', 'go': 'Giảng Đường: bài khóa', 'items': [
         mcq(None, ['我叫陈天中。', '没关系！', '不客气！'], 0, '请问，你叫什么名字？→ 我叫陈天中。', op=['Wǒ jiào Chén Tiānzhōng.', 'Méi guānxi!', 'Bú kèqi!'], au=K('k1-1'), al='Nghe câu'),
         mcq(None, ['谢谢！', '没关系！', '你好！'], 1, '对不起！→ 没关系！', op=['Xièxie!', 'Méi guānxi!', 'Nǐ hǎo!'], au=K('k2-3'), al='Nghe câu'),
-        mcq(None, ['再见！', '我不是安妮。', '认识你我也很高兴。'], 2, '很高兴认识你。→ 认识你我也很高兴。', op=['Zàijiàn!', 'Wǒ bú shì Ānní.', 'Rènshi nǐ wǒ yě hěn gāoxìng.'],
+        mcq(None, ['再见！', '我不是安妮。', '认识你我也很高兴。'], 2, '很高兴认识你。→ 认识你我也很高兴。', op=['Zàijiàn!', 'Wǒ bú shì Ānnī.', 'Rènshi nǐ wǒ yě hěn gāoxìng.'],
             au=K('k3-3'), al='Nghe câu'),
         mcq(None, ['不客气！', '对不起！', '我叫李文。'], 0, 'Ôn Bài 1: 谢谢！→ 不客气！', op=['Bú kèqi!', 'Duìbuqǐ!', 'Wǒ jiào Lǐ Wén.'], au=M1 + 'k3-1.mp3', al='Nghe câu')]},
     {'t': 'Phần 4 · Nhìn ảnh, chọn từ', 'hsk': 'HSK · Đọc phần 1', 'k': 'Đọc: từ và hình', 'go': 'Giảng Đường: slide từ vựng', 'items': [
@@ -212,7 +212,7 @@ khoa_cu = {'cast': ['wang', 'chen', 'an', 'bai', 'li'], 'parts': [
         mcq(None, ['好', '是', '叫'], 0, 'Ôn Bài 1: 老师，您好！', op=['hǎo', 'shì', 'jiào'], zh='老师，您＿＿！', qp='Lǎoshī, nín ＿＿!')]},
     {'t': 'Phần 6 · Nối câu với câu đáp', 'hsk': 'HSK · Đọc phần 3', 'k': 'Đọc: hỏi – đáp', 'go': 'Tàng Thư Các', 'items': [
         dict(type='match', pairs=[['请问，你叫什么名字？', '我叫白家月。'], ['你好，安妮！', '我不是安妮，我是白家月。'], ['对不起！', '没事，没事！'], ['同学们，再见！', '老师，再见！']],
-             pp=[['Qǐngwèn, nǐ jiào shénme míngzi?', 'Wǒ jiào Bái Jiāyuè.'], ['Nǐ hǎo, Ānní!', 'Wǒ bú shì Ānní, wǒ shì Bái Jiāyuè.'], ['Duìbuqǐ!', 'Méishì, méishì!'],
+             pp=[['Qǐngwèn, nǐ jiào shénme míngzi?', 'Wǒ jiào Bái Jiāyuè.'], ['Nǐ hǎo, Ānnī!', 'Wǒ bú shì Ānnī, wǒ shì Bái Jiāyuè.'], ['Duìbuqǐ!', 'Méishì, méishì!'],
                  ['Tóngxuémen, zàijiàn!', 'Lǎoshī, zàijiàn!']],
              ex='Hỏi tên → 我叫……; gọi nhầm → 我不是……; 对不起 → 没事; 再见 → 再见.')]},
     {'t': 'Phần 7 · Viết', 'hsk': 'HSK · Viết', 'k': 'Viết câu', 'go': 'Hàn Mặc Hiên', 'note': 'Sắp xếp thẻ thành câu; gõ chữ Hán.', 'items': [

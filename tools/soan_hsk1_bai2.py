@@ -20,7 +20,7 @@ W = [('请问', 'qǐngwèn', 'xin hỏi', 'qingwen', '请问，你叫什么名�
      ('高兴', 'gāoxìng', 'vui, vui vẻ', 'gaoxing', '我也很高兴。'), ('认识', 'rènshi', 'quen, làm quen', 'renshi', '很高兴认识你。'),
      ('也', 'yě', 'cũng', 'ye', '我也是学生。'),
      ('王一飞', 'Wáng Yīfēi', 'Vương Nhất Phi (tên người)', 'wangyifei', '王一飞是老师。'), ('陈天中', 'Chén Tiānzhōng', 'Trần Thiên Trung (tên người)', 'chentianzhong', '我叫陈天中。'),
-     ('安妮', 'Ānní', 'Annie (tên người)', 'anni', '你好，安妮！'), ('白家月', 'Bái Jiāyuè', 'Bạch Gia Nguyệt (tên người)', 'baijiayue', '我是白家月。'),
+     ('安妮', 'Ānnī', 'Annie (tên người)', 'anni', '你好，安妮！'), ('白家月', 'Bái Jiāyuè', 'Bạch Gia Nguyệt (tên người)', 'baijiayue', '我是白家月。'),
      ('李文', 'Lǐ Wén', 'Lý Văn (tên người)', 'liwen', '你好！我叫李文。')]
 
 d = {'lesson': '2', 'title': '我叫李文 · Mình tên là Lý Văn',
@@ -74,7 +74,7 @@ d['loiDai'] = {
  'guoqiao': [
     {'tiles': ['我', '叫', '李文'], 'p': 'Wǒ jiào Lǐ Wén.', 'vi': 'Mình tên là Lý Văn.'},
     {'tiles': ['你', '叫', '什么', '名字'], 'p': 'Nǐ jiào shénme míngzi?', 'vi': 'Bạn tên là gì?'},
-    {'tiles': ['我', '不是', '安妮'], 'p': 'Wǒ bú shì Ānní.', 'vi': 'Mình không phải là Annie.'},
+    {'tiles': ['我', '不是', '安妮'], 'p': 'Wǒ bú shì Ānnī.', 'vi': 'Mình không phải là Annie.'},
     {'tiles': ['我', '也', '是', '学生'], 'p': 'Wǒ yě shì xuésheng.', 'vi': 'Mình cũng là học sinh.'},
     {'tiles': ['很', '高兴', '认识', '你'], 'p': 'Hěn gāoxìng rènshi nǐ.', 'vi': 'Rất vui được làm quen với bạn.'},
  ],

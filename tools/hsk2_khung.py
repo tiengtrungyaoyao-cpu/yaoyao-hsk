@@ -72,7 +72,7 @@ def sent(s, x, y, w, zh, sz=36, c=INK, hl=(), hlc=GOLD, pysz=None, hid=False, py
         moved = False
         for a, b in zip(new, new[1:]):
             wa = tw(a['tx']['p'][0]['runs'][0]['t'], psz) / 9.6; wb = tw(b['tx']['p'][0]['runs'][0]['t'], psz) / 9.6
-            over = (a['x'] + a['w'] / 2 + wa / 2) - (b['x'] + b['w'] / 2 - wb / 2) + 0.6
+            over = (a['x'] + a['w'] / 2 + wa / 2) - (b["x"] + b["w"] / 2 - wb / 2) + 0.9
             if over > 0.05: a['x'] -= over / 2; b['x'] += over / 2; moved = True
         if not moved: break
     return e, [x['id'] for x in new]
@@ -178,7 +178,8 @@ def py_words(zh, cap=True):
                 break
         if first and cap: p = p[0].upper() + p[1:]
         out.append((w, p)); i += len(w); first = False
-    return out
+    from lex_hsk1 import bien_dieu
+    return bien_dieu(out)  # 不 trước thanh 4 → bú
 MISS = set()
 
 REVIEW_TITLE = 'Ôn tập · 复习 Bài 5'
@@ -549,16 +550,18 @@ def qa_slide(title, label, ins, qas, audio=None):
     s = base(title, 'kw', tabs=False)
     instr(s, label, ins)
     y = 31.0; s['steps'] = []
+    b3 = len(qas) > 2 and not NO_PY  # 3 câu có phiên âm: thu khoảng cách cho vừa slide
+    if b3: y = 28.6
     for k, (q, a) in enumerate(qas):
-        sz = fit_sz(q, 33.5, 80, 26)
+        sz = fit_sz(q, 28.0 if b3 else 33.5, 80, 24)
         e, pq = sent(s, 6.7, y, 85.0, q, sz=sz, c=GOLD, prefix=f'{k + 1}.  ', pysz=18.0)
-        sa = fit_sz(a, 33.5, 80, 24)
-        e2, pa = sent(s, 11.6, y + 12.6, 84.0, '→ ' + a, sz=sa, c=GOLD, hid=True, pysz=17.6, py_color=GOLD)
+        sa = fit_sz(a, 28.0 if b3 else 33.5, 80, 24)
+        e2, pa = sent(s, 11.6, y + (10.8 if b3 else 12.6), 84.0, '→ ' + a, sz=sa, c=GOLD, hid=True, pysz=17.6, py_color=GOLD)
         s['steps'] += [show(*pq), show(e2['id'], *pa)]
         for i in pq:
             for x in s['els']:
                 if x['id'] == i: x['hid'] = 1
-        y += 27.5
+        y += 21.8 if b3 else 27.5
     if audio:
         b = copy.deepcopy([e for e in B1[55]['els'] if e['n'] == 'Nghe bài khóa'][0]); b['id'] = 'ngbk'; b['audio'] = audio
         s['els'].append(b); s.setdefault('trg', {})['ngbk'] = [{'id': 'ngbk', 'a': 'play'}]
@@ -765,15 +768,17 @@ def pic_fill_ngang(title, label, ins, items):
     """看图说话 tranh NGANG (2×2) bố cục như sách: tranh to ở trên, câu có chỗ trống ở dưới. items như pic_fill; '|' ở vị trí đáp án = xuống dòng."""
     s = base(title, 'sc', tabs=False); instr(s, label, ins, y=16.0)
     W, H, G, sz, lh = 45.0, 34.6, 1.6, 24.0, 6.2
+    IH = 20.0
+    if len(items) <= 2: H, IH, sz, lh = 62.0, 38.0, 27.0, 8.0
     for k, it in enumerate(items):
         r, c = divmod(k, 2); x = 4.2 + c * (W + G); y = 24.4 + r * (H + 1.0)
         s['els'].append(BOX(x, y, W, H, CREAM, '#e6d3a6', 0.06, n='Khung tranh'))
-        s['els'].append(IMG(M + it[0], x + 1.0, y + 0.9, W - 2.0, 20.0, n='Tranh'))
+        s['els'].append(IMG(M + it[0], x + 1.0, y + 0.9, W - 2.0, IH, n='Tranh'))
         segs = list(it[1:]); rows = [[]]
         for j, t in enumerate(segs):
             if j % 2 and t == '|': rows.append([]); continue
             if t: rows[-1].append((t, j % 2 == 1))
-        yy = y + 21.2 + (H - 21.2 - len(rows) * lh) / 2
+        yy = y + IH + 1.2 + (H - IH - 1.2 - len(rows) * lh) / 2
         for row in rows:
             wd = [max(X(tw(t, sz)) + 2.5, 7.5) if a else X(tw(t, sz)) + 0.3 for t, a in row]
             xx = x + (W - sum(wd)) / 2 if len(rows) == 1 else x + 2.0
@@ -1076,6 +1081,92 @@ def survey_slide(title, label, ins, head, ws, nrow, vd):
     yy = y + 9.0 + nrow * 11.0 + 3.0
     s['els'].append(BOX(x0, yy, sum(ws), 4.0 + len(vd) * 6.6, CREAM, '#e6d3a6', 0.1, n='Khung mẫu'))
     for k, z in enumerate(vd): s['els'].append(T(x0 + 3, yy + 2.0 + k * 6.6, sum(ws) - 6, 6.6, [[run(z, 28.0, INK, 'KaiTi')]], wrap=False))
+    return s
+
+
+def cover_hsk1(so_zh, ten_zh, ten_vi):
+    s = cover(B1, so_zh, ten_zh, ten_vi)
+    for e in s['els']:
+        if e['n'] == 'Tên sách': set_text(e, '新HSK教程')
+        elif e['n'] == 'Tên tập': set_text(e, '一级 · HSK 1')
+        elif e['n'] == 'Tên sách tiếng Việt': set_text(e, 'Giáo trình New HSK 1')
+    return s
+
+
+def grid_slide(title, cells, cols, note=None, zsz=34.0):
+    """Lưới từ (tháng, thứ): chữ Hán + pinyin hiện sẵn, bấm hiện nghĩa tiếng Việt."""
+    s = base(title, 'sc')
+    rows_ = (len(cells) + cols - 1) // cols; G = 1.6
+    W = (91.0 - (cols - 1) * G) / cols; H = min(19.0, (66.0 - (rows_ - 1) * G) / rows_)
+    ids = []
+    for k, (zh, py, vi) in enumerate(cells):
+        r, c = divmod(k, cols); x = 4.5 + c * (W + G); y = 19.0 + r * (H + G)
+        s['els'].append(BOX(x, y, W, H, CREAM if (r + c) % 2 == 0 else '#ffffff', '#e6d3a6', 0.12, n='Ô ' + zh))
+        s['els'].append(T(x, y + 0.6, W, H * 0.28, [[run(py, 18.0, BROWN2, 'Calibri')]], al='ctr', wrap=False, n='Pinyin'))
+        s['els'].append(T(x, y + H * 0.28, W, H * 0.42, [[run(zh, fit_sz(zh, zsz, W - 1.5, 20), INK, 'KaiTi')]], al='ctr', wrap=False, n='Chữ'))
+        v = T(x, y + H * 0.70, W, H * 0.28, [[run(vi, 17.0, BROWN, 'Calibri')]], al='ctr', hid=True, wrap=False, n='Nghĩa')
+        s['els'].append(v); ids.append(v['id'])
+    s['steps'] = [show(*ids)]
+    if note:
+        b = BOX(4.5, 86.0, 91.0, 7.0, LGOLD, None, 0.3, hid=True, n='Ghi nhớ')
+        t = T(6.0, 86.0, 88.0, 7.0, [[run(x, 22.0, BROWN2, 'KaiTi' if re.search('[一-鿿]', x) else 'Calibri') for x in re.split(r'(\S*[一-鿿]\S*)', note) if x]], al='ctr', hid=True)
+        s['els'] += [b, t]; s['steps'].append(show(b['id'], t['id']))
+    return s
+
+
+def nghe_btn(s, audio):
+    b = copy.deepcopy([e for e in B1[55]['els'] if e['n'] == 'Nghe bài khóa'][0]); b['id'] = 'ngbk'; b['audio'] = audio
+    s['els'].append(b); s.setdefault('trg', {})['ngbk'] = [{'id': 'ngbk', 'a': 'play'}]
+
+
+def tranh_hoi_thoai(title, label, ins, imgs, lines, ans):
+    """Nhìn tranh chọn hội thoại (SBT): 4 tranh A–D ở trên, 4 hội thoại ở dưới; bấm hiện số hội thoại dưới mỗi tranh."""
+    s = base(title, 'sc', tabs=False)
+    instr(s, label, ins)
+    W, G = 21.0, 2.3; x0 = (100 - 4 * W - 3 * G) / 2
+    for k, img in enumerate(imgs):
+        x = x0 + k * (W + G)
+        s['els'].append(BOX(x, 26.5, W, 27.0, '#ffffff', '#e6d3a6', 0.06, n='Khung tranh'))
+        s['els'].append(IMG(M + img, x + 0.6, 27.2, W - 1.2, 21.0, n='Tranh ' + 'ABCD'[k]))
+        s['els'].append(T(x, 48.0, 7.0, 5.4, 'ABCD'[k], 24.0, GOLD, 'Calibri', 'ctr', b=True, n='Chữ tranh'))
+        e = T(x + 7.0, 48.0, W - 7.5, 5.4, [[run('→ ' + str(ans[k]), 24.0, RED, 'Calibri', b=1)]], al='ctr', hid=True, n='Đáp án')
+        s['els'].append(e); s['steps'].append(show(e['id']))
+    for k, (a, b) in enumerate(lines):
+        x = 4.5 + (k % 2) * 46.0; y = 57.0 + (k // 2) * 17.5
+        s['els'].append(BOX(x, y, 45.0, 16.0, CREAM, '#e6d3a6', 0.08, n='Khung hội thoại'))
+        s['els'].append(T(x + 1.0, y + 0.6, 45.0 - 2, 15.0, [[run(f'{k + 1}.  ', 22.0, GOLD, 'Calibri', b=1), run('A：' + a, 24.0, INK, 'KaiTi')],
+                                                         [run('      ', 22.0, INK, 'Calibri'), run('B：' + b, 24.0, INK, 'KaiTi')]], n='Hội thoại'))
+    return s
+
+
+def proper2(h):
+    """Tên 3 chữ: chữ chạy xuống hàng dưới bên phải để ô nghĩa đủ rộng."""
+    s = proper_slide(h)
+    if len(h) != 3: return s
+    E = {e['id']: e for e in s['els']}
+    x = E['19']['x']; E['19']['w'] = 96.0 - x; E['12']['w'] = 96.0 - E['12']['x']
+    E['19']['tx']['p'][0]['runs'][0]['sz'] = fit_sz(V[h][2], 33.0, 96.0 - x - 2, 18)
+    gs = [e for e in s['els'] if e['n'].startswith('Bút thuận')]
+    for k, g in enumerate(gs): g.update(x=71.0 + k * 8.6, y=36.0, w=8.2, h=14.6)
+    return s
+
+
+def mixruns(t, sz, c=INK):
+    out = []
+    for part in re.split(r'([一-鿿……，。？！、“”]+)', t):
+        if part: out.append(run(part, sz, c, 'KaiTi' if re.search(r'[一-鿿]', part) else 'Calibri'))
+    return out
+
+
+def ext_grid(title, items):
+    """Từ vựng mở rộng theo chủ đề, 6 thẻ (3×2): ảnh bên trái, chữ + phiên âm + nghĩa bên phải bấm hiện. items = [(chữ, pinyin, nghĩa, ảnh)]"""
+    s = base(title, 'sc'); W, H, G = 29.3, 33.0, 1.6
+    hsz = min([38.0] + [(W * 0.52) * 9.6 / tw(h, 1) for h, *_ in items])
+    for k, (h, p, m, f) in enumerate(items):
+        r, c = divmod(k, 3); x = 4.4 + c * (W + G); y = 18.0 + r * (H + 2.4)
+        s['els'] += [BOX(x, y, W, H, CREAM, '#e6d3a6', 0.08, n='Thẻ'), IMG(M + f, x + 0.8, y + 2.5, W * 0.42, H - 5.0, n='Ảnh ' + h)]
+        t = T(x + W * 0.45, y, W * 0.54, H, [[run(h, round(hsz, 1), INK, 'KaiTi', b=1)], [run(p, fit_sz(p, 22.0, W * 0.52, 13), BROWN2, 'Calibri')], [run(m, fit_sz(m, 19.0, W * 0.52, 13), INK, 'Calibri')]], al='ctr', hid=True)
+        s['els'].append(t); s['steps'].append(show(t['id']))
     return s
 
 
