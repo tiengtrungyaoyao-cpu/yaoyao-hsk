@@ -187,8 +187,8 @@ NO_PY = True  # cô chốt 15/12/2026: HSK 2 bỏ hết phiên âm ở ví dụ 
 # ================= các loại slide =================
 def gif_name(c): return M + f'bt-{ord(c):x}.gif'
 
-def vocab_slide(h, title='Bài khóa 1 · 生词', extra=False, to=False):
-    """to=True (cô chốt 22/12/2026): ảnh minh hoạ to, ví dụ lùi sang phải, bỏ cột cụm từ"""
+def vocab_slide(h, title='Bài khóa 1 · 生词', extra=False, to=True):
+    """to=True (mặc định, cô chốt 22/12/2026): ảnh minh hoạ to, ví dụ lùi sang phải, bỏ cột cụm từ"""
     p, cl, mn, au, rads, phr, exs, img = V[h]
     s = T2(18); E = {e['id']: e for e in s['els']}
     set_title(s, title)
@@ -362,7 +362,7 @@ def boxes(title, intro, items, note, tab='yf', label=None):
         x = 4.5 + k * (W + gap)
         b = BOX(x, y0, W, H, '#ffffff', GOLD, 0.08, hid=True, n='Khung ' + it['h'])
         head = T(x, y0 + 1.5, W, 9.5, [[run(it['h'], 40.0, GOLD, 'KaiTi')]], al='ctr', hid=True)
-        f = T(x + 1, y0 + 11.5, W - 2, 6.5, [[run(it['f'], fit_sz(it['f'], 25.0, W - 4, 17), BROWN2, 'KaiTi', b=1)]], al='ctr', hid=True)
+        f = T(x + 1, y0 + 11.5, W - 2, 6.5, [[run(it['f'], fit_sz(it['f'], 25.0, W - 4, 17), RED, 'KaiTi', b=1)]], al='ctr', hid=True)
         m = T(x + 1, y0 + 18.0, W - 2, 6.0, [[run(it['m'], fit_sz(it['m'], 21.0, W - 3, 15), INK, 'Calibri')]], al='ctr', hid=True)
         s['els'] += [b, head, f, m]
         ids = [b['id'], head['id'], f['id'], m['id']]
@@ -451,21 +451,23 @@ def choice_slide(title, label, ins, items, grammar=False, opt_w=None, below=Fals
     return s
 
 def order_slide(title, items, grammar=True):
-    """Sắp xếp thành câu: items = [([các mảnh], câu đúng, nghĩa)]."""
+    """Sắp xếp thành câu (cô chốt 22/12/2026): bấm các mảnh theo đúng thứ tự → nhảy xuống dòng câu; bấm sai → mảnh lắc.
+    Không ghi nghĩa tiếng Việt, không ghi hướng dẫn chữ lắc. items = [([các mảnh], câu đúng[, nghĩa])]."""
+    import itertools
     s = base(title, 'sc', tabs=False)
-    instr(s, '连词成句', 'Sắp xếp thành câu: đoán trước, rồi bấm để kiểm tra.')
-    n = len(items); top = 28.0; step = (92.0 - top) / n
-    for k, (parts, ans, vi) in enumerate(items):
-        y = top + k * step
-        s['els'].append(T(4.5, y, 4.5, 8.0, f'{k + 1}.', 30.0, GOLD, 'Calibri', n='Số'))
-        x = 9.5
-        for p in parts:
-            w = X(tw(p, 28.0) + 26)
-            s['els'] += [BOX(x, y + 0.3, w, 7.6, CREAM, GOLD, 0.3, n='Mảnh'), T(x, y + 0.3, w, 7.6, [[run(p, 28.0, INK, 'KaiTi')]], al='ctr', wrap=False)]
-            x += w + 1.2
-        a = T(x + 2.0, y, 95.0 - x - 2.0, 8.0, [[run('→ ' + ans, fit_sz('→ ' + ans, 30.0, 95.0 - x - 2.5, 20), RED, 'KaiTi')]], hid=True, wrap=False, n='Đáp án')
-        v = T(9.5, y + 8.1, 80.0, 4.6, vi, 17.0, BROWN, 'Calibri', hid=True, n='Nghĩa')
-        s['els'] += [a, v]; s['steps'].append(show(a['id'], v['id']))
+    instr(s, '连词成句', 'Bấm vào các từ theo đúng thứ tự để tạo thành câu.')
+    s['steps'] = []; n = len(items); H = 66.0 / ((n + 1) // 2)
+    for k, it in enumerate(items):
+        parts, ans = it[0], it[1]; goc = re.sub('[，。？！、；：\\s]', '', ans)
+        dung = next(q for q in itertools.permutations(parts) if ''.join(q) == goc)
+        if list(dung) == list(parts): parts = parts[::-1]
+        r, c = divmod(k, 2); x = 4.0 + c * 47.0; y = 26.5 + r * H
+        s['els'].append(BOX(x, y, 45.0, H - 2.5, CREAM, '#e6d3a6', 0.06, n=f'Khung câu {k + 1}'))
+        s['els'].append(T(x + 0.6, y + 1.2, 4.0, 8.0, f'{k + 1}.', 30.0, GOLD, 'Calibri', n='Số'))
+        dau = ans[-1] if ans[-1] in '。？！' else ''
+        sz = 5.4
+        while sum(map(len, parts)) * sz * 5.4 + len(parts) * 21 + (len(parts) - 1) * 8 > 368 and sz > 3.6: sz -= 0.1
+        s['els'].append({'id': nid('ord'), 'n': f'Xếp câu {k + 1}', 'x': x + 5.0, 'y': y + 1.8, 'w': 39.0, 'h': H - 6.0, 'ord': {'tiles': list(parts), 'ans': list(dung), 'sz': round(sz, 1)}})
     if grammar: corner_label(s)
     return s
 
@@ -676,6 +678,64 @@ def speak_slide(title, label, ins, rows, side=None, box_title=None, y0=27.0, zsz
     if st: s['steps'] = st
     add_reveal(s, P_, V_)
     return s
+
+
+def bai_noi(tieu, de, doan, tab='Luyện nói · 说一说'):
+    """Bài nói mẫu dạng ĐOẠN VĂN liền mạch (cô chốt 22/12/2026), không tách từng câu. doan = [(đoạn chữ Hán, nghĩa)] — bài dài 1,5–2 phút (HSK 2 ~280–340 chữ; HSK 1 ~130–180 chữ).
+    HSK 2: chữ Hán không phiên âm; HSK 1: phiên âm trên chữ, nút Hiện pinyin. Slide cuối: nghĩa tiếng Việt."""
+    nch = sum(len(z) for z, _ in doan); out_ = []
+    def khung(t):
+        s = base(t, 'kw', tabs=False); instr(s, 'Bài nói mẫu', de)
+        s['els'].append(BOX(4.0, 26.0, 92.0, 66.0, CREAM, '#e6d3a6', 0.04, n='Khung')); s['steps'] = []
+        s['els'].append(T(6.0, 27.0, 80.0, 6.0, [[run(x, 22.0, BROWN2, 'KaiTi' if re.search('[一-鿿]', x) else 'Calibri', b=1) for x in re.split('([一-鿿]+)', tieu) if x]], n='Tên bài nói'))
+        return s
+    if NO_PY:
+        zs = [z for z, _ in doan]; cat = min(range(1, len(zs)), key=lambda i: max(sum(map(len, zs[:i])), sum(map(len, zs[i:])))) if len(zs) > 1 else len(zs)
+        nhom = [g for g in (zs[:cat], zs[cat:]) if g]
+        def dong(g, sz): return sum(-(-(len(z) + 2) // int(87.0 * 9.6 / (sz * 1.02))) for z in g)
+        sz = 36.0
+        while sz > 24 and max(dong(g, sz) for g in nhom) * sz * 1.32 > 58.0 * 5.4: sz -= 1
+        for i, g in enumerate(nhom):
+            s = khung(f'{tab} ({i + 1}/{len(nhom)})' if len(nhom) > 1 else tab)
+            s['els'].append(T(6.0, 33.5, 88.0, 57.0, [[run('　　' + z, sz, INK, 'KaiTi')] for z in g], anchor='t', n='Đoạn văn')); out_.append(s)
+    else:
+        sz = 28.0; W = 86.0; dongs = []
+        for z, _ in doan:   # ngắt dòng theo từ, không để dấu câu đầu dòng
+            ws = []; i = 0
+            for w, _p in py_words(z):
+                j = z.index(w, i)
+                if j > i and ws: ws[-1] += z[i:j]
+                elif j > i: w = z[i:j] + w
+                ws.append(w); i = j + len(z[j:j + len(w)]) if z[j:j + len(w)] == w else z.index(w, i) + len(w)
+            if i < len(z): ws[-1] += z[i:]
+            cur = '　　'
+            for w in ws:
+                if X(tw(cur + w, sz)) > W: dongs.append(cur); cur = w
+                else: cur += w
+            dongs.append(cur)
+        moi = 5; ns = -(-len(dongs) // moi)
+        for i in range(ns):
+            s = khung(f'{tab} ({i + 1}/{ns})' if ns > 1 else tab); ids = []
+            for k, d in enumerate(dongs[i * moi:(i + 1) * moi]):
+                lui = len(d) - len(d.lstrip('　')); dau = i * moi + k
+                e, pys = sent(s, 6.0 + X(tw('　' * lui, sz)), 37.0 + k * 11.0, 88.0, d.lstrip('　'), sz=sz, pysz=16.0); ids += pys
+                truoc = dongs[dau - 1] if dau else '。'
+                if not lui and truoc[-1] not in '。？！':  # dòng nối tiếp: không viết hoa đầu dòng
+                    q = [x for x in s['els'] if x['id'] in pys][:1]
+                    r = q[0]['tx']['p'][0]['runs'][0] if q else None
+                    w0 = py_words(d)[0][0]
+                    if r and (LEX.get(w0) or 'a')[0].islower(): r['t'] = r['t'][0].lower() + r['t'][1:]
+            for x in s['els']:
+                if x['id'] in ids: x['hid'] = 1
+            add_reveal(s, ids, [])
+            for x in list(s['els']):
+                if 'ghĩa' in json.dumps(x, ensure_ascii=False) and x['y'] < 14: s['els'].remove(x)
+            out_.append(s)
+    s = khung(tab + ' · Nghĩa tiếng Việt'); vs = [v for _, v in doan]; sz = 25.0
+    while sz > 16 and sum(-(-tw(v, sz) // (86.0 * 9.6)) for v in vs) * sz * 1.28 > 57.0 * 5.4: sz -= 0.5
+    s['els'].append(T(6.0, 33.5, 88.0, 57.0, [[run(v, sz, BROWN, 'Calibri')] for v in vs], anchor='t', n='Nghĩa')); out_.append(s)
+    print(f'bài nói mẫu: {len(re.sub("[^一-鿿]", "", "".join(z for z, _ in doan)))} chữ')
+    return out_
 
 
 def pair_slide(title, kind, ins1, ins2, zh, vi):
@@ -955,7 +1015,10 @@ def tong_ket(g1, g2, grams, lab1='Phần 1', lab2='Phần 2', proper=' '):
         elif t.startswith('他 · 认识'): set_text(e, ' · '.join(g2))
         elif t.startswith('刘明 · 美国'): set_text(e, proper)
         elif t == 'Danh từ riêng': set_text(e, 'Danh từ riêng' if proper.strip() else ' ')
-        elif t in rep: set_text(e, rep[t])
+        elif t in rep:
+            set_text(e, rep[t])
+            if t in [k[0] for k in keys]:  # công thức: đậm, đỏ
+                for r in e['tx']['p'][0]['runs']: r.update(c=RED, b=1)
         elif t == 'Bài khóa 1': set_text(e, lab1)
         elif t == 'Bài khóa 2': set_text(e, lab2)
     return s
@@ -1021,36 +1084,28 @@ def vd_slide(title, rows):
 
 
 def _mr_to(s, img, rows, note):
-    """HSK 2 (cô chốt 22/12/2026): chữ to, cân đối, KHÔNG nghĩa tiếng Việt, công thức in đậm ở dưới"""
+    """HSK 2 (cô chốt 22/12/2026): chữ to, cân đối, HSK 2 KHÔNG nghĩa tiếng Việt (HSK 1 có), công thức in đậm màu đỏ ở dưới"""
     H = 62.0 if note else 72.0; y = 18.5; rh = H / len(rows)
     s['els'].append(IMG(M + img, 4.0, y, 33.0, H - 2.0, n='Ảnh'))
-    hs = min(fit_sz(h + ' ' * 3, 46.0, 53.0 - X(tw(p, 24.0)) - 1.5, 30) for h, p, _, _ in rows)
+    N = lambda p, m: p if NO_PY else p + '   ' + m
+    ps = 24.0
+    while ps > 17 and max(X(tw(h, 32.0) + tw('   ' + N(p, m), ps)) for h, p, m, _ in rows) > 53.0: ps -= 1
+    hs = min(fit_sz(h, 46.0, 53.0 - X(tw('   ' + N(p, m), ps)), 26) for h, p, m, _ in rows)
     es = min(fit_sz(ex, 36.0, 54.0, 26) for *_, ex in rows)
-    for h, p, _, ex in rows:
+    for h, p, m, ex in rows:
         s['els'].append(BOX(39.0, y, 57.0, rh - 2.0, CREAM, '#e6d3a6', 0.12, n='Khung ' + h))
-        t = T(40.8, y, 55.0, rh - 2.0, [[run(h, hs, INK, 'KaiTi'), run('   ' + p, 24.0, BROWN2, 'Calibri')], [run(ex, es, GOLD, 'KaiTi')]], hid=True, wrap=False, n='Từ ' + h)
+        t = T(40.8, y, 55.0, rh - 2.0, [[run(h, hs, INK, 'KaiTi'), run('   ' + p, ps, BROWN2, 'Calibri')] + ([] if NO_PY else [run('   ' + m, ps, INK, 'Calibri')]), [run(ex, es, GOLD, 'KaiTi')]], hid=True, wrap=False, n='Từ ' + h)
         s['els'].append(t); s['steps'].append(show(t['id'])); y += rh
     if note:
         s['els'].append(BOX(4.0, 81.5, 88.0, 9.5, LGOLD, None, 0.3, n='Công thức'))
-        s['els'].append(T(5.0, 81.5, 86.0, 9.5, [[run(x, fit_sz(note, 32.0, 84.0, 22), BROWN2, 'KaiTi' if re.search('[一-鿿…]', x) else 'Calibri', b=1) for x in re.split('([一-鿿…]+)', note) if x]], al='ctr', n='Công thức chữ'))
+        s['els'].append(T(5.0, 81.5, 86.0, 9.5, [[run(x, fit_sz(note, 32.0, 84.0, 22), RED, 'KaiTi' if re.search('[一-鿿…]', x) else 'Calibri', b=1) for x in re.split('([一-鿿…]+)', note) if x]], al='ctr', n='Công thức chữ'))
     return s
 
 
 def mr_slide(title, img, rows, note=None):
     """Mở rộng ngay sau từ: ảnh bên trái, mỗi dòng (chữ, pinyin, nghĩa, ví dụ) bấm hiện lần lượt."""
     s = base(title, 'sc')
-    if NO_PY: return _mr_to(s, img, rows, note)
-    s['els'].append(IMG(M + img, 4.5, 20.0, 34.0, 62.0, n='Ảnh'))
-    y = 20.5; rh = min(16.0, 64.0 / len(rows))
-    for h, p, m, ex in rows:
-        s['els'] += [BOX(41.0, y, 55.0, rh - 2.0, CREAM, '#e6d3a6', 0.15, n='Khung ' + h)]
-        hs, ps = 34.0, 20.0
-        while X(tw(h, hs) + tw('  ' + p + '  ' + m, ps)) > 50.0 and ps > 13: hs -= 1.0; ps -= 0.6  # không xuống dòng
-        t = T(42.5, y, 53.0, rh - 2.0, [[run(h, hs, INK, 'KaiTi'), run('  ' + p, ps, BROWN2, 'Calibri'), run('  ' + m, ps, INK, 'Calibri')],
-                                         [run(ex, 22.0, GOLD, 'KaiTi')]], hid=True, n='Từ ' + h)
-        s['els'].append(t); s['steps'].append(show(t['id'])); y += rh
-    if note: s['els'].append(T(4.5, 84.0, 91.5, 6.0, note, 18, BROWN, 'Calibri', 'ctr', n='Ghi chú'))
-    return s
+    return _mr_to(s, img, rows, note)
 
 
 def fill_multi(title, label, ins, opts, items, grammar=False):

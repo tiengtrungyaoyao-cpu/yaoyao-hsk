@@ -31,9 +31,9 @@ V = {
        ['这个球是谁的？', '下课后我们去打球吧。'], 'h-qiu.webp'),
  '得': ('de', 'trợ.', 'trợ từ nối bổ ngữ', 'de', [('彳', 'Bộ xích: bước đi'), ('日', 'Bộ nhật: mặt trời')], ['跑得很快', '踢得不错'],
        ['哥哥跑得很快。', '他踢得很好。'], 'nv-yaoyao.webp'),
- '跑步': ('pǎobù', 'đgt.', 'chạy bộ', 'paobu', [('⻊', 'Bộ túc: chân (跑)'), ('止', 'Bộ chỉ: dừng (步)')], ['去跑步'],
+ '跑步': ('pǎo bù', 'đgt.', 'chạy bộ', 'paobu', [('⻊', 'Bộ túc: chân (跑)'), ('止', 'Bộ chỉ: dừng (步)')], ['去跑步'],
          ['姐姐喜欢跑步。', '我每天早上都在学校跑步。'], 'h-paobu.webp'),
- '游泳': ('yóuyǒng', 'đgt.', 'bơi, bơi lội', 'youyong', [('氵', 'Bộ thủy: nước'), ('永', 'yǒng (gợi âm)')], ['学游泳'],
+ '游泳': ('yóu yǒng', 'đgt.', 'bơi, bơi lội', 'youyong', [('氵', 'Bộ thủy: nước'), ('永', 'yǒng (gợi âm)')], ['学游泳'],
          ['今天很热，我想去游泳。', '你喜欢游泳吗？'], 'h-youyong.webp'),
  '游': ('yóu', 'đgt.', 'bơi', 'you', [('氵', 'Bộ thủy: nước'), ('子', 'Bộ tử: con')], ['游得很快'],
        ['小鱼在水里游。', '他游得不快。'], 'h-you.webp'),
@@ -103,7 +103,7 @@ out.append(table_slide('Khởi động · 热身 2', '说一说', 'Làm xong cá
 out += bk('Bài khóa 1', BK1, K1, (2,))
 out.append(word_cards_n('Từ mới (1)', TM1, M + 'tm1.mp3'))
 for h in TM1:
-    out.append(vocab_slide(h, '生词 · Từ mới', to=h == '篮球'))
+    out.append(vocab_slide(h, '生词 · Từ mới'))
     if h == '从':
         out.append(mr_slide('Mở rộng · 从……到……', 'h-cong.webp', [('从家到学校', 'cóng jiā dào xuéxiào', 'từ nhà đến trường', '从我家到学校很远。'),
                             ('从八点到十点', 'cóng bā diǎn dào shí diǎn', 'từ 8 đến 10 giờ', '我从八点到十点上课。'), ('从早到晚', 'cóng zǎo dào wǎn', 'từ sáng đến tối', '妈妈从早到晚都很忙。')],
@@ -133,7 +133,7 @@ out += bk('Đọc phân vai · Bài khóa 1', BK1, K1, (2,))
 out += bk('Bài khóa 2', BK2, K2, (3,))
 out.append(word_cards_n('Từ mới (2)', TM2, M + 'tm2.mp3'))
 for h in ['运动', '足球', '球', '踢', '得']:  # cô chốt 22/12/2026: 足球, 球 giảng trước 踢
-    out.append(vocab_slide(h, '生词 · Từ mới', to=h in ('运动', '足球', '球')))
+    out.append(vocab_slide(h, '生词 · Từ mới'))
     if h == '运动':
         out.append(mr_slide('Mở rộng · 运动', 'h-yundong.webp', [('去运动', 'qù yùndòng', 'đi tập thể thao', '我们一起去运动吧。'), ('做运动', 'zuò yùndòng', 'tập thể dục', '爷爷每天都做运动。'),
                             ('运动运动', 'yùndong yùndong', 'vận động một chút', '别睡了，出去运动运动吧。')], note='去 / 做 + 运动'))
@@ -200,17 +200,20 @@ out.append(pair_slide('Luyện tập bài khóa', 'Luyện nói theo cặp', 'Ph
                       'Hỏi bạn thích môn thể thao nào, chơi thế nào:', '你足球踢得怎么样？', 'Bạn đá bóng thế nào?'))
 out.append(survey_slide('Luyện nói · 课堂活动', '小组调查', 'Nhóm 3 người hỏi nhau, điền bảng rồi báo cáo trước lớp.', ['', '姓名', '喜欢的运动', '星期天做什么', '做得怎么样'],
                         [6.0, 16.0, 23.0, 23.0, 23.0], 2, ['A：天中，你有什么爱好？', 'B：我喜欢打篮球。　……']))
-TALK = [('大家好！我的爱好是运动。', 'Chào cả lớp! Sở thích của mình là thể thao.'), ('从上小学开始，我就喜欢跑步。', 'Từ hồi tiểu học, mình đã thích chạy bộ.'),
-        ('我每天六点起床，去外边跑步。', 'Mỗi ngày mình dậy lúc 6 giờ, ra ngoài chạy bộ.'), ('我跑步跑得很快。', 'Mình chạy rất nhanh.'),
-        ('我还喜欢打篮球、踢足球什么的。', 'Mình còn thích chơi bóng rổ, đá bóng…'), ('一下课，我就跟同学去打篮球。', 'Vừa tan học là mình đi chơi bóng rổ với bạn.'),
-        ('我篮球打得还可以。', 'Mình chơi bóng rổ cũng tàm tạm.'), ('一到星期天，我们就去踢足球。', 'Cứ đến Chủ nhật là bọn mình đi đá bóng.'),
-        ('朋友们踢得很好，我踢得不太好。', 'Các bạn đá rất hay, mình đá không giỏi lắm.'), ('天气热的时候，我去游泳。', 'Khi trời nóng, mình đi bơi.'),
-        ('我游泳游得不快，但我很喜欢游。', 'Mình bơi không nhanh, nhưng rất thích bơi.'), ('运动让我很快乐。你们的爱好是什么？', 'Thể thao làm mình rất vui. Sở thích của các bạn là gì?')]
-for k in range(3):
-    out.append(speak_slide(f'Luyện nói · 说一说 ({k + 1}/3)', 'Bài nói mẫu', 'Nói về sở thích của em: thích môn gì, chơi khi nào, chơi thế nào.',
-                           TALK[k * 4:(k + 1) * 4], box_title='我的爱好 · Sở thích của mình', rh=12.4, y0=26.0, zsz=30))
-for zh, _ in TALK:
-    if kiem(zh, 7, None): print('!! bài nói mẫu vượt từ:', zh, kiem(zh, 7, None))
+DOAN = [
+ ('大家好！今天我想跟大家说说我的爱好。我的爱好是运动。从上小学开始，我就很喜欢跑步。我家前边有一个学校，我每天早上六点起床，一起床就去学校跑步。我跑步跑得不太快，但我觉得很快乐。跑完步，我就回家吃早饭，再去上课。',
+  'Chào cả lớp! Hôm nay mình muốn nói với mọi người về sở thích của mình. Sở thích của mình là thể thao. Từ hồi tiểu học mình đã rất thích chạy bộ. Trước nhà mình có một ngôi trường, mỗi sáng mình dậy lúc 6 giờ, vừa ngủ dậy là đến trường chạy bộ. Mình chạy không nhanh lắm nhưng thấy rất vui. Chạy xong mình về nhà ăn sáng rồi đi học.'),
+ ('我还喜欢打篮球。下午一下课，我就跟同学们一起去打篮球。我篮球打得还可以，我的朋友小明打得非常好，我们都喜欢跟他一起打。',
+  'Mình còn thích chơi bóng rổ. Buổi chiều vừa tan học là mình cùng các bạn đi chơi bóng rổ. Mình chơi cũng tàm tạm, bạn Tiểu Minh của mình chơi cực hay, bọn mình ai cũng thích chơi cùng bạn ấy.'),
+ ('一到星期天，我们就去踢足球。踢完球，大家一起去吃面条儿、喝奶茶，高高兴兴地回家。',
+  'Cứ đến Chủ nhật, bọn mình đi đá bóng. Đá xong, cả nhóm cùng đi ăn mì, uống trà sữa, rồi vui vẻ về nhà.'),
+ ('天气热的时候，我不想跑步，就去游泳。游泳是我哥哥让我学的。我去年还不会游，今年已经游得很快了。',
+  'Khi trời nóng, mình không muốn chạy bộ thì đi bơi. Anh trai bảo mình học bơi. Năm ngoái mình còn chưa biết bơi, năm nay đã bơi rất nhanh rồi.'),
+ ('因为每天都运动，所以我很少生病，学习的时候也不累。运动让我很快乐，还让我认识了很多新朋友。这就是我的爱好。你们的爱好是什么？你们喜欢什么运动？有时间的时候，我们一起去运动吧！谢谢大家！',
+  'Vì ngày nào cũng vận động nên mình rất ít khi ốm, lúc học cũng không mệt. Thể thao làm mình rất vui, còn giúp mình quen được nhiều bạn mới. Đó là sở thích của mình. Sở thích của các bạn là gì? Các bạn thích môn thể thao nào? Khi nào có thời gian, chúng mình cùng đi chơi thể thao nhé! Cảm ơn mọi người!')]
+out += bai_noi('我的爱好 · Sở thích của mình', 'Nói về sở thích của em trong 1,5–2 phút.', DOAN)
+for zh, _ in DOAN:
+    if kiem(zh, 7, None): print('!! bài nói mẫu vượt từ:', kiem(zh, 7, None))
 # bài tập ngữ pháp (完成对话 của 小语讲堂, y nguyên sách)
 out.append(fill_multi('Ngữ pháp · 语法 · 一……就……', '完成对话', 'Hoàn thành hội thoại (bấm để xem gợi ý).', [],
                       [['A：你今天早点儿回来。　B：好的，我', '一下班', '就回来。'], ['A：我一下飞机，', '她就来接我了', '。', '|', 'B：因为我给她打电话了，让她去接你。'],
