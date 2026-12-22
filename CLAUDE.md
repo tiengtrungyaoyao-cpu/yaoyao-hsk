@@ -165,6 +165,7 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - **Công thức cấu trúc ngữ pháp: IN ĐẬM, MÀU ĐỎ** (Mở rộng, khung ngữ pháp `boxes`, Tổng kết).
 - **Động từ li hợp**: phiên âm tách đôi (pǎo bù, yóu yǒng, shuì jiào, qǐ chuáng, shàng kè…) ở thẻ từ, bảng từ, Cẩm Nang.
 - **Bài nói mẫu** (`bai_noi`): ĐOẠN VĂN liền mạch, không tách từng câu; dùng tối đa từ vựng + ngữ pháp đã học; HSK 2 nói 1,5–2 phút (~280–340 chữ), HSK 1 khoảng 1 phút (~130–180 chữ, có phiên âm bấm hiện); slide cuối là nghĩa tiếng Việt.
+- **Bài nói mẫu có FILE NGHE ở đầu trang, chữ Hán ẨN lúc đầu** (cô chốt 22/12/2026, chiều; MỌI bài, bài làm mới cũng vậy): vào slide chỉ thấy nút Nghe cả bài / Nghe phần N, bấm → hoặc nút Hiện chữ Hán thì đoạn văn mới hiện. Dựng slide bài mới xong PHẢI chạy `python3 tools/bai_noi.py hsk-2 N` (tạo âm từng câu, kiểm ASR, ghép, gắn nút); sửa lời thì chạy lại, âm tự đọc lại. Lời Bài HSK 1: 2, 3, 5, 6, 7, 15 và HSK 2: 2–6, x1, x2 nằm ở `tools/bai_noi_du_lieu.py` (dựng lại slide các bài này xong cũng phải chạy lệnh trên). Trong câu dùng 早早 không thêm 地 (我早早就起床了).
 - **Sắp xếp câu** (`order_slide`): bấm từ theo đúng thứ tự → nhảy xuống dòng câu, bấm sai → chữ lắc; KHÔNG nghĩa tiếng Việt, KHÔNG ghi giải thích chữ lắc.
 - **HSK 2**: nối từ ÔN TẬP đầu giờ chỉ chữ Hán, không phiên âm (đã sửa Bài 1–7).
 - Bài 7 HSK 2: 足球, 球 giảng TRƯỚC 踢; 足球 chỉ một ví dụ 你喜欢足球吗？.

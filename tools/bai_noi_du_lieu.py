@@ -1,0 +1,106 @@
+"""Bài nói mẫu dạng ĐOẠN VĂN cho các bài dựng trước 22/12/2026 (bài khác khai báo DOAN ngay trong script dựng slide).
+NOI[(cuốn, bài)] = (tên bài nói, hướng dẫn, tab, [(đoạn chữ Hán, nghĩa)…])"""
+SN = 'Luyện nói · 说一说'
+NOI = {}
+NOI['hsk-2', '6'] = ('我的生日 · Sinh nhật của mình', 'Kể về sinh nhật của em trong 1,5–2 phút.', SN, [
+ ('大家好！今天我想跟大家说说我的生日。我的生日是六月八号。我非常喜欢过生日，因为那天家人和朋友们都跟我在一起。',
+  'Chào cả lớp! Hôm nay mình muốn kể với mọi người về sinh nhật của mình. Sinh nhật mình là ngày 8 tháng 6. Mình rất thích đón sinh nhật, vì hôm đó gia đình và bạn bè đều ở bên mình.'),
+ ('今年生日那天是星期六，我早早就起床了。我问妈妈：“今天是几月几号？”妈妈说：“六月八号，你的生日，我们没忘！”爸爸送给我一条长长的裤子，是黑色的，我喜欢的颜色。我试了一下，非常舒服。',
+  'Sinh nhật năm nay rơi vào thứ Bảy, mình dậy từ rất sớm. Mình hỏi mẹ: “Hôm nay là ngày mấy tháng mấy ạ?” Mẹ nói: “Mùng 8 tháng 6, sinh nhật con, bố mẹ không quên đâu!” Bố tặng mình một chiếc quần dài màu đen, màu mình thích. Mình mặc thử, rất thoải mái.'),
+ ('上午，妈妈和奶奶在家准备午饭。她们做了很多好吃的菜，有鱼啊、肉啊、饺子什么的，奶奶还给我做了长长的面条儿。奶奶每年都自己做一碗长寿面。爸爸去商店给我买了一个大大的蛋糕。',
+  'Buổi sáng, mẹ và bà ở nhà chuẩn bị bữa trưa. Mẹ và bà nấu rất nhiều món ngon, nào là cá, thịt, sủi cảo…, bà còn nấu cho mình món mì sợi dài thật dài. Năm nào bà cũng tự tay nấu một bát mì trường thọ. Bố ra cửa hàng mua cho mình một chiếc bánh kem thật to.'),
+ ('中午，朋友们都来了。他们高高兴兴地对我说：“生日快乐！”他们送了我很多礼物，有书、杯子、画笔什么的。画笔是小雪送的，因为她知道我喜欢画画。她说：“你快打开看看，喜欢不喜欢？”我高兴地说：“太漂亮了，谢谢你！”',
+  'Buổi trưa, các bạn đều đến. Các bạn vui vẻ nói với mình: “Chúc mừng sinh nhật!” Các bạn tặng mình rất nhiều quà, nào là sách, cốc, bút vẽ… Bút vẽ là Tiểu Tuyết tặng, vì bạn ấy biết mình thích vẽ. Bạn ấy nói: “Bạn mau mở ra xem có thích không?” Mình vui mừng nói: “Đẹp quá, cảm ơn bạn!”'),
+ ('吃完饭，我们一起吃蛋糕、唱歌，下午还去看了电影。晚上回家后，我有点儿累，但非常快乐。我舒舒服服地睡了一觉。这就是我的生日。你们的生日是什么时候？你们喜欢怎么过生日？谢谢大家！',
+  'Ăn cơm xong, bọn mình cùng ăn bánh kem, hát hò, buổi chiều còn đi xem phim. Tối về nhà mình hơi mệt nhưng rất vui. Mình đã ngủ một giấc thật thoải mái. Đó là sinh nhật của mình. Sinh nhật của các bạn là khi nào? Các bạn thích đón sinh nhật thế nào? Cảm ơn mọi người!')])
+NOI['hsk-2', '2'] = ('我的学校 · Trường của mình', 'Giới thiệu về trường của em trong 1,5–2 phút.', SN, [
+ ('大家好！我叫阮文安，是一名大学生。今天我给大家介绍一下我的学校。我的学校在河内，很大，有两万多名学生，外国学生也不少。',
+  'Chào cả lớp! Mình tên là Nguyễn Văn An, là một sinh viên. Hôm nay mình giới thiệu với mọi người về trường của mình. Trường mình ở Hà Nội, rất rộng, có hơn hai vạn sinh viên, sinh viên nước ngoài cũng không ít.'),
+ ('我家有点儿远，我坐公交车去学校，要半个多小时。车站就在我家前边，车票也很便宜。有时天气不好，妈妈就对我说：“下雨了，还是打车去吧。”我就打车去学校。',
+  'Nhà mình hơi xa, mình đi xe buýt đến trường, mất hơn nửa tiếng. Bến xe ở ngay trước nhà, vé xe cũng rất rẻ. Có khi thời tiết xấu, mẹ bảo mình: “Mưa rồi, con đi taxi thì hơn.” Thế là mình đi taxi đến trường.'),
+ ('我们学校有一百多间教室，有大的，也有小的。我们学汉语的教室不太大，但很漂亮。我的汉语老师是北京人，她的课非常好。有时我不懂老师的意思，同学们就来帮忙，我很喜欢他们。',
+  'Trường mình có hơn một trăm phòng học, có phòng to, cũng có phòng nhỏ. Phòng học tiếng Trung của bọn mình không lớn lắm nhưng rất đẹp. Cô giáo tiếng Trung của mình là người Bắc Kinh, giờ học của cô rất hay. Có lúc mình không hiểu ý cô, các bạn liền giúp đỡ, mình rất quý các bạn.'),
+ ('中午我和同学们在学校里吃饭，学校的菜很好吃，也不贵。下午没有课的时候，我们去书店看书，有时也去看电影。',
+  'Buổi trưa mình ăn cơm cùng các bạn trong trường, đồ ăn ở trường rất ngon mà cũng không đắt. Buổi chiều khi không có tiết, bọn mình đi hiệu sách đọc sách, có khi cũng đi xem phim.'),
+ ('我已经在这个学校学习一年多了，认识了很多新朋友，也认识了几个外国朋友。我很喜欢我的学校。你们的学校在哪儿？远不远？有多少名学生？有时间就来我们学校看看吧！谢谢大家！',
+  'Mình đã học ở trường này hơn một năm rồi, quen được nhiều bạn mới, cũng quen mấy người bạn nước ngoài. Mình rất thích trường của mình. Trường của các bạn ở đâu? Có xa không? Có bao nhiêu học sinh? Khi nào rảnh thì đến thăm trường mình nhé! Cảm ơn mọi người!')])
+NOI['hsk-2', '3'] = ('我去西安旅游 · Mình đi du lịch Tây An', 'Kể về một chuyến du lịch của em trong 1,5–2 phút.', SN, [
+ ('大家好！今天我想说说我去西安旅游的事。去年我和两个朋友一起去了西安。我们是坐火车去的，在那儿玩了五天。',
+  'Chào cả lớp! Hôm nay mình muốn kể chuyện mình đi du lịch Tây An. Năm ngoái mình cùng hai người bạn đi Tây An. Bọn mình đi bằng tàu hỏa, chơi ở đó năm ngày.'),
+ ('网上有很多人介绍西安，说那里很漂亮，菜也不错。我们看完介绍，就买了火车票。',
+  'Trên mạng có nhiều người giới thiệu Tây An, nói nơi đó rất đẹp, đồ ăn cũng ngon. Xem xong phần giới thiệu, bọn mình mua vé tàu luôn.'),
+ ('到西安的第一天，我们都很累，就休息了半天。晚上我们一起出去吃饭，服务员给我们介绍了几个菜。我吃了很多面条儿和饺子。朋友问我：“你为什么吃这么多？”我说：“这儿的菜太好吃了！”',
+  'Ngày đầu tiên đến Tây An, bọn mình đều rất mệt nên nghỉ nửa ngày. Buổi tối bọn mình cùng ra ngoài ăn, người phục vụ giới thiệu cho mấy món. Mình ăn rất nhiều mì và sủi cảo. Bạn hỏi mình: “Sao cậu ăn nhiều thế?” Mình nói: “Đồ ăn ở đây ngon quá!”'),
+ ('第二天下雨了，朋友说：“今天别坐公交车了，还是打车吧。”我们打车去了一家大书店，我买了两本汉语书。下午我们去商店，我给妈妈买了一件衣服，给爸爸买了一些茶。',
+  'Ngày thứ hai trời mưa, bạn mình nói: “Hôm nay đừng đi xe buýt nữa, đi taxi thì hơn.” Bọn mình đi taxi đến một hiệu sách lớn, mình mua hai quyển sách tiếng Trung. Buổi chiều bọn mình đi cửa hàng, mình mua cho mẹ một bộ quần áo, mua cho bố ít trà.'),
+ ('我们每天早上八点出去，晚上九点多回来。回来后洗洗手，喝喝茶，说说话，非常高兴。回家后，我送妈妈那件衣服，妈妈看了看，说：“真漂亮！”我觉得西安很不错，明年还想再去一次。你们想去哪儿旅游？我们一起去吧！谢谢大家！',
+  'Mỗi ngày bọn mình ra ngoài lúc 8 giờ sáng, hơn 9 giờ tối mới về. Về rồi rửa tay, uống trà, trò chuyện, rất vui. Về đến nhà, mình tặng mẹ bộ quần áo đó, mẹ ngắm rồi nói: “Đẹp thật!” Mình thấy Tây An rất tuyệt, sang năm còn muốn đi lần nữa. Các bạn muốn đi du lịch ở đâu? Chúng mình cùng đi nhé! Cảm ơn mọi người!')])
+NOI['hsk-2', '4'] = ('我喜欢的颜色 · Màu mình thích', 'Nói về màu sắc em thích và một lần đi mua quần áo, 1,5–2 phút.', SN, [
+ ('大家好！今天我想说说我喜欢的颜色。我喜欢绿色，因为我觉得绿色很漂亮。我有很多绿色的东西：绿色的衣服、绿色的杯子，还有一个绿色的书包。',
+  'Chào cả lớp! Hôm nay mình muốn nói về màu sắc mình thích. Mình thích màu xanh lá, vì mình thấy màu xanh lá rất đẹp. Mình có nhiều đồ màu xanh lá: quần áo xanh, cốc xanh, còn có một chiếc cặp sách màu xanh.'),
+ ('上个星期天，我和姐姐一起去商场买衣服。那个商场很大，我们没去过。姐姐看见一家衣服店，说：“这家店的衣服不错，我们进去看看吧。”',
+  'Chủ nhật tuần trước, mình cùng chị gái đi trung tâm thương mại mua quần áo. Trung tâm đó rất lớn, bọn mình chưa từng đến. Chị nhìn thấy một cửa hàng quần áo, nói: “Quần áo ở tiệm này được đấy, mình vào xem đi.”'),
+ ('我想买一条裤子。服务员给我拿了两条，一条是白色的，一条是黑色的。我都试了试，白色的有点儿小，黑色的不大也不小。姐姐说：“黑色的更好看，还是买黑色的吧。”所以我就买了黑色的。',
+  'Mình muốn mua một chiếc quần. Người bán hàng lấy cho mình hai chiếc, một chiếc màu trắng, một chiếc màu đen. Mình thử cả hai, chiếc trắng hơi nhỏ, chiếc đen vừa vặn. Chị nói: “Chiếc đen đẹp hơn, mua chiếc đen đi.” Thế nên mình mua chiếc đen.'),
+ ('姐姐喜欢红色，她买了一件红色的衣服。我没穿过红色的衣服，姐姐就让我试一下。我穿完看了看，觉得红色也很漂亮！因为那件衣服有点儿贵，所以我没买。',
+  'Chị gái thích màu đỏ, chị mua một chiếc áo đỏ. Mình chưa từng mặc áo đỏ, chị bảo mình thử xem. Mình mặc xong ngắm thử, thấy màu đỏ cũng rất đẹp! Vì chiếc áo đó hơi đắt nên mình không mua.'),
+ ('买完东西，我们都很累，就去吃了面条儿，吃完一起坐公交车回家。今天我穿的就是那条新裤子，你们看，好看不好看？你们喜欢什么颜色？为什么喜欢？谢谢大家！',
+  'Mua đồ xong, hai chị em đều rất mệt nên đi ăn mì, ăn xong cùng đi xe buýt về nhà. Hôm nay mình mặc chính là chiếc quần mới đó, các bạn xem có đẹp không? Các bạn thích màu gì? Vì sao lại thích? Cảm ơn mọi người!')])
+NOI['hsk-2', '5'] = ('第一次去中国朋友家 · Lần đầu đến nhà bạn Trung Quốc', 'Kể về lần đầu em đến nhà một người bạn, 1,5–2 phút.', SN, [
+ ('大家好！今天我想跟大家说说我第一次去中国朋友家的事。去年我去北京旅游，住在一家酒店。我的朋友李明家也在北京，他给我打电话说：“星期六来我家吃饭吧！”',
+  'Chào cả lớp! Hôm nay mình muốn kể với mọi người về lần đầu mình đến nhà một người bạn Trung Quốc. Năm ngoái mình đi du lịch Bắc Kinh, ở một khách sạn. Nhà bạn Lý Minh của mình cũng ở Bắc Kinh, bạn ấy gọi điện cho mình nói: “Thứ Bảy đến nhà mình ăn cơm nhé!”'),
+ ('因为我没去过中国朋友的家，所以准备了一些礼物。我给爷爷准备了茶，给奶奶准备了水果，还给李明买了一杯奶茶。',
+  'Vì chưa từng đến nhà bạn Trung Quốc nên mình đã chuẩn bị một ít quà. Mình chuẩn bị trà cho ông, hoa quả cho bà, còn mua cho Lý Minh một cốc trà sữa.'),
+ ('星期六上午，我打车到了他家下面，给他打电话：“我到了，你下来吧。”他说：“你等我一会儿，我现在就下去。”他下来后，我们一起上去了。',
+  'Sáng thứ Bảy, mình đi taxi đến dưới nhà bạn ấy, gọi điện: “Mình đến rồi, cậu xuống đi.” Bạn ấy nói: “Cậu đợi mình một lát, mình xuống ngay đây.” Bạn ấy xuống rồi, bọn mình cùng đi lên.'),
+ ('奶奶看见我，说：“外边冷，快进来！”我说：“爷爷、奶奶好！这是我给你们准备的礼物。”爷爷说：“谢谢你！都十二点了，我们快吃饭吧。”他们做了很多菜，还有饺子，都非常好吃。',
+  'Bà nhìn thấy mình, nói: “Bên ngoài lạnh, mau vào đi cháu!” Mình nói: “Cháu chào ông bà ạ! Đây là quà cháu chuẩn bị cho ông bà.” Ông nói: “Cảm ơn cháu! Đã 12 giờ rồi, chúng ta mau ăn cơm thôi.” Cả nhà nấu rất nhiều món, còn có sủi cảo, món nào cũng rất ngon.'),
+ ('吃完饭，我们一起喝茶、看电视，说了很多话。下午我要回酒店去了，李明送我下去。酒店不远，我是走回去的。那天我有点儿累，但非常高兴。你们去过外国朋友家吗？准备了什么礼物？谢谢大家！',
+  'Ăn xong, mọi người cùng uống trà, xem ti vi, nói rất nhiều chuyện. Buổi chiều mình phải về khách sạn, Lý Minh tiễn mình xuống. Khách sạn không xa, mình đi bộ về. Hôm đó mình hơi mệt nhưng rất vui. Các bạn đã từng đến nhà bạn nước ngoài chưa? Đã chuẩn bị quà gì? Cảm ơn mọi người!')])
+NOI['hsk-2', 'x1'] = ('我去北京旅游 · Mình đi du lịch Bắc Kinh', 'Kể về một chuyến đi của em trong 1,5–2 phút.', SN, [
+ ('大家好！我叫阮文安。今天我想给大家介绍一下我去北京旅游的事。我是上个月去北京的，是和姐姐一起坐飞机去的。我们在北京玩了六天。',
+  'Chào cả lớp! Mình tên là Nguyễn Văn An. Hôm nay mình muốn kể cho mọi người về chuyến du lịch Bắc Kinh của mình. Mình đi Bắc Kinh tháng trước, đi máy bay cùng chị gái. Hai chị em chơi ở Bắc Kinh sáu ngày.'),
+ ('我有一个中国朋友，叫李明，他家在北京。那天他开车来接我们。他问：“你们是第一次来北京吧？”我说：“是啊，我们都是第一次来。”晚上他请我们吃了北京烤鸭。烤鸭真不错，我们都吃完了。',
+  'Mình có một người bạn Trung Quốc tên là Lý Minh, nhà ở Bắc Kinh. Hôm đó bạn ấy lái xe đến đón. Bạn ấy hỏi: “Hai người lần đầu đến Bắc Kinh phải không?” Mình nói: “Đúng thế, bọn mình đều lần đầu đến.” Buổi tối bạn ấy mời ăn vịt quay Bắc Kinh. Vịt quay ngon thật, bọn mình ăn hết sạch.'),
+ ('第二天，我们想去北京大学看看。李明说：“坐公交车要一个多小时，太累了，你们还是打车去吧。”我们就打车去了。北京大学很大，有四万多名学生，外国学生也很多。我们看了看教室，还去书店买了两本汉语书。',
+  'Ngày thứ hai, bọn mình muốn đến xem Đại học Bắc Kinh. Lý Minh nói: “Đi xe buýt mất hơn một tiếng, mệt lắm, hai người đi taxi thì hơn.” Thế là bọn mình đi taxi. Đại học Bắc Kinh rất rộng, có hơn bốn vạn sinh viên, sinh viên nước ngoài cũng rất nhiều. Bọn mình xem các phòng học, còn đến hiệu sách mua hai quyển sách tiếng Trung.'),
+ ('我们每天早上八点出去，晚上回来后洗洗手，喝喝茶，看看电视。有时电视里说的话我们不懂，就在网上看一下意思。',
+  'Mỗi ngày bọn mình ra ngoài lúc 8 giờ sáng, tối về rửa tay, uống trà, xem ti vi. Có lúc không hiểu lời nói trên ti vi, bọn mình lên mạng xem nghĩa.'),
+ ('回家那天，李明送我们一些北京的茶，还让我们明年再来。我觉得北京很漂亮，北京人也很好。你们想去北京旅游吗？那我们一起去吧！谢谢大家！',
+  'Hôm về, Lý Minh tặng bọn mình ít trà Bắc Kinh, còn bảo sang năm lại đến. Mình thấy Bắc Kinh rất đẹp, người Bắc Kinh cũng rất tốt. Các bạn có muốn đi du lịch Bắc Kinh không? Vậy chúng mình cùng đi nhé! Cảm ơn mọi người!')])
+NOI['hsk-2', 'x2'] = ('爷爷的生日 · Sinh nhật ông', 'Kể về một ngày đặc biệt của em trong 1,5–2 phút.', SN, [
+ ('大家好！今天我想跟大家说说上个星期六的事。那天是我爷爷的生日，他今年八十岁了。爷爷家有点儿远，所以我们早早就起床了。',
+  'Chào cả lớp! Hôm nay mình muốn kể với mọi người chuyện thứ Bảy tuần trước. Hôm đó là sinh nhật ông mình, năm nay ông 80 tuổi rồi. Nhà ông hơi xa nên cả nhà mình dậy từ rất sớm.'),
+ ('上午，我们去商场给爷爷买礼物。妈妈看见一条黑色的裤子，说：“爷爷喜欢黑色的，就买这条吧。”姐姐买了一个大大的蛋糕。因为我喜欢画画，所以我的礼物是自己画的画。',
+  'Buổi sáng, cả nhà đến trung tâm thương mại mua quà cho ông. Mẹ nhìn thấy một chiếc quần màu đen, nói: “Ông thích màu đen, mua chiếc này đi.” Chị gái mua một chiếc bánh kem thật to. Vì mình thích vẽ nên quà của mình là bức tranh tự vẽ.'),
+ ('我们到爷爷家的时候，都十一点了。我在下面给爷爷打电话，爷爷说：“快上来吧，奶奶已经做好饭了！”我们高高兴兴地上去了。',
+  'Khi cả nhà đến nhà ông thì đã 11 giờ rồi. Mình ở dưới gọi điện cho ông, ông nói: “Mau lên đây, bà nấu xong cơm rồi!” Cả nhà vui vẻ đi lên.'),
+ ('奶奶准备了很多菜，有鱼啊、肉啊、饺子什么的，还有长长的面条儿。我对爷爷说：“爷爷，生日快乐！这是我送您的礼物，您打开看看。”爷爷打开后，高兴地说：“画的是我和奶奶啊！真漂亮，谢谢你！”',
+  'Bà chuẩn bị rất nhiều món, nào là cá, thịt, sủi cảo…, còn có mì sợi dài thật dài. Mình nói với ông: “Ông ơi, chúc mừng sinh nhật ông! Đây là quà cháu tặng ông, ông mở ra xem ạ.” Ông mở ra, vui mừng nói: “Cháu vẽ ông và bà à! Đẹp thật, cảm ơn cháu!”'),
+ ('吃完饭，我们一起吃蛋糕、喝茶、说话。下午爷爷有点儿累，就舒舒服服地睡了一会儿。晚上八点多，我们回家去了。那天大家都很快乐。你们给爷爷、奶奶过过生日吗？送了什么礼物？谢谢大家！',
+  'Ăn cơm xong, cả nhà cùng ăn bánh kem, uống trà, trò chuyện. Buổi chiều ông hơi mệt nên ngủ một lát thật thoải mái. Hơn 8 giờ tối, nhà mình ra về. Hôm đó mọi người đều rất vui. Các bạn đã từng tổ chức sinh nhật cho ông bà chưa? Đã tặng quà gì? Cảm ơn mọi người!')])
+# HSK 1 Bài 2–7: giữ nguyên lời bài cũ, ghép thành đoạn văn
+NOI['hsk-1', '2'] = ('自我介绍 · Tự giới thiệu', 'Tự giới thiệu bản thân với cả lớp (thay tên của em).', 'Luyện nói · 自我介绍', [
+ ('老师好！同学们好！我叫阮文安。我是学生，我不是老师。王一飞是老师。', 'Em chào cô! Chào các bạn! Mình tên là Nguyễn Văn An. Mình là học sinh, mình không phải giáo viên. Vương Nhất Phi là cô giáo.'),
+ ('陈天中是学生，安妮也是学生。很高兴认识你们！同学们，我们再见！谢谢大家！', 'Trần Thiên Trung là học sinh, Annie cũng là học sinh. Rất vui được làm quen với các bạn! Các bạn ơi, chúng ta tạm biệt nhé! Cảm ơn mọi người!')])
+NOI['hsk-1', '3'] = ('我和我的同学 · Mình và bạn học', 'Giới thiệu bản thân và các bạn, rồi trình bày trước lớp.', 'Luyện nói · 课堂活动', [
+ ('大家好！我叫阮文安。我是越南人，我是学生。这是我的中文老师，王老师。王老师是中国人。她工作很忙。', 'Chào mọi người! Mình tên là Nguyễn Văn An. Mình là người Việt Nam, mình là học sinh. Đây là cô giáo tiếng Trung của mình, cô Vương. Cô Vương là người Trung Quốc. Công việc của cô rất bận.'),
+ ('这是白家月，她是我同学。白家月是法国人。她的中文老师也是王老师。', 'Đây là Bạch Gia Nguyệt, bạn ấy là bạn học của mình. Bạch Gia Nguyệt là người Pháp. Cô giáo tiếng Trung của bạn ấy cũng là cô Vương.'),
+ ('这是我姐姐。姐姐工作不太忙。我很想她。认识你们，我很高兴！', 'Đây là chị gái mình. Công việc của chị không bận lắm. Mình rất nhớ chị. Được làm quen với các bạn, mình rất vui!')])
+NOI['hsk-1', '5'] = ('我的星期天 · Chủ nhật của tôi', 'Kể về ngày Chủ nhật của em: ngày tháng, việc nhà, món ăn, đồ em thích.', SN, [
+ ('今天是九月八号，星期天。今天我休息，我不忙。我家有四口人：爸爸、妈妈、姐姐和我。星期天，爸爸妈妈也休息。', 'Hôm nay là Chủ nhật, ngày 8 tháng 9. Hôm nay tôi được nghỉ, tôi không bận. Nhà tôi có bốn người: bố, mẹ, chị gái và tôi. Chủ nhật bố mẹ cũng được nghỉ.'),
+ ('我妈妈会做很多菜。她会做面条儿，也会做饺子。我姐姐不会做饭。我会做一些菜。星期天我也做饭。', 'Mẹ tôi biết nấu rất nhiều món. Mẹ biết nấu mì, cũng biết làm sủi cảo. Chị gái tôi không biết nấu ăn. Tôi biết nấu một vài món. Chủ nhật tôi cũng nấu ăn.'),
+ ('我有一个新电脑。它真好看，我很喜欢它。我很喜欢星期天！', 'Tôi có một chiếc máy tính mới. Nó đẹp thật, tôi rất thích nó. Tôi rất thích ngày Chủ nhật!')])
+NOI['hsk-1', '6'] = ('明天是星期天 · Mai là Chủ nhật', 'Kể về ngày Chủ nhật của em: đi đâu, mua gì, ăn gì, đi bằng gì.', SN, [
+ ('明天是星期天，我休息。我想去超市买东西。我想买些牛奶，也想买一些菜。我坐出租车去超市。', 'Ngày mai là Chủ nhật, tôi được nghỉ. Tôi muốn đi siêu thị mua đồ. Tôi muốn mua ít sữa, cũng muốn mua một ít rau. Tôi đi taxi đến siêu thị.'),
+ ('星期天，我和爸爸妈妈去西安饭店吃晚饭。那边的包子非常好吃。妈妈很喜欢吃包子。我不想吃包子，我想吃米饭和菜。爸爸想吃面条儿。', 'Chủ nhật, tôi và bố mẹ đến nhà hàng Tây An ăn tối. Bánh bao ở đó rất ngon. Mẹ rất thích ăn bánh bao. Tôi không muốn ăn bánh bao, tôi muốn ăn cơm và thức ăn. Bố muốn ăn mì.'),
+ ('我们怎么去？我们坐出租车去。我很喜欢星期天！', 'Chúng tôi đi bằng cách nào? Chúng tôi đi taxi. Tôi rất thích ngày Chủ nhật!')])
+NOI['hsk-1', '7'] = ('我的一天 · Một ngày của tôi', 'Kể về một ngày của em: mấy giờ làm gì, ở đâu.', SN, [
+ ('今天星期一，我很忙。早上八点，我去上课。我上午八点半有课，十一点半下课。十二点，我和同学去吃面条儿。', 'Hôm nay thứ Hai, tôi rất bận. 8 giờ sáng, tôi đi học. Tôi có tiết lúc 8 rưỡi sáng, 11 rưỡi tan học. 12 giờ, tôi và bạn học đi ăn mì.'),
+ ('下午两点，我还有课呢。我们四点半下课。下课后，我去超市买些牛奶。', '2 giờ chiều, tôi còn có tiết đấy. Chúng tôi tan học lúc 4 rưỡi. Tan học xong, tôi đi siêu thị mua ít sữa.'),
+ ('晚上六点，我在家里吃晚饭。妈妈做的菜非常好吃。晚上七点半，我和姐姐去电影院看电影。我们坐出租车去。晚上十点，我休息。', '6 giờ tối, tôi ăn tối ở nhà. Món mẹ nấu rất ngon. 7 rưỡi tối, tôi và chị gái đi rạp xem phim. Chúng tôi đi taxi. 10 giờ tối, tôi nghỉ ngơi.')])
+NOI['hsk-1', '15'] = ('我想去北京 · Mình muốn đi Bắc Kinh', 'Nói về một chuyến đi và nơi em muốn đến, khoảng 1 phút.', SN, [
+ ('大家好！我叫阮文安，是一个大学生。我爱学汉语，也爱吃中国菜。', 'Chào mọi người! Mình tên là Nguyễn Văn An, là sinh viên. Mình thích học tiếng Trung, cũng thích ăn món Trung Quốc.'),
+ ('去年我和家人坐飞机去了西安，要四个小时。西安非常好玩儿，那儿的面条儿很好吃，也不贵。我们在西安住了五天，买了很多东西。', 'Năm ngoái mình và gia đình đi máy bay đến Tây An, mất bốn tiếng. Tây An rất vui, mì ở đó rất ngon, cũng không đắt. Chúng mình ở Tây An năm ngày, mua rất nhiều đồ.'),
+ ('今年我想去北京，还想看一下大兴机场。我有一个中国朋友，他家人都住在北京。他对我说：“你来吧，我去机场接你，你可以住我家。”', 'Năm nay mình muốn đi Bắc Kinh, còn muốn ngắm sân bay Đại Hưng. Mình có một người bạn Trung Quốc, người nhà bạn ấy đều ở Bắc Kinh. Bạn ấy nói với mình: “Cậu đến đi, mình ra sân bay đón, cậu có thể ở nhà mình.”'),
+ ('太好了！那我们大兴机场见！你们今年有时间吗？想去哪儿？', 'Tuyệt quá! Vậy hẹn gặp ở sân bay Đại Hưng! Năm nay các bạn có thời gian không? Muốn đi đâu?')])

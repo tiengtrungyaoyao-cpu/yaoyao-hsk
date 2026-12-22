@@ -78,7 +78,7 @@ out.append(pair_slide(*LN, 'Hai người một nhóm, hỏi bạn năm ngoái đ
 out.append(pair_slide(*LN, 'Hai người một nhóm, hỏi đi lại mất bao lâu:', '去……要几个小时？ / 你怎么去？', '你坐飞机去要几个小时？——要四个小时。', 'Bạn đi máy bay mất mấy tiếng? — Mất bốn tiếng.'))
 out.append(pair_slide('Luyện nói · 课堂活动', 'Đóng vai · 角色扮演', 'Ba người một nhóm: Lý Văn mời Trần Thiên Trung, Bạch Gia Nguyệt đến nhà cùng nấu món Trung Quốc:', '有时间吗？ · 来我家吧。', '你们星期六有时间吗？——有，我也有时间。', 'Thứ Bảy các bạn có thời gian không? — Có, mình cũng có.'))
 DOAN = [('大家好！我叫阮文安，是一个大学生。我爱学汉语，也爱吃中国菜。', 'Chào mọi người! Mình tên là Nguyễn Văn An, là sinh viên. Mình thích học tiếng Trung, cũng thích ăn món Trung Quốc.'),
-        ('去年我和家人坐飞机去了西安，要四个小时。西安非常好玩儿，那儿的面条儿很好吃，还很便宜。我们在西安住了五天，买了很多东西。', 'Năm ngoái mình và gia đình đi máy bay đến Tây An, mất bốn tiếng. Tây An rất vui, mì ở đó rất ngon, lại còn rẻ. Chúng mình ở Tây An năm ngày, mua rất nhiều đồ.'),
+        ('去年我和家人坐飞机去了西安，要四个小时。西安非常好玩儿，那儿的面条儿很好吃，也不贵。我们在西安住了五天，买了很多东西。', 'Năm ngoái mình và gia đình đi máy bay đến Tây An, mất bốn tiếng. Tây An rất vui, mì ở đó rất ngon, cũng không đắt. Chúng mình ở Tây An năm ngày, mua rất nhiều đồ.'),
         ('今年我想去北京，还想看一下大兴机场。我有一个中国朋友，他家人都住在北京。他对我说：“你来吧，我去机场接你，你可以住我家。”', 'Năm nay mình muốn đi Bắc Kinh, còn muốn ngắm sân bay Đại Hưng. Mình có một người bạn Trung Quốc, người nhà bạn ấy đều ở Bắc Kinh. Bạn ấy nói với mình: “Cậu đến đi, mình ra sân bay đón, cậu có thể ở nhà mình.”'),
         ('太好了！那我们大兴机场见！你们今年有时间吗？想去哪儿？', 'Tuyệt quá! Vậy hẹn gặp ở sân bay Đại Hưng! Năm nay các bạn có thời gian không? Muốn đi đâu?')]
 kiem_noi([z for z, _ in DOAN], ('阮文安',))
