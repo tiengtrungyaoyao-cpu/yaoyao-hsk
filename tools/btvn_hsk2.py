@@ -30,6 +30,22 @@ def crop(key, page, box, name):
     return f'media/{key}/bt/{name}.webp'
 
 
+WB = '/mnt/user-data/uploads/HSK2/FILE SÁCH HSK2/New HSK Course Workbook 2 (HSK3.0).pdf'  # bản tiếng Anh: cùng câu, cùng tranh, NÉT và tươi màu hơn bản Việt
+
+
+def crop_net(key, trang_in, box, name, pdf=WB, lech=2, xoay=0, thu_muc='bt/'):
+    """cắt tranh từ ảnh gốc nhúng trong bản SBT/sách nét nhất (cô chốt 22/12/2026: lấy ảnh nét nhất nhưng phải đúng với sách).
+    box theo tỉ lệ 0–1 của trang; trang PDF = trang in + lech (SBT tiếng Anh +2; sách 新HSK2教程.pdf +16, xoay 180 khi trang bị ngược)."""
+    os.makedirs(TMP, exist_ok=True); d = C + f'media/{key}/{thu_muc}'; os.makedirs(d, exist_ok=True)
+    pre = TMP + f'net-{os.path.basename(pdf)[:6]}-{trang_in}'
+    if not os.path.exists(pre + '-000.jpg'): subprocess.run(['pdfimages', '-all', '-f', str(trang_in + lech), '-l', str(trang_in + lech), pdf, pre], check=True)
+    im = Image.open(pre + '-000.jpg').convert('RGB')
+    if xoay: im = im.rotate(xoay)
+    w, h = im.size
+    im = im.crop((int(box[0] * w), int(box[1] * h), int(box[2] * w), int(box[3] * h))); im.thumbnail((1500, 1500))
+    im.save(d + name + '.webp', quality=88)
+    return f'media/{key}/{thu_muc}{name}.webp'
+
 # ---------------- âm ----------------
 _rec = None
 def _asr():

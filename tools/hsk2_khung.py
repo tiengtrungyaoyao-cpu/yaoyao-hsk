@@ -761,13 +761,41 @@ def pic_fill(title, label, ins, items):
     return s
 
 
+def pic_fill_ngang(title, label, ins, items):
+    """看图说话 tranh NGANG (2×2) bố cục như sách: tranh to ở trên, câu có chỗ trống ở dưới. items như pic_fill; '|' ở vị trí đáp án = xuống dòng."""
+    s = base(title, 'sc', tabs=False); instr(s, label, ins, y=16.0)
+    W, H, G, sz, lh = 45.0, 34.6, 1.6, 24.0, 6.2
+    for k, it in enumerate(items):
+        r, c = divmod(k, 2); x = 4.2 + c * (W + G); y = 24.4 + r * (H + 1.0)
+        s['els'].append(BOX(x, y, W, H, CREAM, '#e6d3a6', 0.06, n='Khung tranh'))
+        s['els'].append(IMG(M + it[0], x + 1.0, y + 0.9, W - 2.0, 20.0, n='Tranh'))
+        segs = list(it[1:]); rows = [[]]
+        for j, t in enumerate(segs):
+            if j % 2 and t == '|': rows.append([]); continue
+            if t: rows[-1].append((t, j % 2 == 1))
+        yy = y + 21.2 + (H - 21.2 - len(rows) * lh) / 2
+        for row in rows:
+            wd = [max(X(tw(t, sz)) + 2.5, 7.5) if a else X(tw(t, sz)) + 0.3 for t, a in row]
+            xx = x + (W - sum(wd)) / 2 if len(rows) == 1 else x + 2.0
+            for (t, a), w in zip(row, wd):
+                if a:
+                    s['els'].append(LINE(xx, yy + 5.7, w, BROWN, 'Chỗ trống'))
+                    e = T(xx, yy, w, lh, [[run(t, sz, RED, 'KaiTi')]], al='ctr', hid=True, wrap=False, n='Đáp án')
+                    s['els'].append(e); s['steps'].append(show(e['id']))
+                else: s['els'].append(T(xx, yy, w, lh, [[run(t, sz, INK, 'KaiTi')]], wrap=False))
+                xx += w
+            yy += lh
+    return s
+
+
 def ext_cards(title, items):
     s = base(title, 'sc'); n = len(items); G_ = 3.2; W_ = min(28.0, (94.0 - (n - 1) * G_) / n); H_ = 62.0
+    hsz = min([42.0] + [(W_ - 2) * 9.6 / tw(h, 1) for h, *_ in items])  # chữ dài (打高尔夫球) không tràn thẻ, cỡ đều nhau
     for k, (h, p, m, f) in enumerate(items):
         x = (100 - n * W_ - (n - 1) * G_) / 2 + k * (W_ + G_); y = 20.0
         s['els'] += [BOX(x + 0.5, y + 0.9, W_, H_, LGOLD, None, 0.08, n='Bóng'), BOX(x, y, W_, H_, CREAM, '#e6d3a6', 0.08, n='Thẻ'),
                      IMG(M + f, x + 2, y + 2.5, W_ - 4, H_ * 0.52, n='Ảnh ' + h)]
-        t = T(x, y + H_ * 0.58, W_, H_ * 0.4, [[run(h, 42.0, INK, 'KaiTi', b=1)], [run(p, 24.0, BROWN2, 'Calibri')], [run(m, 21.0, INK, 'Calibri')]], al='ctr', hid=True)
+        t = T(x, y + H_ * 0.58, W_, H_ * 0.4, [[run(h, round(hsz, 1), INK, 'KaiTi', b=1)], [run(p, fit_sz(p, 24.0, W_ - 1.5, 15), BROWN2, 'Calibri')], [run(m, fit_sz(m, 21.0, W_ - 1.5, 14), INK, 'Calibri')]], al='ctr', hid=True)
         s['els'].append(t); s['steps'].append(show(t['id']))
     return s
 

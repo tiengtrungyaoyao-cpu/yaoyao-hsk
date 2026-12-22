@@ -191,9 +191,9 @@ out.append(passage('Đọc to · Bài khóa 4', *BK4[:2], BK4[2], BK4[3], P4))
 out.append(fill_multi('Bài tập tổng hợp · 综合练习', '选词填空', 'Chọn từ thích hợp điền vào chỗ trống.', ['跑步', '运动', '从', '开始', '游泳'],
                       [['你看过她', '游泳', '吗？游得怎么样？'], ['我们9点', '开始', '上课，你别来晚了。'], ['你', '跑步', '跑得快不快？我想跟你一起去运动。'],
                        ['A：你喜欢什么', '运动', '？　B：足球、篮球什么的都喜欢。'], ['A：你喜欢学中文吗？', '|', 'B：喜欢，我', '从', '8岁就开始学中文了。']]))
-out.append(pic_fill('Bài tập tổng hợp · 综合练习', '看图说话', 'Dùng từ và điểm ngữ pháp của bài, miêu tả các tranh (bấm để xem gợi ý).',
+out.append(pic_fill_ngang('Bài tập tổng hợp · 综合练习', '看图说话', 'Dùng từ và điểm ngữ pháp của bài, miêu tả các tranh (bấm để xem gợi ý).',
                     [('mt-1.webp', '她喜欢画画，', '画得很好', '。'), ('mt-2.webp', '她', '一', '有时间就', '去游泳', '。'),
-                     ('mt-3.webp', '我的', '爱好', '是唱歌，一有时间我就去唱歌。'), ('mt-4.webp', '你们', '从', '这里', '往', '前走，那边更漂亮。')]))
+                     ('mt-3.webp', '我的', '爱好', '是唱歌，一有时间', '|', '我就去唱歌。'), ('mt-4.webp', '你们', '从', '这里', '往', '前', '|', '走，那边更漂亮。')]))
 out.append(pair_slide('Luyện tập bài khóa', 'Luyện nói theo cặp', 'Phân vai đọc to hội thoại: A 陈天中 · B 安妮',
                       'Hai người một nhóm, nói xem tan học xong các em làm gì:', '我一下课就去打篮球。', 'Mình vừa tan học là đi chơi bóng rổ.'))
 out.append(pair_slide('Luyện tập bài khóa', 'Luyện nói theo cặp', 'Phân vai: A 安妮 · B 陈天中',
@@ -237,6 +237,14 @@ out.append(compound_slide('Mở rộng từ · 字词拓展', '“衣服”中�
                            (('画', 'huà'), ('老师', 'lǎoshī'), ('画师', 'huàshī', 'hoạ sĩ'))]))
 out.append(fill_slide('Mở rộng từ · 字词拓展', '做一做', 'Dùng từ mới vừa học hoàn thành câu.', ['鱼肉', '运动服', '画师'],
                       [('今天吃', '鱼肉', '饺子，好不好？'), ('我认识那个', '画师', '。'), ('这是姐姐新买的', '运动服', '。')]))
+# từ vựng mở rộng theo chủ đề: các môn bóng (danh sách + tranh theo PPT Boya Bài 24 slide 20–22 của cô)
+out.append(ext_cards('Từ vựng mở rộng · 球类运动 (1)', [('踢足球', 'tī zúqiú', 'đá bóng', 'mr-zuqiu.webp'), ('打篮球', 'dǎ lánqiú', 'chơi bóng rổ', 'mr-lanqiu.webp'),
+                                                  ('打羽毛球', 'dǎ yǔmáoqiú', 'chơi cầu lông', 'mr-yumaoqiu.webp'), ('打网球', 'dǎ wǎngqiú', 'chơi quần vợt', 'mr-wangqiu.webp')]))
+out.append(ext_cards('Từ vựng mở rộng · 球类运动 (2)', [('打乒乓球', 'dǎ pīngpāngqiú', 'chơi bóng bàn', 'mr-pingpangqiu.webp'), ('打排球', 'dǎ páiqiú', 'chơi bóng chuyền', 'mr-paiqiu.webp'),
+                                                  ('打高尔夫球', "dǎ gāo'ěrfūqiú", 'chơi gôn', 'mr-gaoerfuqiu.webp'), ('打匹克球', 'dǎ pǐkèqiú', 'chơi pickleball', 'mr-pikeqiu.webp')]))
+out.append(speak_slide('Từ vựng mở rộng · 说一说', 'Câu mẫu', 'Dùng các môn bóng vừa học, hỏi đáp với bạn.',
+                       [('你会打羽毛球吗？', 'Bạn biết chơi cầu lông không?'), ('会，但我打得不太好。', 'Biết, nhưng mình chơi không giỏi lắm.'),
+                        ('你乒乓球打得怎么样？', 'Bạn chơi bóng bàn thế nào?'), ('打得还可以，我一有时间就去打。', 'Cũng tàm tạm, hễ có thời gian là mình đi chơi.')], rh=13.0, y0=27.0))
 # 9. tổng kết, 生词表, BTVN, tạm biệt
 out.append(tong_ket(TM1 + TM2, TM3 + TM4, [('一……就……', '你怎么一下课就往外跑？'), ('V + 得 + Adj', '我踢得还可以。'),
                                           ('(V) + O + V + 得 + Adj', '他篮球打得很好。')], 'Phần 1', 'Phần 2', ' '))
