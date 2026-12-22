@@ -621,15 +621,15 @@ def tap_viet(chars):
 
 def vocab_table(title, words, start):
     s = base(title, 'sc')
-    n = len(words); half = (n + 1) // 2
+    n = len(words); half = (n + 1) // 2; rh = min(6.6, 72.0 / half)
     for col in range(2):
         part = words[col * half:(col + 1) * half]
         x0 = 8.0 + col * 44.0
         for k, h in enumerate(part):
-            y = 18.0 + k * 6.6
+            y = 18.0 + k * rh
             for (dx, w, t, f, sz, al) in ((0, 6.0, str(start + col * half + k), 'Calibri', 20.0, 'ctr'), (6.0, 14.0, h, 'KaiTi', 28.0, 'l'), (20.0, 18.0, V[h][0], 'Calibri', 20.0, 'l')):
-                s['els'].append(BOX(x0 + dx, y, w, 6.6, '#ffffff' if k % 2 else CREAM, '#d9c08a', 0.0, n='Ô bảng', lw=0.1))
-                s['els'].append(T(x0 + dx + 0.8, y, w - 1.0, 6.6, [[run(t, sz, INK, f)]], al=al, wrap=False))
+                s['els'].append(BOX(x0 + dx, y, w, rh, '#ffffff' if k % 2 else CREAM, '#d9c08a', 0.0, n='Ô bảng', lw=0.1))
+                s['els'].append(T(x0 + dx + 0.8, y, w - 1.0, rh, [[run(t, sz, INK, f)]], al=al, wrap=False))
     return s
 
 
@@ -1018,7 +1018,8 @@ def tong_ket(g1, g2, grams, lab1='Phần 1', lab2='Phần 2', proper=' '):
         elif t in rep:
             set_text(e, rep[t])
             if t in [k[0] for k in keys]:  # công thức: đậm, đỏ
-                for r in e['tx']['p'][0]['runs']: r.update(c=RED, b=1)
+                z = fit_sz(rep[t], e['tx']['p'][0]['runs'][0]['sz'], e['w'] - 2.5, 14)
+                for r in e['tx']['p'][0]['runs']: r.update(c=RED, b=1, sz=min(r['sz'], z))
         elif t == 'Bài khóa 1': set_text(e, lab1)
         elif t == 'Bài khóa 2': set_text(e, lab2)
     return s

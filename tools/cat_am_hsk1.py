@@ -55,19 +55,38 @@ class CatAm:
             print(f'  {k}-{j} {t0:.2f}-{t1:.2f}', 'OK' if g > .92 else f'?? {l} ← {got}')
         cb.whole(self.n, f'{self.src}/{f}.mp3', f'{k}-all')
 
-    def tu(self, f, k, words, thu=None):
-        """bảng 生词: mỗi từ đọc 2 lần; chọn lần đọc nhận dạng đúng (ưu tiên lần 2)"""
-        x = self.load(f); n = len(words); S = None
-        for thr in (0.010, 0.014, 0.02, 0.007, 0.03):
-            for gap in (0.45, 0.4, 0.35, 0.3, 0.26, 0.22, 0.18, 0.15, 0.12, 0.1):
-                c = self.doan(x, thr, gap)
-                if len(c) == 2 * n: S = c; break
-            if S: break
-        if not S: print(f'!! {f}: không tách được {2 * n} đoạn', [len(self.doan(x, 0.012, g)) for g in (.45, .35, .25, .15)]); return
+    def tu(self, f, k, words):
+        """bảng 生词: mỗi từ đọc 2 lần; ghép đoạn âm với từng lần đọc bằng quy hoạch động (được bỏ đoạn thừa), thử nhiều độ mịn, lấy cách khớp nhất"""
+        x = self.load(f); n = len(words); T2 = [w for w, _ in words for _ in (0, 1)]; best = None; cache = {}
+        def ng(a, b):
+            if (a, b) not in cache: cache[(a, b)] = self.nghe(x[int(a * 16000):int(b * 16000)])
+            return cache[(a, b)]
+        for gap in (0.45, 0.35, 0.28, 0.22, 0.16, 0.12):
+            S = self.doan(x, 0.012, gap); m = len(S)
+            if not 2 * n <= m <= 5 * n: continue
+            D = [[-1e9] * (m + 1) for _ in range(2 * n + 1)]; B = [[None] * (m + 1) for _ in range(2 * n + 1)]
+            for b in range(m + 1): D[0][b] = -0.3 * b
+            for j in range(1, 2 * n + 1):
+                for b in range(j, m + 1):
+                    v = D[j][b - 1] - 0.3
+                    if v > D[j][b]: D[j][b] = v; B[j][b] = ('bo', b - 1)
+                    for a in range(max(j - 1, b - 3), b):
+                        if S[b - 1][1] - S[a][0] > 0.55 + 0.42 * len(T2[j - 1]): continue
+                        g = giong(ng(S[a][0], S[b - 1][1]), T2[j - 1]); v = D[j - 1][a] + g + 0.05
+                        if v > D[j][b]: D[j][b] = v; B[j][b] = ('lay', a)
+            if D[2 * n][m] < -1e8: continue
+            if best is None or D[2 * n][m] > best[0] + 0.01:
+                b = m; R = []
+                j = 2 * n
+                while j:
+                    t, a = B[j][b]
+                    if t == 'lay': R.append((S[a][0], S[b - 1][1])); j -= 1
+                    b = a
+                best = (D[2 * n][m], R[::-1])
+        if not best: print(f'!! {f}: không ghép được'); return
         for j, (w, key) in enumerate(words):
             c = []
-            for (a, b), uu in ((S[2 * j + 1], .05), (S[2 * j], 0)):
-                t = self.nghe(x[int(a * 16000):int(b * 16000)]); c.append((giong(t, w) + uu, a, b, t))
-            g, a, b, t = max(c); cb.cut(self.n, f'{self.src}/{f}.mp3', a, b, 'w-' + key, 0.12)
-            print(f'  w-{key} {w} {a:.2f}-{b:.2f}', 'OK' if g > .9 else f'? nghe: {[q[3] for q in c]}')
+            for (a, b), uu in ((best[1][2 * j + 1], .05), (best[1][2 * j], 0)): t = ng(a, b); c.append((giong(t, w) + uu, a, b, t))
+            g, a, b, t = max(c); cb.cut(self.n, f'{self.src}/{f}.mp3', a, b, 'w-' + key, 0.1)
+            print(f'  w-{key} {w} {a:.2f}-{b:.2f}', 'OK' if g > .9 else f'? nghe: {[q[3] for q in c]} {[(q[1], q[2]) for q in c]}')
         cb.whole(self.n, f'{self.src}/{f}.mp3', k)

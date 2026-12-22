@@ -65,7 +65,7 @@ def ket(SACHS, proper, grams, btvn, ke):
     """tổng kết → 生词表 → BTVN → tạm biệt"""
     a = SACHS[0] + SACHS[1]; allw = list(proper) + sum(SACHS, [])
     r = [tong_ket(a, SACHS[2], grams, 'Bài khóa 1–2', 'Bài khóa 3', ' · '.join(proper) or ' ')]
-    per = 18; n = (len(allw) + per - 1) // per
+    per = 24; n = (len(allw) + per - 1) // per
     for i in range(n): r.append(vocab_table(f'生词表 · Tổng hợp từ vựng ({i + 1}/{n})' if n > 1 else '生词表 · Tổng hợp từ vựng', allw[i * per:(i + 1) * per], i * per + 1))
     r.append(btvn_slide(['★ Bài tập bắt buộc', '1.  Làm bài ở gian Thanh Đăng (BTVN) trên web', f'2.  Làm SBT Bài {KEY}, chụp ảnh nộp Google Classroom', '3.  ' + btvn[0], '☆ Bài tập khuyến khích', '1.  Chơi các trò ở gian Du Nghệ Uyển', '2.  ' + btvn[1]]))
     r.append(tam_biet(f'Tan học! Hẹn gặp lại cả lớp ở Bài {ke}')); return r
