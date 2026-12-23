@@ -77,6 +77,9 @@ for f, *ns in (('s004-1', 'ws-toufa'), ('s004-2', 'ws-zhaopian'), ('s004-3', 'ws
                ('s046-2', 'h-zhan'), ('s047-3', 'h-zhongjian'), ('s049-3', 'h-toufa'), ('s062-3', 'h-bujian'), ('s064-3', 'h-bangzhu'), ('s065-3', 'h-zhaopian')):
     for n in ns: cam(f, n)
 cam('s004-5', 'ws-xinglixiang', (0, .33, 1, 1)); cam('s004-5', 'h-dai', (0, .33, 1, 1)); cam('s004-6', 'ws-huzhao', (0, .2, 1, 1)); cam('s041-2', 'h-nianqing', (.47, .05, 1, .95)); cam('s022-2', 'h-vali', (.13, .3, .6, 1))
+# từ vựng mở rộng ngoại hình (胖: PPT bản cam Bài 8 slide 14, tách ở b1h3/cam8)
+for f, n, k in (('s004-4', 'gezigao', (.48, .15, .8, 1)), ('s004-4', 'geziai', (.2, .15, .52, 1)), ('s041-2', 'shuai', (.5, .06, .86, .7)), ('s006-3', 'changfa', (.52, .05, .86, .8)), ('s004-1', 'juanfa', (0, .05, 1, .85)), ('s015-2', 'yanjing', (.2, 0, .85, .42)), ('../cam8/s014-2', 'pang', (0, 0, .8, 1))): cam(f, 'mr-' + n, k)
+shutil.copy(H1 + 'media/6/h-hao.webp', D + 'mr-duanfa.webp')
 
 
 # ---- hình vẽ đơn giản: thước 1 mét ----

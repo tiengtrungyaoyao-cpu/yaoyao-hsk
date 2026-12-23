@@ -1,5 +1,5 @@
 """HSK 3 · Bài 1 · 我们去机场接你们 — dựng Giảng Đường theo FORM CHUẨN HSK 2 (khung tools/hsk2_khung.py, quy định 21–22/12/2026).
-Nguồn: sách tr.001–009, PPT bản cam NXB `《新HSK教程3》第1课.pptx` (ảnh, ví dụ, thứ tự từ = sách), âm sách 01-1…01-8. Chưa có SBT HSK 3 → chưa có 字词拓展, BTVN; bộ thủ/tập viết tạm soạn.
+Nguồn: sách tr.001–009, PPT bản cam NXB `《新HSK教程3》第1课.pptx` (ảnh, ví dụ, thứ tự từ = sách), âm sách 01-1…01-8. Từ 23/12/2026 Giảng Đường không lấy nội dung SBT (bộ thủ, tập viết, 字词拓展).
 Không phiên âm ở ví dụ/bài luyện tập (như HSK 2). Chạy: python3 tools/chuan_bi_hsk3_bai1.py && python3 tools/dung_slides_hsk3_bai1.py && python3 tools/bai_noi.py hsk-3 1"""
 import os
 os.environ['YY_KEY'] = '1'; os.environ['YY_BOOK_DIR'] = 'content/hsk-3'
@@ -238,8 +238,11 @@ out.append(fill_multi('Ngữ pháp · 语法 · 多项定语', '完成句子', '
                       [['那本', '我昨天新买', '的书是我最喜欢的。'], ['A：哪个人是你男朋友？', '|', 'B：', '那个穿着白衣服的高个子的人', '。'], ['A：你们上课的楼在哪儿？', '|', 'B：在', '前面那个很高的白色', '的楼后面。']], grammar=True))
 out.append(order_slide('Ngữ pháp · 语法 · 连词成句', [(['看起来', '很', '王老师的姐姐', '年轻'], '王老师的姐姐看起来很年轻。'), (['在哪儿', '我', '见过你', '好像'], '我好像在哪儿见过你。'),
                                                    (['短头发的', '那个', '年轻人', '是李文'], '那个短头发的年轻人是李文。'), (['找谁', '吧', '我们', '问一下'], '我们找谁问一下吧。')]))
-out.append(bo_thu([('接', '扌 + 妾', '→ jiē'), ('护', '扌 + 户', '→ hù'), ('像', '亻 + 象', '→ xiàng'), ('但', '亻 + 旦', '→ dàn')], '扌  亻', 'tíshǒupáng · dānrénpáng', 'Các chữ có 扌 / 亻 liên quan đến gì?', '扌 (提手旁): bàn tay — 接, 护 · 亻 (单人旁): người — 像, 但.'))
-out.append(tap_viet([('接', 'jiē', '接人', '我去机场接你们。'), ('护', 'hù', '护照', '我的护照不见了。'), ('急', 'jí', '着急', '别着急，我帮你找。'), ('重', 'zhòng', '重要', '这些东西都很重要。')]))
+# từ vựng mở rộng theo chủ đề NGOẠI HÌNH (cô chọn 23/12/2026); không còn slide bộ thủ, tập viết theo SBT
+out.append(ext_cards('Từ vựng mở rộng · 外貌 (1)', [('个子高', 'gèzi gāo', 'dáng cao', 'mr-gezigao.webp'), ('个子矮', 'gèzi ǎi', 'dáng thấp', 'mr-geziai.webp'), ('胖', 'pàng', 'béo', 'mr-pang.webp'), ('帅', 'shuài', 'đẹp trai', 'mr-shuai.webp')]))
+out.append(ext_cards('Từ vựng mở rộng · 外貌 (2)', [('长发', 'chángfà', 'tóc dài', 'mr-changfa.webp'), ('短发', 'duǎnfà', 'tóc ngắn', 'mr-duanfa.webp'), ('卷发', 'juǎnfà', 'tóc xoăn', 'mr-juanfa.webp'), ('戴眼镜', 'dài yǎnjìng', 'đeo kính', 'mr-yanjing.webp')]))
+out.append(speak_slide('Từ vựng mở rộng · 说一说', 'Câu mẫu', 'Dùng từ vừa học, tả một bạn trong lớp cho cả nhóm đoán.',
+                       [('他长什么样？', 'Bạn ấy trông thế nào?'), ('他个子很高，短发，戴着眼镜，很帅。', 'Bạn ấy cao, tóc ngắn, đeo kính, rất đẹp trai.'), ('你喜欢长发还是短发？', 'Bạn thích tóc dài hay tóc ngắn?'), ('我觉得卷发更好看。', 'Mình thấy tóc xoăn đẹp hơn.')], rh=13.0, y0=27.0))
 out.append(tong_ket(TM1 + TM2, TM3 + TM4, [('看上去 / 看起来 + Adj', '她看起来很年轻。'), ('哪儿、什么、谁、哪 (không hỏi)', '我好像在哪儿见过他。'), ('Thời gian → động tác → đặc điểm + N', '那个穿着黑衣服的短头发的年轻人')], 'Phần 1', 'Phần 2', ' '))
 out.append(vocab_table('生词表 · Tổng hợp từ vựng (1)', ALLW[:14], 1))
 out.append(vocab_table('生词表 · Tổng hợp từ vựng (2)', ALLW[14:], 15))
