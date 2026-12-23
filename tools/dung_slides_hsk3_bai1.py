@@ -21,11 +21,11 @@ V = {
  '箱子': ('xiāngzi', 'dt.', 'vali, thùng, hòm', 'xiangzi', [('⺮', 'Bộ trúc: tre (箱)'), ('相', 'xiāng (gợi âm)')], [], ['这个箱子里有什么？', '那个红色的箱子是我的。'], 'h-xiangzi.webp'),
  '号码': ('hàomǎ', 'dt.', 'số (điện thoại…)', 'haoma', [('口', 'Bộ khẩu: miệng (号)'), ('石', 'Bộ thạch: đá (码)')], [], ['你的电话号码是多少？', '请写一下你的手机号码。'], 'h-haoma.webp'),
  '好像': ('hǎoxiàng', 'phó.', 'hình như', 'haoxiang', [('女', 'Bộ nữ: phụ nữ (好)'), ('亻', 'Bộ nhân đứng: người (像)')], [], ['他好像不在家。', '外面好像下雨了。'], 'h-haoxiang.webp'),
- '重要': ('zhòngyào', 'tt.', 'quan trọng', 'zhongyao', [('里', 'Bộ lý: dặm (重)'), ('女', 'Bộ nữ: phụ nữ (要)')], [], ['这件事很重要。', '学习很重要，身体也很重要。'], TAM),
+ '重要': ('zhòngyào', 'tt.', 'quan trọng', 'zhongyao', [('里', 'Bộ lý: dặm (重)'), ('女', 'Bộ nữ: phụ nữ (要)')], [], ['这件事很重要。', '学习很重要，身体也很重要。'], 'h-zhongyao.webp'),
  '着急': ('zháojí', 'tt.', 'sốt ruột, lo lắng', 'zhaoji', [('目', 'Bộ mục: mắt (着)'), ('心', 'Bộ tâm: tim (急)')], [], ['别着急，我们还有时间。', '弟弟还没回家，妈妈很着急。'], 'h-zhaoji.webp'),
  '护照': ('hùzhào', 'dt.', 'hộ chiếu', 'huzhao', [('扌', 'Bộ thủ: tay (护)'), ('灬', 'Bộ hỏa: lửa (照)')], [], ['出国的时候要拿着护照。', '我的护照在箱子里。'], 'h-huzhao.webp'),
  '服务台': ('fúwùtái', 'dt.', 'quầy dịch vụ', 'fuwutai', [('月', 'Bộ nguyệt (服)'), ('力', 'Bộ lực: sức (务)')], [], ['请问，服务台在哪儿？', '我们去服务台问问吧。'], 'h-fuwutai.webp'),
- '应该': ('yīnggāi', 'năng nguyện', 'nên; chắc là', 'yinggai', [('广', 'Bộ nghiễm: mái nhà (应)'), ('讠', 'Bộ ngôn: lời nói (该)')], [], ['你太累了，应该休息一下。', '他们应该快到了。'], TAM),
+ '应该': ('yīnggāi', 'năng nguyện', 'nên; chắc là', 'yinggai', [('广', 'Bộ nghiễm: mái nhà (应)'), ('讠', 'Bộ ngôn: lời nói (该)')], [], ['你太累了，应该休息一下。', '他们应该快到了。'], 'h-yinggai.webp'),
  '站': ('zhàn', 'đgt.', 'đứng', 'zhan', [('立', 'Bộ lập: đứng'), ('占', 'zhàn (gợi âm)')], [], ['他站在门口等朋友。', '前面站着一个人。'], 'h-zhan.webp'),
  '中间': ('zhōngjiān', 'dt.', 'ở giữa', 'zhongjian', [('丨', 'Nét sổ (中)'), ('门', 'Bộ môn: cửa (间)')], [], ['我站在爸爸和妈妈中间。', '中间的那个人是我哥哥。'], 'h-zhongjian.webp'),
  '短': ('duǎn', 'tt.', 'ngắn', 'duan', [('矢', 'Bộ thỉ: mũi tên'), ('豆', 'dòu (phần phải)')], [], ['这条裤子太短了。', '我们的时间很短，快走吧。'], 'h-duan.webp'),
@@ -150,7 +150,7 @@ out += bk('Đọc phân vai · Bài khóa 2', BK2, K2, (2, 4))
 # ---- bài khóa 3
 out += bk('Bài khóa 3', BK3, K3, (3,))
 out.append(word_cards_n('Từ mới (3)', TM3, M + 'tm3.mp3'))
-tu(TM3, {'应该': ('应该', TAM, [('应该 + V', 'yīnggāi', 'nên (khuyên)', '你应该早一点儿睡觉。'), ('不应该 + V', 'bù yīnggāi', 'không nên', '上课的时候不应该看手机。'), ('应该……了', 'yīnggāi…… le', 'chắc là (đoán)', '飞机应该已经到了。')], '应该: nên (khuyên)　·　chắc là (đoán)'),
+tu(TM3, {'应该': ('应该', 'h-yinggai.webp', [('应该 + V', 'yīnggāi', 'nên (khuyên)', '你应该早一点儿睡觉。'), ('不应该 + V', 'bù yīnggāi', 'không nên', '上课的时候不应该看手机。'), ('应该……了', 'yīnggāi…… le', 'chắc là (đoán)', '飞机应该已经到了。')], '应该: nên (khuyên)　·　chắc là (đoán)'),
          '站': ('站 + …', 'h-zhan.webp', [('站在……', 'zhàn zài……', 'đứng ở…', '老师站在教室前面。'), ('站着', 'zhànzhe', 'đang đứng', '门口站着很多人。'), ('站到……去', 'zhàndào…… qù', 'ra đứng ở…', '你站到他旁边去吧。')], '站 + 在 / 到 + nơi chốn'),
          '头发': ('头发', 'h-toufa.webp', [('短头发', 'duǎn tóufa', 'tóc ngắn', '那个短头发的人是我姐姐。'), ('长头发', 'cháng tóufa', 'tóc dài', '长头发的那个人是我妹妹。'), ('黑头发', 'hēi tóufa', 'tóc đen', '我们家的人都是黑头发。')], '短 / 长 / 黑 + 头发'),
          '年轻': ('年轻', 'h-nianqing.webp', [('年轻人', 'niánqīngrén', 'người trẻ', '很多年轻人喜欢喝奶茶。'), ('年轻的时候', 'niánqīng de shíhou', 'hồi còn trẻ', '爷爷年轻的时候很喜欢运动。'), ('比……年轻', 'bǐ…… niánqīng', 'trẻ hơn…', '她看上去比我年轻。')], '年轻 + 人 → 年轻人')})

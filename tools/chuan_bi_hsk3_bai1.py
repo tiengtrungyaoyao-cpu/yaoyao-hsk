@@ -1,6 +1,6 @@
 """Chuẩn bị tư liệu HSK 3 Bài 1 (我们去机场接你们) vào content/hsk-3/media/1. Nguồn chép về /home/claude/b1h3/src: âm sách 01-1…01-8,
 sách bản nét `New HSK Course 3 (HSK3.0).pdf` = B.pdf (trang PDF = trang in + 12; Bài 1 tr.001–009). PPT HSK3 trên máy cô không có ảnh từ vựng
-→ ảnh PPT bản cam NXB `《新HSK教程3》第1课.pptx` (tách ở /home/claude/b1h3/cam, tên sNNN-k), thiếu thì cắt sách + ảnh sẵn có HSK 1/2; 应该, 重要 bản cam không có ảnh → YAOYAO."""
+→ ảnh PPT bản cam NXB `《新HSK教程3》第1课.pptx` (tách ở /home/claude/b1h3/cam, tên sNNN-k), thiếu thì cắt sách + ảnh sẵn có HSK 1/2; 应该, 重要: ảnh cô gửi (h-yinggai, h-zhongyao, giữ lại)."""
 import sys, os, shutil, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import chuan_bi_hsk2 as cb
