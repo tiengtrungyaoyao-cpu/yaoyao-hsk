@@ -243,6 +243,17 @@ out.append(ext_cards('Từ vựng mở rộng · 外貌 (1)', [('个子高', 'g�
 out.append(ext_cards('Từ vựng mở rộng · 外貌 (2)', [('长发', 'chángfà', 'tóc dài', 'mr-changfa.webp'), ('短发', 'duǎnfà', 'tóc ngắn', 'mr-duanfa.webp'), ('卷发', 'juǎnfà', 'tóc xoăn', 'mr-juanfa.webp'), ('戴眼镜', 'dài yǎnjìng', 'đeo kính', 'mr-yanjing.webp')]))
 out.append(speak_slide('Từ vựng mở rộng · 说一说', 'Câu mẫu', 'Dùng từ vừa học, tả một bạn trong lớp cho cả nhóm đoán.',
                        [('他长什么样？', 'Bạn ấy trông thế nào?'), ('他个子很高，短发，戴着眼镜，很帅。', 'Bạn ấy cao, tóc ngắn, đeo kính, rất đẹp trai.'), ('你喜欢长发还是短发？', 'Bạn thích tóc dài hay tóc ngắn?'), ('我觉得卷发更好看。', 'Mình thấy tóc xoăn đẹp hơn.')], rh=13.0, y0=27.0))
+# 猜一猜: nhiều người, học viên miêu tả – cả lớp đoán số (cô yêu cầu 23/12/2026)
+s = base('Luyện nói · 猜一猜', 'kw', tabs=False)
+instr(s, '猜一猜', 'Miêu tả một người (không nói số), cả lớp đoán đó là ai.')
+for k in range(8):
+    x = 3.6 + k * 11.7
+    s['els'] += [BOX(x, 26.5, 11.0, 43.0, CREAM, '#e6d3a6', 0.08, n='Khung người'), IMG(M + f'ng-{k + 1}.webp', x + 0.6, 27.5, 9.8, 33.5, valign='b', n=f'Người {k + 1}'),
+                 T(x, 61.8, 11.0, 7.0, str(k + 1), 30.0, RED, 'Calibri', 'ctr', b=True, n='Số')]
+s['els'] += [BOX(3.6, 72.0, 87.0, 19.0, '#ffffff', GOLD, 0.12, n='Khung mẫu'),
+             T(5.2, 72.8, 84.0, 8.7, [[run('A：', 27.0, GOLD, 'KaiTi'), run('这个人个子……，头发……，穿着……，看起来……', 27.0, INK, 'KaiTi')]], wrap=False),
+             T(5.2, 81.4, 84.0, 8.7, [[run('B：', 27.0, GOLD, 'KaiTi'), run('我知道了！你说的是……号，那个……的人，对吗？', 27.0, INK, 'KaiTi')]], wrap=False)]
+out.append(s)
 out.append(tong_ket(TM1 + TM2, TM3 + TM4, [('看上去 / 看起来 + Adj', '她看起来很年轻。'), ('哪儿、什么、谁、哪 (không hỏi)', '我好像在哪儿见过他。'), ('Thời gian → động tác → đặc điểm + N', '那个穿着黑衣服的短头发的年轻人')], 'Phần 1', 'Phần 2', ' '))
 out.append(vocab_table('生词表 · Tổng hợp từ vựng (1)', ALLW[:14], 1))
 out.append(vocab_table('生词表 · Tổng hợp từ vựng (2)', ALLW[14:], 15))

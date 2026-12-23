@@ -80,6 +80,9 @@ cam('s004-5', 'ws-xinglixiang', (0, .33, 1, 1)); cam('s004-5', 'h-dai', (0, .33,
 # từ vựng mở rộng ngoại hình (胖: PPT bản cam Bài 8 slide 14, tách ở b1h3/cam8)
 for f, n, k in (('s004-4', 'gezigao', (.48, .15, .8, 1)), ('s004-4', 'geziai', (.2, .15, .52, 1)), ('s041-2', 'shuai', (.5, .06, .86, .7)), ('s006-3', 'changfa', (.52, .05, .86, .8)), ('s004-1', 'juanfa', (0, .05, 1, .85)), ('s015-2', 'yanjing', (.2, 0, .85, .42)), ('../cam8/s014-2', 'pang', (0, 0, .8, 1))): cam(f, 'mr-' + n, k)
 shutil.copy(H1 + 'media/6/h-hao.webp', D + 'mr-duanfa.webp')
+# slide 猜一猜: 8 người để miêu tả và đoán
+for f, n, k in (('s015-2', 1, None), ('s062-3', 2, None), ('s046-2', 3, (.33, .1, .69, 1)), ('s041-2', 5, (.47, .05, .86, 1)), ('s006-3', 6, (.5, .05, .86, .95)), ('s016-2', 7, None)): cam(f, f'ng-{n}', k)
+shutil.copy(H1 + 'media/10/h-chuan.webp', D + 'ng-4.webp'); shutil.copy(H1 + 'media/8/h-mei.webp', D + 'ng-8.webp')
 
 
 # ---- hình vẽ đơn giản: thước 1 mét ----
