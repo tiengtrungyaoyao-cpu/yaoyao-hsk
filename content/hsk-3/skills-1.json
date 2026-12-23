@@ -1,0 +1,1823 @@
+{
+ "lesson": "1",
+ "noPy": true,
+ "cast": {
+  "lm": {
+   "img": "content/hsk-3/media/1/av-liuming.webp",
+   "zh": "刘明",
+   "vi": "Lưu Minh",
+   "v": "M"
+  },
+  "yx": {
+   "img": "content/hsk-3/media/1/av-wangyixue.webp",
+   "zh": "王一雪",
+   "vi": "Vương Nhất Tuyết",
+   "v": "F2"
+  },
+  "bj": {
+   "img": "content/hsk-3/media/1/av-baijiayue.webp",
+   "zh": "白家月",
+   "vi": "Bạch Gia Nguyệt",
+   "v": "F"
+  },
+  "lw": {
+   "img": "content/hsk-3/media/1/av-liwen.webp",
+   "zh": "李文",
+   "vi": "Lý Văn",
+   "v": "M2"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "vi": "YAOYAO",
+   "v": "F"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "lm",
+    "yx",
+    "bj",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "items": [
+      {
+       "type": "lw",
+       "w": "以为",
+       "opts": [
+        "phát hiện",
+        "tưởng là",
+        "nên",
+        "hình như"
+       ],
+       "ans": 1,
+       "ex": "以为: tưởng là (thực tế không phải vậy)."
+      },
+      {
+       "type": "lw",
+       "w": "行李",
+       "opts": [
+        "hành lý",
+        "hộ chiếu",
+        "vé máy bay",
+        "ảnh"
+       ],
+       "ans": 0,
+       "ex": "行李: hành lý."
+      },
+      {
+       "type": "lw",
+       "w": "重要",
+       "opts": [
+        "sốt ruột",
+        "trẻ",
+        "giúp đỡ",
+        "quan trọng"
+       ],
+       "ans": 3,
+       "ex": "重要: quan trọng."
+      },
+      {
+       "type": "lw",
+       "w": "号码",
+       "opts": [
+        "cái vali",
+        "chiều cao",
+        "số (điện thoại…)",
+        "mét"
+       ],
+       "ans": 2,
+       "ex": "号码: số."
+      },
+      {
+       "type": "lw",
+       "w": "着急",
+       "opts": [
+        "sốt ruột",
+        "thoải mái",
+        "vui vẻ",
+        "mệt"
+       ],
+       "ans": 0,
+       "ex": "着急: sốt ruột, lo lắng."
+      },
+      {
+       "type": "lw",
+       "w": "帮助",
+       "opts": [
+        "phát hiện",
+        "giúp đỡ",
+        "mang theo",
+        "đón"
+       ],
+       "ans": 1,
+       "ex": "帮助: giúp đỡ."
+      }
+     ],
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng."
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "护照",
+       "pic": {
+        "img": "media/1/ws-huzhao.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "护照: hộ chiếu."
+      },
+      {
+       "type": "ltf",
+       "w": "头发",
+       "pic": {
+        "img": "media/1/ws-shengao.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Từ nghe là 头发 (tóc); ảnh là 身高 (chiều cao)."
+      },
+      {
+       "type": "ltf",
+       "w": "服务台",
+       "pic": {
+        "img": "media/1/h-fuwutai.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "服务台: quầy dịch vụ."
+      },
+      {
+       "type": "ltf",
+       "w": "照片",
+       "pic": {
+        "img": "media/1/ws-xinglixiang.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Từ nghe là 照片 (ảnh); hình là 行李箱 (vali)."
+      },
+      {
+       "type": "ltf",
+       "w": "中间",
+       "pic": {
+        "img": "media/1/h-zhongjian.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "中间: ở giữa."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "我的头发很长。",
+         "au": "media/1/sk/0bad98478e.mp3"
+        }
+       ],
+       "zh": "我的头发很长。",
+       "opts": [
+        {
+         "img": "media/1/h-nianqing.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/ws-toufa.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/mt-3.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "头发很长: tóc rất dài.",
+       "au": "media/1/sk/0bad98478e.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "我带了两个箱子。",
+         "au": "media/1/sk/d483566b88.mp3"
+        }
+       ],
+       "zh": "我带了两个箱子。",
+       "opts": [
+        {
+         "img": "media/1/ws-xinglixiang.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/nhom-k2.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/h-bujian.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "两个箱子: hai cái vali.",
+       "au": "media/1/sk/d483566b88.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "前面站着好几个人。",
+         "au": "media/1/sk/eea764fba8.mp3"
+        }
+       ],
+       "zh": "前面站着好几个人。",
+       "opts": [
+        {
+         "img": "media/1/ws-jieren.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/nhom-k1.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/mt-3.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "好几个人: mấy người liền.",
+       "au": "media/1/sk/eea764fba8.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "yx",
+         "t": "那个人是你弟弟吗？你们长得真像！",
+         "au": "media/1/sk/ec8db26ab8.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "不是，他是我的同学。",
+         "au": "media/1/sk/6d307db6e4.mp3"
+        }
+       ],
+       "opts": [
+        "他是刘明的弟弟。",
+        "他是刘明的同学。",
+        "他是王一雪的同学。"
+       ],
+       "ans": 1,
+       "ex": "不是，他是我的同学。",
+       "au": "media/1/sk/da083c92266.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "我的手机好像丢了。",
+         "au": "media/1/sk/6b3793bee5.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "别着急，你看看是不是在书包里？",
+         "au": "media/1/sk/512eb802e3.mp3"
+        }
+       ],
+       "opts": [
+        "李文的手机丢了。",
+        "手机在桌子上。",
+        "白家月找不到手机了。"
+       ],
+       "ans": 2,
+       "ex": "我的手机好像丢了.",
+       "au": "media/1/sk/dbe7f3655ab.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "你哥哥身高多少？",
+         "au": "media/1/sk/7fbb3c8cf8.mp3"
+        },
+        {
+         "s": "yx",
+         "t": "他有一米八，比我高很多。",
+         "au": "media/1/sk/7edf682d64.mp3"
+        }
+       ],
+       "opts": [
+        "她哥哥很高。",
+        "她比哥哥高。",
+        "哥哥身高一米七。"
+       ],
+       "ans": 0,
+       "ex": "一米八，比我高很多.",
+       "au": "media/1/sk/dea88a91d55.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "你明天去机场做什么？",
+         "au": "media/1/sk/b56bbadb79.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "我姐姐要来，我去接她。",
+         "au": "media/1/sk/565a042ef3.mp3"
+        }
+       ],
+       "opts": [
+        "她要坐飞机。",
+        "她要去接姐姐。",
+        "她要送姐姐。"
+       ],
+       "ans": 1,
+       "ex": "我去接她 → đón chị gái.",
+       "au": "media/1/sk/daac7626e2d.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "照片",
+        "年轻",
+        "以为",
+        "像",
+        "中间"
+       ],
+       "tts": [
+        {
+         "s": "bj",
+         "t": "你看，这是我们家人的照片。",
+         "gap": "照片",
+         "au": "media/1/sk/c8ee7d5346.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "站在中间的这个人是你姐姐吗？",
+         "gap": "中间",
+         "au": "media/1/sk/639fb73f5e.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "不是，她是我妈妈。我跟她长得很像。",
+         "gap": "像",
+         "au": "media/1/sk/8b42011d6c.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "她看起来真年轻！",
+         "gap": "年轻",
+         "au": "media/1/sk/fc500c73c4.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "是啊，很多人都以为她是我姐姐。",
+         "gap": "以为",
+         "au": "media/1/sk/95808da762.mp3"
+        }
+       ],
+       "ex": {
+        "照片": "ảnh",
+        "中间": "đứng ở giữa",
+        "像": "长得很像: trông rất giống",
+        "年轻": "看起来 + 年轻",
+        "以为": "tưởng là"
+       },
+       "au": "media/1/sk/d697ece6f4a.mp3"
+      }
+     ],
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ."
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "lm",
+    "yx",
+    "bj",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "items": [
+      {
+       "type": "say",
+       "zh": "我还以为是同乐呢，他们看上去有点儿像。",
+       "vi": "Anh còn tưởng là Đồng Lạc, họ trông hơi giống nhau.",
+       "au": "media/1/k1-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "看起来也比同乐瘦一点儿。",
+       "vi": "Trông cũng gầy hơn Đồng Lạc một chút.",
+       "au": "media/1/k1-5.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "下个星期家月和李文要来北京，我去机场接他们。",
+       "vi": "Tuần sau Gia Nguyệt và Lý Văn đến Bắc Kinh, em ra sân bay đón họ.",
+       "au": "media/1/k1-6.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我的行李怎么还没出来？是不是丢了？",
+       "vi": "Sao hành lý của em vẫn chưa ra? Có phải mất rồi không?",
+       "au": "media/1/k2-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我好像在哪儿看到过这个箱子，是不是有人拿错了？",
+       "vi": "Hình như anh đã thấy cái vali này ở đâu đó, có phải ai cầm nhầm rồi không?",
+       "au": "media/1/k2-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "别着急，我们拿着护照和机票，去服务台问问吧。",
+       "vi": "Đừng lo, mình cầm hộ chiếu và vé máy bay ra quầy dịch vụ hỏi nhé.",
+       "au": "media/1/k2-6.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "你说的是哪个？那个穿着黑衣服的短头发的年轻人？",
+       "vi": "Em nói người nào? Cậu thanh niên tóc ngắn mặc áo đen kia à?",
+       "au": "media/1/k3-5.mp3"
+      }
+     ],
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo."
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "你身高多少？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你身高多少？",
+         "au": "media/1/sk/865d61640d.mp3"
+        }
+       ],
+       "model": "我身高一米六。",
+       "prefix": [
+        "我身高",
+        "身高",
+        "我有",
+        "一米",
+        "我的身高"
+       ],
+       "acc": [
+        "我身高一米六",
+        "一米七",
+        "我有一米六五"
+       ],
+       "ex": "我身高 + 一米……。",
+       "au": "media/1/sk/865d61640d.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你长得像爸爸还是像妈妈？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你长得像爸爸还是像妈妈？",
+         "au": "media/1/sk/fc1c4232d0.mp3"
+        }
+       ],
+       "model": "我长得像妈妈。",
+       "prefix": [
+        "我长得像",
+        "像",
+        "我像",
+        "我长得"
+       ],
+       "acc": [
+        "我长得像妈妈",
+        "我长得像爸爸",
+        "我像爸爸"
+       ],
+       "ex": "我长得像 + 爸爸 / 妈妈。",
+       "au": "media/1/sk/fc1c4232d0.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你的行李丢了，你会怎么做？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你的行李丢了，你会怎么做？",
+         "au": "media/1/sk/8b0fd66cd1.mp3"
+        }
+       ],
+       "model": "我会去服务台问问。",
+       "prefix": [
+        "我会",
+        "我去",
+        "去服务台",
+        "我找"
+       ],
+       "acc": [
+        "我会去服务台问问",
+        "我去服务台"
+       ],
+       "ex": "我会去服务台 + 问问。",
+       "au": "media/1/sk/8b0fd66cd1.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你喜欢长头发还是短头发？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你喜欢长头发还是短头发？",
+         "au": "media/1/sk/2cfc37bc0e.mp3"
+        }
+       ],
+       "model": "我喜欢短头发。",
+       "prefix": [
+        "我喜欢",
+        "喜欢"
+       ],
+       "acc": [
+        "我喜欢短头发",
+        "我喜欢长头发"
+       ],
+       "ex": "我喜欢 + 长 / 短头发。",
+       "au": "media/1/sk/2cfc37bc0e.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "去机场要带什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "去机场要带什么？",
+         "au": "media/1/sk/a4675513c8.mp3"
+        }
+       ],
+       "model": "要带护照和机票。",
+       "prefix": [
+        "要带",
+        "带",
+        "我要带",
+        "应该带"
+       ],
+       "acc": [
+        "要带护照和机票",
+        "带护照"
+       ],
+       "ex": "要带 + 护照、机票、行李。",
+       "au": "media/1/sk/a4675513c8.mp3"
+      }
+     ],
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình."
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/1/h-zhaoji.webp",
+        "alt": ""
+       },
+       "model": "她看起来很着急。",
+       "keys": [
+        [
+         "着急",
+         "看起来",
+         "看上去"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "她看起来很着急。",
+         "au": "media/1/sk/d84ee16d81.mp3"
+        }
+       ],
+       "au": "media/1/sk/d84ee16d81.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/1/ws-shengao.webp",
+        "alt": ""
+       },
+       "model": "右边的孩子比左边的高。",
+       "keys": [
+        [
+         "高"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "右边的孩子比左边的高。",
+         "au": "media/1/sk/ffde1b0e4e.mp3"
+        }
+       ],
+       "au": "media/1/sk/ffde1b0e4e.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "bj"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "照片",
+        "护照",
+        "着急",
+        "号码"
+       ],
+       "ans": 1,
+       "ex": "hùzhào = 护照.",
+       "q": "Chữ Hán của: hùzhào"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "站",
+        "丢",
+        "短",
+        "接"
+       ],
+       "ans": 0,
+       "ex": "zhàn = 站.",
+       "q": "Chữ Hán của: zhàn"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "箱子",
+        "重要",
+        "行李",
+        "身高"
+       ],
+       "ans": 2,
+       "ex": "xíngli = 行李.",
+       "q": "Chữ Hán của: xíngli"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "像",
+        "带",
+        "米",
+        "瘦"
+       ],
+       "ans": 3,
+       "ex": "shòu = 瘦.",
+       "q": "Chữ Hán của: shòu"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "cháng",
+        "zhǎng",
+        "zhàng",
+        "chǎng"
+       ],
+       "ans": 1,
+       "ex": "长 nghĩa “lớn lên, trông” đọc zhǎng.",
+       "q": "Phiên âm của 长 trong 他长得很高",
+       "zh": "长",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "zháojí",
+        "zhejí",
+        "zhāojí",
+        "zhuójí"
+       ],
+       "ans": 0,
+       "ex": "着急: zháojí.",
+       "q": "Phiên âm của 着急",
+       "zh": "着急",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "tóufà",
+        "tōufa",
+        "tóufa",
+        "tǒufa"
+       ],
+       "ans": 2,
+       "ex": "Âm tiết sau của 头发 đọc thanh nhẹ: fa.",
+       "q": "Phiên âm của 头发",
+       "zh": "头发",
+       "vi": 1
+      }
+     ],
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán."
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "items": [
+      {
+       "type": "passage",
+       "title": "去机场接安妮",
+       "lines": [
+        {
+         "s": "bj",
+         "t": "上个星期六，我的好朋友安妮来北京了。",
+         "vi": "Thứ Bảy tuần trước, bạn thân của mình là Annie đến Bắc Kinh.",
+         "au": "media/1/sk/2abe7e6634.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "我和李文一起去机场接她。",
+         "vi": "Mình và Lý Văn cùng ra sân bay đón bạn ấy.",
+         "au": "media/1/sk/83fdccc752.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "李文没见过安妮，他问我安妮长什么样。",
+         "vi": "Lý Văn chưa gặp Annie, cậu ấy hỏi mình Annie trông thế nào.",
+         "au": "media/1/sk/4de4b45ec4.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "我说：“她个子很高，头发很长，看起来很年轻。”",
+         "vi": "Mình nói: “Bạn ấy cao, tóc dài, trông rất trẻ.”",
+         "au": "media/1/sk/62146d9f78.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "等了半个小时，李文发现了一个穿着红衣服的长头发的女孩儿，她站在门口中间。",
+         "vi": "Đợi nửa tiếng, Lý Văn phát hiện một cô gái tóc dài mặc áo đỏ đứng ở giữa cửa.",
+         "au": "media/1/sk/dbf5b55ccc.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "我一看，她就是安妮！",
+         "vi": "Mình vừa nhìn thì đúng là Annie!",
+         "au": "media/1/sk/74a45de531.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "我们帮她拿着行李，高高兴兴地回家了。",
+         "vi": "Bọn mình giúp bạn ấy cầm hành lý, vui vẻ về nhà.",
+         "au": "media/1/sk/19e8bdfa7e.mp3"
+        }
+       ],
+       "au": "media/1/sk/ddf09386d2e.mp3"
+      }
+     ],
+     "note": "Nghe mẫu rồi tự đọc từng câu; bật nghĩa khi cần."
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "白家月和李文一起去机场接人。",
+       "ans": true,
+       "ex": "我和李文一起去机场接她。"
+      },
+      {
+       "type": "rtf",
+       "zh": "李文早就认识安妮。",
+       "ans": false,
+       "ex": "李文没见过安妮."
+      },
+      {
+       "type": "rtf",
+       "zh": "安妮的头发很短。",
+       "ans": false,
+       "ex": "她头发很长."
+      },
+      {
+       "type": "rtf",
+       "zh": "他们等了半个小时。",
+       "ans": true,
+       "ex": "等了半个小时."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc đoạn văn, trả lời câu hỏi (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "安妮长什么样？",
+       "model": "她个子很高，头发很长，看起来很年轻。",
+       "keys": [
+        [
+         "高",
+         "长",
+         "年轻"
+        ]
+       ],
+       "ex": "她个子很高，头发很长，看起来很年轻."
+      },
+      {
+       "type": "rq",
+       "zh": "安妮那天穿着什么颜色的衣服？",
+       "model": "她穿着红色的衣服。",
+       "keys": [
+        [
+         "红"
+        ]
+       ],
+       "ex": "穿着红衣服."
+      },
+      {
+       "type": "rq",
+       "zh": "安妮站在哪儿？",
+       "model": "她站在门口中间。",
+       "keys": [
+        [
+         "门口",
+         "中间"
+        ]
+       ],
+       "ex": "她站在门口中间."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你的箱子是什么样的？",
+         "黑色的，不太大。"
+        ],
+        [
+         "你怎么了？",
+         "我的护照不见了。"
+        ],
+        [
+         "谁去机场接你？",
+         "我姐姐。"
+        ],
+        [
+         "他有多高？",
+         "有一米八。"
+        ]
+       ],
+       "ex": "什么样 → 黑色的; 怎么了 → 护照不见了; 谁 → 我姐姐; 多高 → 一米八."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "接",
+       "vi": "đón"
+      },
+      {
+       "type": "stroke",
+       "ch": "护",
+       "vi": "bảo vệ (护照)"
+      },
+      {
+       "type": "stroke",
+       "ch": "急",
+       "vi": "gấp (着急)"
+      },
+      {
+       "type": "stroke",
+       "ch": "重",
+       "vi": "nặng, quan trọng"
+      },
+      {
+       "type": "stroke",
+       "ch": "短",
+       "vi": "ngắn"
+      },
+      {
+       "type": "stroke",
+       "ch": "像",
+       "vi": "giống"
+      }
+     ],
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”."
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "看起来",
+        "你",
+        "很累",
+        "今天"
+       ],
+       "ans": "你今天看起来很累",
+       "ex": "看起来 + 很 + tính từ.",
+       "as": "你今天看起来很累。",
+       "alt": [
+        "今天你看起来很累"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "接",
+        "去机场",
+        "我",
+        "他们"
+       ],
+       "ans": "我去机场接他们",
+       "ex": "去 + nơi chốn + 接 + người.",
+       "as": "我去机场接他们。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "喝点儿",
+        "吧",
+        "你",
+        "什么"
+       ],
+       "ans": "你喝点儿什么吧",
+       "ex": "什么 = thứ gì đó, không phải câu hỏi.",
+       "as": "你喝点儿什么吧。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "黑衣服的",
+        "那个",
+        "是李文",
+        "穿着",
+        "年轻人"
+       ],
+       "ans": "那个穿着黑衣服的年轻人是李文",
+       "ex": "那个 + động tác / trạng thái + 的 + danh từ.",
+       "as": "那个穿着黑衣服的年轻人是李文。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "妈妈",
+        "像",
+        "她",
+        "长得"
+       ],
+       "ans": "她长得像妈妈",
+       "ex": "长得 + 像 + người.",
+       "as": "她长得像妈妈。",
+       "alt": [
+        "妈妈长得像她"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi tưởng hôm nay bạn không đến.",
+       "model": "我以为你今天不来。",
+       "keys": [
+        [
+         "以为"
+        ],
+        [
+         "不来"
+        ]
+       ],
+       "ex": "以为 + câu."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Hộ chiếu của tôi mất rồi.",
+       "model": "我的护照丢了。/ 我的护照不见了。",
+       "keys": [
+        [
+         "护照"
+        ],
+        [
+         "丢了",
+         "不见了"
+        ]
+       ],
+       "ex": "护照 + 丢了 / 不见了."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Hình như tôi đã gặp bạn ở đâu đó.",
+       "model": "我好像在哪儿见过你。",
+       "keys": [
+        [
+         "好像"
+        ],
+        [
+         "哪儿",
+         "哪里"
+        ],
+        [
+         "见过"
+        ]
+       ],
+       "ex": "在哪儿 = ở đâu đó."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Cảm ơn sự giúp đỡ của bạn.",
+       "model": "谢谢你的帮助。",
+       "keys": [
+        [
+         "谢谢"
+        ],
+        [
+         "帮助"
+        ]
+       ],
+       "ex": "……的帮助.",
+       "forbid": [
+        "帮忙"
+       ]
+      }
+     ],
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ."
+    },
+    {
+     "t": "Phần 4 · Nhìn tranh, viết câu",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “带”.",
+       "model": "他们带了两个行李箱。",
+       "keys": [
+        [
+         "带"
+        ]
+       ],
+       "ex": "带 + đồ vật.",
+       "pic": {
+        "img": "media/1/ws-xinglixiang.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “站”.",
+       "model": "他们站在中间。/ 前面站着四个人。",
+       "keys": [
+        [
+         "站"
+        ]
+       ],
+       "ex": "站在…… / 站着…….",
+       "pic": {
+        "img": "media/1/mt-3.webp",
+        "alt": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
+  "on-co": {
+   "cast": [
+    "lm",
+    "yx",
+    "bj",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ôn HSK 2: nghe từ, chọn nghĩa",
+     "items": [
+      {
+       "type": "lw",
+       "w": "准备",
+       "opts": [
+        "bắt đầu",
+        "chuẩn bị",
+        "giới thiệu",
+        "đợi"
+       ],
+       "ans": 1,
+       "ex": "准备: chuẩn bị.",
+       "au": "media/1/o-zhunbei.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "舒服",
+       "opts": [
+        "thoải mái",
+        "vui vẻ",
+        "mệt",
+        "dài"
+       ],
+       "ans": 0,
+       "ex": "舒服: thoải mái.",
+       "au": "media/1/o-shufu.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "忘",
+       "opts": [
+        "nhớ",
+        "thử",
+        "quên",
+        "tặng"
+       ],
+       "ans": 2,
+       "ex": "忘: quên.",
+       "au": "media/1/o-wang.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "介绍",
+       "opts": [
+        "giúp",
+        "hiểu",
+        "ý nghĩa",
+        "giới thiệu"
+       ],
+       "ans": 3,
+       "ex": "介绍: giới thiệu.",
+       "au": "media/1/o-jieshao.mp3"
+      }
+     ],
+     "k": "Từ vựng HSK 2",
+     "go": "Cẩm Nang HSK 2"
+    },
+    {
+     "t": "Phần 2 · Ôn HSK 2: ngữ pháp",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "过",
+        "着",
+        "得"
+       ],
+       "ans": 0,
+       "ex": "V + 过: đã từng.",
+       "zh": "我没坐＿＿飞机，很想坐一次。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "给",
+        "跟",
+        "比"
+       ],
+       "ans": 2,
+       "ex": "A + 比 + B + tính từ.",
+       "zh": "今天＿＿昨天冷。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "都",
+        "就",
+        "还"
+       ],
+       "ans": 1,
+       "ex": "一……就……: vừa… đã….",
+       "zh": "他一下飞机＿＿给妈妈打电话。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "的",
+        "地",
+        "得"
+       ],
+       "ans": 2,
+       "ex": "V + 得 + tính từ.",
+       "zh": "你中文说＿＿真好！"
+      }
+     ],
+     "k": "过, 比, 一……就……, 得",
+     "go": "Cẩm Nang HSK 2"
+    },
+    {
+     "t": "Phần 3 · Ôn Bài 1: ngữ pháp",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "看起来",
+        "看见",
+        "看过"
+       ],
+       "ans": 0,
+       "ex": "看起来 + tính từ: trông có vẻ.",
+       "zh": "这个蛋糕＿＿很好吃。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "怎么",
+        "什么",
+        "多少"
+       ],
+       "ans": 1,
+       "ex": "什么 = thứ gì đó.",
+       "zh": "我们去吃点儿＿＿吧。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "白色的那件新买的衣服",
+        "那件新买的白色的衣服",
+        "新买的衣服那件白色的"
+       ],
+       "ans": 1,
+       "ex": "那件 → 新买的 (động tác) → 白色的 (đặc điểm) → 衣服.",
+       "q": "Chọn cụm đúng thứ tự:"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "像",
+        "以为",
+        "好像"
+       ],
+       "ans": 2,
+       "ex": "好像 + động từ: hình như.",
+       "zh": "他＿＿去上班了，不在家。"
+      }
+     ],
+     "k": "看起来, đại từ nghi vấn, định ngữ",
+     "go": "Cẩm Nang Bài 1"
+    },
+    {
+     "t": "Phần 4 · Nối bài cũ với bài mới",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你为什么这么着急？",
+         "因为我的机票不见了。"
+        ],
+        [
+         "妹妹长得怎么样？",
+         "很漂亮，像妈妈。"
+        ],
+        [
+         "你一到北京就做什么了？",
+         "一到就去吃烤鸭了。"
+        ],
+        [
+         "你跟哥哥谁高？",
+         "哥哥比我高一点儿。"
+        ]
+       ],
+       "ex": "为什么 → 因为; 长得怎么样 → 很漂亮; 一到……就; 谁高 → 比."
+      }
+     ],
+     "k": "Hỏi – đáp",
+     "go": "Giảng Đường Bài 1"
+    },
+    {
+     "t": "Phần 5 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "下雪了",
+        "虽然",
+        "但是",
+        "不太冷"
+       ],
+       "ans": "虽然下雪了但是不太冷",
+       "ex": "虽然……，但是…… (HSK 2).",
+       "as": "虽然下雪了，但是不太冷。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "他",
+        "一点儿",
+        "比我",
+        "瘦"
+       ],
+       "ans": "他比我瘦一点儿",
+       "ex": "A 比 B + tính từ + 一点儿.",
+       "as": "他比我瘦一点儿。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "带我",
+        "去看电影",
+        "爸爸",
+        "昨天"
+       ],
+       "ans": "爸爸昨天带我去看电影",
+       "ex": "带 + người + 去 + V.",
+       "as": "爸爸昨天带我去看电影。",
+       "alt": [
+        "昨天爸爸带我去看电影"
+       ]
+      }
+     ],
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên"
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "lm",
+    "yx",
+    "bj",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "请问，服务台在哪儿？我的行李丢了。",
+         "au": "media/1/sk/dd7cb2b08b.mp3"
+        }
+       ],
+       "zh": "请问，服务台在哪儿？我的行李丢了。",
+       "opts": [
+        {
+         "img": "media/1/mt-1.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/ws-jieren.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/mt-2.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "服务台: quầy dịch vụ.",
+       "au": "media/1/sk/dd7cb2b08b.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "yx",
+         "t": "你看，这是他们的照片。",
+         "au": "media/1/sk/80deb0e631.mp3"
+        }
+       ],
+       "zh": "你看，这是他们的照片。",
+       "opts": [
+        {
+         "img": "media/1/nhom-k1.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/h-zhan.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/h-bujian.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "Hai người cùng xem ảnh trên điện thoại.",
+       "au": "media/1/sk/80deb0e631.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "我在包里找护照，怎么不见了？",
+         "au": "media/1/sk/c54fae8152.mp3"
+        }
+       ],
+       "zh": "我在包里找护照，怎么不见了？",
+       "opts": [
+        {
+         "img": "media/1/h-haoma.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/h-diu.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/ws-toufa.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "在包里找: tìm trong túi.",
+       "au": "media/1/sk/c54fae8152.mp3"
+      }
+     ],
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường"
+    },
+    {
+     "t": "Phần 2 · Nghe câu hỏi, chọn câu trả lời",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "我去接朋友。",
+        "八点的飞机。",
+        "坐出租车。"
+       ],
+       "ans": 0,
+       "ex": "去做什么 → 接朋友.",
+       "tts": [
+        {
+         "s": "yx",
+         "t": "你去机场做什么？",
+         "au": "media/1/sk/67144bb27f.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/1/sk/67144bb27f.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "在服务台。",
+        "是红色的，不太大。",
+        "两个。"
+       ],
+       "ans": 1,
+       "ex": "什么样 → 红色的.",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "你的行李箱是什么样的？",
+         "au": "media/1/sk/ba83ded73f.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/1/sk/ba83ded73f.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "他二十岁。",
+        "他很着急。",
+        "一米七八。"
+       ],
+       "ans": 2,
+       "ex": "身高多少 → 一米七八.",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "他身高多少？",
+         "au": "media/1/sk/df147114b9.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/1/sk/df147114b9.mp3"
+      }
+     ],
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa"
+    },
+    {
+     "t": "Phần 3 · Nghe hội thoại, chọn đáp án",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "你看，那个高个子的人是李文吗？",
+         "au": "media/1/sk/5eba10dab1.mp3"
+        },
+        {
+         "s": "yx",
+         "t": "不是，李文头发很短，那个人头发太长了。",
+         "au": "media/1/sk/30c9bf0204.mp3"
+        }
+       ],
+       "opts": [
+        "李文个子不高。",
+        "李文头发很短。",
+        "那个人是李文。"
+       ],
+       "ans": 1,
+       "ex": "李文头发很短.",
+       "au": "media/1/sk/deb0aba5bb2.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "你看起来很累，昨天没睡好吗？",
+         "au": "media/1/sk/b9796726e4.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "是啊，我坐了十几个小时的飞机。",
+         "au": "media/1/sk/bd025e653c.mp3"
+        }
+       ],
+       "opts": [
+        "李文坐了很长时间的飞机。",
+        "李文昨天睡得很好。",
+        "白家月很累。"
+       ],
+       "ans": 0,
+       "ex": "坐了十几个小时的飞机.",
+       "au": "media/1/sk/d660bbe6a61.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "您好，这个箱子好像不是我的。",
+         "au": "media/1/sk/55133a4d86.mp3"
+        },
+        {
+         "s": "yx",
+         "t": "别着急，可能有人拿错了，我帮您找找。",
+         "au": "media/1/sk/54a0f4f53e.mp3"
+        }
+       ],
+       "opts": [
+        "箱子是他的。",
+        "他要买箱子。",
+        "箱子拿错了。"
+       ],
+       "ans": 2,
+       "ex": "可能有人拿错了.",
+       "au": "media/1/sk/dc4950d4fd8.mp3"
+      }
+     ],
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hội thoại",
+     "go": "Vấn Thanh Đường"
+    },
+    {
+     "t": "Phần 4 · Nối câu với câu đáp",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "请问，这是你的箱子吗？",
+         "对，上面写着我的名字。"
+        ],
+        [
+         "你怎么知道他是李文？",
+         "我看过他的照片。"
+        ],
+        [
+         "我们站在哪儿等他？",
+         "站到中间去吧。"
+        ],
+        [
+         "你弟弟长得真高！",
+         "是啊，他有一米八五。"
+        ]
+       ],
+       "ex": "箱子 → 写着名字; 怎么知道 → 看过照片; 站在哪儿 → 中间; 高 → 一米八五."
+      }
+     ],
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các"
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "应该",
+        "以为",
+        "发现"
+       ],
+       "ans": 0,
+       "ex": "应该……了: chắc là… rồi.",
+       "zh": "都九点了，他＿＿到公司了。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "号码",
+        "身高",
+        "照片"
+       ],
+       "ans": 2,
+       "ex": "手机里有照片: trong điện thoại có ảnh.",
+       "zh": "我的手机里有很多家人的＿＿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "像",
+        "带",
+        "站"
+       ],
+       "ans": 1,
+       "ex": "带 + đồ vật: mang theo.",
+       "zh": "今天可能会下雪，你多＿＿一件衣服。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "重要",
+        "年轻",
+        "瘦"
+       ],
+       "ans": 0,
+       "ex": "重要的东西: đồ quan trọng.",
+       "zh": "这里面有很＿＿的东西，别丢了。"
+      }
+     ],
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang"
+    },
+    {
+     "t": "Phần 6 · Đọc đoạn ngắn, chọn đáp án",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "他买了新箱子。",
+        "他找到了护照。",
+        "他要出国了。"
+       ],
+       "ans": 1,
+       "ex": "在书包里找到了护照.",
+       "q": "Theo đoạn văn, vì sao anh ấy vui?",
+       "zh": "昨天李文的护照不见了，他非常着急。晚上，家月帮助他一起找，在书包里找到了。李文高兴地笑了。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "很像她姐姐。",
+        "是老师。",
+        "头发很短。"
+       ],
+       "ans": 0,
+       "ex": "跟她姐姐长得很像.",
+       "q": "Cô gái đó thế nào?",
+       "zh": "我以为前面那个长头发的女孩儿是王老师，走过去一看，是王老师的妹妹。她们两个人长得太像了！"
+      }
+     ],
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc hiểu",
+     "go": "Tàng Thư Các"
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "短头发的",
+        "那个",
+        "是我弟弟",
+        "年轻人"
+       ],
+       "ans": "那个短头发的年轻人是我弟弟",
+       "ex": "那个 + 短头发的 + 年轻人.",
+       "as": "那个短头发的年轻人是我弟弟。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "玩玩",
+        "想去",
+        "哪儿",
+        "我们"
+       ],
+       "ans": "我们想去哪儿玩玩",
+       "ex": "哪儿 = nơi nào đó.",
+       "as": "我们想去哪儿玩玩。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Anh ấy trông rất trẻ.",
+       "model": "他看起来很年轻。",
+       "keys": [
+        [
+         "看起来",
+         "看上去"
+        ],
+        [
+         "年轻"
+        ]
+       ],
+       "ex": "看起来 / 看上去 + 很 + tính từ."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi phát hiện vali không thấy đâu nữa.",
+       "model": "我发现行李箱不见了。",
+       "keys": [
+        [
+         "发现"
+        ],
+        [
+         "箱"
+        ],
+        [
+         "不见了",
+         "丢了"
+        ]
+       ],
+       "ex": "发现 + N + 不见了."
+      },
+      {
+       "type": "rq",
+       "zh": "你的好朋友长什么样？",
+       "model": "他个子很高，头发很短，看起来很年轻。",
+       "keys": [
+        [
+         "高",
+         "头发",
+         "看起来",
+         "看上去",
+         "长得",
+         "瘦",
+         "像",
+         "漂亮",
+         "好看",
+         "眼睛"
+        ]
+       ],
+       "ex": "Trả lời theo ý em: 个子……，头发……，看起来……."
+      }
+     ],
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "note": "Sắp xếp thẻ thành câu; gõ chữ Hán."
+    }
+   ]
+  }
+ }
+}

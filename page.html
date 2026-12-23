@@ -415,7 +415,7 @@ const COUNTED=ORDER.filter(k=>k!=='loi-dai'); // Lôi Đài chơi trên lớp, k
 /* Khóa đang học: 新HSK教程 2 (HSK 3.0). Thêm cấp khác: đổi BOOK, TOTAL, REV, BOOKI và thư mục content. */
 /* Nhiều cuốn trong một web (10/12/2026): cuốn đang xem lấy từ địa chỉ #hsk-N, không có thì lấy cuốn xem lần trước, mặc định HSK 1.
    Đổi cuốn trên giá sách là tải lại trang với cuốn mới. Thêm cuốn: thêm dòng vào BOOKS_CFG + thư mục content/hsk-N. */
-const BOOKS_CFG={'hsk-1':{i:0,zh:'新HSK教程 1',vi:'Giáo trình New HSK 1',total:15},'hsk-2':{i:1,zh:'新HSK教程 2',vi:'Giáo trình New HSK 2',total:15}};
+const BOOKS_CFG={'hsk-1':{i:0,zh:'新HSK教程 1',vi:'Giáo trình New HSK 1',total:15},'hsk-2':{i:1,zh:'新HSK教程 2',vi:'Giáo trình New HSK 2',total:15},'hsk-3':{i:2,zh:'新HSK教程 3',vi:'Giáo trình New HSK 3',total:18}};
 const BOOK=(()=>{const m=location.hash.match(/^#(hsk-\d)$/);let b=m&&m[1];if(!b||!BOOKS_CFG[b]){try{b=localStorage.getItem('yy-hsk-book')}catch(e){}}if(!b||!BOOKS_CFG[b])b='hsk-1';try{localStorage.setItem('yy-hsk-book',b)}catch(e){}return b})();
 const BOOKI=BOOKS_CFG[BOOK].i,BOOKZH=BOOKS_CFG[BOOK].zh,BOOKVI=BOOKS_CFG[BOOK].vi;
 document.querySelectorAll('a[href="#hsk-2"]').forEach(a=>a.setAttribute('href','#'+BOOK));
@@ -423,10 +423,10 @@ const TOTAL=BOOKS_CFG[BOOK].total;
 /* HSK 1: 4 buổi phát âm đầu cuốn như Boya (cô chốt 10/12/2026); HSK 2 không có */
 const PRE=BOOK==='hsk-1'?[['p1','发音一','Phát âm · Buổi 1','音一'],['p2','发音二','Phát âm · Buổi 2','音二'],['p3','发音三','Phát âm · Buổi 3','音三'],['p4','汉字入门','Ôn tập phát âm · Nhập môn chữ Hán · Số đếm','汉字']]:[];
 const NUMS=Array.from({length:TOTAL},(_,i)=>String(i+1));
-const REV=[['r1','复习一','Ôn tập 1 · Bài 1–10','复一',10,1],['r2','复习二','Ôn tập 2 · Bài 11–15','复二',15,11]];
+const REV=[['r1','复习一','Ôn tập 1 · Bài 1–10','复一',10,1],['r2','复习二',`Ôn tập 2 · Bài 11–${TOTAL}`,'复二',TOTAL,11]]; // HSK 3 có 18 bài → r2 sau Bài 18
 /* 学习小结 của sách: buổi riêng sau Bài 3, 6, 9, 12, 15 (cô chốt 10/12/2026). Cùng dạng REV: [mã,zh,tên,nhãn,bài cuối,bài đầu] */
-const XJS=[1,2,3,4,5].map(i=>['x'+i,'学习小结'+'一二三四五'[i-1],`Tổng kết ${i} · Bài ${i*3-2}–${i*3}`,'结'+'一二三四五'[i-1],i*3,i*3-2]);
-const FINAL=['kt','结业考试','Thi cuối khóa · Đề HSK 2 + HSKK','考'];
+const XJS=Array.from({length:TOTAL/3},(_,k)=>k+1).map(i=>['x'+i,'学习小结'+'一二三四五六'[i-1],`Tổng kết ${i} · Bài ${i*3-2}–${i*3}`,'结'+'一二三四五六'[i-1],i*3,i*3-2]);
+const FINAL=['kt','结业考试',`Thi cuối khóa · Đề HSK ${BOOKI+1} + HSKK`,'考'];
 const MAIN=NUMS.flatMap(n=>[n,...[...XJS,...REV].filter(x=>String(x[4])===n).map(x=>x[0])]);
 const KEYS=[...PRE.map(x=>x[0]),...MAIN,FINAL[0]];
 const revOf=k=>REV.find(x=>x[0]===String(k))||XJS.find(x=>x[0]===String(k));
@@ -517,7 +517,7 @@ const lessons=()=>`<section class="band"><div class="wrap">
  <div class="legend"><span><img src="m/bud0.webp" alt="" class="lg"> Chưa học</span><span><img src="m/bud1.webp" alt="" class="lg"> Đang học</span><span><img src="m/bud2.webp" alt="" class="lg"> Đã học xong</span></div>
  ${PRE.length?`<div class="grp"><b>入门 · Nhập môn</b><span>${PRE.length} buổi trước Bài 1</span></div>
  <div class="map pre">${PRE.map(p=>TILE(p[0],p[3])).join('')}</div>`:''}
- <div class="grp"><b>正课 · ${TOTAL} bài</b><span>Bài 1 đến Bài ${TOTAL} · 学习小结 sau Bài 3, 6, 9, 12, 15 · ôn tập sau Bài 10 và Bài 15</span></div>
+ <div class="grp"><b>正课 · ${TOTAL} bài</b><span>Bài 1 đến Bài ${TOTAL} · 学习小结 sau Bài ${XJS.map(x=>x[4]).join(', ')} · ôn tập sau Bài 10 và Bài ${TOTAL}</span></div>
  <div class="map">${MAIN.map(n=>{const r=revOf(n);return r?TILE(n,r[3],xjOf(n)?'rev xjt':'rev'):TILE(n,cn(+n))}).join('')}</div>
  <div class="grp"><b>结业 · Thi cuối khóa</b><span>đề thi theo dạng HSK 3.0 và HSKK</span></div>
  <div class="map pre">${TILE(FINAL[0],FINAL[3],'final')}</div>
@@ -525,7 +525,7 @@ const lessons=()=>`<section class="band"><div class="wrap">
 
 const lesson=n=>{const d=S.done[n]||[];let i=0;
  return `<section class="band"><div class="wrap">
- <div class="crumb"><a href="#${BOOK}">‹ Mười lăm bài</a></div>
+ <div class="crumb"><a href="#${BOOK}">‹ ${TOTAL} bài</a></div>
  <div class="lhead">${bud(n,'head')}<div class="t ser"><span class="cal">${LZH(n)}</span>${spec(n)?(preOf(n)?'Nhập môn':LS(n)):'Bài '+n}</div><div style="color:var(--soft)">${doneOf(n).length}/${CNT(n).length} gian xong · ${spec(n)?LN(n):(TITLES[n]||'Tên bài sẽ cập nhật')}${POINTS[n]?`<br><span class="zh" style="font-size:16px">小语讲堂：${POINTS[n].map(esc).join(' · ')}</span>`:''}</div></div>
  ${status(n)==='done'?mascot('congrats',`Chúc mừng! Cây mai <b>${LS(n)}</b> đã nở rộ. Vào Cẩm Nang ôn lại${nextK(n)?`, hoặc sang ${LS(nextK(n))}`:''}.`):status(n)==='doing'?mascot('cheer',LINES.cheer()):mascot('guide',LINES.guide())}
  ${GROUPS.map(([g,s,ks])=>[g,s,ks.filter(x=>HV(n).includes(x)&&SEE(x))]).filter(x=>x[2].length).map(([g,s,ks])=>`<div class="grp"><b>${g}</b><span>${s}</span></div><div class="halls">${ks.map(k=>{i++;const[z,v,q,t]=H[k],ok=d.includes(k);return `<a class="hall${ok?' done':''}" href="#bai-${n}-${k}"><span class="step">${ok?'✓':i}</span>${window.YaoSkills&&YaoSkills.score(n,k)&&YaoSkills.score(n,k).best!=null?`<span class="sc">${YaoSkills.score(n,k).best}</span>`:k==='du-nghe'&&window.YaoPlay&&YaoPlay.score(n)!=null?`<span class="sc">${YaoPlay.score(n)}</span>`:''}<img src="h/${k}.webp" alt="" loading="lazy"><span class="zhn">${z}</span><span class="vi">${v}</span><span class="q">${q}</span><span class="tag">${t}</span></a>`}).join('')}</div>`).join('')}
@@ -702,7 +702,7 @@ const pracOf=k=>CNT(k).filter(h=>PRAC.includes(h));
 const pracDone=k=>doneOf(k).filter(h=>PRAC.includes(h)).length;
 const needOf=k=>Math.min(NEED,pracOf(k).length);
 const unlocked=k=>{if(!ME||OPENALL())return true;if(!canBook())return false;const i=KEYS.indexOf(String(k));return i<=PRE.length||pracDone(KEYS[i-1])>=needOf(KEYS[i-1])};   // các buổi phát âm và Bài 1 mở sẵn (cô chốt 14/12/2026)
-const lockPage=n=>{const pv=KEYS[KEYS.indexOf(String(n))-1],nb=!canBook();return `<section class="band"><div class="wrap"><div class="crumb"><a href="#${BOOK}">‹ Mười lăm bài</a></div>
+const lockPage=n=>{const pv=KEYS[KEYS.indexOf(String(n))-1],nb=!canBook();return `<section class="band"><div class="wrap"><div class="crumb"><a href="#${BOOK}">‹ ${TOTAL} bài</a></div>
  <div class="lhead">${bud(n,'head')}<div class="t ser"><span class="cal">${LZH(n)}</span>${LS(n)} · chưa mở</div></div>
  ${nb?mascot('guide',`Đạo hữu chưa được mở cuốn <b>${BOOKZH}</b>. Học xong cuốn trước, cô sẽ cấp quyền mở cuốn này. Cần mở sớm thì nhắn cô nhé.`):mascot('guide',`<b>${LS(n)}</b> sẽ tự mở khi em làm xong ít nhất <b>${needOf(pv)} gian</b> phần luyện tập và kiểm tra của <b>${LS(pv)}</b> (đã xong ${pracDone(pv)}/${needOf(pv)}). Học tuần tự để chắc kiến thức nhé!`+(LECT[n]?`<br>Riêng <b>Giảng Đường</b> của bài này em vẫn vào xem trước được.`:''))}
  <div class="row">${nb?`<a class="btn" href="#">Về trang chủ</a>`:`<a class="btn" href="#bai-${pv}">Học tiếp ${LS(pv)}</a>${LECT[n]?` <a class="btn" href="#bai-${n}-giang-duong">Vào Giảng Đường ${LS(n)}</a>`:''}`}</div></div></section>`};

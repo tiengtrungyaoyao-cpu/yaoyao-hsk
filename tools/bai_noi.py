@@ -11,8 +11,8 @@ sys.path.insert(0, HERE)
 from bai_noi_du_lieu import NOI
 
 if len(sys.argv) == 2 and sys.argv[1] == 'all':
-    for b in ('hsk-1', 'hsk-2'):
-        for n in [str(i) for i in range(1, 16)] + [f'x{i}' for i in range(1, 6)]:
+    for b in ('hsk-1', 'hsk-2', 'hsk-3'):
+        for n in [str(i) for i in range(1, 19)] + [f'x{i}' for i in range(1, 7)]:
             if os.path.exists(f'{ROOT_}/content/{b}/slides-{n}.json'): subprocess.run([sys.executable, __file__, b, n], check=True)
     sys.exit()
 BOOK, K = sys.argv[1:3]

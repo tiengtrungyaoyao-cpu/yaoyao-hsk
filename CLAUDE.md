@@ -129,6 +129,14 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
   Khung `hsk2_khung.py` thêm sẵn `vd_slide`, `np_`, `mr_slide` (tự co chữ), `fill_multi`, `nghe_chon`, `survey_slide` cho các bài sau. `chuan_bi_hsk2.py`: phông câu động lực để ở `/tmp/yy-hsk2/fonts` (biến `YY_TMP`).
 - Tài liệu cô để ở máy: thư mục `HSK 3.0/HSK2` (PPT vàng của cô Bài 1–5 trong `PPT HSK2 3.0`, PPT bản cam `PPT NEW HSK2`, âm sách `MP3 GIÁO TRÌNH NEW HSK2 3.0/N-k.mp3`, âm SBT `FILE NGHE SBT NEW HSK2`, sách/SBT/đáp án/lời nghe trong `FILE SÁCH HSK2`).
 
+## HSK 3 · tiến độ nội dung (23/12/2026)
+- **Mở cuốn HSK 3** (`BOOKS_CFG['hsk-3']`, 18 bài, `content/hsk-3/`): Tổng kết x1…x6 sau Bài 3/6/9/12/15/18; Ôn tập r1 sau Bài 10, r2 sau Bài 18 (tạm theo HSK 2, đã hỏi cô). `index.json` có đủ tên 18 bài + điểm ngữ pháp theo mục lục sách.
+- **Bài 1 (我们去机场接你们) đủ các gian TRỪ BTVN** (cô chưa có PDF SBT HSK 3, dặn chưa làm vội). Theo form HSK 2 (không phiên âm ở ví dụ/bài tập; ngữ pháp ví dụ → giải thích; không Đến lượt bạn). Nguồn máy cô `HSK 3.0/HSK3`: âm sách `HSK 3 bản 3.0…/file nghe + file sách h3/01-1…01-8.mp3`, sách nét `New HSK Course 3 (HSK3.0).pdf` (trang PDF = trang in + 12), PPT bản cam NXB `PPT NEW HSK3…-001|-002/PPT NEW HSK3/《新HSK教程3》第N课.pptx` (đủ 18 bài; ảnh tách ở `/home/claude/b1h3/cam/sNNN-k.*`), âm SBT `FILE AUDIO SBT HSK3….zip` + đáp án SBT.
+  Chạy: `python3 tools/chuan_bi_hsk3_bai1.py [--anh = chỉ làm ảnh] && python3 tools/dung_slides_hsk3_bai1.py && python3 tools/bai_noi.py hsk-3 1 && python3 tools/soan_hsk3_bai1.py && python3 tools/soan_ky_nang_hsk3_bai1.py && python3 tools/skills_audio.py content/hsk-3/skills-1.json && YY_BOOK_DIR=content/hsk-3 python3 tools/kiem_am.py 1 && python3 tools/hz_data.py /tmp/hw/package`.
+  121 slide: ôn HSK 2 → 热身 1, 2 → 4 bài khóa (看上去/看起来 sau BK1; 疑问代词 (1) sau BK2; 多项定语 sau BK3) → 选词填空 (10 câu), 看图说话 (3 tranh, hàm mới `tranh_thoai`) y nguyên sách → 课堂活动 2 tình huống → bài nói mẫu 去机场接朋友 (379 chữ, 109 giây) → 完成句子/对话 y nguyên sách → 连词成句 → bộ thủ, tập viết → tổng kết → 生词表. Ví dụ từ vựng theo bản cam, câu vượt từ đã sửa. 应该, 重要 dùng YAOYAO (bản cam không có ảnh). Khoa Cử 21 mục dạng HSK cấp 3.
+  CHỜ: SBT → BTVN, 字词拓展, chỉnh bộ thủ/tập viết theo SBT; cô chọn chủ đề Từ vựng mở rộng.
+- `tools/tu_hsk3.py`: bảng từ HSK 3 theo bài (词语表 tr.174–182) + `kiem(câu, bài, da_day)` = chỉ cho phép HSK 1 + HSK 2 + HSK 3 đã học (báo cả chữ chưa học). Khung chung: `cover_hsk3`, `tranh_thoai`; `qa_slide` 3 câu tự thu khoảng cách; `passage` tự co chữ nghĩa.
+
 ## Việc còn treo / cần hỏi cô
 1. (Xong 10/12/2026) Repo, Cloudflare Pages, SQL file 6. Còn: cô thử đăng nhập + tạo lớp HSK 2 ở trang giáo viên.
 2. (Đã chốt) Ôn tập 2 buổi sau Bài 10 và 15; 学习小结 là buổi riêng sau Bài 3/6/9/12/15; ảnh lấy từ PPT gốc, thiếu thì cắt PDF sách.

@@ -566,7 +566,7 @@ def qa_slide(title, label, ins, qas, audio=None):
     s = base(title, 'kw', tabs=False)
     instr(s, label, ins)
     y = 31.0; s['steps'] = []
-    b3 = len(qas) > 2 and not NO_PY  # 3 câu có phiên âm: thu khoảng cách cho vừa slide
+    b3 = len(qas) > 2  # 3 câu: thu khoảng cách cho vừa slide
     if b3: y = 28.6
     for k, (q, a) in enumerate(qas):
         sz = fit_sz(q, 28.0 if b3 else 33.5, 80, 24)
@@ -918,8 +918,10 @@ def passage(title, ten, mo_ta, img_rel, full_audio, sents):
     zh = '　　' + ''.join(x[0] for x in sents)
     sz = 30.0
     while sz > 20 and (tw(zh, sz) / ((bw - 4) * 9.6) + 1) * sz * 1.45 > bh * 5.4 * 0.62: sz -= 1
+    vi_ = ' '.join(x[1] for x in sents); vs_ = 16.5
+    while vs_ > 12 and (tw(vi_, vs_) / ((bw - 4) * 9.6) + 0.6) * vs_ * 1.25 > bh * 5.4 * 0.32: vs_ -= 0.5
     c = T(bx + 2, by_ + 2, bw - 4, bh * 0.64, [[run(zh, sz, INK, 'KaiTi')]], anchor='t', hid=True, n='Đoạn văn')
-    v = T(bx + 2, by_ + bh * 0.66, bw - 4, bh * 0.33, [[run(' '.join(x[1] for x in sents), 16.5, BROWN, 'Calibri')]], anchor='t', hid=True, n='Nghĩa đoạn văn')
+    v = T(bx + 2, by_ + bh * 0.66, bw - 4, bh * 0.33, [[run(vi_, vs_, BROWN, 'Calibri')]], anchor='t', hid=True, n='Nghĩa đoạn văn')
     s['els'] += [c, v]
     tl = by['31']
     s['els'].append(T(bx, 82.8, 12.0, 5.0, [[run('Nghe từng câu:', 15.0, BROWN, 'Calibri')]], wrap=False))
@@ -1189,6 +1191,42 @@ def cover_hsk1(so_zh, ten_zh, ten_vi):
     return s
 
 
+def cover_hsk3(so_zh, ten_zh, ten_vi):
+    s = cover(B1, so_zh, ten_zh, ten_vi)
+    for e in s['els']:
+        if e['n'] == 'Tên sách': set_text(e, '新HSK教程')
+        elif e['n'] == 'Tên tập': set_text(e, '三级 · HSK 3')
+        elif e['n'] == 'Tên sách tiếng Việt': set_text(e, 'Giáo trình New HSK 3')
+    return s
+
+
+def tranh_thoai(title, label, ins, img, lines):
+    """看图说话 dạng HỘI THOẠI (HSK 3): tranh to bên trái, lời thoại bên phải. lines = [(người, [chữ, đáp án, chữ, đáp án…])]; '|' ở vị trí đáp án = xuống dòng; bấm hiện đáp án từng lời."""
+    s = base(title, 'sc', tabs=False); instr(s, label, ins)
+    s['els'] += [BOX(4.0, 27.0, 34.0, 63.0, CREAM, '#e6d3a6', 0.05, n='Khung tranh'), IMG(M + img, 5.0, 28.5, 32.0, 60.0, n='Tranh')]
+    n = sum(1 + segs[1::2].count('|') for _, segs in lines); rh = min(12.0, 62.0 / n); x0 = 41.0; W = 55.0; sz = 33.0
+    def rong(segs):
+        w, best = 0, 0
+        for j, t in enumerate(segs):
+            if j % 2 and t == '|': best = max(best, w); w = 0
+            else: w += X(tw(t, sz)) + (3.0 if j % 2 else 0.4)
+        return max(best, w)
+    while sz > 22 and max(rong(g) for _, g in lines) > W - 5.0: sz -= 0.5
+    y = 27.0 + (63.0 - n * rh) / 2
+    for ai, segs in lines:
+        s['els'].append(T(x0, y, 5.0, 9.0, ai + '：', sz, GOLD, 'KaiTi', n='Người nói', wrap=False)); xa = x0 + 5.0; ids = []
+        for j, t in enumerate(segs):
+            if j % 2 and t == '|': y += rh; xa = x0 + 5.0; continue
+            if not t: continue
+            if j % 2 == 0: s['els'].append(T(xa, y, X(tw(t, sz)) + 0.4, 9.0, [[run(t, sz, INK, 'KaiTi')]], wrap=False)); xa += X(tw(t, sz)) + 0.4
+            else:
+                bw = X(tw(t, sz)) + 3.0; s['els'].append(LINE(xa, y + 7.7, bw, BROWN, 'Chỗ trống'))
+                e = T(xa, y, bw, 9.0, [[run(t, sz, RED, 'KaiTi')]], al='ctr', hid=True, wrap=False, n='Đáp án'); s['els'].append(e); ids.append(e['id']); xa += bw
+        if ids: s['steps'].append(show(*ids))
+        y += rh
+    return s
+
+
 def grid_slide(title, cells, cols, note=None, zsz=34.0):
     """Lưới từ: chữ Hán + pinyin hiện sẵn, bấm hiện nghĩa tiếng Việt; ô tự to theo số hàng. note = công thức (đậm, đỏ)."""
     s = base(title, 'sc')
@@ -1317,5 +1355,5 @@ def finish(out):
         if os.path.abspath(sp) != os.path.abspath(CB + M + dst): shutil.copy(sp, CB + M + dst)
         js = js.replace(f'"{kind}/{sub}/{f}"' if kind == 'media' else f'"mau{sub}/{f}"', f'"{M}{dst}"')
     open(P, 'w').write(js)
-    print(f'HSK 2 · Bài {KEY}:', len(out), 'slide')
+    print(os.environ['YY_BOOK_DIR'].split('/')[-1], f'Bài {KEY}:', len(out), 'slide')
     if MISS: print('Chữ đọc bằng pypinyin (kiểm tay):', ' '.join(sorted(MISS)))
