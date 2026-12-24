@@ -21,6 +21,7 @@ Mẫu xem ở Bài 5 web 瑶瑶书院. Hàm dựng sẵn ở `tools/hsk2_khung.p
 - **Mở rộng ngay sau từ đang dạy**: từ trái nghĩa → `trai_nghia` (2 thẻ, 对 ↔ 错); từ đồng nghĩa → `dong_nghia` (ảnh to bên trái, 洗手间 = 卫生间); cặp biển hiệu → `bien_hieu` (男 / 女). Bài khóa nào ít từ thì đề xuất vài từ sát tình huống cho cô chọn trước khi dựng.
 - **Video / bài hát có trong PPT cũ của cô thì giữ lại**, đặt ngay TRƯỚC từ liên quan (Bài 5: 北京欢迎你 trước 欢迎); cắt viền đen cho hình to. Tìm cả ở PPT kiểu cũ `Bài N.pptx` lẫn PPT vàng.
 - **KHÔNG đưa nội dung SBT lên Giảng Đường** (cô chốt 23/12/2026 ở web 瑶瑶仙门, 24/12 áp dụng cả web 瑶瑶书院): bài làm từ nay bỏ slide bộ thủ, tập viết, 字词拓展; sau 连词成句 sang thẳng từ vựng mở rộng theo chủ đề → tổng kết. SBT chỉ dùng cho BTVN (Thanh Đăng).
+- **Trang chủ KHÔNG hiện danh sách bài cần nộp / chưa nộp / đã nộp** (cô bỏ 24/12/2026, cả hai web). Tình trạng nộp bài chỉ xem trong gian Thanh Đăng của từng bài và ở trang giáo viên.
 - Có thể thêm slide trò nói theo chủ đề mở rộng như 猜一猜 (nhìn hình, miêu tả và đoán — mẫu HSK 3 Bài 1).
 
 ## Chốt riêng cho web HSK (10/12/2026)
