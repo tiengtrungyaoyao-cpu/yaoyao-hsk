@@ -1200,6 +1200,78 @@ def cover_hsk3(so_zh, ten_zh, ten_vi):
     return s
 
 
+# ===== mẫu slide cô chốt 24/12/2026 (Bài 5 Boya), dùng cho mọi bài =====
+def loa(s, x, y, au):
+    lo = copy.deepcopy(next(e for e in B1[8]['els'] if e['id'] == '26')); lo.update(id=nid('loa'), n='Loa', x=x, y=y, audio=M + f'w-{au}.mp3')
+    s['els'].append(lo); s.setdefault('trg', {})[lo['id']] = [{'id': lo['id'], 'a': 'play'}]
+
+
+def trai_nghia(title, items, cong_thuc):
+    """Mở rộng từ trái nghĩa (cô yêu cầu 24/12/2026): 2 thẻ to, chữ + bút thuận + mặt cười/buồn hiện sẵn → bấm pinyin + nghĩa → ví dụ. items = [(chữ, pinyin, nghĩa, ảnh, âm, ví dụ, nghĩa ví dụ)]"""
+    s = base(title, 'sc'); s['steps'] = []; w = 44.0
+    for k, (h, p, vi, img, au, vd, vvi) in enumerate(items):
+        x = 4.0 + k * 48.0
+        s['els'] += [BOX(x, 17.5, w, 63.5, CREAM, '#e6d3a6', 0.06, n='Thẻ ' + h), T(x + 1.5, 19.5, 14.0, 20.5, h, 82.0, INK, 'KaiTi', 'ctr', n='Chữ ' + h),
+                     {'id': nid('g'), 'n': 'Bút thuận ' + h, 'x': x + 17.0, 'y': 19.8, 'w': 11.2, 'h': 19.9, 'img': gif_name(h)}, IMG(M + img, x + 30.6, 19.8, 11.5, 19.9, n='Hình ' + h)]
+        a = T(x, 42.0, w, 8.5, [[run(p, 33.0, BROWN2, 'Calibri'), run('   ' + vi, 33.0, INK, 'Calibri')]], al='ctr', hid=True, n='Pinyin + nghĩa')
+        s['els'].append(a); loa(s, x + w - 5.4, 43.4, au)
+        cw = X(tw(vd, 37.0)) + 0.6; e, pys = sent(s, x + (w - cw) / 2, 61.5, cw, vd, sz=37.0, hl=[h], hlc=RED, pysz=20.0, hid=True)
+        v = T(x, 72.0, w, 6.5, vvi, 22.0, BROWN, 'Calibri', 'ctr', hid=True, n='Nghĩa ví dụ'); s['els'].append(v)
+        s['steps'] += [show(a['id']), show(e['id'], *pys, v['id'])]
+    s['els'] += [T(47.0, 44.0, 6.0, 9.0, '↔', 40.0, RED, 'Calibri', 'ctr', b=True, n='Trái nghĩa'),
+                 BOX(4.0, 83.0, 84.0, 7.5, LGOLD, None, 0.3, n='Thanh công thức'), T(4.0, 83.0, 84.0, 7.5, [[run(cong_thuc, 25.0, RED, 'KaiTi', b=1)]], al='ctr', n='Công thức')]
+    return s
+
+
+def dong_nghia(title, h, p, vi, img, au, vds, cong_thuc):
+    """Mở rộng từ đồng nghĩa: ảnh to bên trái; chữ + bút thuận hiện sẵn → bấm pinyin + nghĩa → từng ví dụ. vds = [(câu, nghĩa)]"""
+    s = base(title, 'sc'); s['steps'] = []; x = 50.5; w = 45.5
+    s['els'].append(IMG(M + img, 4.0, 18.0, 44.5, 62.5, n='Hình ' + h))
+    s['els'].append(T(x, 18.0, 20.0, 15.0, h, 60.0, INK, 'KaiTi', 'l', wrap=False, n='Chữ ' + h))
+    for k, c in enumerate(h): s['els'].append({'id': nid('g'), 'n': 'Bút thuận ' + c, 'x': x + 20.6 + k * 8.4, 'y': 18.4, 'w': 7.9, 'h': 14.0, 'img': gif_name(c)})
+    a = T(x, 35.0, w - 6, 8.0, [[run(p, 31.0, BROWN2, 'Calibri'), run('   ' + vi, 31.0, INK, 'Calibri')]], hid=True, n='Pinyin + nghĩa'); s['els'].append(a); s['steps'].append(show(a['id'])); loa(s, x + w - 4.6, 36.2, au)
+    for k, (vd, vvi) in enumerate(vds):
+        y = 50.5 + k * 17.5; e, pys = sent(s, x, y, w, vd, sz=33.0, hl=[h], hlc=RED, pysz=18.0, hid=True)
+        v = T(x, y + 7.6, w, 5.0, vvi, 20.0, BROWN, 'Calibri', hid=True, n='Nghĩa ví dụ'); s['els'].append(v); s['steps'].append(show(e['id'], *pys, v['id']))
+    s['els'] += [BOX(4.0, 83.0, 84.0, 7.5, LGOLD, None, 0.3, n='Thanh công thức'), T(4.0, 83.0, 84.0, 7.5, [[run(cong_thuc, 25.0, RED, 'KaiTi', b=1)]], al='ctr', n='Công thức')]
+    return s
+
+
+def bien_hieu(title, items, cong_thuc):
+    """Mở rộng 男 / 女: biển hiệu to bên trái mỗi thẻ, chữ + bút thuận hiện sẵn → bấm pinyin + nghĩa → ví dụ. items như trai_nghia"""
+    s = base(title, 'sc'); s['steps'] = []; w = 45.0
+    for k, (h, p, vi, img, au, vd, vvi) in enumerate(items):
+        x = 4.0 + k * 47.0; x2 = x + 17.6; w2 = w - 18.4
+        s['els'] += [BOX(x, 17.5, w, 63.5, CREAM, '#e6d3a6', 0.06, n='Thẻ ' + h), IMG(M + img, x + 1.0, 20.0, 16.0, 58.5, n='Biển ' + h), T(x2, 20.0, 12.5, 20.0, h, 80.0, INK, 'KaiTi', 'ctr', n='Chữ ' + h),
+                     {'id': nid('g'), 'n': 'Bút thuận ' + h, 'x': x2 + 13.6, 'y': 20.2, 'w': 11.2, 'h': 19.9, 'img': gif_name(h)}]
+        a = T(x2, 42.5, w2 - 5.0, 8.5, [[run(p, 31.0, BROWN2, 'Calibri'), run('   ' + vi, 31.0, INK, 'Calibri')]], al='ctr', hid=True, n='Pinyin + nghĩa')
+        s['els'].append(a); loa(s, x + w - 5.4, 43.9, au)
+        cw = X(tw(vd, 29.0)) + 0.6; e, pys = sent(s, x2 + (w2 - cw) / 2, 61.0, cw, vd, sz=29.0, hl=[h], hlc=RED, pysz=15.0, hid=True)
+        v = T(x2, 69.5, w2, 8.5, vvi, 18.0, BROWN, 'Calibri', 'ctr', hid=True, n='Nghĩa ví dụ'); s['els'].append(v)
+        s['steps'] += [show(a['id']), show(e['id'], *pys, v['id'])]
+    s['els'] += [BOX(4.0, 83.0, 84.0, 7.5, LGOLD, None, 0.3, n='Thanh công thức'), T(4.0, 83.0, 84.0, 7.5, [[run(cong_thuc, 25.0, RED, 'KaiTi', b=1)]], al='ctr', n='Công thức')]
+    return s
+
+
+def dat_vi_tri(title, items):
+    """Đặt từ vào chỗ đúng (cô chốt 24/12/2026): bấm → khoanh đỏ ngay vị trí A/B/C/D TRONG câu, không có hàng đáp án. items = [(từ, câu có chữ A–D, vị trí đúng)]"""
+    s = base(title, 'sc', tabs=False); instr(s, '选择位置', 'Từ trong ngoặc đặt ở vị trí A, B, C hay D?'); s['steps'] = []; sz = 33.0; lw = 4.8; step = 64.0 / len(items)
+    for k, (tu, cau, dung) in enumerate(items):
+        y = 28.0 + k * step; s['els'].append(BOX(4.0, y, 92.0, step - 2.4, CREAM, '#e6d3a6', 0.12, n=f'Khung câu {k + 1}')); y += (step - 2.4 - 9.0) / 2
+        s['els'].append(T(5.2, y, 4.0, 9.0, f'{k + 1}.', 30.0, GOLD, 'Calibri', n='Số')); x = 9.4
+        s['els'].append(T(x, y, X(tw(f'（{tu}）', sz)) + 0.4, 9.0, [[run(f'（{tu}）', sz, RED, 'KaiTi')]], wrap=False, n='Từ cho sẵn')); x += X(tw(f'（{tu}）', sz)) + 0.4
+        for m in re.findall('[A-D]|[^A-D]+', cau):
+            if m in 'ABCD':
+                s['els'].append(T(x, y, lw, 9.0, m, 32.0, GOLD, 'Calibri', 'ctr', b=True, wrap=False, n='Vị trí ' + m))
+                if m == dung:
+                    c = {'id': nid('c'), 'n': 'Khoanh đáp án', 'x': x + 0.2, 'y': y + 0.23, 'w': lw - 0.4, 'h': (lw - 0.4) * 16 / 9, 'g': 'ellipse', 'ln': {'c': RED, 'w': 0.5, 'd': None}, 'hid': 1}
+                    s['els'].append(c); s['steps'].append(show(c['id']))
+                x += lw
+            else: s['els'].append(T(x, y, X(tw(m, sz)) + 0.2, 9.0, [[run(m, sz, INK, 'KaiTi')]], wrap=False, n='Câu')); x += X(tw(m, sz)) + 0.2
+        assert x < 96, (cau, x)
+    corner_label(s); return s
+
+
 def tranh_thoai(title, label, ins, img, lines):
     """看图说话 dạng HỘI THOẠI (HSK 3): tranh to bên trái, lời thoại bên phải. lines = [(người, [chữ, đáp án, chữ, đáp án…])]; '|' ở vị trí đáp án = xuống dòng; bấm hiện đáp án từng lời."""
     s = base(title, 'sc', tabs=False); instr(s, label, ins)

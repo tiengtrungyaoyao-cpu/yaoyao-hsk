@@ -13,6 +13,16 @@ Web này là bản chép khung của web Boya **瑶瑶书院** (repo `tiengtrung
 - Lôi Đài: câu **nghe** thì có âm, không hiện chữ Hán; câu **chữ** thì không phát âm. Âm phải khớp đúng từ.
 - Đề xuất bố cục/nội dung lớn → gửi cô duyệt trước khi dựng.
 
+## QUY ƯỚC MỚI NHẤT — cô chốt 24/12/2026, ÁP DỤNG CHO MỌI BÀI LÀM TỪ NAY, CẢ HAI WEB (khi trái với mục cũ bên dưới thì theo mục này)
+Mẫu xem ở Bài 5 web 瑶瑶书院. Hàm dựng sẵn ở `tools/hsk2_khung.py` (tiêu đề chủ đề + bấm hiện phiên âm của bài nói mẫu mới có ở `tools/bai_noi.py` web 瑶瑶书院 — làm bài HSK mới thì chép phần `CHU_DE` sang).
+- **连词成句**: luôn dùng kiểu bấm chữ (`order_slide`: đúng → bay xuống câu, sai → lắc). Cắt mảnh sao cho chỉ có MỘT cách xếp đúng (vd. gộp 你有, 是教学楼), vì câu đúng khác thứ tự cũng bị báo sai.
+- **Đặt từ vào chỗ đúng (A/B/C/D)**: `dat_vi_tri` — bấm → khoanh đỏ ngay vị trí TRONG câu, không có hàng đáp án bên dưới.
+- **Bài nói mẫu**: tiêu đề mọi slide ghi chủ đề (“Bài nói mẫu · Phần 1/4 — Chủ đề: Giới thiệu về em, trường học…”). Bài có phiên âm (Boya 1–10, HSK 1): bấm lần 1 hiện chữ Hán, bấm lần 2 hiện phiên âm trên đầu chữ. Viết 我们的学校 khi giới thiệu (这是我们的学校), không viết 这是我们学校.
+- **Mở rộng ngay sau từ đang dạy**: từ trái nghĩa → `trai_nghia` (2 thẻ, 对 ↔ 错); từ đồng nghĩa → `dong_nghia` (ảnh to bên trái, 洗手间 = 卫生间); cặp biển hiệu → `bien_hieu` (男 / 女). Bài khóa nào ít từ thì đề xuất vài từ sát tình huống cho cô chọn trước khi dựng.
+- **Video / bài hát có trong PPT cũ của cô thì giữ lại**, đặt ngay TRƯỚC từ liên quan (Bài 5: 北京欢迎你 trước 欢迎); cắt viền đen cho hình to. Tìm cả ở PPT kiểu cũ `Bài N.pptx` lẫn PPT vàng.
+- **KHÔNG đưa nội dung SBT lên Giảng Đường** (cô chốt 23/12/2026 ở web 瑶瑶仙门, 24/12 áp dụng cả web 瑶瑶书院): bài làm từ nay bỏ slide bộ thủ, tập viết, 字词拓展; sau 连词成句 sang thẳng từ vựng mở rộng theo chủ đề → tổng kết. SBT chỉ dùng cho BTVN (Thanh Đăng).
+- Có thể thêm slide trò nói theo chủ đề mở rộng như 猜一猜 (nhìn hình, miêu tả và đoán — mẫu HSK 3 Bài 1).
+
 ## Chốt riêng cho web HSK (10/12/2026)
 - Tên: **瑶瑶仙门 · YAOYAO HSK**. Repo `tiengtrungyaoyao-cpu/yaoyao-hsk`, nhánh `main`.
 - Giáo trình **新HSK教程 (HSK 3.0) + sách bài tập (学练手册)**. **Cô đổi ưu tiên (10/12/2026, tối): làm nội dung HSK 1 trước**, HSK 2 vẫn mở (đã có khung 15 bài), HSK 3–6 "Sắp mở". HSK 1: 15 bài, mỗi bài 3 bài khóa; Bài 1–3 có 跟读绕口令, Bài 4–15 có 热身; phiên âm ở 小语的彩蛋 Bài 1, chữ Hán ở Bài 7; nhân vật thêm 刘小雪, 刘小明, 杨同乐, 刘明. Cấu trúc 11 sảnh giữ như Boya; Khoa Cử theo dạng đề HSK 3.0 + HSKK.
