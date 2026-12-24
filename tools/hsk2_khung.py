@@ -1211,8 +1211,8 @@ def trai_nghia(title, items, cong_thuc):
     s = base(title, 'sc'); s['steps'] = []; w = 44.0
     for k, (h, p, vi, img, au, vd, vvi) in enumerate(items):
         x = 4.0 + k * 48.0
-        s['els'] += [BOX(x, 17.5, w, 63.5, CREAM, '#e6d3a6', 0.06, n='Thẻ ' + h), T(x + 1.5, 19.5, 14.0, 20.5, h, 82.0, INK, 'KaiTi', 'ctr', n='Chữ ' + h),
-                     {'id': nid('g'), 'n': 'Bút thuận ' + h, 'x': x + 17.0, 'y': 19.8, 'w': 11.2, 'h': 19.9, 'img': gif_name(h)}, IMG(M + img, x + 30.6, 19.8, 11.5, 19.9, n='Hình ' + h)]
+        s['els'] += [BOX(x, 17.5, w, 63.5, CREAM, '#e6d3a6', 0.06, n='Thẻ ' + h), T(x + 1.5, 19.5, 14.0 if len(h) == 1 else 28.0, 20.5, h, 82.0, INK, 'KaiTi', 'ctr', wrap=False, n='Chữ ' + h),
+                     *([{'id': nid('g'), 'n': 'Bút thuận ' + h, 'x': x + 17.0, 'y': 19.8, 'w': 11.2, 'h': 19.9, 'img': gif_name(h)}] if len(h) == 1 else []), IMG(M + img, x + 30.6, 19.8, 11.5, 19.9, n='Hình ' + h)]
         a = T(x, 42.0, w, 8.5, [[run(p, 33.0, BROWN2, 'Calibri'), run('   ' + vi, 33.0, INK, 'Calibri')]], al='ctr', hid=True, n='Pinyin + nghĩa')
         s['els'].append(a); loa(s, x + w - 5.4, 43.4, au)
         cw = X(tw(vd, 37.0)) + 0.6; e, pys = sent(s, x + (w - cw) / 2, 61.5, cw, vd, sz=37.0, hl=[h], hlc=RED, pysz=20.0, hid=True)
