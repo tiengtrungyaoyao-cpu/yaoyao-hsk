@@ -76,7 +76,7 @@ slides = [
  {'k': 'bia', 'zh': '你吃什么？', 'py': 'Nǐ chī shénme?', 'vi': 'Bạn ăn gì?', 'so': '第十一课', 'img': '11-banan'},
  {'k': 'muctieu', 'o': [['11-mian', 'Gọi tên 6 món ăn, đồ uống'], ['11-chi', 'Hỏi và trả lời: ăn gì, uống gì'], ['11-ai', 'Nói món mình thích']]},
  {'k': 'talk', 't': T('复习', 'fùxí', 'Ôn bài cũ'), 'o': [qa[1], qa[2]]},
- {'k': 'cards', 't': T('热身', 'rèshēn', 'Đây là món gì?'), 'w': ['pingguo', 'mifan', 'dangao', 'shui', 'mian', 'niunai'], 'n': 6, 'nghia': 1},
+ {'k': 'cards', 't': T('热身', 'rèshēn', 'Đây là món gì?'), 'w': ['pingguo', 'mifan', 'dangao', 'shui', 'mian', 'niunai'], 'n': 6},
  *[{'k': 'cards', 't': T('冰水 — 热水', 'bīngshuǐ — rèshuǐ', 'Mở rộng'), 'w': e, 'n': 2} if w == 'MR' else {'k': 'tu', 'w': w, 'vd': e} for w, e in tu],
  {'k': 'cards', 't': T('生词', 'shēngcí', 'Nhìn tranh đọc từ'), 'w': ['niunai', 'chi', 'dangao', 'he', 'mifan', 'ai', 'shui', 'pingguo', 'mian'], 'n': 5},
  thay(T('你吃什么？', '', 'Chọn món rồi nói cả câu'), C['c1'], MON, '我吃{}。', 'Wǒ chī {}.', 'Mình ăn {}.', 'F2'),
