@@ -1,4 +1,60 @@
 {
+ "games": [
+  "nghe",
+  "chem",
+  "cau",
+  "the",
+  "nha"
+ ],
+ "viet": [
+  "一",
+  "二",
+  "三",
+  "人",
+  "大",
+  "小",
+  "口",
+  "手",
+  "水"
+ ],
+ "btvn": "trả lời 10 câu ở gian Nghe và nói, quay video rồi nộp lên Google Classroom.",
+ "dai": {
+  "games": [
+   "hop",
+   "lohinh",
+   "dapnhanh"
+  ],
+  "hop": [
+   {
+    "k": "Nhìn tranh, trả lời",
+    "img": "hao21",
+    "q": "今天几号？",
+    "qp": "Jīntiān jǐ hào?",
+    "a": "今天二十一号。",
+    "ap": "Jīntiān èrshíyī hào."
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "q": "Nhà mình có 4 người.",
+    "a": "我家有四口人。",
+    "ap": "Wǒ jiā yǒu sì kǒu rén."
+   },
+   {
+    "k": "Làm động tác",
+    "q": "我的耳朵在这儿。",
+    "qp": "Wǒ de ěrduo zài zhèr.",
+    "a": "Chỉ vào tai của mình",
+    "ap": "và đọc lại cả câu"
+   },
+   {
+    "k": "Hỏi bạn một câu",
+    "img": "shangdian",
+    "q": "Dùng từ 哪儿",
+    "a": "你去哪儿？",
+    "ap": "Nǐ qù nǎr?"
+   }
+  ]
+ },
  "title": "复习",
  "vi": "Ôn tập tổng hợp YCT 1",
  "words": {

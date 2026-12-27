@@ -1,0 +1,1741 @@
+{
+ "title": "你吃什么？",
+ "vi": "Bài 11 · Bạn ăn gì?",
+ "words": {
+  "chi": {
+   "h": "吃",
+   "p": "chī",
+   "m": "ăn",
+   "b": 11,
+   "img": "11-chi"
+  },
+  "he": {
+   "h": "喝",
+   "p": "hē",
+   "m": "uống",
+   "b": 11,
+   "img": "11-he"
+  },
+  "ai": {
+   "h": "爱",
+   "p": "ài",
+   "m": "yêu, thích",
+   "b": 11,
+   "img": "11-ai"
+  },
+  "mian": {
+   "h": "面条",
+   "p": "miàntiáo",
+   "m": "mì",
+   "b": 11,
+   "img": "11-mian"
+  },
+  "pingguo": {
+   "h": "苹果",
+   "p": "píngguǒ",
+   "m": "táo",
+   "b": 11,
+   "img": "11-pingguo"
+  },
+  "dangao": {
+   "h": "蛋糕",
+   "p": "dàngāo",
+   "m": "bánh ga-tô",
+   "b": 11,
+   "img": "11-dangao"
+  },
+  "niunai": {
+   "h": "牛奶",
+   "p": "niúnǎi",
+   "m": "sữa",
+   "b": 11,
+   "img": "11-niunai"
+  },
+  "shui": {
+   "h": "水",
+   "p": "shuǐ",
+   "m": "nước",
+   "b": 11,
+   "img": "11-shui"
+  },
+  "bingshui": {
+   "h": "冰水",
+   "p": "bīngshuǐ",
+   "m": "nước đá",
+   "b": 11,
+   "img": "11-bingshui",
+   "au": "11/sk/eaf3d89c96.mp3"
+  },
+  "reshui": {
+   "h": "热水",
+   "p": "rèshuǐ",
+   "m": "nước nóng",
+   "b": 11,
+   "img": "11-reshui",
+   "au": "11/sk/d69a7de9f0.mp3"
+  },
+  "shousi": {
+   "h": "寿司",
+   "p": "shòusī",
+   "m": "sushi",
+   "b": 11,
+   "img": "11-shousi",
+   "au": "11/sk/6924bc008a.mp3"
+  },
+  "bisa": {
+   "h": "比萨",
+   "p": "bǐsà",
+   "m": "pizza",
+   "b": 11,
+   "img": "11-bisa",
+   "au": "11/sk/cf5fd66d13.mp3"
+  }
+ },
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "你吃什么？",
+   "py": "Nǐ chī shénme?",
+   "vi": "Bạn ăn gì?",
+   "so": "第十一课",
+   "img": "11-banan"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "11-mian",
+     "Gọi tên 6 món ăn, đồ uống"
+    ],
+    [
+     "11-chi",
+     "Hỏi và trả lời: ăn gì, uống gì"
+    ],
+    [
+     "11-ai",
+     "Nói món mình thích"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "q": {
+      "zh": "妈妈，现在几点？",
+      "py": "Māma, xiànzài jǐ diǎn?",
+      "vi": "Mẹ ơi, bây giờ mấy giờ rồi?",
+      "au": "s/jidian.mp3"
+     },
+     "a": {
+      "zh": "十一点十分。",
+      "py": "Shíyī diǎn shí fēn.",
+      "vi": "11 giờ 10 phút.",
+      "au": "s/shiyidian.mp3"
+     },
+     "img": "shoubiao"
+    },
+    {
+     "q": {
+      "zh": "你的生日是几月几号？",
+      "py": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+      "vi": "Sinh nhật bạn là ngày mấy tháng mấy?",
+      "au": "s/shengrijihao.mp3"
+     },
+     "a": {
+      "zh": "一月一号。",
+      "py": "Yī yuè yī hào.",
+      "vi": "Ngày 1 tháng 1.",
+      "au": "s/yiyue.mp3"
+     },
+     "img": "shengri"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Đây là món gì?"
+   ],
+   "w": [
+    "pingguo",
+    "mifan",
+    "dangao",
+    "shui",
+    "mian",
+    "niunai"
+   ],
+   "n": 6,
+   "nghia": 1
+  },
+  {
+   "k": "tu",
+   "w": "chi",
+   "vd": [
+    {
+     "zh": "你吃什么？",
+     "py": "Nǐ chī shénme?",
+     "vi": "Bạn ăn gì?",
+     "au": "11/sk/2f81f47261.mp3"
+    },
+    {
+     "zh": "小猫吃鱼。",
+     "py": "Xiǎo māo chī yú.",
+     "vi": "Mèo con ăn cá.",
+     "au": "11/sk/7d5f13cfe7.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "mifan",
+   "vd": [
+    {
+     "zh": "我吃米饭。",
+     "py": "Wǒ chī mǐfàn.",
+     "vi": "Mình ăn cơm.",
+     "au": "11/sk/7a2193080f.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "mian",
+   "vd": [
+    {
+     "zh": "今天吃面条。",
+     "py": "Jīntiān chī miàntiáo.",
+     "vi": "Hôm nay ăn mì.",
+     "au": "11/sk/e92b02e2dc.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "pingguo",
+   "vd": [
+    {
+     "zh": "你吃苹果吗？",
+     "py": "Nǐ chī píngguǒ ma?",
+     "vi": "Bạn ăn táo không?",
+     "au": "11/sk/31dd6471a5.mp3"
+    },
+    {
+     "zh": "我不吃苹果。",
+     "py": "Wǒ bù chī píngguǒ.",
+     "vi": "Mình không ăn táo.",
+     "au": "11/sk/7cc8367b96.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "dangao",
+   "vd": [
+    {
+     "zh": "今天是我的生日，我吃蛋糕。",
+     "py": "Jīntiān shì wǒ de shēngrì, wǒ chī dàngāo.",
+     "vi": "Hôm nay là sinh nhật mình, mình ăn bánh ga-tô.",
+     "au": "11/sk/d8f895d476.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "niunai",
+   "vd": [
+    {
+     "zh": "小猫喜欢牛奶。",
+     "py": "Xiǎo māo xǐhuan niúnǎi.",
+     "vi": "Mèo con thích sữa.",
+     "au": "11/sk/93646600c2.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "shui",
+   "vd": [
+    {
+     "zh": "水在这儿。",
+     "py": "Shuǐ zài zhèr.",
+     "vi": "Nước ở đây.",
+     "au": "11/sk/7f674e0e47.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "冰水 — 热水",
+    "bīngshuǐ — rèshuǐ",
+    "Mở rộng"
+   ],
+   "w": [
+    "bingshui",
+    "reshui"
+   ],
+   "n": 2
+  },
+  {
+   "k": "tu",
+   "w": "he",
+   "vd": [
+    {
+     "zh": "你喝什么？",
+     "py": "Nǐ hē shénme?",
+     "vi": "Bạn uống gì?",
+     "au": "11/sk/ae579830e8.mp3"
+    },
+    {
+     "zh": "我喝水。",
+     "py": "Wǒ hē shuǐ.",
+     "vi": "Mình uống nước.",
+     "au": "11/sk/001562b958.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "ai",
+   "vd": [
+    {
+     "zh": "我爱爸爸妈妈。",
+     "py": "Wǒ ài bàba māma.",
+     "vi": "Con yêu bố mẹ.",
+     "au": "11/sk/972ebfba87.mp3"
+    },
+    {
+     "zh": "我爱喝牛奶。",
+     "py": "Wǒ ài hē niúnǎi.",
+     "vi": "Mình thích uống sữa.",
+     "au": "11/sk/e6dbf0dcb9.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "niunai",
+    "chi",
+    "dangao",
+    "he",
+    "mifan",
+    "ai",
+    "shui",
+    "pingguo",
+    "mian"
+   ],
+   "n": 5
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你吃什么？",
+    "",
+    "Chọn món rồi nói cả câu"
+   ],
+   "q": {
+    "zh": "你吃什么？",
+    "py": "Nǐ chī shénme?",
+    "vi": "Con ăn gì?",
+    "au": "11/s/c1.mp3"
+   },
+   "o": [
+    {
+     "img": "mifan",
+     "s": {
+      "zh": "我吃米饭。",
+      "py": "Wǒ chī mǐfàn.",
+      "vi": "Mình ăn cơm.",
+      "au": "11/sk/7a2193080f.mp3"
+     }
+    },
+    {
+     "img": "mian",
+     "s": {
+      "zh": "我吃面条。",
+      "py": "Wǒ chī miàntiáo.",
+      "vi": "Mình ăn mì.",
+      "au": "11/sk/54240d41d0.mp3"
+     }
+    },
+    {
+     "img": "pingguo",
+     "s": {
+      "zh": "我吃苹果。",
+      "py": "Wǒ chī píngguǒ.",
+      "vi": "Mình ăn táo.",
+      "au": "11/sk/dbbd6c8cf8.mp3"
+     }
+    },
+    {
+     "img": "dangao",
+     "s": {
+      "zh": "我吃蛋糕。",
+      "py": "Wǒ chī dàngāo.",
+      "vi": "Mình ăn bánh ga-tô.",
+      "au": "11/sk/ce33095aff.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我吃＿＿。",
+    "Wǒ chī …."
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你喝什么？",
+    "",
+    "Chọn đồ uống rồi nói cả câu"
+   ],
+   "q": {
+    "zh": "你喝什么？",
+    "py": "Nǐ hē shénme?",
+    "vi": "Bạn uống gì?",
+    "au": "11/sk/ae579830e8.mp3"
+   },
+   "o": [
+    {
+     "img": "niunai",
+     "s": {
+      "zh": "我喝牛奶。",
+      "py": "Wǒ hē niúnǎi.",
+      "vi": "Mình uống sữa.",
+      "au": "11/sk/bf9168bfeb.mp3"
+     }
+    },
+    {
+     "img": "shui",
+     "s": {
+      "zh": "我喝水。",
+      "py": "Wǒ hē shuǐ.",
+      "vi": "Mình uống nước.",
+      "au": "11/sk/001562b958.mp3"
+     }
+    },
+    {
+     "img": "bingshui",
+     "s": {
+      "zh": "我喝冰水。",
+      "py": "Wǒ hē bīngshuǐ.",
+      "vi": "Mình uống nước đá.",
+      "au": "11/sk/b54d997135.mp3"
+     }
+    },
+    {
+     "img": "reshui",
+     "s": {
+      "zh": "我喝热水。",
+      "py": "Wǒ hē rèshuǐ.",
+      "vi": "Mình uống nước nóng.",
+      "au": "11/sk/a3fb315e42.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我喝＿＿。",
+    "Wǒ hē …."
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "chipingguo",
+   "o": [
+    {
+     "zh": "你吃什么？",
+     "py": "Nǐ chī shénme?",
+     "vi": "Con ăn gì?",
+     "au": "11/s/c1.mp3"
+    },
+    {
+     "zh": "我吃苹果。",
+     "py": "Wǒ chī píngguǒ.",
+     "vi": "Con ăn táo.",
+     "au": "11/s/c2.mp3"
+    },
+    {
+     "zh": "牛奶和水，你喝哪个？",
+     "py": "Niúnǎi hé shuǐ, nǐ hē nǎge?",
+     "vi": "Sữa và nước, con uống cái nào?",
+     "au": "11/s/c3.mp3"
+    },
+    {
+     "zh": "我喝牛奶。",
+     "py": "Wǒ hē niúnǎi.",
+     "vi": "Con uống sữa.",
+     "au": "11/s/c4.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "11/s/c1.mp3",
+    "11/s/c2.mp3",
+    "11/s/c3.mp3",
+    "11/s/c4.mp3"
+   ],
+   "s": {
+    "zh": "她喝什么？",
+    "py": "Tā hē shénme?",
+    "vi": "Bạn ấy uống gì?",
+    "au": "11/sk/bf1677b0ad.mp3"
+   },
+   "opts": [
+    "11-shui",
+    "11-pingguo",
+    "11-niunai"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "chimian",
+   "o": [
+    {
+     "zh": "今天吃什么？",
+     "py": "Jīntiān chī shénme?",
+     "vi": "Hôm nay ăn gì ạ?",
+     "au": "11/s/d1.mp3"
+    },
+    {
+     "zh": "今天是爸爸的生日，吃面条。",
+     "py": "Jīntiān shì bàba de shēngrì, chī miàntiáo.",
+     "vi": "Hôm nay là sinh nhật bố, ăn mì.",
+     "au": "11/s/d2.mp3"
+    },
+    {
+     "zh": "我爱吃蛋糕。",
+     "py": "Wǒ ài chī dàngāo.",
+     "vi": "Con thích ăn bánh ga-tô.",
+     "au": "11/s/d3.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "11/s/d1.mp3",
+    "11/s/d2.mp3",
+    "11/s/d3.mp3"
+   ],
+   "s": {
+    "zh": "他爱吃什么？",
+    "py": "Tā ài chī shénme?",
+    "vi": "Bạn ấy thích ăn gì?",
+    "au": "11/sk/14dbccb991.mp3"
+   },
+   "opts": [
+    "11-dangao",
+    "11-mian",
+    "mifan"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你爱吃什么？",
+    "",
+    "Chọn món con thích"
+   ],
+   "q": {
+    "zh": "你爱吃什么？",
+    "py": "Nǐ ài chī shénme?",
+    "vi": "Bạn thích ăn gì?",
+    "au": "11/sk/090de157f2.mp3"
+   },
+   "o": [
+    {
+     "img": "mifan",
+     "s": {
+      "zh": "我爱吃米饭。",
+      "py": "Wǒ ài chī mǐfàn.",
+      "vi": "Mình thích ăn cơm.",
+      "au": "11/sk/c311855b60.mp3"
+     }
+    },
+    {
+     "img": "mian",
+     "s": {
+      "zh": "我爱吃面条。",
+      "py": "Wǒ ài chī miàntiáo.",
+      "vi": "Mình thích ăn mì.",
+      "au": "11/sk/5720b1326e.mp3"
+     }
+    },
+    {
+     "img": "pingguo",
+     "s": {
+      "zh": "我爱吃苹果。",
+      "py": "Wǒ ài chī píngguǒ.",
+      "vi": "Mình thích ăn táo.",
+      "au": "11/sk/d779e6ac9e.mp3"
+     }
+    },
+    {
+     "img": "dangao",
+     "s": {
+      "zh": "我爱吃蛋糕。",
+      "py": "Wǒ ài chī dàngāo.",
+      "vi": "Mình thích ăn bánh ga-tô.",
+      "au": "11/sk/dfbafcd12a.mp3"
+     }
+    },
+    {
+     "img": "shousi",
+     "s": {
+      "zh": "我爱吃寿司。",
+      "py": "Wǒ ài chī shòusī.",
+      "vi": "Mình thích ăn sushi.",
+      "au": "11/sk/28f42882a3.mp3"
+     }
+    },
+    {
+     "img": "bisa",
+     "s": {
+      "zh": "我爱吃比萨。",
+      "py": "Wǒ ài chī bǐsà.",
+      "vi": "Mình thích ăn pizza.",
+      "au": "11/sk/9b5cf93685.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我爱吃＿＿。",
+    "Wǒ ài chī …."
+   ]
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "你爱喝什么？",
+      "py": "Nǐ ài hē shénme?",
+      "vi": "Bạn thích uống gì?",
+      "au": "11/sk/febdf75006.mp3"
+     },
+     {
+      "zh": "我爱喝牛奶。",
+      "py": "Wǒ ài hē niúnǎi.",
+      "vi": "Mình thích uống sữa.",
+      "au": "11/sk/e6dbf0dcb9.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你妈妈喜欢吃什么？",
+      "py": "Nǐ māma xǐhuan chī shénme?",
+      "vi": "Mẹ bạn thích ăn gì?",
+      "au": "11/sk/ad3f4e0477.mp3"
+     },
+     {
+      "zh": "她喜欢吃面条。",
+      "py": "Tā xǐhuan chī miàntiáo.",
+      "vi": "Mẹ thích ăn mì.",
+      "au": "11/sk/d7290940b0.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你吃苹果吗？",
+      "py": "Nǐ chī píngguǒ ma?",
+      "vi": "Bạn ăn táo không?",
+      "au": "11/sk/31dd6471a5.mp3"
+     },
+     {
+      "zh": "我不吃苹果。",
+      "py": "Wǒ bù chī píngguǒ.",
+      "vi": "Mình không ăn táo.",
+      "au": "11/sk/7cc8367b96.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    1,
+    0
+   ]
+  },
+  {
+   "k": "video",
+   "t": [
+    "小故事",
+    "xiǎo gùshi",
+    "Truyện nhỏ: 你喜欢吃什么？"
+   ],
+   "src": "11/truyen.mp4"
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "你喜欢吃什么？",
+    "Nǐ xǐhuan chī shénme?",
+    "Bấm tranh để nghe"
+   ],
+   "o": [
+    [
+     "11-gs1",
+     {
+      "zh": "我喜欢吃寿司。",
+      "py": "Wǒ xǐhuan chī shòusī.",
+      "vi": "Mình thích ăn sushi.",
+      "au": "11/s/g1.mp3"
+     }
+    ],
+    [
+     "11-gs2",
+     {
+      "zh": "我喜欢吃比萨。",
+      "py": "Wǒ xǐhuan chī bǐsà.",
+      "vi": "Mình thích ăn pizza.",
+      "au": "11/s/g2.mp3"
+     }
+    ],
+    [
+     "11-gs3",
+     {
+      "zh": "我们爱喝冰水。",
+      "py": "Wǒmen ài hē bīngshuǐ.",
+      "vi": "Chúng mình thích uống nước đá.",
+      "au": "11/s/g3.mp3"
+     }
+    ],
+    [
+     "11-gs4",
+     {
+      "zh": "我们爱喝热水。",
+      "py": "Wǒmen ài hē rèshuǐ.",
+      "vi": "Chúng mình thích uống nước nóng.",
+      "au": "11/s/g4.mp3"
+     }
+    ]
+   ]
+  },
+  {
+   "k": "video",
+   "t": [
+    "你爱吃什么？",
+    "Nǐ ài chī shénme?",
+    "Hát theo"
+   ],
+   "src": "11/vande.mp4"
+  },
+  {
+   "k": "loi",
+   "t": [
+    "你爱吃什么？",
+    "",
+    "Đọc theo nhịp"
+   ],
+   "au": "11/s/vande.mp3",
+   "o": [
+    [
+     "11-xiongmao",
+     "熊猫爱吃竹子，",
+     "Xióngmāo ài chī zhúzi,",
+     "Gấu trúc thích ăn tre,"
+    ],
+    [
+     "11-houzi",
+     "猴子爱吃香蕉。",
+     "hóuzi ài chī xiāngjiāo.",
+     "Khỉ thích ăn chuối."
+    ],
+    [
+     "",
+     "你爱吃什么？",
+     "Nǐ ài chī shénme?",
+     "Bạn thích ăn gì?"
+    ],
+    [
+     "11-nanhai",
+     "我爱吃苹果，果果果果果。",
+     "Wǒ ài chī píngguǒ, guǒ guǒ guǒ guǒ guǒ.",
+     "Mình thích ăn táo, táo táo táo táo táo."
+    ]
+   ]
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "你",
+      "吃",
+      "什么？"
+     ],
+     "s": {
+      "zh": "你吃什么？",
+      "py": "Nǐ chī shénme?",
+      "vi": "Con ăn gì?",
+      "au": "11/s/c1.mp3"
+     }
+    },
+    {
+     "t": [
+      "我",
+      "爱",
+      "吃",
+      "蛋糕。"
+     ],
+     "s": {
+      "zh": "我爱吃蛋糕。",
+      "py": "Wǒ ài chī dàngāo.",
+      "vi": "Con thích ăn bánh ga-tô.",
+      "au": "11/s/d3.mp3"
+     }
+    },
+    {
+     "t": [
+      "今天",
+      "吃",
+      "面条。"
+     ],
+     "s": {
+      "zh": "今天吃面条。",
+      "py": "Jīntiān chī miàntiáo.",
+      "vi": "Hôm nay ăn mì.",
+      "au": "11/sk/e92b02e2dc.mp3"
+     }
+    },
+    {
+     "t": [
+      "牛奶和水，",
+      "你",
+      "喝",
+      "哪个？"
+     ],
+     "s": {
+      "zh": "牛奶和水，你喝哪个？",
+      "py": "Niúnǎi hé shuǐ, nǐ hē nǎge?",
+      "vi": "Sữa và nước, con uống cái nào?",
+      "au": "11/s/c3.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "mifan",
+    "mian",
+    "pingguo",
+    "niunai",
+    "shui",
+    "dangao",
+    "chi",
+    "he",
+    "ai"
+   ],
+   "n": 5,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "goimon",
+  "bong",
+  "cau",
+  "khac"
+ ],
+ "tv": [
+  "chi",
+  "mifan",
+  "mian",
+  "pingguo",
+  "dangao",
+  "niunai",
+  "shui",
+  "he",
+  "ai",
+  "bingshui",
+  "reshui",
+  "shousi",
+  "bisa",
+  "xihuan",
+  "shenme"
+ ],
+ "noun": [
+  "mifan",
+  "mian",
+  "pingguo",
+  "dangao",
+  "niunai",
+  "shui",
+  "bingshui",
+  "reshui",
+  "shousi",
+  "bisa"
+ ],
+ "goimon": [
+  {
+   "s": {
+    "zh": "我爱吃面条。",
+    "py": "Wǒ ài chī miàntiáo.",
+    "vi": "Mình thích ăn mì.",
+    "au": "11/sk/5720b1326e.mp3"
+   },
+   "ok": "mian",
+   "be": "11-be2"
+  },
+  {
+   "s": {
+    "zh": "我喝冰水。",
+    "py": "Wǒ hē bīngshuǐ.",
+    "vi": "Mình uống nước đá.",
+    "au": "11/sk/b54d997135.mp3"
+   },
+   "ok": "bingshui",
+   "be": "11-be1"
+  },
+  {
+   "s": {
+    "zh": "我吃苹果。",
+    "py": "Wǒ chī píngguǒ.",
+    "vi": "Con ăn táo.",
+    "au": "11/s/c2.mp3"
+   },
+   "ok": "pingguo",
+   "be": "11-be2"
+  },
+  {
+   "s": {
+    "zh": "我喜欢吃比萨。",
+    "py": "Wǒ xǐhuan chī bǐsà.",
+    "vi": "Mình thích ăn pizza.",
+    "au": "11/s/g2.mp3"
+   },
+   "ok": "bisa",
+   "be": "11-be1"
+  },
+  {
+   "s": {
+    "zh": "我喝热水。",
+    "py": "Wǒ hē rèshuǐ.",
+    "vi": "Mình uống nước nóng.",
+    "au": "11/sk/a3fb315e42.mp3"
+   },
+   "ok": "reshui",
+   "be": "11-be1"
+  },
+  {
+   "s": {
+    "zh": "我爱吃米饭。",
+    "py": "Wǒ ài chī mǐfàn.",
+    "vi": "Mình thích ăn cơm.",
+    "au": "11/sk/c311855b60.mp3"
+   },
+   "ok": "mifan",
+   "be": "11-be2"
+  },
+  {
+   "s": {
+    "zh": "我爱吃蛋糕。",
+    "py": "Wǒ ài chī dàngāo.",
+    "vi": "Con thích ăn bánh ga-tô.",
+    "au": "11/s/d3.mp3"
+   },
+   "ok": "dangao",
+   "be": "11-be1"
+  },
+  {
+   "s": {
+    "zh": "我喝牛奶。",
+    "py": "Wǒ hē niúnǎi.",
+    "vi": "Con uống sữa.",
+    "au": "11/s/c4.mp3"
+   },
+   "ok": "niunai",
+   "be": "11-be2"
+  }
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "我",
+    "吃",
+    "苹果。"
+   ],
+   "s": {
+    "zh": "我吃苹果。",
+    "py": "Wǒ chī píngguǒ.",
+    "vi": "Mình ăn táo.",
+    "au": "11/s/c2.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "爱",
+    "吃",
+    "蛋糕。"
+   ],
+   "s": {
+    "zh": "我爱吃蛋糕。",
+    "py": "Wǒ ài chī dàngāo.",
+    "vi": "Mình thích ăn bánh ga-tô.",
+    "au": "11/s/d3.mp3"
+   }
+  },
+  {
+   "t": [
+    "今天",
+    "吃",
+    "面条。"
+   ],
+   "s": {
+    "zh": "今天吃面条。",
+    "py": "Jīntiān chī miàntiáo.",
+    "vi": "Hôm nay ăn mì.",
+    "au": "11/sk/e92b02e2dc.mp3"
+   }
+  },
+  {
+   "t": [
+    "小猫",
+    "喜欢",
+    "牛奶。"
+   ],
+   "s": {
+    "zh": "小猫喜欢牛奶。",
+    "py": "Xiǎo māo xǐhuan niúnǎi.",
+    "vi": "Mèo con thích sữa.",
+    "au": "11/sk/93646600c2.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "不吃",
+    "苹果。"
+   ],
+   "s": {
+    "zh": "我不吃苹果。",
+    "py": "Wǒ bù chī píngguǒ.",
+    "vi": "Mình không ăn táo.",
+    "au": "11/sk/7cc8367b96.mp3"
+   }
+  },
+  {
+   "t": [
+    "我们",
+    "爱",
+    "喝",
+    "热水。"
+   ],
+   "s": {
+    "zh": "我们爱喝热水。",
+    "py": "Wǒmen ài hē rèshuǐ.",
+    "vi": "Chúng mình thích uống nước nóng.",
+    "au": "11/s/g4.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "mian",
+    "mifan",
+    "shangdian",
+    "dangao"
+   ],
+   2
+  ],
+  [
+   [
+    "xihuan",
+    "yanjing",
+    "bizi",
+    "erduo"
+   ],
+   0
+  ],
+  [
+   [
+    "niao",
+    "yu",
+    "mao",
+    "shui"
+   ],
+   3
+  ],
+  [
+   [
+    "da",
+    "chang",
+    "gao",
+    "chi"
+   ],
+   3
+  ],
+  [
+   [
+    "kan",
+    "bu",
+    "qu",
+    "he"
+   ],
+   1
+  ]
+ ],
+ "viet": [
+  "牛",
+  "米",
+  "水"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "牛奶",
+    "py": "niúnǎi",
+    "vi": "sữa",
+    "au": "w/niunai.mp3"
+   },
+   "img": "11-niunai",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "米饭",
+    "py": "mǐfàn",
+    "vi": "cơm",
+    "au": "w/mifan.mp3"
+   },
+   "img": "11-mian",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我爱吃蛋糕，不爱吃米饭。",
+    "py": "Wǒ ài chī dàngāo, bú ài chī mǐfàn.",
+    "vi": "Mình thích bánh ga-tô, không thích cơm.",
+    "au": "11/sk/1113d8bc62.mp3"
+   },
+   "img": "11-dangao",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我们爱喝热水。",
+    "py": "Wǒmen ài hē rèshuǐ.",
+    "vi": "Chúng mình thích uống nước nóng.",
+    "au": "11/s/g4.mp3"
+   },
+   "img": "11-bingshui",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你吃什么？\n我吃米饭。",
+    "py": "Nǐ chī shénme?\nWǒ chī mǐfàn.",
+    "vi": "Bạn ăn gì?\nMình ăn cơm.",
+    "au": "11/sk/2a4b0b2693.mp3"
+   },
+   "opts": [
+    "11-mian",
+    "mifan",
+    "11-pingguo"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你喝牛奶吗？\n我不喝牛奶，我喝水。",
+    "py": "Nǐ hē niúnǎi ma?\nWǒ bù hē niúnǎi, wǒ hē shuǐ.",
+    "vi": "Bạn uống sữa không?\nMình không uống sữa, mình uống nước.",
+    "au": "11/sk/44e63f4cec.mp3"
+   },
+   "opts": [
+    "11-niunai",
+    "11-reshui",
+    "11-shui"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "妹妹喜欢吃什么？\n她喜欢吃苹果。",
+    "py": "Mèimei xǐhuan chī shénme?\nTā xǐhuan chī píngguǒ.",
+    "vi": "Em gái thích ăn gì?\nEm thích ăn táo.",
+    "au": "11/sk/49388e1fcf.mp3"
+   },
+   "opts": [
+    "11-pingguo",
+    "11-dangao",
+    "yu"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "今天几号？\n今天八号，是妈妈的生日。",
+    "py": "Jīntiān jǐ hào?\nJīntiān bā hào, shì māma de shēngrì.",
+    "vi": "Hôm nay ngày mấy?\nHôm nay ngày 8, là sinh nhật mẹ.",
+    "au": "11/sk/e12f545610.mp3"
+   },
+   "opts": [
+    "%5/6",
+    "%5/8",
+    "%5/18"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "你吃什么？",
+    "py": "Nǐ chī shénme?",
+    "vi": "Con ăn gì?",
+    "au": "11/s/c1.mp3"
+   },
+   "img": "11-banan"
+  },
+  {
+   "s": {
+    "zh": "我吃苹果。",
+    "py": "Wǒ chī píngguǒ.",
+    "vi": "Con ăn táo.",
+    "au": "11/s/c2.mp3"
+   },
+   "img": "11-pingguo"
+  },
+  {
+   "s": {
+    "zh": "我喝牛奶。",
+    "py": "Wǒ hē niúnǎi.",
+    "vi": "Con uống sữa.",
+    "au": "11/s/c4.mp3"
+   },
+   "img": "11-niunai"
+  },
+  {
+   "s": {
+    "zh": "我爱吃蛋糕。",
+    "py": "Wǒ ài chī dàngāo.",
+    "vi": "Con thích ăn bánh ga-tô.",
+    "au": "11/s/d3.mp3"
+   },
+   "img": "11-dangao"
+  },
+  {
+   "s": {
+    "zh": "我喜欢吃寿司。",
+    "py": "Wǒ xǐhuan chī shòusī.",
+    "vi": "Mình thích ăn sushi.",
+    "au": "11/s/g1.mp3"
+   },
+   "img": "11-shousi"
+  },
+  {
+   "s": {
+    "zh": "牛奶和水，你喝哪个？",
+    "py": "Niúnǎi hé shuǐ, nǐ hē nǎge?",
+    "vi": "Sữa và nước, con uống cái nào?",
+    "au": "11/s/c3.mp3"
+   },
+   "img": ""
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "你吃什么？",
+    "py": "Nǐ chī shénme?",
+    "vi": "Con ăn gì?",
+    "au": "11/s/c1.mp3"
+   },
+   "a": {
+    "zh": "我吃面条。",
+    "py": "Wǒ chī miàntiáo.",
+    "vi": "Mình ăn mì.",
+    "au": "11/sk/54240d41d0.mp3"
+   },
+   "keys": "吃"
+  },
+  {
+   "q": {
+    "zh": "你喝什么？",
+    "py": "Nǐ hē shénme?",
+    "vi": "Bạn uống gì?",
+    "au": "11/sk/ae579830e8.mp3"
+   },
+   "a": {
+    "zh": "我喝牛奶。",
+    "py": "Wǒ hē niúnǎi.",
+    "vi": "Mình uống sữa.",
+    "au": "11/sk/bf9168bfeb.mp3"
+   },
+   "keys": "喝"
+  },
+  {
+   "q": {
+    "zh": "你爱吃什么？",
+    "py": "Nǐ ài chī shénme?",
+    "vi": "Bạn thích ăn gì?",
+    "au": "11/sk/090de157f2.mp3"
+   },
+   "a": {
+    "zh": "我爱吃蛋糕。",
+    "py": "Wǒ ài chī dàngāo.",
+    "vi": "Mình thích ăn bánh ga-tô.",
+    "au": "11/sk/dfbafcd12a.mp3"
+   },
+   "keys": "吃"
+  },
+  {
+   "q": {
+    "zh": "牛奶和水，你喝哪个？",
+    "py": "Niúnǎi hé shuǐ, nǐ hē nǎge?",
+    "vi": "Sữa và nước, con uống cái nào?",
+    "au": "11/s/c3.mp3"
+   },
+   "a": {
+    "zh": "我喝牛奶。",
+    "py": "Wǒ hē niúnǎi.",
+    "vi": "Con uống sữa.",
+    "au": "11/s/c4.mp3"
+   },
+   "keys": "喝|水|牛奶"
+  },
+  {
+   "q": {
+    "zh": "你妈妈喜欢吃什么？",
+    "py": "Nǐ māma xǐhuan chī shénme?",
+    "vi": "Mẹ con thích ăn gì?",
+    "au": "11/sk/ad3f4e0477.mp3"
+   },
+   "a": {
+    "zh": "我妈妈喜欢吃面条。",
+    "py": "Wǒ māma xǐhuan chī miàntiáo.",
+    "vi": "Mẹ con thích ăn mì.",
+    "au": "11/sk/d368c02b30.mp3"
+   },
+   "keys": "吃"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Đúng hay sai",
+   "vi": "dungsai",
+   "items": [
+    {
+     "k": "tf",
+     "s": {
+      "zh": "他爱吃米饭。",
+      "py": "Tā ài chī mǐfàn.",
+      "vi": "Bạn ấy thích ăn cơm.",
+      "au": "11/s/t1.mp3"
+     },
+     "img": "11-t1",
+     "ok": 1
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "牛奶在这儿，你喝吗？",
+      "py": "Niúnǎi zài zhèr, nǐ hē ma?",
+      "vi": "Sữa ở đây, bạn uống không?",
+      "au": "11/s/t2.mp3"
+     },
+     "img": "11-t2",
+     "ok": 0
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "她不爱吃这个。",
+      "py": "Tā bú ài chī zhège.",
+      "vi": "Bạn ấy không thích ăn cái này.",
+      "au": "11/s/t3.mp3"
+     },
+     "img": "11-t3",
+     "ok": 0
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "这是谁的苹果？",
+      "py": "Zhè shì shéi de píngguǒ?",
+      "vi": "Đây là táo của ai?",
+      "au": "11/s/t4.mp3"
+     },
+     "img": "11-t4",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "我爱喝热水。",
+      "py": "Wǒ ài hē rèshuǐ.",
+      "vi": "Mình thích uống nước nóng.",
+      "au": "11/sk/90f3c12cb9.mp3"
+     },
+     "opts": [
+      "11-reshui",
+      "11-bingshui",
+      "11-niunai"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你吃苹果吗？\n不吃，我吃面条。",
+      "py": "Nǐ chī píngguǒ ma?\nBù chī, wǒ chī miàntiáo.",
+      "vi": "Bạn ăn táo không?\nKhông, mình ăn mì.",
+      "au": "11/sk/80f5122f2b.mp3"
+     },
+     "opts": [
+      "11-pingguo",
+      "mifan",
+      "11-mian"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "爸爸喝什么？\n爸爸喝牛奶。",
+      "py": "Bàba hē shénme?\nBàba hē niúnǎi.",
+      "vi": "Bố uống gì?\nBố uống sữa.",
+      "au": "11/sk/9e377ad656.mp3"
+     },
+     "opts": [
+      "11-shui",
+      "11-niunai",
+      "11-dangao"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "蛋糕",
+      "py": "dàngāo",
+      "vi": "bánh ga-tô"
+     },
+     "img": "11-dangao",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "我吃苹果。",
+      "py": "Wǒ chī píngguǒ.",
+      "vi": "Con ăn táo."
+     },
+     "img": "11-mian",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "喝",
+      "py": "hē",
+      "vi": "uống"
+     },
+     "img": "11-chi",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "我喜欢吃比萨。",
+      "py": "Wǒ xǐhuan chī bǐsà.",
+      "vi": "Mình thích ăn pizza."
+     },
+     "img": "11-gs2",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn từ điền vào chỗ trống",
+   "vi": "dientu",
+   "items": [
+    {
+     "k": "fill",
+     "img": "11-t5",
+     "s": {
+      "zh": "（　）吃米饭？\n我吃米饭。",
+      "py": "(　) chī mǐfàn?\nWǒ chī mǐfàn.",
+      "vi": "Ai ăn cơm?\nMình ăn cơm."
+     },
+     "opts": [
+      [
+       "牛奶",
+       "niúnǎi"
+      ],
+      [
+       "谁",
+       "shéi"
+      ],
+      [
+       "谢谢",
+       "xièxie"
+      ],
+      [
+       "什么",
+       "shénme"
+      ]
+     ],
+     "ok": 1
+    },
+    {
+     "k": "fill",
+     "img": "11-t6",
+     "s": {
+      "zh": "她们爱吃（　）？\n面条。",
+      "py": "Tāmen ài chī (　)?\nMiàntiáo.",
+      "vi": "Các bạn ấy thích ăn gì?\nMì."
+     },
+     "opts": [
+      [
+       "牛奶",
+       "niúnǎi"
+      ],
+      [
+       "谁",
+       "shéi"
+      ],
+      [
+       "谢谢",
+       "xièxie"
+      ],
+      [
+       "什么",
+       "shénme"
+      ]
+     ],
+     "ok": 3
+    },
+    {
+     "k": "fill",
+     "img": "11-t7",
+     "s": {
+      "zh": "你喝什么？\n水，（　）。",
+      "py": "Nǐ hē shénme?\nShuǐ, (　).",
+      "vi": "Bạn uống gì?\nNước, cảm ơn."
+     },
+     "opts": [
+      [
+       "牛奶",
+       "niúnǎi"
+      ],
+      [
+       "谁",
+       "shéi"
+      ],
+      [
+       "谢谢",
+       "xièxie"
+      ],
+      [
+       "什么",
+       "shénme"
+      ]
+     ],
+     "ok": 2
+    },
+    {
+     "k": "fill",
+     "img": "11-t8",
+     "s": {
+      "zh": "你爱喝（　）吗？\n爱喝。",
+      "py": "Nǐ ài hē (　) ma?\nÀi hē.",
+      "vi": "Bạn thích uống sữa không?\nThích."
+     },
+     "opts": [
+      [
+       "牛奶",
+       "niúnǎi"
+      ],
+      [
+       "谁",
+       "shéi"
+      ],
+      [
+       "谢谢",
+       "xièxie"
+      ],
+      [
+       "什么",
+       "shénme"
+      ]
+     ],
+     "ok": 0
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "matthan",
+   "nhahang"
+  ],
+  "hop": [
+   {
+    "k": "Nhìn tranh, trả lời",
+    "img": "~3:00",
+    "q": "现在几点？",
+    "qp": "Xiànzài jǐ diǎn?",
+    "a": "现在三点。",
+    "ap": "Xiànzài sān diǎn."
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "q": "Hôm nay thứ Sáu.",
+    "a": "今天星期五。",
+    "ap": "Jīntiān Xīngqīwǔ."
+   },
+   {
+    "k": "Làm động tác",
+    "q": "我的鼻子在这儿。",
+    "qp": "Wǒ de bízi zài zhèr.",
+    "a": "Chỉ vào mũi của mình",
+    "ap": "và đọc lại cả câu"
+   },
+   {
+    "k": "Hỏi bạn một câu",
+    "img": "gou",
+    "q": "Dùng từ 谁",
+    "a": "这是谁的狗？",
+    "ap": "Zhè shì shéi de gǒu?"
+   }
+  ],
+  "matthan": {
+   "w": [
+    "mifan",
+    "mian",
+    "dangao",
+    "pingguo",
+    "niunai"
+   ]
+  },
+  "nhahang": {
+   "an": [
+    "mifan",
+    "mian",
+    "pingguo",
+    "dangao",
+    "shousi",
+    "bisa"
+   ],
+   "uong": [
+    "niunai",
+    "shui",
+    "bingshui",
+    "reshui"
+   ],
+   "gia": {
+    "mifan": 3,
+    "mian": 16,
+    "pingguo": 6,
+    "dangao": 18,
+    "shousi": 20,
+    "bisa": 25,
+    "niunai": 10,
+    "shui": 2,
+    "bingshui": 3,
+    "reshui": 1
+   },
+   "loi": [
+    {
+     "zh": "你吃什么？",
+     "py": "Nǐ chī shénme?",
+     "vi": "Con ăn gì?",
+     "au": "11/s/c1.mp3"
+    },
+    {
+     "zh": "你喝什么？",
+     "py": "Nǐ hē shénme?",
+     "vi": "Bạn uống gì?",
+     "au": "11/sk/ae579830e8.mp3"
+    },
+    {
+     "zh": "谢谢！",
+     "py": "Xièxie!",
+     "vi": "Cảm ơn!",
+     "au": "w/xiexie.mp3"
+    }
+   ]
+  }
+ },
+ "btvn": "làm phiếu Bài tập YCT 1 – Bài 11, quay video đọc hai bài khóa rồi nộp lên Google Classroom."
+}

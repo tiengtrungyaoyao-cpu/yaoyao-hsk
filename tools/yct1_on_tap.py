@@ -313,7 +313,13 @@ def viet():
         subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', '/tmp/_v.wav', '-af', 'loudnorm=I=-17:TP=-2', '-ac', '1', '-ar', '44100', '-b:a', '56k', o], check=True)
 viet()
 
-json.dump({'title': '复习', 'vi': 'Ôn tập tổng hợp YCT 1', 'words': words, 'islands': islands, 'clocks': clocks, 'pairs': pairs, 'ask': ask, 'houses': houses, 'sort': sort, 'hoidap': hoidap,
+hop = [
+ {'k': 'Nhìn tranh, trả lời', 'img': 'hao21', 'q': '今天几号？', 'qp': 'Jīntiān jǐ hào?', 'a': '今天二十一号。', 'ap': 'Jīntiān èrshíyī hào.'},
+ {'k': 'Nói tiếng Trung', 'q': 'Nhà mình có 4 người.', 'a': '我家有四口人。', 'ap': 'Wǒ jiā yǒu sì kǒu rén.'},
+ {'k': 'Làm động tác', 'q': '我的耳朵在这儿。', 'qp': 'Wǒ de ěrduo zài zhèr.', 'a': 'Chỉ vào tai của mình', 'ap': 'và đọc lại cả câu'},
+ {'k': 'Hỏi bạn một câu', 'img': 'shangdian', 'q': 'Dùng từ 哪儿', 'a': '你去哪儿？', 'ap': 'Nǐ qù nǎr?'}]
+dai = {'games': ['hop', 'lohinh', 'dapnhanh'], 'hop': hop}
+json.dump({'games': ['nghe', 'chem', 'cau', 'the', 'nha'], 'viet': list('一二三人大小口手水'), 'btvn': 'trả lời 10 câu ở gian Nghe và nói, quay video rồi nộp lên Google Classroom.', 'dai': dai, 'title': '复习', 'vi': 'Ôn tập tổng hợp YCT 1', 'words': words, 'islands': islands, 'clocks': clocks, 'pairs': pairs, 'ask': ask, 'houses': houses, 'sort': sort, 'hoidap': hoidap,
            'gui': {'lines': gui, 'imgs': ['gui1', 'gui2', 'gui3', 'gui4'], 'ok': 0, 'why': 'Truyện không nói chú rùa bơi dưới biển.', 'gloss': [['乌龟', 'wūguī', 'con rùa'], ['睡觉', 'shuìjiào', 'ngủ']]},
            'cauqua': cauqua, 'nghe': nghe, 'theo': theo, 'khaungu': khaungu, 'thi': thi, 'viNoi': VI}, open(R + '/content/yct-1/on-tap.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(TTS, open('/tmp/yct_tts.json', 'w'), ensure_ascii=False)
