@@ -490,6 +490,7 @@ const prevLearn=k=>{let p=prevK(k);while(p&&revOf(p))p=prevK(p);return p};
 // Lôi Đài phần Ôn tập: từ của bài trước; bài trước chưa lên web thì dùng loiDai.onTap.words soạn sẵn trong bài này
 const revWords=n=>{const w=wordsOf(prevLearn(n));return w.length?w:(((LOIDAI[n]||{}).onTap||{}).words||[])};
 const joinBox=()=>`<form class="gm-join" id="gmJoin"><div><b>擂台 · Vào phòng chơi</b><span>Nhập mã phòng cô đưa trên màn chiếu</span></div><input id="gmCode" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="Mã 4 số" aria-label="Mã phòng" required><button class="btn jade" type="submit">Vào phòng</button></form>`;
+const YCTG=`<a class="yctgate" href="yct.html"><img src="content/yct-1/media/img/mao.webp" alt=""><span><b><span class="cal">小仙童</span> YCT Thiếu nhi</b>Khu học riêng cho các bé: tranh, trò chơi, nghe và nói</span></a>`;
 const home=()=>{const f=finished(),r=rank(),nr=nextRank();
  const L=S.last||{n:KEYS[0],k:'giang-duong'};const ln=KEYS.includes(String(L.n))?String(L.n):KEYS[0],lk=nextHall(ln);
  return `
@@ -508,7 +509,7 @@ const home=()=>{const f=finished(),r=rank(),nr=nextRank();
 <section class="band" style="padding-top:0"><div class="wrap">
  <h2><span class="cal">书架</span>Giá sách</h2>
  <div class="shelf">${BOOKS.map(([t,v,m,on,key])=>on?`<a class="book on" href="#${key}"><span class="slip zh">${t}</span><span class="meta">${v}<br>${m}</span></a>`:`<div class="book off" aria-disabled="true"><span class="slip zh">${t}</span><span class="meta">${v}<br>${m}</span></div>`).join('')}</div>
- <a class="yctgate" href="yct.html"><img src="content/yct-1/media/img/mao.webp" alt=""><span><b><span class="cal">小仙童</span> YCT Thiếu nhi</b>Khu học riêng cho các bé: tranh, trò chơi, nghe và nói</span></a>
+ ${YCTG}
 </div></section>`};
 
 const TILE=(n,num,x='')=>{const s=status(n),lk=!unlocked(n);return `<a class="les ${s} ${x}${lk?' lock':''}" href="#bai-${n}">${lk?'<span class="lk" role="img" aria-label="Chưa mở">🔒</span>':''}${s==='done'?'<span class="tick" aria-hidden="true">✓</span>':''}<span class="num cal l${num.length}">${num}</span>${bud(n,'mini')}<span class="n">${LS(n)}</span><span class="st">${s==='done'?'Đã học':s==='doing'?`Đang học ${doneOf(n).length}/${CNT(n).length}`:'Chưa học'}</span></a>`};
@@ -878,7 +879,7 @@ let cur='';
 const route=()=>{const h=location.hash.slice(1);let m,sec='';
  document.body.classList.toggle('nowx',/-giang-duong$/.test(h));
  if(PZ&&!/-giang-duong$/.test(h)){PZ.destroy();PZ=null}
- if(CLOUD&&AUTH!=='in'){app.innerHTML=AUTH==='loading'?`<section class="band"><div class="wrap" style="text-align:center;padding-block:80px"><div class="cal" style="font-size:48px;color:var(--gold)">瑶瑶仙门</div><p>Đang mở cửa tiên môn…</p></div></section>`:loginView();return}
+ if(CLOUD&&AUTH!=='in'){app.innerHTML=AUTH==='loading'?`<section class="band"><div class="wrap" style="text-align:center;padding-block:80px"><div class="cal" style="font-size:48px;color:var(--gold)">瑶瑶仙门</div><p>Đang mở cửa tiên môn…</p></div></section>`:loginView()+`<section class="band" style="padding-top:0"><div class="wrap auth">${YCTG.replace('Khu học riêng cho các bé: tranh, trò chơi, nghe và nói','Bé học YCT bấm vào đây, chỉ cần mã lớp')}</div></section>`;return}
  if(ME&&ME.active===false){app.innerHTML=lockedView();return}
  if(h==='giao-vien'&&cur!==h)TV.loaded=false;
  if(m=h.match(/^bai-(p\d|r\d|x\d|kt|\d+)-([a-z-]+)$/)){const n=m[1];if(KEYS.includes(n)&&H[m[2]]){if(cur!==h){tab='vocab';fi=0;flip=false}if(unlocked(n)||(m[2]==='giang-duong'&&canBook())){app.innerHTML=hallPage(n,m[2]);S.last={n,k:m[2]};save()}else app.innerHTML=lockPage(n);sec=BOOK}else app.innerHTML=home()}

@@ -7,23 +7,31 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
-let D,IDX,ME=null,AUTH='out',KEY='yaoyao-yct-1',S={st:{},vi:true};
+let D,IDX,LOP=null,msg='',ME=null,AUTH='out',KEY='yaoyao-yct-1',S={st:{},vi:true};
 const load=()=>{try{S={st:{},vi:true,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch(e){}};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(ME&&sb){clearTimeout(save.t);const uid=ME.id;save.t=setTimeout(()=>sb.from('progress_book').upsert({user_id:uid,book:BOOK,data:{st:S.st},updated_at:new Date().toISOString()}).then(r=>r.error&&console.warn(r.error)),1000)}};
 /* ---------- tài khoản: như web HSK ---------- */
 let sb=null;try{sb=window.supabase&&window.supabase.createClient?window.supabase.createClient('https://faukbyxmsroukamtfiyk.supabase.co','sb_publishable_FK8f_hQBIHjab01i14EhUQ_LrdgliEE'):null}catch(e){}
 const booksOf=(p,cb)=>{const a=Array.isArray(p.books)?p.books:[],off=a.filter(x=>x[0]==='!').map(x=>x.slice(1));return [...a.filter(x=>x[0]!=='!'),cb].filter(b=>b&&!off.includes(b))};
 const staff=p=>p.role==='teacher'||p.role==='admin'||p.class_code==='GIAOVIEN';
+/* Bé vào bằng mã lớp, không cần tài khoản (cô chốt 27/12/2026). Hàm yct_vao_lop: supabase/9-yct-ma-lop.sql. Số sao lưu trên máy của bé, theo mã lớp. */
+const LK='yct-lop',nho=v=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(LK)||'null');v?localStorage.setItem(LK,JSON.stringify(v)):localStorage.removeItem(LK)}catch(e){return null}};
+async function vaoLop(code,tuNho){code=String(code||'').trim().toUpperCase();msg='';if(!/^[A-Z0-9-]{3,20}$/.test(code)){msg='Mã lớp chưa đúng. Con xem lại nhé.';return false}
+ let r;try{r=await sb.rpc('yct_vao_lop',{p_code:code})}catch(e){r={error:e}}
+ if(r.error){console.warn(r.error);const cu=nho();if(tuNho&&cu&&cu.code===code)r={data:cu.name};else{msg=/yct_vao_lop|PGRST202/.test((r.error.message||'')+(r.error.code||''))?'Cô chưa bật phần mã lớp. Bố mẹ nhắn cô giúp con nhé.':'Mạng đang yếu, con thử lại nhé.';return false}}
+ if(!r.data){msg='Không có lớp này. Con xem lại mã nhé.';if(tuNho)nho(null);return false}
+ LOP={code,name:r.data};nho(LOP);KEY='yaoyao-yct-1:lop:'+code;load();vb();AUTH='in';return true}
+const thuMa=async()=>{const u=new URLSearchParams(location.search).get('lop'),c=u||(nho()||{}).code;if(u)history.replaceState(null,'',location.pathname+location.hash);return c?vaoLop(c,!u):false};
 async function boot(ss){
- if(!ss){ME=null;AUTH='out';route();return}
+ if(!ss){ME=null;if(LOP)return;AUTH='wait';route();if(!await thuMa())AUTH='out';route();return}
  if(ME&&ME.id===ss.user.id)return;AUTH='wait';route();
- const uid=ss.user.id,{data:p}=await sb.from('profiles').select('*').eq('id',uid).maybeSingle();
+ LOP=null;const uid=ss.user.id,{data:p}=await sb.from('profiles').select('*').eq('id',uid).maybeSingle();
  if(!p){AUTH='out';route();return}
  const{data:c}=await sb.from('classes').select('book').eq('code',p.class_code).maybeSingle();
  ME=p;KEY='yaoyao-yct-1:'+uid;load();
  const{data:pr}=await sb.from('progress_book').select('data').eq('user_id',uid).eq('book',BOOK).maybeSingle();
  for(const k in (pr&&pr.data&&pr.data.st)||{})S.st[k]=Math.max(S.st[k]||0,pr.data.st[k]);
- AUTH=p.active===false?'lock':staff(p)||booksOf(p,c&&c.book).includes(BOOK)?'in':'no';route()}
+ AUTH=p.active===false?'lock':staff(p)||booksOf(p,c&&c.book).includes(BOOK)?'in':'no';if(AUTH==='no'){ME=null;if(!await thuMa())AUTH='no'}route()}
 /* ---------- âm ---------- */
 let AU=null,CTX=null,run=0;
 const play=p=>new Promise(r=>{if(AU){AU.pause();AU._r&&AU._r()}if(!p)return r();const a=AU=new Audio(MED+p);a._r=r;a.onended=a.onerror=()=>r();a.play().catch(()=>r())});
@@ -51,8 +59,14 @@ const hallStar=h=>h==='choi'?Math.floor(GAMES.reduce((a,g)=>a+(S.st['g-'+g[0]]||
 /* ---------- trang ---------- */
 const HALLS=[['lop','课堂','Giảng Đường','Ôn từ và câu cùng cô','h/giang-duong.webp'],['choi','游戏','Trò chơi','5 trò, chơi được nhiều lần','h/du-nghe.webp'],['noi','听说','Nghe và nói','Nghe chọn tranh, nói vào mic','h/luan-dao.webp'],['thi','小考','Kiểm tra','20 câu, làm lại được','h/khoa-cu.webp']];
 const total=()=>HALLS.reduce((a,h)=>a+hallStar(h[0]),0);
-const home=()=>`<section class="hero"><img class="yy" src="img/chibi.webp" alt="YAOYAO"><div class="say"><h1><span class="zh">小仙童</span>YCT Thiếu nhi</h1><p>${ME?`Chào ${esc(ME.name)}! `:''}Học vui cùng cô YAOYAO.</p><a class="btn" href="#on-tap">Vào ôn tập</a></div></section>
-<div class="wrap"><ol class="path">${IDX.lessons.map((l,i)=>`<li><div class="isle off"><span class="p"><img src="${MED}img/${l[2]}.webp" alt=""></span><div class="zh">${l[0]}</div><small>Bài ${i+1} · Sắp mở</small></div></li>`).join('')}<li><a class="isle on" href="#on-tap"><span class="p"><img src="h/tong-hop.webp" alt=""></span><div class="zh">复习</div><b>Ôn tập YCT 1</b><div>${stars(Math.floor(total()/4))}</div></a></li></ol></div>`;
+const home=()=>`<section class="hero"><img class="yy" src="img/chibi.webp" alt="YAOYAO"><div class="say"><h1><span class="zh">小仙童</span>YCT Thiếu nhi</h1><p>${ME?`Chào ${esc(ME.name)}! `:LOP?`Lớp ${esc(LOP.name)}. `:''}Học vui cùng cô YAOYAO.</p><a class="btn" href="#on-tap">Vào ôn tập</a></div></section>
+<div class="wrap"><ol class="path">${IDX.lessons.map((l,i)=>`<li><div class="isle off"><span class="p"><img src="${MED}img/${l[2]}.webp" alt=""></span><div class="zh">${l[0]}</div><small>Bài ${i+1} · Sắp mở</small></div></li>`).join('')}<li><a class="isle on" href="#on-tap"><span class="p"><img src="h/tong-hop.webp" alt=""></span><div class="zh">复习</div><b>Ôn tập YCT 1</b><div>${stars(Math.floor(total()/4))}</div></a></li></ol>${LOP?`<p style="text-align:center"><button class="tg" type="button" data-doilop style="background:#fff">Đổi lớp khác</button></p>`:ME&&staff(ME)?'<div class="note" id="lopYct">Đang tải lớp YCT…</div>':''}</div>`;
+/* Bảng lớp YCT của cô: tạo lớp, chép đường vào lớp, đổi mã */
+async function bangLop(){const el=$('#lopYct');if(!el)return;const{data,error}=await sb.from('classes').select('code,name,teacher_id').eq('book',BOOK).order('created_at');if(!el.isConnected)return;
+ const L=(data||[]).filter(c=>ME.role==='admin'||c.teacher_id===ME.id);
+ el.innerHTML=`<h2 style="font-size:26px">Lớp YCT của cô</h2><p>Các con vào học bằng mã lớp, không cần tài khoản. Gửi đường vào lớp cho phụ huynh thì bấm là vào luôn, khỏi gõ mã.</p>${error?'<p>Chưa tải được danh sách lớp. Cô mở lại trang nhé.</p>':''}${L.map(c=>`<div class="lp"><b>${esc(c.code)}</b><span>${esc(c.name)}</span><button class="tg" type="button" data-chep="${esc(c.code)}">Chép đường vào lớp</button><button class="tg" type="button" data-doima="${esc(c.code)}">Đổi mã</button></div>`).join('')||'<p>Chưa có lớp nào.</p>'}
+ <form class="ml" id="taoLop"><input name="code" placeholder="Mã lớp, ví dụ YCT1-K01" aria-label="Mã lớp" maxlength="20" pattern="[A-Za-z0-9\\-]{3,20}" required><input name="ten" placeholder="Tên lớp" aria-label="Tên lớp" maxlength="60"><button class="btn g">Tạo lớp</button></form><div id="lopMsg" role="status"></div>`}
+const loiLop=e=>/duplicate|23505/.test((e.message||'')+(e.code||''))?'Mã này đã có rồi, cô chọn mã khác nhé.':'Chưa lưu được: '+(e.message||'lỗi mạng');
 const review=()=>`<div class="wrap"><div class="crumb"><a href="#">‹ Bản đồ YCT 1</a></div><h2><span class="zh">复习</span>Ôn tập tổng hợp YCT 1</h2><div>Bài 1–11 · ${total()}/12 sao</div>
 <div class="halls">${HALLS.map(h=>`<a class="hall" href="#on-tap-${h[0]}"><img ${h[0]==='lop'||h[0]==='thi'?'class="cl"':''} src="${h[4]}" alt=""><span class="zh">${h[1]}</span><b>${h[2]}</b><small>${h[3]}</small>${stars(hallStar(h[0]))}</a>`).join('')}</div>
 <div class="note"><b>Bài tập về nhà:</b> con trả lời 10 câu ở gian Nghe và nói, quay video rồi nộp lên Google Classroom.</div></div>`;
@@ -60,10 +74,11 @@ const choi=()=>`<div class="wrap"><div class="crumb"><a href="#on-tap">‹ Ôn t
 const NOI=[['n-nghe','听一听','Nghe chọn đáp án','12 câu','shoubiao'],['n-theo','跟我说','Nói theo mẫu','6 câu','nihao'],['n-tl','回答问题','Trả lời câu hỏi','10 câu khẩu ngữ YCT 1','laoshi']];
 const noi=()=>`<div class="wrap"><div class="crumb"><a href="#on-tap">‹ Ôn tập YCT 1</a></div><h2><span class="zh">听说</span>Nghe và nói</h2><div class="games" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">${NOI.map(g=>`<button class="gcard" type="button" data-go="${g[0]}"><span class="ph"><img src="${MED}img/${g[4]}.webp" alt=""></span><span class="zh">${g[1]}</span>${g[2]}<small>${g[3]}</small>${stars(S.st[g[0]]||0)}</button>`).join('')}</div></div>`;
 const gate=t=>`<div class="wrap" style="padding-block:40px;text-align:center"><img src="m/fist.webp" alt="" style="height:220px;margin:auto"><h2>${t[0]}</h2><p>${t[1]}</p>${t[2]?`<a class="btn" href="${t[2]}">${t[3]}</a>`:''}</div>`;
+const cong=()=>`<section class="hero"><img class="yy" src="img/chibi.webp" alt="YAOYAO"><div class="say"><h1><span class="zh">小仙童</span>YCT Thiếu nhi</h1><form class="ml" id="maLop"><label for="ma">Con nhập mã lớp để vào học</label><input id="ma" name="ma" placeholder="Mã lớp" maxlength="20" autocomplete="off" autocapitalize="characters" spellcheck="false" required><button class="btn">Vào lớp</button><div role="alert" class="er">${esc(msg)}</div></form></div></section><p style="text-align:center"><a href="./">Cô giáo đăng nhập</a></p>`;
 const route=()=>{closeStage();const h=location.hash.slice(1);
  if(!D)return;
- if(sb&&AUTH!=='in'){app.innerHTML=gate(AUTH==='wait'?['Đợi một chút nhé…','']:AUTH==='lock'?['Tài khoản đang tạm khóa','Con nhờ bố mẹ nhắn cô nhé.']:AUTH==='no'?['Con chưa được mở YCT 1','Bố mẹ nhắn cô mở giúp con nhé.','./','Về trang chính']:['Con đăng nhập trước nhé','Dùng tài khoản cô đã cấp. Đăng nhập xong, con bấm vào ô YCT Thiếu nhi.','./','Đăng nhập']);return}
- app.innerHTML=h==='on-tap'?review():h==='on-tap-choi'?choi():h==='on-tap-noi'?noi():h==='on-tap-lop'||h==='on-tap-thi'?review():home();scrollTo(0,0);
+ if(sb&&AUTH!=='in'){app.innerHTML=AUTH==='wait'?gate(['Đợi một chút nhé…','']):AUTH==='lock'?gate(['Tài khoản đang tạm khóa','Con nhờ bố mẹ nhắn cô nhé.']):cong();return}
+ app.innerHTML=h==='on-tap'?review():h==='on-tap-choi'?choi():h==='on-tap-noi'?noi():h==='on-tap-lop'||h==='on-tap-thi'?review():home();scrollTo(0,0);bangLop();
  if(h==='on-tap-lop')lop();if(h==='on-tap-thi')thi()};
 /* ---------- sân khấu toàn màn hình ---------- */
 let ST=null,keyH=null;
@@ -171,6 +186,13 @@ function speak(title,key,Q,v){const b=stage(title,PYV);wirePV();let i=0;const sc
    sc[i]=Math.max(sc[i]||0,n);n>1?ding():bup();fk.innerHTML=`${stars(n)}<br>Cô nghe được: <span class="zh" style="font-size:24px">${esc(o.alts[0])}</span>`;if(S.vi)vi(n>1?'gioi':'thulai')})};
   const r=run;if(!i)await vi(v);if(r===run&&fk.isConnected)play(s.au)};draw()}
 /* ---------- khởi động ---------- */
+app.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=$('button',f);b.disabled=true;
+ if(f.id==='maLop'){await vaoLop(f.ma.value);const v=f.ma.value;route();const n=$('#ma');if(n){n.value=v;n.focus()}return}
+ if(f.id==='taoLop'){const code=f.code.value.trim().toUpperCase(),{error}=await sb.from('classes').insert({code,name:f.ten.value.trim(),book:BOOK,teacher_id:ME.id});if(!error)await bangLop();else b.disabled=false;$('#lopMsg').textContent=error?loiLop(error):'Đã tạo lớp '+code+'.'}});
+app.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+ if('doilop' in b.dataset){nho(null);LOP=null;msg='';KEY='yaoyao-yct-1';S.st={};AUTH='out';location.hash='';route()}
+ if(b.dataset.chep){const u=location.origin+location.pathname+'?lop='+b.dataset.chep;try{await navigator.clipboard.writeText(u);$('#lopMsg').textContent='Đã chép: '+u}catch(x){$('#lopMsg').textContent=u}}
+ if(b.dataset.doima){const m=(prompt('Mã mới cho lớp '+b.dataset.doima+'. Mã cũ sẽ không vào được nữa.')||'').trim().toUpperCase();if(!m)return;if(!/^[A-Z0-9-]{3,20}$/.test(m)){$('#lopMsg').textContent='Mã chỉ gồm chữ không dấu, số và dấu gạch, từ 3 đến 20 ký tự.';return}const{error}=await sb.from('classes').update({code:m}).eq('code',b.dataset.doima);if(!error)await bangLop();$('#lopMsg').textContent=error?loiLop(error):'Đã đổi sang mã '+m+'.'}});
 app.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)PLAY[g.dataset.go]()});
 $('#vi').onclick=()=>{S.vi=!S.vi;save();vb()};const vb=()=>$('#vi').setAttribute('aria-pressed',S.vi);
 addEventListener('hashchange',route);load();vb();
