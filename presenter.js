@@ -525,7 +525,7 @@
     var sz = Q.sz || 4;
     var box = h('div'); box.style.cssText = 'position:absolute;inset:0;display:flex;flex-direction:column;gap:1.2cqh';
     box.addEventListener('click', function (ev) { ev.stopPropagation(); });
-    var q = h('div'); q.style.cssText = 'font:' + sz * 1.1 + 'cqh KaiTi,STKaiti,YaoKai,serif;color:#33230f;line-height:1.2';
+    var q = h('div'); q.style.cssText = 'font:' + sz * 1.1 + 'cqh KaiTi,STKaiti,YaoKai,Calibri,Carlito,serif;color:#33230f;line-height:1.2';
     q.textContent = Q.q; box.appendChild(q);
     if (Q.vi) { var v = h('div'); v.style.cssText = 'font:italic ' + sz * 0.55 + 'cqh Calibri,Carlito,sans-serif;color:#8a5a2b;margin-top:-.8cqh'; v.textContent = Q.vi; box.appendChild(v); }
     var grid = h('div'); grid.style.cssText = 'display:grid;grid-template-columns:repeat(' + (Q.cols || 4) + ',1fr);gap:1cqh 1.2cqw;flex:1;align-content:start';

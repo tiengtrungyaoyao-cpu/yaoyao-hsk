@@ -201,3 +201,5 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 
 ## Từ vựng mở rộng không trùng nhau (cô chốt 22/12/2026, cả hai web)
 - Từ vựng mở rộng theo chủ đề của các bài trong cùng một cuốn KHÔNG được trùng nhau. Trước khi đề xuất danh sách cho cô, chạy `python3 tools/kiem_mo_rong.py content/<cuốn> <các từ định thêm>` để xem từ nào đã dùng.
+
+- **Trò ngữ pháp mới trong `games.js` (27/12/2026, cả hai web)**: `longzhou` 赛龙舟 đua thuyền, `tiaozhan` 大挑战 bảng thử thách, `zhaocuo` 找错, `fenlei` 分类, `lianlian` 连连看 (màn chiếu); trò điện thoại 闯关/拔河 lấy câu ngữ pháp từ `loiDai.cauHoi`, 对错 từ `loiDai.dungSai` nếu bài có. Định dạng dữ liệu ghi ở đầu khối “Trò ngữ pháp tổng hợp”. Các trò này CHỈ hiện khi đặt tay `loiDai.lopHoc` (không nằm trong `NEW_POOL`). Địa chỉ web ở màn “Mã phòng” nay lấy theo web đang mở.
