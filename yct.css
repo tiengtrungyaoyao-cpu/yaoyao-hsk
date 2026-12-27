@@ -164,3 +164,4 @@ h2{font-size:clamp(26px,4vw,38px);margin:6px 0 2px;line-height:1.15}h2 .zh{margi
 .vo:before{content:'';width:0;margin-right:-14px;height:calc(var(--o)*5)}.vo .zh{font-size:calc(var(--o)*3.4);line-height:1}.vo .py{font-size:calc(var(--o)*2.1);line-height:1}.vo .vi{font-size:calc(var(--o)*2);line-height:1;color:var(--ink,#23264a)}.vo .hc{font-size:calc(var(--o)*2);line-height:1;margin-left:-10px}
 @media(max-width:640px){.vo{--o:12px;gap:10px}.vo:before{margin-right:-10px}.hd{gap:12px}.hd .net{width:86px}}
 @media(max-width:640px){.vo{gap:7px;padding-left:46px}.vo:before{margin-right:-7px}.vo .hc{margin-left:-5px}}
+.vo .py,.vo .vi{visibility:visible}
