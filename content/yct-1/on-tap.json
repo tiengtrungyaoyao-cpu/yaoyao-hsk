@@ -1,0 +1,2252 @@
+{
+ "title": "复习",
+ "vi": "Ôn tập tổng hợp YCT 1",
+ "words": {
+  "yi": {
+   "h": "一",
+   "p": "yī",
+   "m": "một",
+   "b": 1,
+   "img": "#1"
+  },
+  "er": {
+   "h": "二",
+   "p": "èr",
+   "m": "hai",
+   "b": 1,
+   "img": "#2"
+  },
+  "san": {
+   "h": "三",
+   "p": "sān",
+   "m": "ba",
+   "b": 1,
+   "img": "#3"
+  },
+  "si": {
+   "h": "四",
+   "p": "sì",
+   "m": "bốn",
+   "b": 1,
+   "img": "#4"
+  },
+  "wu": {
+   "h": "五",
+   "p": "wǔ",
+   "m": "năm",
+   "b": 1,
+   "img": "#5"
+  },
+  "liu": {
+   "h": "六",
+   "p": "liù",
+   "m": "sáu",
+   "b": 1,
+   "img": "#6"
+  },
+  "qi": {
+   "h": "七",
+   "p": "qī",
+   "m": "bảy",
+   "b": 1,
+   "img": "#7"
+  },
+  "ba": {
+   "h": "八",
+   "p": "bā",
+   "m": "tám",
+   "b": 1,
+   "img": "#8"
+  },
+  "jiu": {
+   "h": "九",
+   "p": "jiǔ",
+   "m": "chín",
+   "b": 1,
+   "img": "#9"
+  },
+  "shi": {
+   "h": "十",
+   "p": "shí",
+   "m": "mười",
+   "b": 1,
+   "img": "#10"
+  },
+  "ni": {
+   "h": "你",
+   "p": "nǐ",
+   "m": "bạn",
+   "b": 1,
+   "img": ""
+  },
+  "hao": {
+   "h": "好",
+   "p": "hǎo",
+   "m": "tốt, khỏe",
+   "b": 1,
+   "img": ""
+  },
+  "laoshi": {
+   "h": "老师",
+   "p": "lǎoshī",
+   "m": "thầy/cô giáo",
+   "b": 1,
+   "img": "laoshi"
+  },
+  "zaijian": {
+   "h": "再见",
+   "p": "zàijiàn",
+   "m": "tạm biệt",
+   "b": 1,
+   "img": "zaijian"
+  },
+  "wo": {
+   "h": "我",
+   "p": "wǒ",
+   "m": "tôi, mình",
+   "b": 2,
+   "img": ""
+  },
+  "jiao": {
+   "h": "叫",
+   "p": "jiào",
+   "m": "tên là",
+   "b": 2,
+   "img": ""
+  },
+  "shenme": {
+   "h": "什么",
+   "p": "shénme",
+   "m": "cái gì",
+   "b": 2,
+   "img": ""
+  },
+  "renshi": {
+   "h": "认识",
+   "p": "rènshi",
+   "m": "quen biết",
+   "b": 2,
+   "img": ""
+  },
+  "hen": {
+   "h": "很",
+   "p": "hěn",
+   "m": "rất",
+   "b": 2,
+   "img": ""
+  },
+  "gaoxing": {
+   "h": "高兴",
+   "p": "gāoxìng",
+   "m": "vui",
+   "b": 2,
+   "img": ""
+  },
+  "ta1": {
+   "h": "她",
+   "p": "tā",
+   "m": "chị ấy, bạn ấy (nữ)",
+   "b": 2,
+   "img": ""
+  },
+  "ma": {
+   "h": "吗",
+   "p": "ma",
+   "m": "…không?",
+   "b": 2,
+   "img": ""
+  },
+  "bu": {
+   "h": "不",
+   "p": "bù",
+   "m": "không",
+   "b": 2,
+   "img": ""
+  },
+  "ta": {
+   "h": "他",
+   "p": "tā",
+   "m": "anh ấy, bạn ấy (nam)",
+   "b": 3,
+   "img": ""
+  },
+  "shi4": {
+   "h": "是",
+   "p": "shì",
+   "m": "là",
+   "b": 3,
+   "img": ""
+  },
+  "shei": {
+   "h": "谁",
+   "p": "shéi",
+   "m": "ai",
+   "b": 3,
+   "img": ""
+  },
+  "na3": {
+   "h": "哪",
+   "p": "nǎ",
+   "m": "nào",
+   "b": 3,
+   "img": ""
+  },
+  "guo": {
+   "h": "国",
+   "p": "guó",
+   "m": "nước",
+   "b": 3,
+   "img": ""
+  },
+  "ren": {
+   "h": "人",
+   "p": "rén",
+   "m": "người",
+   "b": 3,
+   "img": ""
+  },
+  "zhongguoren": {
+   "h": "中国人",
+   "p": "Zhōngguó rén",
+   "m": "người Trung Quốc",
+   "b": 3,
+   "img": ""
+  },
+  "baba": {
+   "h": "爸爸",
+   "p": "bàba",
+   "m": "bố",
+   "b": 4,
+   "img": "baba"
+  },
+  "mama": {
+   "h": "妈妈",
+   "p": "māma",
+   "m": "mẹ",
+   "b": 4,
+   "img": "mama"
+  },
+  "jia": {
+   "h": "家",
+   "p": "jiā",
+   "m": "nhà",
+   "b": 4,
+   "img": "jia"
+  },
+  "gege": {
+   "h": "哥哥",
+   "p": "gēge",
+   "m": "anh trai",
+   "b": 4,
+   "img": "gege"
+  },
+  "jiejie": {
+   "h": "姐姐",
+   "p": "jiějie",
+   "m": "chị gái",
+   "b": 4,
+   "img": "jiejie"
+  },
+  "meimei": {
+   "h": "妹妹",
+   "p": "mèimei",
+   "m": "em gái",
+   "b": 4,
+   "img": "meimei"
+  },
+  "you": {
+   "h": "有",
+   "p": "yǒu",
+   "m": "có",
+   "b": 4,
+   "img": ""
+  },
+  "ji": {
+   "h": "几",
+   "p": "jǐ",
+   "m": "mấy",
+   "b": 4,
+   "img": ""
+  },
+  "kou": {
+   "h": "口",
+   "p": "kǒu",
+   "m": "(đếm người trong nhà)",
+   "b": 4,
+   "img": ""
+  },
+  "he2": {
+   "h": "和",
+   "p": "hé",
+   "m": "và",
+   "b": 4,
+   "img": ""
+  },
+  "meiyou": {
+   "h": "没有",
+   "p": "méiyǒu",
+   "m": "không có",
+   "b": 4,
+   "img": ""
+  },
+  "ge": {
+   "h": "个",
+   "p": "gè",
+   "m": "cái, người",
+   "b": 4,
+   "img": ""
+  },
+  "sui": {
+   "h": "岁",
+   "p": "suì",
+   "m": "tuổi",
+   "b": 5,
+   "img": ""
+  },
+  "duoda": {
+   "h": "多大",
+   "p": "duō dà",
+   "m": "bao nhiêu tuổi",
+   "b": 5,
+   "img": ""
+  },
+  "ye": {
+   "h": "也",
+   "p": "yě",
+   "m": "cũng",
+   "b": 5,
+   "img": ""
+  },
+  "toufa": {
+   "h": "头发",
+   "p": "tóufa",
+   "m": "tóc",
+   "b": 6,
+   "img": "toufa"
+  },
+  "bizi": {
+   "h": "鼻子",
+   "p": "bízi",
+   "m": "mũi",
+   "b": 6,
+   "img": "bizi"
+  },
+  "shou": {
+   "h": "手",
+   "p": "shǒu",
+   "m": "tay",
+   "b": 6,
+   "img": "shou"
+  },
+  "yanjing": {
+   "h": "眼睛",
+   "p": "yǎnjing",
+   "m": "mắt",
+   "b": 6,
+   "img": "yanjing"
+  },
+  "erduo": {
+   "h": "耳朵",
+   "p": "ěrduo",
+   "m": "tai",
+   "b": 6,
+   "img": "erduo"
+  },
+  "de": {
+   "h": "的",
+   "p": "de",
+   "m": "của",
+   "b": 6,
+   "img": ""
+  },
+  "xiao": {
+   "h": "小",
+   "p": "xiǎo",
+   "m": "nhỏ",
+   "b": 6,
+   "img": ""
+  },
+  "da": {
+   "h": "大",
+   "p": "dà",
+   "m": "to",
+   "b": 6,
+   "img": ""
+  },
+  "chang": {
+   "h": "长",
+   "p": "cháng",
+   "m": "dài",
+   "b": 6,
+   "img": ""
+  },
+  "gezi": {
+   "h": "个子",
+   "p": "gèzi",
+   "m": "vóc dáng",
+   "b": 6,
+   "img": ""
+  },
+  "zhen": {
+   "h": "真",
+   "p": "zhēn",
+   "m": "thật là",
+   "b": 6,
+   "img": ""
+  },
+  "gao": {
+   "h": "高",
+   "p": "gāo",
+   "m": "cao",
+   "b": 6,
+   "img": ""
+  },
+  "mao": {
+   "h": "猫",
+   "p": "māo",
+   "m": "mèo",
+   "b": 7,
+   "img": "mao"
+  },
+  "gou": {
+   "h": "狗",
+   "p": "gǒu",
+   "m": "chó",
+   "b": 7,
+   "img": "gou"
+  },
+  "yu": {
+   "h": "鱼",
+   "p": "yú",
+   "m": "cá",
+   "b": 7,
+   "img": "yu"
+  },
+  "niao": {
+   "h": "鸟",
+   "p": "niǎo",
+   "m": "chim",
+   "b": 7,
+   "img": "niao"
+  },
+  "zhe": {
+   "h": "这",
+   "p": "zhè",
+   "m": "đây, này",
+   "b": 7,
+   "img": ""
+  },
+  "na4": {
+   "h": "那",
+   "p": "nà",
+   "m": "kia, đó",
+   "b": 7,
+   "img": ""
+  },
+  "kan": {
+   "h": "看",
+   "p": "kàn",
+   "m": "nhìn, xem",
+   "b": 7,
+   "img": ""
+  },
+  "zher": {
+   "h": "这儿",
+   "p": "zhèr",
+   "m": "ở đây",
+   "b": 7,
+   "img": ""
+  },
+  "duo": {
+   "h": "多",
+   "p": "duō",
+   "m": "nhiều",
+   "b": 7,
+   "img": ""
+  },
+  "nar4": {
+   "h": "那儿",
+   "p": "nàr",
+   "m": "ở kia",
+   "b": 7,
+   "img": ""
+  },
+  "xuexiao": {
+   "h": "学校",
+   "p": "xuéxiào",
+   "m": "trường học",
+   "b": 8,
+   "img": "xuexiao"
+  },
+  "shangdian": {
+   "h": "商店",
+   "p": "shāngdiàn",
+   "m": "cửa hàng",
+   "b": 8,
+   "img": "shangdian"
+  },
+  "zai": {
+   "h": "在",
+   "p": "zài",
+   "m": "ở",
+   "b": 8,
+   "img": ""
+  },
+  "xiexie": {
+   "h": "谢谢",
+   "p": "xièxie",
+   "m": "cảm ơn",
+   "b": 8,
+   "img": ""
+  },
+  "qu": {
+   "h": "去",
+   "p": "qù",
+   "m": "đi",
+   "b": 8,
+   "img": ""
+  },
+  "nimen": {
+   "h": "你们",
+   "p": "nǐmen",
+   "m": "các bạn",
+   "b": 8,
+   "img": ""
+  },
+  "women": {
+   "h": "我们",
+   "p": "wǒmen",
+   "m": "chúng mình",
+   "b": 8,
+   "img": ""
+  },
+  "nar3": {
+   "h": "哪儿",
+   "p": "nǎr",
+   "m": "ở đâu",
+   "b": 8,
+   "img": ""
+  },
+  "x1": {
+   "h": "星期一",
+   "p": "Xīngqīyī",
+   "m": "thứ Hai",
+   "b": 9,
+   "img": "@一"
+  },
+  "x2": {
+   "h": "星期二",
+   "p": "Xīngqī'èr",
+   "m": "thứ Ba",
+   "b": 9,
+   "img": "@二"
+  },
+  "x3": {
+   "h": "星期三",
+   "p": "Xīngqīsān",
+   "m": "thứ Tư",
+   "b": 9,
+   "img": "@三"
+  },
+  "x4": {
+   "h": "星期四",
+   "p": "Xīngqīsì",
+   "m": "thứ Năm",
+   "b": 9,
+   "img": "@四"
+  },
+  "x5": {
+   "h": "星期五",
+   "p": "Xīngqīwǔ",
+   "m": "thứ Sáu",
+   "b": 9,
+   "img": "@五"
+  },
+  "x6": {
+   "h": "星期六",
+   "p": "Xīngqīliù",
+   "m": "thứ Bảy",
+   "b": 9,
+   "img": "@六"
+  },
+  "x7": {
+   "h": "星期天",
+   "p": "Xīngqītiān",
+   "m": "Chủ nhật",
+   "b": 9,
+   "img": "@天"
+  },
+  "shengri": {
+   "h": "生日",
+   "p": "shēngrì",
+   "m": "sinh nhật",
+   "b": 9,
+   "img": "shengri"
+  },
+  "yue": {
+   "h": "月",
+   "p": "yuè",
+   "m": "tháng",
+   "b": 9,
+   "img": ""
+  },
+  "hao4": {
+   "h": "号",
+   "p": "hào",
+   "m": "ngày",
+   "b": 9,
+   "img": ""
+  },
+  "jintian": {
+   "h": "今天",
+   "p": "jīntiān",
+   "m": "hôm nay",
+   "b": 9,
+   "img": ""
+  },
+  "xingqi": {
+   "h": "星期",
+   "p": "xīngqī",
+   "m": "tuần, thứ",
+   "b": 9,
+   "img": ""
+  },
+  "mingtian": {
+   "h": "明天",
+   "p": "míngtiān",
+   "m": "ngày mai",
+   "b": 9,
+   "img": ""
+  },
+  "xihuan": {
+   "h": "喜欢",
+   "p": "xǐhuan",
+   "m": "thích",
+   "b": 9,
+   "img": ""
+  },
+  "xianzai": {
+   "h": "现在",
+   "p": "xiànzài",
+   "m": "bây giờ",
+   "b": 10,
+   "img": ""
+  },
+  "dian": {
+   "h": "点",
+   "p": "diǎn",
+   "m": "giờ",
+   "b": 10,
+   "img": ""
+  },
+  "fen": {
+   "h": "分",
+   "p": "fēn",
+   "m": "phút",
+   "b": 10,
+   "img": ""
+  },
+  "jian": {
+   "h": "见",
+   "p": "jiàn",
+   "m": "gặp",
+   "b": 10,
+   "img": ""
+  },
+  "zaoshang": {
+   "h": "早上",
+   "p": "zǎoshang",
+   "m": "buổi sáng",
+   "b": 10,
+   "img": ""
+  },
+  "taizaole": {
+   "h": "太早了",
+   "p": "tài zǎo le",
+   "m": "sớm quá",
+   "b": 10,
+   "img": ""
+  },
+  "mifan": {
+   "h": "米饭",
+   "p": "mǐfàn",
+   "m": "cơm",
+   "b": 11,
+   "img": "mifan"
+  },
+  "mian": {
+   "h": "面条",
+   "p": "miàntiáo",
+   "m": "mì",
+   "b": 11,
+   "img": "mian"
+  },
+  "pingguo": {
+   "h": "苹果",
+   "p": "píngguǒ",
+   "m": "táo",
+   "b": 11,
+   "img": "pingguo"
+  },
+  "niunai": {
+   "h": "牛奶",
+   "p": "niúnǎi",
+   "m": "sữa",
+   "b": 11,
+   "img": "niunai"
+  },
+  "shui": {
+   "h": "水",
+   "p": "shuǐ",
+   "m": "nước",
+   "b": 11,
+   "img": "shui"
+  },
+  "chi": {
+   "h": "吃",
+   "p": "chī",
+   "m": "ăn",
+   "b": 11,
+   "img": ""
+  },
+  "he": {
+   "h": "喝",
+   "p": "hē",
+   "m": "uống",
+   "b": 11,
+   "img": ""
+  },
+  "ai": {
+   "h": "爱",
+   "p": "ài",
+   "m": "yêu, thích",
+   "b": 11,
+   "img": ""
+  },
+  "dangao": {
+   "h": "蛋糕",
+   "p": "dàngāo",
+   "m": "bánh ga-tô",
+   "b": 11,
+   "img": "dangao"
+  }
+ },
+ "islands": [
+  {
+   "id": "so",
+   "zh": "数字",
+   "py": "shùzì",
+   "vi": "Số đếm",
+   "w": [
+    "yi",
+    "er",
+    "san",
+    "si",
+    "wu",
+    "liu",
+    "qi",
+    "ba",
+    "jiu",
+    "shi"
+   ],
+   "talk": []
+  },
+  {
+   "id": "chao",
+   "zh": "你好",
+   "py": "nǐ hǎo",
+   "vi": "Chào hỏi",
+   "w": [
+    "laoshi",
+    "zaijian"
+   ],
+   "talk": [
+    {
+     "q": {
+      "zh": "老师好！",
+      "py": "Lǎoshī hǎo!",
+      "vi": "Em chào cô ạ!",
+      "au": "s/laoshihao.mp3"
+     },
+     "a": {
+      "zh": "你好！",
+      "py": "Nǐ hǎo!",
+      "vi": "Chào em!",
+      "au": "s/nihao2.mp3"
+     },
+     "img": "laoshihao"
+    },
+    {
+     "q": {
+      "zh": "你叫什么？",
+      "py": "Nǐ jiào shénme?",
+      "vi": "Bạn tên là gì?",
+      "au": "s/jiaoshenme.mp3"
+     },
+     "a": {
+      "zh": "我叫月月。",
+      "py": "Wǒ jiào Yuèyue.",
+      "vi": "Mình tên là Nguyệt Nguyệt.",
+      "au": "s/yueyue.mp3"
+     },
+     "img": "nihao"
+    }
+   ]
+  },
+  {
+   "id": "nha",
+   "zh": "我的家",
+   "py": "wǒ de jiā",
+   "vi": "Gia đình",
+   "w": [
+    "baba",
+    "mama",
+    "gege",
+    "jiejie",
+    "meimei"
+   ],
+   "talk": [
+    {
+     "q": {
+      "zh": "你家有几口人？",
+      "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+      "vi": "Nhà bạn có mấy người?",
+      "au": "s/jikou.mp3"
+     },
+     "a": {
+      "zh": "四口人，爸爸、妈妈、哥哥和我。",
+      "py": "Sì kǒu rén, bàba, māma, gēge hé wǒ.",
+      "vi": "Bốn người: bố, mẹ, anh trai và mình.",
+      "au": "s/sikou.mp3"
+     },
+     "img": "jia4"
+    },
+    {
+     "q": {
+      "zh": "你几岁？",
+      "py": "Nǐ jǐ suì?",
+      "vi": "Bạn mấy tuổi?",
+      "au": "s/jisui.mp3"
+     },
+     "a": {
+      "zh": "我六岁。",
+      "py": "Wǒ liù suì.",
+      "vi": "Mình 6 tuổi.",
+      "au": "s/liusui.mp3"
+     },
+     "img": "shengri"
+    }
+   ]
+  },
+  {
+   "id": "nguoi",
+   "zh": "身体",
+   "py": "shēntǐ",
+   "vi": "Cơ thể",
+   "w": [
+    "toufa",
+    "yanjing",
+    "bizi",
+    "erduo",
+    "shou"
+   ],
+   "talk": [
+    {
+     "q": null,
+     "a": {
+      "zh": "你的个子真高！",
+      "py": "Nǐ de gèzi zhēn gāo!",
+      "vi": "Bạn cao thật đấy!",
+      "au": "s/gaozhen.mp3"
+     },
+     "img": "changjinglu"
+    },
+    {
+     "q": null,
+     "a": {
+      "zh": "你的鼻子真长！",
+      "py": "Nǐ de bízi zhēn cháng!",
+      "vi": "Mũi bạn dài thật đấy!",
+      "au": "s/bizichang.mp3"
+     },
+     "img": "daxiang"
+    }
+   ]
+  },
+  {
+   "id": "vat",
+   "zh": "动物",
+   "py": "dòngwù",
+   "vi": "Con vật",
+   "w": [
+    "mao",
+    "gou",
+    "yu",
+    "niao"
+   ],
+   "talk": [
+    {
+     "q": {
+      "zh": "这是谁的狗？",
+      "py": "Zhè shì shéi de gǒu?",
+      "vi": "Đây là chó của ai?",
+      "au": "s/sheidegou.mp3"
+     },
+     "a": {
+      "zh": "这是我的狗。",
+      "py": "Zhè shì wǒ de gǒu.",
+      "vi": "Đây là chó của mình.",
+      "au": "s/wodegou.mp3"
+     },
+     "img": "gou"
+    },
+    {
+     "q": {
+      "zh": "那儿有什么？",
+      "py": "Nàr yǒu shénme?",
+      "vi": "Ở kia có gì?",
+      "au": "sk/f3c205b2b2.mp3"
+     },
+     "a": {
+      "zh": "那儿有很多小鸟。",
+      "py": "Nàr yǒu hěn duō xiǎo niǎo.",
+      "vi": "Ở kia có rất nhiều chim nhỏ.",
+      "au": "s/xiaoniao.mp3"
+     },
+     "img": "niao"
+    }
+   ]
+  },
+  {
+   "id": "noi",
+   "zh": "地方",
+   "py": "dìfang",
+   "vi": "Nơi chốn",
+   "w": [
+    "jia",
+    "xuexiao",
+    "shangdian"
+   ],
+   "talk": [
+    {
+     "q": {
+      "zh": "你姐姐在家吗？",
+      "py": "Nǐ jiějie zài jiā ma?",
+      "vi": "Chị bạn có ở nhà không?",
+      "au": "s/jiejiezaijia.mp3"
+     },
+     "a": {
+      "zh": "不在，她在学校。",
+      "py": "Bú zài, tā zài xuéxiào.",
+      "vi": "Không, chị ấy ở trường.",
+      "au": "s/buzai.mp3"
+     },
+     "img": "xuexiao"
+    },
+    {
+     "q": {
+      "zh": "你去哪儿？",
+      "py": "Nǐ qù nǎr?",
+      "vi": "Mẹ đi đâu ạ?",
+      "au": "sk/32d0b4b1c4.mp3"
+     },
+     "a": {
+      "zh": "我去商店。",
+      "py": "Wǒ qù shāngdiàn.",
+      "vi": "Mẹ đi cửa hàng.",
+      "au": "s/qushangdian.mp3"
+     },
+     "img": "shangdian"
+    }
+   ]
+  },
+  {
+   "id": "gio",
+   "zh": "时间",
+   "py": "shíjiān",
+   "vi": "Thời gian",
+   "w": [
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7"
+   ],
+   "talk": [
+    {
+     "q": {
+      "zh": "今天星期几？",
+      "py": "Jīntiān xīngqī jǐ?",
+      "vi": "Hôm nay thứ mấy?",
+      "au": "s/xingqiji.mp3"
+     },
+     "a": {
+      "zh": "今天星期五。",
+      "py": "Jīntiān Xīngqīwǔ.",
+      "vi": "Hôm nay thứ Sáu.",
+      "au": "s/xingqiwu.mp3"
+     },
+     "img": "rili"
+    },
+    {
+     "q": {
+      "zh": "妈妈，现在几点？",
+      "py": "Māma, xiànzài jǐ diǎn?",
+      "vi": "Mẹ ơi, bây giờ mấy giờ rồi?",
+      "au": "s/jidian.mp3"
+     },
+     "a": {
+      "zh": "十一点十分。",
+      "py": "Shíyī diǎn shí fēn.",
+      "vi": "11 giờ 10 phút.",
+      "au": "s/shiyidian.mp3"
+     },
+     "img": "shoubiao"
+    },
+    {
+     "q": {
+      "zh": "你的生日是几月几号？",
+      "py": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+      "vi": "Sinh nhật bạn là ngày mấy tháng mấy?",
+      "au": "s/shengrijihao.mp3"
+     },
+     "a": {
+      "zh": "一月一号。",
+      "py": "Yī yuè yī hào.",
+      "vi": "Ngày 1 tháng 1.",
+      "au": "s/yiyue.mp3"
+     },
+     "img": "shengri"
+    }
+   ]
+  },
+  {
+   "id": "an",
+   "zh": "吃喝",
+   "py": "chī hē",
+   "vi": "Ăn uống",
+   "w": [
+    "mifan",
+    "mian",
+    "pingguo",
+    "dangao",
+    "niunai",
+    "shui"
+   ],
+   "talk": [
+    {
+     "q": {
+      "zh": "你吃什么？",
+      "py": "Nǐ chī shénme?",
+      "vi": "Con ăn gì?",
+      "au": "s/chishenme.mp3"
+     },
+     "a": {
+      "zh": "我吃苹果。",
+      "py": "Wǒ chī píngguǒ.",
+      "vi": "Con ăn táo.",
+      "au": "s/chipingguo.mp3"
+     },
+     "img": "chipingguo"
+    },
+    {
+     "q": {
+      "zh": "今天吃什么？",
+      "py": "Jīntiān chī shénme?",
+      "vi": "Hôm nay ăn gì ạ?",
+      "au": "s/jintianchi.mp3"
+     },
+     "a": {
+      "zh": "今天是爸爸的生日，吃面条。",
+      "py": "Jīntiān shì bàba de shēngrì, chī miàntiáo.",
+      "vi": "Hôm nay là sinh nhật bố, ăn mì.",
+      "au": "s/chimian.mp3"
+     },
+     "img": "chimian"
+    }
+   ]
+  }
+ ],
+ "clocks": [
+  {
+   "zh": "一点",
+   "py": "yī diǎn",
+   "vi": "1 giờ",
+   "au": "sk/3a3d460953.mp3",
+   "img": "~1:00"
+  },
+  {
+   "zh": "三点",
+   "py": "sān diǎn",
+   "vi": "3 giờ",
+   "au": "sk/4f9b16e642.mp3",
+   "img": "~3:00"
+  },
+  {
+   "zh": "五点",
+   "py": "wǔ diǎn",
+   "vi": "5 giờ",
+   "au": "sk/8d6c3d8edf.mp3",
+   "img": "~5:00"
+  },
+  {
+   "zh": "十二点",
+   "py": "shí'èr diǎn",
+   "vi": "12 giờ",
+   "au": "sk/58bf71ca91.mp3",
+   "img": "~12:00"
+  },
+  {
+   "zh": "一点十分",
+   "py": "yī diǎn shí fēn",
+   "vi": "1 giờ 10 phút",
+   "au": "sk/dbca39e9bd.mp3",
+   "img": "~1:10"
+  },
+  {
+   "zh": "十一点十分",
+   "py": "shíyī diǎn shí fēn",
+   "vi": "11 giờ 10 phút",
+   "au": "sk/e85068c7bb.mp3",
+   "img": "~11:10"
+  }
+ ],
+ "pairs": [
+  [
+   "da",
+   "xiao"
+  ],
+  [
+   "chi",
+   "he"
+  ],
+  [
+   "qu",
+   "zai"
+  ],
+  [
+   "you",
+   "meiyou"
+  ],
+  [
+   "zhe",
+   "na4"
+  ],
+  [
+   "zher",
+   "nar4"
+  ],
+  [
+   "jintian",
+   "mingtian"
+  ],
+  [
+   "yue",
+   "hao4"
+  ]
+ ],
+ "ask": [
+  {
+   "k": "shenme",
+   "s": {
+    "zh": "你叫什么？",
+    "py": "Nǐ jiào shénme?",
+    "vi": "Bạn tên là gì?",
+    "au": "sk/4674f45678.mp3"
+   }
+  },
+  {
+   "k": "shei",
+   "s": {
+    "zh": "他是谁？",
+    "py": "Tā shì shéi?",
+    "vi": "Bạn ấy là ai?",
+    "au": "sk/a0b1339f50.mp3"
+   }
+  },
+  {
+   "k": "nar3",
+   "s": {
+    "zh": "你去哪儿？",
+    "py": "Nǐ qù nǎr?",
+    "vi": "Bạn đi đâu?",
+    "au": "sk/1fd66c3a4b.mp3"
+   }
+  },
+  {
+   "k": "ji",
+   "s": {
+    "zh": "你几岁？",
+    "py": "Nǐ jǐ suì?",
+    "vi": "Bạn mấy tuổi?",
+    "au": "sk/d0a638501b.mp3"
+   }
+  },
+  {
+   "k": "duoda",
+   "s": {
+    "zh": "你哥哥多大？",
+    "py": "Nǐ gēge duō dà?",
+    "vi": "Anh trai bạn bao nhiêu tuổi?",
+    "au": "sk/cb0245ec21.mp3"
+   }
+  },
+  {
+   "k": "ma",
+   "s": {
+    "zh": "你认识她吗？",
+    "py": "Nǐ rènshi tā ma?",
+    "vi": "Bạn có quen bạn ấy không?",
+    "au": "sk/f9d713261e.mp3"
+   }
+  }
+ ],
+ "houses": [
+  [
+   "地方",
+   "dìfang",
+   "Nơi chốn"
+  ],
+  [
+   "食物和饮料",
+   "shíwù hé yǐnliào",
+   "Đồ ăn, đồ uống"
+  ],
+  [
+   "人",
+   "rén",
+   "Người"
+  ],
+  [
+   "动物",
+   "dòngwù",
+   "Con vật"
+  ]
+ ],
+ "sort": [
+  [
+   "baba",
+   2
+  ],
+  [
+   "gou",
+   3
+  ],
+  [
+   "mama",
+   2
+  ],
+  [
+   "pingguo",
+   1
+  ],
+  [
+   "jia",
+   0
+  ],
+  [
+   "laoshi",
+   2
+  ],
+  [
+   "mifan",
+   1
+  ],
+  [
+   "mao",
+   3
+  ],
+  [
+   "yu",
+   3
+  ],
+  [
+   "niunai",
+   1
+  ],
+  [
+   "mian",
+   1
+  ],
+  [
+   "niao",
+   3
+  ],
+  [
+   "shui",
+   1
+  ],
+  [
+   "xuexiao",
+   0
+  ]
+ ],
+ "hoidap": [
+  {
+   "img": "hao21",
+   "h": "号",
+   "p": "hào",
+   "q": {
+    "zh": "今天几月几号？",
+    "py": "Jīntiān jǐ yuè jǐ hào?",
+    "vi": "Hôm nay ngày mấy tháng mấy?",
+    "au": "sk/864c223466.mp3"
+   },
+   "a": {
+    "zh": "今天六月二十一号。",
+    "py": "Jīntiān liù yuè èrshíyī hào.",
+    "vi": "Hôm nay ngày 21 tháng 6.",
+    "au": "sk/ced065a602.mp3"
+   }
+  },
+  {
+   "img": "xiangbi",
+   "h": "长",
+   "p": "cháng",
+   "q": {
+    "zh": "它的鼻子长吗？",
+    "py": "Tā de bízi cháng ma?",
+    "vi": "Mũi nó có dài không?",
+    "au": "sk/c2c3435dcd.mp3"
+   },
+   "a": {
+    "zh": "它的鼻子很长。",
+    "py": "Tā de bízi hěn cháng.",
+    "vi": "Mũi nó rất dài.",
+    "au": "sk/885d8f608a.mp3"
+   }
+  },
+  {
+   "img": "zaixuexiao",
+   "h": "在",
+   "p": "zài",
+   "q": {
+    "zh": "他们在哪儿？",
+    "py": "Tāmen zài nǎr?",
+    "vi": "Các bạn ấy ở đâu?",
+    "au": "sk/39306eed73.mp3"
+   },
+   "a": {
+    "zh": "他们在学校。",
+    "py": "Tāmen zài xuéxiào.",
+    "vi": "Các bạn ấy ở trường.",
+    "au": "sk/b88ec63593.mp3"
+   }
+  },
+  {
+   "img": "yikou4",
+   "h": "有",
+   "p": "yǒu",
+   "q": {
+    "zh": "你家有几口人？",
+    "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+    "vi": "Nhà bạn có mấy người?",
+    "au": "s/jikou.mp3"
+   },
+   "a": {
+    "zh": "我家有四口人。",
+    "py": "Wǒ jiā yǒu sì kǒu rén.",
+    "vi": "Nhà mình có 4 người.",
+    "au": "sk/aacd582e69.mp3"
+   }
+  },
+  {
+   "img": "sansui",
+   "h": "岁",
+   "p": "suì",
+   "q": {
+    "zh": "她几岁？",
+    "py": "Tā jǐ suì?",
+    "vi": "Bạn ấy mấy tuổi?",
+    "au": "sk/d54b4d10ea.mp3"
+   },
+   "a": {
+    "zh": "她三岁。",
+    "py": "Tā sān suì.",
+    "vi": "Bạn ấy 3 tuổi.",
+    "au": "sk/661eed21f8.mp3"
+   }
+  },
+  {
+   "img": "maoyu",
+   "h": "喜欢",
+   "p": "xǐhuan",
+   "q": {
+    "zh": "小猫喜欢什么？",
+    "py": "Xiǎo māo xǐhuan shénme?",
+    "vi": "Mèo con thích gì?",
+    "au": "sk/320bd970fc.mp3"
+   },
+   "a": {
+    "zh": "小猫喜欢鱼。",
+    "py": "Xiǎo māo xǐhuan yú.",
+    "vi": "Mèo con thích cá.",
+    "au": "sk/2b84886fc3.mp3"
+   }
+  }
+ ],
+ "gui": {
+  "lines": [
+   {
+    "zh": "我家有一个小乌龟，叫小小。",
+    "py": "Wǒ jiā yǒu yí ge xiǎo wūguī, jiào Xiǎoxiǎo.",
+    "vi": "Nhà mình có một chú rùa nhỏ, tên là Tiểu Tiểu.",
+    "au": "sk/5760181ce6.mp3"
+   },
+   {
+    "zh": "小小的个子很小，眼睛很小，爱睡觉。",
+    "py": "Xiǎoxiǎo de gèzi hěn xiǎo, yǎnjing hěn xiǎo, ài shuìjiào.",
+    "vi": "Tiểu Tiểu người nhỏ xíu, mắt nhỏ xíu, thích ngủ.",
+    "au": "sk/84dfd771d6.mp3"
+   },
+   {
+    "zh": "我也爱睡觉。",
+    "py": "Wǒ yě ài shuìjiào.",
+    "vi": "Mình cũng thích ngủ.",
+    "au": "sk/9495cd5703.mp3"
+   },
+   {
+    "zh": "我很喜欢小小，小小也很喜欢我。",
+    "py": "Wǒ hěn xǐhuan Xiǎoxiǎo, Xiǎoxiǎo yě hěn xǐhuan wǒ.",
+    "vi": "Mình rất thích Tiểu Tiểu, Tiểu Tiểu cũng rất thích mình.",
+    "au": "sk/8c9a2f9cce.mp3"
+   }
+  ],
+  "imgs": [
+   "gui1",
+   "gui2",
+   "gui3",
+   "gui4"
+  ],
+  "ok": 0,
+  "why": "Truyện không nói chú rùa bơi dưới biển.",
+  "gloss": [
+   [
+    "乌龟",
+    "wūguī",
+    "con rùa"
+   ],
+   [
+    "睡觉",
+    "shuìjiào",
+    "ngủ"
+   ]
+  ]
+ },
+ "cauqua": [
+  {
+   "t": [
+    "你",
+    "叫",
+    "什么？"
+   ],
+   "s": {
+    "zh": "你叫什么？",
+    "py": "Nǐ jiào shénme?",
+    "vi": "Bạn tên là gì?",
+    "au": "s/jiaoshenme.mp3"
+   }
+  },
+  {
+   "t": [
+    "我家",
+    "有",
+    "四口人。"
+   ],
+   "s": {
+    "zh": "我家有四口人。",
+    "py": "Wǒ jiā yǒu sì kǒu rén.",
+    "vi": "Nhà mình có 4 người.",
+    "au": "sk/aacd582e69.mp3"
+   }
+  },
+  {
+   "t": [
+    "这是",
+    "谁的",
+    "狗？"
+   ],
+   "s": {
+    "zh": "这是谁的狗？",
+    "py": "Zhè shì shéi de gǒu?",
+    "vi": "Đây là chó của ai?",
+    "au": "s/sheidegou.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "去",
+    "商店。"
+   ],
+   "s": {
+    "zh": "我去商店。",
+    "py": "Wǒ qù shāngdiàn.",
+    "vi": "Mình đi cửa hàng.",
+    "au": "s/qushangdian.mp3"
+   }
+  },
+  {
+   "t": [
+    "今天",
+    "星期",
+    "五。"
+   ],
+   "s": {
+    "zh": "今天星期五。",
+    "py": "Jīntiān Xīngqīwǔ.",
+    "vi": "Hôm nay thứ Sáu.",
+    "au": "s/xingqiwu.mp3"
+   }
+  },
+  {
+   "t": [
+    "你的",
+    "个子",
+    "真高！"
+   ],
+   "s": {
+    "zh": "你的个子真高！",
+    "py": "Nǐ de gèzi zhēn gāo!",
+    "vi": "Bạn cao thật đấy!",
+    "au": "s/gaozhen.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "爱",
+    "吃",
+    "蛋糕。"
+   ],
+   "s": {
+    "zh": "我爱吃蛋糕。",
+    "py": "Wǒ ài chī dàngāo.",
+    "vi": "Mình thích ăn bánh ga-tô.",
+    "au": "s/aidangao.mp3"
+   }
+  },
+  {
+   "t": [
+    "那儿",
+    "有",
+    "很多",
+    "小鸟。"
+   ],
+   "s": {
+    "zh": "那儿有很多小鸟。",
+    "py": "Nàr yǒu hěn duō xiǎo niǎo.",
+    "vi": "Ở kia có rất nhiều chim nhỏ.",
+    "au": "s/xiaoniao.mp3"
+   }
+  }
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "苹果",
+    "py": "píngguǒ",
+    "vi": "táo",
+    "au": "w/pingguo.mp3"
+   },
+   "img": "pingguo",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我喝牛奶。",
+    "py": "Wǒ hē niúnǎi.",
+    "vi": "Mình uống sữa.",
+    "au": "sk/bf9168bfeb.mp3"
+   },
+   "img": "shui",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "你的鼻子真长！",
+    "py": "Nǐ de bízi zhēn cháng!",
+    "vi": "Mũi bạn dài thật đấy!",
+    "au": "s/bizichang.mp3"
+   },
+   "img": "daxiang",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我去商店。",
+    "py": "Wǒ qù shāngdiàn.",
+    "vi": "Mẹ đi cửa hàng.",
+    "au": "s/qushangdian.mp3"
+   },
+   "img": "xuexiao",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "今天星期五。",
+    "py": "Jīntiān Xīngqīwǔ.",
+    "vi": "Hôm nay thứ Sáu.",
+    "au": "s/xingqiwu.mp3"
+   },
+   "img": "@五",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "现在八点。",
+    "py": "Xiànzài bā diǎn.",
+    "vi": "Bây giờ 8 giờ.",
+    "au": "sk/1e74f16edf.mp3"
+   },
+   "img": "~3:00",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你吃什么？\n我吃面条。",
+    "py": "Nǐ chī shénme?\nWǒ chī miàntiáo.",
+    "vi": "Bạn ăn gì?\nMình ăn mì.",
+    "au": "sk/d6c3fb8132.mp3"
+   },
+   "opts": [
+    "mifan",
+    "mian",
+    "dangao"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你去哪儿？\n我去学校。",
+    "py": "Nǐ qù nǎr?\nWǒ qù xuéxiào.",
+    "vi": "Bạn đi đâu?\nMình đi học.",
+    "au": "sk/3cc8d82919.mp3"
+   },
+   "opts": [
+    "xuexiao",
+    "shangdian",
+    "jia"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "这是谁的猫？\n这是我的猫。",
+    "py": "Zhè shì shéi de māo?\nZhè shì wǒ de māo.",
+    "vi": "Đây là mèo của ai?\nĐây là mèo của mình.",
+    "au": "sk/3c1064a3f5.mp3"
+   },
+   "opts": [
+    "gou",
+    "niao",
+    "mao"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "现在几点？\n现在九点。",
+    "py": "Xiànzài jǐ diǎn?\nXiànzài jiǔ diǎn.",
+    "vi": "Bây giờ mấy giờ?\nBây giờ 9 giờ.",
+    "au": "sk/97d93091d2.mp3"
+   },
+   "opts": [
+    "~6:00",
+    "~9:00",
+    "~12:00"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你的生日是几月几号？\n三月八号。",
+    "py": "Nǐ de shēngrì shì jǐ yuè jǐ hào?\nSān yuè bā hào.",
+    "vi": "Sinh nhật bạn ngày mấy?\nNgày 8 tháng 3.",
+    "au": "sk/20fe5d1621.mp3"
+   },
+   "opts": [
+    "%3/8",
+    "%8/3",
+    "%5/8"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "他是谁？\n他是我哥哥。",
+    "py": "Tā shì shéi?\nTā shì wǒ gēge.",
+    "vi": "Anh ấy là ai?\nAnh ấy là anh trai mình.",
+    "au": "sk/25ca88a7a9.mp3"
+   },
+   "opts": [
+    "baba2",
+    "laoshi",
+    "gege"
+   ],
+   "ok": 2
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "你好！",
+    "py": "Nǐ hǎo!",
+    "vi": "Xin chào!",
+    "au": "s/nihao.mp3"
+   },
+   "img": "nihao"
+  },
+  {
+   "s": {
+    "zh": "认识你很高兴！",
+    "py": "Rènshi nǐ hěn gāoxìng!",
+    "vi": "Rất vui được quen bạn!",
+    "au": "s/renshini.mp3"
+   },
+   "img": "nihao"
+  },
+  {
+   "s": {
+    "zh": "这是我的狗。",
+    "py": "Zhè shì wǒ de gǒu.",
+    "vi": "Đây là chó của mình.",
+    "au": "s/wodegou.mp3"
+   },
+   "img": "gou"
+  },
+  {
+   "s": {
+    "zh": "你的个子真高！",
+    "py": "Nǐ de gèzi zhēn gāo!",
+    "vi": "Bạn cao thật đấy!",
+    "au": "s/gaozhen.mp3"
+   },
+   "img": "changjinglu"
+  },
+  {
+   "s": {
+    "zh": "我爱吃蛋糕。",
+    "py": "Wǒ ài chī dàngāo.",
+    "vi": "Con thích ăn bánh ga-tô.",
+    "au": "s/aidangao.mp3"
+   },
+   "img": "dangao"
+  },
+  {
+   "s": {
+    "zh": "再见！",
+    "py": "Zàijiàn!",
+    "vi": "Tạm biệt!",
+    "au": "s/zaijian.mp3"
+   },
+   "img": "zaijian"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "你叫什么名字？",
+    "py": "Nǐ jiào shénme míngzi?",
+    "vi": "Con tên là gì?",
+    "au": "sk/3523f99ca2.mp3"
+   },
+   "a": {
+    "zh": "我叫月月。",
+    "py": "Wǒ jiào Yuèyue.",
+    "vi": "Con tên là Nguyệt Nguyệt.",
+    "au": "sk/3e9869f116.mp3"
+   },
+   "keys": "我叫|我是"
+  },
+  {
+   "q": {
+    "zh": "你今年几岁？",
+    "py": "Nǐ jīnnián jǐ suì?",
+    "vi": "Năm nay con mấy tuổi?",
+    "au": "sk/685f8e9646.mp3"
+   },
+   "a": {
+    "zh": "我今年八岁。",
+    "py": "Wǒ jīnnián bā suì.",
+    "vi": "Năm nay con 8 tuổi.",
+    "au": "sk/ea8a26f8d9.mp3"
+   },
+   "keys": "岁"
+  },
+  {
+   "q": {
+    "zh": "你是哪国人？",
+    "py": "Nǐ shì nǎ guó rén?",
+    "vi": "Con là người nước nào?",
+    "au": "sk/79f58e7349.mp3"
+   },
+   "a": {
+    "zh": "我是越南人。",
+    "py": "Wǒ shì Yuènán rén.",
+    "vi": "Con là người Việt Nam.",
+    "au": "sk/4d61a5cfbc.mp3"
+   },
+   "keys": "人"
+  },
+  {
+   "q": {
+    "zh": "你的个子怎么样？高吗？",
+    "py": "Nǐ de gèzi zěnmeyàng? Gāo ma?",
+    "vi": "Vóc dáng con thế nào? Có cao không?",
+    "au": "sk/5358b35da0.mp3"
+   },
+   "a": {
+    "zh": "我的个子很高。",
+    "py": "Wǒ de gèzi hěn gāo.",
+    "vi": "Con rất cao.",
+    "au": "sk/5fd76a4da2.mp3"
+   },
+   "keys": "高|小|大"
+  },
+  {
+   "q": {
+    "zh": "你的生日是几月几号？",
+    "py": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+    "vi": "Sinh nhật con ngày mấy tháng mấy?",
+    "au": "sk/78af492c8c.mp3"
+   },
+   "a": {
+    "zh": "我的生日是五月六号。",
+    "py": "Wǒ de shēngrì shì wǔ yuè liù hào.",
+    "vi": "Sinh nhật con là ngày 6 tháng 5.",
+    "au": "sk/8097a56fdf.mp3"
+   },
+   "keys": "月"
+  },
+  {
+   "q": {
+    "zh": "你家有几口人？有谁和谁？他们多大？",
+    "py": "Nǐ jiā yǒu jǐ kǒu rén? Yǒu shéi hé shéi? Tāmen duō dà?",
+    "vi": "Nhà con có mấy người? Có những ai? Mọi người bao nhiêu tuổi?",
+    "au": "sk/deed8a58f9.mp3"
+   },
+   "a": {
+    "zh": "我家有四口人，爸爸、妈妈、姐姐和我。姐姐十岁，我八岁。",
+    "py": "Wǒ jiā yǒu sì kǒu rén, bàba, māma, jiějie hé wǒ. Jiějie shí suì, wǒ bā suì.",
+    "vi": "Nhà con có 4 người: bố, mẹ, chị và con. Chị 10 tuổi, con 8 tuổi.",
+    "au": "sk/63e1d1e7f9.mp3"
+   },
+   "keys": "口人|爸|妈"
+  },
+  {
+   "q": {
+    "zh": "你喜欢吃什么？你的家喜欢吃什么？",
+    "py": "Nǐ xǐhuan chī shénme? Nǐ de jiā xǐhuan chī shénme?",
+    "vi": "Con thích ăn gì? Nhà con thích ăn gì?",
+    "au": "sk/98529d8335.mp3"
+   },
+   "a": {
+    "zh": "我喜欢吃蛋糕，爸爸妈妈喜欢吃面条。",
+    "py": "Wǒ xǐhuan chī dàngāo, bàba māma xǐhuan chī miàntiáo.",
+    "vi": "Con thích ăn bánh ga-tô, bố mẹ thích ăn mì.",
+    "au": "sk/ea0d10ab4d.mp3"
+   },
+   "keys": "吃"
+  },
+  {
+   "q": {
+    "zh": "你家有小狗吗？",
+    "py": "Nǐ jiā yǒu xiǎo gǒu ma?",
+    "vi": "Nhà con có chó con không?",
+    "au": "sk/b74653c0dc.mp3"
+   },
+   "a": {
+    "zh": "有，我很喜欢小狗。",
+    "py": "Yǒu, wǒ hěn xǐhuan xiǎo gǒu.",
+    "vi": "Có ạ, con rất thích chó con.",
+    "au": "sk/0da1743d28.mp3"
+   },
+   "keys": "有"
+  },
+  {
+   "q": {
+    "zh": "今天早上你几点起床？",
+    "py": "Jīntiān zǎoshang nǐ jǐ diǎn qǐchuáng?",
+    "vi": "Sáng nay con dậy lúc mấy giờ?",
+    "au": "sk/3bd7577c23.mp3"
+   },
+   "a": {
+    "zh": "我六点起床。",
+    "py": "Wǒ liù diǎn qǐchuáng.",
+    "vi": "Con dậy lúc 6 giờ.",
+    "au": "sk/3e79f9c0d4.mp3"
+   },
+   "keys": "点"
+  },
+  {
+   "q": {
+    "zh": "你几点去学校？",
+    "py": "Nǐ jǐ diǎn qù xuéxiào?",
+    "vi": "Con đi học lúc mấy giờ?",
+    "au": "sk/07e362d7cb.mp3"
+   },
+   "a": {
+    "zh": "我七点去学校。",
+    "py": "Wǒ qī diǎn qù xuéxiào.",
+    "vi": "Con đi học lúc 7 giờ.",
+    "au": "sk/b62061c9b7.mp3"
+   },
+   "keys": "点"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Đúng hay sai",
+   "vi": "dungsai",
+   "items": [
+    {
+     "k": "tf",
+     "s": {
+      "zh": "鱼",
+      "py": "yú",
+      "vi": "cá",
+      "au": "w/yu.mp3"
+     },
+     "img": "niao",
+     "ok": 0
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "老师好！",
+      "py": "Lǎoshī hǎo!",
+      "vi": "Em chào cô ạ!",
+      "au": "s/laoshihao.mp3"
+     },
+     "img": "laoshihao",
+     "ok": 1
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "七",
+      "py": "qī",
+      "vi": "bảy",
+      "au": "w/qi.mp3"
+     },
+     "img": "#7",
+     "ok": 1
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "耳朵",
+      "py": "ěrduo",
+      "vi": "tai",
+      "au": "w/erduo.mp3"
+     },
+     "img": "yanjing",
+     "ok": 0
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "我爱吃蛋糕。",
+      "py": "Wǒ ài chī dàngāo.",
+      "vi": "Con thích ăn bánh ga-tô.",
+      "au": "s/aidangao.mp3"
+     },
+     "img": "dangao",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "妈妈在家。",
+      "py": "Māma zài jiā.",
+      "vi": "Mẹ ở nhà.",
+      "au": "sk/94e982c9c8.mp3"
+     },
+     "opts": [
+      "shangdian",
+      "xuexiao",
+      "jia"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "她的头发很长。",
+      "py": "Tā de tóufa hěn cháng.",
+      "vi": "Tóc bạn ấy rất dài.",
+      "au": "sk/afab5b1d22.mp3"
+     },
+     "opts": [
+      "jiejie",
+      "gege",
+      "baba2"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "明天星期几？\n明天星期二。",
+      "py": "Míngtiān xīngqī jǐ?\nMíngtiān Xīngqī'èr.",
+      "vi": "Ngày mai thứ mấy?\nNgày mai thứ Ba.",
+      "au": "sk/bff94623af.mp3"
+     },
+     "opts": [
+      "@六",
+      "@二",
+      "@三"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你喝什么？\n我喝水。",
+      "py": "Nǐ hē shénme?\nWǒ hē shuǐ.",
+      "vi": "Bạn uống gì?\nMình uống nước.",
+      "au": "sk/650bae4fab.mp3"
+     },
+     "opts": [
+      "niunai",
+      "pingguo",
+      "shui"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "现在几点？\n现在十二点。",
+      "py": "Xiànzài jǐ diǎn?\nXiànzài shí'èr diǎn.",
+      "vi": "Bây giờ mấy giờ?\nBây giờ 12 giờ.",
+      "au": "sk/0e426ba218.mp3"
+     },
+     "opts": [
+      "~12:00",
+      "~2:00",
+      "~10:00"
+     ],
+     "ok": 0
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "狗",
+      "py": "gǒu",
+      "vi": "chó"
+     },
+     "img": "gou",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "商店",
+      "py": "shāngdiàn",
+      "vi": "cửa hàng"
+     },
+     "img": "xuexiao",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "十",
+      "py": "shí",
+      "vi": "mười"
+     },
+     "img": "#8",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "它的个子很高。",
+      "py": "Tā de gèzi hěn gāo.",
+      "vi": "Nó rất cao."
+     },
+     "img": "changjinglu",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "牛奶",
+      "py": "niúnǎi",
+      "vi": "sữa"
+     },
+     "img": "mian",
+     "ok": 0
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn từ điền vào chỗ trống",
+   "vi": "dientu",
+   "items": [
+    {
+     "k": "fill",
+     "s": {
+      "zh": "他是（　）？\n他是我哥哥。",
+      "py": "Tā shì (　)?\nTā shì wǒ gēge.",
+      "vi": "Anh ấy là ai?\nAnh ấy là anh trai mình."
+     },
+     "opts": [
+      [
+       "哪儿",
+       "nǎr"
+      ],
+      [
+       "谁",
+       "shéi"
+      ],
+      [
+       "几",
+       "jǐ"
+      ]
+     ],
+     "ok": 1
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你去（　）？\n我去商店。",
+      "py": "Nǐ qù (　)?\nWǒ qù shāngdiàn.",
+      "vi": "Bạn đi đâu?\nMình đi cửa hàng."
+     },
+     "opts": [
+      [
+       "哪儿",
+       "nǎr"
+      ],
+      [
+       "谁",
+       "shéi"
+      ],
+      [
+       "多大",
+       "duō dà"
+      ]
+     ],
+     "ok": 0
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你（　）岁？\n我七岁。",
+      "py": "Nǐ (　) suì?\nWǒ qī suì.",
+      "vi": "Bạn mấy tuổi?\nMình 7 tuổi."
+     },
+     "opts": [
+      [
+       "什么",
+       "shénme"
+      ],
+      [
+       "那",
+       "nà"
+      ],
+      [
+       "几",
+       "jǐ"
+      ]
+     ],
+     "ok": 2
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你（　）小猫吗？\n我很喜欢。",
+      "py": "Nǐ (　) xiǎo māo ma?\nWǒ hěn xǐhuan.",
+      "vi": "Bạn có thích mèo con không?\nMình rất thích."
+     },
+     "opts": [
+      [
+       "喜欢",
+       "xǐhuan"
+      ],
+      [
+       "喝",
+       "hē"
+      ],
+      [
+       "叫",
+       "jiào"
+      ]
+     ],
+     "ok": 0
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "这是你的苹果。\n（　）！",
+      "py": "Zhè shì nǐ de píngguǒ.\n(　)!",
+      "vi": "Đây là táo của bạn.\nCảm ơn!"
+     },
+     "opts": [
+      [
+       "再见",
+       "zàijiàn"
+      ],
+      [
+       "谢谢",
+       "xièxie"
+      ],
+      [
+       "高兴",
+       "gāoxìng"
+      ]
+     ],
+     "ok": 1
+    }
+   ]
+  }
+ ],
+ "viNoi": {
+  "chao": "Chào con! Con chọn một gian để bắt đầu nhé.",
+  "theghe": "Con bấm vào tranh để nghe và đọc theo nhé.",
+  "nghechon": "Con nghe, rồi bấm vào tranh đúng nhé.",
+  "chemqua": "Con nhìn tranh, rồi chém quả có chữ đúng nhé.",
+  "quacau": "Con bấm các hòn đá theo đúng thứ tự, để đưa bạn Dao Dao qua sông nhé.",
+  "lathe": "Con lật hai thẻ, tìm tranh và chữ giống nhau nhé.",
+  "venha": "Con đưa các bạn về đúng nhà nhé.",
+  "dungsai": "Con nghe và nhìn tranh. Giống nhau thì bấm đúng, khác nhau thì bấm sai nhé.",
+  "chontranh": "Con nghe, rồi chọn một bức tranh đúng nhé.",
+  "docdungsai": "Con đọc chữ và nhìn tranh. Giống nhau thì bấm đúng, khác nhau thì bấm sai nhé.",
+  "dientu": "Con chọn từ đúng để điền vào chỗ trống nhé.",
+  "noitheo": "Con nghe mẫu, rồi bấm vào chiếc mic và nói theo nhé.",
+  "traloi": "Con nghe câu hỏi, rồi bấm vào chiếc mic để trả lời nhé.",
+  "rua": "Con đọc truyện chú rùa nhỏ, rồi tìm bức tranh sai nhé.",
+  "gioi": "Con giỏi quá!",
+  "thulai": "Gần đúng rồi, con thử lại nhé.",
+  "xong": "Chúc mừng con đã làm xong!"
+ }
+}

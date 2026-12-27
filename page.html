@@ -214,6 +214,7 @@ h2 .cal{color:var(--gold);font-size:1.2em;margin-right:10px}
 .plot .sign{margin-top:-4px;min-width:30px;padding:1px 6px;background:#8a5a2b;color:#fff3d6;font-weight:700;font-size:13px;border-radius:3px;text-align:center}
 .plot.done .sign{background:var(--red)}
 .plot:hover img{transform:translateY(-3px)}
+.yctgate{display:flex;align-items:center;gap:16px;margin-top:18px;padding:12px 18px;border:1px solid var(--line);border-radius:14px;background:var(--jade-bg);color:var(--ink);text-decoration:none}.yctgate img{height:76px}.yctgate b{display:block;font-size:20px}.yctgate .cal{font-size:28px;color:var(--red)}
 .ranks{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:16px}
 .ranks div{text-align:center;padding:10px 4px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:13px}
 .ranks div .cal{display:block;font-size:26px;color:var(--soft)}
@@ -507,6 +508,7 @@ const home=()=>{const f=finished(),r=rank(),nr=nextRank();
 <section class="band" style="padding-top:0"><div class="wrap">
  <h2><span class="cal">书架</span>Giá sách</h2>
  <div class="shelf">${BOOKS.map(([t,v,m,on,key])=>on?`<a class="book on" href="#${key}"><span class="slip zh">${t}</span><span class="meta">${v}<br>${m}</span></a>`:`<div class="book off" aria-disabled="true"><span class="slip zh">${t}</span><span class="meta">${v}<br>${m}</span></div>`).join('')}</div>
+ <a class="yctgate" href="yct.html"><img src="content/yct-1/media/img/mao.webp" alt=""><span><b><span class="cal">小仙童</span> YCT Thiếu nhi</b>Khu học riêng cho các bé: tranh, trò chơi, nghe và nói</span></a>
 </div></section>`};
 
 const TILE=(n,num,x='')=>{const s=status(n),lk=!unlocked(n);return `<a class="les ${s} ${x}${lk?' lock':''}" href="#bai-${n}">${lk?'<span class="lk" role="img" aria-label="Chưa mở">🔒</span>':''}${s==='done'?'<span class="tick" aria-hidden="true">✓</span>':''}<span class="num cal l${num.length}">${num}</span>${bud(n,'mini')}<span class="n">${LS(n)}</span><span class="st">${s==='done'?'Đã học':s==='doing'?`Đang học ${doneOf(n).length}/${CNT(n).length}`:'Chưa học'}</span></a>`};
@@ -687,7 +689,7 @@ const isAdmin=()=>!!ME&&ME.role==='admin';
 /* Cấp quyền cuốn + khóa bài theo thứ tự (cô chốt 10/12/2026, áp dụng cả web Boya và HSK):
    học viên mở được cuốn có trong profiles.books (cô tích ở Trang giáo viên) hoặc cuốn của lớp mình;
    trong cuốn, xong cả các sảnh tính tiến độ của buổi trước (bông mai nở) mới mở buổi sau. Giáo viên/admin mở hết. */
-const ALLBOOKS=[['boya-1','Boya SC I'],['boya-2','Boya SC II'],['boya-3','Boya TC I'],['boya-4','Boya TC II'],['boya-5','Boya CC'],['hsk-1','HSK 1'],['hsk-2','HSK 2'],['hsk-3','HSK 3'],['hsk-4','HSK 4'],['hsk-5','HSK 5'],['hsk-6','HSK 6']];
+const ALLBOOKS=[['boya-1','Boya SC I'],['boya-2','Boya SC II'],['boya-3','Boya TC I'],['boya-4','Boya TC II'],['boya-5','Boya CC'],['hsk-1','HSK 1'],['hsk-2','HSK 2'],['hsk-3','HSK 3'],['hsk-4','HSK 4'],['hsk-5','HSK 5'],['hsk-6','HSK 6'],['yct-1','YCT 1']];
 /* Mở hết bài cho giáo viên (cô yêu cầu 12/12/2026): tài khoản vai trò giáo viên/quản trị, hoặc đăng ký bằng mã GIAOVIEN mà quản trị chưa kịp đặt vai trò */
 const OPENALL=()=>STAFF()||(!!ME&&String(ME.class_code||'').trim().toUpperCase()==='GIAOVIEN');
 const clsBook=code=>{const c=(typeof TV!=='undefined'&&(TV.allCls||TV.classes)||[]).find(x=>x.code===code);return c?c.book:null};
@@ -742,7 +744,9 @@ async function boot(session){
  if(error||!p){authMsg=error?errText(error):'Tài khoản chưa có hồ sơ. Em nhắn cô nhé.';await sb.auth.signOut();return}
  {const{data:cb}=await sb.from('classes').select('book').eq('code',p.class_code).maybeSingle();p._clsBook=cb&&cb.book||null}
  /* Học viên mở web mà cuốn đang xem không phải cuốn được cấp (vd. lớp HSK 2 nhưng web mặc định HSK 1) → tự chuyển sang cuốn của em (18/12/2026) */
- if(p.role!=='teacher'&&p.role!=='admin'){const own=booksOf(p,p._clsBook).filter(b=>BOOKS_CFG[b]);if(own.length&&!own.includes(BOOK)){const nb=own.includes(p._clsBook)?p._clsBook:own[own.length-1];try{localStorage.setItem('yy-hsk-book',nb)}catch(e){}history.replaceState(null,'',location.pathname+location.search+'#'+nb);location.reload();return}}
+ if(p.role!=='teacher'&&p.role!=='admin'){const own=booksOf(p,p._clsBook).filter(b=>BOOKS_CFG[b]);
+  /* chỉ được cấp YCT → sang khu thiếu nhi (27/12/2026) */if(!own.length&&booksOf(p,p._clsBook).includes('yct-1')){location.replace('yct.html');return}
+  if(own.length&&!own.includes(BOOK)){const nb=own.includes(p._clsBook)?p._clsBook:own[own.length-1];try{localStorage.setItem('yy-hsk-book',nb)}catch(e){}history.replaceState(null,'',location.pathname+location.search+'#'+nb);location.reload();return}}
  ME=p;LKEY=KEY+':'+uid;let loc={};try{loc=JSON.parse(localStorage.getItem(LKEY)||'{}')}catch(e){}
  S={...DEF(),...loc,wx:S.wx};
  const[pr,dl,su]=await Promise.all([sb.from('progress_book').select('data').eq('user_id',uid).eq('book',BOOK).maybeSingle(),sb.from('deadlines').select('lesson,hall,due_at').eq('class_code',p.class_code),sb.from('submissions').select('*').eq('user_id',uid).order('submitted_at',{ascending:true})]);
