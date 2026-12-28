@@ -269,4 +269,4 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - HSK 2: Bài 9–15, x3–x5, r1, r2, kt, test 2–3. Đã có Bài 1–8, x1, x2, r3, test 1. r3 phần Bài 8–15 cần đối chiếu lại với sách.
 - HSK 3: Bài 2–18, x1–x6, r1, r2, kt; Bài 1 còn thiếu BTVN (chờ SBT).
 - YCT 1, YCT 2: đủ. YCT 3–4: chưa làm.
-- Boya Sơ cấp 1: đủ Bài 1–30, r3 (thiếu gian luyện tập, BTVN), r4. Còn p1–p4, r1, r2, kt; chưa có bài test trên lớp (chưa chép kiemtra.js sang).
+- Boya Sơ cấp 1: ĐỦ trọn cuốn (p1–p4, Bài 1–30, r1–r4, kt, test 1–6) 28/12/2026.

@@ -99,7 +99,7 @@ def main(path):
 
     def line_file(line):
         nonlocal made
-        if line.get('au') and '/sk/' not in line['au'] and os.path.exists(os.path.join(base, line['au'])):
+        if line.get('au') and ('/sk/' not in line['au'] or not line['au'].startswith(f'media/{n}/')) and os.path.exists(os.path.join(base, line['au'])):
             return line['au']          # âm thật của sách (k1-1.mp3, w-*.mp3…) thì giữ nguyên (web HSK, 14/12/2026)
         v = cast.get(line.get('s'), {}).get('v', 'F')
         h = hashlib.sha1((v + '|' + line['t']).encode()).hexdigest()[:10]
@@ -123,6 +123,7 @@ def main(path):
     for hall in data['halls'].values():
         for part in hall.get('parts', []):
             for it in part['items']:
+                if it.get('au', '').startswith('media/') and not it['au'].startswith(f'media/{n}/') and os.path.exists(os.path.join(base, it['au'])) and all(l.get('au') for l in it.get('tts', []) + (it.get('lines', []) if it.get('type') != 'seq' else [])): continue   # câu ôn tập lấy lại từ bài khác: giữ âm đã có (28/12/2026)
                 if 'tts' in it:
                     it['au'] = group(it['tts'])
                 if 'lines' in it and it.get('type') != 'seq':
