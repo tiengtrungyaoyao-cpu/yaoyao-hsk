@@ -248,7 +248,7 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 ## Bài test trên lớp sau mỗi 5 bài (28/12/2026, cô yêu cầu)
 - `kiemtra.js` + `kiemtra.css` (tiền tố lớp CSS `yt-`), đề `content/<cuốn>/test-<k>.json`, soạn bằng `tools/soan_test_lop.py` (10 trắc nghiệm + 10 tự luận gõ chữ, 25 phút, 100 điểm, đáp án đúng viết đầu tiên, chặn từ chưa học). `index.json` → `tests:[{k,tu,den}]` hiện ô 测 sau bài cuối. Đã có: HSK 1 test 1–3, HSK 2 test 1. HSK 2 làm tới Bài 10 thì soạn test 2, Bài 15 test 3; HSK 3 tương tự.
 - Học viên vào `#test-hsk-1-1` (hoặc `#test-hsk-1-1-MÃLỚP`) KHÔNG cần đăng nhập: điền họ tên + mã lớp. Chỉ làm được khi cô bấm **Mở bài test** cho lớp ở `#ket-qua-test` (nút ở Trang giáo viên): mã QR, bảng theo dõi trực tiếp từng câu, % cả lớp đúng, câu hay sai, nhóm dưới 60 / từ 85, sửa điểm tự luận, tải bảng điểm, số lần rời trang.
-- Máy chủ: `supabase/10-bai-test-lop.sql` (cô chạy 1 lần): bảng `yy_test_mo`, `yy_test_bai`, hàm `yy_test_vao`, `yy_test_luu`. Dùng chung được cho web Boya (cột `book`), nhưng web Boya CHƯA gắn trang test, chưa có đề.
+- Máy chủ: `supabase/10-bai-test-lop.sql` (cô báo ĐÃ CHẠY 28/12/2026, không nhắc lại): bảng `yy_test_mo`, `yy_test_bai`, hàm `yy_test_vao`, `yy_test_luu`. Dùng chung được cho web Boya (cột `book`), nhưng web Boya CHƯA gắn trang test, chưa có đề.
 - Điểm máy chấm tự luận: đúng hẳn 5, gần đúng 2,5 hoặc 1,25 (sai 不/没 tối đa 1,25); câu mở (`mo`) theo nhóm từ khoá. Cô sửa lưu ở `chinh`.
 
 ## Cẩm Nang · Tổng hợp cả cuốn (28/12/2026, cô yêu cầu)
