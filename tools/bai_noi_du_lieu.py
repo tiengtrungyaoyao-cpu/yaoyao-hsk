@@ -119,3 +119,47 @@ NOI['hsk-2', '8'] = ('妈妈的生日 · Sinh nhật mẹ', 'Kể về một l�
   'Bố nói: “Tuy em quên nhưng bố con anh vẫn nhớ, hôm nay là sinh nhật em! Chúc mừng sinh nhật!” Mẹ vui vẻ mở quà, nói: “Chiếc đồng hồ này đẹp quá!” Tuy tốn một ít tiền nhưng mẹ rất vui, bố con mình cũng rất vui. Các bạn có nhớ sinh nhật của bố mẹ mình không? Cảm ơn mọi người!')])
 CAU_HOI['hsk-2', '8'] = [('妈妈的生日是几月几号？', '八月二十号。'), ('妈妈常常忘了什么？', '她常常忘了自己的生日。'), ('他们为什么买左边的手表？', '因为妈妈喜欢白色，左边的比右边的便宜。'), ('他们看了什么电影？', '他们看了爱情片。'), ('爸爸在饭馆点了什么菜？', '他点了鱼、饺子、烤鸭什么的。')]
 NHOM['hsk-2', '8'] = [[0], [1], [2], [3]]
+
+# ----- Tổng kết x1–x5, Ôn tập r1, r2 của HSK 1 (28/12/2026) -----
+def _them(k, cd, tieu, doan, hoi, nhom):
+    NOI['hsk-1', k] = (tieu, cd, SN, doan); CHU_DE['hsk-1', k] = cd; CAU_HOI['hsk-1', k] = hoi; NHOM['hsk-1', k] = nhom
+_them('x1', 'Giới thiệu về em và các bạn', '我和我的同学 · Mình và các bạn', [
+ ('大家好！我叫阮文安，我是学生。我是越南人，不是中国人。很高兴认识你们！', 'Chào mọi người! Mình tên là Nguyễn Văn An, mình là học sinh. Mình là người Việt Nam, không phải người Trung Quốc. Rất vui được quen các bạn!'),
+ ('这是我姐姐，她也是老师，她工作很忙。我的中文老师叫王一飞，她是中国人。', 'Đây là chị gái mình, chị ấy cũng là giáo viên, công việc rất bận. Cô giáo tiếng Trung của mình tên là Vương Nhất Phi, cô là người Trung Quốc.'),
+ ('白家月是我的同学，她是法国人。安妮也是我的同学，她不是法国人。我们很高兴认识王老师。', 'Bạch Gia Nguyệt là bạn học của mình, bạn ấy là người Pháp. Annie cũng là bạn học của mình, bạn ấy không phải người Pháp. Bọn mình rất vui được quen cô Vương.'),
+ ('你们叫什么名字？你们是哪国人？你们的老师是谁？谢谢大家，再见！', 'Các bạn tên là gì? Các bạn là người nước nào? Thầy cô của các bạn là ai? Cảm ơn mọi người, tạm biệt!')],
+ [('这是谁？', '这是阮文安。', 'Đây là ai?'), ('阮文安是哪国人？', '是越南人。', 'Nguyễn Văn An là người nước nào?'), ('姐姐忙吗？', '姐姐工作很忙。', 'Chị gái có bận không?'), ('阮文安的中文老师是谁？', '是王一飞老师。', 'Cô giáo tiếng Trung của bạn ấy là ai?'), ('白家月是哪国人？', '她是法国人。', 'Bạch Gia Nguyệt là người nước nào?')], [[0, 1], [2, 3]])
+_them('x2', 'Một ngày Chủ nhật ở nhà em', '我家的星期天 · Chủ nhật ở nhà mình', [
+ ('大家好！今天是五月六号，星期天，我休息。我家有四口人：爸爸、妈妈、姐姐和我。我今年二十岁，我姐姐二十四岁。', 'Chào mọi người! Hôm nay là Chủ nhật, ngày 6 tháng 5, mình được nghỉ. Nhà mình có bốn người: bố, mẹ, chị gái và mình. Năm nay mình 20 tuổi, chị gái 24 tuổi.'),
+ ('今天妈妈想做饺子，我和姐姐去超市买菜、买牛奶。我们怎么去？我们坐出租车去。超市的东西很多，也很新。', 'Hôm nay mẹ muốn làm sủi cảo, mình và chị đi siêu thị mua rau, mua sữa. Bọn mình đi bằng gì? Bọn mình đi taxi. Đồ trong siêu thị rất nhiều, cũng rất mới.'),
+ ('晚饭我们吃饺子和米饭。妈妈的饺子非常好吃，我很喜欢吃，我不会做。你们会做饺子吗？你们喜欢吃什么？', 'Bữa tối nhà mình ăn sủi cảo và cơm. Sủi cảo của mẹ rất ngon, mình rất thích ăn, nhưng mình không biết làm. Các bạn biết làm sủi cảo không? Các bạn thích ăn gì?')],
+ [('今天星期几？', '今天星期天。', 'Hôm nay thứ mấy?'), ('他家有几口人？', '他家有四口人。', 'Nhà bạn ấy có mấy người?'), ('他今年多大？', '他今年二十岁。', 'Năm nay bạn ấy bao nhiêu tuổi?'), ('他和姐姐怎么去超市？', '他们坐出租车去。', 'Bạn ấy và chị đi siêu thị bằng gì?'), ('他们晚饭吃什么？', '吃饺子和米饭。', 'Bữa tối họ ăn gì?')], [[0], [1], [2]])
+_them('x3', 'Ngày thứ Bảy của em', '我的星期六 · Thứ Bảy của mình', [
+ ('大家好！今天是星期六。上午我在家里读书。桌子上有三本中文书，那是我的书。椅子下有一只小猫，它很漂亮。', 'Chào mọi người! Hôm nay là thứ Bảy. Buổi sáng mình ở nhà đọc sách. Trên bàn có ba quyển sách tiếng Trung, đó là sách của mình. Dưới ghế có một chú mèo con, nó rất đẹp.'),
+ ('下午两点，我和朋友在学校学习。学校前边有一家电影院，晚上七点我们在电影院外边见，去看中国电影。电影非常好看。', 'Hai giờ chiều, mình và bạn học ở trường. Trước trường có một rạp chiếu phim, bảy giờ tối bọn mình gặp nhau bên ngoài rạp rồi đi xem phim Trung Quốc. Phim rất hay.'),
+ ('我爸爸是医生，他在医院工作，今天不能休息。妈妈晚上在家里看电视。你们星期六做什么？你们能和我去唱歌吗？', 'Bố mình là bác sĩ, bố làm việc ở bệnh viện, hôm nay không được nghỉ. Buổi tối mẹ ở nhà xem ti vi. Thứ Bảy các bạn làm gì? Các bạn đi hát với mình được không?')],
+ [('桌子上有什么？', '桌子上有三本中文书。', 'Trên bàn có gì?'), ('小猫在哪儿？', '小猫在椅子下。', 'Chú mèo con ở đâu?'), ('他们晚上几点见？', '他们晚上七点见。', 'Buổi tối họ gặp nhau lúc mấy giờ?'), ('他们看什么电影？', '他们看中国电影。', 'Họ xem phim gì?'), ('爸爸在哪儿工作？', '爸爸在医院工作。', 'Bố làm việc ở đâu?')], [[0], [1], [2]])
+_them('x4', 'Đi mua quần áo ngày tuyết rơi', '昨天下雪了 · Hôm qua tuyết rơi', [
+ ('大家好！昨天下雪了，天气太冷了。我想买一件衣服，弟弟和我去商店。那家商店很大，衣服真多。', 'Chào mọi người! Hôm qua tuyết rơi, trời lạnh quá. Mình muốn mua một chiếc áo, em trai và mình đi cửa hàng. Cửa hàng đó rất lớn, quần áo nhiều thật.'),
+ ('我问售货员：“这件衣服多少钱？”她说：“三百块。”我觉得太贵了。弟弟说：“那件怎么样？真便宜，一百块！”我觉得那件也很好看。', 'Mình hỏi người bán hàng: “Chiếc áo này bao nhiêu tiền?” Cô ấy nói: “300 tệ.” Mình thấy đắt quá. Em trai nói: “Chiếc kia thế nào? Rẻ thật, 100 tệ!” Mình thấy chiếc kia cũng rất đẹp.'),
+ ('回家后，弟弟病了，他不想吃饭。爸爸开车，我们去医院看病。医生说：“没事，要喝热水，要休息。”', 'Về đến nhà, em trai bị ốm, em không muốn ăn cơm. Bố lái xe, cả nhà đến bệnh viện khám. Bác sĩ nói: “Không sao, phải uống nước nóng, phải nghỉ ngơi.”'),
+ ('现在弟弟正在睡觉，我在喝水、读书呢。你们那儿下不下雪？天气怎么样？', 'Bây giờ em trai đang ngủ, còn mình đang uống nước, đọc sách. Chỗ các bạn có tuyết rơi không? Thời tiết thế nào?')],
+ [('昨天天气怎么样？', '昨天下雪了，太冷了。', 'Thời tiết hôm qua thế nào?'), ('他们去商店买什么？', '他们去买衣服。', 'Họ đi cửa hàng mua gì?'), ('那件一百块的衣服怎么样？', '很便宜，也很好看。', 'Chiếc áo 100 tệ thế nào?'), ('谁生病了？', '弟弟生病了。', 'Ai bị ốm?'), ('弟弟现在在做什么？', '他正在睡觉。', 'Em trai bây giờ đang làm gì?')], [[0], [1], [2, 3]])
+_them('x5', 'Chuyến đi Bắc Kinh của em', '我去了北京 · Mình đã đi Bắc Kinh', [
+ ('大家好！我爱学汉语，也爱写汉字。去年我坐飞机去了北京，要四个小时。我的中国朋友去机场接我。', 'Chào mọi người! Mình thích học tiếng Trung, cũng thích viết chữ Hán. Năm ngoái mình đi máy bay đến Bắc Kinh, mất bốn tiếng. Bạn Trung Quốc của mình ra sân bay đón mình.'),
+ ('第二天早上，我们去吃早饭。朋友说：“服务员，请给我们两杯茶、两个鸡蛋和一个面包。”我问：“我可以喝牛奶吗？”服务员说：“没问题！”', 'Sáng hôm sau, bọn mình đi ăn sáng. Bạn mình nói: “Phục vụ ơi, cho chúng tôi hai cốc trà, hai quả trứng và một cái bánh mì.” Mình hỏi: “Tôi uống sữa được không?” Người phục vụ nói: “Không vấn đề gì!”'),
+ ('中午我们去了一个大学。那里的学生有的在读书，有的在说话，他们都很高兴。晚上我们看了一个电影，还吃了饺子。', 'Buổi trưa bọn mình đến một trường đại học. Sinh viên ở đó người thì đọc sách, người thì nói chuyện, họ đều rất vui. Buổi tối bọn mình xem một bộ phim, còn ăn sủi cảo.'),
+ ('北京太好玩儿了！明年我还要去中国，我想坐火车去西安。你们有时间吗？我们都去吧！', 'Bắc Kinh vui quá! Sang năm mình còn muốn đi Trung Quốc, mình muốn đi tàu hỏa đến Tây An. Các bạn có thời gian không? Chúng mình cùng đi hết nhé!')],
+ [('他去年去了哪儿？', '他去了北京。', 'Năm ngoái bạn ấy đã đi đâu?'), ('谁去机场接他？', '他的中国朋友。', 'Ai ra sân bay đón bạn ấy?'), ('他们早饭吃了什么？', '他们吃了鸡蛋和面包。', 'Bữa sáng họ đã ăn gì?'), ('晚上他们做了什么？', '他们看了一个电影，还吃了饺子。', 'Buổi tối họ đã làm gì?'), ('他想怎么去西安？', '他想坐火车去西安。', 'Bạn ấy muốn đi Tây An bằng gì?')], [[0], [1], [2], [3]])
+_them('r1', 'Gia đình và ngày thứ Bảy của em', '我家的星期六 · Thứ Bảy của nhà mình', [
+ ('大家好！我叫阮文安，今年十九岁，是越南人。我家有五口人：爸爸、妈妈、哥哥、妹妹和我。爸爸是医生，他在医院工作。妈妈在商店工作，她是售货员。他们很忙。', 'Chào mọi người! Mình tên là Nguyễn Văn An, năm nay 19 tuổi, là người Việt Nam. Nhà mình có năm người: bố, mẹ, anh trai, em gái và mình. Bố là bác sĩ, bố làm việc ở bệnh viện. Mẹ làm việc ở cửa hàng, mẹ là nhân viên bán hàng. Bố mẹ rất bận.'),
+ ('我在学校学习中文。我的中文老师是中国人，她很漂亮，我们很喜欢她。我在学校吃午饭，那儿的包子真便宜，五块钱两个，非常好吃。', 'Mình học tiếng Trung ở trường. Cô giáo tiếng Trung của mình là người Trung Quốc, cô rất xinh, bọn mình rất quý cô. Mình ăn trưa ở trường, bánh bao ở đó rẻ thật, năm tệ hai cái, rất ngon.'),
+ ('今天是星期六，我不上课。下午两点，我和朋友去超市买水果。这些苹果怎么样？很好吃，八块钱一斤。我们还想买牛奶和面条儿。', 'Hôm nay là thứ Bảy, mình không lên lớp. Hai giờ chiều, mình và bạn đi siêu thị mua hoa quả. Chỗ táo này thế nào? Rất ngon, tám tệ một cân. Bọn mình còn muốn mua sữa và mì sợi.'),
+ ('晚上我在家里做饭。我会做饺子，也会做面条儿。妹妹喜欢看电视，哥哥和小狗在外边玩。这是我的星期六。你们星期六做什么？谢谢大家！', 'Buổi tối mình nấu cơm ở nhà. Mình biết làm sủi cảo, cũng biết nấu mì. Em gái thích xem ti vi, anh trai chơi với chú chó con ở bên ngoài. Đó là ngày thứ Bảy của mình. Thứ Bảy các bạn làm gì? Cảm ơn mọi người!')],
+ [('他家有几口人？', '他家有五口人。', 'Nhà bạn ấy có mấy người?'), ('妈妈做什么工作？', '妈妈是售货员。', 'Mẹ làm công việc gì?'), ('学校的包子多少钱？', '五块钱两个。', 'Bánh bao ở trường bao nhiêu tiền?'), ('下午他和朋友去哪儿？', '他们去超市买水果。', 'Buổi chiều bạn ấy và bạn đi đâu?'), ('他会做什么饭？', '他会做饺子和面条儿。', 'Bạn ấy biết nấu món gì?')], [[0], [1], [2], [3]])
+_them('r2', 'Người bạn Trung Quốc của em', '我的中国朋友 · Bạn Trung Quốc của mình', [
+ ('大家好！我想说一下我的朋友李文。他是中国人，也是大学生，他家在北京。他爱唱歌，还爱看电影。', 'Chào mọi người! Mình muốn kể một chút về bạn mình, Lý Văn. Cậu ấy là người Trung Quốc, cũng là sinh viên, nhà cậu ấy ở Bắc Kinh. Cậu ấy thích hát, còn thích xem phim.'),
+ ('去年我坐飞机去北京，李文开车来机场接我。那天下雨了，天气很冷，他给我一杯热茶。晚上我们在他家吃饭，他妈妈做的面条儿太好吃了！', 'Năm ngoái mình đi máy bay đến Bắc Kinh, Lý Văn lái xe ra sân bay đón mình. Hôm đó trời mưa, thời tiết rất lạnh, cậu ấy đưa cho mình một cốc trà nóng. Buổi tối bọn mình ăn cơm ở nhà cậu ấy, mì mẹ cậu ấy nấu ngon quá!'),
+ ('第二天我生病了。李文没去上课，他和我去医院看病。医生说：“没问题，要喝热水，不要去外边玩。”我在他家睡了一天，觉得好多了。', 'Hôm sau mình bị ốm. Lý Văn không đi học, cậu ấy cùng mình đến bệnh viện khám. Bác sĩ nói: “Không vấn đề gì, phải uống nước nóng, đừng ra ngoài chơi.” Mình ngủ một ngày ở nhà cậu ấy, thấy đỡ hơn nhiều.'),
+ ('现在李文有时间的时候都给我打电话，我们说汉语，我还写汉字给他看。明年他要来越南，我也要去机场接他！你们有没有中国朋友？谢谢大家！', 'Bây giờ lúc nào có thời gian Lý Văn cũng gọi điện cho mình, bọn mình nói tiếng Trung, mình còn viết chữ Hán cho cậu ấy xem. Sang năm cậu ấy sẽ đến Việt Nam, mình cũng sẽ ra sân bay đón cậu ấy! Các bạn có bạn Trung Quốc không? Cảm ơn mọi người!')],
+ [('李文是谁？', '他是大学生，是阮文安的中国朋友。', 'Lý Văn là ai?'), ('李文爱做什么？', '他爱唱歌，还爱看电影。', 'Lý Văn thích làm gì?'), ('李文怎么去机场？', '他开车去机场。', 'Lý Văn đến sân bay bằng gì?'), ('第二天谁生病了？', '阮文安生病了。', 'Hôm sau ai bị ốm?'), ('明年李文要去哪儿？', '他要去越南。', 'Sang năm Lý Văn sẽ đi đâu?')], [[0], [1], [2], [3]])

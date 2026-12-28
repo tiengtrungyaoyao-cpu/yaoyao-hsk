@@ -1,0 +1,2358 @@
+{
+ "lesson": "x1",
+ "cast": {
+  "wang": {
+   "img": "content/hsk-1/media/3/av-wangyifei.webp",
+   "zh": "王一飞",
+   "p": "Wáng Yīfēi",
+   "vi": "cô Vương Nhất Phi",
+   "v": "F"
+  },
+  "chen": {
+   "img": "content/hsk-1/media/3/av-chentianzhong.webp",
+   "zh": "陈天中",
+   "p": "Chén Tiānzhōng",
+   "vi": "Trần Thiên Trung",
+   "v": "M"
+  },
+  "an": {
+   "img": "content/hsk-1/media/3/av-anni.webp",
+   "zh": "安妮",
+   "p": "Ānnī",
+   "vi": "Annie",
+   "v": "F3"
+  },
+  "bai": {
+   "img": "content/hsk-1/media/3/av-baijiayue.webp",
+   "zh": "白家月",
+   "p": "Bái Jiāyuè",
+   "vi": "Bạch Gia Nguyệt",
+   "v": "F2"
+  },
+  "li": {
+   "img": "content/hsk-1/media/3/av-liwen.webp",
+   "zh": "李文",
+   "p": "Lǐ Wén",
+   "vi": "Lý Văn",
+   "v": "M2"
+  },
+  "xue": {
+   "img": "content/hsk-1/media/3/av-wangyixue.webp",
+   "zh": "王一雪",
+   "p": "Wáng Yīxuě",
+   "vi": "Vương Nhất Tuyết",
+   "v": "F"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "p": "Yáoyao",
+   "vi": "YAOYAO",
+   "v": "F2"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "chen",
+    "bai",
+    "wang",
+    "li",
+    "an"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "好",
+       "opts": [
+        "cảm ơn",
+        "mọi người",
+        "tạm biệt",
+        "tốt, khỏe"
+       ],
+       "ans": 3,
+       "ex": "好 hǎo: tốt, khỏe.",
+       "au": "media/1/w-hao.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "高兴",
+       "opts": [
+        "rất",
+        "quen",
+        "cũng",
+        "vui, vui vẻ"
+       ],
+       "ans": 3,
+       "ex": "高兴 gāoxìng: vui.",
+       "au": "media/2/w-gaoxing.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "谁",
+       "opts": [
+        "nào",
+        "ai",
+        "gì, cái gì",
+        "này, đây"
+       ],
+       "ans": 1,
+       "ex": "谁 shéi: ai (cũng đọc shuí).",
+       "au": "media/3/w-shei.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "你们",
+       "opts": [
+        "các bạn",
+        "mọi người",
+        "ông, bà, thầy, cô (kính trọng)",
+        "bạn học"
+       ],
+       "ans": 0,
+       "ex": "你们 nǐmen: các bạn (số nhiều).",
+       "au": "media/1/w-nimen.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "认识",
+       "opts": [
+        "quen, làm quen",
+        "gọi là",
+        "là",
+        "không"
+       ],
+       "ans": 0,
+       "ex": "认识 rènshi: quen, làm quen.",
+       "au": "media/2/w-renshi.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "想",
+       "opts": [
+        "quen, làm quen",
+        "nhớ",
+        "bận, bận rộn",
+        "gọi là"
+       ],
+       "ans": 1,
+       "ex": "想 xiǎng: nhớ.",
+       "au": "media/3/w-xiang.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "再见",
+       "pic": {
+        "img": "media/1/c45d02c11e.webp",
+        "fit": 1,
+        "alt": "cánh cửa"
+       },
+       "ans": true,
+       "ex": "再见 zàijiàn: tạm biệt (ra về).",
+       "au": "media/1/w-zaijian.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "谢谢",
+       "pic": {
+        "img": "media/1/9852a5b3d6.webp",
+        "fit": 1,
+        "alt": "nhiều người"
+       },
+       "ans": false,
+       "ex": "Nghe 谢谢 (cảm ơn); hình nhiều người là 大家 (mọi người).",
+       "au": "media/1/w-xiexie.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "高兴",
+       "pic": {
+        "img": "media/2/h-gaoxing.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "高兴 gāoxìng: vui vẻ.",
+       "au": "media/2/w-gaoxing.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "对不起",
+       "pic": {
+        "img": "media/2/h-renshi.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 对不起 (xin lỗi); ảnh là 认识 (làm quen).",
+       "au": "media/2/w-duibuqi.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "忙",
+       "pic": {
+        "img": "media/3/h-mang.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": true,
+       "ex": "忙 máng: bận, bận rộn.",
+       "au": "media/3/w-mang.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "女朋友",
+       "pic": {
+        "img": "media/3/h-jiejie.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": false,
+       "ex": "Từ nghe là 女朋友 (bạn gái, người yêu); ảnh là 姐姐 (chị gái).",
+       "au": "media/3/w-nvpengyou.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "au": "media/1/k1-2.mp3",
+       "zh": "王老师，你好！",
+       "p": "Wáng lǎoshī, nǐ hǎo!",
+       "opts": [
+        {
+         "img": "media/1/bc902f1253.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/31e02b9631.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/e0c901e63c.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "Tiểu Ngữ chào cô Vương trong văn phòng."
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "chen",
+         "t": "我叫陈天中。",
+         "p": "Wǒ jiào Chén Tiānzhōng.",
+         "au": "media/x1/sk/e0c746c65d.mp3"
+        }
+       ],
+       "zh": "我叫陈天中。",
+       "p": "Wǒ jiào Chén Tiānzhōng.",
+       "opts": [
+        {
+         "img": "media/2/av-chentianzhong.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/2/av-liwen.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/2/av-baijiayue.webp",
+         "fit": 1,
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "Người nói tên là 陈天中.",
+       "au": "media/x1/sk/e0c746c65d.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bai",
+         "t": "我是法国人。",
+         "p": "Wǒ shì Fǎguó rén.",
+         "au": "media/x1/sk/e4ef2707f1.mp3"
+        }
+       ],
+       "zh": "我是法国人。",
+       "p": "Wǒ shì Fǎguó rén.",
+       "opts": [
+        {
+         "img": "media/3/co-zhongguo.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/3/co-faguo.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/3/co-taiguo.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 1,
+       "ex": "法国: nước Pháp — cờ xanh, trắng, đỏ.",
+       "au": "media/x1/sk/e4ef2707f1.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wang",
+         "t": "请问，你叫什么名字？",
+         "p": "Qǐngwèn, nǐ jiào shénme míngzi?",
+         "au": "media/x1/sk/b060d63f78.mp3"
+        },
+        {
+         "s": "li",
+         "t": "我叫李文。",
+         "p": "Wǒ jiào Lǐ Wén.",
+         "au": "media/x1/sk/1302ccc5f1.mp3"
+        }
+       ],
+       "opts": [
+        "学生叫李文。",
+        "学生叫陈天中。",
+        "老师叫李文。"
+       ],
+       "op": [
+        "Xuésheng jiào Lǐ Wén.",
+        "Xuésheng jiào Chén Tiānzhōng.",
+        "Lǎoshī jiào Lǐ Wén."
+       ],
+       "ans": 0,
+       "ex": "我叫李文.",
+       "au": "media/x1/sk/d4a08373df7.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "chen",
+         "t": "你好，白家月！",
+         "p": "Nǐ hǎo, Bái Jiāyuè!",
+         "au": "media/x1/sk/34aa177ddc.mp3"
+        },
+        {
+         "s": "an",
+         "t": "我不是白家月，我是安妮。",
+         "p": "Wǒ bú shì Bái Jiāyuè, wǒ shì Ānnī.",
+         "au": "media/x1/sk/ab714f4f4d.mp3"
+        }
+       ],
+       "opts": [
+        "安妮叫白家月。",
+        "安妮不是白家月。",
+        "陈天中是安妮。"
+       ],
+       "op": [
+        "Ānnī jiào Bái Jiāyuè.",
+        "Ānnī bú shì Bái Jiāyuè.",
+        "Chén Tiānzhōng shì Ānnī."
+       ],
+       "ans": 1,
+       "ex": "我不是白家月，我是安妮.",
+       "au": "media/x1/sk/dd99d792a59.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "an",
+         "t": "你是哪国人？",
+         "p": "Nǐ shì nǎ guó rén?",
+         "au": "media/x1/sk/f0c956f19b.mp3"
+        },
+        {
+         "s": "chen",
+         "t": "我是泰国人。",
+         "p": "Wǒ shì Tàiguó rén.",
+         "au": "media/x1/sk/7a696de585.mp3"
+        }
+       ],
+       "opts": [
+        "陈天中是中国人。",
+        "安妮是法国人。",
+        "陈天中是泰国人。"
+       ],
+       "op": [
+        "Chén Tiānzhōng shì Zhōngguó rén.",
+        "Ānnī shì Fǎguó rén.",
+        "Chén Tiānzhōng shì Tàiguó rén."
+       ],
+       "ans": 2,
+       "ex": "我是泰国人.",
+       "au": "media/x1/sk/dd3f1dd3881.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "bai",
+         "t": "这是谁？",
+         "p": "Zhè shì shéi?",
+         "au": "media/x1/sk/03567255cc.mp3"
+        },
+        {
+         "s": "li",
+         "t": "这是我姐姐。",
+         "p": "Zhè shì wǒ jiějie.",
+         "au": "media/x1/sk/0d3f2098dc.mp3"
+        }
+       ],
+       "opts": [
+        "这是李文的姐姐。",
+        "这是李文的老师。",
+        "这是白家月的姐姐。"
+       ],
+       "op": [
+        "Zhè shì Lǐ Wén de jiějie.",
+        "Zhè shì Lǐ Wén de lǎoshī.",
+        "Zhè shì Bái Jiāyuè de jiějie."
+       ],
+       "ans": 0,
+       "ex": "李文 nói: 这是我姐姐.",
+       "au": "media/x1/sk/df346a39f56.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "谁",
+        "女朋友",
+        "哪",
+        "也"
+       ],
+       "tts": [
+        {
+         "s": "an",
+         "t": "这是谁？",
+         "p": "Zhè shì shéi?",
+         "gap": "谁",
+         "au": "media/x1/sk/4999a77c1d.mp3"
+        },
+        {
+         "s": "chen",
+         "t": "这是我女朋友。",
+         "p": "Zhè shì wǒ nǚpéngyou.",
+         "gap": "女朋友",
+         "au": "media/x1/sk/f8c44ae2ed.mp3"
+        },
+        {
+         "s": "an",
+         "t": "她是哪国人？",
+         "p": "Tā shì nǎ guó rén?",
+         "gap": "哪",
+         "au": "media/x1/sk/fd2436f4e1.mp3"
+        },
+        {
+         "s": "chen",
+         "t": "她也是泰国人。",
+         "p": "Tā yě shì Tàiguó rén.",
+         "gap": "也",
+         "au": "media/x1/sk/b387f37a77.mp3"
+        }
+       ],
+       "ex": {
+        "谁": "谁: ai",
+        "女朋友": "女朋友: bạn gái",
+        "哪": "哪国人: người nước nào",
+        "也": "也: cũng"
+       },
+       "au": "media/x1/sk/d0181761639.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "li"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "大家好！",
+       "p": "Dàjiā hǎo!",
+       "vi": "Chào cả lớp!",
+       "au": "media/1/k2-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "老师，您好！",
+       "p": "Lǎoshī, nín hǎo!",
+       "vi": "Chào cô ạ!",
+       "au": "media/1/k2-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我叫陈天中。",
+       "p": "Wǒ jiào Chén Tiānzhōng.",
+       "vi": "Em tên là Trần Thiên Trung.",
+       "au": "media/2/k1-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "你好，安妮！",
+       "p": "Nǐ hǎo, Ānnī!",
+       "vi": "Chào Annie!",
+       "au": "media/2/k2-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "这是谁？",
+       "p": "Zhè shì shéi?",
+       "vi": "Đây là ai vậy?",
+       "au": "media/3/k2-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "这是我女朋友。",
+       "p": "Zhè shì wǒ nǚpéngyou.",
+       "vi": "Đây là bạn gái mình.",
+       "au": "media/3/k2-2.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình.",
+     "items": [
+      {
+       "type": "chat",
+       "q": "YAOYAO cảm ơn em. Em đáp lại.",
+       "zh": "谢谢！",
+       "p": "Xièxie!",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "谢谢！",
+         "p": "Xièxie!",
+         "au": "media/x1/sk/3de27a9931.mp3"
+        }
+       ],
+       "model": "不客气！",
+       "mp": "Bú kèqi!",
+       "acc": [
+        "不客气"
+       ],
+       "ex": "谢谢！— 不客气！",
+       "au": "media/x1/sk/3de27a9931.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你好，安妮！",
+       "p": "Nǐ hǎo, Ānnī!",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你好，安妮！",
+         "p": "Nǐ hǎo, Ānnī!",
+         "au": "media/x1/sk/ae4cd09a14.mp3"
+        }
+       ],
+       "model": "我不是安妮，我是……。",
+       "mp": "Wǒ bú shì Ānnī, wǒ shì …",
+       "prefix": [
+        "我不是安妮",
+        "我不是",
+        "不是"
+       ],
+       "acc": [
+        "我不是安妮"
+       ],
+       "ex": "Em không phải Annie: 我不是安妮，我是 + tên em。",
+       "au": "media/x1/sk/ae4cd09a14.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你是老师吗？",
+       "p": "Nǐ shì lǎoshī ma?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你是老师吗？",
+         "p": "Nǐ shì lǎoshī ma?",
+         "au": "media/x1/sk/072d06717f.mp3"
+        }
+       ],
+       "model": "我不是老师，我是学生。",
+       "mp": "Wǒ bú shì lǎoshī, wǒ shì xuésheng.",
+       "prefix": [
+        "我不是",
+        "不是",
+        "我是",
+        "对"
+       ],
+       "acc": [
+        "不是",
+        "我是学生"
+       ],
+       "ex": "Trả lời: 不是，我是…… hoặc 对，我是……。",
+       "au": "media/x1/sk/072d06717f.mp3"
+      },
+      {
+       "type": "chat",
+       "q": "YAOYAO là bạn học, chào em. Em chào lại.",
+       "zh": "你好！",
+       "p": "Nǐ hǎo!",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你好！",
+         "p": "Nǐ hǎo!",
+         "au": "media/x1/sk/fa9cbd1af1.mp3"
+        }
+       ],
+       "model": "你好！",
+       "mp": "Nǐ hǎo!",
+       "acc": [
+        "你好"
+       ],
+       "ex": "Bạn chào 你好 thì em đáp 你好.",
+       "au": "media/x1/sk/fa9cbd1af1.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "对不起！",
+       "p": "Duìbuqǐ!",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "对不起！",
+         "p": "Duìbuqǐ!",
+         "au": "media/x1/sk/efd7d650b0.mp3"
+        }
+       ],
+       "model": "没关系！",
+       "mp": "Méi guānxi!",
+       "prefix": [
+        "没关系",
+        "没事"
+       ],
+       "acc": [
+        "没关系",
+        "没事",
+        "没事没事"
+       ],
+       "ex": "Đáp: 没关系！/ 没事！",
+       "au": "media/x1/sk/efd7d650b0.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你工作忙吗？",
+       "p": "Nǐ gōngzuò máng ma?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你工作忙吗？",
+         "p": "Nǐ gōngzuò máng ma?",
+         "au": "media/x1/sk/fe15fc4116.mp3"
+        }
+       ],
+       "model": "我工作不太忙。",
+       "mp": "Wǒ gōngzuò bú tài máng.",
+       "prefix": [
+        "我工作",
+        "很忙",
+        "不忙",
+        "不太忙",
+        "我很忙",
+        "我不"
+       ],
+       "acc": [
+        "我很忙",
+        "不太忙",
+        "我不太忙"
+       ],
+       "ex": "很忙 / 不太忙 / 不忙。",
+       "au": "media/x1/sk/fe15fc4116.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "q": "Em là Tiểu Ngữ. Em chào cô Vương.",
+       "pic": {
+        "img": "media/1/31e02b9631.webp",
+        "alt": ""
+       },
+       "model": "王老师，你好！",
+       "mp": "Wáng lǎoshī, nǐ hǎo!",
+       "keys": [
+        [
+         "王老师",
+         "老师"
+        ],
+        [
+         "你好",
+         "您好",
+         "好"
+        ]
+       ],
+       "au": "media/1/k1-2.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/2/sbt-1.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "model": "很高兴认识你。",
+       "mp": "Hěn gāoxìng rènshi nǐ.",
+       "keys": [
+        [
+         "认识"
+        ],
+        [
+         "高兴"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "很高兴认识你。",
+         "p": "Hěn gāoxìng rènshi nǐ.",
+         "au": "media/x1/sk/88912d0e5b.mp3"
+        }
+       ],
+       "au": "media/x1/sk/88912d0e5b.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/3/mt-1.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "model": "她是我女朋友。",
+       "mp": "Tā shì wǒ nǚpéngyou.",
+       "keys": [
+        [
+         "女朋友"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "她是我女朋友。",
+         "p": "Tā shì wǒ nǚpéngyou.",
+         "au": "media/x1/sk/d94fab4a97.mp3"
+        }
+       ],
+       "au": "media/x1/sk/d94fab4a97.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "li"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "学生",
+        "老师",
+        "同学",
+        "大家"
+       ],
+       "ans": 1,
+       "ex": "老师 lǎoshī: thầy giáo, cô giáo.",
+       "q": "Chữ Hán của: lǎoshī"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "请问",
+        "认识",
+        "名字",
+        "什么"
+       ],
+       "ans": 0,
+       "ex": "请问 qǐngwèn: xin hỏi.",
+       "q": "Chữ Hán của: qǐngwèn"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "谁",
+        "这",
+        "哪",
+        "她"
+       ],
+       "ans": 0,
+       "ex": "谁 shéi: ai (cũng đọc shuí).",
+       "q": "Chữ Hán của: shéi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "再见",
+        "谢谢",
+        "你好",
+        "不客气"
+       ],
+       "ans": 0,
+       "ex": "再见 zàijiàn: tạm biệt.",
+       "q": "Chữ Hán của: zàijiàn"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "没关系",
+        "不客气",
+        "对不起",
+        "没事"
+       ],
+       "ans": 2,
+       "ex": "对不起 duìbuqǐ: xin lỗi.",
+       "q": "Chữ Hán của: duìbuqǐ"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "想",
+        "对",
+        "忙",
+        "太"
+       ],
+       "ans": 2,
+       "ex": "忙 máng: bận, bận rộn.",
+       "q": "Chữ Hán của: máng"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "你们",
+        "大家",
+        "您",
+        "你好"
+       ],
+       "ans": 2,
+       "ex": "您 nín: ông, bà, thầy, cô (kính trọng).",
+       "q": "Chữ Hán của: nín"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "认识",
+        "高兴",
+        "很",
+        "也"
+       ],
+       "ans": 1,
+       "ex": "高兴 gāoxìng: vui.",
+       "q": "Chữ Hán của: gāoxìng"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "中文",
+        "名字",
+        "工作",
+        "姐姐"
+       ],
+       "ans": 2,
+       "ex": "工作 gōngzuò: công việc.",
+       "q": "Chữ Hán của: gōngzuò"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Bật/tắt phiên âm và nghĩa; nghe mẫu rồi tự đọc từng câu.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "我的同学",
+       "lines": [
+        {
+         "s": "li",
+         "t": "大家好！我叫李文，我是中国人。",
+         "p": "Dàjiā hǎo! Wǒ jiào Lǐ Wén, wǒ shì Zhōngguó rén.",
+         "vi": "Chào mọi người! Mình tên là Lý Văn, mình là người Trung Quốc.",
+         "au": "media/x1/sk/daa80d1bce.mp3"
+        },
+        {
+         "s": "li",
+         "t": "我是学生，我还不是老师。",
+         "p": "Wǒ shì xuésheng, wǒ hái bú shì lǎoshī.",
+         "vi": "Mình là học sinh, mình vẫn chưa phải giáo viên.",
+         "au": "media/x1/sk/7e1087d7a2.mp3"
+        },
+        {
+         "s": "li",
+         "t": "这是白家月，她是我同学。",
+         "p": "Zhè shì Bái Jiāyuè, tā shì wǒ tóngxué.",
+         "vi": "Đây là Bạch Gia Nguyệt, bạn ấy là bạn học của mình.",
+         "au": "media/x1/sk/fc4e711101.mp3"
+        },
+        {
+         "s": "li",
+         "t": "白家月是法国人，她不是中国人。",
+         "p": "Bái Jiāyuè shì Fǎguó rén, tā bú shì Zhōngguó rén.",
+         "vi": "Bạch Gia Nguyệt là người Pháp, bạn ấy không phải người Trung Quốc.",
+         "au": "media/x1/sk/24a3c89ed2.mp3"
+        },
+        {
+         "s": "li",
+         "t": "她的中文老师叫王一飞。",
+         "p": "Tā de Zhōngwén lǎoshī jiào Wáng Yīfēi.",
+         "vi": "Cô giáo tiếng Trung của bạn ấy tên là Vương Nhất Phi.",
+         "au": "media/x1/sk/2fe9cfcd93.mp3"
+        },
+        {
+         "s": "li",
+         "t": "王老师工作很忙，我们很想她。",
+         "p": "Wáng lǎoshī gōngzuò hěn máng, wǒmen hěn xiǎng tā.",
+         "vi": "Cô Vương công việc rất bận, chúng mình rất nhớ cô.",
+         "au": "media/x1/sk/c14fba06c9.mp3"
+        }
+       ],
+       "au": "media/x1/sk/d185fa5b8ad.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn đáp án",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "李文是中国人。",
+       "p": "Lǐ Wén shì Zhōngguó rén.",
+       "ans": true,
+       "ex": "我叫李文，我是中国人."
+      },
+      {
+       "type": "rtf",
+       "zh": "白家月也是中国人。",
+       "p": "Bái Jiāyuè yě shì Zhōngguó rén.",
+       "ans": false,
+       "ex": "她不是中国人."
+      },
+      {
+       "type": "rtf",
+       "zh": "王一飞是中文老师。",
+       "p": "Wáng Yīfēi shì Zhōngwén lǎoshī.",
+       "ans": true,
+       "ex": "她的中文老师叫王一飞."
+      },
+      {
+       "type": "rtf",
+       "zh": "王老师不忙。",
+       "p": "Wáng lǎoshī bù máng.",
+       "ans": false,
+       "ex": "王老师工作很忙."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你叫什么名字？",
+         "我叫安妮。"
+        ],
+        [
+         "对不起！",
+         "没关系！"
+        ],
+        [
+         "很高兴认识你。",
+         "认识你我也很高兴。"
+        ],
+        [
+         "谢谢！",
+         "不客气！"
+        ]
+       ],
+       "pp": [
+        [
+         "Nǐ jiào shénme míngzi?",
+         "Wǒ jiào Ānnī."
+        ],
+        [
+         "Duìbuqǐ!",
+         "Méi guānxi!"
+        ],
+        [
+         "Hěn gāoxìng rènshi nǐ.",
+         "Rènshi nǐ wǒ yě hěn gāoxìng."
+        ],
+        [
+         "Xièxie!",
+         "Bú kèqi!"
+        ]
+       ],
+       "ex": "Hỏi tên → 我叫……; 对不起 → 没关系; làm quen → 我也很高兴; 谢谢 (Bài 1) → 不客气."
+      },
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你是哪国人？",
+         "我是泰国人。"
+        ],
+        [
+         "这是谁？",
+         "这是我姐姐。"
+        ],
+        [
+         "你工作忙吗？",
+         "我不太忙。"
+        ],
+        [
+         "你叫什么名字？",
+         "我叫安妮。"
+        ]
+       ],
+       "pp": [
+        [
+         "Nǐ shì nǎ guó rén?",
+         "Wǒ shì Tàiguó rén."
+        ],
+        [
+         "Zhè shì shéi?",
+         "Zhè shì wǒ jiějie."
+        ],
+        [
+         "Nǐ gōngzuò máng ma?",
+         "Wǒ bú tài máng."
+        ],
+        [
+         "Nǐ jiào shénme míngzi?",
+         "Wǒ jiào Ānnī."
+        ]
+       ],
+       "ex": "哪国人 → quốc tịch; 谁 → người; 忙吗 → 忙 / 不忙; 名字 (Bài 2) → 我叫……."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "好",
+       "p": "hǎo",
+       "vi": "tốt, khỏe · bộ 女 có nét hất 提"
+      },
+      {
+       "type": "stroke",
+       "ch": "不",
+       "p": "bù",
+       "vi": "không (不客气) · có nét chấm 点"
+      },
+      {
+       "type": "stroke",
+       "ch": "我",
+       "p": "wǒ",
+       "vi": "tôi"
+      },
+      {
+       "type": "stroke",
+       "ch": "是",
+       "p": "shì",
+       "vi": "là"
+      },
+      {
+       "type": "stroke",
+       "ch": "国",
+       "p": "guó",
+       "vi": "nước"
+      },
+      {
+       "type": "stroke",
+       "ch": "她",
+       "p": "tā",
+       "vi": "cô ấy"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "好",
+        "们",
+        "学生"
+       ],
+       "ans": "学生们好",
+       "ap": "Xuéshēngmen hǎo!",
+       "ex": "学生 + 们 = các học sinh; rồi 好.",
+       "as": "学生们好！"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "谢谢",
+        "老师",
+        "您"
+       ],
+       "ans": "老师谢谢您",
+       "ap": "Lǎoshī, xièxie nín!",
+       "ex": "Gọi người trước, rồi 谢谢 + 您.",
+       "as": "老师，谢谢您！",
+       "alt": [
+        "谢谢您老师"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "叫",
+        "李文",
+        "我"
+       ],
+       "ans": "我叫李文",
+       "ap": "Wǒ jiào Lǐ Wén.",
+       "ex": "S + 叫 + tên.",
+       "as": "我叫李文。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "什么",
+        "叫",
+        "你",
+        "名字"
+       ],
+       "ans": "你叫什么名字",
+       "ap": "Nǐ jiào shénme míngzi?",
+       "ex": "什么名字 đứng sau 叫.",
+       "as": "你叫什么名字？"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "人",
+        "你",
+        "哪国",
+        "是"
+       ],
+       "ans": "你是哪国人",
+       "ap": "Nǐ shì nǎ guó rén?",
+       "ex": "哪国人 đứng sau 是.",
+       "as": "你是哪国人？"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "女朋友",
+        "这",
+        "陈天中",
+        "是",
+        "的"
+       ],
+       "ans": "这是陈天中的女朋友",
+       "ap": "Zhè shì Chén Tiānzhōng de nǚpéngyou.",
+       "ex": "A + 的 + N.",
+       "as": "这是陈天中的女朋友。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Chào mọi người!",
+       "model": "大家好！",
+       "mp": "Dàjiā hǎo!",
+       "keys": [
+        [
+         "大家好"
+        ]
+       ],
+       "ex": "大家 + 好."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Cảm ơn cô Vương!",
+       "model": "谢谢王老师！",
+       "mp": "Xièxie Wáng lǎoshī!",
+       "keys": [
+        [
+         "谢谢"
+        ],
+        [
+         "王老师"
+        ]
+       ],
+       "ex": "谢谢 + người được cảm ơn."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Xin hỏi, bạn tên là gì?",
+       "model": "请问，你叫什么名字？",
+       "mp": "Qǐngwèn, nǐ jiào shénme míngzi?",
+       "keys": [
+        [
+         "请问"
+        ],
+        [
+         "叫"
+        ],
+        [
+         "什么名字"
+        ]
+       ],
+       "ex": "Hỏi tên: 请问，你叫什么名字？"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Mình không phải là Annie.",
+       "model": "我不是安妮。",
+       "mp": "Wǒ bú shì Ānnī.",
+       "keys": [
+        [
+         "不是"
+        ],
+        [
+         "安妮"
+        ]
+       ],
+       "ex": "不 đứng trước 是.",
+       "forbid": [
+        "是不"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Bạn là người nước nào?",
+       "model": "你是哪国人？",
+       "mp": "Nǐ shì nǎ guó rén?",
+       "keys": [
+        [
+         "哪国人"
+        ]
+       ],
+       "ex": "哪国人: người nước nào.",
+       "forbid": [
+        "吗"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Đây là bạn học của mình.",
+       "model": "这是我同学。",
+       "mp": "Zhè shì wǒ tóngxué.",
+       "keys": [
+        [
+         "这是"
+        ],
+        [
+         "同学"
+        ]
+       ],
+       "ex": "我(的)同学."
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 15,
+   "minutes": 8
+  },
+  "on-co": {
+   "cast": [
+    "li"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ngữ pháp Bài 1",
+     "k": "Ngữ pháp Bài 1",
+     "go": "Cẩm Nang Bài 1",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "们",
+        "您",
+        "见"
+       ],
+       "ans": 1,
+       "ex": "您: ngài, thầy, cô — cách nói kính trọng.",
+       "op": [
+        "men",
+        "nín",
+        "jiàn"
+       ],
+       "zh": "老师，＿＿好！",
+       "qp": "Lǎoshī, ＿＿ hǎo!"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "不客气",
+        "再见",
+        "你好"
+       ],
+       "ans": 0,
+       "ex": "谢谢 → 不客气.",
+       "op": [
+        "bú kèqi",
+        "zàijiàn",
+        "nǐ hǎo"
+       ],
+       "zh": "A：谢谢！　B：＿＿！",
+       "qp": "A: Xièxie! B: ＿＿!"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "再见",
+        "谢谢",
+        "大家"
+       ],
+       "ans": 2,
+       "ex": "大家好: chào mọi người.",
+       "op": [
+        "zàijiàn",
+        "xièxie",
+        "dàjiā"
+       ],
+       "zh": "＿＿好！",
+       "qp": "＿＿ Hǎo!"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ngữ pháp Bài 2",
+     "k": "Ngữ pháp Bài 2",
+     "go": "Cẩm Nang Bài 2",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "是",
+        "很",
+        "叫"
+       ],
+       "ans": 2,
+       "ex": "Hỏi tên: 你叫什么名字？",
+       "op": [
+        "shì",
+        "hěn",
+        "jiào"
+       ],
+       "zh": "你＿＿什么名字？",
+       "qp": "Nǐ ＿＿ shénme míngzi?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "没关系",
+        "不客气",
+        "谢谢"
+       ],
+       "ans": 0,
+       "ex": "对不起 → 没关系 / 没事.",
+       "op": [
+        "méi guānxi",
+        "bú kèqi",
+        "xièxie"
+       ],
+       "zh": "A：对不起。　B：＿＿。",
+       "qp": "A: Duìbuqǐ. B: ＿＿."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "也",
+        "不",
+        "很"
+       ],
+       "ans": 1,
+       "ex": "Phủ định của 是: 不是.",
+       "op": [
+        "yě",
+        "bù",
+        "hěn"
+       ],
+       "zh": "我＿＿是安妮，我是李文。",
+       "qp": "Wǒ ＿＿ shì Ānnī, wǒ shì Lǐ Wén."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ngữ pháp Bài 3",
+     "k": "Ngữ pháp Bài 3",
+     "go": "Cẩm Nang Bài 3",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "的",
+        "吗",
+        "哪"
+       ],
+       "ans": 1,
+       "ex": "Câu hỏi có / không: thêm 吗 ở cuối câu.",
+       "op": [
+        "de",
+        "ma",
+        "nǎ"
+       ],
+       "zh": "你是中国人＿＿？",
+       "qp": "Nǐ shì Zhōngguó rén ＿＿?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "的",
+        "是",
+        "吗"
+       ],
+       "ans": 0,
+       "ex": "A + 的 + B: B của A.",
+       "op": [
+        "de",
+        "shì",
+        "ma"
+       ],
+       "zh": "她是我＿＿中文老师。",
+       "qp": "Tā shì wǒ ＿＿ Zhōngwén lǎoshī."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "谁",
+        "什么",
+        "哪"
+       ],
+       "ans": 2,
+       "ex": "哪国人: người nước nào.",
+       "op": [
+        "shéi",
+        "shénme",
+        "nǎ"
+       ],
+       "zh": "你是＿＿国人？",
+       "qp": "Nǐ shì ＿＿ guó rén?"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "您",
+        "老师",
+        "好"
+       ],
+       "ans": "老师您好",
+       "ap": "Lǎoshī, nín hǎo!",
+       "ex": "Gọi người trước + 您好.",
+       "as": "老师，您好！"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "再见",
+        "们",
+        "同学"
+       ],
+       "ans": "同学们再见",
+       "ap": "Tóngxuémen, zàijiàn!",
+       "ex": "同学 + 们 = các bạn học; rồi 再见.",
+       "as": "同学们，再见！",
+       "alt": [
+        "再见同学们"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "你们",
+        "高兴",
+        "认识",
+        "很"
+       ],
+       "ans": "很高兴认识你们",
+       "ap": "Hěn gāoxìng rènshi nǐmen.",
+       "ex": "Bài 1 (你们) + Bài 2.",
+       "as": "很高兴认识你们。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "老师",
+        "我",
+        "不是"
+       ],
+       "ans": "我不是老师",
+       "ap": "Wǒ bú shì lǎoshī.",
+       "ex": "S + 不是 + O.",
+       "as": "我不是老师。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "名字",
+        "老师",
+        "叫",
+        "什么",
+        "你的"
+       ],
+       "ans": "你的老师叫什么名字",
+       "ap": "Nǐ de lǎoshī jiào shénme míngzi?",
+       "ex": "Bài 2 (什么名字) + 的.",
+       "as": "你的老师叫什么名字？"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "学生",
+        "还",
+        "吗",
+        "是",
+        "你"
+       ],
+       "ans": "你还是学生吗",
+       "ap": "Nǐ hái shì xuésheng ma?",
+       "ex": "还 đứng trước 是.",
+       "as": "你还是学生吗？"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "k": "Hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "请问，你叫什么名字？",
+         "我叫白家月。"
+        ],
+        [
+         "你好，安妮！",
+         "我不是安妮，我是白家月。"
+        ],
+        [
+         "对不起！",
+         "没事，没事！"
+        ],
+        [
+         "同学们，再见！",
+         "老师，再见！"
+        ]
+       ],
+       "pp": [
+        [
+         "Qǐngwèn, nǐ jiào shénme míngzi?",
+         "Wǒ jiào Bái Jiāyuè."
+        ],
+        [
+         "Nǐ hǎo, Ānnī!",
+         "Wǒ bú shì Ānnī, wǒ shì Bái Jiāyuè."
+        ],
+        [
+         "Duìbuqǐ!",
+         "Méishì, méishì!"
+        ],
+        [
+         "Tóngxuémen, zàijiàn!",
+         "Lǎoshī, zàijiàn!"
+        ]
+       ],
+       "ex": "Hỏi tên → 我叫……; gọi nhầm → 我不是……; 对不起 → 没事; 再见 → 再见."
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "an",
+    "wang",
+    "xue"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "老师",
+       "pic": {
+        "img": "media/1/53ab4f4d3d.webp",
+        "alt": "cô Vương"
+       },
+       "ans": true,
+       "ex": "Ảnh là cô Vương, nghe 老师 lǎoshī (giáo viên). Đúng.",
+       "au": "media/1/w-laoshi.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "名字",
+       "pic": {
+        "img": "media/2/h-mingzi.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "名字 míngzi: tên.",
+       "au": "media/2/w-mingzi.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "工作",
+       "pic": {
+        "img": "media/3/h-gongzuo.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": true,
+       "ex": "工作 gōngzuò: công việc.",
+       "au": "media/3/w-gongzuo.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "大家",
+       "pic": {
+        "img": "media/1/e93c061579.webp",
+        "alt": "một người"
+       },
+       "ans": false,
+       "ex": "大家 dàjiā là mọi người; ảnh chỉ có một người. Sai.",
+       "au": "media/1/w-dajia.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "高兴",
+       "pic": {
+        "img": "media/2/h-renshi.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 高兴 (vui); ảnh là 认识 (làm quen).",
+       "au": "media/2/w-gaoxing.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "想",
+       "pic": {
+        "img": "media/3/h-wei.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": false,
+       "ex": "Từ nghe là 想 (nhớ); ảnh là 喂 (a lô).",
+       "au": "media/3/w-xiang.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "au": "media/1/k1-1.mp3",
+       "zh": "AI小语，你好！",
+       "p": "AI Xiǎoyǔ, nǐ hǎo!",
+       "opts": [
+        {
+         "img": "media/1/31e02b9631.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/7cb74fc16e.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/8af955b53a.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "Cô Vương chào trợ giảng AI Tiểu Ngữ trong văn phòng."
+      },
+      {
+       "type": "lpic",
+       "au": "media/1/k3-3.mp3",
+       "zh": "同学们，再见！",
+       "p": "Tóngxuémen, zàijiàn!",
+       "opts": [
+        {
+         "img": "media/1/8af955b53a.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/31e02b9631.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/1/7cb74fc16e.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "Cô giáo đứng trước lớp chào tạm biệt các em."
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "an",
+         "t": "我叫安妮。",
+         "p": "Wǒ jiào Ānnī.",
+         "au": "media/x1/sk/a8bedd97fc.mp3"
+        }
+       ],
+       "zh": "我叫安妮。",
+       "p": "Wǒ jiào Ānnī.",
+       "opts": [
+        {
+         "img": "media/2/av-baijiayue.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/2/av-anni.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/2/av-chentianzhong.webp",
+         "fit": 1,
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "我叫安妮.",
+       "au": "media/x1/sk/a8bedd97fc.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wang",
+         "t": "同学们，再见！",
+         "p": "Tóngxuémen, zàijiàn!",
+         "au": "media/x1/sk/67bdf52e1a.mp3"
+        }
+       ],
+       "zh": "同学们，再见！",
+       "p": "Tóngxuémen, zàijiàn!",
+       "opts": [
+        {
+         "img": "media/2/sbt-2.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/2/sbt-1.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/2/sbt-4.webp",
+         "fit": 1,
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "Ôn Bài 1: 再见 — chào tạm biệt.",
+       "au": "media/x1/sk/67bdf52e1a.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "an",
+         "t": "她是泰国人。",
+         "p": "Tā shì Tàiguó rén.",
+         "au": "media/x1/sk/f376a8dfe9.mp3"
+        }
+       ],
+       "zh": "她是泰国人。",
+       "p": "Tā shì Tàiguó rén.",
+       "opts": [
+        {
+         "img": "media/3/co-faguo.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/3/co-yuenan.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/3/co-taiguo.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 2,
+       "ex": "泰国: Thái Lan.",
+       "au": "media/x1/sk/f376a8dfe9.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "xue",
+         "t": "喂，你好！",
+         "p": "Wèi, nǐ hǎo!",
+         "au": "media/x1/sk/a814264d19.mp3"
+        }
+       ],
+       "zh": "喂，你好！",
+       "p": "Wèi, nǐ hǎo!",
+       "opts": [
+        {
+         "img": "media/3/h-wei.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/3/h-zhongwen.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/3/h-guo.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 0,
+       "ex": "喂: a lô — gọi điện thoại.",
+       "au": "media/x1/sk/a814264d19.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn câu đáp lại",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "不客气！",
+        "你好！",
+        "再见！"
+       ],
+       "ans": 0,
+       "ex": "Nghe: 谢谢！→ đáp: 不客气！",
+       "q": "Nghe câu nói, chọn câu đáp lại phù hợp:",
+       "op": [
+        "Bú kèqi!",
+        "Nǐ hǎo!",
+        "Zàijiàn!"
+       ],
+       "au": "media/1/k3-1.mp3",
+       "al": "Nghe câu"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我叫陈天中。",
+        "没关系！",
+        "不客气！"
+       ],
+       "ans": 0,
+       "ex": "请问，你叫什么名字？→ 我叫陈天中。",
+       "op": [
+        "Wǒ jiào Chén Tiānzhōng.",
+        "Méi guānxi!",
+        "Bú kèqi!"
+       ],
+       "au": "media/2/k1-1.mp3",
+       "al": "Nghe câu"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我是泰国人。",
+        "这是我女朋友。",
+        "我不太忙。"
+       ],
+       "ans": 1,
+       "ex": "这是谁？→ 这是我女朋友。",
+       "op": [
+        "Wǒ shì Tàiguó rén.",
+        "Zhè shì wǒ nǚpéngyou.",
+        "Wǒ bú tài máng."
+       ],
+       "au": "media/3/k2-1.mp3",
+       "al": "Nghe câu"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "你好，小语！",
+        "不客气！",
+        "老师，再见！"
+       ],
+       "ans": 0,
+       "ex": "Nghe: 你们好！(Tiểu Ngữ chào) → 你好，小语！",
+       "q": "Nghe câu nói, chọn câu đáp lại phù hợp:",
+       "op": [
+        "Nǐ hǎo, Xiǎoyǔ!",
+        "Bú kèqi!",
+        "Lǎoshī, zàijiàn!"
+       ],
+       "au": "media/1/k2-3.mp3",
+       "al": "Nghe câu"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "谢谢！",
+        "没关系！",
+        "你好！"
+       ],
+       "ans": 1,
+       "ex": "对不起！→ 没关系！",
+       "op": [
+        "Xièxie!",
+        "Méi guānxi!",
+        "Nǐ hǎo!"
+       ],
+       "au": "media/2/k2-3.mp3",
+       "al": "Nghe câu"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "她是泰国人。",
+        "她是我姐姐。",
+        "她很忙。"
+       ],
+       "ans": 0,
+       "ex": "哪国人 → 泰国人。",
+       "op": [
+        "Tā shì Tàiguó rén.",
+        "Tā shì wǒ jiějie.",
+        "Tā hěn máng."
+       ],
+       "au": "media/3/k2-3.mp3",
+       "al": "Nghe câu"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "王老师",
+        "小语",
+        "同学们"
+       ],
+       "ans": 0,
+       "ex": "王老师 Wáng lǎoshī: cô Vương.",
+       "q": "Người trong ảnh là ai?",
+       "op": [
+        "Wáng lǎoshī",
+        "Xiǎoyǔ",
+        "tóngxuémen"
+       ],
+       "pic": {
+        "img": "media/1/53ab4f4d3d.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "王老师",
+        "小语",
+        "学生"
+       ],
+       "ans": 1,
+       "ex": "小语 Xiǎoyǔ: trợ giảng AI của lớp cô Vương.",
+       "q": "Đây là ai?",
+       "op": [
+        "Wáng lǎoshī",
+        "Xiǎoyǔ",
+        "xuéshēng"
+       ],
+       "pic": {
+        "img": "media/1/a5ee276501.webp",
+        "fit": 1,
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "请问",
+        "谢谢",
+        "再见"
+       ],
+       "ans": 0,
+       "ex": "请问 qǐngwèn: xin hỏi (giơ tay hỏi).",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "qǐngwèn",
+        "xièxie",
+        "zàijiàn"
+       ],
+       "pic": {
+        "img": "media/2/h-qingwen.webp",
+        "fit": 1,
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "对不起",
+        "高兴",
+        "名字"
+       ],
+       "ans": 1,
+       "ex": "高兴 gāoxìng: vui.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "duìbuqǐ",
+        "gāoxìng",
+        "míngzi"
+       ],
+       "pic": {
+        "img": "media/2/h-gaoxing.webp",
+        "fit": 1,
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "姐姐",
+        "老师",
+        "学生"
+       ],
+       "ans": 0,
+       "ex": "姐姐 jiějie: chị gái.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "jiějie",
+        "lǎoshī",
+        "xuésheng"
+       ],
+       "pic": {
+        "img": "media/3/h-jiejie.webp",
+        "alt": "",
+        "fit": 1
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "工作",
+        "中文",
+        "名字"
+       ],
+       "ans": 1,
+       "ex": "中文 Zhōngwén: tiếng Trung.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "gōngzuò",
+        "Zhōngwén",
+        "míngzi"
+       ],
+       "pic": {
+        "img": "media/3/h-zhongwen.webp",
+        "alt": "",
+        "fit": 1
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "你",
+        "您",
+        "们"
+       ],
+       "ans": 1,
+       "ex": "Chào thầy cô dùng 您 (kính trọng): 老师，您好！",
+       "op": [
+        "nǐ",
+        "nín",
+        "men"
+       ],
+       "zh": "老师，___好！",
+       "qp": "Lǎoshī, ___ hǎo!"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "名字",
+        "老师",
+        "学生"
+       ],
+       "ans": 0,
+       "ex": "你叫什么名字？",
+       "op": [
+        "míngzi",
+        "lǎoshī",
+        "xuésheng"
+       ],
+       "zh": "你叫什么＿＿？",
+       "qp": "Nǐ jiào shénme ＿＿?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "哪",
+        "谁",
+        "什么"
+       ],
+       "ans": 0,
+       "ex": "哪国人.",
+       "op": [
+        "nǎ",
+        "shéi",
+        "shénme"
+       ],
+       "zh": "你女朋友是＿＿国人？",
+       "qp": "Nǐ nǚpéngyou shì ＿＿ guó rén?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "您",
+        "们",
+        "好"
+       ],
+       "ans": 1,
+       "ex": "同学 + 们 = 同学们 (các bạn học, các em).",
+       "op": [
+        "nín",
+        "men",
+        "hǎo"
+       ],
+       "zh": "同学___，再见！",
+       "qp": "Tóngxué___, zàijiàn!"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "不",
+        "也",
+        "很"
+       ],
+       "ans": 0,
+       "ex": "我不是老师，我是学生。",
+       "op": [
+        "bù",
+        "yě",
+        "hěn"
+       ],
+       "zh": "我＿＿是老师，我是学生。",
+       "qp": "Wǒ ＿＿ shì lǎoshī, wǒ shì xuésheng."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "哪",
+        "吗",
+        "谁"
+       ],
+       "ans": 2,
+       "ex": "谁: ai.",
+       "op": [
+        "nǎ",
+        "ma",
+        "shéi"
+       ],
+       "zh": "她是＿＿的老师？",
+       "qp": "Tā shì ＿＿ de lǎoshī?"
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你是法国人吗？",
+         "不是，我是泰国人。"
+        ],
+        [
+         "她是谁？",
+         "她是我的中文老师。"
+        ],
+        [
+         "姐姐，你忙吗？",
+         "我不忙，我很想你。"
+        ],
+        [
+         "对不起！",
+         "没关系！"
+        ]
+       ],
+       "pp": [
+        [
+         "Nǐ shì Fǎguó rén ma?",
+         "Bú shì, wǒ shì Tàiguó rén."
+        ],
+        [
+         "Tā shì shéi?",
+         "Tā shì wǒ de Zhōngwén lǎoshī."
+        ],
+        [
+         "Jiějie, nǐ máng ma?",
+         "Wǒ bù máng, wǒ hěn xiǎng nǐ."
+        ],
+        [
+         "Duìbuqǐ!",
+         "Méi guānxi!"
+        ]
+       ],
+       "ex": "……吗 → 对 / 不是; 谁 → người; 忙吗 → 不忙; 对不起 (Bài 2) → 没关系."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "note": "Sắp xếp thẻ thành câu.",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "好",
+        "您",
+        "王老师"
+       ],
+       "ans": "王老师您好",
+       "ap": "Wáng lǎoshī, nín hǎo!",
+       "ex": "Gọi người trước + 您好.",
+       "as": "王老师，您好！",
+       "alt": [
+        "您好王老师"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "认识",
+        "高兴",
+        "你",
+        "很"
+       ],
+       "ans": "很高兴认识你",
+       "ap": "Hěn gāoxìng rènshi nǐ.",
+       "ex": "Câu làm quen.",
+       "as": "很高兴认识你。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "老师",
+        "是",
+        "的",
+        "她",
+        "中文",
+        "我"
+       ],
+       "ans": "她是我的中文老师",
+       "ap": "Tā shì wǒ de Zhōngwén lǎoshī.",
+       "ex": "A 是 B; 我的中文老师.",
+       "as": "她是我的中文老师。",
+       "alt": [
+        "我是她的中文老师"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

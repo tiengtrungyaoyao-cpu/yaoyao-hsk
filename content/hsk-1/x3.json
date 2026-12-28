@@ -1,0 +1,1657 @@
+{
+ "lesson": "x3",
+ "title": "学习小结三 · Tổng kết 3 · Bài 7–9",
+ "giangDuong": {
+  "source": "tổng hợp Bài 7–9",
+  "slides": "slides-x3.json"
+ },
+ "vocab": [
+  {
+   "h": "现在",
+   "p": "xiànzài",
+   "m": "bây giờ, hiện tại",
+   "a": "media/7/w-xianzai.mp3"
+  },
+  {
+   "h": "点",
+   "p": "diǎn",
+   "m": "giờ",
+   "a": "media/7/w-dian.mp3"
+  },
+  {
+   "h": "早上",
+   "p": "zǎoshang",
+   "m": "buổi sáng, sáng sớm",
+   "a": "media/7/w-zaoshang.mp3"
+  },
+  {
+   "h": "上午",
+   "p": "shàngwǔ",
+   "m": "buổi sáng",
+   "a": "media/7/w-shangwu.mp3"
+  },
+  {
+   "h": "分",
+   "p": "fēn",
+   "m": "phút",
+   "a": "media/7/w-fen.mp3"
+  },
+  {
+   "h": "课",
+   "p": "kè",
+   "m": "tiết học, giờ học",
+   "a": "media/7/w-ke.mp3"
+  },
+  {
+   "h": "下午",
+   "p": "xiàwǔ",
+   "m": "buổi chiều",
+   "a": "media/7/w-xiawu.mp3"
+  },
+  {
+   "h": "见",
+   "p": "jiàn",
+   "m": "gặp, gặp mặt",
+   "a": "media/7/w-jian.mp3"
+  },
+  {
+   "h": "吧",
+   "p": "ba",
+   "m": "nhé (đề nghị, thương lượng)",
+   "a": "media/7/w-ba.mp3"
+  },
+  {
+   "h": "电影院",
+   "p": "diànyǐngyuàn",
+   "m": "rạp chiếu phim",
+   "a": "media/7/w-dianyingyuan.mp3"
+  },
+  {
+   "h": "看",
+   "p": "kàn",
+   "m": "xem, nhìn, đọc",
+   "a": "media/7/w-kan.mp3"
+  },
+  {
+   "h": "电影",
+   "p": "diànyǐng",
+   "m": "phim, điện ảnh",
+   "a": "media/7/w-dianying.mp3"
+  },
+  {
+   "h": "事",
+   "p": "shì",
+   "m": "việc, sự việc",
+   "a": "media/7/w-shi.mp3"
+  },
+  {
+   "h": "上课",
+   "p": "shàngkè",
+   "m": "lên lớp, đi học",
+   "a": "media/7/w-shangke.mp3"
+  },
+  {
+   "h": "呢",
+   "p": "ne",
+   "m": "trợ từ cuối câu (xác nhận)",
+   "a": "media/7/w-ne.mp3"
+  },
+  {
+   "h": "半",
+   "p": "bàn",
+   "m": "một nửa, rưỡi",
+   "a": "media/7/w-ban.mp3"
+  },
+  {
+   "h": "下课",
+   "p": "xiàkè",
+   "m": "tan học",
+   "a": "media/7/w-xiake.mp3"
+  },
+  {
+   "h": "在",
+   "p": "zài",
+   "m": "ở, tại",
+   "a": "media/7/w-zai.mp3"
+  },
+  {
+   "h": "家",
+   "p": "jiā",
+   "m": "nhà",
+   "a": "media/7/w-jia.mp3"
+  },
+  {
+   "h": "里",
+   "p": "li",
+   "m": "trong, bên trong",
+   "a": "media/7/w-li.mp3"
+  },
+  {
+   "h": "晚上",
+   "p": "wǎnshang",
+   "m": "buổi tối",
+   "a": "media/7/w-wanshang.mp3"
+  },
+  {
+   "h": "医院",
+   "p": "yīyuàn",
+   "m": "bệnh viện",
+   "a": "media/7/w-yiyuan.mp3"
+  },
+  {
+   "h": "上班",
+   "p": "shàngbān",
+   "m": "đi làm, vào ca",
+   "a": "media/7/w-shangban.mp3"
+  },
+  {
+   "h": "店",
+   "p": "diàn",
+   "m": "cửa hàng, cửa tiệm",
+   "a": "media/7/w-dian4.mp3"
+  },
+  {
+   "h": "菜",
+   "p": "cài",
+   "m": "thức ăn, món ăn, rau",
+   "a": "media/7/w-cai.mp3"
+  },
+  {
+   "h": "分钟",
+   "p": "fēnzhōng",
+   "m": "phút (khoảng thời gian)",
+   "a": "media/7/w-fenzhong.mp3"
+  },
+  {
+   "h": "后",
+   "p": "hòu",
+   "m": "sau, sau đó",
+   "a": "media/7/w-hou.mp3"
+  },
+  {
+   "h": "房间",
+   "p": "fángjiān",
+   "m": "căn phòng",
+   "a": "media/8/w-fangjian.mp3"
+  },
+  {
+   "h": "外",
+   "p": "wài",
+   "m": "ngoài, bên ngoài",
+   "a": "media/8/w-wai.mp3"
+  },
+  {
+   "h": "只",
+   "p": "zhī",
+   "m": "con (lượng từ: chim, chó, hổ…)",
+   "a": "media/8/w-zhi.mp3"
+  },
+  {
+   "h": "小",
+   "p": "xiǎo",
+   "m": "nhỏ, bé",
+   "a": "media/8/w-xiao.mp3"
+  },
+  {
+   "h": "猫",
+   "p": "māo",
+   "m": "mèo",
+   "a": "media/8/w-mao.mp3"
+  },
+  {
+   "h": "没",
+   "p": "méi",
+   "m": "không, chưa",
+   "a": "media/8/w-mei.mp3"
+  },
+  {
+   "h": "看见",
+   "p": "kànjiàn",
+   "m": "nhìn thấy, trông thấy",
+   "a": "media/8/w-kanjian.mp3"
+  },
+  {
+   "h": "桌子",
+   "p": "zhuōzi",
+   "m": "bàn, cái bàn",
+   "a": "media/8/w-zhuozi.mp3"
+  },
+  {
+   "h": "下",
+   "p": "xià",
+   "m": "dưới, bên dưới",
+   "a": "media/8/w-xia.mp3"
+  },
+  {
+   "h": "漂亮",
+   "p": "piàoliang",
+   "m": "đẹp, xinh đẹp",
+   "a": "media/8/w-piaoliang.mp3"
+  },
+  {
+   "h": "学校",
+   "p": "xuéxiào",
+   "m": "trường học",
+   "a": "media/8/w-xuexiao.mp3"
+  },
+  {
+   "h": "书店",
+   "p": "shūdiàn",
+   "m": "hiệu sách, nhà sách",
+   "a": "media/8/w-shudian.mp3"
+  },
+  {
+   "h": "前",
+   "p": "qián",
+   "m": "phía trước",
+   "a": "media/8/w-qian.mp3"
+  },
+  {
+   "h": "能",
+   "p": "néng",
+   "m": "có thể",
+   "a": "media/8/w-neng.mp3"
+  },
+  {
+   "h": "到",
+   "p": "dào",
+   "m": "đến",
+   "a": "media/8/w-dao.mp3"
+  },
+  {
+   "h": "午饭",
+   "p": "wǔfàn",
+   "m": "bữa trưa",
+   "a": "media/8/w-wufan.mp3"
+  },
+  {
+   "h": "饭",
+   "p": "fàn",
+   "m": "cơm",
+   "a": "media/8/w-fan.mp3"
+  },
+  {
+   "h": "大",
+   "p": "dà",
+   "m": "lớn, to",
+   "a": "media/8/w-da.mp3"
+  },
+  {
+   "h": "病人",
+   "p": "bìngrén",
+   "m": "bệnh nhân",
+   "a": "media/8/w-bingren.mp3"
+  },
+  {
+   "h": "多",
+   "p": "duō",
+   "m": "nhiều",
+   "a": "media/8/w-duo.mp3"
+  },
+  {
+   "h": "医生",
+   "p": "yīshēng",
+   "m": "bác sĩ",
+   "a": "media/8/w-yisheng.mp3"
+  },
+  {
+   "h": "工作",
+   "p": "gōngzuò",
+   "m": "làm việc",
+   "a": "media/8/w-gongzuo.mp3"
+  },
+  {
+   "h": "胡医生",
+   "p": "Hú yīshēng",
+   "m": "bác sĩ Hồ",
+   "a": "media/8/w-huyisheng.mp3"
+  },
+  {
+   "h": "前边",
+   "p": "qiánbian",
+   "m": "phía trước",
+   "a": "media/9/w-qianbian.mp3"
+  },
+  {
+   "h": "边",
+   "p": "bian / biān",
+   "m": "phía, bên",
+   "a": "media/9/w-bian.mp3"
+  },
+  {
+   "h": "那个",
+   "p": "nàge",
+   "m": "đó, cái đó",
+   "a": "media/9/w-nage.mp3"
+  },
+  {
+   "h": "外边",
+   "p": "wàibian",
+   "m": "phía ngoài, bên ngoài",
+   "a": "media/9/w-waibian.mp3"
+  },
+  {
+   "h": "椅子",
+   "p": "yǐzi",
+   "m": "ghế",
+   "a": "media/9/w-yizi.mp3"
+  },
+  {
+   "h": "上",
+   "p": "shang / shàng",
+   "m": "trên (sau danh từ, chỉ vị trí)",
+   "a": "media/9/w-shang.mp3"
+  },
+  {
+   "h": "本",
+   "p": "běn",
+   "m": "quyển, cuốn",
+   "a": "media/9/w-ben.mp3"
+  },
+  {
+   "h": "书",
+   "p": "shū",
+   "m": "sách",
+   "a": "media/9/w-shu.mp3"
+  },
+  {
+   "h": "那",
+   "p": "nà",
+   "m": "kia, đó",
+   "a": "media/9/w-na.mp3"
+  },
+  {
+   "h": "第",
+   "p": "dì",
+   "m": "thứ (chỉ số thứ tự)",
+   "a": "media/9/w-di.mp3"
+  },
+  {
+   "h": "学习",
+   "p": "xuéxí",
+   "m": "học, học tập",
+   "a": "media/9/w-xuexi.mp3"
+  },
+  {
+   "h": "做",
+   "p": "zuò",
+   "m": "làm",
+   "a": "media/9/w-zuo.mp3"
+  },
+  {
+   "h": "白天",
+   "p": "báitiān",
+   "m": "ban ngày",
+   "a": "media/9/w-baitian.mp3"
+  },
+  {
+   "h": "读书",
+   "p": "dú shū",
+   "m": "đọc sách, xem sách",
+   "a": "media/9/w-dushu.mp3"
+  },
+  {
+   "h": "和",
+   "p": "hé",
+   "m": "với, cùng",
+   "a": "media/9/w-he.mp3"
+  },
+  {
+   "h": "朋友",
+   "p": "péngyou",
+   "m": "bạn, bạn bè",
+   "a": "media/9/w-pengyou.mp3"
+  },
+  {
+   "h": "唱",
+   "p": "chàng",
+   "m": "hát",
+   "a": "media/9/w-chang.mp3"
+  },
+  {
+   "h": "歌",
+   "p": "gē",
+   "m": "bài hát",
+   "a": "media/9/w-ge.mp3"
+  },
+  {
+   "h": "好听",
+   "p": "hǎotīng",
+   "m": "hay, nghe hay",
+   "a": "media/9/w-haoting.mp3"
+  },
+  {
+   "h": "电视",
+   "p": "diànshì",
+   "m": "ti vi, vô tuyến",
+   "a": "media/9/w-dianshi.mp3"
+  },
+  {
+   "h": "狗",
+   "p": "gǒu",
+   "m": "chó",
+   "a": "media/9/w-gou.mp3"
+  },
+  {
+   "h": "玩",
+   "p": "wán",
+   "m": "chơi",
+   "a": "media/9/w-wan.mp3"
+  }
+ ],
+ "camNang": {
+  "vocab": [
+   [
+    "现在",
+    "xiànzài",
+    "bây giờ, hiện tại",
+    "现在几点？"
+   ],
+   [
+    "点",
+    "diǎn",
+    "giờ",
+    "现在八点。"
+   ],
+   [
+    "早上",
+    "zǎoshang",
+    "buổi sáng, sáng sớm",
+    "早上八点四十。"
+   ],
+   [
+    "上午",
+    "shàngwǔ",
+    "buổi sáng",
+    "我上午十点十分有课。"
+   ],
+   [
+    "分",
+    "fēn",
+    "phút",
+    "现在八点十分。"
+   ],
+   [
+    "课",
+    "kè",
+    "tiết học, giờ học",
+    "我上午有课。"
+   ],
+   [
+    "下午",
+    "xiàwǔ",
+    "buổi chiều",
+    "我们下午两点见吧。"
+   ],
+   [
+    "见",
+    "jiàn",
+    "gặp, gặp mặt",
+    "明天见！"
+   ],
+   [
+    "吧",
+    "ba",
+    "nhé (đề nghị, thương lượng)",
+    "你去超市买吧。"
+   ],
+   [
+    "电影院",
+    "diànyǐngyuàn",
+    "rạp chiếu phim",
+    "下午我想去电影院看电影。"
+   ],
+   [
+    "看",
+    "kàn",
+    "xem, nhìn, đọc",
+    "我想看电影。"
+   ],
+   [
+    "电影",
+    "diànyǐng",
+    "phim, điện ảnh",
+    "我很喜欢看中国电影。"
+   ],
+   [
+    "事",
+    "shì",
+    "việc, sự việc",
+    "我下午还有事。"
+   ],
+   [
+    "上课",
+    "shàngkè",
+    "lên lớp, đi học",
+    "我们八点上课。"
+   ],
+   [
+    "呢",
+    "ne",
+    "trợ từ cuối câu (xác nhận)",
+    "我明天还上课呢。"
+   ],
+   [
+    "半",
+    "bàn",
+    "một nửa, rưỡi",
+    "现在九点半。"
+   ],
+   [
+    "下课",
+    "xiàkè",
+    "tan học",
+    "我四点半下课。"
+   ],
+   [
+    "在",
+    "zài",
+    "ở, tại",
+    "你在哪儿呢？"
+   ],
+   [
+    "家",
+    "jiā",
+    "nhà",
+    "我在家里呢。"
+   ],
+   [
+    "里",
+    "li",
+    "trong, bên trong",
+    "超市里有很多东西。"
+   ],
+   [
+    "晚上",
+    "wǎnshang",
+    "buổi tối",
+    "我晚上六点半下班。"
+   ],
+   [
+    "医院",
+    "yīyuàn",
+    "bệnh viện",
+    "我八点去医院上班。"
+   ],
+   [
+    "上班",
+    "shàngbān",
+    "đi làm, vào ca",
+    "妈妈去医院上班。"
+   ],
+   [
+    "店",
+    "diàn",
+    "cửa hàng, cửa tiệm",
+    "你去店里买些菜吧。"
+   ],
+   [
+    "菜",
+    "cài",
+    "thức ăn, món ăn, rau",
+    "妈妈做的菜非常好吃。"
+   ],
+   [
+    "分钟",
+    "fēnzhōng",
+    "phút (khoảng thời gian)",
+    "我们休息十分钟。"
+   ],
+   [
+    "后",
+    "hòu",
+    "sau, sau đó",
+    "我十分钟后去。"
+   ],
+   [
+    "房间",
+    "fángjiān",
+    "căn phòng",
+    "这是我的房间。"
+   ],
+   [
+    "外",
+    "wài",
+    "ngoài, bên ngoài",
+    "房间外有一只小猫。"
+   ],
+   [
+    "只",
+    "zhī",
+    "con (lượng từ: chim, chó, hổ…)",
+    "我家有一只小猫。"
+   ],
+   [
+    "小",
+    "xiǎo",
+    "nhỏ, bé",
+    "这个房间很小。"
+   ],
+   [
+    "猫",
+    "māo",
+    "mèo",
+    "我喜欢小猫。"
+   ],
+   [
+    "没",
+    "méi",
+    "không, chưa",
+    "我没看见小猫。"
+   ],
+   [
+    "看见",
+    "kànjiàn",
+    "nhìn thấy, trông thấy",
+    "你看见我的手机吗？"
+   ],
+   [
+    "桌子",
+    "zhuōzi",
+    "bàn, cái bàn",
+    "手机在桌子上。"
+   ],
+   [
+    "下",
+    "xià",
+    "dưới, bên dưới",
+    "它在桌子下呢。"
+   ],
+   [
+    "漂亮",
+    "piàoliang",
+    "đẹp, xinh đẹp",
+    "这只小猫真漂亮！"
+   ],
+   [
+    "在",
+    "zài",
+    "ở, tại (giới từ)",
+    "我在学校吃午饭。"
+   ],
+   [
+    "学校",
+    "xuéxiào",
+    "trường học",
+    "你的学校真漂亮！"
+   ],
+   [
+    "书店",
+    "shūdiàn",
+    "hiệu sách, nhà sách",
+    "学校里有一个书店。"
+   ],
+   [
+    "前",
+    "qián",
+    "phía trước",
+    "我们在书店前见。"
+   ],
+   [
+    "能",
+    "néng",
+    "có thể",
+    "下午两点你能到吗？"
+   ],
+   [
+    "到",
+    "dào",
+    "đến",
+    "我三点能到。"
+   ],
+   [
+    "午饭",
+    "wǔfàn",
+    "bữa trưa",
+    "午饭你想吃什么？"
+   ],
+   [
+    "饭",
+    "fàn",
+    "cơm",
+    "我们去吃饭吧。"
+   ],
+   [
+    "大",
+    "dà",
+    "lớn, to",
+    "这个书店很大。"
+   ],
+   [
+    "病人",
+    "bìngrén",
+    "bệnh nhân",
+    "医院里有很多病人。"
+   ],
+   [
+    "多",
+    "duō",
+    "nhiều",
+    "大医院病人多。"
+   ],
+   [
+    "医生",
+    "yīshēng",
+    "bác sĩ",
+    "他爸爸是医生。"
+   ],
+   [
+    "工作",
+    "gōngzuò",
+    "làm việc",
+    "我爸爸在医院工作。"
+   ],
+   [
+    "胡医生",
+    "Hú yīshēng",
+    "bác sĩ Hồ",
+    "胡医生非常忙。"
+   ],
+   [
+    "前边",
+    "qiánbian",
+    "phía trước",
+    "学校前边有一家电影院。"
+   ],
+   [
+    "边",
+    "bian / biān",
+    "phía, bên",
+    "书店在那边。"
+   ],
+   [
+    "家",
+    "jiā",
+    "cái, chiếc (lượng từ: cửa hàng, công ty)",
+    "前边有一家书店。"
+   ],
+   [
+    "那个",
+    "nàge",
+    "đó, cái đó",
+    "那个人是谁？"
+   ],
+   [
+    "外边",
+    "wàibian",
+    "phía ngoài, bên ngoài",
+    "外边有很多人。"
+   ],
+   [
+    "椅子",
+    "yǐzi",
+    "ghế",
+    "这是我的椅子。"
+   ],
+   [
+    "上",
+    "shang / shàng",
+    "trên (sau danh từ, chỉ vị trí)",
+    "小猫在椅子上。"
+   ],
+   [
+    "本",
+    "běn",
+    "quyển, cuốn",
+    "桌子上有一本书。"
+   ],
+   [
+    "书",
+    "shū",
+    "sách",
+    "那是谁的书？"
+   ],
+   [
+    "那",
+    "nà",
+    "kia, đó",
+    "那是谁？"
+   ],
+   [
+    "第",
+    "dì",
+    "thứ (chỉ số thứ tự)",
+    "这是我的第二本中文书。"
+   ],
+   [
+    "学习",
+    "xuéxí",
+    "học, học tập",
+    "我明天上午在学校学习。"
+   ],
+   [
+    "做",
+    "zuò",
+    "làm",
+    "明天你做什么？"
+   ],
+   [
+    "白天",
+    "báitiān",
+    "ban ngày",
+    "爸爸白天不在家。"
+   ],
+   [
+    "读书",
+    "dú shū",
+    "đọc sách, xem sách",
+    "我喜欢读书。"
+   ],
+   [
+    "和",
+    "hé",
+    "với, cùng",
+    "我和朋友去看电影。"
+   ],
+   [
+    "朋友",
+    "péngyou",
+    "bạn, bạn bè",
+    "他是我的好朋友。"
+   ],
+   [
+    "唱",
+    "chàng",
+    "hát",
+    "你会唱吗？"
+   ],
+   [
+    "歌",
+    "gē",
+    "bài hát",
+    "我会唱中文歌。"
+   ],
+   [
+    "好听",
+    "hǎotīng",
+    "hay, nghe hay",
+    "你唱歌很好听。"
+   ],
+   [
+    "电视",
+    "diànshì",
+    "ti vi, vô tuyến",
+    "妈妈在家看电视。"
+   ],
+   [
+    "狗",
+    "gǒu",
+    "chó",
+    "我也有一只小狗。"
+   ],
+   [
+    "玩",
+    "wán",
+    "chơi",
+    "孩子们在外边玩。"
+   ]
+  ],
+  "gram": [
+   {
+    "t": "Cách nói giờ (2): buổi + số + 点 + số + 分",
+    "ex": [
+     [
+      "现在八点十分。",
+      "Bây giờ là 8 giờ 10 phút."
+     ],
+     [
+      "我上午十点十分有课。",
+      "Tôi có tiết lúc 10 giờ 10 sáng."
+     ],
+     [
+      "下午两点半",
+      "2 rưỡi chiều"
+     ]
+    ],
+    "q": "9:05 đọc là 九点五分 hay 九点零五分?",
+    "a": "九点零五分 — dưới 10 phút đọc thêm 零. 10 phút: 十分 (không bỏ 分)."
+   },
+   {
+    "t": "Trợ từ ngữ khí “吧” (1): ……吧。(đề nghị, bàn bạc)",
+    "ex": [
+     [
+      "我们下午两点见吧。",
+      "Chúng ta gặp lúc 2 giờ chiều nhé."
+     ],
+     [
+      "你去超市买吧。",
+      "Bạn đi siêu thị mua nhé."
+     ]
+    ],
+    "q": "Muốn rủ bạn “Mình đi xem phim nhé” nói thế nào?",
+    "a": "我们去看电影吧。"
+   },
+   {
+    "t": "Trợ từ ngữ khí “呢” (2): ……呢。(xác nhận sự việc)",
+    "ex": [
+     [
+      "我明天下午两点还上课呢。",
+      "2 giờ chiều mai tôi còn lên lớp đấy."
+     ],
+     [
+      "我在家里呢。",
+      "Tôi đang ở nhà."
+     ]
+    ],
+    "q": "吗 và 呢 ở cuối câu khác nhau thế nào?",
+    "a": "吗: câu hỏi có/không. 呢 (2): xác nhận sự việc (我还有事呢。)."
+   },
+   {
+    "t": "Vị trí trạng ngữ: S + phó từ / thời gian + V",
+    "ex": [
+     [
+      "她上午十点半上课。",
+      "Cô ấy lên lớp lúc 10 rưỡi sáng."
+     ],
+     [
+      "我不想去。",
+      "Tôi không muốn đi."
+     ]
+    ],
+    "q": "Sửa câu: 她上课上午十点半。",
+    "a": "她上午十点半上课。 — thời gian đứng trước động từ."
+   },
+   {
+    "t": "Phương vị từ: danh từ + 上 / 下 / 里 / 外 / 前 / 后",
+    "ex": [
+     [
+      "小雪的手机在桌子上呢。",
+      "Điện thoại của Tiểu Tuyết ở trên bàn đấy."
+     ],
+     [
+      "房间里有一只小猫。",
+      "Trong phòng có một con mèo nhỏ."
+     ],
+     [
+      "我们在书店前见。",
+      "Chúng ta gặp nhau trước hiệu sách."
+     ]
+    ],
+    "q": "“Trên bàn” nói là 上桌子 hay 桌子上?",
+    "a": "桌子上 — danh từ đứng trước, phương vị từ đứng sau."
+   },
+   {
+    "t": "Giới từ “在”: S + 在 + nơi chốn + V",
+    "ex": [
+     [
+      "我在学校吃午饭。",
+      "Mình ăn trưa ở trường."
+     ],
+     [
+      "他爸爸在医院工作。",
+      "Bố anh ấy làm việc ở bệnh viện."
+     ],
+     [
+      "你在哪儿买菜？",
+      "Bạn mua thức ăn ở đâu?"
+     ]
+    ],
+    "q": "Sửa câu: 我吃午饭在学校。",
+    "a": "我在学校吃午饭。 — 在 + nơi chốn đứng TRƯỚC động từ."
+   },
+   {
+    "t": "Động từ năng nguyện “能”: có thể (năng lực, điều kiện, khả năng)",
+    "ex": [
+     [
+      "下午两点你能到吗？",
+      "2 giờ chiều bạn đến được không?"
+     ],
+     [
+      "爸爸能去。",
+      "Bố đi được."
+     ],
+     [
+      "我不能去学校吃午饭。",
+      "Mình không đến trường ăn trưa được."
+     ]
+    ],
+    "q": "Phủ định của 能 là gì?",
+    "a": "不能 + động từ: 我今天有事，不能去。"
+   },
+   {
+    "t": "Câu tồn hiện (1): nơi chốn + 有 / 是 + người, vật",
+    "ex": [
+     [
+      "学校前边有一家电影院。",
+      "Trước trường có một rạp chiếu phim."
+     ],
+     [
+      "电影院前边是一家超市。",
+      "Trước rạp chiếu phim là một siêu thị."
+     ],
+     [
+      "桌子上没有小猫。",
+      "Trên bàn không có mèo."
+     ]
+    ],
+    "q": "Sửa câu: 桌子上没有一本书。",
+    "a": "桌子上没有书。 — câu phủ định không thêm số lượng."
+   },
+   {
+    "t": "Trật tự: S + thời gian + 在 + nơi chốn + V",
+    "ex": [
+     [
+      "我们七点在电影院外边见。",
+      "Chúng mình gặp nhau lúc 7 giờ ở ngoài rạp."
+     ],
+     [
+      "我明天上午在学校学习。",
+      "Sáng mai mình học ở trường."
+     ]
+    ],
+    "q": "Câu nào đúng: 我在学校今天学习 / 我今天在学校学习?",
+    "a": "我今天在学校学习。 — thời gian đứng trước nơi chốn."
+   },
+   {
+    "t": "“第” chỉ số thứ tự: 第 + số từ (+ lượng từ + danh từ)",
+    "ex": [
+     [
+      "这是我的第二本中文书。",
+      "Đây là quyển sách tiếng Trung thứ hai của mình."
+     ],
+     [
+      "第一个学生是李文。",
+      "Học sinh thứ nhất là Lý Văn."
+     ]
+    ],
+    "q": "“Quyển thứ hai” là 第两本 hay 第二本?",
+    "a": "第二本 — số thứ tự dùng 二, số lượng dùng 两 (两本)."
+   }
+  ],
+  "keys": [
+   "上午十点",
+   "……吧 · 还……呢",
+   "在桌子上",
+   "在学校学习",
+   "桌子上有一本书",
+   "第一个"
+  ]
+ },
+ "loiDai": {
+  "onTap": {
+   "hopqua": [
+    {
+     "k": "chon",
+     "q": "“Bây giờ là 2 giờ rưỡi.” nói thế nào?",
+     "a": "现在两点半。",
+     "ap": "Xiànzài liǎng diǎn bàn.",
+     "opts": [
+      "现在二点半。",
+      "现在半两点。",
+      "现在两点半。"
+     ]
+    },
+    {
+     "k": "dich",
+     "q": "Bố mình làm việc ở bệnh viện.",
+     "a": "我爸爸在医院工作。",
+     "ap": "Wǒ bàba zài yīyuàn gōngzuò."
+    },
+    {
+     "k": "dien",
+     "q": "Điền từ: 这是我的＿＿二本中文书。",
+     "a": "第",
+     "ap": "第 dì"
+    },
+    {
+     "k": "chon",
+     "q": "“Con mèo ở dưới bàn.” nói thế nào?",
+     "a": "小猫在桌子下。",
+     "ap": "Xiǎo māo zài zhuōzi xià.",
+     "opts": [
+      "小猫在下桌子。",
+      "小猫桌子下在。",
+      "小猫在桌子下。"
+     ]
+    }
+   ]
+  },
+  "kantu": [
+   {
+    "img": "content/hsk-1/media/7/h-dian.webp",
+    "opts": [
+     "分",
+     "点",
+     "半",
+     "号"
+    ],
+    "ans": 1,
+    "fb": "点  diǎn · giờ"
+   },
+   {
+    "img": "content/hsk-1/media/8/h-mao.webp",
+    "opts": [
+     "猫",
+     "桌子",
+     "房间",
+     "医生"
+    ],
+    "ans": 0,
+    "fb": "猫  māo · mèo"
+   },
+   {
+    "img": "content/hsk-1/media/9/h-yizi.webp",
+    "opts": [
+     "椅子",
+     "桌子",
+     "电视",
+     "书"
+    ],
+    "ans": 0,
+    "fb": "椅子  yǐzi · ghế"
+   },
+   {
+    "img": "content/hsk-1/media/7/h-wanshang.webp",
+    "opts": [
+     "早上",
+     "下午",
+     "晚上",
+     "上午"
+    ],
+    "ans": 2,
+    "fb": "晚上  wǎnshang · buổi tối"
+   },
+   {
+    "img": "content/hsk-1/media/8/h-zhuozi.webp",
+    "opts": [
+     "房间",
+     "书店",
+     "学校",
+     "桌子"
+    ],
+    "ans": 3,
+    "fb": "桌子  zhuōzi · bàn, cái bàn"
+   },
+   {
+    "img": "content/hsk-1/media/9/h-shu.webp",
+    "opts": [
+     "歌",
+     "本",
+     "椅子",
+     "书"
+    ],
+    "ans": 3,
+    "fb": "书  shū · sách"
+   },
+   {
+    "img": "content/hsk-1/media/7/h-yiyuan.webp",
+    "opts": [
+     "医院",
+     "超市",
+     "电影院",
+     "店"
+    ],
+    "ans": 0,
+    "fb": "医院  yīyuàn · bệnh viện"
+   },
+   {
+    "img": "content/hsk-1/media/8/h-xuexiao.webp",
+    "opts": [
+     "医院",
+     "学校",
+     "书店",
+     "房间"
+    ],
+    "ans": 1,
+    "fb": "学校  xuéxiào · trường học"
+   },
+   {
+    "img": "content/hsk-1/media/9/h-xuexi.webp",
+    "opts": [
+     "唱",
+     "学习",
+     "玩",
+     "休息"
+    ],
+    "ans": 1,
+    "fb": "学习  xuéxí · học, học tập"
+   },
+   {
+    "img": "content/hsk-1/media/7/h-dianying.webp",
+    "opts": [
+     "电话",
+     "电脑",
+     "手机",
+     "电影"
+    ],
+    "ans": 3,
+    "fb": "电影  diànyǐng · phim"
+   },
+   {
+    "img": "content/hsk-1/media/8/h-shudian.webp",
+    "opts": [
+     "书店",
+     "学校",
+     "超市",
+     "桌子"
+    ],
+    "ans": 0,
+    "fb": "书店  shūdiàn · hiệu sách, nhà sách"
+   },
+   {
+    "img": "content/hsk-1/media/9/h-dianshi.webp",
+    "opts": [
+     "电视",
+     "电脑",
+     "手机",
+     "电影"
+    ],
+    "ans": 0,
+    "fb": "电视  diànshì · ti vi, vô tuyến"
+   }
+  ],
+  "qieshuiguo": [
+   {
+    "prompt": "现在＿＿点？",
+    "fruits": [
+     {
+      "t": "几",
+      "f": "cam"
+     },
+     {
+      "t": "多少",
+      "f": "tao"
+     },
+     {
+      "t": "什么",
+      "f": "kiwi"
+     },
+     {
+      "t": "哪儿",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 0,
+    "fb": "现在几点？"
+   },
+   {
+    "prompt": "我爸爸＿＿医院工作。",
+    "fruits": [
+     {
+      "t": "是",
+      "f": "kiwi"
+     },
+     {
+      "t": "有",
+      "f": "chuoi"
+     },
+     {
+      "t": "在",
+      "f": "dao"
+     },
+     {
+      "t": "能",
+      "f": "duahau"
+     }
+    ],
+    "ans": 2,
+    "fb": "我爸爸在医院工作。"
+   },
+   {
+    "prompt": "学校前边＿＿一家电影院。",
+    "fruits": [
+     {
+      "t": "在",
+      "f": "kiwi"
+     },
+     {
+      "t": "到",
+      "f": "chuoi"
+     },
+     {
+      "t": "有",
+      "f": "dao"
+     },
+     {
+      "t": "能",
+      "f": "duahau"
+     }
+    ],
+    "ans": 2,
+    "fb": "学校前边有一家电影院。"
+   },
+   {
+    "prompt": "我们下午两点见＿＿。(nhé)",
+    "fruits": [
+     {
+      "t": "吗",
+      "f": "dao"
+     },
+     {
+      "t": "呢",
+      "f": "duahau"
+     },
+     {
+      "t": "吧",
+      "f": "cam"
+     },
+     {
+      "t": "的",
+      "f": "tao"
+     }
+    ],
+    "ans": 2,
+    "fb": "我们下午两点见吧。"
+   },
+   {
+    "prompt": "小猫在桌子＿＿。",
+    "fruits": [
+     {
+      "t": "到",
+      "f": "chuoi"
+     },
+     {
+      "t": "下",
+      "f": "dao"
+     },
+     {
+      "t": "去",
+      "f": "duahau"
+     },
+     {
+      "t": "能",
+      "f": "cam"
+     }
+    ],
+    "ans": 1,
+    "fb": "小猫在桌子下。"
+   },
+   {
+    "prompt": "那边有一＿＿书店。",
+    "fruits": [
+     {
+      "t": "本",
+      "f": "chuoi"
+     },
+     {
+      "t": "家",
+      "f": "dao"
+     },
+     {
+      "t": "只",
+      "f": "duahau"
+     },
+     {
+      "t": "口",
+      "f": "cam"
+     }
+    ],
+    "ans": 1,
+    "fb": "那边有一家书店。"
+   },
+   {
+    "prompt": "喂，你在哪儿＿＿？",
+    "fruits": [
+     {
+      "t": "吧",
+      "f": "kiwi"
+     },
+     {
+      "t": "呢",
+      "f": "chuoi"
+     },
+     {
+      "t": "吗",
+      "f": "dao"
+     },
+     {
+      "t": "了",
+      "f": "duahau"
+     }
+    ],
+    "ans": 1,
+    "fb": "喂，你在哪儿呢？"
+   },
+   {
+    "prompt": "我有事，不＿＿去看电影。",
+    "fruits": [
+     {
+      "t": "是",
+      "f": "dao"
+     },
+     {
+      "t": "在",
+      "f": "duahau"
+     },
+     {
+      "t": "有",
+      "f": "cam"
+     },
+     {
+      "t": "能",
+      "f": "tao"
+     }
+    ],
+    "ans": 3,
+    "fb": "我有事，不能去看电影。"
+   }
+  ],
+  "guoqiao": [
+   {
+    "tiles": [
+     "我",
+     "上午",
+     "十点",
+     "有课"
+    ],
+    "p": "Wǒ shàngwǔ shí diǎn yǒu kè.",
+    "vi": "Tôi có tiết lúc 10 giờ sáng."
+   },
+   {
+    "tiles": [
+     "小猫",
+     "在",
+     "桌子",
+     "下"
+    ],
+    "p": "Xiǎo māo zài zhuōzi xià.",
+    "vi": "Con mèo nhỏ ở dưới bàn."
+   },
+   {
+    "tiles": [
+     "我",
+     "在家",
+     "看",
+     "电视"
+    ],
+    "p": "Wǒ zài jiā kàn diànshì.",
+    "vi": "Mình xem ti vi ở nhà."
+   },
+   {
+    "tiles": [
+     "我们",
+     "下午",
+     "见",
+     "吧"
+    ],
+    "p": "Wǒmen xiàwǔ jiàn ba.",
+    "vi": "Chiều nay chúng ta gặp nhé."
+   },
+   {
+    "tiles": [
+     "我",
+     "在学校",
+     "吃",
+     "午饭"
+    ],
+    "p": "Wǒ zài xuéxiào chī wǔfàn.",
+    "vi": "Mình ăn trưa ở trường."
+   }
+  ]
+ },
+ "homework": {
+  "parts": [
+   {
+    "t": "1. Chọn đáp án đúng",
+    "items": [
+     {
+      "id": "q1",
+      "type": "mc",
+      "q": "他下午还有课＿＿。",
+      "opts": [
+       "吗",
+       "的",
+       "呢"
+      ],
+      "a": "呢",
+      "ex": "还……呢: vẫn còn…"
+     },
+     {
+      "id": "q2",
+      "type": "mc",
+      "q": "我＿＿上课。",
+      "opts": [
+       "上午九点",
+       "九点上午",
+       "点九上午"
+      ],
+      "a": "上午九点",
+      "ex": "Buổi + giờ, đặt trước động từ."
+     },
+     {
+      "id": "q3",
+      "type": "mc",
+      "q": "你下午两点＿＿到吗？",
+      "opts": [
+       "有",
+       "能",
+       "是"
+      ],
+      "a": "能",
+      "ex": "能: có thể."
+     },
+     {
+      "id": "q4",
+      "type": "mc",
+      "q": "我爸爸＿＿医院工作。",
+      "opts": [
+       "是",
+       "在",
+       "有"
+      ],
+      "a": "在",
+      "ex": "在 + nơi chốn + V."
+     },
+     {
+      "id": "q5",
+      "type": "mc",
+      "q": "这是我的＿＿中文书。",
+      "opts": [
+       "第一本",
+       "一第本",
+       "一本第"
+      ],
+      "a": "第一本",
+      "ex": "第 + số + lượng từ."
+     },
+     {
+      "id": "q6",
+      "type": "mc",
+      "q": "我＿＿学习。",
+      "opts": [
+       "在学校明天上午",
+       "在明天上午学校",
+       "明天上午在学校"
+      ],
+      "a": "明天上午在学校",
+      "ex": "Thời gian → nơi chốn → động từ."
+     }
+    ]
+   },
+   {
+    "t": "2. Dịch sang tiếng Trung (gõ chữ Hán)",
+    "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+    "items": [
+     {
+      "id": "q7",
+      "type": "text",
+      "q": "Chúng ta đi xem phim đi.",
+      "acc": [
+       "我们去看电影吧。",
+       "我们看电影吧。",
+       "我们去看电影吧",
+       "我们看电影吧"
+      ],
+      "a": "我们去看电影吧。",
+      "ex": "……吧."
+     },
+     {
+      "id": "q8",
+      "type": "text",
+      "q": "Tối 7 giờ tôi tan làm.",
+      "acc": [
+       "我晚上七点下班。",
+       "晚上七点我下班。",
+       "我晚上7点下班。",
+       "我晚上七点下班",
+       "晚上七点我下班",
+       "我晚上7点下班"
+      ],
+      "a": "我晚上七点下班。",
+      "ex": "Thời gian đứng trước động từ."
+     },
+     {
+      "id": "q9",
+      "type": "text",
+      "q": "Bố tôi làm việc ở bệnh viện.",
+      "acc": [
+       "我爸爸在医院工作。",
+       "爸爸在医院工作。",
+       "我爸爸在医院工作",
+       "爸爸在医院工作"
+      ],
+      "a": "我爸爸在医院工作。",
+      "ex": "在 + nơi chốn + V."
+     },
+     {
+      "id": "q10",
+      "type": "text",
+      "q": "Con mèo nhỏ ở dưới bàn.",
+      "acc": [
+       "小猫在桌子下。",
+       "小猫在桌子下边。",
+       "小猫在桌子下",
+       "小猫在桌子下边"
+      ],
+      "a": "小猫在桌子下。",
+      "ex": "在 + N + 下."
+     },
+     {
+      "id": "q11",
+      "type": "text",
+      "q": "Trên bàn có hai quyển sách.",
+      "acc": [
+       "桌子上有两本书。",
+       "桌子上有两本书"
+      ],
+      "a": "桌子上有两本书。",
+      "ex": "Nơi chốn + 有 + số lượng + N."
+     },
+     {
+      "id": "q12",
+      "type": "text",
+      "q": "Sáng mai tôi học ở trường.",
+      "acc": [
+       "我明天上午在学校学习。",
+       "明天上午我在学校学习。",
+       "我明天上午在学校学习",
+       "明天上午我在学校学习"
+      ],
+      "a": "我明天上午在学校学习。",
+      "ex": "Thời gian → nơi chốn → V."
+     }
+    ]
+   },
+   {
+    "t": "3. Tự đánh giá (学习小结 · sách tr.068–069)",
+    "items": [
+     {
+      "id": "x3-tdg",
+      "type": "photo",
+      "q": "Chép vào vở bảng tự đánh giá của sách: những từ em đã nhớ / chưa nhớ; đánh dấu “Đã hiểu”, “Đã biết dùng” ở từng điểm ngữ pháp; ghi những điểm em cần cố gắng. Nộp ảnh trên Google Classroom."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,2478 @@
+{
+ "lesson": "x2",
+ "cast": {
+  "li": {
+   "img": "content/hsk-1/media/6/av-liwen.webp",
+   "zh": "李文",
+   "p": "Lǐ Wén",
+   "vi": "Lý Văn",
+   "v": "M2"
+  },
+  "bai": {
+   "img": "content/hsk-1/media/6/av-baijiayue.webp",
+   "zh": "白家月",
+   "p": "Bái Jiāyuè",
+   "vi": "Bạch Gia Nguyệt",
+   "v": "F2"
+  },
+  "chen": {
+   "img": "content/hsk-1/media/6/av-chentianzhong.webp",
+   "zh": "陈天中",
+   "p": "Chén Tiānzhōng",
+   "vi": "Trần Thiên Trung",
+   "v": "M"
+  },
+  "wyx": {
+   "img": "content/hsk-1/media/6/av-wangyixue.webp",
+   "zh": "王一雪",
+   "p": "Wáng Yīxuě",
+   "vi": "Vương Nhất Tuyết",
+   "v": "F"
+  },
+  "liu": {
+   "img": "content/hsk-1/media/6/av-liuming.webp",
+   "zh": "刘明",
+   "p": "Liú Míng",
+   "vi": "Lưu Minh",
+   "v": "M"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "p": "Yáoyao",
+   "vi": "YAOYAO",
+   "v": "F2"
+  },
+  "yang": {
+   "img": "content/hsk-1/media/5/av-yangtongle.webp",
+   "zh": "杨同乐",
+   "p": "Yáng Tónglè",
+   "vi": "Dương Đồng Lạc",
+   "v": "M2"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "wyx",
+    "bai",
+    "yang",
+    "liu",
+    "chen"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "今年",
+       "opts": [
+        "năm nay",
+        "tuổi",
+        "mấy",
+        "bao nhiêu"
+       ],
+       "ans": 0,
+       "ex": "今年 jīnnián: năm nay.",
+       "au": "media/4/w-jinnian.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "下班",
+       "opts": [
+        "đi làm",
+        "nghỉ ngơi",
+        "công việc",
+        "tan làm"
+       ],
+       "ans": 3,
+       "ex": "下班 xiàbān: tan làm.",
+       "au": "media/5/w-xiaban.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "好吃",
+       "opts": [
+        "đẹp",
+        "rất",
+        "thích",
+        "ngon"
+       ],
+       "ans": 3,
+       "ex": "好吃 hǎochī: ngon (好看 là đẹp).",
+       "au": "media/6/w-haochi.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "没有",
+       "opts": [
+        "không phải",
+        "không có",
+        "có",
+        "không sao"
+       ],
+       "ans": 1,
+       "ex": "没有 méiyǒu: không có (phủ định của 有).",
+       "au": "media/4/w-meiyou.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "好看",
+       "opts": [
+        "ngon",
+        "tốt",
+        "đẹp",
+        "mới"
+       ],
+       "ans": 2,
+       "ex": "好看 hǎokàn: đẹp.",
+       "au": "media/5/w-haokan.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "出租车",
+       "opts": [
+        "xe taxi",
+        "siêu thị",
+        "bánh bao",
+        "bữa tối"
+       ],
+       "ans": 0,
+       "ex": "出租车 chūzūchē: xe taxi.",
+       "au": "media/6/w-chuzuche.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "爸爸",
+       "pic": {
+        "img": "media/4/101eb7f71c.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "爸爸 bàba: bố.",
+       "au": "media/4/w-baba.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "妹妹",
+       "pic": {
+        "img": "media/4/b3dcceaf6c.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 妹妹 (em gái); ảnh là 哥哥 (anh trai).",
+       "au": "media/4/w-meimei.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "饺子",
+       "pic": {
+        "img": "media/5/ws-jiaozi.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "饺子 jiǎozi: sủi cảo.",
+       "au": "media/5/w-jiaozi.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "电脑",
+       "pic": {
+        "img": "media/5/h-xin.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 电脑 (máy tính); ảnh là sách.",
+       "au": "media/5/w-diannao.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "牛奶",
+       "pic": {
+        "img": "media/6/ws-niunai.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "牛奶 niúnǎi: sữa.",
+       "au": "media/6/w-niunai.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "米饭",
+       "pic": {
+        "img": "media/6/h-baozi.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 米饭 (cơm); ảnh là 包子 (bánh bao).",
+       "au": "media/6/w-mifan.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "我有一个妹妹。",
+         "p": "Wǒ yǒu yí gè mèimei.",
+         "au": "media/x2/sk/898ae76e28.mp3"
+        }
+       ],
+       "zh": "我有一个妹妹。",
+       "p": "Wǒ yǒu yí gè mèimei.",
+       "opts": [
+        {
+         "img": "media/4/22273fd41d.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/4/b3dcceaf6c.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/4/101eb7f71c.webp",
+         "fit": 1,
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "妹妹 mèimei: em gái.",
+       "au": "media/x2/sk/898ae76e28.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "我会做面条儿。",
+         "p": "Wǒ huì zuò miàntiáor.",
+         "au": "media/x2/sk/cdfc20d76d.mp3"
+        }
+       ],
+       "zh": "我会做面条儿。",
+       "p": "Wǒ huì zuò miàntiáor.",
+       "opts": [
+        {
+         "img": "media/5/h-jiaozi.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-cai.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-miantiaor.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "面条儿 miàntiáor: mì.",
+       "au": "media/x2/sk/cdfc20d76d.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bai",
+         "t": "我想买些牛奶。",
+         "p": "Wǒ xiǎng mǎi xiē niúnǎi.",
+         "au": "media/x2/sk/dc463d2d23.mp3"
+        }
+       ],
+       "zh": "我想买些牛奶。",
+       "p": "Wǒ xiǎng mǎi xiē niúnǎi.",
+       "opts": [
+        {
+         "img": "media/6/h-mifan.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/ws-niunai.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-shouji.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "牛奶: sữa.",
+       "au": "media/x2/sk/dc463d2d23.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "你家有几口人？",
+         "p": "Nǐ jiā yǒu jǐ kǒu rén?",
+         "au": "media/x2/sk/714707f921.mp3"
+        },
+        {
+         "s": "yang",
+         "t": "五口人：爸爸、妈妈、两个哥哥和我。",
+         "p": "Wǔ kǒu rén: bàba, māma, liǎng gè gēge hé wǒ.",
+         "au": "media/x2/sk/42958560ba.mp3"
+        }
+       ],
+       "opts": [
+        "杨同乐家有五口人。",
+        "杨同乐有一个哥哥。",
+        "杨同乐有一个妹妹。"
+       ],
+       "op": [
+        "Yáng Tónglè jiā yǒu wǔ kǒu rén.",
+        "Yáng Tónglè yǒu yí gè gēge.",
+        "Yáng Tónglè yǒu yí gè mèimei."
+       ],
+       "ans": 0,
+       "ex": "Nhà có 5 người: bố, mẹ, hai anh trai và tôi.",
+       "au": "media/x2/sk/d896b76f764.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "你有姐姐吗？",
+         "p": "Nǐ yǒu jiějie ma?",
+         "au": "media/x2/sk/4d7b6300a0.mp3"
+        },
+        {
+         "s": "wyx",
+         "t": "我没有姐姐，我有一个妹妹。",
+         "p": "Wǒ méiyǒu jiějie, wǒ yǒu yí gè mèimei.",
+         "au": "media/x2/sk/656007911e.mp3"
+        }
+       ],
+       "opts": [
+        "王一雪有一个姐姐。",
+        "王一雪有一个妹妹。",
+        "王一雪有两个妹妹。"
+       ],
+       "op": [
+        "Wáng Yīxuě yǒu yí gè jiějie.",
+        "Wáng Yīxuě yǒu yí gè mèimei.",
+        "Wáng Yīxuě yǒu liǎng gè mèimei."
+       ],
+       "ans": 1,
+       "ex": "没有姐姐 (không có chị gái), 有一个妹妹 (có một em gái).",
+       "au": "media/x2/sk/d6b265765d4.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "今天几号？",
+         "p": "Jīntiān jǐ hào?",
+         "au": "media/x2/sk/a572574514.mp3"
+        },
+        {
+         "s": "liu",
+         "t": "今天十月一号，星期三。",
+         "p": "Jīntiān shí yuè yī hào, xīngqīsān.",
+         "au": "media/x2/sk/f1b0243822.mp3"
+        }
+       ],
+       "opts": [
+        "今天十一号。",
+        "今天星期三。",
+        "今天星期日。"
+       ],
+       "op": [
+        "Jīntiān shíyī hào.",
+        "Jīntiān xīngqīsān.",
+        "Jīntiān xīngqīrì."
+       ],
+       "ans": 1,
+       "ex": "十月一号 (1/10), 星期三 (thứ Tư).",
+       "au": "media/x2/sk/d58f571fa1e.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "liu",
+         "t": "你会做饺子吗？",
+         "p": "Nǐ huì zuò jiǎozi ma?",
+         "au": "media/x2/sk/88934743ae.mp3"
+        },
+        {
+         "s": "yang",
+         "t": "我不会做饺子，我会做面条儿。",
+         "p": "Wǒ bú huì zuò jiǎozi, wǒ huì zuò miàntiáor.",
+         "au": "media/x2/sk/3a3eb4c9e1.mp3"
+        }
+       ],
+       "opts": [
+        "杨同乐会做面条儿。",
+        "杨同乐会做饺子。",
+        "杨同乐不会做饭。"
+       ],
+       "op": [
+        "Yáng Tónglè huì zuò miàntiáor.",
+        "Yáng Tónglè huì zuò jiǎozi.",
+        "Yáng Tónglè bú huì zuò fàn."
+       ],
+       "ans": 0,
+       "ex": "不会做饺子, 会做面条儿.",
+       "au": "media/x2/sk/d1108a605f4.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "chen",
+         "t": "明天你去哪儿？",
+         "p": "Míngtiān nǐ qù nǎr?",
+         "au": "media/x2/sk/62cc6bb911.mp3"
+        },
+        {
+         "s": "bai",
+         "t": "我想去超市买东西。",
+         "p": "Wǒ xiǎng qù chāoshì mǎi dōngxi.",
+         "au": "media/x2/sk/e32e7995fb.mp3"
+        }
+       ],
+       "opts": [
+        "她明天去老师家。",
+        "她明天想去超市。",
+        "她明天休息。"
+       ],
+       "op": [
+        "Tā míngtiān qù lǎoshī jiā.",
+        "Tā míngtiān xiǎng qù chāoshì.",
+        "Tā míngtiān xiūxi."
+       ],
+       "ans": 1,
+       "ex": "我想去超市买东西: cô ấy muốn đi siêu thị.",
+       "au": "media/x2/sk/dab2b70301a.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "li",
+         "t": "你的手机号是多少？",
+         "p": "Nǐ de shǒujīhào shì duōshao?",
+         "au": "media/x2/sk/0c42e31dbf.mp3"
+        },
+        {
+         "s": "bai",
+         "t": "我没有手机，这是我的电话号。",
+         "p": "Wǒ méiyǒu shǒujī, zhè shì wǒ de diànhuàhào.",
+         "au": "media/x2/sk/dacd5091aa.mp3"
+        }
+       ],
+       "opts": [
+        "她没有手机。",
+        "她有两个手机。",
+        "她没有电话。"
+       ],
+       "op": [
+        "Tā méiyǒu shǒujī.",
+        "Tā yǒu liǎng gè shǒujī.",
+        "Tā méiyǒu diànhuà."
+       ],
+       "ans": 0,
+       "ex": "我没有手机: không có điện thoại di động.",
+       "au": "media/x2/sk/d7df6990b43.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "哪儿",
+        "想",
+        "些",
+        "怎么",
+        "坐"
+       ],
+       "tts": [
+        {
+         "s": "chen",
+         "t": "明天你去哪儿？",
+         "p": "Míngtiān nǐ qù nǎr?",
+         "gap": "哪儿",
+         "au": "media/x2/sk/62cc6bb911.mp3"
+        },
+        {
+         "s": "bai",
+         "t": "我想去超市买东西。",
+         "p": "Wǒ xiǎng qù chāoshì mǎi dōngxi.",
+         "gap": "想",
+         "au": "media/x2/sk/e32e7995fb.mp3"
+        },
+        {
+         "s": "chen",
+         "t": "你想买什么？",
+         "p": "Nǐ xiǎng mǎi shénme?",
+         "au": "media/x2/sk/5573d605a5.mp3"
+        },
+        {
+         "s": "bai",
+         "t": "我想买些牛奶。",
+         "p": "Wǒ xiǎng mǎi xiē niúnǎi.",
+         "gap": "些",
+         "au": "media/x2/sk/dc463d2d23.mp3"
+        },
+        {
+         "s": "chen",
+         "t": "你怎么去？",
+         "p": "Nǐ zěnme qù?",
+         "gap": "怎么",
+         "au": "media/x2/sk/2f98ee6973.mp3"
+        },
+        {
+         "s": "bai",
+         "t": "我坐出租车去。",
+         "p": "Wǒ zuò chūzūchē qù.",
+         "gap": "坐",
+         "au": "media/x2/sk/eb151c6b58.mp3"
+        }
+       ],
+       "ex": {
+        "哪儿": "去哪儿: đi đâu",
+        "想": "想 + V: muốn làm gì",
+        "些": "买些 + N: mua một ít",
+        "怎么": "怎么 + V: bằng cách nào",
+        "坐": "坐 + xe: đi bằng xe"
+       },
+       "au": "media/x2/sk/d0c2baf4d41.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "li"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "她有二十个学生。",
+       "p": "Tā yǒu èrshí gè xuésheng.",
+       "vi": "Cô ấy có hai mươi học sinh.",
+       "au": "media/4/k1-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我有两个哥哥，你呢？",
+       "p": "Wǒ yǒu liǎng gè gēge, nǐ ne?",
+       "vi": "Tôi có hai anh trai, còn bạn?",
+       "au": "media/4/k2-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "今天9月8号。",
+       "p": "Jīntiān jiǔ yuè bā hào.",
+       "vi": "Hôm nay ngày 8 tháng 9.",
+       "au": "media/5/k1-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "星期日。今天我休息。",
+       "p": "Xīngqīrì. Jīntiān wǒ xiūxi.",
+       "vi": "Chủ nhật. Hôm nay tôi được nghỉ.",
+       "au": "media/5/k1-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "家月，明天你去哪儿？",
+       "p": "Jiāyuè, míngtiān nǐ qù nǎr?",
+       "vi": "Gia Nguyệt, ngày mai bạn đi đâu?",
+       "au": "media/6/k2-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我想去超市买东西。",
+       "p": "Wǒ xiǎng qù chāoshì mǎi dōngxi.",
+       "vi": "Mình muốn đi siêu thị mua đồ.",
+       "au": "media/6/k2-2.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình.",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "你有哥哥吗？",
+       "p": "Nǐ yǒu gēge ma?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你有哥哥吗？",
+         "p": "Nǐ yǒu gēge ma?",
+         "au": "media/x2/sk/a2067d66a1.mp3"
+        }
+       ],
+       "model": "我有一个哥哥。/ 我没有哥哥。",
+       "mp": "Wǒ yǒu yí gè gēge. / Wǒ méiyǒu gēge.",
+       "prefix": [
+        "我有",
+        "我没有",
+        "有",
+        "没有"
+       ],
+       "acc": [
+        "我有一个哥哥",
+        "我没有哥哥"
+       ],
+       "ex": "Có: 我有……个哥哥。Không có: 我没有哥哥。(không nói 不有)",
+       "au": "media/x2/sk/a2067d66a1.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "今天星期几？",
+       "p": "Jīntiān xīngqī jǐ?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "今天星期几？",
+         "p": "Jīntiān xīngqī jǐ?",
+         "au": "media/x2/sk/37ac8091d4.mp3"
+        }
+       ],
+       "model": "今天星期六。",
+       "mp": "Jīntiān xīngqīliù.",
+       "prefix": [
+        "今天星期",
+        "星期"
+       ],
+       "acc": [
+        "今天星期六",
+        "今天星期五",
+        "今天星期日"
+       ],
+       "ex": "Trả lời: 今天星期 + số (日/天 cho Chủ nhật).",
+       "au": "media/x2/sk/37ac8091d4.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你想吃什么？",
+       "p": "Nǐ xiǎng chī shénme?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你想吃什么？",
+         "p": "Nǐ xiǎng chī shénme?",
+         "au": "media/x2/sk/a4ff083c9e.mp3"
+        }
+       ],
+       "model": "我想吃包子。",
+       "mp": "Wǒ xiǎng chī bāozi.",
+       "prefix": [
+        "我想吃",
+        "想吃"
+       ],
+       "acc": [
+        "我想吃包子",
+        "我想吃米饭",
+        "我想吃面条儿",
+        "我想吃饺子"
+       ],
+       "ex": "Trả lời: 我想吃 + món ăn。",
+       "au": "media/x2/sk/a4ff083c9e.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "我有一个妹妹，你呢？",
+       "p": "Wǒ yǒu yí gè mèimei, nǐ ne?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "我有一个妹妹，你呢？",
+         "p": "Wǒ yǒu yí gè mèimei, nǐ ne?",
+         "au": "media/x2/sk/df8a2a201a.mp3"
+        }
+       ],
+       "model": "我也有一个妹妹。/ 我没有妹妹。",
+       "mp": "Wǒ yě yǒu yí gè mèimei. / Wǒ méiyǒu mèimei.",
+       "prefix": [
+        "我也有",
+        "我有",
+        "我没有"
+       ],
+       "acc": [
+        "我也有一个妹妹",
+        "我没有妹妹"
+       ],
+       "ex": "……，你呢？: hỏi lại câu vừa nói.",
+       "au": "media/x2/sk/df8a2a201a.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你会做饭吗？",
+       "p": "Nǐ huì zuò fàn ma?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你会做饭吗？",
+         "p": "Nǐ huì zuò fàn ma?",
+         "au": "media/x2/sk/46280a3fa9.mp3"
+        }
+       ],
+       "model": "我会做饭。/ 我不会做饭。",
+       "mp": "Wǒ huì zuò fàn. / Wǒ bú huì zuò fàn.",
+       "prefix": [
+        "我会",
+        "我不会",
+        "会",
+        "不会"
+       ],
+       "acc": [
+        "我会做饭",
+        "我不会做饭"
+       ],
+       "ex": "Biết: 我会做饭。Không biết: 我不会做饭。",
+       "au": "media/x2/sk/46280a3fa9.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你去超市买什么？",
+       "p": "Nǐ qù chāoshì mǎi shénme?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你去超市买什么？",
+         "p": "Nǐ qù chāoshì mǎi shénme?",
+         "au": "media/x2/sk/7139a8672d.mp3"
+        }
+       ],
+       "model": "我想买些牛奶。",
+       "mp": "Wǒ xiǎng mǎi xiē niúnǎi.",
+       "prefix": [
+        "我想买",
+        "我买",
+        "买"
+       ],
+       "acc": [
+        "我想买些牛奶",
+        "我想买一些东西",
+        "我买牛奶"
+       ],
+       "ex": "Trả lời: 我想买 + đồ vật。",
+       "au": "media/x2/sk/7139a8672d.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/4/eb9b424c21.webp",
+        "alt": ""
+       },
+       "model": "他们家有三口人。",
+       "mp": "Tāmen jiā yǒu sān kǒu rén.",
+       "keys": [
+        [
+         "三口人",
+         "三个人"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "他们家有三口人。",
+         "p": "Tāmen jiā yǒu sān kǒu rén.",
+         "au": "media/x2/sk/69cfd67007.mp3"
+        }
+       ],
+       "au": "media/x2/sk/69cfd67007.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/5/mt-2.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "model": "杨同乐会做饭。",
+       "mp": "Yáng Tónglè huì zuò fàn.",
+       "keys": [
+        [
+         "会"
+        ],
+        [
+         "做饭",
+         "做菜"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "杨同乐会做饭。",
+         "p": "Yáng Tónglè huì zuò fàn.",
+         "au": "media/x2/sk/7c873648d3.mp3"
+        }
+       ],
+       "au": "media/x2/sk/7c873648d3.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/6/mt-2.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "model": "我想去超市买东西。",
+       "mp": "Wǒ xiǎng qù chāoshì mǎi dōngxi.",
+       "keys": [
+        [
+         "超市"
+        ],
+        [
+         "买"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "我想去超市买东西。",
+         "p": "Wǒ xiǎng qù chāoshì mǎi dōngxi.",
+         "au": "media/x2/sk/e32e7995fb.mp3"
+        }
+       ],
+       "au": "media/x2/sk/e32e7995fb.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "bai"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "儿子",
+        "孩子",
+        "女儿",
+        "妹妹"
+       ],
+       "ans": 1,
+       "ex": "孩子 háizi: con, đứa trẻ.",
+       "q": "Chữ Hán của: háizi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "休息",
+        "下班",
+        "喜欢",
+        "星期"
+       ],
+       "ans": 0,
+       "ex": "休息 xiūxi: nghỉ ngơi.",
+       "q": "Chữ Hán của: xiūxi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "手机",
+        "电话",
+        "电脑",
+        "东西"
+       ],
+       "ans": 0,
+       "ex": "手机 shǒujī: điện thoại di động.",
+       "q": "Chữ Hán của: shǒujī"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "女儿",
+        "妈妈",
+        "儿子",
+        "姐姐"
+       ],
+       "ans": 0,
+       "ex": "女儿 nǚ'ér: con gái.",
+       "q": "Chữ Hán của: nǚ'ér"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "孩子",
+        "面条儿",
+        "饺子",
+        "儿子"
+       ],
+       "ans": 2,
+       "ex": "饺子 jiǎozi: sủi cảo.",
+       "q": "Chữ Hán của: jiǎozi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "出租车",
+        "晚饭",
+        "超市",
+        "米饭"
+       ],
+       "ans": 2,
+       "ex": "超市 chāoshì: siêu thị.",
+       "q": "Chữ Hán của: chāoshì"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "口",
+        "个",
+        "几",
+        "岁"
+       ],
+       "ans": 2,
+       "ex": "几 jǐ: mấy.",
+       "q": "Chữ Hán của: jǐ"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "休息",
+        "喜欢",
+        "好看",
+        "下班"
+       ],
+       "ans": 1,
+       "ex": "喜欢 xǐhuan: thích.",
+       "q": "Chữ Hán của: xǐhuan"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "什么",
+        "怎么",
+        "多少",
+        "哪儿"
+       ],
+       "ans": 1,
+       "ex": "怎么 zěnme: bằng cách nào.",
+       "q": "Chữ Hán của: zěnme"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Bật/tắt phiên âm và nghĩa; nghe mẫu rồi tự đọc từng câu.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "我们的星期六",
+       "lines": [
+        {
+         "s": "bai",
+         "t": "明天是星期六，我和姐姐休息。",
+         "p": "Míngtiān shì xīngqīliù, wǒ hé jiějie xiūxi.",
+         "vi": "Ngày mai là thứ Bảy, tôi và chị gái được nghỉ.",
+         "au": "media/x2/sk/ce5401b8eb.mp3"
+        },
+        {
+         "s": "bai",
+         "t": "我们想去超市买东西。",
+         "p": "Wǒmen xiǎng qù chāoshì mǎi dōngxi.",
+         "vi": "Chúng tôi muốn đi siêu thị mua đồ.",
+         "au": "media/x2/sk/3f6f21f75e.mp3"
+        },
+        {
+         "s": "bai",
+         "t": "姐姐想买些牛奶，我想买一个新手机。",
+         "p": "Jiějie xiǎng mǎi xiē niúnǎi, wǒ xiǎng mǎi yí gè xīn shǒujī.",
+         "vi": "Chị gái muốn mua ít sữa, tôi muốn mua một chiếc điện thoại mới.",
+         "au": "media/x2/sk/b5d740533a.mp3"
+        },
+        {
+         "s": "bai",
+         "t": "我们坐出租车去超市。",
+         "p": "Wǒmen zuò chūzūchē qù chāoshì.",
+         "vi": "Chúng tôi đi taxi đến siêu thị.",
+         "au": "media/x2/sk/e0ce8082e9.mp3"
+        },
+        {
+         "s": "bai",
+         "t": "超市那边是西安饭店，",
+         "p": "Chāoshì nàbiān shì Xī'ān Fàndiàn,",
+         "vi": "Bên kia siêu thị là nhà hàng Tây An,",
+         "au": "media/x2/sk/3a2d3f377d.mp3"
+        },
+        {
+         "s": "bai",
+         "t": "那边的包子非常好吃。",
+         "p": "Nàbiān de bāozi fēicháng hǎochī.",
+         "vi": "bánh bao ở đó rất ngon.",
+         "au": "media/x2/sk/3aeb6d2fca.mp3"
+        },
+        {
+         "s": "bai",
+         "t": "姐姐想吃包子，我不想吃包子，我想吃米饭。",
+         "p": "Jiějie xiǎng chī bāozi, wǒ bù xiǎng chī bāozi, wǒ xiǎng chī mǐfàn.",
+         "vi": "Chị muốn ăn bánh bao, tôi không muốn ăn bánh bao, tôi muốn ăn cơm.",
+         "au": "media/x2/sk/2733c91bd3.mp3"
+        }
+       ],
+       "au": "media/x2/sk/dc9f6b802d6.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn đáp án",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "明天是星期天。",
+       "p": "Míngtiān shì xīngqītiān.",
+       "ans": false,
+       "ex": "明天是星期六 — thứ Bảy, không phải Chủ nhật."
+      },
+      {
+       "type": "rtf",
+       "zh": "姐姐想买牛奶。",
+       "p": "Jiějie xiǎng mǎi niúnǎi.",
+       "ans": true,
+       "ex": "姐姐想买些牛奶."
+      },
+      {
+       "type": "rtf",
+       "zh": "她们坐出租车去超市。",
+       "p": "Tāmen zuò chūzūchē qù chāoshì.",
+       "ans": true,
+       "ex": "我们坐出租车去超市."
+      },
+      {
+       "type": "rtf",
+       "zh": "“我”想吃包子。",
+       "p": "“Wǒ” xiǎng chī bāozi.",
+       "ans": false,
+       "ex": "我不想吃包子，我想吃米饭."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "今天几号？",
+         "今天八号。"
+        ],
+        [
+         "今天星期几？",
+         "今天星期一。"
+        ],
+        [
+         "你会做饭吗？",
+         "我不会。"
+        ],
+        [
+         "这是你的新电脑吗？",
+         "是的。"
+        ]
+       ],
+       "pp": [
+        [
+         "Jīntiān jǐ hào?",
+         "Jīntiān bā hào."
+        ],
+        [
+         "Jīntiān xīngqī jǐ?",
+         "Jīntiān xīngqīyī."
+        ],
+        [
+         "Nǐ huì zuò fàn ma?",
+         "Wǒ bú huì."
+        ],
+        [
+         "Zhè shì nǐ de xīn diànnǎo ma?",
+         "Shì de."
+        ]
+       ],
+       "ex": "几号 → số + 号; 星期几 → 星期 + số; 会……吗 → 会/不会; 是……吗 → 是的."
+      },
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你的手机号是多少？",
+         "13552721160。"
+        ],
+        [
+         "明天你去哪儿？",
+         "我去超市。"
+        ],
+        [
+         "你想吃什么？",
+         "我想吃米饭。"
+        ],
+        [
+         "我们怎么去？",
+         "坐出租车去。"
+        ]
+       ],
+       "pp": [
+        [
+         "Nǐ de shǒujīhào shì duōshao?",
+         "Yāo sān wǔ wǔ èr qī èr yāo yāo liù líng."
+        ],
+        [
+         "Míngtiān nǐ qù nǎr?",
+         "Wǒ qù chāoshì."
+        ],
+        [
+         "Nǐ xiǎng chī shénme?",
+         "Wǒ xiǎng chī mǐfàn."
+        ],
+        [
+         "Wǒmen zěnme qù?",
+         "Zuò chūzūchē qù."
+        ]
+       ],
+       "ex": "多少 → số; 哪儿 → nơi chốn; 什么 → đồ vật/món; 怎么 → cách thức."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "几",
+       "p": "jǐ",
+       "vi": "mấy"
+      },
+      {
+       "type": "stroke",
+       "ch": "口",
+       "p": "kǒu",
+       "vi": "khẩu (người)"
+      },
+      {
+       "type": "stroke",
+       "ch": "日",
+       "p": "rì",
+       "vi": "ngày"
+      },
+      {
+       "type": "stroke",
+       "ch": "休",
+       "p": "xiū",
+       "vi": "nghỉ (休息)"
+      },
+      {
+       "type": "stroke",
+       "ch": "去",
+       "p": "qù",
+       "vi": "đi"
+      },
+      {
+       "type": "stroke",
+       "ch": "买",
+       "p": "mǎi",
+       "vi": "mua"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "有",
+        "我",
+        "两个",
+        "哥哥"
+       ],
+       "ans": "我有两个哥哥",
+       "ap": "Wǒ yǒu liǎng gè gēge.",
+       "ex": "Chủ ngữ + 有 + số + lượng từ + danh từ.",
+       "as": "我有两个哥哥。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "家",
+        "你",
+        "几口人",
+        "有"
+       ],
+       "ans": "你家有几口人",
+       "ap": "Nǐ jiā yǒu jǐ kǒu rén?",
+       "ex": "Hỏi số người trong nhà: 几口人.",
+       "as": "你家有几口人？"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "今天",
+        "九月",
+        "八号"
+       ],
+       "ans": "今天九月八号",
+       "ap": "Jīntiān jiǔ yuè bā hào.",
+       "ex": "Tháng trước, ngày sau.",
+       "as": "今天九月八号。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "会",
+        "我",
+        "做饭",
+        "不"
+       ],
+       "ans": "我不会做饭",
+       "ap": "Wǒ bú huì zuò fàn.",
+       "ex": "不 đứng trước 会.",
+       "as": "我不会做饭。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "去",
+        "你",
+        "哪儿",
+        "明天"
+       ],
+       "ans": "明天你去哪儿",
+       "ap": "Míngtiān nǐ qù nǎr?",
+       "ex": "Thời gian đứng đầu câu hoặc sau chủ ngữ.",
+       "as": "明天你去哪儿？",
+       "alt": [
+        "你明天去哪儿"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "买",
+        "想",
+        "我",
+        "牛奶"
+       ],
+       "ans": "我想买牛奶",
+       "ap": "Wǒ xiǎng mǎi niúnǎi.",
+       "ex": "S + 想 + V + O.",
+       "as": "我想买牛奶。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Nhà tôi có năm người.",
+       "model": "我家有五口人。",
+       "mp": "Wǒ jiā yǒu wǔ kǒu rén.",
+       "keys": [
+        [
+         "我家"
+        ],
+        [
+         "五口人"
+        ]
+       ],
+       "ex": "Dùng lượng từ 口 cho người trong nhà."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi không có em gái.",
+       "model": "我没有妹妹。",
+       "mp": "Wǒ méiyǒu mèimei.",
+       "keys": [
+        [
+         "没有",
+         "没"
+        ],
+        [
+         "妹妹"
+        ]
+       ],
+       "ex": "Không nói 不有.",
+       "forbid": [
+        "不有"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Hôm nay là thứ Hai.",
+       "model": "今天星期一。",
+       "mp": "Jīntiān xīngqīyī.",
+       "keys": [
+        [
+         "今天"
+        ],
+        [
+         "星期一"
+        ]
+       ],
+       "ex": "Câu vị ngữ danh từ: 今天(是)星期一。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Hôm nay ngày 1 tháng 10.",
+       "model": "今天十月一号。",
+       "mp": "Jīntiān shí yuè yī hào.",
+       "keys": [
+        [
+         "今天"
+        ],
+        [
+         "十月",
+         "10月"
+        ],
+        [
+         "一号",
+         "1号",
+         "一日",
+         "1日"
+        ]
+       ],
+       "ex": "Tháng trước, ngày sau."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Ngày mai bạn đi đâu?",
+       "model": "明天你去哪儿？",
+       "mp": "Míngtiān nǐ qù nǎr?",
+       "keys": [
+        [
+         "明天"
+        ],
+        [
+         "去"
+        ],
+        [
+         "哪儿"
+        ]
+       ],
+       "ex": "Hỏi nơi chốn: 去哪儿."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi không muốn ăn cơm.",
+       "model": "我不想吃米饭。",
+       "mp": "Wǒ bù xiǎng chī mǐfàn.",
+       "keys": [
+        [
+         "不想"
+        ],
+        [
+         "吃"
+        ],
+        [
+         "米饭"
+        ]
+       ],
+       "ex": "不 đứng trước 想.",
+       "forbid": [
+        "想不吃"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 15,
+   "minutes": 8
+  },
+  "on-co": {
+   "cast": [
+    "li"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ngữ pháp Bài 4",
+     "k": "Ngữ pháp Bài 4",
+     "go": "Cẩm Nang Bài 4",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "口",
+        "个",
+        "岁"
+       ],
+       "ans": 1,
+       "ex": "Lượng từ chung: 个.",
+       "op": [
+        "kǒu",
+        "gè",
+        "suì"
+       ],
+       "zh": "我有两＿＿哥哥。",
+       "qp": "Wǒ yǒu liǎng ＿＿ gēge."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "没",
+        "不",
+        "还"
+       ],
+       "ans": 0,
+       "ex": "Phủ định của 有: 没有.",
+       "op": [
+        "méi",
+        "bù",
+        "hái"
+       ],
+       "zh": "我＿＿有妹妹。",
+       "qp": "Wǒ ＿＿ yǒu mèimei."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "吗",
+        "的",
+        "呢"
+       ],
+       "ans": 2,
+       "ex": "……，你呢？: còn bạn thì sao?",
+       "op": [
+        "ma",
+        "de",
+        "ne"
+       ],
+       "zh": "我二十岁，你＿＿？",
+       "qp": "Wǒ èrshí suì, nǐ ＿＿?"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ngữ pháp Bài 5",
+     "k": "Ngữ pháp Bài 5",
+     "go": "Cẩm Nang Bài 5",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "是",
+        "有",
+        "会"
+       ],
+       "ans": 2,
+       "ex": "会 + V: biết làm gì.",
+       "op": [
+        "shì",
+        "yǒu",
+        "huì"
+       ],
+       "zh": "妈妈＿＿做饺子。",
+       "qp": "Māma ＿＿ zuò jiǎozi."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "几号",
+        "多大",
+        "几岁"
+       ],
+       "ans": 0,
+       "ex": "Hỏi ngày: 几号？",
+       "op": [
+        "jǐ hào",
+        "duō dà",
+        "jǐ suì"
+       ],
+       "zh": "A：今天＿＿？　B：八号。",
+       "qp": "A: Jīntiān ＿＿? B: Bā hào."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "工作吗",
+        "工作",
+        "休息的"
+       ],
+       "ans": 1,
+       "ex": "Chủ nhật không làm việc.",
+       "op": [
+        "gōngzuò ma",
+        "gōngzuò",
+        "xiūxi de"
+       ],
+       "zh": "今天星期天，我不＿＿。",
+       "qp": "Jīntiān xīngqītiān, wǒ bù ＿＿."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ngữ pháp Bài 6",
+     "k": "Ngữ pháp Bài 6",
+     "go": "Cẩm Nang Bài 6",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "什么",
+        "怎么",
+        "哪儿"
+       ],
+       "ans": 1,
+       "ex": "怎么 + V: bằng cách nào.",
+       "op": [
+        "shénme",
+        "zěnme",
+        "nǎr"
+       ],
+       "zh": "你＿＿去超市？—— 坐出租车。",
+       "qp": "Nǐ ＿＿ qù chāoshì? —— Zuò chūzūchē."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "想去超市",
+        "去超市想",
+        "超市想去"
+       ],
+       "ans": 0,
+       "ex": "想 + 去 + nơi chốn + V.",
+       "op": [
+        "xiǎng qù chāoshì",
+        "qù chāoshì xiǎng",
+        "chāoshì xiǎng qù"
+       ],
+       "zh": "我＿＿买牛奶。",
+       "qp": "Wǒ ＿＿ mǎi niúnǎi."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "谁",
+        "怎么",
+        "哪儿"
+       ],
+       "ans": 2,
+       "ex": "Hỏi nơi chốn: 哪儿.",
+       "op": [
+        "shéi",
+        "zěnme",
+        "nǎr"
+       ],
+       "zh": "你去＿＿？—— 我去超市。",
+       "qp": "Nǐ qù ＿＿? —— Wǒ qù chāoshì."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "有",
+        "她",
+        "二十个",
+        "学生"
+       ],
+       "ans": "她有二十个学生",
+       "ap": "Tā yǒu èrshí gè xuésheng.",
+       "ex": "Chủ ngữ + 有 + số + 个 + danh từ.",
+       "as": "她有二十个学生。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "孩子",
+        "我",
+        "两个",
+        "有"
+       ],
+       "ans": "我有两个孩子",
+       "ap": "Wǒ yǒu liǎng gè háizi.",
+       "ex": "两个孩子: hai đứa con.",
+       "as": "我有两个孩子。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "星期三",
+        "今天",
+        "十月一号"
+       ],
+       "ans": "今天十月一号星期三",
+       "ap": "Jīntiān shí yuè yī hào, xīngqīsān.",
+       "ex": "Tháng → ngày → thứ.",
+       "as": "今天十月一号，星期三。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "会",
+        "她",
+        "饺子",
+        "做"
+       ],
+       "ans": "她会做饺子",
+       "ap": "Tā huì zuò jiǎozi.",
+       "ex": "S + 会 + V + O.",
+       "as": "她会做饺子。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "想",
+        "星期天",
+        "我",
+        "休息"
+       ],
+       "ans": "星期天我想休息",
+       "ap": "Xīngqītiān wǒ xiǎng xiūxi.",
+       "ex": "Thời gian + S + 想 + V.",
+       "as": "星期天我想休息。",
+       "alt": [
+        "我星期天想休息"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "会",
+        "饺子",
+        "妈妈",
+        "做"
+       ],
+       "ans": "妈妈会做饺子",
+       "ap": "Māma huì zuò jiǎozi.",
+       "ex": "S + 会 + V + O.",
+       "as": "妈妈会做饺子。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "k": "Hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "今天几月几号？",
+         "十月一号。"
+        ],
+        [
+         "你会做什么？",
+         "我会做面条儿。"
+        ],
+        [
+         "同乐，下班吗？",
+         "下班。"
+        ],
+        [
+         "你的电脑真好看！",
+         "我也很喜欢它。"
+        ]
+       ],
+       "pp": [
+        [
+         "Jīntiān jǐ yuè jǐ hào?",
+         "Shí yuè yī hào."
+        ],
+        [
+         "Nǐ huì zuò shénme?",
+         "Wǒ huì zuò miàntiáor."
+        ],
+        [
+         "Tónglè, xiàbān ma?",
+         "Xiàbān."
+        ],
+        [
+         "Nǐ de diànnǎo zhēn hǎokàn!",
+         "Wǒ yě hěn xǐhuan tā."
+        ]
+       ],
+       "ex": "几月几号 / 会做什么 / 下班吗 / khen → đáp."
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "yang",
+    "wyx",
+    "chen"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "妈妈",
+       "pic": {
+        "img": "media/4/58f8ae0928.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "妈妈 māma: mẹ.",
+       "au": "media/4/w-mama.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "电脑",
+       "pic": {
+        "img": "media/5/ws-diannao.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "电脑 diànnǎo: máy tính.",
+       "au": "media/5/w-diannao.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "手机",
+       "pic": {
+        "img": "media/6/ws-shouji.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "手机 shǒujī: điện thoại di động.",
+       "au": "media/6/w-shouji.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "哥哥",
+       "pic": {
+        "img": "media/4/22273fd41d.webp",
+        "fit": 1,
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 哥哥 (anh trai); ảnh là 妹妹 (em gái).",
+       "au": "media/4/w-gege.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "饺子",
+       "pic": {
+        "img": "media/5/h-miantiaor.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 饺子 (sủi cảo); ảnh là 面条儿 (mì).",
+       "au": "media/5/w-jiaozi.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "包子",
+       "pic": {
+        "img": "media/6/h-mifan.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 包子 (bánh bao); ảnh là 米饭 (cơm).",
+       "au": "media/6/w-baozi.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "yang",
+         "t": "我有一个哥哥。",
+         "p": "Wǒ yǒu yí gè gēge.",
+         "au": "media/x2/sk/ee347c5dfe.mp3"
+        }
+       ],
+       "zh": "我有一个哥哥。",
+       "p": "Wǒ yǒu yí gè gēge.",
+       "opts": [
+        {
+         "img": "media/4/8da7ef9a8f.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/4/22273fd41d.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/4/b3dcceaf6c.webp",
+         "fit": 1,
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "哥哥 gēge: anh trai.",
+       "au": "media/x2/sk/ee347c5dfe.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "这是我女儿。",
+         "p": "Zhè shì wǒ nǚ'ér.",
+         "au": "media/x2/sk/45be815288.mp3"
+        }
+       ],
+       "zh": "这是我女儿。",
+       "p": "Zhè shì wǒ nǚ'ér.",
+       "opts": [
+        {
+         "img": "media/4/5f69daa337.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/9fe90f377f.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/7b49bcfac7.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "女儿 nǚ'ér: con gái.",
+       "au": "media/x2/sk/45be815288.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "yang",
+         "t": "我会做一些菜。",
+         "p": "Wǒ huì zuò yìxiē cài.",
+         "au": "media/x2/sk/72a0f681c5.mp3"
+        }
+       ],
+       "zh": "我会做一些菜。",
+       "p": "Wǒ huì zuò yìxiē cài.",
+       "opts": [
+        {
+         "img": "media/5/h-diannao.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-cai.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-xiuxi.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "菜 cài: món ăn.",
+       "au": "media/x2/sk/72a0f681c5.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "今天星期日。",
+         "p": "Jīntiān xīngqīrì.",
+         "au": "media/x2/sk/f1e8f2e943.mp3"
+        }
+       ],
+       "zh": "今天星期日。",
+       "p": "Jīntiān xīngqīrì.",
+       "opts": [
+        {
+         "img": "media/5/h-xingqiri.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/ws-xingqiyi.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-xiaban.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "星期日: Chủ nhật (SUNDAY).",
+       "au": "media/x2/sk/f1e8f2e943.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wyx",
+         "t": "星期天我们去吃晚饭。",
+         "p": "Xīngqītiān wǒmen qù chī wǎnfàn.",
+         "au": "media/x2/sk/e6014479dc.mp3"
+        }
+       ],
+       "zh": "星期天我们去吃晚饭。",
+       "p": "Xīngqītiān wǒmen qù chī wǎnfàn.",
+       "opts": [
+        {
+         "img": "media/6/ws-shouji.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/6/ws-wanfan.webp",
+         "fit": 1,
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-niunai.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "晚饭: bữa tối.",
+       "au": "media/x2/sk/e6014479dc.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "chen",
+         "t": "这是我的新手机。",
+         "p": "Zhè shì wǒ de xīn shǒujī.",
+         "au": "media/x2/sk/93b961f8ea.mp3"
+        }
+       ],
+       "zh": "这是我的新手机。",
+       "p": "Zhè shì wǒ de xīn shǒujī.",
+       "opts": [
+        {
+         "img": "media/6/h-dianhua.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-baozi.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-shouji.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "手机: điện thoại di động.",
+       "au": "media/x2/sk/93b961f8ea.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn câu đáp lại",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "我家有四口人。",
+        "我有两个哥哥。",
+        "他今年五岁。"
+       ],
+       "ans": 0,
+       "ex": "你家有几口人？→ 我家有……口人。",
+       "op": [
+        "Wǒ jiā yǒu sì kǒu rén.",
+        "Wǒ yǒu liǎng gè gēge.",
+        "Tā jīnnián wǔ suì."
+       ],
+       "au": "media/4/k2-3.mp3",
+       "al": "Nghe câu hỏi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我会做。",
+        "今天9月8号。",
+        "下班。"
+       ],
+       "ans": 1,
+       "ex": "今天几号？→ 今天9月8号。",
+       "op": [
+        "Wǒ huì zuò.",
+        "Jīntiān jiǔ yuè bā hào.",
+        "Xiàbān."
+       ],
+       "au": "media/5/k1-1.mp3",
+       "al": "Nghe câu hỏi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "好的。",
+        "我想去超市买东西。",
+        "坐出租车去。"
+       ],
+       "ans": 1,
+       "ex": "明天你去哪儿？→ 我想去超市买东西。",
+       "op": [
+        "Hǎo de.",
+        "Wǒ xiǎng qù chāoshì mǎi dōngxi.",
+        "Zuò chūzūchē qù."
+       ],
+       "au": "media/6/k2-1.mp3",
+       "al": "Nghe câu hỏi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "她有二十个学生。",
+        "他今年五岁。",
+        "我没有哥哥。"
+       ],
+       "ans": 1,
+       "ex": "您儿子几岁？→ 他今年五岁。",
+       "op": [
+        "Tā yǒu èrshí gè xuésheng.",
+        "Tā jīnnián wǔ suì.",
+        "Wǒ méiyǒu gēge."
+       ],
+       "au": "media/4/k3-3.mp3",
+       "al": "Nghe câu hỏi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "星期日。",
+        "是的。",
+        "我会做。"
+       ],
+       "ans": 2,
+       "ex": "你会做饭吗？→ 我会做。",
+       "op": [
+        "Xīngqīrì.",
+        "Shì de.",
+        "Wǒ huì zuò."
+       ],
+       "au": "media/5/k2-1.mp3",
+       "al": "Nghe câu hỏi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我想买些牛奶。",
+        "星期天。",
+        "我想吃包子。"
+       ],
+       "ans": 0,
+       "ex": "你去超市买什么？→ 我想买些牛奶。",
+       "op": [
+        "Wǒ xiǎng mǎi xiē niúnǎi.",
+        "Xīngqītiān.",
+        "Wǒ xiǎng chī bāozi."
+       ],
+       "au": "media/6/k2-3.mp3",
+       "al": "Nghe câu hỏi"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "岁",
+        "家",
+        "口"
+       ],
+       "ans": 0,
+       "ex": "岁 suì: tuổi (bánh sinh nhật).",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "suì",
+        "jiā",
+        "kǒu"
+       ],
+       "pic": {
+        "img": "media/4/1b57103f1b.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "妈妈",
+        "爸爸",
+        "女儿"
+       ],
+       "ans": 1,
+       "ex": "爸爸 bàba: bố.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "māma",
+        "bàba",
+        "nǚ'ér"
+       ],
+       "pic": {
+        "img": "media/4/66ab44e809.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "下班",
+        "休息",
+        "做饭"
+       ],
+       "ans": 0,
+       "ex": "下班 xiàbān: tan làm.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "xiàbān",
+        "xiūxi",
+        "zuò fàn"
+       ],
+       "pic": {
+        "img": "media/5/h-xiaban.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "菜",
+        "饺子",
+        "面条儿"
+       ],
+       "ans": 2,
+       "ex": "面条儿 miàntiáor: mì.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "cài",
+        "jiǎozi",
+        "miàntiáor"
+       ],
+       "pic": {
+        "img": "media/5/h-miantiaor.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "吃",
+        "买",
+        "坐"
+       ],
+       "ans": 0,
+       "ex": "吃 chī: ăn.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "chī",
+        "mǎi",
+        "zuò"
+       ],
+       "pic": {
+        "img": "media/6/h-chi.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "手机",
+        "超市",
+        "电话"
+       ],
+       "ans": 2,
+       "ex": "电话 diànhuà: điện thoại bàn.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "shǒujī",
+        "chāoshì",
+        "diànhuà"
+       ],
+       "pic": {
+        "img": "media/6/h-dianhua.webp",
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "两",
+        "二",
+        "几"
+       ],
+       "ans": 0,
+       "ex": "Trước lượng từ 个 dùng 两.",
+       "op": [
+        "liǎng",
+        "èr",
+        "jǐ"
+       ],
+       "zh": "我有＿＿个孩子。",
+       "qp": "Wǒ yǒu ＿＿ gè háizi."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "几",
+        "号",
+        "星期"
+       ],
+       "ans": 2,
+       "ex": "星期 + 几: thứ mấy.",
+       "op": [
+        "jǐ",
+        "hào",
+        "xīngqī"
+       ],
+       "zh": "今天＿＿几？",
+       "qp": "Jīntiān ＿＿ jǐ?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "哪儿",
+        "怎么",
+        "多少"
+       ],
+       "ans": 0,
+       "ex": "去 + 哪儿: đi đâu.",
+       "op": [
+        "nǎr",
+        "zěnme",
+        "duōshao"
+       ],
+       "zh": "明天你去＿＿？",
+       "qp": "Míngtiān nǐ qù ＿＿?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "多",
+        "几",
+        "呢"
+       ],
+       "ans": 0,
+       "ex": "Hỏi tuổi người lớn: 多大.",
+       "op": [
+        "duō",
+        "jǐ",
+        "ne"
+       ],
+       "zh": "你妈妈今年＿＿大？",
+       "qp": "Nǐ māma jīnnián ＿＿ dà?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "会",
+        "是",
+        "有"
+       ],
+       "ans": 0,
+       "ex": "会 + V: biết làm gì.",
+       "op": [
+        "huì",
+        "shì",
+        "yǒu"
+       ],
+       "zh": "你＿＿做饺子吗？",
+       "qp": "Nǐ ＿＿ zuò jiǎozi ma?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "坐",
+        "吃",
+        "想"
+       ],
+       "ans": 2,
+       "ex": "想 + V: muốn làm gì.",
+       "op": [
+        "zuò",
+        "chī",
+        "xiǎng"
+       ],
+       "zh": "我＿＿去超市买东西。",
+       "qp": "Wǒ ＿＿ qù chāoshì mǎi dōngxi."
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "星期天我们去哪儿吃晚饭？",
+         "我还想去西安饭店。"
+        ],
+        [
+         "你去超市买什么？",
+         "我想买些牛奶。"
+        ],
+        [
+         "我们怎么去？",
+         "坐出租车去。"
+        ],
+        [
+         "家月，你的手机号是多少？",
+         "我的手机号是601493190。"
+        ]
+       ],
+       "pp": [
+        [
+         "Xīngqītiān wǒmen qù nǎr chī wǎnfàn?",
+         "Wǒ hái xiǎng qù Xī'ān Fàndiàn."
+        ],
+        [
+         "Nǐ qù chāoshì mǎi shénme?",
+         "Wǒ xiǎng mǎi xiē niúnǎi."
+        ],
+        [
+         "Wǒmen zěnme qù?",
+         "Zuò chūzūchē qù."
+        ],
+        [
+         "Jiāyuè, nǐ de shǒujīhào shì duōshao?",
+         "Wǒ de shǒujīhào shì liù líng yāo sì jiǔ sān yāo jiǔ líng."
+        ]
+       ],
+       "ex": "哪儿 → nơi chốn; 什么 → đồ vật; 怎么 → cách thức; 多少 → con số."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "note": "Sắp xếp thẻ thành câu.",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "口人",
+        "我家",
+        "五",
+        "有"
+       ],
+       "ans": "我家有五口人",
+       "ap": "Wǒ jiā yǒu wǔ kǒu rén.",
+       "ex": "Nhà + 有 + số + 口人.",
+       "as": "我家有五口人。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "休息",
+        "今天",
+        "我"
+       ],
+       "ans": "今天我休息",
+       "ap": "Jīntiān wǒ xiūxi.",
+       "ex": "Thời gian + chủ ngữ + động từ.",
+       "as": "今天我休息。",
+       "alt": [
+        "我今天休息"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "买",
+        "我们",
+        "去",
+        "超市",
+        "东西"
+       ],
+       "ans": "我们去超市买东西",
+       "ap": "Wǒmen qù chāoshì mǎi dōngxi.",
+       "ex": "Câu liên động.",
+       "as": "我们去超市买东西。"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

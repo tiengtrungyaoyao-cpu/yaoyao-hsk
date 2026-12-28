@@ -1,0 +1,1627 @@
+{
+ "lesson": "x4",
+ "title": "学习小结四 · Tổng kết 4 · Bài 10–12",
+ "giangDuong": {
+  "source": "tổng hợp Bài 10–12",
+  "slides": "slides-x4.json"
+ },
+ "vocab": [
+  {
+   "h": "杯子",
+   "p": "bēizi",
+   "m": "cốc, ly",
+   "a": "media/10/w-beizi.mp3"
+  },
+  {
+   "h": "售货员",
+   "p": "shòuhuòyuán",
+   "m": "nhân viên bán hàng",
+   "a": "media/10/w-shouhuoyuan.mp3"
+  },
+  {
+   "h": "这边",
+   "p": "zhèbiān",
+   "m": "bên này, phía này",
+   "a": "media/10/w-zhebian.mp3"
+  },
+  {
+   "h": "钱",
+   "p": "qián",
+   "m": "tiền",
+   "a": "media/10/w-qian.mp3"
+  },
+  {
+   "h": "这些",
+   "p": "zhèxiē",
+   "m": "những cái này",
+   "a": "media/10/w-zhexie.mp3"
+  },
+  {
+   "h": "块",
+   "p": "kuài",
+   "m": "đồng (đơn vị tiền tệ, khẩu ngữ)",
+   "a": "media/10/w-kuai.mp3"
+  },
+  {
+   "h": "那些",
+   "p": "nàxiē",
+   "m": "những cái kia",
+   "a": "media/10/w-naxie.mp3"
+  },
+  {
+   "h": "这儿",
+   "p": "zhèr",
+   "m": "ở đây, chỗ này",
+   "a": "media/10/w-zher.mp3"
+  },
+  {
+   "h": "水果",
+   "p": "shuǐguǒ",
+   "m": "hoa quả, trái cây",
+   "a": "media/10/w-shuiguo.mp3"
+  },
+  {
+   "h": "少",
+   "p": "shǎo",
+   "m": "ít",
+   "a": "media/10/w-shao.mp3"
+  },
+  {
+   "h": "斤",
+   "p": "jīn",
+   "m": "cân (= 0,5 kg)",
+   "a": "media/10/w-jin.mp3"
+  },
+  {
+   "h": "苹果",
+   "p": "píngguǒ",
+   "m": "táo",
+   "a": "media/10/w-pingguo.mp3"
+  },
+  {
+   "h": "便宜",
+   "p": "piányi",
+   "m": "rẻ",
+   "a": "media/10/w-pianyi.mp3"
+  },
+  {
+   "h": "商店",
+   "p": "shāngdiàn",
+   "m": "cửa hàng",
+   "a": "media/10/w-shangdian.mp3"
+  },
+  {
+   "h": "衣服",
+   "p": "yīfu",
+   "m": "quần áo",
+   "a": "media/10/w-yifu.mp3"
+  },
+  {
+   "h": "件",
+   "p": "jiàn",
+   "m": "chiếc, cái (lượng từ: quần áo)",
+   "a": "media/10/w-jian.mp3"
+  },
+  {
+   "h": "元",
+   "p": "yuán",
+   "m": "đồng (nhân dân tệ, viết)",
+   "a": "media/10/w-yuan.mp3"
+  },
+  {
+   "h": "怎么样",
+   "p": "zěnmeyàng",
+   "m": "thế nào, như thế nào",
+   "a": "media/10/w-zenmeyang.mp3"
+  },
+  {
+   "h": "贵",
+   "p": "guì",
+   "m": "đắt",
+   "a": "media/10/w-gui.mp3"
+  },
+  {
+   "h": "穿",
+   "p": "chuān",
+   "m": "mặc",
+   "a": "media/10/w-chuan.mp3"
+  },
+  {
+   "h": "女",
+   "p": "nǚ",
+   "m": "nữ, con gái",
+   "a": "media/10/w-nv.mp3"
+  },
+  {
+   "h": "男",
+   "p": "nán",
+   "m": "nam, con trai",
+   "a": "media/10/w-nan.mp3"
+  },
+  {
+   "h": "那儿",
+   "p": "nàr",
+   "m": "ở kia, chỗ đó",
+   "a": "media/10/w-nar.mp3"
+  },
+  {
+   "h": "时候",
+   "p": "shíhou",
+   "m": "lúc, khi",
+   "a": "media/11/w-shihou.mp3"
+  },
+  {
+   "h": "饭店",
+   "p": "fàndiàn",
+   "m": "nhà hàng, khách sạn",
+   "a": "media/11/w-fandian.mp3"
+  },
+  {
+   "h": "知道",
+   "p": "zhīdào",
+   "m": "biết, nhận ra",
+   "a": "media/11/w-zhidao.mp3"
+  },
+  {
+   "h": "正在",
+   "p": "zhèngzài",
+   "m": "đang (làm gì)",
+   "a": "media/11/w-zhengzai.mp3"
+  },
+  {
+   "h": "找",
+   "p": "zhǎo",
+   "m": "tìm, kiếm",
+   "a": "media/11/w-zhao.mp3"
+  },
+  {
+   "h": "开车",
+   "p": "kāi chē",
+   "m": "lái xe (ô tô)",
+   "a": "media/11/w-kaiche.mp3"
+  },
+  {
+   "h": "车",
+   "p": "chē",
+   "m": "xe",
+   "a": "media/11/w-che.mp3"
+  },
+  {
+   "h": "在",
+   "p": "zài",
+   "m": "đang",
+   "a": "media/11/w-zai.mp3"
+  },
+  {
+   "h": "读",
+   "p": "dú",
+   "m": "học, đọc",
+   "a": "media/11/w-du.mp3"
+  },
+  {
+   "h": "大学",
+   "p": "dàxué",
+   "m": "đại học",
+   "a": "media/11/w-daxue.mp3"
+  },
+  {
+   "h": "大学生",
+   "p": "dàxuéshēng",
+   "m": "sinh viên",
+   "a": "media/11/w-daxuesheng.mp3"
+  },
+  {
+   "h": "学",
+   "p": "xué",
+   "m": "học",
+   "a": "media/11/w-xue.mp3"
+  },
+  {
+   "h": "医",
+   "p": "yī",
+   "m": "y, y học, y khoa",
+   "a": "media/11/w-yi.mp3"
+  },
+  {
+   "h": "弟弟",
+   "p": "dìdi",
+   "m": "em trai",
+   "a": "media/11/w-didi.mp3"
+  },
+  {
+   "h": "起床",
+   "p": "qǐ chuáng",
+   "m": "thức dậy, ngủ dậy",
+   "a": "media/11/w-qichuang.mp3"
+  },
+  {
+   "h": "睡觉",
+   "p": "shuì jiào",
+   "m": "ngủ",
+   "a": "media/11/w-shuijiao.mp3"
+  },
+  {
+   "h": "睡",
+   "p": "shuì",
+   "m": "ngủ",
+   "a": "media/11/w-shui.mp3"
+  },
+  {
+   "h": "那里",
+   "p": "nàlǐ",
+   "m": "ở kia, chỗ đó",
+   "a": "media/11/w-nali.mp3"
+  },
+  {
+   "h": "哪里",
+   "p": "nǎlǐ",
+   "m": "đâu, chỗ nào, nơi nào",
+   "a": "media/11/w-nali3.mp3"
+  },
+  {
+   "h": "昨天",
+   "p": "zuótiān",
+   "m": "hôm qua",
+   "a": "media/11/w-zuotian.mp3"
+  },
+  {
+   "h": "问",
+   "p": "wèn",
+   "m": "hỏi",
+   "a": "media/11/w-wen.mp3"
+  },
+  {
+   "h": "对",
+   "p": "duì",
+   "m": "với, đối với",
+   "a": "media/11/w-dui.mp3"
+  },
+  {
+   "h": "说",
+   "p": "shuō",
+   "m": "nói",
+   "a": "media/11/w-shuo.mp3"
+  },
+  {
+   "h": "要",
+   "p": "yào",
+   "m": "cần, muốn, phải",
+   "a": "media/11/w-yao.mp3"
+  },
+  {
+   "h": "小朋友",
+   "p": "xiǎopéngyǒu",
+   "m": "bạn nhỏ",
+   "a": "media/11/w-xiaopengyou.mp3"
+  },
+  {
+   "h": "天气",
+   "p": "tiānqì",
+   "m": "thời tiết",
+   "a": "media/12/w-tianqi.mp3"
+  },
+  {
+   "h": "这里",
+   "p": "zhèlǐ",
+   "m": "ở đây, chỗ này",
+   "a": "media/12/w-zheli.mp3"
+  },
+  {
+   "h": "天",
+   "p": "tiān",
+   "m": "trời, thời tiết; ngày",
+   "a": "media/12/w-tian.mp3"
+  },
+  {
+   "h": "下雨",
+   "p": "xià yǔ",
+   "m": "mưa, mưa rơi",
+   "a": "media/12/w-xiayu.mp3"
+  },
+  {
+   "h": "了",
+   "p": "le",
+   "m": "trợ từ cuối câu: có thay đổi mới",
+   "a": "media/12/w-le.mp3"
+  },
+  {
+   "h": "雨",
+   "p": "yǔ",
+   "m": "mưa",
+   "a": "media/12/w-yu.mp3"
+  },
+  {
+   "h": "有点儿",
+   "p": "yǒudiǎnr",
+   "m": "hơi, hơi… một chút",
+   "a": "media/12/w-youdianr.mp3"
+  },
+  {
+   "h": "觉得",
+   "p": "juéde",
+   "m": "cảm thấy, thấy",
+   "a": "media/12/w-juede.mp3"
+  },
+  {
+   "h": "冷",
+   "p": "lěng",
+   "m": "lạnh",
+   "a": "media/12/w-leng.mp3"
+  },
+  {
+   "h": "下",
+   "p": "xià",
+   "m": "(mưa, tuyết…) rơi",
+   "a": "media/12/w-xia.mp3"
+  },
+  {
+   "h": "雪",
+   "p": "xuě",
+   "m": "tuyết",
+   "a": "media/12/w-xue.mp3"
+  },
+  {
+   "h": "来",
+   "p": "lái",
+   "m": "đến",
+   "a": "media/12/w-lai.mp3"
+  },
+  {
+   "h": "公司",
+   "p": "gōngsī",
+   "m": "công ty",
+   "a": "media/12/w-gongsi.mp3"
+  },
+  {
+   "h": "生病",
+   "p": "shēng bìng",
+   "m": "ốm, bị ốm, bị bệnh",
+   "a": "media/12/w-shengbing.mp3"
+  },
+  {
+   "h": "看病",
+   "p": "kàn bìng",
+   "m": "khám bệnh",
+   "a": "media/12/w-kanbing.mp3"
+  },
+  {
+   "h": "病",
+   "p": "bìng",
+   "m": "ốm, bị ốm, bị bệnh",
+   "a": "media/12/w-bing.mp3"
+  },
+  {
+   "h": "一点儿",
+   "p": "yìdiǎnr",
+   "m": "một chút, một ít",
+   "a": "media/12/w-yidianr.mp3"
+  },
+  {
+   "h": "药",
+   "p": "yào",
+   "m": "thuốc",
+   "a": "media/12/w-yao.mp3"
+  },
+  {
+   "h": "回",
+   "p": "huí",
+   "m": "về, quay về",
+   "a": "media/12/w-hui.mp3"
+  },
+  {
+   "h": "再",
+   "p": "zài",
+   "m": "rồi mới, sau đó; lại",
+   "a": "media/12/w-zai.mp3"
+  },
+  {
+   "h": "喝",
+   "p": "hē",
+   "m": "uống",
+   "a": "media/12/w-he.mp3"
+  },
+  {
+   "h": "热",
+   "p": "rè",
+   "m": "nóng, ấm",
+   "a": "media/12/w-re.mp3"
+  },
+  {
+   "h": "水",
+   "p": "shuǐ",
+   "m": "nước",
+   "a": "media/12/w-shui.mp3"
+  }
+ ],
+ "camNang": {
+  "vocab": [
+   [
+    "杯子",
+    "bēizi",
+    "cốc, ly",
+    "桌子上有一个杯子。"
+   ],
+   [
+    "售货员",
+    "shòuhuòyuán",
+    "nhân viên bán hàng",
+    "我妈妈是售货员。"
+   ],
+   [
+    "这边",
+    "zhèbiān",
+    "bên này, phía này",
+    "杯子在这边。"
+   ],
+   [
+    "钱",
+    "qián",
+    "tiền",
+    "多少钱一个？"
+   ],
+   [
+    "这些",
+    "zhèxiē",
+    "những cái này",
+    "这些五块钱一个。"
+   ],
+   [
+    "块",
+    "kuài",
+    "đồng (đơn vị tiền tệ, khẩu ngữ)",
+    "这个杯子十块钱。"
+   ],
+   [
+    "那些",
+    "nàxiē",
+    "những cái kia",
+    "那些十块钱一个。"
+   ],
+   [
+    "这儿",
+    "zhèr",
+    "ở đây, chỗ này",
+    "这儿的苹果真便宜！"
+   ],
+   [
+    "水果",
+    "shuǐguǒ",
+    "hoa quả, trái cây",
+    "你喜欢吃什么水果？"
+   ],
+   [
+    "少",
+    "shǎo",
+    "ít",
+    "这儿的水果真不少！"
+   ],
+   [
+    "斤",
+    "jīn",
+    "cân (= 0,5 kg)",
+    "苹果三块五一斤。"
+   ],
+   [
+    "苹果",
+    "píngguǒ",
+    "táo",
+    "我想买两斤苹果。"
+   ],
+   [
+    "便宜",
+    "piányi",
+    "rẻ",
+    "那个杯子不便宜。"
+   ],
+   [
+    "商店",
+    "shāngdiàn",
+    "cửa hàng",
+    "这家商店很大。"
+   ],
+   [
+    "衣服",
+    "yīfu",
+    "quần áo",
+    "你的新衣服很好看。"
+   ],
+   [
+    "件",
+    "jiàn",
+    "chiếc, cái (lượng từ: quần áo)",
+    "我想买一件衣服。"
+   ],
+   [
+    "元",
+    "yuán",
+    "đồng (nhân dân tệ, viết)",
+    "这件衣服一百元。"
+   ],
+   [
+    "怎么样",
+    "zěnmeyàng",
+    "thế nào, như thế nào",
+    "这件衣服怎么样？"
+   ],
+   [
+    "贵",
+    "guì",
+    "đắt",
+    "这件衣服不贵。"
+   ],
+   [
+    "穿",
+    "chuān",
+    "mặc",
+    "小明能穿吗？"
+   ],
+   [
+    "女",
+    "nǚ",
+    "nữ, con gái",
+    "这是女孩子的衣服。"
+   ],
+   [
+    "男",
+    "nán",
+    "nam, con trai",
+    "那个男孩子是谁？"
+   ],
+   [
+    "那儿",
+    "nàr",
+    "ở kia, chỗ đó",
+    "男孩子的衣服在那儿。"
+   ],
+   [
+    "时候",
+    "shíhou",
+    "lúc, khi",
+    "你什么时候去学校？"
+   ],
+   [
+    "饭店",
+    "fàndiàn",
+    "nhà hàng, khách sạn",
+    "那家饭店的菜很好吃。"
+   ],
+   [
+    "知道",
+    "zhīdào",
+    "biết, nhận ra",
+    "我不知道。"
+   ],
+   [
+    "正在",
+    "zhèngzài",
+    "đang (làm gì)",
+    "他正在吃饭呢。"
+   ],
+   [
+    "找",
+    "zhǎo",
+    "tìm, kiếm",
+    "我正在找我的书。"
+   ],
+   [
+    "开车",
+    "kāi chē",
+    "lái xe (ô tô)",
+    "爸爸会开车。"
+   ],
+   [
+    "车",
+    "chē",
+    "xe",
+    "我坐车去学校。"
+   ],
+   [
+    "在",
+    "zài",
+    "đang",
+    "你在做什么？"
+   ],
+   [
+    "读",
+    "dú",
+    "học, đọc",
+    "你还在读大学吗？"
+   ],
+   [
+    "大学",
+    "dàxué",
+    "đại học",
+    "那个大学很漂亮。"
+   ],
+   [
+    "大学生",
+    "dàxuéshēng",
+    "sinh viên",
+    "我哥哥是大学生。"
+   ],
+   [
+    "学",
+    "xué",
+    "học",
+    "我在学中文呢。"
+   ],
+   [
+    "医",
+    "yī",
+    "y, y học, y khoa",
+    "我哥哥学医。"
+   ],
+   [
+    "弟弟",
+    "dìdi",
+    "em trai",
+    "我有一个弟弟。"
+   ],
+   [
+    "起床",
+    "qǐ chuáng",
+    "thức dậy, ngủ dậy",
+    "你几点起床？"
+   ],
+   [
+    "睡觉",
+    "shuì jiào",
+    "ngủ",
+    "我晚上十点睡觉。"
+   ],
+   [
+    "睡",
+    "shuì",
+    "ngủ",
+    "他还在睡吗？"
+   ],
+   [
+    "那里",
+    "nàlǐ",
+    "ở kia, chỗ đó",
+    "你的书在那里。"
+   ],
+   [
+    "哪里",
+    "nǎlǐ",
+    "đâu, chỗ nào, nơi nào",
+    "你在哪里？"
+   ],
+   [
+    "昨天",
+    "zuótiān",
+    "hôm qua",
+    "昨天我没去学校。"
+   ],
+   [
+    "问",
+    "wèn",
+    "hỏi",
+    "我去问老师。"
+   ],
+   [
+    "对",
+    "duì",
+    "với, đối với",
+    "他对我说，他不去。"
+   ],
+   [
+    "说",
+    "shuō",
+    "nói",
+    "你说什么？"
+   ],
+   [
+    "要",
+    "yào",
+    "cần, muốn, phải",
+    "我明天要去学校。"
+   ],
+   [
+    "小朋友",
+    "xiǎopéngyǒu",
+    "bạn nhỏ",
+    "小朋友们在外边玩呢。"
+   ],
+   [
+    "天气",
+    "tiānqì",
+    "thời tiết",
+    "今天天气怎么样？"
+   ],
+   [
+    "这里",
+    "zhèlǐ",
+    "ở đây, chỗ này",
+    "这里的天气真好。"
+   ],
+   [
+    "天",
+    "tiān",
+    "trời, thời tiết; ngày",
+    "这里的天不太好。"
+   ],
+   [
+    "下雨",
+    "xià yǔ",
+    "mưa, mưa rơi",
+    "外边在下雨呢。"
+   ],
+   [
+    "了",
+    "le",
+    "trợ từ cuối câu: có thay đổi mới",
+    "八点了，我们去上课吧。"
+   ],
+   [
+    "雨",
+    "yǔ",
+    "mưa",
+    "外边的雨很大。"
+   ],
+   [
+    "有点儿",
+    "yǒudiǎnr",
+    "hơi, hơi… một chút",
+    "这件衣服有点儿贵。"
+   ],
+   [
+    "觉得",
+    "juéde",
+    "cảm thấy, thấy",
+    "你觉得这个菜怎么样？"
+   ],
+   [
+    "冷",
+    "lěng",
+    "lạnh",
+    "你觉得冷吗？"
+   ],
+   [
+    "下",
+    "xià",
+    "(mưa, tuyết…) rơi",
+    "雨还在下呢。"
+   ],
+   [
+    "雪",
+    "xuě",
+    "tuyết",
+    "外边下雪了。"
+   ],
+   [
+    "来",
+    "lái",
+    "đến",
+    "他明天来我家。"
+   ],
+   [
+    "公司",
+    "gōngsī",
+    "công ty",
+    "他今天没来公司。"
+   ],
+   [
+    "生病",
+    "shēng bìng",
+    "ốm, bị ốm, bị bệnh",
+    "你生病了吗？"
+   ],
+   [
+    "看病",
+    "kàn bìng",
+    "khám bệnh",
+    "他去医院看病了。"
+   ],
+   [
+    "病",
+    "bìng",
+    "ốm, bị ốm, bị bệnh",
+    "医生，我病了。"
+   ],
+   [
+    "一点儿",
+    "yìdiǎnr",
+    "một chút, một ít",
+    "我想买一点儿水果。"
+   ],
+   [
+    "药",
+    "yào",
+    "thuốc",
+    "你吃药了吗？"
+   ],
+   [
+    "回",
+    "huí",
+    "về, quay về",
+    "你几点回家？"
+   ],
+   [
+    "再",
+    "zài",
+    "rồi mới, sau đó; lại",
+    "下雨了，我们明天再去吧。"
+   ],
+   [
+    "喝",
+    "hē",
+    "uống",
+    "你想喝什么？"
+   ],
+   [
+    "热",
+    "rè",
+    "nóng, ấm",
+    "今天太热了！"
+   ],
+   [
+    "水",
+    "shuǐ",
+    "nước",
+    "我想喝水。"
+   ]
+  ],
+  "gram": [
+   {
+    "t": "Cách nói số tiền: 块 (元) → 毛 (角) → 分",
+    "ex": [
+     [
+      "苹果三块五一斤。",
+      "Táo 3,5 đồng một cân."
+     ],
+     [
+      "这些六块零两分。",
+      "Chỗ này 6,02 đồng."
+     ],
+     [
+      "这件衣服一百二十块。",
+      "Chiếc áo này 120 đồng."
+     ]
+    ],
+    "q": "0,2 元 đọc là 二毛 hay 两毛?",
+    "a": "两毛 — trước 毛, 块, 分 đứng đầu dùng 两."
+   },
+   {
+    "t": "Câu vị ngữ tính từ: S + 很 / 真 / 不 + tính từ (không dùng 是)",
+    "ex": [
+     [
+      "这儿的水果真不少！",
+      "Hoa quả ở đây nhiều thật!"
+     ],
+     [
+      "我的房间不大。",
+      "Phòng của mình không to."
+     ],
+     [
+      "那个苹果好吃。",
+      "Quả táo kia ngon."
+     ]
+    ],
+    "q": "Sửa câu: 这件衣服是贵。",
+    "a": "这件衣服很贵。 — trước tính từ không dùng 是."
+   },
+   {
+    "t": "“怎么样”: hỏi ý kiến, hỏi tình hình",
+    "ex": [
+     [
+      "这个杯子怎么样？",
+      "Cái cốc này thế nào?"
+     ],
+     [
+      "我们去看电影，怎么样？",
+      "Chúng mình đi xem phim, được không?"
+     ]
+    ],
+    "q": "Trả lời câu 这本书怎么样？ thế nào?",
+    "a": "很好看。/ 不太好看。"
+   },
+   {
+    "t": "Câu hỏi chính phản: V + 不 / 没 + V？ · Adj + 不 + Adj？",
+    "ex": [
+     [
+      "你去不去超市？",
+      "Bạn có đi siêu thị không?"
+     ],
+     [
+      "你开车没开车？",
+      "Bạn có lái xe không?"
+     ],
+     [
+      "这件衣服贵不贵？",
+      "Chiếc áo này có đắt không?"
+     ]
+    ],
+    "q": "Sửa câu: 你去不去学校吗？",
+    "a": "你去不去学校？ — đã dùng câu hỏi chính phản thì không thêm 吗."
+   },
+   {
+    "t": "Phó từ “在 / 正在” (……呢): đang làm gì",
+    "ex": [
+     [
+      "你还在读大学吗？",
+      "Bạn vẫn đang học đại học à?"
+     ],
+     [
+      "学生们正在上课呢。",
+      "Học sinh đang lên lớp."
+     ],
+     [
+      "我没在看电视。",
+      "Mình không phải đang xem ti vi."
+     ]
+    ],
+    "q": "Phủ định của 我在看电视 là gì?",
+    "a": "我没在看电视。/ 我没看电视。 — dùng 没, không dùng 不."
+   },
+   {
+    "t": "Động từ năng nguyện “要”: muốn, định làm gì",
+    "ex": [
+     [
+      "他今天要和小朋友玩。",
+      "Hôm nay cậu bé muốn chơi với các bạn."
+     ],
+     [
+      "妈妈要去超市。",
+      "Mẹ định đi siêu thị."
+     ]
+    ],
+    "q": "“Tôi không muốn đi.” nói thế nào?",
+    "a": "我不想去。 — phủ định của 要 (muốn) thường dùng 不想."
+   },
+   {
+    "t": "Câu phi chủ vị: câu chỉ có một từ hoặc cụm từ",
+    "ex": [
+     [
+      "下雨了。",
+      "Mưa rồi."
+     ],
+     [
+      "真漂亮！",
+      "Đẹp thật!"
+     ],
+     [
+      "没关系！",
+      "Không sao!"
+     ]
+    ],
+    "q": "Nói “Vào học rồi.” thế nào?",
+    "a": "上课了。 — không cần chủ ngữ."
+   },
+   {
+    "t": "Trợ từ ngữ khí “了 (1)”: có thay đổi, tình huống mới",
+    "ex": [
+     [
+      "昨天下雪了。",
+      "Hôm qua tuyết rơi rồi."
+     ],
+     [
+      "十二点了，吃午饭吧。",
+      "12 giờ rồi, ăn trưa thôi."
+     ],
+     [
+      "弟弟没起床。",
+      "Em trai chưa dậy."
+     ]
+    ],
+    "q": "Sửa câu: 他昨天没来公司了。",
+    "a": "他昨天没来公司。 — đã có 没 thì bỏ 了."
+   },
+   {
+    "t": "“太……了！”: … quá!",
+    "ex": [
+     [
+      "太冷了！",
+      "Lạnh quá!"
+     ],
+     [
+      "这个杯子太小了。",
+      "Cái cốc này nhỏ quá."
+     ]
+    ],
+    "q": "“Không lạnh lắm.” nói thế nào?",
+    "a": "不太冷。 — phủ định dùng 不太, không có 了."
+   }
+  ],
+  "keys": [
+   "多少钱？",
+   "很好吃 · 怎么样？",
+   "好不好？",
+   "在……呢",
+   "下雨了",
+   "太冷了！"
+  ]
+ },
+ "loiDai": {
+  "onTap": {
+   "hopqua": [
+    {
+     "k": "chon",
+     "q": "“Quần áo ở đây rẻ thật!” nói thế nào?",
+     "a": "这儿的衣服真便宜！",
+     "ap": "Zhèr de yīfu zhēn piányi!",
+     "opts": [
+      "这儿的衣服是便宜！",
+      "这儿便宜的衣服真！",
+      "这儿的衣服真便宜！"
+     ]
+    },
+    {
+     "k": "dich",
+     "q": "Khi nào bạn đến trường? (Hỏi: khi nào)",
+     "a": "你什么时候去学校？",
+     "ap": "Nǐ shénme shíhou qù xuéxiào?"
+    },
+    {
+     "k": "xep",
+     "q": "Xếp thành câu:",
+     "a": "我想喝一点儿水。",
+     "ap": "Wǒ xiǎng hē yìdiǎnr shuǐ.",
+     "tiles": [
+      "喝",
+      "我想",
+      "水",
+      "一点儿"
+     ]
+    },
+    {
+     "k": "chon",
+     "q": "“Em trai đang ngủ.” nói thế nào?",
+     "a": "弟弟正在睡觉呢。",
+     "ap": "Dìdi zhèngzài shuì jiào ne.",
+     "opts": [
+      "弟弟睡觉正在呢。",
+      "正在弟弟睡觉呢。",
+      "弟弟正在睡觉呢。"
+     ]
+    }
+   ]
+  },
+  "kantu": [
+   {
+    "img": "content/hsk-1/media/10/h-pingguo.webp",
+    "opts": [
+     "苹果",
+     "水果",
+     "包子",
+     "杯子"
+    ],
+    "ans": 0,
+    "fb": "苹果  píngguǒ · táo"
+   },
+   {
+    "img": "content/hsk-1/media/11/h-kaiche.webp",
+    "opts": [
+     "开车",
+     "坐",
+     "睡觉",
+     "找"
+    ],
+    "ans": 0,
+    "fb": "开车  kāi chē · lái xe (ô tô)"
+   },
+   {
+    "img": "content/hsk-1/media/12/h-leng.webp",
+    "opts": [
+     "冷",
+     "热",
+     "雨",
+     "雪"
+    ],
+    "ans": 0,
+    "fb": "冷  lěng · lạnh"
+   },
+   {
+    "img": "content/hsk-1/media/10/h-shuiguo.webp",
+    "opts": [
+     "苹果",
+     "菜",
+     "米饭",
+     "水果"
+    ],
+    "ans": 3,
+    "fb": "水果  shuǐguǒ · hoa quả, trái cây"
+   },
+   {
+    "img": "content/hsk-1/media/11/h-shuijiao.webp",
+    "opts": [
+     "起床",
+     "休息",
+     "学习",
+     "睡觉"
+    ],
+    "ans": 3,
+    "fb": "睡觉  shuì jiào · ngủ"
+   },
+   {
+    "img": "content/hsk-1/media/12/h-re.webp",
+    "opts": [
+     "冷",
+     "水",
+     "药",
+     "热"
+    ],
+    "ans": 3,
+    "fb": "热  rè · nóng, ấm"
+   },
+   {
+    "img": "content/hsk-1/media/10/h-beizi.webp",
+    "opts": [
+     "椅子",
+     "杯子",
+     "桌子",
+     "苹果"
+    ],
+    "ans": 1,
+    "fb": "杯子  bēizi · cốc, ly"
+   },
+   {
+    "img": "content/hsk-1/media/11/h-qichuang.webp",
+    "opts": [
+     "睡觉",
+     "起床",
+     "开车",
+     "上班"
+    ],
+    "ans": 1,
+    "fb": "起床  qǐ chuáng · thức dậy, ngủ dậy"
+   },
+   {
+    "img": "content/hsk-1/media/12/h-xue.webp",
+    "opts": [
+     "雨",
+     "雪",
+     "水",
+     "天"
+    ],
+    "ans": 1,
+    "fb": "雪  xuě · tuyết"
+   },
+   {
+    "img": "content/hsk-1/media/10/h-yifu.webp",
+    "opts": [
+     "衣服",
+     "商店",
+     "钱",
+     "书"
+    ],
+    "ans": 0,
+    "fb": "衣服  yīfu · quần áo"
+   },
+   {
+    "img": "content/hsk-1/media/11/h-fandian.webp",
+    "opts": [
+     "饭店",
+     "商店",
+     "医院",
+     "书店"
+    ],
+    "ans": 0,
+    "fb": "饭店  fàndiàn · nhà hàng, khách sạn"
+   },
+   {
+    "img": "content/hsk-1/media/12/h-xiayu.webp",
+    "opts": [
+     "下雨",
+     "下课",
+     "看病",
+     "喝水"
+    ],
+    "ans": 0,
+    "fb": "下雨  xià yǔ · mưa, mưa rơi"
+   }
+  ],
+  "qieshuiguo": [
+   {
+    "prompt": "杯子＿＿钱一个？",
+    "fruits": [
+     {
+      "t": "几",
+      "f": "kiwi"
+     },
+     {
+      "t": "什么",
+      "f": "chuoi"
+     },
+     {
+      "t": "多少",
+      "f": "dao"
+     },
+     {
+      "t": "怎么",
+      "f": "duahau"
+     }
+    ],
+    "ans": 2,
+    "fb": "杯子多少钱一个？"
+   },
+   {
+    "prompt": "你＿＿超市？",
+    "fruits": [
+     {
+      "t": "去吗",
+      "f": "kiwi"
+     },
+     {
+      "t": "不去吗",
+      "f": "chuoi"
+     },
+     {
+      "t": "去不去",
+      "f": "dao"
+     },
+     {
+      "t": "什么去",
+      "f": "duahau"
+     }
+    ],
+    "ans": 2,
+    "fb": "你去不去超市？"
+   },
+   {
+    "prompt": "昨天下雪＿＿。",
+    "fruits": [
+     {
+      "t": "吗",
+      "f": "kiwi"
+     },
+     {
+      "t": "的",
+      "f": "chuoi"
+     },
+     {
+      "t": "了",
+      "f": "dao"
+     },
+     {
+      "t": "很",
+      "f": "duahau"
+     }
+    ],
+    "ans": 2,
+    "fb": "昨天下雪了。"
+   },
+   {
+    "prompt": "苹果三＿＿五一斤。",
+    "fruits": [
+     {
+      "t": "件",
+      "f": "chuoi"
+     },
+     {
+      "t": "块",
+      "f": "dao"
+     },
+     {
+      "t": "本",
+      "f": "duahau"
+     },
+     {
+      "t": "点",
+      "f": "cam"
+     }
+    ],
+    "ans": 1,
+    "fb": "苹果三块五一斤。"
+   },
+   {
+    "prompt": "弟弟＿＿睡觉呢。",
+    "fruits": [
+     {
+      "t": "很",
+      "f": "chuoi"
+     },
+     {
+      "t": "正在",
+      "f": "dao"
+     },
+     {
+      "t": "是",
+      "f": "duahau"
+     },
+     {
+      "t": "太",
+      "f": "cam"
+     }
+    ],
+    "ans": 1,
+    "fb": "弟弟正在睡觉呢。"
+   },
+   {
+    "prompt": "今天＿＿冷。",
+    "fruits": [
+     {
+      "t": "一点儿",
+      "f": "chuoi"
+     },
+     {
+      "t": "有点儿",
+      "f": "dao"
+     },
+     {
+      "t": "了",
+      "f": "duahau"
+     },
+     {
+      "t": "是",
+      "f": "cam"
+     }
+    ],
+    "ans": 1,
+    "fb": "今天有点儿冷。"
+   },
+   {
+    "prompt": "这＿＿衣服真漂亮！",
+    "fruits": [
+     {
+      "t": "本",
+      "f": "dao"
+     },
+     {
+      "t": "只",
+      "f": "duahau"
+     },
+     {
+      "t": "斤",
+      "f": "cam"
+     },
+     {
+      "t": "件",
+      "f": "tao"
+     }
+    ],
+    "ans": 3,
+    "fb": "这件衣服真漂亮！"
+   },
+   {
+    "prompt": "你什么＿＿能到？",
+    "fruits": [
+     {
+      "t": "点",
+      "f": "dao"
+     },
+     {
+      "t": "号",
+      "f": "duahau"
+     },
+     {
+      "t": "件",
+      "f": "cam"
+     },
+     {
+      "t": "时候",
+      "f": "tao"
+     }
+    ],
+    "ans": 3,
+    "fb": "你什么时候能到？"
+   }
+  ],
+  "guoqiao": [
+   {
+    "tiles": [
+     "苹果",
+     "多少钱",
+     "一斤"
+    ],
+    "p": "Píngguǒ duōshao qián yì jīn?",
+    "vi": "Táo bao nhiêu tiền một cân?"
+   },
+   {
+    "tiles": [
+     "弟弟",
+     "正在",
+     "睡觉",
+     "呢"
+    ],
+    "p": "Dìdi zhèngzài shuì jiào ne.",
+    "vi": "Em trai đang ngủ."
+   },
+   {
+    "tiles": [
+     "昨天",
+     "下雪",
+     "了"
+    ],
+    "p": "Zuótiān xià xuě le.",
+    "vi": "Hôm qua tuyết rơi rồi."
+   },
+   {
+    "tiles": [
+     "这儿的",
+     "水果",
+     "真",
+     "便宜"
+    ],
+    "p": "Zhèr de shuǐguǒ zhēn piányi!",
+    "vi": "Hoa quả ở đây rẻ thật!"
+   },
+   {
+    "tiles": [
+     "你",
+     "去不去",
+     "超市"
+    ],
+    "p": "Nǐ qù bu qù chāoshì?",
+    "vi": "Bạn có đi siêu thị không?"
+   }
+  ]
+ },
+ "homework": {
+  "parts": [
+   {
+    "t": "1. Chọn đáp án đúng",
+    "items": [
+     {
+      "id": "q1",
+      "type": "mc",
+      "q": "这儿的苹果＿＿便宜！",
+      "opts": [
+       "吗",
+       "有",
+       "真"
+      ],
+      "a": "真",
+      "ex": "真 + tính từ!"
+     },
+     {
+      "id": "q2",
+      "type": "mc",
+      "q": "这件衣服＿＿？—— 很漂亮。",
+      "opts": [
+       "怎么样",
+       "怎么",
+       "什么"
+      ],
+      "a": "怎么样",
+      "ex": "……怎么样？: thế nào?"
+     },
+     {
+      "id": "q3",
+      "type": "mc",
+      "q": "你什么＿＿去学校？",
+      "opts": [
+       "小时",
+       "时候",
+       "分钟"
+      ],
+      "a": "时候",
+      "ex": "什么时候: khi nào."
+     },
+     {
+      "id": "q4",
+      "type": "mc",
+      "q": "你＿＿中文？",
+      "opts": [
+       "不学学",
+       "学不学",
+       "学学不"
+      ],
+      "a": "学不学",
+      "ex": "V + 不 + V: hỏi chính phản."
+     },
+     {
+      "id": "q5",
+      "type": "mc",
+      "q": "我＿＿冷。",
+      "opts": [
+       "有点儿",
+       "一点儿",
+       "点儿"
+      ],
+      "a": "有点儿",
+      "ex": "有点儿 + tính từ."
+     },
+     {
+      "id": "q6",
+      "type": "mc",
+      "q": "今天＿＿热了！",
+      "opts": [
+       "很",
+       "真",
+       "太"
+      ],
+      "a": "太",
+      "ex": "太……了！"
+     }
+    ]
+   },
+   {
+    "t": "2. Dịch sang tiếng Trung (gõ chữ Hán)",
+    "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+    "items": [
+     {
+      "id": "q7",
+      "type": "text",
+      "q": "Cái cốc này bao nhiêu tiền?",
+      "acc": [
+       "这个杯子多少钱？",
+       "这个杯子多少钱"
+      ],
+      "a": "这个杯子多少钱？",
+      "ex": "……多少钱？"
+     },
+     {
+      "id": "q8",
+      "type": "text",
+      "q": "Bộ quần áo này rất đẹp.",
+      "acc": [
+       "这件衣服很好看。",
+       "这件衣服很漂亮。",
+       "这件衣服很好看",
+       "这件衣服很漂亮"
+      ],
+      "a": "这件衣服很好看。",
+      "ex": "件 là lượng từ của 衣服."
+     },
+     {
+      "id": "q9",
+      "type": "text",
+      "q": "Em trai tôi đang ngủ.",
+      "acc": [
+       "我弟弟在睡觉。",
+       "我弟弟正在睡觉。",
+       "我弟弟在睡觉呢。",
+       "我弟弟正在睡觉呢。",
+       "我弟弟在睡觉",
+       "我弟弟正在睡觉",
+       "我弟弟在睡觉呢",
+       "我弟弟正在睡觉呢"
+      ],
+      "a": "我弟弟在睡觉。",
+      "ex": "(正)在 + V + (呢)."
+     },
+     {
+      "id": "q10",
+      "type": "text",
+      "q": "Bạn khi nào đi Trung Quốc?",
+      "acc": [
+       "你什么时候去中国？",
+       "你什么时候去中国"
+      ],
+      "a": "你什么时候去中国？",
+      "ex": "什么时候."
+     },
+     {
+      "id": "q11",
+      "type": "text",
+      "q": "Hôm nay lạnh quá!",
+      "acc": [
+       "今天太冷了！",
+       "今天太冷了"
+      ],
+      "a": "今天太冷了！",
+      "ex": "太……了."
+     },
+     {
+      "id": "q12",
+      "type": "text",
+      "q": "Tôi bị ốm rồi, không đi làm.",
+      "acc": [
+       "我生病了，不上班。",
+       "我病了，不上班。",
+       "我生病了，不去上班。",
+       "我病了，不去上班。",
+       "我生病了，不上班",
+       "我病了，不上班",
+       "我生病了，不去上班",
+       "我病了，不去上班"
+      ],
+      "a": "我生病了，不上班。",
+      "ex": "生病了 / 病了."
+     }
+    ]
+   },
+   {
+    "t": "3. Tự đánh giá (学习小结 · sách tr.093–094)",
+    "items": [
+     {
+      "id": "x4-tdg",
+      "type": "photo",
+      "q": "Chép vào vở bảng tự đánh giá của sách: những từ em đã nhớ / chưa nhớ; đánh dấu “Đã hiểu”, “Đã biết dùng” ở từng điểm ngữ pháp; ghi những điểm em cần cố gắng. Nộp ảnh trên Google Classroom."
+     }
+    ]
+   }
+  ]
+ }
+}

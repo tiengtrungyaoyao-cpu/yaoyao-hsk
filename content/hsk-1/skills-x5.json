@@ -1,0 +1,2513 @@
+{
+ "lesson": "x5",
+ "cast": {
+  "wen": {
+   "img": "content/hsk-1/media/15/av-liwen.webp",
+   "zh": "李文",
+   "p": "Lǐ Wén",
+   "vi": "Lý Văn",
+   "v": "M"
+  },
+  "yue": {
+   "img": "content/hsk-1/media/15/av-baijiayue.webp",
+   "zh": "白家月",
+   "p": "Bái Jiāyuè",
+   "vi": "Bạch Gia Nguyệt",
+   "v": "F2"
+  },
+  "tian": {
+   "img": "content/hsk-1/media/15/av-chentianzhong.webp",
+   "zh": "陈天中",
+   "p": "Chén Tiānzhōng",
+   "vi": "Trần Thiên Trung",
+   "v": "M2"
+  },
+  "an": {
+   "img": "content/hsk-1/media/15/av-anni.webp",
+   "zh": "安妮",
+   "p": "Ānnī",
+   "vi": "An Ni",
+   "v": "F2"
+  },
+  "fei": {
+   "img": "content/hsk-1/media/15/av-wangyifei.webp",
+   "zh": "王一飞",
+   "p": "Wáng Yīfēi",
+   "vi": "cô Vương Nhất Phi",
+   "v": "F"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "p": "Yáoyao",
+   "vi": "YAOYAO",
+   "v": "F2"
+  },
+  "xue": {
+   "img": "content/hsk-1/media/14/av-wangyixue.webp",
+   "zh": "王一雪",
+   "p": "Wáng Yīxuě",
+   "vi": "Vương Nhất Tuyết",
+   "v": "F2"
+  },
+  "liu": {
+   "img": "content/hsk-1/media/14/av-liuming.webp",
+   "zh": "刘明",
+   "p": "Liú Míng",
+   "vi": "Lưu Minh",
+   "v": "M"
+  },
+  "phuc": {
+   "img": "content/hsk-1/media/13/av-fuwuyuan.webp",
+   "zh": "服务员",
+   "p": "fúwùyuán",
+   "vi": "nhân viên phục vụ",
+   "v": "F"
+  },
+  "li": {
+   "img": "content/hsk-1/media/11/av-liwen.webp",
+   "zh": "李文",
+   "p": "Lǐ Wén",
+   "vi": "Lý Văn",
+   "v": "M2"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "phuc",
+    "yue",
+    "an",
+    "xue",
+    "fei"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "服务员",
+       "opts": [
+        "bác sĩ",
+        "nhân viên phục vụ",
+        "sinh viên",
+        "người bán hàng"
+       ],
+       "ans": 1,
+       "ex": "服务员 fúwùyuán: nhân viên phục vụ.",
+       "au": "media/13/w-fuwuyuan.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "不要",
+       "opts": [
+        "có thể, được",
+        "đừng, không được",
+        "không biết",
+        "không có"
+       ],
+       "ans": 1,
+       "ex": "不要 búyào: đừng, không được.",
+       "au": "media/14/w-buyao.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "家人",
+       "opts": [
+        "bạn trai",
+        "người nhà",
+        "bạn học",
+        "bệnh nhân"
+       ],
+       "ans": 1,
+       "ex": "家人 jiārén: người nhà.",
+       "au": "media/15/w-jiaren.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "鸡蛋",
+       "opts": [
+        "bánh mì",
+        "trứng gà",
+        "sữa",
+        "táo"
+       ],
+       "ans": 1,
+       "ex": "鸡蛋 jīdàn: trứng gà.",
+       "au": "media/13/w-jidan.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "明年",
+       "opts": [
+        "hôm qua",
+        "sang năm, năm tới",
+        "ngày mai",
+        "năm nay"
+       ],
+       "ans": 1,
+       "ex": "明年 míngnián: sang năm, năm tới.",
+       "au": "media/14/w-mingnian.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "接",
+       "opts": [
+        "ở",
+        "đón, tiếp đón",
+        "gặp",
+        "viết"
+       ],
+       "ans": 1,
+       "ex": "接 jiē: đón, tiếp đón.",
+       "au": "media/15/w-jie.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "茶",
+       "pic": {
+        "img": "media/13/h-cha.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": true,
+       "ex": "茶 chá: trà, chè.",
+       "au": "media/13/w-cha.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "面包",
+       "pic": {
+        "img": "media/13/h-jidan.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": false,
+       "ex": "Từ nghe là 面包 (bánh mì); ảnh là 鸡蛋 (trứng gà).",
+       "au": "media/13/w-mianbao.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "火车",
+       "pic": {
+        "img": "media/14/h-huoche.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": true,
+       "ex": "火车 huǒchē: tàu hỏa, xe lửa.",
+       "au": "media/14/w-huoche.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "写",
+       "pic": {
+        "img": "media/14/h-ting.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": false,
+       "ex": "Từ nghe là 写 (viết); ảnh là 听 (nghe).",
+       "au": "media/14/w-xie.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "机场",
+       "pic": {
+        "img": "media/15/h-jichang.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": true,
+       "ex": "机场 jīchǎng: sân bay.",
+       "au": "media/15/w-jichang.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "北京",
+       "pic": {
+        "img": "media/15/h-xian.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": false,
+       "ex": "Từ nghe là 北京 (Bắc Kinh); ảnh là 西安 (Tây An).",
+       "au": "media/15/w-beijing.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "phuc",
+         "t": "女士，请坐！",
+         "p": "Nǚshì, qǐng zuò!",
+         "au": "media/x5/sk/9d851285e7.mp3"
+        }
+       ],
+       "zh": "女士，请坐！",
+       "p": "Nǚshì, qǐng zuò!",
+       "opts": [
+        {
+         "img": "media/12/h-he.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/13/h-zuo.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/13/h-dadianhua.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 1,
+       "ex": "请坐: mời ngồi.",
+       "au": "media/x5/sk/9d851285e7.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "yue",
+         "t": "他在写字呢。",
+         "p": "Tā zài xiě zì ne.",
+         "au": "media/x5/sk/3d158684f9.mp3"
+        }
+       ],
+       "zh": "他在写字呢。",
+       "p": "Tā zài xiě zì ne.",
+       "opts": [
+        {
+         "img": "media/14/h-ting.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/14/h-zi.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/14/h-shuohua.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 1,
+       "ex": "写字: viết chữ.",
+       "au": "media/x5/sk/3d158684f9.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "an",
+         "t": "我们坐飞机去北京。",
+         "p": "Wǒmen zuò fēijī qù Běijīng.",
+         "au": "media/x5/sk/0fc7032efc.mp3"
+        }
+       ],
+       "zh": "我们坐飞机去北京。",
+       "p": "Wǒmen zuò fēijī qù Běijīng.",
+       "opts": [
+        {
+         "img": "media/14/h-huoche.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/15/h-feiji.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/15/h-jie.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 1,
+       "ex": "坐飞机: đi máy bay.",
+       "au": "media/x5/sk/0fc7032efc.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "phuc",
+         "t": "您要什么？",
+         "p": "Nín yào shénme?",
+         "au": "media/x5/sk/84a8123144.mp3"
+        },
+        {
+         "s": "xue",
+         "t": "请给我一杯牛奶和一个鸡蛋。",
+         "p": "Qǐng gěi wǒ yì bēi niúnǎi hé yí gè jīdàn.",
+         "au": "media/x5/sk/7a1ae7c2c3.mp3"
+        }
+       ],
+       "opts": [
+        "她要茶和鸡蛋。",
+        "她要牛奶和面包。",
+        "她要牛奶和鸡蛋。"
+       ],
+       "op": [
+        "Tā yào chá hé jīdàn.",
+        "Tā yào niúnǎi hé miànbāo.",
+        "Tā yào niúnǎi hé jīdàn."
+       ],
+       "ans": 2,
+       "ex": "一杯牛奶和一个鸡蛋.",
+       "au": "media/x5/sk/d6b51ba6500.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "yue",
+         "t": "老师，我可以问您一个问题吗？",
+         "p": "Lǎoshī, wǒ kěyǐ wèn nín yí gè wèntí ma?",
+         "au": "media/x5/sk/ab34fa56e9.mp3"
+        },
+        {
+         "s": "fei",
+         "t": "可以，你问吧。",
+         "p": "Kěyǐ, nǐ wèn ba.",
+         "au": "media/x5/sk/dc4cd61d67.mp3"
+        }
+       ],
+       "opts": [
+        "白家月有一个问题。",
+        "老师有一个问题。",
+        "老师不能说。"
+       ],
+       "op": [
+        "Bái Jiāyuè yǒu yí gè wèntí.",
+        "Lǎoshī yǒu yí gè wèntí.",
+        "Lǎoshī bù néng shuō."
+       ],
+       "ans": 0,
+       "ex": "我可以问您一个问题吗？",
+       "au": "media/x5/sk/df0300b0ac3.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "yue",
+         "t": "你昨天做什么了？",
+         "p": "Nǐ zuótiān zuò shénme le?",
+         "au": "media/x5/sk/1f39f70712.mp3"
+        },
+        {
+         "s": "tian",
+         "t": "我去商店买了一件衣服。",
+         "p": "Wǒ qù shāngdiàn mǎi le yí jiàn yīfu.",
+         "au": "media/x5/sk/dbe9a99793.mp3"
+        }
+       ],
+       "opts": [
+        "他昨天看了一个电影。",
+        "他昨天在家休息。",
+        "他昨天买了一件衣服。"
+       ],
+       "op": [
+        "Tā zuótiān kàn le yí gè diànyǐng.",
+        "Tā zuótiān zài jiā xiūxi.",
+        "Tā zuótiān mǎi le yí jiàn yīfu."
+       ],
+       "ans": 2,
+       "ex": "买了一件衣服.",
+       "au": "media/x5/sk/d8cc58775e4.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "xue",
+         "t": "孩子们都睡觉了吗？",
+         "p": "Háizimen dōu shuì jiào le ma?",
+         "au": "media/x5/sk/a5d7d73767.mp3"
+        },
+        {
+         "s": "liu",
+         "t": "儿子睡了，女儿在写汉字呢。",
+         "p": "Érzi shuì le, nǚ'ér zài xiě Hànzì ne.",
+         "au": "media/x5/sk/ced3ee2173.mp3"
+        }
+       ],
+       "opts": [
+        "女儿还没睡觉。",
+        "孩子们都睡觉了。",
+        "儿子在写汉字。"
+       ],
+       "op": [
+        "Nǚ'ér hái méi shuì jiào.",
+        "Háizimen dōu shuì jiào le.",
+        "Érzi zài xiě Hànzì."
+       ],
+       "ans": 0,
+       "ex": "女儿在写汉字呢.",
+       "au": "media/x5/sk/d40648017c9.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wen",
+         "t": "你今年想去哪儿？",
+         "p": "Nǐ jīnnián xiǎng qù nǎr?",
+         "au": "media/x5/sk/8cbdde8b70.mp3"
+        },
+        {
+         "s": "yue",
+         "t": "我想去北京，还想去西安。",
+         "p": "Wǒ xiǎng qù Běijīng, hái xiǎng qù Xī'ān.",
+         "au": "media/x5/sk/69f3022841.mp3"
+        }
+       ],
+       "opts": [
+        "她不想去西安。",
+        "她去年去了北京。",
+        "她想去北京和西安。"
+       ],
+       "op": [
+        "Tā bù xiǎng qù Xī'ān.",
+        "Tā qùnián qù le Běijīng.",
+        "Tā xiǎng qù Běijīng hé Xī'ān."
+       ],
+       "ans": 2,
+       "ex": "北京，还想去西安.",
+       "au": "media/x5/sk/d2f9ae3c409.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "tian",
+         "t": "坐火车去要几个小时？",
+         "p": "Zuò huǒchē qù yào jǐ gè xiǎoshí?",
+         "au": "media/x5/sk/fc5f93fdc8.mp3"
+        },
+        {
+         "s": "an",
+         "t": "要六个小时，坐飞机要两个小时。",
+         "p": "Yào liù gè xiǎoshí, zuò fēijī yào liǎng gè xiǎoshí.",
+         "au": "media/x5/sk/51721e50f9.mp3"
+        }
+       ],
+       "opts": [
+        "坐火车要六个小时。",
+        "坐飞机要六个小时。",
+        "坐火车要两个小时。"
+       ],
+       "op": [
+        "Zuò huǒchē yào liù gè xiǎoshí.",
+        "Zuò fēijī yào liù gè xiǎoshí.",
+        "Zuò huǒchē yào liǎng gè xiǎoshí."
+       ],
+       "ans": 0,
+       "ex": "坐火车: 六个小时.",
+       "au": "media/x5/sk/d73942c27e6.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "去年",
+        "好玩儿",
+        "也",
+        "那"
+       ],
+       "tts": [
+        {
+         "s": "wen",
+         "t": "你去年去了哪儿？",
+         "p": "Nǐ qùnián qù le nǎr?",
+         "gap": "去年",
+         "au": "media/x5/sk/71b7ea8402.mp3"
+        },
+        {
+         "s": "an",
+         "t": "我去了西安，西安很好玩儿。",
+         "p": "Wǒ qù le Xī'ān, Xī'ān hěn hǎowánr.",
+         "gap": "好玩儿",
+         "au": "media/x5/sk/85132aeb65.mp3"
+        },
+        {
+         "s": "an",
+         "t": "今年我也想去北京。",
+         "p": "Jīnnián wǒ yě xiǎng qù Běijīng.",
+         "gap": "也",
+         "au": "media/x5/sk/d1e9991668.mp3"
+        },
+        {
+         "s": "wen",
+         "t": "那我们在北京见！",
+         "p": "Nà wǒmen zài Běijīng jiàn!",
+         "gap": "那",
+         "au": "media/x5/sk/93d68db93f.mp3"
+        }
+       ],
+       "ex": {
+        "去年": "去年: năm ngoái",
+        "好玩儿": "好玩儿: vui, thú vị",
+        "也": "也 + 想: cũng muốn",
+        "那": "那……: vậy thì"
+       },
+       "au": "media/x5/sk/d22b61d2868.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "li"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "我不知道。你可以打电话问一下。",
+       "p": "Wǒ bù zhīdào. Nǐ kěyǐ dǎ diànhuà wèn yíxià.",
+       "vi": "Cô không biết. Em có thể gọi điện thoại hỏi xem.",
+       "au": "media/13/k1-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "女士，请坐！您喝什么？",
+       "p": "Nǚshì, qǐng zuò! Nín hē shénme?",
+       "vi": "Mời cô ngồi! Cô uống gì ạ?",
+       "au": "media/13/k2-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "没看见。中午车开后，有些人在看书，有些人睡觉了。",
+       "p": "Méi kànjiàn. Zhōngwǔ chē kāi hòu, yǒuxiē rén zài kàn shū, yǒuxiē rén shuì jiào le.",
+       "vi": "Không nhìn thấy đâu. Buổi trưa, sau khi tàu chạy, có một số người đọc sách, một số người ngủ.",
+       "au": "media/14/k1-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我看了一个电影。",
+       "p": "Wǒ kàn le yí gè diànyǐng.",
+       "vi": "Mình đã xem một bộ phim.",
+       "au": "media/14/k1-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我爱吃中国菜，也喜欢做。大家多吃点儿。",
+       "p": "Wǒ ài chī Zhōngguó cài, yě xǐhuan zuò. Dàjiā duō chī diǎnr.",
+       "vi": "Mình thích ăn món Trung Quốc, cũng rất thích nấu nữa. Mọi người ăn nhiều một chút nhé.",
+       "au": "media/15/k1-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "去年我和男朋友去了西安，今年我想去北京。",
+       "p": "Qùnián wǒ hé nánpéngyou qù le Xī'ān, jīnnián wǒ xiǎng qù Běijīng.",
+       "vi": "Năm ngoái mình và bạn trai đã đi Tây An, năm nay mình muốn đi Bắc Kinh.",
+       "au": "media/15/k2-2.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình.",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "你早饭吃什么？",
+       "p": "Nǐ zǎofàn chī shénme?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你早饭吃什么？",
+         "p": "Nǐ zǎofàn chī shénme?",
+         "au": "media/x5/sk/3b6698a5ee.mp3"
+        }
+       ],
+       "model": "我早饭吃面包和鸡蛋。",
+       "mp": "Wǒ zǎofàn chī miànbāo hé jīdàn.",
+       "prefix": [
+        "我",
+        "吃",
+        "早饭"
+       ],
+       "acc": [
+        "我吃面包",
+        "吃鸡蛋",
+        "我早饭吃"
+       ],
+       "ex": "我早饭吃……。",
+       "au": "media/x5/sk/3b6698a5ee.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你会说汉语吗？",
+       "p": "Nǐ huì shuō Hànyǔ ma?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你会说汉语吗？",
+         "p": "Nǐ huì shuō Hànyǔ ma?",
+         "au": "media/x5/sk/929e0f1108.mp3"
+        }
+       ],
+       "model": "会，我会说一点儿汉语。",
+       "mp": "Huì, wǒ huì shuō yìdiǎnr Hànyǔ.",
+       "prefix": [
+        "会",
+        "我会"
+       ],
+       "acc": [
+        "会说",
+        "会",
+        "一点儿"
+       ],
+       "ex": "会 / 我会说一点儿。",
+       "au": "media/x5/sk/929e0f1108.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你今年想去哪儿？",
+       "p": "Nǐ jīnnián xiǎng qù nǎr?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你今年想去哪儿？",
+         "p": "Nǐ jīnnián xiǎng qù nǎr?",
+         "au": "media/x5/sk/7403d558d5.mp3"
+        }
+       ],
+       "model": "我想去北京，还想去西安。",
+       "mp": "Wǒ xiǎng qù Běijīng, hái xiǎng qù Xī'ān.",
+       "prefix": [
+        "我想去",
+        "想去"
+       ],
+       "acc": [
+        "我想去北京",
+        "我想去中国",
+        "我想去西安"
+       ],
+       "ex": "我想去……，还想去……。",
+       "au": "media/x5/sk/7403d558d5.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "我可以坐这儿吗？",
+       "p": "Wǒ kěyǐ zuò zhèr ma?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "我可以坐这儿吗？",
+         "p": "Wǒ kěyǐ zuò zhèr ma?",
+         "au": "media/x5/sk/5e546349c7.mp3"
+        }
+       ],
+       "model": "可以，请坐！",
+       "mp": "Kěyǐ, qǐng zuò!",
+       "prefix": [
+        "可以",
+        "没问题",
+        "请坐",
+        "不可以"
+       ],
+       "acc": [
+        "可以",
+        "请坐",
+        "没问题"
+       ],
+       "ex": "可以，请坐！",
+       "au": "media/x5/sk/5e546349c7.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你会写哪些汉字？",
+       "p": "Nǐ huì xiě nǎxiē Hànzì?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你会写哪些汉字？",
+         "p": "Nǐ huì xiě nǎxiē Hànzì?",
+         "au": "media/x5/sk/a54e1dcbca.mp3"
+        }
+       ],
+       "model": "我会写“大、小、人”。",
+       "mp": "Wǒ huì xiě“Dà, xiǎo, rén”.",
+       "prefix": [
+        "我会写",
+        "会写"
+       ],
+       "acc": [
+        "我会写",
+        "很多",
+        "会写"
+       ],
+       "ex": "我会写……。",
+       "au": "media/x5/sk/a54e1dcbca.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你家人都住在哪儿？",
+       "p": "Nǐ jiārén dōu zhù zài nǎr?",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你家人都住在哪儿？",
+         "p": "Nǐ jiārén dōu zhù zài nǎr?",
+         "au": "media/x5/sk/dacb4ef52d.mp3"
+        }
+       ],
+       "model": "我家人都住在河内。",
+       "mp": "Wǒ jiārén dōu zhù zài Hénèi.",
+       "prefix": [
+        "我家人",
+        "他们",
+        "住在",
+        "都"
+       ],
+       "acc": [
+        "住在",
+        "都在"
+       ],
+       "ex": "我家人都住在……。",
+       "au": "media/x5/sk/dacb4ef52d.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/13/h-dadianhua.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "model": "他在打电话呢。",
+       "mp": "Tā zài dǎ diànhuà ne.",
+       "keys": [
+        [
+         "打电话",
+         "电话"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "他在打电话呢。",
+         "p": "Tā zài dǎ diànhuà ne.",
+         "au": "media/x5/sk/184749f957.mp3"
+        }
+       ],
+       "au": "media/x5/sk/184749f957.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/14/h-xie.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "model": "他在写汉字呢。",
+       "mp": "Tā zài xiě Hànzì ne.",
+       "keys": [
+        [
+         "写"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "他在写汉字呢。",
+         "p": "Tā zài xiě Hànzì ne.",
+         "au": "media/x5/sk/b37ee03751.mp3"
+        }
+       ],
+       "au": "media/x5/sk/b37ee03751.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/15/mt-2.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "model": "去年我去了北京。",
+       "mp": "Qùnián wǒ qù le Běijīng.",
+       "keys": [
+        [
+         "北京",
+         "好玩儿",
+         "漂亮"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "去年我去了北京。",
+         "p": "Qùnián wǒ qù le Běijīng.",
+         "au": "media/x5/sk/f727c014b4.mp3"
+        }
+       ],
+       "au": "media/x5/sk/f727c014b4.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "an"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "卖",
+        "买",
+        "再",
+        "茶"
+       ],
+       "ans": 0,
+       "ex": "卖 mài: bán.",
+       "q": "Chữ Hán của: mài"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "写",
+        "字",
+        "听",
+        "开"
+       ],
+       "ans": 0,
+       "ex": "写 xiě: viết.",
+       "q": "Chữ Hán của: xiě"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "接",
+        "找",
+        "打",
+        "说"
+       ],
+       "ans": 0,
+       "ex": "接 jiē: đón, tiếp đón.",
+       "q": "Chữ Hán của: jiē"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "请",
+        "杯",
+        "给",
+        "坐"
+       ],
+       "ans": 2,
+       "ex": "给 gěi: đưa cho, cho.",
+       "q": "Chữ Hán của: gěi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "那",
+        "哪",
+        "都",
+        "多"
+       ],
+       "ans": 2,
+       "ex": "都 dōu: đều.",
+       "q": "Chữ Hán của: dōu"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "晚",
+        "书",
+        "早",
+        "是"
+       ],
+       "ans": 2,
+       "ex": "早 zǎo: sớm.",
+       "q": "Chữ Hán của: zǎo"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "电话",
+        "面包",
+        "问题",
+        "早饭"
+       ],
+       "ans": 2,
+       "ex": "问题 wèntí: câu hỏi, vấn đề.",
+       "q": "Chữ Hán của: wèntí"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "看见",
+        "再见",
+        "听见",
+        "听歌"
+       ],
+       "ans": 2,
+       "ex": "听见 tīngjiàn: nghe thấy.",
+       "q": "Chữ Hán của: tīngjiàn"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "飞机",
+        "手机",
+        "机场",
+        "时间"
+       ],
+       "ans": 2,
+       "ex": "机场 jīchǎng: sân bay.",
+       "q": "Chữ Hán của: jīchǎng"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Bật/tắt phiên âm và nghĩa; nghe mẫu rồi tự đọc từng câu.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "我想去北京",
+       "lines": [
+        {
+         "s": "an",
+         "t": "我叫安妮，是泰国人。",
+         "p": "Wǒ jiào Ānnī, shì Tàiguó rén.",
+         "vi": "Mình là An Ni, người Thái Lan.",
+         "au": "media/x5/sk/1bc10e155b.mp3"
+        },
+        {
+         "s": "an",
+         "t": "去年我和男朋友坐火车去了西安，那儿非常好玩儿。",
+         "p": "Qùnián wǒ hé nánpéngyou zuò huǒchē qù le Xī'ān, nàr fēicháng hǎowánr.",
+         "vi": "Năm ngoái mình và bạn trai đi tàu hỏa đến Tây An, ở đó rất vui.",
+         "au": "media/x5/sk/51302adbe2.mp3"
+        },
+        {
+         "s": "an",
+         "t": "今年我和同学们想去北京。",
+         "p": "Jīnnián wǒ hé tóngxuémen xiǎng qù Běijīng.",
+         "vi": "Năm nay mình và các bạn học muốn đi Bắc Kinh.",
+         "au": "media/x5/sk/2f3f5a8422.mp3"
+        },
+        {
+         "s": "an",
+         "t": "我们星期天坐飞机去，要九个小时。",
+         "p": "Wǒmen xīngqītiān zuò fēijī qù, yào jiǔ gè xiǎoshí.",
+         "vi": "Chủ nhật chúng mình đi máy bay, mất chín tiếng.",
+         "au": "media/x5/sk/65a11be81a.mp3"
+        },
+        {
+         "s": "an",
+         "t": "王老师的姐姐有时间，她来大兴机场接我们。",
+         "p": "Wáng lǎoshī de jiějie yǒu shíjiān, tā lái Dàxīng Jīchǎng jiē wǒmen.",
+         "vi": "Chị gái cô Vương có thời gian, chị ấy đến sân bay Đại Hưng đón chúng mình.",
+         "au": "media/x5/sk/d4486ff35e.mp3"
+        },
+        {
+         "s": "an",
+         "t": "我们住在王老师家，太高兴了！",
+         "p": "Wǒmen zhù zài Wáng lǎoshī jiā, tài gāoxìng le!",
+         "vi": "Chúng mình ở nhà cô Vương, vui quá!",
+         "au": "media/x5/sk/07913f35a4.mp3"
+        }
+       ],
+       "au": "media/x5/sk/d48357e6821.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn đáp án",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "去年安妮去了西安。",
+       "p": "Qùnián Ānnī qù le Xī'ān.",
+       "ans": true,
+       "ex": "去年我和男朋友去了西安."
+      },
+      {
+       "type": "rtf",
+       "zh": "她们坐火车去北京。",
+       "p": "Tāmen zuò huǒchē qù Běijīng.",
+       "ans": false,
+       "ex": "去北京: 坐飞机."
+      },
+      {
+       "type": "rtf",
+       "zh": "去北京要九个小时。",
+       "p": "Qù Běijīng yào jiǔ gè xiǎoshí.",
+       "ans": true,
+       "ex": "要九个小时."
+      },
+      {
+       "type": "rtf",
+       "zh": "王老师去机场接她们。",
+       "p": "Wáng lǎoshī qù jīchǎng jiē tāmen.",
+       "ans": false,
+       "ex": "王老师的姐姐来接."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你听见了吗？",
+         "对不起，没听见。"
+        ],
+        [
+         "你昨天买什么了？",
+         "买了两本书。"
+        ],
+        [
+         "你们都会写汉字吗？",
+         "有的会，有的不会。"
+        ],
+        [
+         "火车几点开？",
+         "下午三点。"
+        ]
+       ],
+       "pp": [
+        [
+         "Nǐ tīngjiàn le ma?",
+         "Duìbuqǐ, méi tīngjiàn."
+        ],
+        [
+         "Nǐ zuótiān mǎi shénme le?",
+         "Mǎi le liǎng běn shū."
+        ],
+        [
+         "Nǐmen dōu huì xiě Hànzì ma?",
+         "Yǒude huì, yǒude bú huì."
+        ],
+        [
+         "Huǒchē jǐ diǎn kāi?",
+         "Xiàwǔ sān diǎn."
+        ]
+       ],
+       "ex": "听见 → 没听见; 买什么 → 买了……; 都会……吗 → 有的会，有的不会; 几点 → giờ."
+      },
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你爱吃哪个菜？",
+         "我喜欢这个。"
+        ],
+        [
+         "去机场要几个小时？",
+         "一个小时。"
+        ],
+        [
+         "谁去接你？",
+         "我男朋友来接我。"
+        ],
+        [
+         "你去年去了哪儿？",
+         "我去了法国。"
+        ]
+       ],
+       "pp": [
+        [
+         "Nǐ ài chī nǎge cài?",
+         "Wǒ xǐhuan zhège."
+        ],
+        [
+         "Qù jīchǎng yào jǐ gè xiǎoshí?",
+         "Yí gè xiǎoshí."
+        ],
+        [
+         "Shéi qù jiē nǐ?",
+         "Wǒ nánpéngyou lái jiē wǒ."
+        ],
+        [
+         "Nǐ qùnián qù le nǎr?",
+         "Wǒ qù le Fǎguó."
+        ]
+       ],
+       "ex": "哪个菜 → 这个; 几个小时 → 一个小时; 谁 → 男朋友; 哪儿 → 法国."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "坐",
+       "p": "zuò",
+       "vi": "ngồi"
+      },
+      {
+       "type": "stroke",
+       "ch": "茶",
+       "p": "chá",
+       "vi": "trà"
+      },
+      {
+       "type": "stroke",
+       "ch": "听",
+       "p": "tīng",
+       "vi": "nghe"
+      },
+      {
+       "type": "stroke",
+       "ch": "字",
+       "p": "zì",
+       "vi": "chữ"
+      },
+      {
+       "type": "stroke",
+       "ch": "年",
+       "p": "nián",
+       "vi": "năm"
+      },
+      {
+       "type": "stroke",
+       "ch": "早",
+       "p": "zǎo",
+       "vi": "sớm"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "一杯",
+        "给",
+        "请",
+        "牛奶",
+        "我"
+       ],
+       "ans": "请给我一杯牛奶",
+       "ap": "Qǐng gěi wǒ yì bēi niúnǎi.",
+       "ex": "给 + người + vật.",
+       "as": "请给我一杯牛奶。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "一个",
+        "我",
+        "老师",
+        "问",
+        "问题"
+       ],
+       "ans": "我问老师一个问题",
+       "ap": "Wǒ wèn lǎoshī yí gè wèntí.",
+       "ex": "问 + người + việc.",
+       "as": "我问老师一个问题。",
+       "alt": [
+        "老师问我一个问题"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "两本",
+        "买了",
+        "我",
+        "书"
+       ],
+       "ans": "我买了两本书",
+       "ap": "Wǒ mǎi le liǎng běn shū.",
+       "ex": "V + 了 + số lượng + O.",
+       "as": "我买了两本书。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "都",
+        "汉语",
+        "同学们",
+        "会说"
+       ],
+       "ans": "同学们都会说汉语",
+       "ap": "Tóngxuémen dōu huì shuō Hànyǔ.",
+       "ex": "S + 都 + V.",
+       "as": "同学们都会说汉语。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "去了",
+        "去年",
+        "西安",
+        "我"
+       ],
+       "ans": "我去年去了西安",
+       "ap": "Wǒ qùnián qù le Xī'ān.",
+       "ex": "thời gian + V + 了.",
+       "as": "我去年去了西安。",
+       "alt": [
+        "去年我去了西安"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "要",
+        "坐飞机",
+        "小时",
+        "三个"
+       ],
+       "ans": "坐飞机要三个小时",
+       "ap": "Zuò fēijī yào sān gè xiǎoshí.",
+       "ex": "要 + số + 个 + 小时.",
+       "as": "坐飞机要三个小时。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Cho tôi một cốc trà.",
+       "model": "请给我一杯茶。",
+       "mp": "Qǐng gěi wǒ yì bēi chá.",
+       "keys": [
+        [
+         "给我",
+         "我要"
+        ],
+        [
+         "一杯"
+        ],
+        [
+         "茶"
+        ]
+       ],
+       "ex": "请 + 给 + 我 + 一杯茶."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi ngồi đây được không?",
+       "model": "我可以坐这儿吗？",
+       "mp": "Wǒ kěyǐ zuò zhèr ma?",
+       "keys": [
+        [
+         "可以"
+        ],
+        [
+         "坐"
+        ],
+        [
+         "这儿",
+         "这里"
+        ]
+       ],
+       "ex": "可以 + V + 吗？"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Hôm qua mình đã xem một bộ phim.",
+       "model": "我昨天看了一个电影。",
+       "mp": "Wǒ zuótiān kàn le yí gè diànyǐng.",
+       "keys": [
+        [
+         "昨天"
+        ],
+        [
+         "看了"
+        ],
+        [
+         "一个"
+        ],
+        [
+         "电影"
+        ]
+       ],
+       "ex": "V + 了 + số lượng + O."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Chúng mình đều là học sinh.",
+       "model": "我们都是学生。",
+       "mp": "Wǒmen dōu shì xuésheng.",
+       "keys": [
+        [
+         "我们"
+        ],
+        [
+         "都是"
+        ],
+        [
+         "学生"
+        ]
+       ],
+       "ex": "S + 都 + 是."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Mình thích cái này, cũng thích cái kia.",
+       "model": "我喜欢这个，也喜欢那个。",
+       "mp": "Wǒ xǐhuan zhège, yě xǐhuan nàge.",
+       "keys": [
+        [
+         "喜欢这个",
+         "爱这个"
+        ],
+        [
+         "也"
+        ],
+        [
+         "那个"
+        ]
+       ],
+       "ex": "……，也 + V."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Năm nay mình muốn đi Bắc Kinh.",
+       "model": "今年我想去北京。",
+       "mp": "Jīnnián wǒ xiǎng qù Běijīng.",
+       "keys": [
+        [
+         "今年"
+        ],
+        [
+         "想去",
+         "要去"
+        ],
+        [
+         "北京"
+        ]
+       ],
+       "ex": "今年 + 想去."
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 15,
+   "minutes": 8
+  },
+  "on-co": {
+   "cast": [
+    "li"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ngữ pháp Bài 13",
+     "k": "Ngữ pháp Bài 13",
+     "go": "Cẩm Nang Bài 13",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "可以了",
+        "可以",
+        "一下"
+       ],
+       "ans": 1,
+       "ex": "可以 + V + 吗: xin phép.",
+       "op": [
+        "kěyǐ le",
+        "kěyǐ",
+        "yíxià"
+       ],
+       "zh": "我＿＿坐这儿吗？",
+       "qp": "Wǒ ＿＿ zuò zhèr ma?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "给我",
+        "我给",
+        "我"
+       ],
+       "ans": 0,
+       "ex": "给 + người + vật.",
+       "op": [
+        "gěi wǒ",
+        "wǒ gěi",
+        "wǒ"
+       ],
+       "zh": "请＿＿一杯茶。",
+       "qp": "Qǐng ＿＿ yì bēi chá."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "一半",
+        "一杯",
+        "一下"
+       ],
+       "ans": 2,
+       "ex": "V + 一下: … một chút.",
+       "op": [
+        "yíbàn",
+        "yì bēi",
+        "yíxià"
+       ],
+       "zh": "你看＿＿这个问题。",
+       "qp": "Nǐ kàn ＿＿ zhège wèntí."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ngữ pháp Bài 14",
+     "k": "Ngữ pháp Bài 14",
+     "go": "Cẩm Nang Bài 14",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "吗",
+        "的",
+        "了"
+       ],
+       "ans": 2,
+       "ex": "V + 了 + số lượng + O.",
+       "op": [
+        "ma",
+        "de",
+        "le"
+       ],
+       "zh": "昨天我看＿＿一个电影。",
+       "qp": "Zuótiān wǒ kàn ＿＿ yí gè diànyǐng."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "都",
+        "些",
+        "有的"
+       ],
+       "ans": 0,
+       "ex": "都 đứng trước động từ: đều.",
+       "op": [
+        "dōu",
+        "xiē",
+        "yǒude"
+       ],
+       "zh": "他们＿＿是小学生。",
+       "qp": "Tāmen ＿＿ shì xiǎoxuéshēng."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "没有",
+        "不要",
+        "不会"
+       ],
+       "ans": 1,
+       "ex": "不要 + V: đừng.",
+       "op": [
+        "méiyǒu",
+        "búyào",
+        "bú huì"
+       ],
+       "zh": "上课了，＿＿说话。",
+       "qp": "Shàng kè le, ＿＿ shuō huà."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ngữ pháp Bài 15",
+     "k": "Ngữ pháp Bài 15",
+     "go": "Cẩm Nang Bài 15",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "都",
+        "也",
+        "和"
+       ],
+       "ans": 1,
+       "ex": "……，也……: cũng.",
+       "op": [
+        "dōu",
+        "yě",
+        "hé"
+       ],
+       "zh": "我喜欢喝茶，＿＿喜欢喝牛奶。",
+       "qp": "Wǒ xǐhuan hē chá, ＿＿ xǐhuan hē niúnǎi."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "要",
+        "想",
+        "会"
+       ],
+       "ans": 0,
+       "ex": "要 + thời gian: mất …",
+       "op": [
+        "yào",
+        "xiǎng",
+        "huì"
+       ],
+       "zh": "我坐飞机去北京，＿＿两个小时。",
+       "qp": "Wǒ zuò fēijī qù Běijīng, ＿＿ liǎng gè xiǎoshí."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "住",
+        "到",
+        "接"
+       ],
+       "ans": 2,
+       "ex": "接: đón.",
+       "op": [
+        "zhù",
+        "dào",
+        "jiē"
+       ],
+       "zh": "你去机场＿＿我，好吗？",
+       "qp": "Nǐ qù jīchǎng ＿＿ wǒ, hǎo ma?"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "我",
+        "一点儿",
+        "给",
+        "热水",
+        "请"
+       ],
+       "ans": "请给我一点儿热水",
+       "ap": "Qǐng gěi wǒ yìdiǎnr rè shuǐ.",
+       "ex": "给 + 一点儿 (Bài 12).",
+       "as": "请给我一点儿热水。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "正在",
+        "打电话",
+        "呢",
+        "服务员"
+       ],
+       "ans": "服务员正在打电话呢",
+       "ap": "Fúwùyuán zhèngzài dǎ diànhuà ne.",
+       "ex": "正在 (Bài 11).",
+       "as": "服务员正在打电话呢。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "看病",
+        "昨天",
+        "去医院",
+        "他们",
+        "都"
+       ],
+       "ans": "他们昨天都去医院看病",
+       "ap": "Tāmen zuótiān dōu qù yīyuàn kàn bìng.",
+       "ex": "thời gian + 都 + V.",
+       "as": "他们昨天都去医院看病。",
+       "alt": [
+        "昨天他们都去医院看病"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "喝了",
+        "一杯",
+        "热水",
+        "我"
+       ],
+       "ans": "我喝了一杯热水",
+       "ap": "Wǒ hē le yì bēi rè shuǐ.",
+       "ex": "V + 了 + 一杯 (Bài 13).",
+       "as": "我喝了一杯热水。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "火车",
+        "几点",
+        "北京",
+        "到"
+       ],
+       "ans": "火车几点到北京",
+       "ap": "Huǒchē jǐ diǎn dào Běijīng?",
+       "ex": "几点 + 到 + nơi chốn.",
+       "as": "火车几点到北京？"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "给",
+        "请",
+        "热水",
+        "我",
+        "一杯"
+       ],
+       "ans": "请给我一杯热水",
+       "ap": "Qǐng gěi wǒ yì bēi rè shuǐ.",
+       "ex": "给 + người + vật (Bài 13).",
+       "as": "请给我一杯热水。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "k": "Hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你吃午饭了吗？",
+         "我吃了两个包子。"
+        ],
+        [
+         "他们是谁？",
+         "他们都是我的同学。"
+        ],
+        [
+         "你明年几岁？",
+         "我明年二十岁。"
+        ],
+        [
+         "现在几点了？",
+         "十二点了，太晚了。"
+        ]
+       ],
+       "pp": [
+        [
+         "Nǐ chī wǔfàn le ma?",
+         "Wǒ chī le liǎng gè bāozi."
+        ],
+        [
+         "Tāmen shì shéi?",
+         "Tāmen dōu shì wǒ de tóngxué."
+        ],
+        [
+         "Nǐ míngnián jǐ suì?",
+         "Wǒ míngnián èrshí suì."
+        ],
+        [
+         "Xiànzài jǐ diǎn le?",
+         "Shí'èr diǎn le, tài wǎn le."
+        ]
+       ],
+       "ex": "吃了吗 → 吃了……; 是谁 → 同学; 几岁 → 二十岁; 几点了 → 十二点了."
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "xue",
+    "yue",
+    "fei",
+    "tian",
+    "wen"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "鸡蛋",
+       "pic": {
+        "img": "media/13/h-jidan.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": true,
+       "ex": "鸡蛋 jīdàn: trứng gà.",
+       "au": "media/13/w-jidan.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "听",
+       "pic": {
+        "img": "media/14/h-ting.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": true,
+       "ex": "听 tīng: nghe.",
+       "au": "media/14/w-ting.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "飞机",
+       "pic": {
+        "img": "media/15/h-feiji.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": true,
+       "ex": "飞机 fēijī: máy bay.",
+       "au": "media/15/w-feiji.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "茶",
+       "pic": {
+        "img": "media/13/h-mianbao.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": false,
+       "ex": "Từ nghe là 茶 (trà, chè); ảnh là 面包 (bánh mì).",
+       "au": "media/13/w-cha.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "说话",
+       "pic": {
+        "img": "media/14/h-xie.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": false,
+       "ex": "Từ nghe là 说话 (nói chuyện); ảnh là 写 (viết).",
+       "au": "media/14/w-shuohua.mp3"
+      },
+      {
+       "type": "ltf",
+       "w": "家人",
+       "pic": {
+        "img": "media/15/h-nanpengyou.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "ans": false,
+       "ex": "Từ nghe là 家人 (người nhà); ảnh là 男朋友 (bạn trai, người yêu).",
+       "au": "media/15/w-jiaren.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "xue",
+         "t": "请给我一杯茶。",
+         "p": "Qǐng gěi wǒ yì bēi chá.",
+         "au": "media/x5/sk/35e03bffe7.mp3"
+        }
+       ],
+       "zh": "请给我一杯茶。",
+       "p": "Qǐng gěi wǒ yì bēi chá.",
+       "opts": [
+        {
+         "img": "media/13/h-jidan.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/13/h-mianbao.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/13/h-cha.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 2,
+       "ex": "一杯茶: một cốc trà.",
+       "au": "media/x5/sk/35e03bffe7.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "yue",
+         "t": "老师，我可以问一个问题吗？",
+         "p": "Lǎoshī, wǒ kěyǐ wèn yí gè wèntí ma?",
+         "au": "media/x5/sk/4c8afeb64c.mp3"
+        }
+       ],
+       "zh": "老师，我可以问一个问题吗？",
+       "p": "Lǎoshī, wǒ kěyǐ wèn yí gè wèntí ma?",
+       "opts": [
+        {
+         "img": "media/13/mt-1.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/13/mt-2.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/13/h-gei.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 0,
+       "ex": "问问题: hỏi.",
+       "au": "media/x5/sk/4c8afeb64c.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "fei",
+         "t": "请大家不要说话！",
+         "p": "Qǐng dàjiā búyào shuō huà!",
+         "au": "media/x5/sk/bfc2580944.mp3"
+        }
+       ],
+       "zh": "请大家不要说话！",
+       "p": "Qǐng dàjiā búyào shuō huà!",
+       "opts": [
+        {
+         "img": "media/14/mt-1.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/14/h-xie.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/14/mt-4.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 2,
+       "ex": "上课不要说话.",
+       "au": "media/x5/sk/bfc2580944.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "tian",
+         "t": "太晚了，我要睡觉了。",
+         "p": "Tài wǎn le, wǒ yào shuì jiào le.",
+         "au": "media/x5/sk/5e6791f99f.mp3"
+        }
+       ],
+       "zh": "太晚了，我要睡觉了。",
+       "p": "Tài wǎn le, wǒ yào shuì jiào le.",
+       "opts": [
+        {
+         "img": "media/14/h-wan.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/14/h-zhongwu.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/14/h-huoche.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 0,
+       "ex": "晚: muộn.",
+       "au": "media/x5/sk/5e6791f99f.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "yue",
+         "t": "姐姐在机场接我们。",
+         "p": "Jiějie zài jīchǎng jiē wǒmen.",
+         "au": "media/x5/sk/484d731173.mp3"
+        }
+       ],
+       "zh": "姐姐在机场接我们。",
+       "p": "Jiějie zài jīchǎng jiē wǒmen.",
+       "opts": [
+        {
+         "img": "media/15/h-zao.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/15/ws-1.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/15/mt-3.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 2,
+       "ex": "在机场接我们.",
+       "au": "media/x5/sk/484d731173.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wen",
+         "t": "这些菜都很好吃。",
+         "p": "Zhèxiē cài dōu hěn hǎochī.",
+         "au": "media/x5/sk/d3e5f5112f.mp3"
+        }
+       ],
+       "zh": "这些菜都很好吃。",
+       "p": "Zhèxiē cài dōu hěn hǎochī.",
+       "opts": [
+        {
+         "img": "media/15/nhom-k1.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/15/h-feiji.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/15/h-beijing.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 0,
+       "ex": "菜: món ăn.",
+       "au": "media/x5/sk/d3e5f5112f.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn câu đáp lại",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "我是刘明。",
+        "我要一斤饺子。",
+        "在前边。"
+       ],
+       "ans": 1,
+       "ex": "您要什么 → 我要…….",
+       "op": [
+        "Wǒ shì Liú Míng.",
+        "Wǒ yào yì jīn jiǎozi.",
+        "Zài qiánbian."
+       ],
+       "au": "media/13/k3-1.mp3",
+       "al": "Nghe câu"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我是王老师。",
+        "没看见。",
+        "我坐火车。"
+       ],
+       "ans": 1,
+       "ex": "看见……了吗 → 没看见.",
+       "op": [
+        "Wǒ shì Wáng lǎoshī.",
+        "Méi kànjiàn.",
+        "Wǒ zuò huǒchē."
+       ],
+       "au": "media/14/k1-1.mp3",
+       "al": "Nghe câu"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我在饭店。",
+        "我喜欢这个，也喜欢那个。",
+        "我吃饭了。"
+       ],
+       "ans": 1,
+       "ex": "爱吃哪个菜 → 喜欢这个.",
+       "op": [
+        "Wǒ zài fàndiàn.",
+        "Wǒ xǐhuan zhège, yě xǐhuan nàge.",
+        "Wǒ chī fàn le."
+       ],
+       "au": "media/15/k1-1.mp3",
+       "al": "Nghe câu"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "可以，你问吧。",
+        "我不认识他。",
+        "这是我的书。"
+       ],
+       "ans": 0,
+       "ex": "可以……吗 → 可以.",
+       "op": [
+        "Kěyǐ, nǐ wèn ba.",
+        "Wǒ bú rènshi tā.",
+        "Zhè shì wǒ de shū."
+       ],
+       "au": "media/13/k1-1.mp3",
+       "al": "Nghe câu"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我们都会写了。",
+        "我们都去。",
+        "这是汉字。"
+       ],
+       "ans": 0,
+       "ex": "会写汉字了吗 → 都会写了.",
+       "op": [
+        "Wǒmen dōu huì xiě le.",
+        "Wǒmen dōu qù.",
+        "Zhè shì Hànzì."
+       ],
+       "au": "media/14/k2-1.mp3",
+       "al": "Nghe câu"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "今年我想去北京。",
+        "我在学校。",
+        "我坐飞机。"
+       ],
+       "ans": 0,
+       "ex": "想去哪儿 → 想去北京.",
+       "op": [
+        "Jīnnián wǒ xiǎng qù Běijīng.",
+        "Wǒ zài xuéxiào.",
+        "Wǒ zuò fēijī."
+       ],
+       "au": "media/15/k2-1.mp3",
+       "al": "Nghe câu"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "鸡蛋",
+        "面包",
+        "水果"
+       ],
+       "ans": 0,
+       "ex": "鸡蛋 jīdàn: trứng gà.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "jīdàn",
+        "miànbāo",
+        "shuǐguǒ"
+       ],
+       "pic": {
+        "img": "media/13/h-jidan.webp",
+        "alt": "",
+        "fit": 1
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "医生",
+        "服务员",
+        "学生"
+       ],
+       "ans": 1,
+       "ex": "服务员 fúwùyuán: nhân viên phục vụ.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "yīshēng",
+        "fúwùyuán",
+        "xuésheng"
+       ],
+       "pic": {
+        "img": "media/13/h-fuwuyuan.webp",
+        "alt": "",
+        "fit": 1
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "火车",
+        "出租车",
+        "电影"
+       ],
+       "ans": 0,
+       "ex": "火车 huǒchē: tàu hỏa.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "huǒchē",
+        "chūzūchē",
+        "diànyǐng"
+       ],
+       "pic": {
+        "img": "media/14/h-huoche.webp",
+        "alt": "",
+        "fit": 1
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "写",
+        "听",
+        "说"
+       ],
+       "ans": 1,
+       "ex": "听 tīng: nghe.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "xiě",
+        "tīng",
+        "shuō"
+       ],
+       "pic": {
+        "img": "media/14/h-ting.webp",
+        "alt": "",
+        "fit": 1
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "飞机",
+        "火车",
+        "手机"
+       ],
+       "ans": 0,
+       "ex": "飞机 fēijī: máy bay.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "fēijī",
+        "huǒchē",
+        "shǒujī"
+       ],
+       "pic": {
+        "img": "media/15/h-feiji.webp",
+        "alt": "",
+        "fit": 1
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "同学",
+        "家人",
+        "医生"
+       ],
+       "ans": 1,
+       "ex": "家人 jiārén: người nhà.",
+       "q": "Chọn từ đúng với ảnh:",
+       "op": [
+        "tóngxué",
+        "jiārén",
+        "yīshēng"
+       ],
+       "pic": {
+        "img": "media/15/h-jiaren.webp",
+        "alt": "",
+        "fit": 1
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "请",
+        "再",
+        "给"
+       ],
+       "ans": 0,
+       "ex": "请坐.",
+       "op": [
+        "qǐng",
+        "zài",
+        "gěi"
+       ],
+       "zh": "先生，＿＿坐！",
+       "qp": "Xiānsheng, ＿＿ zuò!"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "都",
+        "了",
+        "再"
+       ],
+       "ans": 0,
+       "ex": "S số nhiều + 都.",
+       "op": [
+        "dōu",
+        "le",
+        "zài"
+       ],
+       "zh": "她们＿＿是我的老师。",
+       "qp": "Tāmen ＿＿ shì wǒ de lǎoshī."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "接",
+        "住",
+        "爱"
+       ],
+       "ans": 0,
+       "ex": "去机场接人.",
+       "op": [
+        "jiē",
+        "zhù",
+        "ài"
+       ],
+       "zh": "我去机场＿＿朋友。",
+       "qp": "Wǒ qù jīchǎng ＿＿ péngyou."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "本",
+        "件",
+        "杯"
+       ],
+       "ans": 2,
+       "ex": "一杯牛奶.",
+       "op": [
+        "běn",
+        "jiàn",
+        "bēi"
+       ],
+       "zh": "我想喝一＿＿牛奶。",
+       "qp": "Wǒ xiǎng hē yī ＿＿ niúnǎi."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "有点儿",
+        "哪些",
+        "有的"
+       ],
+       "ans": 2,
+       "ex": "有的……有的…….",
+       "op": [
+        "yǒudiǎnr",
+        "nǎxiē",
+        "yǒude"
+       ],
+       "zh": "这些衣服＿＿贵，有的便宜。",
+       "qp": "Zhèxiē yīfu ＿＿ guì, yǒude piányi."
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "几",
+        "那里",
+        "哪个"
+       ],
+       "ans": 2,
+       "ex": "哪个 + N.",
+       "op": [
+        "jǐ",
+        "nàlǐ",
+        "nǎge"
+       ],
+       "zh": "你喜欢＿＿电影？",
+       "qp": "Nǐ xǐhuan ＿＿ diànyǐng?"
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你有男朋友吗？",
+         "有，他是大学生。"
+        ],
+        [
+         "你学了几年汉语？",
+         "我学了一年。"
+        ],
+        [
+         "六点到，早不早？",
+         "太早了！"
+        ],
+        [
+         "你怎么去北京？",
+         "我坐飞机去。"
+        ]
+       ],
+       "pp": [
+        [
+         "Nǐ yǒu nánpéngyou ma?",
+         "Yǒu, tā shì dàxuéshēng."
+        ],
+        [
+         "Nǐ xué le jǐ nián Hànyǔ?",
+         "Wǒ xué le yì nián."
+        ],
+        [
+         "Liù diǎn dào, zǎo bu zǎo?",
+         "Tài zǎo le!"
+        ],
+        [
+         "Nǐ zěnme qù Běijīng?",
+         "Wǒ zuò fēijī qù."
+        ]
+       ],
+       "ex": "有……吗 → 有; 几年 → 一年; 早不早 → 太早了; 怎么去 → 坐飞机."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "note": "Sắp xếp thẻ thành câu.",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "您",
+        "什么",
+        "喝",
+        "想"
+       ],
+       "ans": "您想喝什么",
+       "ap": "Nín xiǎng hē shénme?",
+       "ex": "想 + V.",
+       "as": "您想喝什么？"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "三个",
+        "他",
+        "写了",
+        "字"
+       ],
+       "ans": "他写了三个字",
+       "ap": "Tā xiě le sān gè zì.",
+       "ex": "V + 了 + số lượng + O.",
+       "as": "他写了三个字。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "我家人",
+        "中国菜",
+        "爱吃",
+        "都"
+       ],
+       "ans": "我家人都爱吃中国菜",
+       "ap": "Wǒ jiārén dōu ài chī Zhōngguó cài.",
+       "ex": "S + 都 + 爱 + V.",
+       "as": "我家人都爱吃中国菜。"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

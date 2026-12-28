@@ -7,7 +7,7 @@ from tu_hsk1 import kiem
 from lex_hsk1 import LEX1, py, LA
 NO_PY = False
 LEX.clear(); LEX.update(LEX1)
-SO = int(KEY)
+SO = int(KEY) if KEY.isdigit() else int(os.environ.get('YY_SO', 15))
 
 
 def lo(s, zh, vi, a):

@@ -1,0 +1,1550 @@
+{
+ "lesson": "x5",
+ "title": "学习小结五 · Tổng kết 5 · Bài 13–15",
+ "giangDuong": {
+  "source": "tổng hợp Bài 13–15",
+  "slides": "slides-x5.json"
+ },
+ "vocab": [
+  {
+   "h": "可以",
+   "p": "kěyǐ",
+   "m": "có thể, được",
+   "a": "media/13/w-keyi.mp3"
+  },
+  {
+   "h": "再",
+   "p": "zài",
+   "m": "lại, thêm lần nữa",
+   "a": "media/13/w-zai.mp3"
+  },
+  {
+   "h": "问题",
+   "p": "wèntí",
+   "m": "câu hỏi, vấn đề",
+   "a": "media/13/w-wenti.mp3"
+  },
+  {
+   "h": "卖",
+   "p": "mài",
+   "m": "bán",
+   "a": "media/13/w-mai.mp3"
+  },
+  {
+   "h": "打电话",
+   "p": "dǎ diànhuà",
+   "m": "gọi điện thoại",
+   "a": "media/13/w-dadianhua.mp3"
+  },
+  {
+   "h": "一下",
+   "p": "yíxià",
+   "m": "một chút, thử (sau động từ)",
+   "a": "media/13/w-yixia.mp3"
+  },
+  {
+   "h": "服务员",
+   "p": "fúwùyuán",
+   "m": "nhân viên phục vụ",
+   "a": "media/13/w-fuwuyuan.mp3"
+  },
+  {
+   "h": "女士",
+   "p": "nǚshì",
+   "m": "bà, cô, quý bà, quý cô",
+   "a": "media/13/w-nvshi.mp3"
+  },
+  {
+   "h": "请",
+   "p": "qǐng",
+   "m": "mời, xin, hãy",
+   "a": "media/13/w-qing.mp3"
+  },
+  {
+   "h": "坐",
+   "p": "zuò",
+   "m": "ngồi",
+   "a": "media/13/w-zuo.mp3"
+  },
+  {
+   "h": "给",
+   "p": "gěi",
+   "m": "đưa cho, cho",
+   "a": "media/13/w-gei.mp3"
+  },
+  {
+   "h": "杯",
+   "p": "bēi",
+   "m": "ly, cốc, tách",
+   "a": "media/13/w-bei.mp3"
+  },
+  {
+   "h": "要",
+   "p": "yào",
+   "m": "cần, muốn (gọi món)",
+   "a": "media/13/w-yao.mp3"
+  },
+  {
+   "h": "早饭",
+   "p": "zǎofàn",
+   "m": "bữa sáng",
+   "a": "media/13/w-zaofan.mp3"
+  },
+  {
+   "h": "这个",
+   "p": "zhège",
+   "m": "cái này",
+   "a": "media/13/w-zhege.mp3"
+  },
+  {
+   "h": "面包",
+   "p": "miànbāo",
+   "m": "bánh mì",
+   "a": "media/13/w-mianbao.mp3"
+  },
+  {
+   "h": "鸡蛋",
+   "p": "jīdàn",
+   "m": "trứng gà",
+   "a": "media/13/w-jidan.mp3"
+  },
+  {
+   "h": "先生",
+   "p": "xiānsheng",
+   "m": "anh, ông, quý ông",
+   "a": "media/13/w-xiansheng.mp3"
+  },
+  {
+   "h": "一半",
+   "p": "yíbàn",
+   "m": "một nửa",
+   "a": "media/13/w-yiban.mp3"
+  },
+  {
+   "h": "茶",
+   "p": "chá",
+   "m": "trà, chè",
+   "a": "media/13/w-cha.mp3"
+  },
+  {
+   "h": "上",
+   "p": "shàng",
+   "m": "lên (xe, tàu); bắt đầu đi học",
+   "a": "media/14/w-shang.mp3"
+  },
+  {
+   "h": "火车",
+   "p": "huǒchē",
+   "m": "tàu hỏa, xe lửa",
+   "a": "media/14/w-huoche.mp3"
+  },
+  {
+   "h": "中午",
+   "p": "zhōngwǔ",
+   "m": "buổi trưa",
+   "a": "media/14/w-zhongwu.mp3"
+  },
+  {
+   "h": "开",
+   "p": "kāi",
+   "m": "lái, chạy, khởi hành",
+   "a": "media/14/w-kai.mp3"
+  },
+  {
+   "h": "有些",
+   "p": "yǒuxiē",
+   "m": "có một số, có một vài",
+   "a": "media/14/w-youxie.mp3"
+  },
+  {
+   "h": "有的",
+   "p": "yǒude",
+   "m": "có người, có cái",
+   "a": "media/14/w-youde.mp3"
+  },
+  {
+   "h": "了",
+   "p": "le",
+   "m": "(sau động từ) đã… xong",
+   "a": "media/14/w-le.mp3"
+  },
+  {
+   "h": "写",
+   "p": "xiě",
+   "m": "viết",
+   "a": "media/14/w-xie.mp3"
+  },
+  {
+   "h": "都",
+   "p": "dōu",
+   "m": "đều",
+   "a": "media/14/w-dou.mp3"
+  },
+  {
+   "h": "听见",
+   "p": "tīngjiàn",
+   "m": "nghe thấy",
+   "a": "media/14/w-tingjian.mp3"
+  },
+  {
+   "h": "不要",
+   "p": "búyào",
+   "m": "đừng, không được",
+   "a": "media/14/w-buyao.mp3"
+  },
+  {
+   "h": "说话",
+   "p": "shuō huà",
+   "m": "nói chuyện",
+   "a": "media/14/w-shuohua.mp3"
+  },
+  {
+   "h": "听",
+   "p": "tīng",
+   "m": "nghe",
+   "a": "media/14/w-ting.mp3"
+  },
+  {
+   "h": "哪些",
+   "p": "nǎxiē",
+   "m": "những… nào",
+   "a": "media/14/w-naxie.mp3"
+  },
+  {
+   "h": "字",
+   "p": "zì",
+   "m": "chữ",
+   "a": "media/14/w-zi.mp3"
+  },
+  {
+   "h": "汉语",
+   "p": "Hànyǔ",
+   "m": "tiếng Trung Quốc, tiếng Hán",
+   "a": "media/14/w-hanyu.mp3"
+  },
+  {
+   "h": "汉字",
+   "p": "Hànzì",
+   "m": "chữ Hán",
+   "a": "media/14/w-hanzi.mp3"
+  },
+  {
+   "h": "明年",
+   "p": "míngnián",
+   "m": "sang năm, năm tới",
+   "a": "media/14/w-mingnian.mp3"
+  },
+  {
+   "h": "中学",
+   "p": "zhōngxué",
+   "m": "trường trung học",
+   "a": "media/14/w-zhongxue.mp3"
+  },
+  {
+   "h": "小学",
+   "p": "xiǎoxué",
+   "m": "trường tiểu học",
+   "a": "media/14/w-xiaoxue.mp3"
+  },
+  {
+   "h": "中学生",
+   "p": "zhōngxuéshēng",
+   "m": "học sinh trung học",
+   "a": "media/14/w-zhongxuesheng.mp3"
+  },
+  {
+   "h": "小学生",
+   "p": "xiǎoxuéshēng",
+   "m": "học sinh tiểu học",
+   "a": "media/14/w-xiaoxuesheng.mp3"
+  },
+  {
+   "h": "上学",
+   "p": "shàng xué",
+   "m": "đi học, bắt đầu đi học",
+   "a": "media/14/w-shangxue.mp3"
+  },
+  {
+   "h": "他们",
+   "p": "tāmen",
+   "m": "họ, các anh ấy",
+   "a": "media/14/w-tamen.mp3"
+  },
+  {
+   "h": "她们",
+   "p": "tāmen",
+   "m": "họ, các chị ấy (nữ)",
+   "a": "media/14/w-tamen2.mp3"
+  },
+  {
+   "h": "它们",
+   "p": "tāmen",
+   "m": "chúng (đồ vật, con vật)",
+   "a": "media/14/w-tamen3.mp3"
+  },
+  {
+   "h": "晚",
+   "p": "wǎn",
+   "m": "muộn, trễ",
+   "a": "media/14/w-wan.mp3"
+  },
+  {
+   "h": "爱",
+   "p": "ài",
+   "m": "thích, yêu thích",
+   "a": "media/15/w-ai.mp3"
+  },
+  {
+   "h": "哪个",
+   "p": "nǎge",
+   "m": "cái nào, nào",
+   "a": "media/15/w-nage.mp3"
+  },
+  {
+   "h": "去年",
+   "p": "qùnián",
+   "m": "năm ngoái",
+   "a": "media/15/w-qunian.mp3"
+  },
+  {
+   "h": "男朋友",
+   "p": "nánpéngyou",
+   "m": "bạn trai, người yêu",
+   "a": "media/15/w-nanpengyou.mp3"
+  },
+  {
+   "h": "几",
+   "p": "jǐ",
+   "m": "vài, mấy",
+   "a": "media/15/w-ji.mp3"
+  },
+  {
+   "h": "年",
+   "p": "nián",
+   "m": "năm",
+   "a": "media/15/w-nian.mp3"
+  },
+  {
+   "h": "好玩儿",
+   "p": "hǎowánr",
+   "m": "vui, thích, thú vị",
+   "a": "media/15/w-haowanr.mp3"
+  },
+  {
+   "h": "西安",
+   "p": "Xī'ān",
+   "m": "Tây An",
+   "a": "media/15/w-xian.mp3"
+  },
+  {
+   "h": "北京",
+   "p": "Běijīng",
+   "m": "Bắc Kinh",
+   "a": "media/15/w-beijing.mp3"
+  },
+  {
+   "h": "飞机",
+   "p": "fēijī",
+   "m": "máy bay",
+   "a": "media/15/w-feiji.mp3"
+  },
+  {
+   "h": "小时",
+   "p": "xiǎoshí",
+   "m": "tiếng đồng hồ, giờ",
+   "a": "media/15/w-xiaoshi.mp3"
+  },
+  {
+   "h": "家人",
+   "p": "jiārén",
+   "m": "người nhà",
+   "a": "media/15/w-jiaren.mp3"
+  },
+  {
+   "h": "时间",
+   "p": "shíjiān",
+   "m": "thời gian",
+   "a": "media/15/w-shijian.mp3"
+  },
+  {
+   "h": "机场",
+   "p": "jīchǎng",
+   "m": "sân bay",
+   "a": "media/15/w-jichang.mp3"
+  },
+  {
+   "h": "接",
+   "p": "jiē",
+   "m": "đón, tiếp đón",
+   "a": "media/15/w-jie.mp3"
+  },
+  {
+   "h": "住",
+   "p": "zhù",
+   "m": "ở",
+   "a": "media/15/w-zhu.mp3"
+  },
+  {
+   "h": "早",
+   "p": "zǎo",
+   "m": "sớm",
+   "a": "media/15/w-zao.mp3"
+  },
+  {
+   "h": "那",
+   "p": "nà",
+   "m": "vậy thì, thế thì",
+   "a": "media/15/w-na.mp3"
+  },
+  {
+   "h": "大兴机场",
+   "p": "Dàxīng Jīchǎng",
+   "m": "sân bay Đại Hưng",
+   "a": "media/15/w-daxing.mp3"
+  }
+ ],
+ "camNang": {
+  "vocab": [
+   [
+    "可以",
+    "kěyǐ",
+    "có thể, được",
+    "我可以看你的书吗？"
+   ],
+   [
+    "再",
+    "zài",
+    "lại, thêm lần nữa",
+    "我想再看一个电影。"
+   ],
+   [
+    "问题",
+    "wèntí",
+    "câu hỏi, vấn đề",
+    "我有一个问题。"
+   ],
+   [
+    "卖",
+    "mài",
+    "bán",
+    "这家店卖水果。"
+   ],
+   [
+    "打电话",
+    "dǎ diànhuà",
+    "gọi điện thoại",
+    "妈妈在打电话呢。"
+   ],
+   [
+    "一下",
+    "yíxià",
+    "một chút, thử (sau động từ)",
+    "你看一下吧。"
+   ],
+   [
+    "服务员",
+    "fúwùyuán",
+    "nhân viên phục vụ",
+    "她是饭店的服务员。"
+   ],
+   [
+    "女士",
+    "nǚshì",
+    "bà, cô, quý bà, quý cô",
+    "女士，您想买什么？"
+   ],
+   [
+    "请",
+    "qǐng",
+    "mời, xin, hãy",
+    "老师，请喝水。"
+   ],
+   [
+    "坐",
+    "zuò",
+    "ngồi",
+    "女士，请坐！"
+   ],
+   [
+    "给",
+    "gěi",
+    "đưa cho, cho",
+    "妈妈给我一本书。"
+   ],
+   [
+    "杯",
+    "bēi",
+    "ly, cốc, tách",
+    "请给我一杯水。"
+   ],
+   [
+    "要",
+    "yào",
+    "cần, muốn (gọi món)",
+    "我要一杯热水。"
+   ],
+   [
+    "早饭",
+    "zǎofàn",
+    "bữa sáng",
+    "你吃早饭了吗？"
+   ],
+   [
+    "这个",
+    "zhège",
+    "cái này",
+    "这个多少钱？"
+   ],
+   [
+    "面包",
+    "miànbāo",
+    "bánh mì",
+    "我要两个面包。"
+   ],
+   [
+    "鸡蛋",
+    "jīdàn",
+    "trứng gà",
+    "请给我一个鸡蛋。"
+   ],
+   [
+    "先生",
+    "xiānsheng",
+    "anh, ông, quý ông",
+    "先生，您要什么？"
+   ],
+   [
+    "一半",
+    "yíbàn",
+    "một nửa",
+    "面包太大了，我吃一半。"
+   ],
+   [
+    "茶",
+    "chá",
+    "trà, chè",
+    "您喜欢喝茶吗？"
+   ],
+   [
+    "上",
+    "shàng",
+    "lên (xe, tàu); bắt đầu đi học",
+    "车来了，我们上车吧。"
+   ],
+   [
+    "火车",
+    "huǒchē",
+    "tàu hỏa, xe lửa",
+    "我坐火车去西安。"
+   ],
+   [
+    "中午",
+    "zhōngwǔ",
+    "buổi trưa",
+    "你中午吃什么？"
+   ],
+   [
+    "开",
+    "kāi",
+    "lái, chạy, khởi hành",
+    "火车几点开？"
+   ],
+   [
+    "有些",
+    "yǒuxiē",
+    "có một số, có một vài",
+    "有些人在看书。"
+   ],
+   [
+    "有的",
+    "yǒude",
+    "có người, có cái",
+    "有的人喝茶，有的人喝水。"
+   ],
+   [
+    "了",
+    "le",
+    "(sau động từ) đã… xong",
+    "我看了一本书。"
+   ],
+   [
+    "写",
+    "xiě",
+    "viết",
+    "你在写什么？"
+   ],
+   [
+    "都",
+    "dōu",
+    "đều",
+    "我们都是学生。"
+   ],
+   [
+    "听见",
+    "tīngjiàn",
+    "nghe thấy",
+    "对不起，我没听见。"
+   ],
+   [
+    "不要",
+    "búyào",
+    "đừng, không được",
+    "上课不要睡觉。"
+   ],
+   [
+    "说话",
+    "shuō huà",
+    "nói chuyện",
+    "上课不要说话。"
+   ],
+   [
+    "听",
+    "tīng",
+    "nghe",
+    "我喜欢听歌。"
+   ],
+   [
+    "哪些",
+    "nǎxiē",
+    "những… nào",
+    "你会做哪些菜？"
+   ],
+   [
+    "字",
+    "zì",
+    "chữ",
+    "这个字怎么读？"
+   ],
+   [
+    "汉语",
+    "Hànyǔ",
+    "tiếng Trung Quốc, tiếng Hán",
+    "你会说汉语吗？"
+   ],
+   [
+    "汉字",
+    "Hànzì",
+    "chữ Hán",
+    "我写了五个汉字。"
+   ],
+   [
+    "明年",
+    "míngnián",
+    "sang năm, năm tới",
+    "我明年要去中国。"
+   ],
+   [
+    "中学",
+    "zhōngxué",
+    "trường trung học",
+    "姐姐明年上中学。"
+   ],
+   [
+    "小学",
+    "xiǎoxué",
+    "trường tiểu học",
+    "弟弟上小学了。"
+   ],
+   [
+    "中学生",
+    "zhōngxuéshēng",
+    "học sinh trung học",
+    "我姐姐是中学生。"
+   ],
+   [
+    "小学生",
+    "xiǎoxuéshēng",
+    "học sinh tiểu học",
+    "我儿子是小学生。"
+   ],
+   [
+    "上学",
+    "shàng xué",
+    "đi học, bắt đầu đi học",
+    "你几点上学？"
+   ],
+   [
+    "他们",
+    "tāmen",
+    "họ, các anh ấy",
+    "他们都是我的朋友。"
+   ],
+   [
+    "她们",
+    "tāmen",
+    "họ, các chị ấy (nữ)",
+    "她们都是服务员。"
+   ],
+   [
+    "它们",
+    "tāmen",
+    "chúng (đồ vật, con vật)",
+    "我非常喜欢它们。"
+   ],
+   [
+    "晚",
+    "wǎn",
+    "muộn, trễ",
+    "现在太晚了，睡觉吧。"
+   ],
+   [
+    "爱",
+    "ài",
+    "thích, yêu thích",
+    "你爱吃什么？"
+   ],
+   [
+    "哪个",
+    "nǎge",
+    "cái nào, nào",
+    "你爱看哪个电影？"
+   ],
+   [
+    "去年",
+    "qùnián",
+    "năm ngoái",
+    "我去年去了中国。"
+   ],
+   [
+    "男朋友",
+    "nánpéngyou",
+    "bạn trai, người yêu",
+    "她男朋友是医生。"
+   ],
+   [
+    "几",
+    "jǐ",
+    "vài, mấy",
+    "我买了几个面包。"
+   ],
+   [
+    "年",
+    "nián",
+    "năm",
+    "我学了一年汉语。"
+   ],
+   [
+    "好玩儿",
+    "hǎowánr",
+    "vui, thích, thú vị",
+    "那儿非常好玩儿。"
+   ],
+   [
+    "西安",
+    "Xī'ān",
+    "Tây An",
+    "我想坐火车去西安。"
+   ],
+   [
+    "北京",
+    "Běijīng",
+    "Bắc Kinh",
+    "王老师是北京人。"
+   ],
+   [
+    "飞机",
+    "fēijī",
+    "máy bay",
+    "我们坐飞机去北京。"
+   ],
+   [
+    "要",
+    "yào",
+    "cần, mất (thời gian)",
+    "去学校要十分钟。"
+   ],
+   [
+    "小时",
+    "xiǎoshí",
+    "tiếng đồng hồ, giờ",
+    "坐飞机要两个小时。"
+   ],
+   [
+    "家人",
+    "jiārén",
+    "người nhà",
+    "我家人都在北京。"
+   ],
+   [
+    "时间",
+    "shíjiān",
+    "thời gian",
+    "你今天有时间吗？"
+   ],
+   [
+    "机场",
+    "jīchǎng",
+    "sân bay",
+    "请问，机场在哪儿？"
+   ],
+   [
+    "接",
+    "jiē",
+    "đón, tiếp đón",
+    "你可以来接我吗？"
+   ],
+   [
+    "住",
+    "zhù",
+    "ở",
+    "你住哪儿？"
+   ],
+   [
+    "早",
+    "zǎo",
+    "sớm",
+    "早上五点，太早了！"
+   ],
+   [
+    "那",
+    "nà",
+    "vậy thì, thế thì",
+    "那我们明天见！"
+   ],
+   [
+    "大兴机场",
+    "Dàxīng Jīchǎng",
+    "sân bay Đại Hưng",
+    "我们在大兴机场见。"
+   ]
+  ],
+  "gram": [
+   {
+    "t": "Động từ năng nguyện “可以”: có thể, được phép",
+    "ex": [
+     [
+      "你们可以看这本书。",
+      "Các em có thể đọc quyển sách này."
+     ],
+     [
+      "我可以坐这儿吗？",
+      "Tôi ngồi đây được không?"
+     ],
+     [
+      "这儿不可以打电话。",
+      "Ở đây không được gọi điện thoại."
+     ]
+    ],
+    "q": "Xin phép xem sách của bạn thế nào?",
+    "a": "我可以看一下你的书吗？"
+   },
+   {
+    "t": "Động từ + 一下: làm thử, làm nhanh một chút",
+    "ex": [
+     [
+      "你可以打电话问一下。",
+      "Bạn có thể gọi điện hỏi xem."
+     ],
+     [
+      "请休息一下。",
+      "Mời nghỉ một chút."
+     ]
+    ],
+    "q": "Sửa câu: 你可以一下看这本书。",
+    "a": "你可以看一下这本书。 — 一下 đứng ngay sau động từ."
+   },
+   {
+    "t": "Câu có hai tân ngữ (1): 给 / 问 + người + vật / việc",
+    "ex": [
+     [
+      "请给我一杯牛奶。",
+      "Cho tôi một cốc sữa."
+     ],
+     [
+      "我问老师两个问题。",
+      "Tôi hỏi cô giáo hai câu hỏi."
+     ]
+    ],
+    "q": "Sửa câu: 请给一杯茶我。",
+    "a": "请给我一杯茶。 — người đứng trước, vật đứng sau."
+   },
+   {
+    "t": "Trợ từ động thái “了 (2)”: V + 了 + số lượng + O (đã làm xong)",
+    "ex": [
+     [
+      "我看了一个电影。",
+      "Tôi đã xem một bộ phim."
+     ],
+     [
+      "我买了一个新电脑。",
+      "Tôi đã mua một cái máy tính mới."
+     ],
+     [
+      "我昨天没去商店买东西。",
+      "Hôm qua tôi không đi cửa hàng mua đồ."
+     ]
+    ],
+    "q": "Phủ định của 我买了书 là gì?",
+    "a": "我没买书。 — dùng 没, bỏ 了."
+   },
+   {
+    "t": "Từ li hợp (1): 睡觉, 上课, 下班, 生病, 说话… có thể tách đôi",
+    "ex": [
+     [
+      "他睡了一觉。",
+      "Anh ấy đã ngủ một giấc."
+     ],
+     [
+      "我们说了很多话。",
+      "Chúng tôi đã nói rất nhiều."
+     ]
+    ],
+    "q": "Sửa câu: 我上课中文。",
+    "a": "我上中文课。 — thêm thành phần vào GIỮA 上 và 课."
+   },
+   {
+    "t": "Phó từ phạm vi “都”: đều",
+    "ex": [
+     [
+      "我们都会写了。",
+      "Chúng em đều biết viết rồi."
+     ],
+     [
+      "同学们都没听见。",
+      "Các bạn đều không nghe thấy."
+     ]
+    ],
+    "q": "“都” đứng ở đâu?",
+    "a": "Sau người, vật được nói tới, trước động từ; phủ định: 都不 / 都没."
+   },
+   {
+    "t": "Câu ghép đẳng lập “……，还 / 也……” (cùng chủ ngữ)",
+    "ex": [
+     [
+      "我喜欢这个，也喜欢那个。",
+      "Tôi thích cái này, cũng thích cái kia."
+     ],
+     [
+      "我喜欢喝中国茶，还喜欢吃中国菜。",
+      "Tôi thích uống trà Trung Quốc, còn thích ăn món Trung Quốc."
+     ]
+    ],
+    "q": "Nối: 我会说汉语。我会写汉字。（还）",
+    "a": "我会说汉语，还会写汉字。 — cùng chủ ngữ thì vế sau bỏ chủ ngữ."
+   },
+   {
+    "t": "Hai chủ ngữ khác nhau: S1……，S2 + 也……",
+    "ex": [
+     [
+      "王老师是北京人，李文也是北京人。",
+      "Cô Vương là người Bắc Kinh, Lý Văn cũng là người Bắc Kinh."
+     ]
+    ],
+    "q": "Sửa câu: 他去北京，也我去北京。",
+    "a": "他去北京，我也去北京。 — 也 đứng sau chủ ngữ."
+   },
+   {
+    "t": "要 + khoảng thời gian: mất bao lâu",
+    "ex": [
+     [
+      "坐飞机要九个小时。",
+      "Đi máy bay mất chín tiếng."
+     ],
+     [
+      "去机场要几个小时？",
+      "Đi sân bay mất mấy tiếng?"
+     ]
+    ],
+    "q": "“Mất nửa tiếng” nói thế nào?",
+    "a": "要半个小时。"
+   }
+  ],
+  "keys": [
+   "可以……吗？",
+   "看一下",
+   "给我一杯水",
+   "读了一本书",
+   "都来了",
+   "……，也 / 还……"
+  ]
+ },
+ "loiDai": {
+  "onTap": {
+   "hopqua": [
+    {
+     "k": "chon",
+     "q": "“Cho tôi một cốc trà.” nói thế nào?",
+     "a": "请给我一杯茶。",
+     "ap": "Qǐng gěi wǒ yì bēi chá.",
+     "opts": [
+      "请给一杯茶我。",
+      "请我给一杯茶。",
+      "请给我一杯茶。"
+     ]
+    },
+    {
+     "k": "dich",
+     "q": "Xin mọi người đừng nói chuyện!",
+     "a": "请大家不要说话！",
+     "ap": "Qǐng dàjiā búyào shuō huà!"
+    },
+    {
+     "k": "chon",
+     "q": "“Tôi đã xem một bộ phim.” nói thế nào?",
+     "a": "我看了一个电影。",
+     "ap": "Wǒ kàn le yí gè diànyǐng.",
+     "opts": [
+      "我一个电影看了。",
+      "我看一个电影没了。",
+      "我看了一个电影。"
+     ]
+    },
+    {
+     "k": "sua",
+     "q": "Sửa câu sai: 我一点儿冷。",
+     "a": "我有点儿冷。",
+     "ap": "有点儿 + tính từ."
+    }
+   ]
+  },
+  "kantu": [
+   {
+    "img": "content/hsk-1/media/13/h-cha.webp",
+    "opts": [
+     "茶",
+     "水",
+     "药",
+     "饭"
+    ],
+    "ans": 0,
+    "fb": "茶  chá · trà, chè"
+   },
+   {
+    "img": "content/hsk-1/media/14/h-huoche.webp",
+    "opts": [
+     "火车",
+     "出租车",
+     "水果",
+     "电影"
+    ],
+    "ans": 0,
+    "fb": "火车  huǒchē · tàu hỏa, xe lửa"
+   },
+   {
+    "img": "content/hsk-1/media/15/h-feiji.webp",
+    "opts": [
+     "飞机",
+     "火车",
+     "出租车",
+     "手机"
+    ],
+    "ans": 0,
+    "fb": "飞机  fēijī · máy bay"
+   },
+   {
+    "img": "content/hsk-1/media/13/h-mianbao.webp",
+    "opts": [
+     "鸡蛋",
+     "包子",
+     "苹果",
+     "面包"
+    ],
+    "ans": 3,
+    "fb": "面包  miànbāo · bánh mì"
+   },
+   {
+    "img": "content/hsk-1/media/14/h-xie.webp",
+    "opts": [
+     "听",
+     "读",
+     "说",
+     "写"
+    ],
+    "ans": 3,
+    "fb": "写  xiě · viết"
+   },
+   {
+    "img": "content/hsk-1/media/15/h-jichang.webp",
+    "opts": [
+     "学校",
+     "医院",
+     "商店",
+     "机场"
+    ],
+    "ans": 3,
+    "fb": "机场  jīchǎng · sân bay"
+   },
+   {
+    "img": "content/hsk-1/media/13/h-jidan.webp",
+    "opts": [
+     "面包",
+     "鸡蛋",
+     "牛奶",
+     "饺子"
+    ],
+    "ans": 1,
+    "fb": "鸡蛋  jīdàn · trứng gà"
+   },
+   {
+    "img": "content/hsk-1/media/14/h-ting.webp",
+    "opts": [
+     "写",
+     "听",
+     "看",
+     "喝"
+    ],
+    "ans": 1,
+    "fb": "听  tīng · nghe"
+   },
+   {
+    "img": "content/hsk-1/media/15/h-jiaren.webp",
+    "opts": [
+     "男朋友",
+     "家人",
+     "同学",
+     "服务员"
+    ],
+    "ans": 1,
+    "fb": "家人  jiārén · người nhà"
+   },
+   {
+    "img": "content/hsk-1/media/13/h-fuwuyuan.webp",
+    "opts": [
+     "服务员",
+     "老师",
+     "医生",
+     "大学生"
+    ],
+    "ans": 0,
+    "fb": "服务员  fúwùyuán · nhân viên phục vụ"
+   },
+   {
+    "img": "content/hsk-1/media/14/h-shuohua.webp",
+    "opts": [
+     "说话",
+     "睡觉",
+     "打电话",
+     "看病"
+    ],
+    "ans": 0,
+    "fb": "说话  shuō huà · nói chuyện"
+   },
+   {
+    "img": "content/hsk-1/media/15/h-nanpengyou.webp",
+    "opts": [
+     "男朋友",
+     "女朋友",
+     "弟弟",
+     "家人"
+    ],
+    "ans": 0,
+    "fb": "男朋友  nánpéngyou · bạn trai, người yêu"
+   }
+  ],
+  "qieshuiguo": [
+   {
+    "prompt": "请＿＿我一杯茶。",
+    "fruits": [
+     {
+      "t": "问",
+      "f": "kiwi"
+     },
+     {
+      "t": "要",
+      "f": "chuoi"
+     },
+     {
+      "t": "给",
+      "f": "dao"
+     },
+     {
+      "t": "卖",
+      "f": "duahau"
+     }
+    ],
+    "ans": 2,
+    "fb": "请给我一杯茶。"
+   },
+   {
+    "prompt": "我看＿＿一个电影。",
+    "fruits": [
+     {
+      "t": "都",
+      "f": "kiwi"
+     },
+     {
+      "t": "的",
+      "f": "chuoi"
+     },
+     {
+      "t": "了",
+      "f": "dao"
+     },
+     {
+      "t": "在",
+      "f": "duahau"
+     }
+    ],
+    "ans": 2,
+    "fb": "我看了一个电影。"
+   },
+   {
+    "prompt": "我喜欢这个，＿＿喜欢那个。",
+    "fruits": [
+     {
+      "t": "都",
+      "f": "kiwi"
+     },
+     {
+      "t": "了",
+      "f": "chuoi"
+     },
+     {
+      "t": "也",
+      "f": "dao"
+     },
+     {
+      "t": "太",
+      "f": "duahau"
+     }
+    ],
+    "ans": 2,
+    "fb": "我喜欢这个，也喜欢那个。"
+   },
+   {
+    "prompt": "我可以问你一个＿＿吗？",
+    "fruits": [
+     {
+      "t": "面包",
+      "f": "chuoi"
+     },
+     {
+      "t": "问题",
+      "f": "dao"
+     },
+     {
+      "t": "电话",
+      "f": "duahau"
+     },
+     {
+      "t": "先生",
+      "f": "cam"
+     }
+    ],
+    "ans": 1,
+    "fb": "我可以问你一个问题吗？"
+   },
+   {
+    "prompt": "我们＿＿会写汉字。",
+    "fruits": [
+     {
+      "t": "了",
+      "f": "chuoi"
+     },
+     {
+      "t": "都",
+      "f": "dao"
+     },
+     {
+      "t": "太",
+      "f": "duahau"
+     },
+     {
+      "t": "很",
+      "f": "cam"
+     }
+    ],
+    "ans": 1,
+    "fb": "我们都会写汉字。"
+   },
+   {
+    "prompt": "坐飞机＿＿九个小时。",
+    "fruits": [
+     {
+      "t": "有的",
+      "f": "chuoi"
+     },
+     {
+      "t": "要",
+      "f": "dao"
+     },
+     {
+      "t": "接",
+      "f": "duahau"
+     },
+     {
+      "t": "住",
+      "f": "cam"
+     }
+    ],
+    "ans": 1,
+    "fb": "坐飞机要九个小时。"
+   },
+   {
+    "prompt": "你看＿＿吧。",
+    "fruits": [
+     {
+      "t": "一半",
+      "f": "dao"
+     },
+     {
+      "t": "一杯",
+      "f": "duahau"
+     },
+     {
+      "t": "一个",
+      "f": "cam"
+     },
+     {
+      "t": "一下",
+      "f": "tao"
+     }
+    ],
+    "ans": 3,
+    "fb": "你看一下吧。"
+   },
+   {
+    "prompt": "上课＿＿说话！",
+    "fruits": [
+     {
+      "t": "没",
+      "f": "dao"
+     },
+     {
+      "t": "了",
+      "f": "duahau"
+     },
+     {
+      "t": "可以",
+      "f": "cam"
+     },
+     {
+      "t": "不要",
+      "f": "tao"
+     }
+    ],
+    "ans": 3,
+    "fb": "上课不要说话！"
+   }
+  ],
+  "guoqiao": [
+   {
+    "tiles": [
+     "请",
+     "给我",
+     "一杯",
+     "茶"
+    ],
+    "p": "Qǐng gěi wǒ yì bēi chá.",
+    "vi": "Cho tôi một cốc trà."
+   },
+   {
+    "tiles": [
+     "我",
+     "看了",
+     "一个",
+     "电影"
+    ],
+    "p": "Wǒ kàn le yí gè diànyǐng.",
+    "vi": "Mình đã xem một bộ phim."
+   },
+   {
+    "tiles": [
+     "我",
+     "今年",
+     "想去",
+     "北京"
+    ],
+    "p": "Wǒ jīnnián xiǎng qù Běijīng.",
+    "vi": "Năm nay mình muốn đi Bắc Kinh."
+   },
+   {
+    "tiles": [
+     "我",
+     "可以",
+     "坐这儿",
+     "吗"
+    ],
+    "p": "Wǒ kěyǐ zuò zhèr ma?",
+    "vi": "Tôi ngồi đây được không?"
+   },
+   {
+    "tiles": [
+     "我们",
+     "都",
+     "会写",
+     "汉字"
+    ],
+    "p": "Wǒmen dōu huì xiě Hànzì.",
+    "vi": "Chúng mình đều biết viết chữ Hán."
+   }
+  ]
+ },
+ "homework": {
+  "parts": [
+   {
+    "t": "1. Chọn đáp án đúng",
+    "items": [
+     {
+      "id": "q1",
+      "type": "mc",
+      "q": "你看＿＿这个问题。",
+      "opts": [
+       "一半",
+       "一杯",
+       "一下"
+      ],
+      "a": "一下",
+      "ex": "V + 一下: … một chút."
+     },
+     {
+      "id": "q2",
+      "type": "mc",
+      "q": "请＿＿一杯茶。",
+      "opts": [
+       "给我",
+       "我给",
+       "我"
+      ],
+      "a": "给我",
+      "ex": "给 + người + vật."
+     },
+     {
+      "id": "q3",
+      "type": "mc",
+      "q": "上课了，＿＿说话。",
+      "opts": [
+       "没有",
+       "不要",
+       "不会"
+      ],
+      "a": "不要",
+      "ex": "不要 + V: đừng."
+     },
+     {
+      "id": "q4",
+      "type": "mc",
+      "q": "他们＿＿是小学生。",
+      "opts": [
+       "些",
+       "都",
+       "有的"
+      ],
+      "a": "都",
+      "ex": "都 đứng trước động từ: đều."
+     },
+     {
+      "id": "q5",
+      "type": "mc",
+      "q": "你去机场＿＿我，好吗？",
+      "opts": [
+       "接",
+       "住",
+       "到"
+      ],
+      "a": "接",
+      "ex": "接: đón."
+     },
+     {
+      "id": "q6",
+      "type": "mc",
+      "q": "我坐飞机去北京，＿＿两个小时。",
+      "opts": [
+       "想",
+       "会",
+       "要"
+      ],
+      "a": "要",
+      "ex": "要 + thời gian: mất …"
+     }
+    ]
+   },
+   {
+    "t": "2. Dịch sang tiếng Trung (gõ chữ Hán)",
+    "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+    "items": [
+     {
+      "id": "q7",
+      "type": "text",
+      "q": "Cho tôi một cốc nước nóng.",
+      "acc": [
+       "给我一杯热水。",
+       "请给我一杯热水。",
+       "给我一杯热水",
+       "请给我一杯热水"
+      ],
+      "a": "给我一杯热水。",
+      "ex": "给 + người + vật."
+     },
+     {
+      "id": "q8",
+      "type": "text",
+      "q": "Tôi ngồi đây được không?",
+      "acc": [
+       "我可以坐这儿吗？",
+       "我可以坐在这儿吗？",
+       "我可以坐这里吗？",
+       "我可以坐这儿吗",
+       "我可以坐在这儿吗",
+       "我可以坐这里吗"
+      ],
+      "a": "我可以坐这儿吗？",
+      "ex": "可以……吗？"
+     },
+     {
+      "id": "q9",
+      "type": "text",
+      "q": "Hôm qua tôi mua ba quyển sách.",
+      "acc": [
+       "昨天我买了三本书。",
+       "我昨天买了三本书。",
+       "昨天我买了三本书",
+       "我昨天买了三本书"
+      ],
+      "a": "昨天我买了三本书。",
+      "ex": "V + 了 + số lượng + O."
+     },
+     {
+      "id": "q10",
+      "type": "text",
+      "q": "Chúng tôi đều là sinh viên.",
+      "acc": [
+       "我们都是大学生。",
+       "我们都是大学生"
+      ],
+      "a": "我们都是大学生。",
+      "ex": "都 + V."
+     },
+     {
+      "id": "q11",
+      "type": "text",
+      "q": "Tôi biết nói tiếng Trung, cũng biết viết chữ Hán.",
+      "acc": [
+       "我会说中文，也会写汉字。",
+       "我会说汉语，也会写汉字。",
+       "我会说中文，还会写汉字。",
+       "我会说汉语，还会写汉字。",
+       "我会说中文，也会写汉字",
+       "我会说汉语，也会写汉字",
+       "我会说中文，还会写汉字",
+       "我会说汉语，还会写汉字"
+      ],
+      "a": "我会说中文，也会写汉字。",
+      "ex": "……，也 / 还……."
+     },
+     {
+      "id": "q12",
+      "type": "text",
+      "q": "Tôi đi máy bay đến Bắc Kinh.",
+      "acc": [
+       "我坐飞机去北京。",
+       "我坐飞机去北京"
+      ],
+      "a": "我坐飞机去北京。",
+      "ex": "坐 + phương tiện + 去 + nơi chốn."
+     }
+    ]
+   },
+   {
+    "t": "3. Tự đánh giá (学习小结 · sách tr.120–121)",
+    "items": [
+     {
+      "id": "x5-tdg",
+      "type": "photo",
+      "q": "Chép vào vở bảng tự đánh giá của sách: những từ em đã nhớ / chưa nhớ; đánh dấu “Đã hiểu”, “Đã biết dùng” ở từng điểm ngữ pháp; ghi những điểm em cần cố gắng. Nộp ảnh trên Google Classroom."
+     }
+    ]
+   }
+  ]
+ }
+}
