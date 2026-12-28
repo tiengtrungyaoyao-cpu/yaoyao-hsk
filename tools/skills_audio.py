@@ -30,6 +30,8 @@ def engine():
     if _tts is None:
         import sherpa_onnx
         d = TTS_DIR.rstrip('/') + '/'
+        lx = open(d + 'lexicon.txt', encoding='utf-8').read()
+        if '\n嘚 de1' in lx: open(d + 'lexicon.txt', 'w', encoding='utf-8').write(lx.replace('\n嘚 de1', '\n嘚 dei3'))
         cfg = sherpa_onnx.OfflineTtsConfig(
             model=sherpa_onnx.OfflineTtsModelConfig(
                 matcha=sherpa_onnx.OfflineTtsMatchaModelConfig(acoustic_model=d + 'model-steps-3.onnx', vocoder=VOCODER,
@@ -50,10 +52,19 @@ def doc_so(text):
     return re.sub(r'\d{3,}', lambda m: ''.join(DIG[c] for c in m.group()), text)
 
 
+def doc_chu(t):
+    """Chữ đa âm (28/12/2026): máy đọc 得 (děi, phải) thành dé, 吐 tù thành tǔ, 地 (de) thành dì → đổi sang chữ cùng âm.
+    得 sau động từ + mức độ (跑得很快) = 的; 觉得, 记得… giữ nguyên; còn lại là děi → 嘚 (từ điển máy đọc được sửa thành dei3 trong engine())."""
+    import re
+    t = re.sub(r'(不停|兴|服|热情|慢慢|好好儿?|认真|很快|开心|着急|客气|生气)地', r'\1的', t).replace('吐', '兔')
+    t = re.sub(r'(?<=[跑打游踢唱说睡学写做吃看玩儿来开考长走听过起住病累美忙])得(?=[很太不真非怎特比挺好快慢多累晚早漂清])', '的', t)
+    return re.sub(r'(?<![觉记认舍懂显])得(?![了到])|(?<=[还就都也我你他们])得', '嘚', t)
+
+
 def synth(text, voice, out_mp3):
     import soundfile as sf
     # 谁 trong câu bị máy đọc nuốt mất; viết dạng phồn thể 誰 thì đọc rõ (kiểm ASR 12/12/2026)
-    a = engine().generate(doc_so(text).replace('——', '，').replace('谁', '誰'), sid=0, speed=0.85)
+    a = engine().generate(doc_chu(doc_so(text)).replace('——', '，').replace('谁', '誰'), sid=0, speed=0.85)
     wav = out_mp3[:-4] + '.wav'
     sf.write(wav, a.samples, a.sample_rate)
     f = VOICE.get(voice, 1.0)
