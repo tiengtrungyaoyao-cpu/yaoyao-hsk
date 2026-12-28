@@ -360,7 +360,7 @@ def boxes(title, intro, items, note, tab='yf', label=None):
     s = base(title, tab)
     if label: instr(s, label, intro)
     else: s['els'].append(T(4.5, 16.2, 91.0, 8.0, [[run(intro, 23.0, BROWN2, 'KaiTi')]], n='Giải thích'))
-    n = len(items); gap = 2.2; W = (91.0 - gap * (n - 1)) / n; y0, H = 26.5, 52.0
+    n = len(items); gap = 2.2; W = (91.0 - gap * (n - 1)) / n; y0, H = 26.5, (52.0 if note else 62.0); to_ = 1.0 if note else 1.15
     for k, it in enumerate(items):
         x = 4.5 + k * (W + gap)
         b = BOX(x, y0, W, H, '#ffffff', GOLD, 0.08, hid=True, n='Khung ' + it['h'])
@@ -371,9 +371,9 @@ def boxes(title, intro, items, note, tab='yf', label=None):
         ids = [b['id'], head['id'], f['id'], m['id']]
         yy = y0 + 30.0
         for zh in it['ex']:
-            sz = fit_sz(zh, 28.0, W - 3, 20)
+            sz = fit_sz(zh, 28.0 * to_, W - 3, 20)
             e, pys = sent(s, x + 1.5, yy, W - 3, zh, sz=sz, hl=it.get('hl', [it['h']]), hlc=RED, hid=True, pysz=15.0)
-            ids += [e['id']] + pys; yy += 10.0
+            ids += [e['id']] + pys; yy += 10.0 * to_
         s['steps'].append(show(*ids))
     if note:
         b = BOX(4.5, 81.0, 91.0, 9.5, LGOLD, None, 0.3, hid=True, n='Ghi nhớ')
@@ -1067,16 +1067,16 @@ def tam_biet(next_txt):
 def table_slide(title, label, ins, head, rows, tab='sc'):
     """bảng (vd 热身 2: điều tra), cột cuối ẩn, bấm hiện từng dòng"""
     s = base(title, tab, tabs=False); instr(s, label, ins)
-    n = len(head); ws = [24.0, 28.0, 38.0][:n]; x0 = (100 - sum(ws)) / 2; y = 30.0; rh = min(11.0, 56.0 / len(rows))
+    n = len(head); ws = ([10.0, 36.0, 44.0] if not head[0] else [24.0, 28.0, 38.0])[:n]; x0 = (100 - sum(ws)) / 2; y = 27.5; rh = min(12.0, 54.0 / len(rows)); zs = 36.0 if max(tw(c, 1) for r in rows for c in r) < 5 and rh > 9 else 24.0  # cô dặn 28/12/2026: chữ trong bảng to
     for j, h in enumerate(head):
         s['els'].append(BOX(x0 + sum(ws[:j]), y, ws[j], 8.0, LGOLD, '#d9c08a', 0.0, lw=0.1))
-        s['els'].append(T(x0 + sum(ws[:j]) + 0.6, y, ws[j] - 1.2, 8.0, [[run(h, 18.0, BROWN2, 'Calibri', b=1)]], al='ctr', wrap=False))
+        s['els'].append(T(x0 + sum(ws[:j]) + 0.6, y, ws[j] - 1.2, 8.0, [[run(h, 22.0, BROWN2, 'Calibri', b=1)]], al='ctr', wrap=False))
     for i, r in enumerate(rows):
         yy = y + 8.0 + i * rh
         for j, c in enumerate(r):
             s['els'].append(BOX(x0 + sum(ws[:j]), yy, ws[j], rh, '#ffffff' if i % 2 else CREAM, '#d9c08a', 0.0, lw=0.1))
             f = 'KaiTi' if re.search('[一-鿿]', c) and j else 'Calibri'
-            e = T(x0 + sum(ws[:j]) + 0.6, yy, ws[j] - 1.2, rh, [[run(x, 22.0 if f == 'KaiTi' else 17.0, INK, f)] for x in c.split('|')], al='ctr', hid=(j == n - 1))
+            e = T(x0 + sum(ws[:j]) + 0.6, yy, ws[j] - 1.2, rh, [[run(x, zs if f == 'KaiTi' else 20.0, INK, f)] for x in c.split('|')], al='ctr', hid=(j == n - 1))
             s['els'].append(e)
             if j == n - 1: s['steps'].append(show(e['id']))
     return s
@@ -1321,6 +1321,39 @@ def grid_slide(title, cells, cols, note=None, zsz=34.0):
     return s
 
 
+def deco(rel, x, y, w, h, n='Trang trí', valign='ctr'):
+    e = IMG(rel, x, y, w, h, n=n); e.update(fit_img(CB + rel, x, y, w, h, valign=valign)); return e
+
+
+def dung_khong(cau, title='Ngữ pháp · Đúng hay sai?', hoi='这个句子对吗？', vi='Câu này có đúng không?'):
+    """một câu thật to để học viên tự suy nghĩ trước khi xem quy tắc; KHÔNG có đáp án trên slide"""
+    s = base(title, 'yf'); s['els'] += [BOX(8.0, 25.0, 84.0, 34.0, CREAM, GOLD, 0.12, n='Khung'), T(9.0, 25.0, 82.0, 34.0, [[run(cau, fit_sz(cau, 76.0, 78.0, 40), INK, 'KaiTi')]], al='ctr', wrap=False, n='Câu'),
+                                        T(8.0, 65.0, 84.0, 11.0, [[run(hoi, 44.0, RED, 'KaiTi')]], al='ctr', wrap=False, n='Câu hỏi'), T(8.0, 77.0, 84.0, 7.0, [[run(vi, 26.0, BROWN, 'Calibri')]], al='ctr', wrap=False, n='Nghĩa câu hỏi')]
+    s['steps'] = []; return s
+
+
+def phuong_huong(title, cells, cols=4):
+    """tổng kết vị trí, phương hướng: ô = (ảnh, chữ, pinyin, nghĩa); tranh hiện sẵn, bấm hiện từng từ"""
+    s = base(title, 'sc', tabs=False); s['steps'] = []; G = 1.4; r_ = -(-len(cells) // cols); W = (93.0 - (cols - 1) * G) / cols; H = (74.0 - (r_ - 1) * G) / r_
+    for k, (img, zh, p, vi) in enumerate(cells):
+        d, c = divmod(k, cols); x = 3.5 + c * (W + G); y = 16.5 + d * (H + G); a = W * .5
+        t = T(x + a, y + .6, W - a - .3, H - 1.2, [[run(z, 32.0 if len(zh) < 4 else 26.0, INK, 'KaiTi')] for z in zh.split('|')] + [[run(z, min(19.0, fit_sz(z, 19.0, W - a - .8, 12)), BROWN2, 'Calibri')] for z in p.split('|')] + [[run(vi, fit_sz(vi, 18.0, W - a - .8, 11), RED, 'Calibri')]], al='ctr', hid=True, wrap=False, n='Từ ' + zh)
+        s['els'] += [BOX(x, y, W, H, CREAM, '#e6d3a6', 0.1, n='Ô'), IMG(M + img, x + .8, y + 1.2, a - .8, H - 2.4, n='Tranh'), t]; s['steps'].append(show(t['id']))
+    return s
+
+
+def con_so(title, cot):
+    """văn hóa con số, trang trí kiểu Trung Quốc: cot = [(ảnh, câu chữ Hán, nghĩa)]; bấm hiện từng cột"""
+    s = base(title, 'kw', tabs=False); s['steps'] = []; s['bg'] = {'c': '#fdeee2'}
+    s['els'] = s['els'] + [deco(M + 'tq-lantern-row.webp', 74.0, 0.0, 26.0, 24.0, valign='t')]
+    n = len(cot); w = 21.2; g = (94.0 - n * w) / (n - 1)
+    for k, (img, zh, vi) in enumerate(cot):
+        x = 3.0 + k * (w + g); s['els'].append(deco(M + img, x, 19.0, w, 45.5, n='Ảnh ' + img)); L_ = zh.split('|')
+        b = BOX(x, 66.0, w, 24.0, '#fffaf0', '#c8322b', 0.1, hid=True, n='Khung chữ'); t = T(x + .4, 66.0, w - .8, 24.0, [[run(z, min(fit_sz(q, 29.0, w - 1.6, 16) for q in L_), INK, 'KaiTi')] for z in L_] + [[run(vi, 18.0, RED, 'Calibri', b=1)]], al='ctr', hid=True, n='Lời')
+        s['els'] += [b, t]; s['steps'].append(show(b['id'], t['id']))
+    return s
+
+
 def nghe_btn(s, audio):
     b = copy.deepcopy([e for e in B1[55]['els'] if e['n'] == 'Nghe bài khóa'][0]); b['id'] = 'ngbk'; b['audio'] = audio
     s['els'].append(b); s.setdefault('trg', {})['ngbk'] = [{'id': 'ngbk', 'a': 'play'}]
@@ -1378,6 +1411,7 @@ def ext_grid(title, items):
 
 
 def finish(out):
+    from bo_ghi_chu_bam import sach; sach(out)   # không ghi “bấm để xem…” (cô chốt 28/12/2026)
     for s_ in out:  # thẻ tên người nói (tên dài) không tràn mép phải
         for e in s_['els']:
             if e['n'].startswith('Tên ') and e['x'] + e['w'] > 99.6:

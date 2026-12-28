@@ -111,7 +111,7 @@ CHU_DE['hsk-2', '8'] = 'Món quà sinh nhật tặng mẹ'
 NOI['hsk-2', '8'] = ('妈妈的生日 · Sinh nhật mẹ', 'Kể về một lần em tổ chức sinh nhật cho người thân, trong 1,5–2 phút.', SN, [
  ('大家好！今天我想说说妈妈的生日。妈妈的生日是八月二十号。她每年都记得爸爸和我的生日，但是常常忘了自己的生日。今年，爸爸和我想让她过一个快乐的生日。',
   'Chào cả lớp! Hôm nay mình muốn kể về sinh nhật của mẹ. Sinh nhật mẹ là ngày 20 tháng 8. Năm nào mẹ cũng nhớ sinh nhật của bố và mình, nhưng lại hay quên sinh nhật của chính mẹ. Năm nay bố và mình muốn mẹ có một sinh nhật thật vui.'),
- ('那天上午，我跟爸爸一起去商场买礼物。我们看了两块手表，左边的是白色的，右边的是红色的。爸爸觉得右边的比左边的好看，但是右边的比左边的贵。我说：“妈妈喜欢白色，还是买左边的吧。”爸爸说：“没错！左边的比右边的便宜，也很漂亮。”我们就买了那块白色的手表。',
+ ('那天上午，我跟爸爸一起去商场买礼物。我们看了两块手表，左边的是白色的，右边的是红色的。爸爸觉得右边的比左边的好看，但是右边的比左边的贵。我说：“妈妈喜欢白色，还是买左边的吧。”爸爸说：“是啊！左边的比右边的便宜，也很漂亮。”我们就买了那块白色的手表。',
   'Sáng hôm đó, mình cùng bố đến trung tâm thương mại mua quà. Hai bố con xem hai chiếc đồng hồ, chiếc bên trái màu trắng, chiếc bên phải màu đỏ. Bố thấy chiếc bên phải đẹp hơn chiếc bên trái, nhưng chiếc bên phải cũng đắt hơn. Mình nói: “Mẹ thích màu trắng, hay là mua chiếc bên trái đi ạ.” Bố nói: “Đúng rồi! Chiếc bên trái rẻ hơn chiếc bên phải, mà cũng rất đẹp.” Thế là hai bố con mua chiếc đồng hồ màu trắng ấy.'),
  ('下午，爸爸请我们看电影。他想看爱情片，我觉得那个中国电影比爱情片更有意思，但是妈妈喜欢爱情片，我们就看了爱情片。看完电影，我们去了一家很大的饭馆。爸爸点了很多菜，有鱼、饺子、烤鸭什么的。妈妈问：“你们怎么点这么多菜？今天花了不少钱吧？”',
   'Buổi chiều, bố mời cả nhà đi xem phim. Bố muốn xem phim tình cảm, mình thấy bộ phim Trung Quốc kia hay hơn, nhưng mẹ thích phim tình cảm nên cả nhà xem phim tình cảm. Xem xong, cả nhà đến một nhà hàng rất lớn. Bố gọi rất nhiều món: cá, sủi cảo, vịt quay… Mẹ hỏi: “Sao hai bố con gọi nhiều món thế? Hôm nay tốn không ít tiền nhỉ?”'),

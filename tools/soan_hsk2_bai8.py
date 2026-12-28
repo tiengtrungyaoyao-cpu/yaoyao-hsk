@@ -32,11 +32,13 @@ d['camNang'] = {
  'gram': [
   {'t': 'Câu so sánh (1): A + 比 + B + tính từ', 'ex': [['左边的比右边的好看。', 'Cái bên trái đẹp hơn cái bên phải.'], ['他觉得踢足球比打篮球有意思。', 'Anh ấy thấy đá bóng thú vị hơn chơi bóng rổ.']],
    'q': '“Mua trên mạng rẻ hơn mua ở đây.” nói thế nào?', 'a': '网上买比在这里买便宜。'},
+  {'t': 'So sánh kém: A + 没有 + B + tính từ', 'ex': [['昨天没有今天冷。', 'Hôm qua không lạnh bằng hôm nay.'], ['那个没有这个贵。', 'Cái kia không đắt bằng cái này.']],
+   'q': 'Đổi sang câu dùng 没有: 左边的比右边的好看。', 'a': '右边的没有左边的好看。'},
   {'t': 'Câu so sánh (2): A + 比 + B + 更 / 还 + tính từ', 'ex': [['今天比昨天更热。', 'Hôm nay còn nóng hơn hôm qua. (hôm qua đã rất nóng)'], ['奶茶比牛奶还好喝。', 'Trà sữa còn ngon hơn sữa.']],
    'q': 'Sửa câu: 这个比那个很贵。', 'a': '这个比那个更贵。 (sau 比 không dùng 很, 非常, 真, 太)'},
   {'t': '虽然……，但是……: mặc dù… nhưng…', 'ex': [['虽然你忘了，但是我记得。', 'Mặc dù em quên, nhưng anh vẫn nhớ.'], ['外边下雪了，但是不太冷。', 'Bên ngoài tuyết rơi rồi, nhưng không lạnh lắm.']],
    'q': 'Hoàn thành câu: 虽然有点儿贵，＿＿＿。', 'a': '虽然有点儿贵，但是很好看。 (có thể chỉ dùng 虽然 hoặc chỉ dùng 但是)'}],
- 'keys': ['A 比 B + tính từ · A 比 B 更 / 还 + tính từ', '虽然……，但是……', '左边 ↔ 右边 · 往左走 ↔ 往右走', '点菜 · 花钱 · 花时间', '记得 ↔ 忘了 · 请 + ai + 吃饭 / 看电影']}
+ 'keys': ['A 比 B + tính từ · A 没有 B + tính từ (kém) · A 比 B 更 / 还 + tính từ', '虽然……，但是……', '左边 ↔ 右边 · 往左走 ↔ 往右走', '点菜 · 花钱 · 花时间', '记得 ↔ 忘了 · 请 + ai + 吃饭 / 看电影']}
 
 d['loiDai'] = {
  'onTap': {'hopqua': [

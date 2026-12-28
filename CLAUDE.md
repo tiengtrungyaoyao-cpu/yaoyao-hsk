@@ -24,6 +24,14 @@ Mẫu xem ở Bài 5 web 瑶瑶书院. Hàm dựng sẵn ở `tools/hsk2_khung.p
 - **Trang chủ KHÔNG hiện danh sách bài cần nộp / chưa nộp / đã nộp** (cô bỏ 24/12/2026, cả hai web). Tình trạng nộp bài chỉ xem trong gian Thanh Đăng của từng bài và ở trang giáo viên.
 - Có thể thêm slide trò nói theo chủ đề mở rộng như 猜一猜 (nhìn hình, miêu tả và đoán — mẫu HSK 3 Bài 1).
 
+## Cô chốt 28/12/2026 (góp ý HSK 2 Bài 8) — áp dụng mọi bài HSK
+- **Slide KHÔNG ghi lời chỉ dẫn thao tác** “(bấm để xem đáp án)”, “bấm thẻ để lật nghĩa”…: `tools/bo_ghi_chu_bam.py` (finish() tự gọi; đã dọn mọi bài web HSK, CHƯA dọn web Boya). Chữ trong bảng (`table_slide`) để to.
+- **NGỮ PHÁP ĐẶT NGAY SAU TỪ MỚI CỦA NÓ** (比 → câu so sánh; 但是 → 虽然……但是……), không dồn xuống cuối phần từ mới.
+- Trước quy tắc có chỗ học viên hay sai → thêm slide một câu to để hỏi (`dung_khong`, vd. 他比我很高。), không ghi đáp án.
+- Từ vựng mở rộng LUÔN có ảnh minh họa (`ext_cards`); slide văn hóa trang trí kiểu Trung Quốc (`con_so`). `phuong_huong` = bảng tổng kết vị trí, phương hướng.
+- Bài 8: 比较句 (1) gồm 比 · 没有 (so sánh kém) · 吗？; ảnh phim và con số đang là hình tự thiết kế, cô gửi ảnh thật thì lưu `tools/anh-mo-rong/phim|con-so/` rồi chạy `anh_hsk2_bai8.py` + dung_slides + bai_noi.
+- Đề thử HSK 1 ở r1, r2, kt do Claude TỰ SOẠN theo dạng đề (nghe 20, đọc 20), không phải đề của cô; cô có sẵn Đề 1, Đề 2 kèm mp3 + đáp án trong `HSK1/ĐỀ THI THỬ HSK1 MỚI…` → đã hỏi cô có muốn thay không.
+
 ## Chốt riêng cho web HSK (10/12/2026)
 - Tên: **瑶瑶仙门 · YAOYAO HSK**. Repo `tiengtrungyaoyao-cpu/yaoyao-hsk`, nhánh `main`.
 - Giáo trình **新HSK教程 (HSK 3.0) + sách bài tập (学练手册)**. **Cô đổi ưu tiên (10/12/2026, tối): làm nội dung HSK 1 trước**, HSK 2 vẫn mở (đã có khung 15 bài), HSK 3–6 "Sắp mở". HSK 1: 15 bài, mỗi bài 3 bài khóa; Bài 1–3 có 跟读绕口令, Bài 4–15 có 热身; phiên âm ở 小语的彩蛋 Bài 1, chữ Hán ở Bài 7; nhân vật thêm 刘小雪, 刘小明, 杨同乐, 刘明. Cấu trúc 11 sảnh giữ như Boya; Khoa Cử theo dạng đề HSK 3.0 + HSKK.
@@ -239,7 +247,7 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - Máy cô: chế độ tự động đã chặn xin quyền thư mục `HSK 3.0` (28/12/2026) → cần cô tự bấm Add folder.
 
 ## HSK 2 Bài 8 và trọn bộ HSK 1 (28/12/2026)
-- **HSK 2 Bài 8 đủ các gian**: `tools/{chuan_bi,dung_slides,soan,soan_ky_nang,btvn}_hsk2_bai8.py` (100 slide, BTVN 34 câu SBT). Ngữ pháp 比较句 (1)(2), 虽然……但是……; văn hóa con số; câu động lực 没有最好，只有更好。 Từ mở rộng 8 loại phim (动作片 喜剧片 动画片 科幻片 恐怖片 武侠片 纪录片 电视剧) CHỜ CÔ DUYỆT. Ảnh tạm: 但是 (ảnh bơi Bài 7), 花 (ảnh tiền HSK 1).
+- **HSK 2 Bài 8 đủ các gian**: `tools/{chuan_bi,dung_slides,soan,soan_ky_nang,btvn}_hsk2_bai8.py` (100 slide, BTVN 34 câu SBT). Ngữ pháp 比较句 (1)(2), 虽然……但是……; văn hóa con số; câu động lực 没有最好，只有更好。 Từ mở rộng 8 loại phim (动作片 喜剧片 动画片 科幻片 恐怖片 武侠片 纪录片 电视剧) (cô xem 28/12, yêu cầu thêm ảnh). Ảnh tạm: 但是 (ảnh bơi Bài 7), 花 (ảnh tiền HSK 1).
 - **Bài nói mẫu kiểu mới trên web HSK**: `tools/bai_noi.py` dựng 5 câu hỏi → từng phần chữ to → nghĩa khi `(cuốn, mã)` có trong `NHOM`; dữ liệu `CAU_HOI, NHOM, CHU_DE` ở `bai_noi_du_lieu.py`.
 - **HSK 1 x1–x5, r1, r2, kt**: dữ liệu `tools/on_tap_hsk1_du_lieu.py`; `python3 tools/on_tap_hsk1.py` (json + skills), `python3 tools/dung_slides_on_tap_hsk1.py <mã>`, rồi `bai_noi.py hsk-1 <mã>`, `skills_audio.py`, `kiem_am.py`, `phat_am.py`. r1: BTVN = đề giữa kỳ của cô y nguyên; Khoa Cử r1, r2, kt = đề thử HSK 1 40 câu / 40 phút; kt có thi nói theo đề cương của cô.
 - **HSK 1 nhập môn p1–p4**: `tools/am_phat_am_hsk1.py` (cắt AUDIO BÀI 1–3 của SBT → `media/pa`: c- thanh mẫu, v- vận mẫu, ma1…, t- từ, n- câu nghe) → `tools/tu_lieu_phat_am_hsk1.py` (ảnh từ có tranh cắt từ SBT bản nét, âm đọc máy cho số đếm/biến điệu/câu trên lớp) → `tools/dung_slides_phat_am_hsk1.py p1…p4` (32/30/30/25 slide) → `tools/soan_phat_am_hsk1.py` (json + skills). BTVN p1–p3 = 听读练 SBT Bài 1–3 (đáp án suy từ băng, đã khớp vận mẫu, dấu thanh in trong sách; sách không có đáp án). Slide KHÔNG có bài tập SBT, chỉ dùng bảng âm và ảnh từ. Trò chơi p1–p3 hiện phiên âm (`vocab.h` = phiên âm) → `allWords` và `learned` trong page.html bỏ qua các buổi nhập môn.

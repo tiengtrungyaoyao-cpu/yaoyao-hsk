@@ -195,7 +195,7 @@ for i, s in enumerate(hs):
     s['els'].append(nut('bn_an', 'Nút Ẩn chữ Hán', xh, 4.987, 12.6, 'Ẩn chữ Hán', '#b8862a', '#fffaf0', '#b8862a', trg=1, hid=1))
     s['els'].append(nut('bn_hien', 'Nút Hiện chữ Hán', xh, 4.987, 12.6, 'Hiện chữ Hán', '#ffffff', '#6e5534', '#e6d3a6', trg=1))
     s['els'].append({'id': 'bn_moi', 'n': 'Lời mời nghe', 'x': 6.0, 'y': 50.0, 'w': 88.0, 'h': 12.0, 'g': 'rect', 'tx': {'anchor': 'ctr', 'ins': [0, 0, 0, 0], 'wrap': True, 'p': [
-        {'runs': [{'t': 'Nghe bài nói trước, rồi bấm để hiện chữ Hán.', 'sz': 26.0, 'c': '#8a5a2b', 'f': 'Calibri', 'i': 1}], 'al': 'ctr'}]}})
+        {'runs': [{'t': 'Nghe bài nói mẫu.', 'sz': 26.0, 'c': '#8a5a2b', 'f': 'Calibri', 'i': 1}], 'al': 'ctr'}]}})
     hien = [{'id': k, 'a': 'show'} for k in chu + ['bn_an']] + [{'id': k, 'a': 'hide'} for k in ('bn_moi', 'bn_hien')]
     t['bn_hien'] = hien
     t['bn_an'] = [{'id': k, 'a': 'hide'} for k in chu + py + ['bn_an']] + [{'id': k, 'a': 'show'} for k in ['bn_moi', 'bn_hien'] + (['rv64'] if py else [])]
