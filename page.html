@@ -5,6 +5,7 @@
 <link rel="stylesheet" href="games.css">
 <link rel="stylesheet" href="skills.css">
 <link rel="stylesheet" href="play.css">
+<link rel="stylesheet" href="kiemtra.css">
 <link rel="stylesheet" href="fonts/kai/kai.css">
 <link href="https://fonts.googleapis.com/css2?family=Rokkitt:wght@400;700&family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@500;700&family=Noto+Serif:wght@600;700&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -353,6 +354,11 @@ textarea{width:100%;font:inherit;font-size:20px;padding:10px 12px;border:1px sol
 .rbar{justify-content:flex-end}.rbar b{font-size:16px}.rbar span{font-weight:600}.rbar small{color:var(--soft)}
 .rep td,.rep th{text-align:center;white-space:nowrap}.rep td:first-child,.rep th:first-child{text-align:left}
 .rep td.late{color:var(--red);font-weight:700}.rep td.miss{color:var(--soft)}.rep .avgrow td{font-weight:700;background:var(--seal)}
+.thl{list-style:none;margin:0;padding:0;display:grid;gap:10px}.thw{display:grid;grid-template-columns:minmax(210px,1fr) minmax(0,2fr);gap:10px 18px;align-items:start;padding:14px 16px;background:var(--paper);border:1px solid var(--line);border-radius:10px}.thw.ok{border-color:var(--jade)}
+.thw-w{display:flex;gap:12px;align-items:center}.thw-w>div{display:grid;flex:1;min-width:0}.thw-w .h{font-size:32px;line-height:1.2}.thw-c{display:flex;align-items:center;gap:8px}.thw .vd{font-size:23px;line-height:1.5}.thw .vd b{color:var(--red);font-weight:inherit}.thw .vd.an{filter:blur(9px);user-select:none}
+.thw input{width:100%;font-size:21px;min-height:48px;padding:8px 12px;margin-top:6px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}.thw-r{font-size:15px;min-height:1.4em;margin-top:4px;color:var(--soft)}.thw.ok .thw-r{color:var(--jade);font-weight:600}.thw-r .zh{font-size:20px}.gx{color:var(--red)}
+@media(max-width:700px){.thw{grid-template-columns:1fr}}.yt-link{display:block;margin-bottom:14px;border-color:var(--gold)}
+#np_q{font:inherit;font-size:16px;min-height:46px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);flex:1 1 220px}
 #th_f,#th_q{font:inherit;font-size:16px;min-height:46px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}#th_q{flex:1 1 220px}
 #wx{position:fixed;inset:0;pointer-events:none;z-index:15;width:100%;height:100%}
 footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -393,6 +399,8 @@ footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px;display
 <script src="phatam.js"></script>
 <script src="skills.js"></script>
 <script src="play.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="kiemtra.js"></script>
 <script>
 {
 /* ---------- dữ liệu ---------- */
@@ -425,7 +433,7 @@ const TOTAL=BOOKS_CFG[BOOK].total;
 /* HSK 1: 4 buổi phát âm đầu cuốn như Boya (cô chốt 10/12/2026); HSK 2 không có */
 const PRE=BOOK==='hsk-1'?[['p1','发音一','Phát âm · Buổi 1','音一'],['p2','发音二','Phát âm · Buổi 2','音二'],['p3','发音三','Phát âm · Buổi 3','音三'],['p4','汉字入门','Ôn tập phát âm · Nhập môn chữ Hán · Số đếm','汉字']]:[];
 const NUMS=Array.from({length:TOTAL},(_,i)=>String(i+1));
-const REV=[['r1','复习一','Ôn tập 1 · Bài 1–10','复一',10,1],['r2','复习二',`Ôn tập 2 · Bài 11–${TOTAL}`,'复二',TOTAL,11]]; // HSK 3 có 18 bài → r2 sau Bài 18
+const REV=[['r1','复习一','Ôn tập 1 · Bài 1–10','复一',10,1],['r2','复习二',`Ôn tập 2 · Bài 11–${TOTAL}`,'复二',TOTAL,11],...(BOOK==='hsk-3'?[]:[['r3','语法总结',`Tổng hợp ngữ pháp HSK ${BOOKI+1} · Bài 1–${TOTAL}`,'语法',TOTAL,1]])]; // r3 Tổng hợp ngữ pháp (28/12/2026, như r4 web Boya) · HSK 3 có 18 bài → r2 sau Bài 18
 /* 学习小结 của sách: buổi riêng sau Bài 3, 6, 9, 12, 15 (cô chốt 10/12/2026). Cùng dạng REV: [mã,zh,tên,nhãn,bài cuối,bài đầu] */
 const XJS=Array.from({length:TOTAL/3},(_,k)=>k+1).map(i=>['x'+i,'学习小结'+'一二三四五六'[i-1],`Tổng kết ${i} · Bài ${i*3-2}–${i*3}`,'结'+'一二三四五六'[i-1],i*3,i*3-2]);
 const FINAL=['kt','结业考试',`Thi cuối khóa · Đề HSK ${BOOKI+1} + HSKK`,'考'];
@@ -436,12 +444,13 @@ const xjOf=k=>XJS.find(x=>x[0]===String(k));
 const isFinal=k=>String(k)===FINAL[0];
 const spec=k=>preOf(k)||revOf(k)||(isFinal(k)?FINAL:null);
 const KT_HALLS=['on-co','cam-nang','khoa-cu'];
-const HV=k=>isFinal(k)?KT_HALLS:ORDER;
-const CNT=k=>isFinal(k)?KT_HALLS:COUNTED;
+const NP_HALLS=['giang-duong','loi-dai','du-nghe']; // r3: chỉ bài giảng + trò chơi
+const HV=k=>isFinal(k)?KT_HALLS:k==='r3'?NP_HALLS:ORDER;
+const CNT=k=>isFinal(k)?KT_HALLS:k==='r3'?['giang-duong','du-nghe']:COUNTED;
 const ALL=KEYS.length;
 const preOf=k=>PRE.find(x=>x[0]===String(k));
 const LN=k=>{const p=spec(k);return p?p[2]:`Bài ${k}`};
-const LS=k=>{if(preOf(k))return `Phát âm ${k[1]}`.replace('Phát âm 4','Chữ Hán · Số đếm');if(xjOf(k))return `Tổng kết ${k[1]}`;if(revOf(k))return `Ôn tập ${k[1]}`;if(isFinal(k))return 'Thi cuối khóa';return `Bài ${k}`};
+const LS=k=>{if(preOf(k))return `Phát âm ${k[1]}`.replace('Phát âm 4','Chữ Hán · Số đếm');if(xjOf(k))return `Tổng kết ${k[1]}`;if(k==='r3')return 'Tổng hợp ngữ pháp';if(revOf(k))return `Ôn tập ${k[1]}`;if(isFinal(k))return 'Thi cuối khóa';return `Bài ${k}`};
 const LZH=k=>{const p=spec(k);return p?p[1]:`第${cn(+k)}课`};
 const nextK=k=>KEYS[KEYS.indexOf(String(k))+1];
 const prevK=k=>KEYS[KEYS.indexOf(String(k))-1];
@@ -520,8 +529,8 @@ const lessons=()=>`<section class="band"><div class="wrap">
  <div class="legend"><span><img src="m/bud0.webp" alt="" class="lg"> Chưa học</span><span><img src="m/bud1.webp" alt="" class="lg"> Đang học</span><span><img src="m/bud2.webp" alt="" class="lg"> Đã học xong</span></div>
  ${PRE.length?`<div class="grp"><b>入门 · Nhập môn</b><span>${PRE.length} buổi trước Bài 1</span></div>
  <div class="map pre">${PRE.map(p=>TILE(p[0],p[3])).join('')}</div>`:''}
- <div class="grp"><b>正课 · ${TOTAL} bài</b><span>Bài 1 đến Bài ${TOTAL} · 学习小结 sau Bài ${XJS.map(x=>x[4]).join(', ')} · ôn tập sau Bài 10 và Bài ${TOTAL}</span></div>
- <div class="map">${MAIN.map(n=>{const r=revOf(n);return r?TILE(n,r[3],xjOf(n)?'rev xjt':'rev'):TILE(n,cn(+n))}).join('')}</div>
+ <div class="grp"><b>正课 · ${TOTAL} bài</b><span>Bài 1 đến Bài ${TOTAL} · 学习小结 sau Bài ${XJS.map(x=>x[4]).join(', ')} · ôn tập sau Bài 10 và Bài ${TOTAL}${TESTS.length?` · test sau Bài ${TESTS.map(t=>t.den).join(', ')}`:''}</span></div>
+ <div class="map">${MAIN.map(n=>{const r=revOf(n),t=TESTS.find(x=>String(x.den)===n);return (r?TILE(n,r[3],xjOf(n)?'rev xjt':'rev'):TILE(n,cn(+n)))+(t?`<a class="les test" href="#test-${BOOK}-${t.k}"><span class="cal" style="font-size:34px">测</span><span class="n">Bài test ${t.k}</span><span class="st">Bài ${t.tu}–${t.den} · trên lớp</span></a>`:'')}).join('')}</div>
  <div class="grp"><b>结业 · Thi cuối khóa</b><span>đề thi theo dạng HSK 3.0 và HSKK</span></div>
  <div class="map pre">${TILE(FINAL[0],FINAL[3],'final')}</div>
 </div></section>`;
@@ -536,7 +545,7 @@ const lesson=n=>{const d=S.done[n]||[];let i=0;
 </div></section>`};
 
 const SEE=k=>k!=='loi-dai'||OPENALL();   // Lôi Đài chỉ dành cho giáo viên (cô chốt 14/12/2026)
-const hallPage=(n,k)=>{const[z,v,q,t]=H[k],ok=(S.done[n]||[]).includes(k),idx=ORDER.indexOf(k),nx=ORDER.slice(idx+1).find(SEE);
+const hallPage=(n,k)=>{const[z,v,q,t]=H[k],ok=(S.done[n]||[]).includes(k),hs=HV(n),nx=hs.slice(hs.indexOf(k)+1).find(SEE);
  if(!SEE(k))return `<section class="band"><div class="wrap"><div class="crumb"><a href="#bai-${n}">‹ ${LS(n)}</a></div>${mascot('guide',`Lôi Đài là trò chơi cô dẫn trên lớp. Ở nhà em vào gian <b>${H['du-nghe'][1]}</b> để tự chơi ôn bài nhé.`)}<div class="row"><a class="btn" href="#bai-${n}-du-nghe">Vào ${H['du-nghe'][1]} ›</a></div></div></section>`;
  const body=k==='loi-dai'&&window.YaoGames?YaoGames.hub(n,wordsOf(n),revWords(n),prevLearn(n)?'Ôn '+LS(prevLearn(n)):'',LOIDAI[n]||{},LOIDAI[prevLearn(n)]||{}):k==='du-nghe'&&window.YaoPlay?YaoPlay.render(n):k==='giang-duong'?lecture(n):k==='cam-nang'?notebook(n):k==='thanh-dang'&&HW[n]?homework(n):(window.YaoSkills&&YaoSkills.HALLS.includes(k)&&YaoSkills.render(n,k))||`${mascot('guide',`Gian <b>${v}</b> của ${LS(n)} đang được cô soạn nội dung. Khi có bài, em làm xong và nộp, gian sẽ tự đánh dấu hoàn thành.`)}`;
  return `<section class="band"><div class="wrap">
@@ -637,15 +646,29 @@ const teacher=()=>{const rows=Object.entries(S.hw||{}).filter(([n,w])=>w.at&&HW[
  </div></section>`};
 
 const allWords=()=>{const out=[],seen={};KEYS.forEach(k=>{(VOCAB[k]||[]).forEach(w=>{if(!seen[w.h]){seen[w.h]=1;out.push({...w,k})}})});return out};
-let MR=null,TQ={f:'all',q:'',fc:false,i:0,flip:false,topic:0};
+let MR=null,TQ={f:'',q:'',fc:false,i:0,flip:false,topic:0};
 const wordRow=w=>`<tr><td class="h">${esc(w.h)}</td><td class="py">${esc(w.p)}</td><td>${esc(w.m)}</td><td style="white-space:nowrap">${w.a?`<button class="icon" type="button" data-pa="${esc(w.a)}" aria-label="Nghe ${esc(w.h)}">${SPK}</button>`:`<button class="icon" type="button" data-say="${esc(w.h)}" aria-label="Nghe ${esc(w.h)}">${SPK}</button>`}</td></tr>`;
 const flashBox=L=>{if(!L.length)return '';const w=L[TQ.i%L.length];return `<div class="fc"><button class="fcard" type="button" data-tflip="1" aria-label="Lật thẻ">${TQ.flip?`<span class="h" style="font-size:56px">${esc(w.h)}</span><span class="py">${esc(w.p)}</span><span class="vi">${esc(w.m)}</span>`:`<span class="h">${esc(w.h)}</span><span class="hint">Chạm để lật thẻ</span>`}</button><div class="fcnav"><button class="btn ghost" type="button" data-tnav="-1" aria-label="Thẻ trước">‹</button><span>${TQ.i%L.length+1} / ${L.length}</span><button class="btn ghost" type="button" data-tshuf="1">Xáo thẻ</button><button class="btn ghost" type="button" data-tnav="1" aria-label="Thẻ sau">›</button></div></div>`};
-const tongHop=()=>{const A=allWords(),ls=[...new Set(A.map(w=>w.k))];const q=TQ.q.trim().toLowerCase();
- const L=A.filter(w=>(TQ.f==='all'||w.k===TQ.f)&&(!q||(w.h+' '+w.p+' '+w.m).toLowerCase().includes(q)));
+/* Tổng hợp từ vựng (cô yêu cầu 28/12/2026): mỗi từ một câu ví dụ của Cẩm Nang, học viên gõ lại câu. S.go[từ]=1 là đã gõ đúng. */
+const exOf=w=>{const r=((NOTE[w.k]||{}).vocab||[]).find(x=>x[0]===w.h);return r?r[3]:''};
+const gn=t=>String(t||'').replace(/[^一-鿿0-9A-Za-z]/g,'');
+const goLoi=(m,v)=>{const a=[...gn(m)],b=[...gn(v)];const n=a.length,k=b.length,D=Array.from({length:n+1},()=>new Array(k+1).fill(0));for(let i=n-1;i>=0;i--)for(let j=k-1;j>=0;j--)D[i][j]=a[i]===b[j]?D[i+1][j+1]+1:Math.max(D[i+1][j],D[i][j+1]);let i=0,j=0,o='',thieu=0;while(j<k){if(i<n&&a[i]===b[j]){o+=esc(b[j]);i++;j++}else if(i<n&&D[i+1][j]>=D[i][j+1]){i++;thieu=1;o+='<u class="gx" title="thiếu chữ">＿</u>'}else{o+=`<u class="gx">${esc(b[j])}</u>`;j++}}return o+(i<n?'<u class="gx">＿</u>'.repeat(Math.min(3,n-i)):'')};
+const thRow=(w,i)=>{const e=exOf(w),ok=(S.go||{})[w.h],hl=esc(e).replace(esc(w.h),`<b>${esc(w.h)}</b>`);return `<li class="thw${ok?' ok':''}" data-w="${esc(w.h)}"><div class="thw-w"><span class="h zh">${esc(w.h)}</span><div><span class="py">${esc(w.p)}</span><span>${esc(w.m)}</span></div>${w.a?`<button class="icon" type="button" data-pa="${esc(w.a)}" aria-label="Nghe ${esc(w.h)}">${SPK}</button>`:`<button class="icon" type="button" data-say="${esc(w.h)}" aria-label="Nghe ${esc(w.h)}">${SPK}</button>`}</div>
+ ${e?`<div class="thw-e"><div class="thw-c"><span class="zh vd${TQ.an?' an':''}">${hl}</span><button class="icon" type="button" data-say="${esc(e)}" aria-label="Nghe câu ví dụ">${SPK}</button></div><input class="zh" type="text" lang="zh-CN" autocomplete="off" autocorrect="off" spellcheck="false" maxlength="60" data-go="${esc(w.h)}" data-e="${esc(e)}" aria-label="Gõ lại câu ví dụ của từ ${esc(w.h)}" placeholder="Gõ lại câu này"><div class="thw-r" aria-live="polite">${ok?'✓ Đã gõ đúng':''}</div></div>`:''}</li>`};
+const tongHop=()=>{const A=allWords(),ls=[...new Set(A.map(w=>w.k))];if(TQ.f==='')TQ.f=ls[0]||'all';const q=TQ.q.trim().toLowerCase();
+ const L=A.filter(w=>(q||TQ.f==='all'||w.k===TQ.f)&&(!q||(w.h+' '+w.p+' '+w.m).toLowerCase().includes(q))),go=S.go||{},n=L.filter(w=>go[w.h]).length;
  return `<section class="band"><div class="wrap"><div class="crumb"><a href="#cam-nang">‹ Cẩm Nang</a></div>
- <div class="hp"><img src="h/tong-hop.webp" alt=""><div><h1 class="cal">总锦囊</h1><div class="vi">Túi tổng hợp từ vựng</div><p class="q">Toàn bộ từ mới đã học trong ${esc(BOOKVI)}, ôn trước kỳ thi cuối khóa.</p></div></div>
- <div class="row" style="margin-bottom:12px"><select id="th_f" aria-label="Lọc theo bài"><option value="all">Tất cả bài (${A.length} từ)</option>${ls.map(k=>`<option value="${k}" ${TQ.f===k?'selected':''}>${LS(k)}</option>`).join('')}</select><input id="th_q" type="search" placeholder="Tìm chữ Hán, pinyin hoặc nghĩa" value="${esc(TQ.q)}" aria-label="Tìm từ"><button class="btn${TQ.fc?'':' ghost'}" type="button" data-tfc="1">${TQ.fc?'Xem bảng từ':'Luyện flashcard'}</button></div>
- ${!A.length?mascot('guide','Túi tổng hợp sẽ tự đầy dần khi cô đưa từ vựng của từng bài lên.'):TQ.fc?flashBox(L):`<div class="scroll"><table class="vocab"><thead><tr><th>Chữ</th><th>Pinyin</th><th>Nghĩa</th><th></th></tr></thead><tbody>${L.map(wordRow).join('')||'<tr><td colspan="4">Không có từ nào khớp.</td></tr>'}</tbody></table></div>`}
+ <div class="hp"><img src="h/tong-hop.webp" alt=""><div><h1 class="cal">词汇总表</h1><div class="vi">Tổng hợp từ vựng ${esc(BOOKVI.replace('Giáo trình New ',''))}</div><p class="q">${A.length} từ. Mỗi từ có một câu mẫu: em đọc câu, rồi gõ lại bằng chữ Hán.</p></div></div>
+ <div class="row" style="margin-bottom:12px"><select id="th_f" aria-label="Lọc theo bài">${ls.map(k=>`<option value="${k}" ${TQ.f===k?'selected':''}>${LS(k)}</option>`).join('')}<option value="all" ${TQ.f==='all'?'selected':''}>Tất cả bài (${A.length} từ)</option></select><input id="th_q" type="search" placeholder="Tìm chữ Hán, pinyin hoặc nghĩa" value="${esc(TQ.q)}" aria-label="Tìm từ"><button class="btn${TQ.fc?'':' ghost'}" type="button" data-tfc="1">${TQ.fc?'Xem danh sách từ':'Luyện flashcard'}</button>${TQ.fc?'':`<button class="btn ghost" type="button" data-tan="1" aria-pressed="${!!TQ.an}">${TQ.an?'Hiện câu mẫu':'Ẩn câu mẫu (nghe rồi gõ)'}</button>`}</div>
+ ${!A.length?mascot('guide','Phần tổng hợp sẽ tự đầy dần khi cô đưa từ vựng của từng bài lên.'):TQ.fc?flashBox(L):`<p class="lead" id="thN">Đã gõ đúng <b>${n}/${L.length}</b> câu trong danh sách này.</p><ul class="thl">${L.map(thRow).join('')||'<li>Không có từ nào khớp.</li>'}</ul>`}
+ </div></section>`};
+/* Tra nhanh ngữ pháp cả cuốn, lấy từ Cẩm Nang từng bài (tự thêm khi có bài mới) */
+const nguPhap=()=>{const ks=KEYS.filter(k=>NOTE[k]&&!revOf(k)),q=(TQ.nq||'').trim().toLowerCase(),n=ks.reduce((t,k)=>t+NOTE[k].gram.length,0);
+ const has=g=>!q||(g.t+' '+g.ex.map(e=>e.join(' ')).join(' ')).toLowerCase().includes(q);
+ return `<section class="band"><div class="wrap"><div class="crumb"><a href="#cam-nang">‹ Cẩm Nang</a></div>
+ <div class="hp"><img src="h/cam-nang.webp" alt=""><div><h1 class="cal">语法总表</h1><div class="vi">Tổng hợp ngữ pháp ${esc(BOOKVI.replace('Giáo trình New ',''))}</div><p class="q">${n} điểm ngữ pháp, tra theo bài hoặc tìm theo từ.</p><div class="row">${LECT.r3?`<a class="btn" href="#bai-r3-giang-duong">Mở bài giảng tổng hợp ›</a>`:''}</div></div></div>
+ <div class="row" style="margin-bottom:12px"><input id="np_q" type="search" placeholder="Tìm ngữ pháp, ví dụ: 了, 比, bổ ngữ" value="${esc(TQ.nq||'')}" aria-label="Tìm ngữ pháp"></div>
+ ${ks.map(k=>{const G=NOTE[k].gram.filter(has);return G.length?`<div class="grp"><b>${LS(k)}</b><span class="zh">${esc((TITLES[k]||'').split(' · ')[0])}</span></div>${G.map(g=>`<div class="gram"><h3>${g.t}</h3>${g.ex.map(([a,b])=>`<div class="ex">${a}<small>${b}</small></div>`).join('')}<details><summary>Câu hỏi tự kiểm tra</summary><div>${g.q}<br><b>${g.a}</b></div></details></div>`).join('')}`:''}).join('')||'<p class="lead">Không có điểm ngữ pháp nào khớp.</p>'}
  </div></section>`};
 const moRong=()=>{if(!MR){fetch(CONTENT+'mo-rong.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{topics:[]}).then(d=>{MR=d;if(location.hash==='#tui-mo-rong')rerender()}).catch(()=>{MR={topics:[]}});return `<section class="band"><div class="wrap"><p class="lead">Đang mở túi…</p></div></section>`}
  const T=MR.topics||[],t=T[TQ.topic]||T[0];
@@ -656,12 +679,14 @@ const moRong=()=>{if(!MR){fetch(CONTENT+'mo-rong.json',{cache:'no-cache'}).then(
  <div class="row" style="margin-bottom:10px"><button class="btn${TQ.fc?'':' ghost'}" type="button" data-tfc="1">${TQ.fc?'Xem bảng từ':'Luyện flashcard'}</button></div>
  ${TQ.fc?flashBox(t.words):`<div class="scroll"><table class="vocab"><thead><tr><th>Chữ</th><th>Pinyin</th><th>Nghĩa</th><th></th></tr></thead><tbody>${t.words.map(wordRow).join('')}</tbody></table></div>`}`:mascot('guide','Cô đang soạn các chủ đề mở rộng.')}
  </div></section>`};
-const curFlash=()=>location.hash==='#tui-mo-rong'?((MR&&MR.topics[TQ.topic])||{words:[]}).words:allWords().filter(w=>(TQ.f==='all'||w.k===TQ.f)&&(!TQ.q.trim()||(w.h+' '+w.p+' '+w.m).toLowerCase().includes(TQ.q.trim().toLowerCase())));
+const curFlash=()=>location.hash==='#tui-mo-rong'?((MR&&MR.topics[TQ.topic])||{words:[]}).words:allWords().filter(w=>(TQ.q.trim()||TQ.f==='all'||w.k===TQ.f)&&(!TQ.q.trim()||(w.h+' '+w.p+' '+w.m).toLowerCase().includes(TQ.q.trim().toLowerCase())));
 const bag=()=>`<section class="band"><div class="wrap">
  <h2><span class="cal">锦囊</span>Cẩm Nang của tôi</h2><p class="lead">Mỗi bài một túi gấm: từ vựng, flashcard, ngữ pháp, kiến thức trọng tâm.</p>
  ${S.star.length?`<div class="gram"><h3 style="font-size:20px;font-family:'Noto Serif',serif;color:var(--ink)">Từ đã lưu</h3><div class="row zh" style="font-size:26px;gap:16px">${S.star.map(h=>`<button type="button" data-say="${esc(h)}" style="min-height:44px">${esc(h)}</button>`).join('')}</div></div>`:''}
- <div class="map">${KEYS.map(n=>{const has=!!NOTE[n];const t=`<a class="les${has?' doing':''}" href="#bai-${n}-cam-nang"><img src="h/cam-nang.webp" alt="" style="width:52px"><span class="n">${LS(n)}</span><span class="st">${has?`${NOTE[n].vocab.length} từ · ${NOTE[n].gram.length} ngữ pháp`:'Chưa có'}</span></a>`;
-  return n===REV[REV.length-1][0]?t+`<a class="les final" href="#tui-tong-hop"><img src="h/tong-hop.webp" alt="" style="width:52px"><span class="n">Túi tổng hợp</span><span class="st">${allWords().length} từ đã học</span></a><a class="les final" href="#tui-mo-rong"><img src="h/mo-rong.webp" alt="" style="width:52px"><span class="n">Túi mở rộng</span><span class="st">Từ vựng theo chủ đề</span></a>`:t}).join('')}</div>
+ <div class="grp"><b>Tổng hợp cả cuốn</b><span>ôn trước khi kiểm tra</span></div>
+ <div class="map thb"><a class="les final" href="#tui-tong-hop"><img src="h/tong-hop.webp" alt="" style="width:52px"><span class="n">Tổng hợp từ vựng</span><span class="st">${allWords().length} từ, có câu mẫu để gõ lại</span></a><a class="les final" href="#tui-ngu-phap"><img src="h/cam-nang.webp" alt="" style="width:52px"><span class="n">Tổng hợp ngữ pháp</span><span class="st">${KEYS.filter(k=>NOTE[k]&&!revOf(k)).reduce((t,k)=>t+NOTE[k].gram.length,0)} điểm ngữ pháp</span></a><a class="les final" href="#tui-mo-rong"><img src="h/mo-rong.webp" alt="" style="width:52px"><span class="n">Túi mở rộng</span><span class="st">Từ vựng theo chủ đề</span></a></div>
+ <div class="grp"><b>Từng bài</b><span>từ vựng, flashcard, ngữ pháp, trọng tâm</span></div>
+ <div class="map">${KEYS.filter(n=>HV(n).includes('cam-nang')).map(n=>{const has=!!NOTE[n];return `<a class="les${has?' doing':''}" href="#bai-${n}-cam-nang"><img src="h/cam-nang.webp" alt="" style="width:52px"><span class="n">${LS(n)}</span><span class="st">${has?`${NOTE[n].vocab.length} từ · ${NOTE[n].gram.length} ngữ pháp`:'Chưa có'}</span></a>`}).join('')}</div>
 </div></section>`;
 
 const garden=()=>{const f=finished(),r=rank(),nr=nextRank(),nx=KEYS.find(n=>status(n)!=='done')||KEYS[ALL-1];
@@ -860,6 +885,7 @@ const teacherCloud=()=>{if(!STAFF())return `<section class="band"><div class="wr
  return `<section class="band"><div class="wrap">
  <h2><span class="cal">先生</span>Trang giáo viên</h2>
  <p class="lead">${esc(ME.name)} · ${ROLE[ME.role]} · <button type="button" class="link" data-pw="1">Đổi mật khẩu</button> · <button type="button" class="link" data-logout="1">Đăng xuất</button></p>
+ <a class="card yt-link" href="#ket-qua-test"><span class="lab">Bài test trên lớp</span><span class="big">Mở bài test và xem kết quả</span><span>Mã QR cho lớp, theo dõi từng bạn đang làm, câu cả lớp hay sai, sửa điểm tự luận.</span></a>
  <div class="tpanel"><label for="t_cls" class="lab">Đang xem lớp</label>${TV.classes.length?`<select id="t_cls">${TV.classes.map(c=>`<option value="${esc(c.code)}" ${c.code===TV.cls?'selected':''}>${esc(c.code)}${c.name?' · '+esc(c.name):''}</option>`).join('')}</select>`:'<p>Chưa có lớp nào. Tạo lớp đầu tiên bên dưới.</p>'}
  <form id="newCls" class="namebox"><div class="nb-note">Tạo lớp mới. Mã lớp chỉ gồm chữ không dấu, số và dấu gạch, ví dụ HSK1-K01.</div><input id="nc_code" aria-label="Mã lớp mới" placeholder="Mã lớp" maxlength="20" required pattern="[A-Za-z0-9-]{3,20}" style="text-transform:uppercase"><input id="nc_name" aria-label="Tên lớp" placeholder="Tên lớp, ví dụ HSK 1 tối 2-4-6" maxlength="60">${isAdmin()?`<select id="nc_t" aria-label="Giáo viên phụ trách">${TV.staff.map(t=>`<option value="${t.id}" ${t.id===ME.id?'selected':''}>GV: ${esc(t.name)}</option>`).join('')}</select>`:''}<button class="btn jade" type="submit">Tạo lớp</button></form></div>
  ${isAdmin()&&TV.classes.length?`<div class="grp"><b>Các lớp và giáo viên phụ trách</b><span>chỉ quản trị thấy</span></div><div class="scroll"><table class="vocab tt"><thead><tr><th>Mã lớp</th><th>Tên lớp</th><th>Giáo viên phụ trách</th></tr></thead><tbody>${TV.classes.filter(c=>c.code!=='GIAOVIEN').map(c=>`<tr><td><b>${esc(c.code)}</b></td><td>${esc(c.name||'')}</td><td><select data-cteach="${esc(c.code)}" aria-label="Giáo viên lớp ${esc(c.code)}"><option value="">Chưa giao</option>${TV.staff.map(t=>`<option value="${t.id}" ${t.id===c.teacher_id?'selected':''}>${esc(t.name)} · ${ROLE[t.role]}</option>`).join('')}</select></td></tr>`).join('')}</tbody></table></div>`:''}
@@ -880,6 +906,8 @@ let cur='';
 const route=()=>{const h=location.hash.slice(1);let m,sec='';
  document.body.classList.toggle('nowx',/-giang-duong$/.test(h));
  if(PZ&&!/-giang-duong$/.test(h)){PZ.destroy();PZ=null}
+ /* bài test trên lớp: học viên vào bằng tên + mã lớp, không cần đăng nhập (28/12/2026) */
+ if(window.YaoTest){const gv=h==='ket-qua-test';if(YaoTest.match(h)&&(!gv||!CLOUD||AUTH==='in')){document.body.classList.toggle('nowx',!gv);if(cur===h&&document.querySelector('.ytest'))return;if(cur!==h)scrollTo(0,0);cur=h;YaoTest.open(h);return}YaoTest.leave()}
  if(CLOUD&&AUTH!=='in'){app.innerHTML=AUTH==='loading'?`<section class="band"><div class="wrap" style="text-align:center;padding-block:80px"><div class="cal" style="font-size:48px;color:var(--gold)">瑶瑶仙门</div><p>Đang mở cửa tiên môn…</p></div></section>`:loginView()+`<section class="band" style="padding-top:0"><div class="wrap auth">${YCTG.replace('Khu học riêng cho các bé: tranh, trò chơi, nghe và nói','Bé học YCT bấm vào đây, chỉ cần mã lớp')}</div></section>`;return}
  if(ME&&ME.active===false){app.innerHTML=lockedView();return}
  if(h==='giao-vien'&&cur!==h)TV.loaded=false;
@@ -889,6 +917,7 @@ const route=()=>{const h=location.hash.slice(1);let m,sec='';
  else if(h===BOOK){app.innerHTML=lessons();sec=h}
  else if(h==='cam-nang'){app.innerHTML=bag();sec=h}
  else if(h==='tui-tong-hop'){app.innerHTML=tongHop();sec='cam-nang'}
+ else if(h==='tui-ngu-phap'){app.innerHTML=nguPhap();sec='cam-nang'}
  else if(h==='tui-mo-rong'){app.innerHTML=moRong();sec='cam-nang'}
  else if(h==='mai-vien'){app.innerHTML=garden();sec=h}
  else if(h==='giao-vien'){app.innerHTML=CLOUD?teacherCloud():teacher();sec=h}
@@ -909,6 +938,7 @@ app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return
  if(b.dataset.fc){const L=NOTE[S.last?.n||'1']?.vocab.length||1;fi=(fi+ +b.dataset.fc+L)%L;flip=false;rerender()}
  if(b.dataset.say)say(b.dataset.say);
  if(b.dataset.pa){try{new Audio(CONTENT+b.dataset.pa).play().catch(()=>{})}catch(err){}return}
+ if(b.dataset.tan){TQ.an=!TQ.an;rerender();return}
  if(b.dataset.tfc){TQ.fc=!TQ.fc;TQ.i=0;TQ.flip=false;rerender();return}
  if(b.dataset.tflip){TQ.flip=!TQ.flip;rerender();return}
  if(b.dataset.tnav){const L=curFlash().length||1;TQ.i=(TQ.i+ +b.dataset.tnav+L)%L;TQ.flip=false;rerender();return}
@@ -945,6 +975,13 @@ app.addEventListener('change',async e=>{const n=e.target.dataset.upl;if(!n||!ME)
    const ext=(name.match(/\.(\w{1,5})$/)||[,'bin'])[1].toLowerCase(),path=`${ME.id}/${BOOK}-${n}/${Date.now()}-${Math.random().toString(36).slice(2,7)}.${ext}`;
    const{error}=await sb.storage.from('homework').upload(path,blob,{contentType:type});if(error)throw error;
    w.files.push({path,name:name.slice(0,120),type,size:blob.size});save()}catch(err){toast(errText(err))}finally{UPL--;rerender()}}});
+app.addEventListener('input',e=>{const t=e.target;if(t.id==='np_q'){TQ.nq=t.value;const pos=t.selectionStart;rerender();const el=document.getElementById('np_q');if(el){el.focus();try{el.setSelectionRange(pos,pos)}catch(err){}}return}
+ if(t.dataset.go&&!e.isComposing&&gn(t.value)===gn(t.dataset.e))goCheck(t)});
+/* gõ xong hoặc bấm Enter thì so với câu mẫu; chữ sai gạch đỏ */
+function goCheck(t){const v=gn(t.value),li=t.closest('.thw'),r=li.querySelector('.thw-r');if(!v)return;if(v===gn(t.dataset.e)){S.go=S.go||{};if(!S.go[t.dataset.go]){S.go[t.dataset.go]=1;save()}li.classList.add('ok');r.innerHTML='✓ Đúng rồi!';const L=[...document.querySelectorAll('.thw')],el=document.getElementById('thN');if(el)el.innerHTML=`Đã gõ đúng <b>${L.filter(x=>x.classList.contains('ok')).length}/${L.length}</b> câu trong danh sách này.`}else r.innerHTML=`Chưa đúng: <span class="zh">${goLoi(t.dataset.e,t.value)}</span>`}
+app.addEventListener('change',e=>{if(e.target.dataset.go)goCheck(e.target)});
+app.addEventListener('compositionend',e=>{if(e.target.dataset.go&&gn(e.target.value)===gn(e.target.dataset.e))goCheck(e.target)});
+app.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing&&e.target.dataset.go){goCheck(e.target);const L=[...document.querySelectorAll('[data-go]')],n=L[L.indexOf(e.target)+1];if(n&&e.target.closest('.thw').classList.contains('ok'))n.focus()}});
 app.addEventListener('input',e=>{if(e.target.id==='th_q'){TQ.q=e.target.value;TQ.i=0;const pos=e.target.selectionStart;rerender();const el=document.getElementById('th_q');if(el){el.focus();try{el.setSelectionRange(pos,pos)}catch(err){}}return}});
 app.addEventListener('change',e=>{if(e.target.id==='th_f'){TQ.f=e.target.value;TQ.i=0;rerender()}});
 app.addEventListener('input',e=>{const n=e.target.dataset.lnk;if(!n)return;const w=hwOf(n);w.ans=w.ans||{};const v=e.target.value.trim();if(v&&/^https:\/\//.test(v))w.ans._link=v.slice(0,300);else delete w.ans._link;save()});
@@ -1001,8 +1038,8 @@ app.addEventListener('submit',async e=>{const f=e.target;if(!CLOUD)return;
   if(error)toast(errText(error));else{toast(st==='redo'?'Đã yêu cầu học viên làm lại.':'Đã trả bài.');TV.loaded=false;rerender()}}});
 if(CLOUD)sb.auth.onAuthStateChange((ev,session)=>{if(ev==='TOKEN_REFRESHED'||ev==='USER_UPDATED')return;setTimeout(()=>boot(session),0)});
 const CONTENT='content/'+BOOK+'/';
-const LOIDAI={};
-async function loadContent(){try{const get=async f=>{const r=await fetch(CONTENT+f,{cache:'no-cache'});if(!r.ok)throw new Error(f+' '+r.status);return r.json()};const idx=await get('index.json');Object.entries(idx.titles||{}).forEach(([k,v])=>{TITLES[k]=v.title||'';if(v.points)POINTS[k]=v.points});
+const LOIDAI={};let TESTS=[];
+async function loadContent(){try{const get=async f=>{const r=await fetch(CONTENT+f,{cache:'no-cache'});if(!r.ok)throw new Error(f+' '+r.status);return r.json()};const idx=await get('index.json');TESTS=idx.tests||[];Object.entries(idx.titles||{}).forEach(([k,v])=>{TITLES[k]=v.title||'';if(v.points)POINTS[k]=v.points});
  await Promise.all(Object.entries(idx.lessons||{}).map(async([k,v])=>{try{const d=await get(v.file||k+'.json');TITLES[k]=v.title||d.title||TITLES[k]||'';SAMPLE[k]=!!d.sample;if(d.camNang)NOTE[k]=d.camNang;if(d.giangDuong)LECT[k]=d.giangDuong;if(d.loiDai)LOIDAI[k]=d.loiDai;if(Array.isArray(d.vocab))VOCAB[k]=d.vocab;if(d.homework&&d.homework.parts){HW[k]=d.homework.parts;if(!CLOUD&&d.homework.due_default)DUE[k]=new Date(d.homework.due_default)}}catch(e){console.warn('Nội dung',k,e)}}))}catch(e){console.warn('Không tải được danh sách nội dung',e)}}
 if(window.YaoSkills)YaoSkills.init({CONTENT,S:()=>S,save:()=>save(),vocab:n=>VOCAB[n]||[],toast:t=>toast(t),rerender:()=>rerender(),hallName:k=>H[k]?H[k][1]:k,
  markDone:(n,k,sc)=>{const a=S.done[n]||[];if(a.includes(k)){save();return}const before=status(n);S.done[n]=[...a,k];save();
@@ -1013,6 +1050,7 @@ if(window.YaoPlay)YaoPlay.init({CONTENT,S:()=>S,save:()=>save(),rerender:()=>rer
  list:n=>(LOIDAI[n]||{}).duNghe||null,keys:()=>KEYS,index:n=>KEYS.indexOf(String(n)),
  markDone:(n,k,sc)=>{const a=S.done[n]||[];if(a.includes(k)){save();return}const before=status(n);S.done[n]=[...a,k];save();
   if(status(n)==='done'&&before!=='done'){toast(`Chúc mừng! Cây mai ${LS(n)} đã nở rộ.`);burst=120}else toast(`Hoàn thành ${H[k][1]}: ${sc}/100 điểm. Cây mai lớn thêm rồi!`)}});
+if(window.YaoTest)YaoTest.init({sb,app:()=>app,me:()=>ME,staff:()=>STAFF(),toast:t=>toast(t),books:Object.keys(BOOKS_CFG)});
 if(window.YaoGames)YaoGames.init({idx:k=>NUMS.indexOf(String(k)),keys:()=>KEYS,ld:k=>LOIDAI[k]||{},words:k=>wordsOf(k),sb:typeof sb!=='undefined'?sb:null,get ME(){return ME},STAFF:()=>STAFF(),LS:k=>LS(k),CONTENT:CONTENT});
 addEventListener('hashchange',route);route();loadContent().then(()=>route());
 

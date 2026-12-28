@@ -1,0 +1,314 @@
+{
+ "book": "hsk-2",
+ "test": 1,
+ "title": "Bài test 1 · Bài 1–5",
+ "tu": 1,
+ "den": 5,
+ "minutes": 25,
+ "mc": [
+  {
+   "k": "nghe",
+   "q": "Vì sao bạn ấy không muốn nấu cơm?",
+   "opts": [
+    "Vì hôm nay quá mệt",
+    "Vì hôm nay quá bận",
+    "Vì không biết nấu",
+    "Vì đã ăn rồi"
+   ],
+   "ex": "因为今天太累了。",
+   "au": "media/test/1f1f3928ca.mp3",
+   "loi": [
+    [
+     "",
+     "因为今天太累了，所以我不想做饭。"
+    ]
+   ],
+   "id": "m1",
+   "ans": 0
+  },
+  {
+   "k": "nghe",
+   "q": "Họ sẽ đi bằng gì?",
+   "opts": [
+    "Taxi",
+    "Xe buýt",
+    "Xe đạp",
+    "Đi bộ"
+   ],
+   "ex": "还是打车去吧: hay là bắt taxi đi.",
+   "au": "media/test/d053bb9ed32.mp3",
+   "loi": [
+    [
+     "Nữ",
+     "我们怎么去车站？"
+    ],
+    [
+     "Nam",
+     "公交车上人太多了，还是打车去吧。"
+    ]
+   ],
+   "id": "m2",
+   "ans": 0
+  },
+  {
+   "k": "hinh",
+   "q": "Nhìn hình, chọn từ đúng.",
+   "img": "media/5/h-naicha.webp",
+   "opts": [
+    "奶茶",
+    "礼物",
+    "书包",
+    "面包"
+   ],
+   "ex": "奶茶 nǎichá: trà sữa",
+   "id": "m3",
+   "ans": 0
+  },
+  {
+   "k": "hinh",
+   "q": "Nhìn hình, chọn từ đúng.",
+   "img": "media/4/h-kuzi.webp",
+   "opts": [
+    "裤子",
+    "书包",
+    "杯子",
+    "桌子"
+   ],
+   "ex": "裤子 kùzi: quần",
+   "id": "m4",
+   "ans": 0
+  },
+  {
+   "k": "py",
+   "q": "Chọn phiên âm đúng.",
+   "zh": "介绍",
+   "opts": [
+    "jièshào",
+    "jiěshào",
+    "jièxiào",
+    "jiēsháo"
+   ],
+   "ex": "介绍 jièshào: giới thiệu",
+   "id": "m5",
+   "ans": 0
+  },
+  {
+   "k": "dien",
+   "q": "Chọn từ điền vào chỗ trống.",
+   "zh": "我是坐飞机来___。",
+   "opts": [
+    "的",
+    "了",
+    "过",
+    "吧"
+   ],
+   "ex": "Câu 是……的 nhấn mạnh cách thức",
+   "id": "m6",
+   "ans": 0
+  },
+  {
+   "k": "dien",
+   "q": "Chọn từ điền vào chỗ trống.",
+   "zh": "这本书我看___了。",
+   "opts": [
+    "完",
+    "来",
+    "去",
+    "给"
+   ],
+   "ex": "V + 完: làm xong",
+   "id": "m7",
+   "ans": 0
+  },
+  {
+   "k": "vitri",
+   "q": "Đặt “过” vào chỗ nào thì đúng?",
+   "zh": "我A去B西安C，那儿D很好玩儿。",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 1,
+   "giu": 1,
+   "ex": "V + 过: 我去过西安。",
+   "id": "m8"
+  },
+  {
+   "k": "dap",
+   "q": "Chọn câu đáp phù hợp.",
+   "zh": "你去过北京吗？",
+   "opts": [
+    "没去过，我很想去。",
+    "我在车站。",
+    "他去北京了。",
+    "我不去学校。"
+   ],
+   "ex": "Phủ định của V + 过 là 没 + V + 过.",
+   "id": "m9",
+   "ans": 0
+  },
+  {
+   "k": "doc",
+   "q": "Đọc đoạn văn, chọn câu đúng với nội dung.",
+   "zh": "昨天是安妮第一次去中国朋友家。她给爷爷、奶奶准备了礼物，爷爷很高兴，请安妮吃饺子。安妮觉得饺子非常好吃。",
+   "opts": [
+    "安妮给爷爷、奶奶准备了礼物。",
+    "安妮去过很多次中国朋友家。",
+    "爷爷请安妮吃烤鸭。",
+    "安妮不喜欢吃饺子。"
+   ],
+   "ex": "她给爷爷、奶奶准备了礼物。",
+   "id": "m10",
+   "ans": 0
+  }
+ ],
+ "tl": [
+  {
+   "k": "nghe",
+   "q": "Nghe rồi gõ lại câu bằng chữ Hán.",
+   "acc": [
+    "你给我们介绍一下吧。"
+   ],
+   "au": "media/test/1f005518af.mp3",
+   "loi": [
+    [
+     "",
+     "你给我们介绍一下吧。"
+    ]
+   ],
+   "id": "t1"
+  },
+  {
+   "k": "nghe",
+   "q": "Nghe rồi gõ lại câu bằng chữ Hán.",
+   "acc": [
+    "因为下雨，所以我没去。"
+   ],
+   "au": "media/test/d752c60461.mp3",
+   "loi": [
+    [
+     "",
+     "因为下雨，所以我没去。"
+    ]
+   ],
+   "id": "t2"
+  },
+  {
+   "k": "py",
+   "q": "Đọc phiên âm, gõ câu bằng chữ Hán.",
+   "zh": "Wǒmen yìqǐ qù lǚyóu ba!",
+   "acc": [
+    "我们一起去旅游吧！"
+   ],
+   "id": "t3"
+  },
+  {
+   "k": "py",
+   "q": "Đọc phiên âm, gõ câu bằng chữ Hán.",
+   "zh": "Qǐng jìnlái zuò yíhuìr.",
+   "acc": [
+    "请进来坐一会儿。",
+    "请进来坐一会。"
+   ],
+   "id": "t4"
+  },
+  {
+   "k": "xep",
+   "q": "Sắp xếp các từ thành câu đúng rồi gõ lại cả câu.",
+   "zh": "让 / 去 / 妈妈 / 买 / 我 / 东西",
+   "acc": [
+    "妈妈让我去买东西。",
+    "我让妈妈去买东西。"
+   ],
+   "id": "t5"
+  },
+  {
+   "k": "sua",
+   "q": "Câu này sai. Em gõ lại câu đúng.",
+   "zh": "他进去教室了。",
+   "acc": [
+    "他进教室去了。",
+    "他进教室了。"
+   ],
+   "ex": "Tân ngữ nơi chốn đứng trước 来 / 去.",
+   "id": "t6"
+  },
+  {
+   "k": "dich",
+   "q": "Dịch sang tiếng Trung.",
+   "vi": "Tôi đến Trung Quốc vào năm ngoái. (dùng 是……的)",
+   "acc": [
+    "我是去年来中国的。",
+    "我是去年到中国的。",
+    "我是去年去中国的。"
+   ],
+   "id": "t7"
+  },
+  {
+   "k": "dich",
+   "q": "Dịch sang tiếng Trung.",
+   "vi": "Bố tôi đã đến Bắc Kinh hai lần.",
+   "acc": [
+    "我爸爸去过两次北京。",
+    "我爸爸去过北京两次。",
+    "爸爸去过两次北京。",
+    "我爸爸来过两次北京。"
+   ],
+   "id": "t8"
+  },
+  {
+   "k": "tl",
+   "q": "Trả lời câu hỏi bằng một câu đầy đủ.",
+   "zh": "你为什么学习中文？",
+   "acc": [
+    "因为我喜欢中国，所以我学习中文。"
+   ],
+   "keys": [
+    [
+     "因为",
+     "想",
+     "喜欢"
+    ],
+    [
+     "中国",
+     "中文",
+     "汉语",
+     "工作"
+    ]
+   ],
+   "mo": 1,
+   "id": "t9"
+  },
+  {
+   "k": "doan",
+   "q": "Viết 4 câu về một chuyến đi chơi: đi đâu, đi với ai, đi bằng gì, thấy thế nào.",
+   "acc": [
+    "我去过西安。我是和朋友一起去的。我们是坐火车去的。我觉得西安很好玩儿。"
+   ],
+   "keys": [
+    [
+     "去"
+    ],
+    [
+     "和",
+     "跟",
+     "一起"
+    ],
+    [
+     "坐",
+     "打车",
+     "开车"
+    ],
+    [
+     "觉得",
+     "喜欢",
+     "好玩"
+    ]
+   ],
+   "mo": 1,
+   "id": "t10"
+  }
+ ]
+}
