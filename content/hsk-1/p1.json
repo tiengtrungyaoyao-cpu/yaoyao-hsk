@@ -1,0 +1,1172 @@
+{
+ "lesson": "p1",
+ "title": "发音一 · Phát âm · Buổi 1",
+ "giangDuong": {
+  "source": "Sách 新HSK教程 1 · phần ngữ âm",
+  "slides": "slides-p1.json"
+ },
+ "vocab": [
+  {
+   "h": "chá",
+   "p": "茶",
+   "m": "trà",
+   "a": "media/pa/t-cha.mp3"
+  },
+  {
+   "h": "gǒu",
+   "p": "狗",
+   "m": "con chó",
+   "a": "media/pa/t-gou.mp3"
+  },
+  {
+   "h": "māo",
+   "p": "猫",
+   "m": "con mèo",
+   "a": "media/pa/t-mao.mp3"
+  },
+  {
+   "h": "cài",
+   "p": "菜",
+   "m": "rau, món ăn",
+   "a": "media/pa/t-cai.mp3"
+  },
+  {
+   "h": "bēizi",
+   "p": "杯子",
+   "m": "cái cốc",
+   "a": "media/pa/t-beizi.mp3"
+  },
+  {
+   "h": "xuéshēng",
+   "p": "学生",
+   "m": "học sinh",
+   "a": "media/pa/t-xuesheng.mp3"
+  },
+  {
+   "h": "lǎoshī",
+   "p": "老师",
+   "m": "thầy, cô giáo",
+   "a": "media/pa/t-laoshi.mp3"
+  },
+  {
+   "h": "jīdàn",
+   "p": "鸡蛋",
+   "m": "trứng gà",
+   "a": "media/pa/t-jidan.mp3"
+  },
+  {
+   "h": "kǒu",
+   "p": "口",
+   "m": "miệng",
+   "a": "media/pa/t-kou.mp3"
+  },
+  {
+   "h": "fàn",
+   "p": "饭",
+   "m": "cơm",
+   "a": "media/pa/t-fan.mp3"
+  },
+  {
+   "h": "hē",
+   "p": "喝",
+   "m": "uống",
+   "a": "media/pa/t-he.mp3"
+  },
+  {
+   "h": "èr",
+   "p": "二",
+   "m": "số 2",
+   "a": "media/pa/t-er.mp3"
+  },
+  {
+   "h": "nǐ hǎo",
+   "p": "你好",
+   "m": "xin chào",
+   "a": "media/pa/t-nihao.mp3"
+  },
+  {
+   "h": "péngyou",
+   "p": "朋友",
+   "m": "bạn bè",
+   "a": "media/pa/t-pengyou.mp3"
+  },
+  {
+   "h": "miànbāo",
+   "p": "面包",
+   "m": "bánh mì",
+   "a": "media/pa/t-mianbao.mp3"
+  },
+  {
+   "h": "mèimei",
+   "p": "妹妹",
+   "m": "em gái",
+   "a": "media/pa/t-meimei.mp3"
+  },
+  {
+   "h": "fángjiān",
+   "p": "房间",
+   "m": "căn phòng",
+   "a": "media/pa/t-fangjian.mp3"
+  },
+  {
+   "h": "báitiān",
+   "p": "白天",
+   "m": "ban ngày",
+   "a": "media/pa/t-baitian.mp3"
+  },
+  {
+   "h": "fàndiàn",
+   "p": "饭店",
+   "m": "nhà hàng",
+   "a": "media/pa/t-fandian.mp3"
+  },
+  {
+   "h": "diànnǎo",
+   "p": "电脑",
+   "m": "máy tính",
+   "a": "media/pa/t-diannao.mp3"
+  }
+ ],
+ "camNang": {
+  "vocab": [
+   [
+    "茶",
+    "chá",
+    "trà",
+    ""
+   ],
+   [
+    "狗",
+    "gǒu",
+    "con chó",
+    ""
+   ],
+   [
+    "猫",
+    "māo",
+    "con mèo",
+    ""
+   ],
+   [
+    "菜",
+    "cài",
+    "rau, món ăn",
+    ""
+   ],
+   [
+    "杯子",
+    "bēizi",
+    "cái cốc",
+    ""
+   ],
+   [
+    "学生",
+    "xuéshēng",
+    "học sinh",
+    ""
+   ],
+   [
+    "老师",
+    "lǎoshī",
+    "thầy, cô giáo",
+    ""
+   ],
+   [
+    "鸡蛋",
+    "jīdàn",
+    "trứng gà",
+    ""
+   ],
+   [
+    "口",
+    "kǒu",
+    "miệng",
+    ""
+   ],
+   [
+    "饭",
+    "fàn",
+    "cơm",
+    ""
+   ],
+   [
+    "喝",
+    "hē",
+    "uống",
+    ""
+   ],
+   [
+    "二",
+    "èr",
+    "số 2",
+    ""
+   ],
+   [
+    "你好",
+    "nǐ hǎo",
+    "xin chào",
+    ""
+   ],
+   [
+    "朋友",
+    "péngyou",
+    "bạn bè",
+    ""
+   ],
+   [
+    "面包",
+    "miànbāo",
+    "bánh mì",
+    ""
+   ],
+   [
+    "妹妹",
+    "mèimei",
+    "em gái",
+    ""
+   ],
+   [
+    "房间",
+    "fángjiān",
+    "căn phòng",
+    ""
+   ],
+   [
+    "白天",
+    "báitiān",
+    "ban ngày",
+    ""
+   ],
+   [
+    "饭店",
+    "fàndiàn",
+    "nhà hàng",
+    ""
+   ],
+   [
+    "电脑",
+    "diànnǎo",
+    "máy tính",
+    ""
+   ]
+  ],
+  "gram": [
+   {
+    "t": "Âm tiết = thanh mẫu + vận mẫu + thanh điệu",
+    "ex": [
+     [
+      "b + a + ˉ → bā",
+      "số tám"
+     ],
+     [
+      "m + ao + ˉ → māo",
+      "con mèo"
+     ]
+    ],
+    "q": "Âm tiết gǒu gồm những phần nào?",
+    "a": "g + ou + thanh 3."
+   },
+   {
+    "t": "Bốn thanh điệu",
+    "ex": [
+     [
+      "ā",
+      "thanh 1: cao, bằng"
+     ],
+     [
+      "á",
+      "thanh 2: đi lên"
+     ],
+     [
+      "ǎ",
+      "thanh 3: xuống rồi lên"
+     ],
+     [
+      "à",
+      "thanh 4: xuống nhanh"
+     ]
+    ],
+    "q": "Từ chá (trà) là thanh mấy?",
+    "a": "Thanh 2."
+   },
+   {
+    "t": "Âm bật hơi: p t k",
+    "ex": [
+     [
+      "b – p",
+      "không bật hơi – bật hơi"
+     ],
+     [
+      "d – t",
+      "không bật hơi – bật hơi"
+     ],
+     [
+      "g – k",
+      "không bật hơi – bật hơi"
+     ]
+    ],
+    "q": "dà và tà khác nhau ở đâu?",
+    "a": "t bật hơi mạnh, d không bật hơi."
+   },
+   {
+    "t": "Đặt dấu thanh: a → o, e → i, u, ü; iu, ui đặt ở chữ sau",
+    "ex": [
+     [
+      "hǎo",
+      "trên a"
+     ],
+     [
+      "běi",
+      "trên e"
+     ],
+     [
+      "jiǔ",
+      "trên u"
+     ]
+    ],
+    "q": "gou (3) đặt dấu ở đâu?",
+    "a": "Trên o: gǒu."
+   }
+  ],
+  "keys": [
+   "11 thanh mẫu: b p m f · d t n l · g k h",
+   "15 vận mẫu: a o e i u er · ai ei ao ou · an en ang eng ong",
+   "-n: lưỡi chạm lợi · -ng: hơi ra mũi",
+   "er không ghép với thanh mẫu nào"
+  ]
+ },
+ "loiDai": {
+  "onTap": {
+   "hopqua": [
+    {
+     "k": "hoi",
+     "q": "Âm tiết tiếng Trung gồm mấy phần?",
+     "a": "Ba phần: thanh mẫu, vận mẫu, thanh điệu",
+     "ap": ""
+    },
+    {
+     "k": "doc",
+     "q": "mā má mǎ mà",
+     "a": "Đọc đủ bốn thanh",
+     "ap": ""
+    },
+    {
+     "k": "chon",
+     "q": "Âm nào bật hơi?",
+     "a": "p",
+     "ap": "",
+     "opts": [
+      "b",
+      "m",
+      "p"
+     ]
+    },
+    {
+     "k": "doc",
+     "q": "Nǐ hǎo!",
+     "a": "你好！",
+     "ap": "Xin chào!"
+    }
+   ]
+  },
+  "kantu": [
+   {
+    "img": "content/hsk-1/media/pa/a-mao.webp",
+    "opts": [
+     "gǒu",
+     "chá",
+     "māo",
+     "cài"
+    ],
+    "ans": 2,
+    "fb": "māo  猫 · con mèo"
+   },
+   {
+    "img": "content/hsk-1/media/pa/a-gou.webp",
+    "opts": [
+     "gǒu",
+     "kǒu",
+     "māo",
+     "fàn"
+    ],
+    "ans": 0,
+    "fb": "gǒu  狗 · con chó"
+   },
+   {
+    "img": "content/hsk-1/media/pa/a-cha.webp",
+    "opts": [
+     "cài",
+     "hē",
+     "èr",
+     "chá"
+    ],
+    "ans": 3,
+    "fb": "chá  茶 · trà"
+   },
+   {
+    "img": "content/hsk-1/media/pa/a-fan.webp",
+    "opts": [
+     "cài",
+     "fàn",
+     "miànbāo",
+     "jīdàn"
+    ],
+    "ans": 1,
+    "fb": "fàn  饭 · cơm"
+   },
+   {
+    "img": "content/hsk-1/media/pa/a-laoshi.webp",
+    "opts": [
+     "xuéshēng",
+     "lǎoshī",
+     "péngyou",
+     "mèimei"
+    ],
+    "ans": 1,
+    "fb": "lǎoshī  老师 · thầy, cô giáo"
+   },
+   {
+    "img": "content/hsk-1/media/pa/a-beizi.webp",
+    "opts": [
+     "diànnǎo",
+     "chá",
+     "jīdàn",
+     "bēizi"
+    ],
+    "ans": 3,
+    "fb": "bēizi  杯子 · cái cốc"
+   },
+   {
+    "img": "content/hsk-1/media/pa/a-fangjian.webp",
+    "opts": [
+     "fángjiān",
+     "fàndiàn",
+     "báitiān",
+     "diànnǎo"
+    ],
+    "ans": 0,
+    "fb": "fángjiān  房间 · căn phòng"
+   },
+   {
+    "img": "content/hsk-1/media/pa/a-meimei.webp",
+    "opts": [
+     "lǎoshī",
+     "péngyou",
+     "mèimei",
+     "xuéshēng"
+    ],
+    "ans": 2,
+    "fb": "mèimei  妹妹 · em gái"
+   }
+  ],
+  "qieshuiguo": [
+   {
+    "prompt": "g + ǒu = ?",
+    "fruits": [
+     {
+      "t": "gòu",
+      "f": "dao"
+     },
+     {
+      "t": "kǒu",
+      "f": "duahau"
+     },
+     {
+      "t": "gǒu",
+      "f": "cam"
+     },
+     {
+      "t": "gǎo",
+      "f": "tao"
+     }
+    ],
+    "ans": 2,
+    "fb": "gǒu 狗: con chó"
+   },
+   {
+    "prompt": "Âm nào là thanh 4?",
+    "fruits": [
+     {
+      "t": "cài",
+      "f": "cam"
+     },
+     {
+      "t": "chá",
+      "f": "tao"
+     },
+     {
+      "t": "māo",
+      "f": "kiwi"
+     },
+     {
+      "t": "gǒu",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 0,
+    "fb": "cài 菜: thanh 4"
+   },
+   {
+    "prompt": "Chọn từ có nghĩa “uống”",
+    "fruits": [
+     {
+      "t": "èr",
+      "f": "duahau"
+     },
+     {
+      "t": "kǒu",
+      "f": "cam"
+     },
+     {
+      "t": "fàn",
+      "f": "tao"
+     },
+     {
+      "t": "hē",
+      "f": "kiwi"
+     }
+    ],
+    "ans": 3,
+    "fb": "hē 喝: uống"
+   },
+   {
+    "prompt": "Âm nào có -ng?",
+    "fruits": [
+     {
+      "t": "fàn",
+      "f": "kiwi"
+     },
+     {
+      "t": "fáng",
+      "f": "chuoi"
+     },
+     {
+      "t": "tiān",
+      "f": "dao"
+     },
+     {
+      "t": "miàn",
+      "f": "duahau"
+     }
+    ],
+    "ans": 1,
+    "fb": "fáng có -ng"
+   },
+   {
+    "prompt": "Âm nào KHÔNG bật hơi?",
+    "fruits": [
+     {
+      "t": "tà",
+      "f": "chuoi"
+     },
+     {
+      "t": "dà",
+      "f": "dao"
+     },
+     {
+      "t": "kě",
+      "f": "duahau"
+     },
+     {
+      "t": "pà",
+      "f": "cam"
+     }
+    ],
+    "ans": 1,
+    "fb": "d không bật hơi"
+   },
+   {
+    "prompt": "hao (3) viết thế nào?",
+    "fruits": [
+     {
+      "t": "haǒ",
+      "f": "chuoi"
+     },
+     {
+      "t": "hào",
+      "f": "dao"
+     },
+     {
+      "t": "háo",
+      "f": "duahau"
+     },
+     {
+      "t": "hǎo",
+      "f": "cam"
+     }
+    ],
+    "ans": 3,
+    "fb": "Có a thì đặt trên a: hǎo"
+   }
+  ],
+  "lopHoc": [
+   "kantu",
+   "qieshuiguo"
+  ],
+  "duNghe": [
+   "ghepdoi",
+   "bongbay",
+   "nhinhinh",
+   "nghechon"
+  ]
+ },
+ "homework": {
+  "parts": [
+   {
+    "t": "听读练 · Phần 1 · Nghe, viết thanh mẫu (phụ âm đầu) còn thiếu",
+    "note": "Gõ thanh mẫu, ví dụ: b, p, m.",
+    "items": [
+     {
+      "type": "py",
+      "q": "＿＿ à",
+      "acc": [
+       "d",
+       "dà"
+      ],
+      "a": "d",
+      "ex": "Âm tiết đầy đủ: dà.",
+      "au": "media/pa/n1i1.mp3",
+      "id": "q1"
+     },
+     {
+      "type": "py",
+      "q": "＿＿ ěi",
+      "acc": [
+       "g",
+       "gěi"
+      ],
+      "a": "g",
+      "ex": "Âm tiết đầy đủ: gěi.",
+      "au": "media/pa/n1i2.mp3",
+      "id": "q2"
+     },
+     {
+      "type": "py",
+      "q": "＿＿ án",
+      "acc": [
+       "p",
+       "pán"
+      ],
+      "a": "p",
+      "ex": "Âm tiết đầy đủ: pán.",
+      "au": "media/pa/n1i3.mp3",
+      "id": "q3"
+     },
+     {
+      "type": "py",
+      "q": "＿＿ ù",
+      "acc": [
+       "b",
+       "bù"
+      ],
+      "a": "b",
+      "ex": "Âm tiết đầy đủ: bù.",
+      "au": "media/pa/n1i4.mp3",
+      "id": "q4"
+     },
+     {
+      "type": "py",
+      "q": "＿＿ ǎi",
+      "acc": [
+       "m",
+       "mǎi"
+      ],
+      "a": "m",
+      "ex": "Âm tiết đầy đủ: mǎi.",
+      "au": "media/pa/n1i5.mp3",
+      "id": "q5"
+     },
+     {
+      "type": "py",
+      "q": "＿＿ ěng",
+      "acc": [
+       "l",
+       "lěng"
+      ],
+      "a": "l",
+      "ex": "Âm tiết đầy đủ: lěng.",
+      "au": "media/pa/n1i6.mp3",
+      "id": "q6"
+     },
+     {
+      "type": "py",
+      "q": "＿＿ ó",
+      "acc": [
+       "f",
+       "fó"
+      ],
+      "a": "f",
+      "ex": "Âm tiết đầy đủ: fó.",
+      "au": "media/pa/n1i7.mp3",
+      "id": "q7"
+     },
+     {
+      "type": "py",
+      "q": "＿＿ ǎo",
+      "acc": [
+       "h",
+       "hǎo"
+      ],
+      "a": "h",
+      "ex": "Âm tiết đầy đủ: hǎo.",
+      "au": "media/pa/n1i8.mp3",
+      "id": "q8"
+     },
+     {
+      "type": "py",
+      "q": "＿＿ óng",
+      "acc": [
+       "t",
+       "tóng"
+      ],
+      "a": "t",
+      "ex": "Âm tiết đầy đủ: tóng.",
+      "au": "media/pa/n1i9.mp3",
+      "id": "q9"
+     },
+     {
+      "type": "py",
+      "q": "＿＿ ěn",
+      "acc": [
+       "h",
+       "hěn"
+      ],
+      "a": "h",
+      "ex": "Âm tiết đầy đủ: hěn.",
+      "au": "media/pa/n1i10.mp3",
+      "id": "q10"
+     },
+     {
+      "type": "py",
+      "q": "＿＿ ān",
+      "acc": [
+       "b",
+       "bān"
+      ],
+      "a": "b",
+      "ex": "Âm tiết đầy đủ: bān.",
+      "au": "media/pa/n1i11.mp3",
+      "id": "q11"
+     },
+     {
+      "type": "py",
+      "q": "＿＿ ōu",
+      "acc": [
+       "d",
+       "dōu"
+      ],
+      "a": "d",
+      "ex": "Âm tiết đầy đủ: dōu.",
+      "au": "media/pa/n1i12.mp3",
+      "id": "q12"
+     },
+     {
+      "type": "py",
+      "q": "＿＿ è",
+      "acc": [
+       "k",
+       "kè"
+      ],
+      "a": "k",
+      "ex": "Âm tiết đầy đủ: kè.",
+      "au": "media/pa/n1i13.mp3",
+      "id": "q13"
+     },
+     {
+      "type": "py",
+      "q": "＿＿ ǐ",
+      "acc": [
+       "n",
+       "nǐ"
+      ],
+      "a": "n",
+      "ex": "Âm tiết đầy đủ: nǐ.",
+      "au": "media/pa/n1i14.mp3",
+      "id": "q14"
+     },
+     {
+      "type": "py",
+      "q": "＿＿ áng",
+      "acc": [
+       "m",
+       "máng"
+      ],
+      "a": "m",
+      "ex": "Âm tiết đầy đủ: máng.",
+      "au": "media/pa/n1i15.mp3",
+      "id": "q15"
+     }
+    ]
+   },
+   {
+    "t": "听读练 · Phần 2 · Nghe, viết vận mẫu còn thiếu",
+    "note": "Gõ vận mẫu, có thanh điệu càng tốt: ā hoặc a1; ü gõ v.",
+    "items": [
+     {
+      "type": "py",
+      "q": "t ＿＿",
+      "acc": [
+       "ā",
+       "a",
+       "tā",
+       "ta"
+      ],
+      "a": "ā",
+      "ex": "Âm tiết đầy đủ: tā.",
+      "au": "media/pa/n1f1.mp3",
+      "id": "q16"
+     },
+     {
+      "type": "py",
+      "q": "h ＿＿",
+      "acc": [
+       "ěn",
+       "en",
+       "hěn",
+       "hen"
+      ],
+      "a": "ěn",
+      "ex": "Âm tiết đầy đủ: hěn.",
+      "au": "media/pa/n1f2.mp3",
+      "id": "q17"
+     },
+     {
+      "type": "py",
+      "q": "m ＿＿",
+      "acc": [
+       "āo",
+       "ao",
+       "māo",
+       "mao"
+      ],
+      "a": "āo",
+      "ex": "Âm tiết đầy đủ: māo.",
+      "au": "media/pa/n1f3.mp3",
+      "id": "q18"
+     },
+     {
+      "type": "py",
+      "q": "d ＿＿",
+      "acc": [
+       "ì",
+       "i",
+       "dì",
+       "di"
+      ],
+      "a": "ì",
+      "ex": "Âm tiết đầy đủ: dì.",
+      "au": "media/pa/n1f4.mp3",
+      "id": "q19"
+     },
+     {
+      "type": "py",
+      "q": "f ＿＿",
+      "acc": [
+       "áng",
+       "ang",
+       "fáng",
+       "fang"
+      ],
+      "a": "áng",
+      "ex": "Âm tiết đầy đủ: fáng.",
+      "au": "media/pa/n1f5.mp3",
+      "id": "q20"
+     },
+     {
+      "type": "py",
+      "q": "d ＿＿",
+      "acc": [
+       "ōng",
+       "ong",
+       "dōng",
+       "dong"
+      ],
+      "a": "ōng",
+      "ex": "Âm tiết đầy đủ: dōng.",
+      "au": "media/pa/n1f6.mp3",
+      "id": "q21"
+     },
+     {
+      "type": "py",
+      "q": "h ＿＿",
+      "acc": [
+       "àn",
+       "an",
+       "hàn",
+       "han"
+      ],
+      "a": "àn",
+      "ex": "Âm tiết đầy đủ: hàn.",
+      "au": "media/pa/n1f7.mp3",
+      "id": "q22"
+     },
+     {
+      "type": "py",
+      "q": "g ＿＿",
+      "acc": [
+       "ǒu",
+       "ou",
+       "gǒu",
+       "gou"
+      ],
+      "a": "ǒu",
+      "ex": "Âm tiết đầy đủ: gǒu.",
+      "au": "media/pa/n1f8.mp3",
+      "id": "q23"
+     },
+     {
+      "type": "py",
+      "q": "p ＿＿",
+      "acc": [
+       "áng",
+       "ang",
+       "páng",
+       "pang"
+      ],
+      "a": "áng",
+      "ex": "Âm tiết đầy đủ: páng.",
+      "au": "media/pa/n1f9.mp3",
+      "id": "q24"
+     },
+     {
+      "type": "py",
+      "q": "g ＿＿",
+      "acc": [
+       "ē",
+       "e",
+       "gē",
+       "ge"
+      ],
+      "a": "ē",
+      "ex": "Âm tiết đầy đủ: gē.",
+      "au": "media/pa/n1f10.mp3",
+      "id": "q25"
+     },
+     {
+      "type": "py",
+      "q": "k ＿＿",
+      "acc": [
+       "āi",
+       "ai",
+       "kāi",
+       "kai"
+      ],
+      "a": "āi",
+      "ex": "Âm tiết đầy đủ: kāi.",
+      "au": "media/pa/n1f11.mp3",
+      "id": "q26"
+     },
+     {
+      "type": "py",
+      "q": "f ＿＿",
+      "acc": [
+       "ēi",
+       "ei",
+       "fēi",
+       "fei"
+      ],
+      "a": "ēi",
+      "ex": "Âm tiết đầy đủ: fēi.",
+      "au": "media/pa/n1f12.mp3",
+      "id": "q27"
+     },
+     {
+      "type": "py",
+      "q": "n ＿＿",
+      "acc": [
+       "ǚ",
+       "ü",
+       "nǚ",
+       "nü"
+      ],
+      "a": "ǚ",
+      "ex": "Âm tiết đầy đủ: nǚ.",
+      "au": "media/pa/n1f13.mp3",
+      "id": "q28"
+     },
+     {
+      "type": "py",
+      "q": "l ＿＿",
+      "acc": [
+       "áng",
+       "ang",
+       "láng",
+       "lang"
+      ],
+      "a": "áng",
+      "ex": "Âm tiết đầy đủ: láng.",
+      "au": "media/pa/n1f14.mp3",
+      "id": "q29"
+     },
+     {
+      "type": "py",
+      "q": "b ＿＿",
+      "acc": [
+       "ù",
+       "u",
+       "bù",
+       "bu"
+      ],
+      "a": "ù",
+      "ex": "Âm tiết đầy đủ: bù.",
+      "au": "media/pa/n1f15.mp3",
+      "id": "q30"
+     }
+    ]
+   },
+   {
+    "t": "听读练 · Phần 3 · Nghe, ghi thanh điệu",
+    "note": "Gõ cả âm tiết có dấu thanh (lǎo) hoặc số thanh (lao3).",
+    "items": [
+     {
+      "type": "py",
+      "q": "lao",
+      "acc": [
+       "lǎo"
+      ],
+      "a": "lǎo",
+      "ex": "Âm tiết đầy đủ: lǎo.",
+      "au": "media/pa/n1t1.mp3",
+      "id": "q31"
+     },
+     {
+      "type": "py",
+      "q": "neng",
+      "acc": [
+       "néng"
+      ],
+      "a": "néng",
+      "ex": "Âm tiết đầy đủ: néng.",
+      "au": "media/pa/n1t2.mp3",
+      "id": "q32"
+     },
+     {
+      "type": "py",
+      "q": "ge",
+      "acc": [
+       "gè"
+      ],
+      "a": "gè",
+      "ex": "Âm tiết đầy đủ: gè.",
+      "au": "media/pa/n1t3.mp3",
+      "id": "q33"
+     },
+     {
+      "type": "py",
+      "q": "ba",
+      "acc": [
+       "bā"
+      ],
+      "a": "bā",
+      "ex": "Âm tiết đầy đủ: bā.",
+      "au": "media/pa/n1t4.mp3",
+      "id": "q34"
+     },
+     {
+      "type": "py",
+      "q": "fen",
+      "acc": [
+       "fēn"
+      ],
+      "a": "fēn",
+      "ex": "Âm tiết đầy đủ: fēn.",
+      "au": "media/pa/n1t5.mp3",
+      "id": "q35"
+     },
+     {
+      "type": "py",
+      "q": "kan",
+      "acc": [
+       "kàn"
+      ],
+      "a": "kàn",
+      "ex": "Âm tiết đầy đủ: kàn.",
+      "au": "media/pa/n1t6.mp3",
+      "id": "q36"
+     },
+     {
+      "type": "py",
+      "q": "bai",
+      "acc": [
+       "bái"
+      ],
+      "a": "bái",
+      "ex": "Âm tiết đầy đủ: bái.",
+      "au": "media/pa/n1t7.mp3",
+      "id": "q37"
+     },
+     {
+      "type": "py",
+      "q": "li",
+      "acc": [
+       "lǐ"
+      ],
+      "a": "lǐ",
+      "ex": "Âm tiết đầy đủ: lǐ.",
+      "au": "media/pa/n1t8.mp3",
+      "id": "q38"
+     },
+     {
+      "type": "py",
+      "q": "gong",
+      "acc": [
+       "gōng"
+      ],
+      "a": "gōng",
+      "ex": "Âm tiết đầy đủ: gōng.",
+      "au": "media/pa/n1t9.mp3",
+      "id": "q39"
+     },
+     {
+      "type": "py",
+      "q": "mang",
+      "acc": [
+       "máng"
+      ],
+      "a": "máng",
+      "ex": "Âm tiết đầy đủ: máng.",
+      "au": "media/pa/n1t10.mp3",
+      "id": "q40"
+     },
+     {
+      "type": "py",
+      "q": "gou",
+      "acc": [
+       "gǒu"
+      ],
+      "a": "gǒu",
+      "ex": "Âm tiết đầy đủ: gǒu.",
+      "au": "media/pa/n1t11.mp3",
+      "id": "q41"
+     },
+     {
+      "type": "py",
+      "q": "hou",
+      "acc": [
+       "hòu"
+      ],
+      "a": "hòu",
+      "ex": "Âm tiết đầy đủ: hòu.",
+      "au": "media/pa/n1t12.mp3",
+      "id": "q42"
+     }
+    ]
+   },
+   {
+    "t": "Nộp trên Google Classroom",
+    "items": [
+     {
+      "type": "photo",
+      "q": "Bắt buộc: quay video đọc bốn thanh của a, da, mo, tao.",
+      "id": "q43"
+     },
+     {
+      "type": "photo",
+      "q": "Bắt buộc: chép bảng thanh mẫu, vận mẫu vào vở, chụp ảnh nộp.",
+      "id": "q44"
+     }
+    ]
+   }
+  ]
+ }
+}

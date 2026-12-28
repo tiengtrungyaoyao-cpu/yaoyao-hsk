@@ -213,6 +213,22 @@
   "x5": {
    "title": "学习小结五 · Tổng kết 5 · Bài 13–15",
    "file": "x5.json"
+  },
+  "p1": {
+   "title": "发音一 · Phát âm · Buổi 1",
+   "file": "p1.json"
+  },
+  "p2": {
+   "title": "发音二 · Phát âm · Buổi 2",
+   "file": "p2.json"
+  },
+  "p3": {
+   "title": "发音三 · Phát âm · Buổi 3",
+   "file": "p3.json"
+  },
+  "p4": {
+   "title": "汉字入门 · Ôn phát âm · Chữ Hán · Số đếm",
+   "file": "p4.json"
   }
  },
  "tests": [

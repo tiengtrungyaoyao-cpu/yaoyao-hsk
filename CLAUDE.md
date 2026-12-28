@@ -84,8 +84,8 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - Chữ nét: `python3 tools/hz_data.py <thư mục hanzi-writer-data>` chép dữ liệu nét cho mọi chữ trong content/.
 - Chưa làm: bảng điểm kỹ năng cho giáo viên; nội dung bài 2–30 và p1–p4.
 
-## HSK 1 · tiến độ nội dung (22/12/2026: đủ Bài 1–15; chưa có p1–p4, x1–x5, r1, r2, kt)
-- Cuốn HSK 1 có **4 buổi nhập môn p1–p4 như Boya** (Phát âm 1–3, Chữ Hán · Số đếm; `PRE` trong page.html chỉ cho hsk-1) → 27 buổi. p1–p4 chưa có nội dung (chờ cô).
+## HSK 1 · tiến độ nội dung (28/12/2026: đủ cả cuốn)
+- Cuốn HSK 1 có **4 buổi nhập môn p1–p4 như Boya** (Phát âm 1–3, Chữ Hán · Số đếm; `PRE` trong page.html chỉ cho hsk-1) → 27 buổi. p1–p4 đã có nội dung 28/12/2026.
 - **Bài 1 (AI小语，你好！) đã dựng Giảng Đường theo FORM CHUẨN**: `python3 tools/pptx2web.py "bài 1.pptx" content/hsk-1 1` rồi `python3 tools/sua_slides_bai1.py` (mặc định YY_BOOK_DIR=content/hsk-1). Script có sẵn `vocab_slide` (dựng slide từng từ từ khung slide 18 Boya Bài 2), `flash_slides` (thẻ lật trộn vị trí), `spread` (pinyin không chồng); khung mẫu ở `tools/mau-boya/slides-2-mau.json` (tu, the, btvn, ket) + `tools/mau-boya/media/2`. Bài 2 trở đi: chép script này làm khung.
 - Âm Bài 1: w-*.mp3 từng từ, k1-*/k2-*/k3-* từng câu (cắt từ 1-1…1-6 của PPT, kiểm ASR). PPT không có âm cho 4 bài luyện phát âm (slide 7–10 "听录音…") → xin cô file nghe.
 - 1.json: vocab (13 từ có âm), Cẩm Nang (4 điểm ngữ pháp + ghi nhớ ngữ âm, thêm 我/我们 mở rộng), Lôi Đài bài mới (hộp quà, chém quả, nhìn hình, qua cầu), **homework = BTVN tự luận Bài 1** (Thanh Đăng).
@@ -238,8 +238,14 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - r3 dựng bằng `python3 tools/dung_slides_r3.py hsk-1|hsk-2` (hàm chép từ `dung_slides_r4.py` Boya; nội dung + dữ liệu Lôi Đài ở `tools/ngu_phap_hsk1.py`, `ngu_phap_hsk2.py`; ghi slides-r3.json, r3.json, index.json). HSK 1: 52 slide, HSK 2: 45 slide, không phiên âm, ví dụ chỉ chữ Hán. **HSK 2 Bài 8–15 soạn theo TÊN điểm ở mục lục, CHƯA đối chiếu sách**: câu so sánh ghi nhãn chung "Bài 8–13", chưa có “有”字句(2) Bài 15 → khi có sách thì sửa.
 - Máy cô: chế độ tự động đã chặn xin quyền thư mục `HSK 3.0` (28/12/2026) → cần cô tự bấm Add folder.
 
+## HSK 2 Bài 8 và trọn bộ HSK 1 (28/12/2026)
+- **HSK 2 Bài 8 đủ các gian**: `tools/{chuan_bi,dung_slides,soan,soan_ky_nang,btvn}_hsk2_bai8.py` (100 slide, BTVN 34 câu SBT). Ngữ pháp 比较句 (1)(2), 虽然……但是……; văn hóa con số; câu động lực 没有最好，只有更好。 Từ mở rộng 8 loại phim (动作片 喜剧片 动画片 科幻片 恐怖片 武侠片 纪录片 电视剧) CHỜ CÔ DUYỆT. Ảnh tạm: 但是 (ảnh bơi Bài 7), 花 (ảnh tiền HSK 1).
+- **Bài nói mẫu kiểu mới trên web HSK**: `tools/bai_noi.py` dựng 5 câu hỏi → từng phần chữ to → nghĩa khi `(cuốn, mã)` có trong `NHOM`; dữ liệu `CAU_HOI, NHOM, CHU_DE` ở `bai_noi_du_lieu.py`.
+- **HSK 1 x1–x5, r1, r2, kt**: dữ liệu `tools/on_tap_hsk1_du_lieu.py`; `python3 tools/on_tap_hsk1.py` (json + skills), `python3 tools/dung_slides_on_tap_hsk1.py <mã>`, rồi `bai_noi.py hsk-1 <mã>`, `skills_audio.py`, `kiem_am.py`, `phat_am.py`. r1: BTVN = đề giữa kỳ của cô y nguyên; Khoa Cử r1, r2, kt = đề thử HSK 1 40 câu / 40 phút; kt có thi nói theo đề cương của cô.
+- **HSK 1 nhập môn p1–p4**: `tools/am_phat_am_hsk1.py` (cắt AUDIO BÀI 1–3 của SBT → `media/pa`: c- thanh mẫu, v- vận mẫu, ma1…, t- từ, n- câu nghe) → `tools/tu_lieu_phat_am_hsk1.py` (ảnh từ có tranh cắt từ SBT bản nét, âm đọc máy cho số đếm/biến điệu/câu trên lớp) → `tools/dung_slides_phat_am_hsk1.py p1…p4` (32/30/30/25 slide) → `tools/soan_phat_am_hsk1.py` (json + skills). BTVN p1–p3 = 听读练 SBT Bài 1–3 (đáp án suy từ băng, đã khớp vận mẫu, dấu thanh in trong sách; sách không có đáp án). Slide KHÔNG có bài tập SBT, chỉ dùng bảng âm và ảnh từ. Trò chơi p1–p3 hiện phiên âm (`vocab.h` = phiên âm) → `allWords` và `learned` trong page.html bỏ qua các buổi nhập môn.
+
 ## Còn thiếu trên web (rà 28/12/2026)
-- HSK 1: p1–p4 (phát âm, chữ Hán), x1–x5 (Tổng kết), r1, r2 (Ôn tập), kt (Thi cuối khóa). Bài 1–15, r3, test 1–3 đã có.
-- HSK 2: Bài 8–15, x3–x5, r1, r2, kt, test 2–3. Đã có Bài 1–7, x1, x2, r3, test 1.
+- HSK 1: ĐỦ 28 buổi (p1–p4, Bài 1–15, x1–x5, r1–r3, kt) + test 1–3.
+- HSK 2: Bài 9–15, x3–x5, r1, r2, kt, test 2–3. Đã có Bài 1–8, x1, x2, r3, test 1. r3 phần Bài 8–15 cần đối chiếu lại với sách.
 - HSK 3: Bài 2–18, x1–x6, r1, r2, kt; Bài 1 còn thiếu BTVN (chờ SBT).
 - YCT 1: Bài 1–10 (đang có Ôn tập và Bài 11).

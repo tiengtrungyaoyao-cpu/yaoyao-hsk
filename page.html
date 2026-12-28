@@ -645,7 +645,7 @@ const teacher=()=>{const rows=Object.entries(S.hw||{}).filter(([n,w])=>w.at&&HW[
  <form class="namebox" data-grade="${n}"><input id="gs" aria-label="Điểm" placeholder="Điểm phần viết, ví dụ 9/10" value="${esc(w.ret?.score||'')}" required><input id="gn" aria-label="Nhận xét" placeholder="Nhận xét cho học viên" value="${esc(w.ret?.note||'')}" style="flex-basis:100%"><button class="btn jade" type="submit">${w.ret?'Cập nhật':'Trả bài'}</button></form></div>`}).join(''):mascot('guide','Chưa có bài nộp nào. Vào <a href="#bai-1-thanh-dang"><b>Thanh Đăng Các Bài 1</b></a>, làm thử rồi nộp, sau đó quay lại đây để chấm.')}
  </div></section>`};
 
-const allWords=()=>{const out=[],seen={};KEYS.forEach(k=>{(VOCAB[k]||[]).forEach(w=>{if(!seen[w.h]){seen[w.h]=1;out.push({...w,k})}})});return out};
+const allWords=()=>{const out=[],seen={};KEYS.filter(k=>!preOf(k)).forEach(k=>{(VOCAB[k]||[]).forEach(w=>{if(!seen[w.h]){seen[w.h]=1;out.push({...w,k})}})});return out};
 let MR=null,TQ={f:'',q:'',fc:false,i:0,flip:false,topic:0};
 const wordRow=w=>`<tr><td class="h">${esc(w.h)}</td><td class="py">${esc(w.p)}</td><td>${esc(w.m)}</td><td style="white-space:nowrap">${w.a?`<button class="icon" type="button" data-pa="${esc(w.a)}" aria-label="Nghe ${esc(w.h)}">${SPK}</button>`:`<button class="icon" type="button" data-say="${esc(w.h)}" aria-label="Nghe ${esc(w.h)}">${SPK}</button>`}</td></tr>`;
 const flashBox=L=>{if(!L.length)return '';const w=L[TQ.i%L.length];return `<div class="fc"><button class="fcard" type="button" data-tflip="1" aria-label="Lật thẻ">${TQ.flip?`<span class="h" style="font-size:56px">${esc(w.h)}</span><span class="py">${esc(w.p)}</span><span class="vi">${esc(w.m)}</span>`:`<span class="h">${esc(w.h)}</span><span class="hint">Chạm để lật thẻ</span>`}</button><div class="fcnav"><button class="btn ghost" type="button" data-tnav="-1" aria-label="Thẻ trước">‹</button><span>${TQ.i%L.length+1} / ${L.length}</span><button class="btn ghost" type="button" data-tshuf="1">Xáo thẻ</button><button class="btn ghost" type="button" data-tnav="1" aria-label="Thẻ sau">›</button></div></div>`};
@@ -1045,7 +1045,7 @@ if(window.YaoSkills)YaoSkills.init({CONTENT,S:()=>S,save:()=>save(),vocab:n=>VOC
  markDone:(n,k,sc)=>{const a=S.done[n]||[];if(a.includes(k)){save();return}const before=status(n);S.done[n]=[...a,k];save();
   if(status(n)==='done'&&before!=='done'){toast(`Chúc mừng! Cây mai ${LS(n)} đã nở rộ.`);burst=120}else toast(`Hoàn thành ${H[k][1]}: ${sc}/100 điểm. Cây mai lớn thêm rồi!`)}});
 if(window.YaoPlay)YaoPlay.init({CONTENT,S:()=>S,save:()=>save(),rerender:()=>rerender(),vocab:n=>wordsOf(n),
- learned:n=>{const i=KEYS.indexOf(String(n));let out=[];KEYS.slice(0,i).forEach(k=>{out=out.concat(VOCAB[k]||[])});return out},
+ learned:n=>{const i=KEYS.indexOf(String(n));let out=[];KEYS.slice(0,i).filter(k=>preOf(n)||!preOf(k)).forEach(k=>{out=out.concat(VOCAB[k]||[])});return out},
  loiDai:n=>{const L=LOIDAI[n]||{},T=L.onTap||{};const out={};['kantu','qieshuiguo','guoqiao'].forEach(g=>{out[g]=(L[g]||[]).concat(T[g]||[])});return out},
  list:n=>(LOIDAI[n]||{}).duNghe||null,keys:()=>KEYS,index:n=>KEYS.indexOf(String(n)),
  markDone:(n,k,sc)=>{const a=S.done[n]||[];if(a.includes(k)){save();return}const before=status(n);S.done[n]=[...a,k];save();
