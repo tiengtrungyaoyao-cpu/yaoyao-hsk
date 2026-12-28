@@ -56,7 +56,7 @@ def doc_chu(t):
     """Chữ đa âm (28/12/2026): máy đọc 得 (děi, phải) thành dé, 吐 tù thành tǔ, 地 (de) thành dì → đổi sang chữ cùng âm.
     得 sau động từ + mức độ (跑得很快) = 的; 觉得, 记得… giữ nguyên; còn lại là děi → 嘚 (từ điển máy đọc được sửa thành dei3 trong engine())."""
     import re
-    t = re.sub(r'(不停|兴|服|热情|慢慢|好好儿?|认真|很快|开心|着急|客气|生气)地', r'\1的', t).replace('吐', '兔')
+    t = re.sub(r'(不停|兴|服|热情|慢慢|好好儿?|认真|很快|开心|着急|客气|生气)地', r'\1的', t).replace('吐', '兔').replace('OK', '欧开')
     t = re.sub(r'(?<=[跑打游踢唱说睡学写做吃看玩儿来开考长走听过起住病累美忙])得(?=[很太不真非怎特比挺好快慢多累晚早漂清])', '的', t)
     return re.sub(r'(?<![觉记认舍懂显])得(?![了到])|(?<=[还就都也我你他们])得', '嘚', t)
 
