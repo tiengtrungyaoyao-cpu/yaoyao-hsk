@@ -104,3 +104,18 @@ NOI['hsk-1', '15'] = ('我想去北京 · Mình muốn đi Bắc Kinh', 'Nói v�
  ('去年我和家人坐飞机去了西安，要四个小时。西安非常好玩儿，那儿的面条儿很好吃，也不贵。我们在西安住了五天，买了很多东西。', 'Năm ngoái mình và gia đình đi máy bay đến Tây An, mất bốn tiếng. Tây An rất vui, mì ở đó rất ngon, cũng không đắt. Chúng mình ở Tây An năm ngày, mua rất nhiều đồ.'),
  ('今年我想去北京，还想看一下大兴机场。我有一个中国朋友，他家人都住在北京。他对我说：“你来吧，我去机场接你，你可以住我家。”', 'Năm nay mình muốn đi Bắc Kinh, còn muốn ngắm sân bay Đại Hưng. Mình có một người bạn Trung Quốc, người nhà bạn ấy đều ở Bắc Kinh. Bạn ấy nói với mình: “Cậu đến đi, mình ra sân bay đón, cậu có thể ở nhà mình.”'),
  ('太好了！那我们大兴机场见！你们今年有时间吗？想去哪儿？', 'Tuyệt quá! Vậy hẹn gặp ở sân bay Đại Hưng! Năm nay các bạn có thời gian không? Muốn đi đâu?')])
+
+# ===== Kiểu mới (cô chốt 23–24/12/2026, mọi bài làm từ nay): CAU_HOI = 5 câu hỏi hiện sẵn (HSK 1 thêm nghĩa), NHOM = đoạn nào chung một slide, CHU_DE = chủ đề ghi trên tiêu đề =====
+CAU_HOI, NHOM, CHU_DE = {}, {}, {}
+CHU_DE['hsk-2', '8'] = 'Món quà sinh nhật tặng mẹ'
+NOI['hsk-2', '8'] = ('妈妈的生日 · Sinh nhật mẹ', 'Kể về một lần em tổ chức sinh nhật cho người thân, trong 1,5–2 phút.', SN, [
+ ('大家好！今天我想说说妈妈的生日。妈妈的生日是八月二十号。她每年都记得爸爸和我的生日，但是常常忘了自己的生日。今年，爸爸和我想让她过一个快乐的生日。',
+  'Chào cả lớp! Hôm nay mình muốn kể về sinh nhật của mẹ. Sinh nhật mẹ là ngày 20 tháng 8. Năm nào mẹ cũng nhớ sinh nhật của bố và mình, nhưng lại hay quên sinh nhật của chính mẹ. Năm nay bố và mình muốn mẹ có một sinh nhật thật vui.'),
+ ('那天上午，我跟爸爸一起去商场买礼物。我们看了两块手表，左边的是白色的，右边的是红色的。爸爸觉得右边的比左边的好看，但是右边的比左边的贵。我说：“妈妈喜欢白色，还是买左边的吧。”爸爸说：“没错！左边的比右边的便宜，也很漂亮。”我们就买了那块白色的手表。',
+  'Sáng hôm đó, mình cùng bố đến trung tâm thương mại mua quà. Hai bố con xem hai chiếc đồng hồ, chiếc bên trái màu trắng, chiếc bên phải màu đỏ. Bố thấy chiếc bên phải đẹp hơn chiếc bên trái, nhưng chiếc bên phải cũng đắt hơn. Mình nói: “Mẹ thích màu trắng, hay là mua chiếc bên trái đi ạ.” Bố nói: “Đúng rồi! Chiếc bên trái rẻ hơn chiếc bên phải, mà cũng rất đẹp.” Thế là hai bố con mua chiếc đồng hồ màu trắng ấy.'),
+ ('下午，爸爸请我们看电影。他想看爱情片，我觉得那个中国电影比爱情片更有意思，但是妈妈喜欢爱情片，我们就看了爱情片。看完电影，我们去了一家很大的饭馆。爸爸点了很多菜，有鱼、饺子、烤鸭什么的。妈妈问：“你们怎么点这么多菜？今天花了不少钱吧？”',
+  'Buổi chiều, bố mời cả nhà đi xem phim. Bố muốn xem phim tình cảm, mình thấy bộ phim Trung Quốc kia hay hơn, nhưng mẹ thích phim tình cảm nên cả nhà xem phim tình cảm. Xem xong, cả nhà đến một nhà hàng rất lớn. Bố gọi rất nhiều món: cá, sủi cảo, vịt quay… Mẹ hỏi: “Sao hai bố con gọi nhiều món thế? Hôm nay tốn không ít tiền nhỉ?”'),
+ ('爸爸说：“虽然你忘了，但是我们记得，今天是你的生日！生日快乐！”妈妈高兴地打开礼物，说：“这块手表太漂亮了！”虽然我们花了一些钱，但是妈妈非常快乐，我们也很快乐。你们记得爸爸、妈妈的生日吗？谢谢大家！',
+  'Bố nói: “Tuy em quên nhưng bố con anh vẫn nhớ, hôm nay là sinh nhật em! Chúc mừng sinh nhật!” Mẹ vui vẻ mở quà, nói: “Chiếc đồng hồ này đẹp quá!” Tuy tốn một ít tiền nhưng mẹ rất vui, bố con mình cũng rất vui. Các bạn có nhớ sinh nhật của bố mẹ mình không? Cảm ơn mọi người!')])
+CAU_HOI['hsk-2', '8'] = [('妈妈的生日是几月几号？', '八月二十号。'), ('妈妈常常忘了什么？', '她常常忘了自己的生日。'), ('他们为什么买左边的手表？', '因为妈妈喜欢白色，左边的比右边的便宜。'), ('他们看了什么电影？', '他们看了爱情片。'), ('爸爸在饭馆点了什么菜？', '他点了鱼、饺子、烤鸭什么的。')]
+NHOM['hsk-2', '8'] = [[0], [1], [2], [3]]
