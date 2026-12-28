@@ -236,7 +236,7 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 ## YCT 1 Bài 1–10 (28/12/2026) — YCT 1 nay đủ Bài 1–11 + Ôn tập
 - Dùng CHUNG khung `tools/yct2/`, bật bằng biến `YCT=1`: nội dung ở `tools/yct1b/baiN.py`, chạy `YCT=1 python3 tools/yct2/chay.py N|all <tư liệu>` → `hz_data.py` → `phat_am.py` → `build.py`. Từ gốc lấy ở `on-tap.json` (`b` = bài học từ đó, chặn dùng sớm); kho từ `content/yct-1/tu.json`. Bài 11 và Ôn tập giữ nguyên bản cũ. Bảng từ có cột thứ 8 = số băng; spec ảnh `('tep', đường dẫn)` = ảnh có sẵn trong repo (cờ nước).
 - Tư liệu `/home/claude/yct1` (mất khi hết phiên): sách 200 dpi, `am/N-k.mp3` trên máy cô (thư mục YCT/YCT1, chỉ đọc). Bài kiểm tra gồm nguyên bài Test của sách, đáp án theo sách tr.62. Tranh = tranh sách + biểu tượng Fluent; KHÔNG lấy slide, video của PPT.
-- **Nguồn ảnh cần cô quyết**: PPT YCT 1 cũng của cô Lucy, ghi không chia sẻ công khai. Bài 11, Ôn tập YCT 1 làm trước đây có dùng ảnh minh họa từ và 2 video lấy từ PPT này; YCT 1 Bài 1–10 và YCT 2 mượn lại một số ảnh từ đó. Đã báo cô 28/12/2026, chờ cô trả lời có thay hay không.
+- **Ảnh, video từ PPT của cô Lucy (cô chốt 28/12/2026)**: đã báo cô PPT có ghi không chia sẻ công khai; cô trả lời KHÔNG cần thay, cứ dùng tài liệu cô cho truy cập → giữ nguyên ảnh và 2 video đang có ở Bài 11, Ôn tập YCT 1.
 
 ## Chấm phát âm (28/12/2026, cả hai web, cô yêu cầu: nói sai vẫn báo đúng, điện thoại không dùng được)
 - `phatam.js` + `lib/phatam/` (dùng chung, giữ hai web giống nhau; khu YCT cũng dùng) thay hẳn bộ nghe của trình duyệt. Ghi âm Web Audio → mô hình âm vị nhỏ (sherpa-onnx kws-zipformer-wenetspeech-3.3M, Apache 2.0, ~5 MB + onnxruntime-web 1.17.3) nghe từng thanh mẫu, vận mẫu có thanh → đối chiếu câu mẫu → thêm mạng nhỏ `thanh.json` kiểm cao độ giọng (tập từ âm trên web) để đọc ngang thanh bị trừ. Chạy trong máy học viên, KHÔNG gửi, KHÔNG lưu giọng.
@@ -269,3 +269,4 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - HSK 2: Bài 9–15, x3–x5, r1, r2, kt, test 2–3. Đã có Bài 1–8, x1, x2, r3, test 1. r3 phần Bài 8–15 cần đối chiếu lại với sách.
 - HSK 3: Bài 2–18, x1–x6, r1, r2, kt; Bài 1 còn thiếu BTVN (chờ SBT).
 - YCT 1, YCT 2: đủ. YCT 3–4: chưa làm.
+- Boya Sơ cấp 1: đủ Bài 1–30, r3 (thiếu gian luyện tập, BTVN), r4. Còn p1–p4, r1, r2, kt; chưa có bài test trên lớp (chưa chép kiemtra.js sang).
