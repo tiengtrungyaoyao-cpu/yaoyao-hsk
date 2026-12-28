@@ -716,7 +716,7 @@ const isAdmin=()=>!!ME&&ME.role==='admin';
 /* Cấp quyền cuốn + khóa bài theo thứ tự (cô chốt 10/12/2026, áp dụng cả web Boya và HSK):
    học viên mở được cuốn có trong profiles.books (cô tích ở Trang giáo viên) hoặc cuốn của lớp mình;
    trong cuốn, xong cả các sảnh tính tiến độ của buổi trước (bông mai nở) mới mở buổi sau. Giáo viên/admin mở hết. */
-const ALLBOOKS=[['boya-1','Boya SC I'],['boya-2','Boya SC II'],['boya-3','Boya TC I'],['boya-4','Boya TC II'],['boya-5','Boya CC'],['hsk-1','HSK 1'],['hsk-2','HSK 2'],['hsk-3','HSK 3'],['hsk-4','HSK 4'],['hsk-5','HSK 5'],['hsk-6','HSK 6'],['yct-1','YCT 1']];
+const ALLBOOKS=[['boya-1','Boya SC I'],['boya-2','Boya SC II'],['boya-3','Boya TC I'],['boya-4','Boya TC II'],['boya-5','Boya CC'],['hsk-1','HSK 1'],['hsk-2','HSK 2'],['hsk-3','HSK 3'],['hsk-4','HSK 4'],['hsk-5','HSK 5'],['hsk-6','HSK 6'],['yct-1','YCT 1'],['yct-2','YCT 2']];
 /* Mở hết bài cho giáo viên (cô yêu cầu 12/12/2026): tài khoản vai trò giáo viên/quản trị, hoặc đăng ký bằng mã GIAOVIEN mà quản trị chưa kịp đặt vai trò */
 const OPENALL=()=>STAFF()||(!!ME&&String(ME.class_code||'').trim().toUpperCase()==='GIAOVIEN');
 const clsBook=code=>{const c=(typeof TV!=='undefined'&&(TV.allCls||TV.classes)||[]).find(x=>x.code===code);return c?c.book:null};
@@ -772,7 +772,7 @@ async function boot(session){
  {const{data:cb}=await sb.from('classes').select('book').eq('code',p.class_code).maybeSingle();p._clsBook=cb&&cb.book||null}
  /* Học viên mở web mà cuốn đang xem không phải cuốn được cấp (vd. lớp HSK 2 nhưng web mặc định HSK 1) → tự chuyển sang cuốn của em (18/12/2026) */
  if(p.role!=='teacher'&&p.role!=='admin'){const own=booksOf(p,p._clsBook).filter(b=>BOOKS_CFG[b]);
-  /* chỉ được cấp YCT → sang khu thiếu nhi (27/12/2026) */if(!own.length&&booksOf(p,p._clsBook).includes('yct-1')){location.replace('yct.html');return}
+  /* chỉ được cấp YCT → sang khu thiếu nhi (27/12/2026) */if(!own.length&&booksOf(p,p._clsBook).some(b=>b.startsWith('yct-'))){location.replace('yct.html');return}
   if(own.length&&!own.includes(BOOK)){const nb=own.includes(p._clsBook)?p._clsBook:own[own.length-1];try{localStorage.setItem('yy-hsk-book',nb)}catch(e){}history.replaceState(null,'',location.pathname+location.search+'#'+nb);location.reload();return}}
  ME=p;LKEY=KEY+':'+uid;let loc={};try{loc=JSON.parse(localStorage.getItem(LKEY)||'{}')}catch(e){}
  S={...DEF(),...loc,wx:S.wx};

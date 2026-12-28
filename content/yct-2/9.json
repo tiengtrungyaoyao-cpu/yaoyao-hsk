@@ -1,0 +1,1695 @@
+{
+ "title": "你今天做什么了？",
+ "vi": "Bài 9 · Hôm nay con đã làm gì?",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "你今天做什么了？",
+   "py": "Nǐ jīntiān zuò shénme le?",
+   "vi": "Hôm nay con đã làm gì?",
+   "so": "第九课",
+   "img": "9-bk1"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "9-xong",
+     "Kể việc đã làm: …了"
+    ],
+    [
+     "9-chuaxong",
+     "Nói việc chưa làm: 没…"
+    ],
+    [
+     "9-hoaqua",
+     "Gọi tên hoa quả con ăn"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "8-ban",
+     "q": {
+      "zh": "你有几个好朋友？",
+      "py": "Nǐ yǒu jǐ ge hǎo péngyou?",
+      "vi": "Bạn có mấy người bạn tốt?",
+      "au": "9/sk/c9b4fa1460.mp3"
+     },
+     "a": {
+      "zh": "我有三个好朋友。",
+      "py": "Wǒ yǒu sān ge hǎo péngyou.",
+      "vi": "Mình có ba người bạn tốt.",
+      "au": "9/sk/ddc363a06e.mp3"
+     }
+    },
+    {
+     "img": "7-nang",
+     "q": {
+      "zh": "今天天气怎么样？",
+      "py": "Jīntiān tiānqì zěnmeyàng?",
+      "vi": "Thời tiết hôm nay thế nào?",
+      "au": "9/sk/c35f386fff.mp3"
+     },
+     "a": {
+      "zh": "今天是晴天。",
+      "py": "Jīntiān shì qíngtiān.",
+      "vi": "Hôm nay trời nắng.",
+      "au": "9/sk/42598f5fc8.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "pingguo",
+    "xiangjiao",
+    "xigua",
+    "caomei",
+    "mao",
+    "gou"
+   ],
+   "n": 6
+  },
+  {
+   "k": "tu",
+   "w": "xiangjiao",
+   "vd": [
+    {
+     "zh": "香蕉是黄色的。",
+     "py": "Xiāngjiāo shì huángsè de.",
+     "vi": "Quả chuối màu vàng.",
+     "au": "9/sk/c91177167e.mp3"
+    },
+    {
+     "zh": "我爱吃香蕉。",
+     "py": "Wǒ ài chī xiāngjiāo.",
+     "vi": "Mình thích ăn chuối.",
+     "au": "9/sk/aaadc8b553.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "xiongmao",
+   "vd": [
+    {
+     "zh": "我喜欢大熊猫。",
+     "py": "Wǒ xǐhuan dà xióngmāo.",
+     "vi": "Mình thích gấu trúc lớn.",
+     "au": "9/sk/5c253609f0.mp3"
+    },
+    {
+     "zh": "熊猫很可爱。",
+     "py": "Xióngmāo hěn kě'ài.",
+     "vi": "Gấu trúc rất đáng yêu.",
+     "au": "9/sk/a9b80a64a4.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "shuiguo",
+   "vd": [
+    {
+     "zh": "你喜欢吃什么水果？",
+     "py": "Nǐ xǐhuan chī shénme shuǐguǒ?",
+     "vi": "Bạn thích ăn quả gì?",
+     "au": "9/sk/a5d6133e4d.mp3"
+    },
+    {
+     "zh": "桌子上有很多水果。",
+     "py": "Zhuōzi shang yǒu hěn duō shuǐguǒ.",
+     "vi": "Trên bàn có rất nhiều hoa quả.",
+     "au": "9/sk/db7ff756e7.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "水果",
+    "shuǐguǒ",
+    "Mở rộng: các loại quả"
+   ],
+   "w": [
+    "pingguo",
+    "xiangjiao",
+    "xigua",
+    "caomei",
+    "putao"
+   ],
+   "n": 3
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你喜欢吃什么水果？",
+    "",
+    "Chọn quả con thích"
+   ],
+   "q": {
+    "zh": "你喜欢吃什么水果？",
+    "py": "Nǐ xǐhuan chī shénme shuǐguǒ?",
+    "vi": "Bạn thích ăn quả gì?",
+    "au": "9/sk/a5d6133e4d.mp3"
+   },
+   "o": [
+    {
+     "img": "xiangjiao",
+     "s": {
+      "zh": "我喜欢吃香蕉。",
+      "py": "Wǒ xǐhuan chī xiāngjiāo.",
+      "vi": "Mình thích ăn chuối.",
+      "au": "9/sk/90c7c18b24.mp3"
+     }
+    },
+    {
+     "img": "xigua",
+     "s": {
+      "zh": "我喜欢吃西瓜。",
+      "py": "Wǒ xǐhuan chī xīguā.",
+      "vi": "Mình thích ăn dưa hấu.",
+      "au": "9/sk/9335e13151.mp3"
+     }
+    },
+    {
+     "img": "caomei",
+     "s": {
+      "zh": "我喜欢吃草莓。",
+      "py": "Wǒ xǐhuan chī cǎoméi.",
+      "vi": "Mình thích ăn dâu tây.",
+      "au": "9/sk/59ad348d12.mp3"
+     }
+    },
+    {
+     "img": "putao",
+     "s": {
+      "zh": "我喜欢吃葡萄。",
+      "py": "Wǒ xǐhuan chī pútao.",
+      "vi": "Mình thích ăn nho.",
+      "au": "9/sk/9876d6b180.mp3"
+     }
+    },
+    {
+     "img": "pingguo",
+     "s": {
+      "zh": "我喜欢吃苹果。",
+      "py": "Wǒ xǐhuan chī píngguǒ.",
+      "vi": "Mình thích ăn táo.",
+      "au": "9/sk/b2343100cd.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我喜欢吃＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "le",
+   "vd": [
+    {
+     "zh": "你吃什么了？",
+     "py": "Nǐ chī shénme le?",
+     "vi": "Bạn ăn gì rồi?",
+     "au": "9/sk/e5c8b107db.mp3"
+    },
+    {
+     "zh": "我吃了一个香蕉。",
+     "py": "Wǒ chī le yí ge xiāngjiāo.",
+     "vi": "Mình đã ăn một quả chuối.",
+     "au": "9/sk/9568ab2c14.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你吃了什么？",
+    "",
+    "Kể xem con đã ăn gì"
+   ],
+   "q": {
+    "zh": "你今天吃什么了？",
+    "py": "Nǐ jīntiān chī shénme le?",
+    "vi": "Hôm nay bạn ăn gì rồi?",
+    "au": "9/sk/7441b9ccfd.mp3"
+   },
+   "o": [
+    {
+     "img": "4-haitao",
+     "s": {
+      "zh": "我吃了两个苹果。",
+      "py": "Wǒ chī le liǎng ge píngguǒ.",
+      "vi": "Mình đã ăn hai quả táo.",
+      "au": "9/sk/eb369f4d78.mp3"
+     }
+    },
+    {
+     "img": "9-kem",
+     "s": {
+      "zh": "我吃了一个冰淇淋。",
+      "py": "Wǒ chī le yí ge bīngqílín.",
+      "vi": "Mình đã ăn một cái kem.",
+      "au": "9/sk/c3790d2b67.mp3"
+     }
+    },
+    {
+     "img": "5-banhbao",
+     "s": {
+      "zh": "我吃了三个包子。",
+      "py": "Wǒ chī le sān ge bāozi.",
+      "vi": "Mình đã ăn ba cái bánh bao.",
+      "au": "9/sk/e523b74443.mp3"
+     }
+    },
+    {
+     "img": "9-tao1chuoi1",
+     "s": {
+      "zh": "我吃了一个苹果和一个香蕉。",
+      "py": "Wǒ chī le yí ge píngguǒ hé yí ge xiāngjiāo.",
+      "vi": "Mình đã ăn một quả táo và một quả chuối.",
+      "au": "9/sk/e3b8790bb7.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我吃了＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "hua4",
+   "vd": [
+    {
+     "zh": "我画了一只小猫。",
+     "py": "Wǒ huà le yì zhī xiǎo māo.",
+     "vi": "Mình đã vẽ một con mèo con.",
+     "au": "9/sk/beb9083660.mp3"
+    },
+    {
+     "zh": "弟弟在画画儿。",
+     "py": "Dìdi zài huà huàr.",
+     "vi": "Em trai đang vẽ tranh.",
+     "au": "9/sk/e84833afce.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "mei",
+   "vd": [
+    {
+     "zh": "我没吃水果。",
+     "py": "Wǒ méi chī shuǐguǒ.",
+     "vi": "Mình chưa ăn hoa quả.",
+     "au": "9/sk/bc9caa5b9e.mp3"
+    },
+    {
+     "zh": "他没有画熊猫。",
+     "py": "Tā méiyǒu huà xióngmāo.",
+     "vi": "Bạn ấy không vẽ gấu trúc.",
+     "au": "9/sk/3cb723fc85.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "吃了 — 没吃",
+    "chī le — méi chī",
+    "Đã làm hay chưa làm?"
+   ],
+   "w": [
+    "le",
+    "mei"
+   ],
+   "n": 2
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你昨天做什么了？",
+    "",
+    "Bấm tranh rồi kể"
+   ],
+   "q": {
+    "zh": "你昨天做什么了？",
+    "py": "Nǐ zuótiān zuò shénme le?",
+    "vi": "Hôm qua bạn đã làm gì?",
+    "au": "9/sk/9731dc03e7.mp3"
+   },
+   "o": [
+    {
+     "img": "huahuar",
+     "s": {
+      "zh": "我昨天画画儿了。",
+      "py": "Wǒ zuótiān huà huàr le.",
+      "vi": "Hôm qua mình đã vẽ tranh.",
+      "au": "9/sk/53fb94cbc9.mp3"
+     }
+    },
+    {
+     "img": "dianshi",
+     "s": {
+      "zh": "我昨天看电视了。",
+      "py": "Wǒ zuótiān kàn diànshì le.",
+      "vi": "Hôm qua mình đã xem ti vi.",
+      "au": "9/sk/9cd7f6e976.mp3"
+     }
+    },
+    {
+     "img": "kanshu",
+     "s": {
+      "zh": "我昨天看书了。",
+      "py": "Wǒ zuótiān kàn shū le.",
+      "vi": "Hôm qua mình đã đọc sách.",
+      "au": "9/sk/2a7af8efa4.mp3"
+     }
+    },
+    {
+     "img": "zuofan",
+     "s": {
+      "zh": "我昨天做饭了。",
+      "py": "Wǒ zuótiān zuò fàn le.",
+      "vi": "Hôm qua mình đã nấu ăn.",
+      "au": "9/sk/81be7cfd88.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我昨天＿＿了。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "9-bk1",
+   "o": [
+    {
+     "zh": "你今天吃水果了吗？",
+     "py": "Nǐ jīntiān chī shuǐguǒ le ma?",
+     "vi": "Hôm nay con ăn hoa quả chưa?",
+     "au": "9/sk/6744278dc7.mp3"
+    },
+    {
+     "zh": "吃了。",
+     "py": "Chī le.",
+     "vi": "Con ăn rồi.",
+     "au": "9/sk/6d1d75310e.mp3"
+    },
+    {
+     "zh": "吃了什么水果？",
+     "py": "Chī le shénme shuǐguǒ?",
+     "vi": "Ăn quả gì?",
+     "au": "9/sk/77b387105c.mp3"
+    },
+    {
+     "zh": "吃了一个苹果和一个香蕉。",
+     "py": "Chī le yí ge píngguǒ hé yí ge xiāngjiāo.",
+     "vi": "Con ăn một quả táo và một quả chuối.",
+     "au": "9/sk/a3ce91e0a4.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "9/sk/6744278dc7.mp3",
+    "9/sk/6d1d75310e.mp3",
+    "9/sk/77b387105c.mp3",
+    "9/sk/a3ce91e0a4.mp3"
+   ],
+   "s": {
+    "zh": "她吃了什么水果？",
+    "py": "Tā chī le shénme shuǐguǒ?",
+    "vi": "Bạn ấy đã ăn quả gì?",
+    "au": "9/sk/94ece91073.mp3"
+   },
+   "opts": [
+    "9-dua",
+    "9-nho",
+    "9-tao1chuoi1"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "9-bk2",
+   "o": [
+    {
+     "zh": "你今天做什么了？",
+     "py": "Nǐ jīntiān zuò shénme le?",
+     "vi": "Hôm nay con đã làm gì?",
+     "au": "9/sk/62935fd412.mp3"
+    },
+    {
+     "zh": "我画画儿了。",
+     "py": "Wǒ huà huàr le.",
+     "vi": "Con vẽ tranh.",
+     "au": "9/sk/47cdbd948b.mp3"
+    },
+    {
+     "zh": "这只熊猫真漂亮！",
+     "py": "Zhè zhī xióngmāo zhēn piàoliang!",
+     "vi": "Con gấu trúc này đẹp thật!",
+     "au": "9/sk/b4ec23c375.mp3"
+    },
+    {
+     "zh": "爸爸，我没画熊猫，这是小狗！",
+     "py": "Bàba, wǒ méi huà xióngmāo, zhè shì xiǎo gǒu!",
+     "vi": "Bố ơi, con có vẽ gấu trúc đâu, đây là chó con mà!",
+     "au": "9/sk/4c68bfedc6.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "9/sk/62935fd412.mp3",
+    "9/sk/47cdbd948b.mp3",
+    "9/sk/b4ec23c375.mp3",
+    "9/sk/4c68bfedc6.mp3"
+   ],
+   "s": {
+    "zh": "他画什么了？",
+    "py": "Tā huà shénme le?",
+    "vi": "Bạn ấy đã vẽ gì?",
+    "au": "9/sk/99eb1e1675.mp3"
+   },
+   "opts": [
+    "9-gautruc",
+    "1:gou",
+    "1:mao"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "le",
+    "hua4",
+    "shuiguo",
+    "xiongmao",
+    "xiangjiao",
+    "mei"
+   ],
+   "n": 3
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "你今天吃水果了吗？",
+      "py": "Nǐ jīntiān chī shuǐguǒ le ma?",
+      "vi": "Hôm nay con ăn hoa quả chưa?",
+      "au": "9/sk/6744278dc7.mp3"
+     },
+     {
+      "zh": "吃了，我吃了一个香蕉。",
+      "py": "Chī le, wǒ chī le yí ge xiāngjiāo.",
+      "vi": "Rồi, mình ăn một quả chuối.",
+      "au": "9/sk/360a662cbb.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你画熊猫了吗？",
+      "py": "Nǐ huà xióngmāo le ma?",
+      "vi": "Bạn vẽ gấu trúc à?",
+      "au": "9/sk/686a6293ec.mp3"
+     },
+     {
+      "zh": "我没画熊猫。",
+      "py": "Wǒ méi huà xióngmāo.",
+      "vi": "Mình không vẽ gấu trúc.",
+      "au": "9/sk/5651d9fa4c.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你昨天做什么了？",
+      "py": "Nǐ zuótiān zuò shénme le?",
+      "vi": "Hôm qua bạn đã làm gì?",
+      "au": "9/sk/9731dc03e7.mp3"
+     },
+     {
+      "zh": "我看电视了。",
+      "py": "Wǒ kàn diànshì le.",
+      "vi": "Mình đã xem ti vi.",
+      "au": "9/sk/7eb1223d18.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "熊猫贝贝",
+    "",
+    "Nghe rồi xem Bối Bối vẽ gì"
+   ],
+   "o": [
+    [
+     "9-gautruc",
+     {
+      "zh": "熊猫贝贝喜欢画画儿。",
+      "py": "Xióngmāo Bèibei xǐhuan huà huàr.",
+      "vi": "Gấu trúc Bối Bối thích vẽ tranh.",
+      "au": "9/s/3-3_24.mp3"
+     }
+    ],
+    [
+     "9-ve",
+     {
+      "zh": "今天它画了一只小鸟、一只小猫和一只小狗。",
+      "py": "Jīntiān tā huà le yì zhī xiǎo niǎo, yì zhī xiǎo māo hé yì zhī xiǎo gǒu.",
+      "vi": "Hôm nay bạn ấy vẽ một con chim nhỏ, một con mèo con và một con chó con.",
+      "au": "9/s/3-7_01.mp3"
+     }
+    ],
+    [
+     "9-chimdo",
+     {
+      "zh": "小鸟是红色的，",
+      "py": "Xiǎo niǎo shì hóngsè de,",
+      "vi": "Chim nhỏ màu đỏ,",
+      "au": "9/s/3-15_47.mp3"
+     }
+    ],
+    [
+     "9-meovang",
+     {
+      "zh": "小猫是黄色的，",
+      "py": "Xiǎo māo shì huángsè de,",
+      "vi": "mèo con màu vàng,",
+      "au": "9/s/3-18_26.mp3"
+     }
+    ],
+    [
+     "9-chotrang",
+     {
+      "zh": "小狗是白色的。",
+      "py": "Xiǎo gǒu shì báisè de.",
+      "vi": "chó con màu trắng.",
+      "au": "9/s/3-21_14.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "看医生",
+    "kàn yīshēng",
+    "Truyện nhỏ: Đi khám bác sĩ"
+   ],
+   "o": [
+    [
+     "9-tr1",
+     {
+      "zh": "你今天吃什么了？\n我吃了很多东西。",
+      "py": "Nǐ jīntiān chī shénme le?\nWǒ chī le hěn duō dōngxi.",
+      "vi": "Hôm nay cháu ăn gì rồi?\nCháu ăn nhiều thứ lắm.",
+      "au": "9/s/5-7_22.mp3"
+     }
+    ],
+    [
+     "9-tr2",
+     {
+      "zh": "你吃了什么东西？\n吃了一个香蕉、两个苹果，还有冰淇淋。",
+      "py": "Nǐ chī le shénme dōngxi?\nChī le yí ge xiāngjiāo, liǎng ge píngguǒ, hái yǒu bīngqílín.",
+      "vi": "Cháu đã ăn những gì?\nCháu ăn một quả chuối, hai quả táo, còn có kem nữa.",
+      "au": "9/s/5-14_14.mp3"
+     }
+    ],
+    [
+     "9-tr3",
+     {
+      "zh": "你吃了几个冰淇淋？\n吃了三个冰淇淋。",
+      "py": "Nǐ chī le jǐ ge bīngqílín?\nChī le sān ge bīngqílín.",
+      "vi": "Cháu ăn mấy cái kem?\nCháu ăn ba cái kem.",
+      "au": "9/s/5-25_12.mp3"
+     }
+    ],
+    [
+     "9-tr4",
+     {
+      "zh": "还吃了什么？\n还喝了四杯冰水。",
+      "py": "Hái chī le shénme?\nHái hē le sì bēi bīngshuǐ.",
+      "vi": "Còn ăn gì nữa?\nCháu còn uống bốn cốc nước đá.",
+      "au": "9/s/5-32_94.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "loi",
+   "t": [
+    "拍拍手，跺跺脚",
+    "",
+    "Hát và làm theo"
+   ],
+   "au": "9/s/ve.mp3",
+   "o": [
+    [
+     "9-votay",
+     "如果吃了香蕉你就拍拍手，",
+     "Rúguǒ chī le xiāngjiāo nǐ jiù pāi pāi shǒu,",
+     "Nếu ăn chuối rồi thì con vỗ tay,"
+    ],
+    [
+     "9-vochan",
+     "如果没吃香蕉你就跺跺脚，",
+     "Rúguǒ méi chī xiāngjiāo nǐ jiù duò duò jiǎo,",
+     "Nếu chưa ăn chuối thì con giậm chân,"
+    ],
+    [
+     "9-votay",
+     "如果吃了香蕉你就拍拍手，拍拍手，",
+     "Rúguǒ chī le xiāngjiāo nǐ jiù pāi pāi shǒu, pāi pāi shǒu,",
+     "Nếu ăn chuối rồi thì con vỗ tay, vỗ tay,"
+    ],
+    [
+     "9-vochan",
+     "如果没吃香蕉你就跺跺脚。",
+     "Rúguǒ méi chī xiāngjiāo nǐ jiù duò duò jiǎo.",
+     "Nếu chưa ăn chuối thì con giậm chân."
+    ]
+   ]
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "我",
+      "吃了",
+      "一个",
+      "香蕉。"
+     ],
+     "s": {
+      "zh": "我吃了一个香蕉。",
+      "py": "Wǒ chī le yí ge xiāngjiāo.",
+      "vi": "Mình đã ăn một quả chuối.",
+      "au": "9/sk/9568ab2c14.mp3"
+     }
+    },
+    {
+     "t": [
+      "你",
+      "今天",
+      "做",
+      "什么",
+      "了？"
+     ],
+     "s": {
+      "zh": "你今天做什么了？",
+      "py": "Nǐ jīntiān zuò shénme le?",
+      "vi": "Hôm nay con đã làm gì?",
+      "au": "9/sk/62935fd412.mp3"
+     }
+    },
+    {
+     "t": [
+      "我",
+      "没画",
+      "熊猫。"
+     ],
+     "s": {
+      "zh": "我没画熊猫。",
+      "py": "Wǒ méi huà xióngmāo.",
+      "vi": "Mình không vẽ gấu trúc.",
+      "au": "9/sk/5651d9fa4c.mp3"
+     }
+    },
+    {
+     "t": [
+      "这只",
+      "熊猫",
+      "真",
+      "漂亮！"
+     ],
+     "s": {
+      "zh": "这只熊猫真漂亮！",
+      "py": "Zhè zhī xióngmāo zhēn piàoliang!",
+      "vi": "Con gấu trúc này đẹp thật!",
+      "au": "9/sk/b4ec23c375.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "xiangjiao",
+    "xiongmao",
+    "shuiguo",
+    "le",
+    "hua4",
+    "mei"
+   ],
+   "n": 3,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "goimon",
+  "bong",
+  "nha",
+  "the"
+ ],
+ "tv": [
+  "xiangjiao",
+  "xiongmao",
+  "shuiguo",
+  "le",
+  "hua4",
+  "mei",
+  "pengyou",
+  "xuesheng",
+  "zuotian",
+  "tianqi",
+  "mai",
+  "haochi",
+  "zuofan",
+  "xigua",
+  "caomei",
+  "putao",
+  "huahuar",
+  "bingqilin"
+ ],
+ "noun": [
+  "xiangjiao",
+  "xiongmao",
+  "xigua",
+  "caomei",
+  "putao",
+  "bingqilin",
+  "huahuar",
+  "pingguo",
+  "yeye",
+  "nainai",
+  "xiayu",
+  "naicha",
+  "hua",
+  "dianshi"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "我",
+    "吃了",
+    "一个",
+    "香蕉。"
+   ],
+   "s": {
+    "zh": "我吃了一个香蕉。",
+    "py": "Wǒ chī le yí ge xiāngjiāo.",
+    "vi": "Mình đã ăn một quả chuối.",
+    "au": "9/sk/9568ab2c14.mp3"
+   }
+  },
+  {
+   "t": [
+    "你",
+    "今天",
+    "做",
+    "什么",
+    "了？"
+   ],
+   "s": {
+    "zh": "你今天做什么了？",
+    "py": "Nǐ jīntiān zuò shénme le?",
+    "vi": "Hôm nay con đã làm gì?",
+    "au": "9/sk/62935fd412.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "没画",
+    "熊猫。"
+   ],
+   "s": {
+    "zh": "我没画熊猫。",
+    "py": "Wǒ méi huà xióngmāo.",
+    "vi": "Mình không vẽ gấu trúc.",
+    "au": "9/sk/5651d9fa4c.mp3"
+   }
+  },
+  {
+   "t": [
+    "这只",
+    "熊猫",
+    "真",
+    "漂亮！"
+   ],
+   "s": {
+    "zh": "这只熊猫真漂亮！",
+    "py": "Zhè zhī xióngmāo zhēn piàoliang!",
+    "vi": "Con gấu trúc này đẹp thật!",
+    "au": "9/sk/b4ec23c375.mp3"
+   }
+  },
+  {
+   "t": [
+    "妹妹",
+    "喜欢",
+    "吃",
+    "草莓。"
+   ],
+   "s": {
+    "zh": "妹妹喜欢吃草莓。",
+    "py": "Mèimei xǐhuan chī cǎoméi.",
+    "vi": "Em gái thích ăn dâu tây.",
+    "au": "9/sk/dfe9580b48.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "昨天",
+    "没看",
+    "电视。"
+   ],
+   "s": {
+    "zh": "我昨天没看电视。",
+    "py": "Wǒ zuótiān méi kàn diànshì.",
+    "vi": "Hôm qua mình không xem ti vi.",
+    "au": "9/sk/49222eabe8.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "xiangjiao",
+    "xigua",
+    "xiongmao",
+    "putao"
+   ],
+   2
+  ],
+  [
+   [
+    "mao",
+    "gou",
+    "xiongmao",
+    "caomei"
+   ],
+   3
+  ],
+  [
+   [
+    "huahuar",
+    "changge",
+    "tiaowu",
+    "shuiguo"
+   ],
+   3
+  ],
+  [
+   [
+    "zuotian",
+    "pengyou",
+    "tongxue",
+    "xuesheng"
+   ],
+   0
+  ]
+ ],
+ "viet": [
+  "画",
+  "水",
+  "果"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "没",
+    "py": "méi",
+    "vi": "không, chưa (làm)",
+    "au": "9/sk/fc8ad67a13.mp3"
+   },
+   "img": "9-chuaxong",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "香蕉",
+    "py": "xiāngjiāo",
+    "vi": "chuối",
+    "au": "9/sk/fe18dcdbb1.mp3"
+   },
+   "img": "6-hoa",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我吃了三个包子。",
+    "py": "Wǒ chī le sān ge bāozi.",
+    "vi": "Mình đã ăn ba cái bánh bao.",
+    "au": "9/sk/e523b74443.mp3"
+   },
+   "img": "5-banhbao",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "你喜欢吃什么水果？",
+    "py": "Nǐ xǐhuan chī shénme shuǐguǒ?",
+    "vi": "Bạn thích ăn quả gì?",
+    "au": "9/sk/a5d6133e4d.mp3"
+   },
+   "img": "9-dau",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你今天吃水果了吗？\n吃了，我吃了草莓。",
+    "py": "Nǐ jīntiān chī shuǐguǒ le ma?\nChī le, wǒ chī le cǎoméi.",
+    "vi": "Hôm nay bạn ăn hoa quả chưa?\nRồi, mình ăn dâu tây.",
+    "au": "9/sk/c04374f504.mp3"
+   },
+   "opts": [
+    "9-dua",
+    "9-dau",
+    "9-nho"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你昨天做什么了？\n我看电视了。",
+    "py": "Nǐ zuótiān zuò shénme le?\nWǒ kàn diànshì le.",
+    "vi": "Hôm qua bạn đã làm gì?\nMình đã xem ti vi.",
+    "au": "9/sk/76162b43f5.mp3"
+   },
+   "opts": [
+    "3-tv",
+    "9-vetranh",
+    "5-nau"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你画了什么？\n我画了一只熊猫。",
+    "py": "Nǐ huà le shénme?\nWǒ huà le yì zhī xióngmāo.",
+    "vi": "Bạn đã vẽ gì?\nMình vẽ một con gấu trúc.",
+    "au": "9/sk/b6c5c3a5ae.mp3"
+   },
+   "opts": [
+    "1:gou",
+    "1:niao",
+    "9-gautruc"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "妈妈买什么了？\n她买了很多香蕉。",
+    "py": "Māma mǎi shénme le?\nTā mǎi le hěn duō xiāngjiāo.",
+    "vi": "Mẹ đã mua gì?\nMẹ mua rất nhiều chuối.",
+    "au": "9/sk/0a6650cb76.mp3"
+   },
+   "opts": [
+    "6-hoa",
+    "9-chuoi",
+    "9-kem"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "你今天吃水果了吗？",
+    "py": "Nǐ jīntiān chī shuǐguǒ le ma?",
+    "vi": "Hôm nay con ăn hoa quả chưa?",
+    "au": "9/sk/6744278dc7.mp3"
+   },
+   "img": "9-hoaqua"
+  },
+  {
+   "s": {
+    "zh": "吃了一个苹果和一个香蕉。",
+    "py": "Chī le yí ge píngguǒ hé yí ge xiāngjiāo.",
+    "vi": "Con ăn một quả táo và một quả chuối.",
+    "au": "9/sk/a3ce91e0a4.mp3"
+   },
+   "img": "9-tao1chuoi1"
+  },
+  {
+   "s": {
+    "zh": "你今天做什么了？",
+    "py": "Nǐ jīntiān zuò shénme le?",
+    "vi": "Hôm nay con đã làm gì?",
+    "au": "9/sk/62935fd412.mp3"
+   },
+   "img": "9-bk2"
+  },
+  {
+   "s": {
+    "zh": "我画画儿了。",
+    "py": "Wǒ huà huàr le.",
+    "vi": "Con vẽ tranh.",
+    "au": "9/sk/47cdbd948b.mp3"
+   },
+   "img": "9-vetranh"
+  },
+  {
+   "s": {
+    "zh": "这只熊猫真漂亮！",
+    "py": "Zhè zhī xióngmāo zhēn piàoliang!",
+    "vi": "Con gấu trúc này đẹp thật!",
+    "au": "9/sk/b4ec23c375.mp3"
+   },
+   "img": "9-gautruc"
+  },
+  {
+   "s": {
+    "zh": "爸爸，我没画熊猫，这是小狗！",
+    "py": "Bàba, wǒ méi huà xióngmāo, zhè shì xiǎo gǒu!",
+    "vi": "Bố ơi, con có vẽ gấu trúc đâu, đây là chó con mà!",
+    "au": "9/sk/4c68bfedc6.mp3"
+   },
+   "img": "9-chotrang"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "你今天吃水果了吗？",
+    "py": "Nǐ jīntiān chī shuǐguǒ le ma?",
+    "vi": "Hôm nay con ăn hoa quả chưa?",
+    "au": "9/sk/6744278dc7.mp3"
+   },
+   "a": {
+    "zh": "吃了，我吃了一个香蕉。",
+    "py": "Chī le, wǒ chī le yí ge xiāngjiāo.",
+    "vi": "Rồi, mình ăn một quả chuối.",
+    "au": "9/sk/4d79cc2e04.mp3"
+   },
+   "keys": "吃",
+   "img": "9-hoaqua"
+  },
+  {
+   "q": {
+    "zh": "你今天吃什么了？",
+    "py": "Nǐ jīntiān chī shénme le?",
+    "vi": "Hôm nay bạn ăn gì rồi?",
+    "au": "9/sk/d46b0add53.mp3"
+   },
+   "a": {
+    "zh": "我吃了两个包子。",
+    "py": "Wǒ chī le liǎng ge bāozi.",
+    "vi": "Mình đã ăn hai cái bánh bao.",
+    "au": "9/sk/f3b6db5908.mp3"
+   },
+   "keys": "吃",
+   "img": "9-xong"
+  },
+  {
+   "q": {
+    "zh": "你喜欢吃什么水果？",
+    "py": "Nǐ xǐhuan chī shénme shuǐguǒ?",
+    "vi": "Bạn thích ăn quả gì?",
+    "au": "9/sk/a5d6133e4d.mp3"
+   },
+   "a": {
+    "zh": "我喜欢吃草莓。",
+    "py": "Wǒ xǐhuan chī cǎoméi.",
+    "vi": "Mình thích ăn dâu tây.",
+    "au": "9/sk/2be4b8882c.mp3"
+   },
+   "keys": "喜欢|吃",
+   "img": "9-dau"
+  },
+  {
+   "q": {
+    "zh": "你昨天做什么了？",
+    "py": "Nǐ zuótiān zuò shénme le?",
+    "vi": "Hôm qua bạn đã làm gì?",
+    "au": "9/sk/074b29dc7d.mp3"
+   },
+   "a": {
+    "zh": "我画画儿了。",
+    "py": "Wǒ huà huàr le.",
+    "vi": "Con vẽ tranh.",
+    "au": "9/sk/47cdbd948b.mp3"
+   },
+   "keys": "了",
+   "img": "9-vetranh"
+  },
+  {
+   "q": {
+    "zh": "你喜欢什么动物？",
+    "py": "Nǐ xǐhuan shénme dòngwù?",
+    "vi": "Bạn thích con vật gì?",
+    "au": "9/sk/03810307c3.mp3"
+   },
+   "a": {
+    "zh": "我喜欢熊猫。",
+    "py": "Wǒ xǐhuan xióngmāo.",
+    "vi": "Mình thích gấu trúc.",
+    "au": "9/sk/84915960ce.mp3"
+   },
+   "keys": "喜欢",
+   "img": "9-gautruc"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Đúng hay sai",
+   "vi": "dungsai",
+   "items": [
+    {
+     "k": "tf",
+     "s": {
+      "zh": "两只大熊猫",
+      "py": "Liǎng zhī dà xióngmāo",
+      "vi": "hai con gấu trúc lớn",
+      "au": "9/s/6-10_45.mp3"
+     },
+     "img": "9-t1",
+     "ok": 0
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "没睡觉",
+      "py": "Méi shuì jiào",
+      "vi": "không ngủ",
+      "au": "9/s/6-16_35.mp3"
+     },
+     "img": "9-t2",
+     "ok": 1
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "吃香蕉",
+      "py": "Chī xiāngjiāo",
+      "vi": "ăn chuối",
+      "au": "9/s/6-20_58.mp3"
+     },
+     "img": "9-t3",
+     "ok": 1
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "画画儿",
+      "py": "Huà huàr",
+      "vi": "vẽ tranh",
+      "au": "9/s/6-25_88.mp3"
+     },
+     "img": "9-t4",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你喝什么了？\n我喝了一杯果汁。",
+      "py": "Nǐ hē shénme le?\nWǒ hē le yì bēi guǒzhī.",
+      "vi": "Bạn đã uống gì?\nMình uống một cốc nước ép.",
+      "au": "9/sk/30352913e1.mp3"
+     },
+     "opts": [
+      "6-nuocep",
+      "6-tra",
+      "6-coca"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "弟弟画熊猫了吗？\n没有，他画了一只小鸟。",
+      "py": "Dìdi huà xióngmāo le ma?\nMéiyǒu, tā huà le yì zhī xiǎo niǎo.",
+      "vi": "Em trai vẽ gấu trúc à?\nKhông, em vẽ một con chim nhỏ.",
+      "au": "9/sk/9097012d31.mp3"
+     },
+     "opts": [
+      "9-gautruc",
+      "1:mao",
+      "1:niao"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你姐姐买西瓜了吗？\n没买，她买了葡萄。",
+      "py": "Nǐ jiějie mǎi xīguā le ma?\nMéi mǎi, tā mǎi le pútao.",
+      "vi": "Chị bạn mua dưa hấu à?\nKhông mua, chị mua nho.",
+      "au": "9/sk/436128fad7.mp3"
+     },
+     "opts": [
+      "9-dua",
+      "9-nho",
+      "9-dau"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "水果",
+      "py": "shuǐguǒ",
+      "vi": "hoa quả"
+     },
+     "img": "9-hoaqua",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "画",
+      "py": "huà",
+      "vi": "vẽ"
+     },
+     "img": "6-hoa",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "我喜欢吃草莓。",
+      "py": "Wǒ xǐhuan chī cǎoméi.",
+      "vi": "Mình thích ăn dâu tây."
+     },
+     "img": "9-hoaqua",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "桌子上有很多水果。",
+      "py": "Zhuōzi shang yǒu hěn duō shuǐguǒ.",
+      "vi": "Trên bàn có rất nhiều hoa quả."
+     },
+     "img": "9-hoaqua",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn câu trả lời",
+   "vi": "choncau",
+   "items": [
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你昨天买什么了？",
+      "py": "Nǐ zuótiān mǎi shénme le?",
+      "vi": "Hôm qua bạn mua gì?"
+     },
+     "opts": [
+      [
+       "没起床。",
+       "Méi qǐ chuáng."
+      ],
+      [
+       "两个。",
+       "Liǎng ge."
+      ],
+      [
+       "苹果。",
+       "Píngguǒ."
+      ],
+      [
+       "吃了。",
+       "Chī le."
+      ]
+     ],
+     "ok": 2
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你哥哥起床了吗？",
+      "py": "Nǐ gēge qǐ chuáng le ma?",
+      "vi": "Anh bạn dậy chưa?"
+     },
+     "opts": [
+      [
+       "没起床。",
+       "Méi qǐ chuáng."
+      ],
+      [
+       "两个。",
+       "Liǎng ge."
+      ],
+      [
+       "苹果。",
+       "Píngguǒ."
+      ],
+      [
+       "吃了。",
+       "Chī le."
+      ]
+     ],
+     "ok": 0
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你吃饭了吗？",
+      "py": "Nǐ chīfàn le ma?",
+      "vi": "Bạn ăn cơm chưa?"
+     },
+     "opts": [
+      [
+       "没起床。",
+       "Méi qǐ chuáng."
+      ],
+      [
+       "两个。",
+       "Liǎng ge."
+      ],
+      [
+       "苹果。",
+       "Píngguǒ."
+      ],
+      [
+       "吃了。",
+       "Chī le."
+      ]
+     ],
+     "ok": 3
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你吃了几个香蕉？",
+      "py": "Nǐ chī le jǐ ge xiāngjiāo?",
+      "vi": "Bạn ăn mấy quả chuối?"
+     },
+     "opts": [
+      [
+       "没起床。",
+       "Méi qǐ chuáng."
+      ],
+      [
+       "两个。",
+       "Liǎng ge."
+      ],
+      [
+       "苹果。",
+       "Píngguǒ."
+      ],
+      [
+       "吃了。",
+       "Chī le."
+      ]
+     ],
+     "ok": 1
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "matthan",
+   "lohinh"
+  ],
+  "hop": [
+   {
+    "k": "Kể thật",
+    "img": "9-xong",
+    "q": "你今天吃什么了？",
+    "qp": "Nǐ jīntiān chī shénme le?",
+    "a": "我吃了两个包子。",
+    "ap": "Wǒ chī le liǎng ge bāozi."
+   },
+   {
+    "k": "Đổi sang “chưa làm”",
+    "q": "我吃水果了。",
+    "qp": "Wǒ chī shuǐguǒ le.",
+    "a": "我没吃水果。",
+    "ap": "Wǒ méi chī shuǐguǒ."
+   },
+   {
+    "k": "Vẽ nhanh lên bảng",
+    "img": "9-ve",
+    "q": "请画一只熊猫！",
+    "qp": "Qǐng huà yì zhī xióngmāo!",
+    "a": "Vẽ gấu trúc trong 10 giây",
+    "ap": "cả đội nói: 这只熊猫真可爱！"
+   },
+   {
+    "k": "Ôn Bài 8",
+    "img": "8-caohon",
+    "q": "So sánh, dùng 高很多",
+    "a": "长颈鹿比小狗高很多。",
+    "ap": "Chángjǐnglù bǐ xiǎo gǒu gāo hěn duō."
+   }
+  ],
+  "matthan": {
+   "w": [
+    "xiangjiao",
+    "xigua",
+    "caomei",
+    "putao",
+    "pingguo",
+    "bingqilin"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 2 – Bài 9 và Bài test 9, vẽ một con vật rồi kể hôm nay con đã làm gì, quay video nộp lên Google Classroom.",
+ "goimon": [
+  {
+   "s": {
+    "zh": "我喜欢吃草莓。",
+    "py": "Wǒ xǐhuan chī cǎoméi.",
+    "vi": "Mình thích ăn dâu tây.",
+    "au": "9/sk/59ad348d12.mp3"
+   },
+   "ok": "caomei",
+   "be": "1:11-be1"
+  },
+  {
+   "s": {
+    "zh": "我要一个香蕉。",
+    "py": "Wǒ yào yí ge xiāngjiāo.",
+    "vi": "Mình muốn một quả chuối.",
+    "au": "9/sk/f561f437db.mp3"
+   },
+   "ok": "xiangjiao",
+   "be": "1:11-be2"
+  },
+  {
+   "s": {
+    "zh": "西瓜多少钱？",
+    "py": "Xīguā duōshao qián?",
+    "vi": "Dưa hấu bao nhiêu tiền?",
+    "au": "9/sk/e8c454acf9.mp3"
+   },
+   "ok": "xigua",
+   "be": "1:11-be1"
+  },
+  {
+   "s": {
+    "zh": "我想吃冰淇淋。",
+    "py": "Wǒ xiǎng chī bīngqílín.",
+    "vi": "Mình muốn ăn kem.",
+    "au": "9/sk/fbe151515e.mp3"
+   },
+   "ok": "bingqilin",
+   "be": "1:11-be2"
+  },
+  {
+   "s": {
+    "zh": "我买两个苹果。",
+    "py": "Wǒ mǎi liǎng ge píngguǒ.",
+    "vi": "Mình mua hai quả táo.",
+    "au": "9/sk/8d4b71b3cc.mp3"
+   },
+   "ok": "pingguo",
+   "be": "1:11-be1"
+  },
+  {
+   "s": {
+    "zh": "我爱吃葡萄。",
+    "py": "Wǒ ài chī pútao.",
+    "vi": "Mình thích ăn nho.",
+    "au": "9/sk/c277c1e859.mp3"
+   },
+   "ok": "putao",
+   "be": "1:11-be2"
+  }
+ ],
+ "mon": [
+  "caomei",
+  "xiangjiao",
+  "xigua",
+  "bingqilin",
+  "pingguo",
+  "putao",
+  "niunai",
+  "shui"
+ ],
+ "houses": [
+  [
+   "水果",
+   "shuǐguǒ",
+   "Hoa quả"
+  ],
+  [
+   "动物",
+   "dòngwù",
+   "Con vật"
+  ],
+  [
+   "喝的",
+   "hē de",
+   "Đồ uống"
+  ],
+  [
+   "天气",
+   "tiānqì",
+   "Thời tiết"
+  ]
+ ],
+ "sort": [
+  [
+   "xiangjiao",
+   0
+  ],
+  [
+   "xigua",
+   0
+  ],
+  [
+   "caomei",
+   0
+  ],
+  [
+   "putao",
+   0
+  ],
+  [
+   "xiongmao",
+   1
+  ],
+  [
+   "mao",
+   1
+  ],
+  [
+   "gou",
+   1
+  ],
+  [
+   "naicha",
+   2
+  ],
+  [
+   "guozhi",
+   2
+  ],
+  [
+   "xiayu",
+   3
+  ],
+  [
+   "xiaxue",
+   3
+  ],
+  [
+   "qingtian",
+   3
+  ]
+ ]
+}

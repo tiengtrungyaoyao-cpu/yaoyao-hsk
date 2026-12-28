@@ -1,0 +1,1441 @@
+{
+ "title": "你早上几点起床？",
+ "vi": "Bài 2 · Buổi sáng bạn dậy lúc mấy giờ?",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "你早上几点起床？",
+   "py": "Nǐ zǎoshang jǐ diǎn qǐ chuáng?",
+   "vi": "Buổi sáng bạn dậy lúc mấy giờ?",
+   "so": "第二课",
+   "img": "2-day"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "2-day",
+     "Nói mấy giờ dậy, mấy giờ ngủ"
+    ],
+    [
+     "2-ne",
+     "Hỏi lại bạn: 你呢？"
+    ],
+    [
+     "2-muon",
+     "Nói mình muốn làm gì"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "2-bai1",
+     "q": {
+      "zh": "我可以坐这儿吗？",
+      "py": "Wǒ kěyǐ zuò zhèr ma?",
+      "vi": "Mình ngồi đây được không?",
+      "au": "2/sk/ad1930a1ba.mp3"
+     },
+     "a": {
+      "zh": "可以，请坐。",
+      "py": "Kěyǐ, qǐng zuò.",
+      "vi": "Được, mời bạn ngồi.",
+      "au": "2/sk/cd0dd1e173.mp3"
+     }
+    },
+    {
+     "img": "~7:10",
+     "q": {
+      "zh": "现在几点？",
+      "py": "Xiànzài jǐ diǎn?",
+      "vi": "Bây giờ mấy giờ?",
+      "au": "2/sk/d27df5e734.mp3"
+     },
+     "a": {
+      "zh": "七点十分。",
+      "py": "Qī diǎn shí fēn.",
+      "vi": "7 giờ 10 phút.",
+      "au": "2/sk/039b084382.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "dangao",
+    "x1",
+    "niunai",
+    "x7",
+    "mifan",
+    "xuexiao"
+   ],
+   "n": 6
+  },
+  {
+   "k": "tu",
+   "w": "qichuang",
+   "vd": [
+    {
+     "zh": "我六点起床。",
+     "py": "Wǒ liù diǎn qǐ chuáng.",
+     "vi": "Mình dậy lúc 6 giờ.",
+     "au": "2/sk/7bb790b69c.mp3"
+    },
+    {
+     "zh": "你几点起床？",
+     "py": "Nǐ jǐ diǎn qǐ chuáng?",
+     "vi": "Bạn dậy lúc mấy giờ?",
+     "au": "2/sk/0e406b8dfe.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "shuijiao",
+   "vd": [
+    {
+     "zh": "你几点睡觉？",
+     "py": "Nǐ jǐ diǎn shuì jiào?",
+     "vi": "Bạn đi ngủ lúc mấy giờ?",
+     "au": "2/sk/71111f5f98.mp3"
+    },
+    {
+     "zh": "我九点睡觉。",
+     "py": "Wǒ jiǔ diǎn shuì jiào.",
+     "vi": "Mình đi ngủ lúc 9 giờ.",
+     "au": "2/sk/74145d79bc.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "wanshang",
+   "vd": [
+    {
+     "zh": "晚上我十点睡觉。",
+     "py": "Wǎnshang wǒ shí diǎn shuì jiào.",
+     "vi": "Buổi tối mình ngủ lúc 10 giờ.",
+     "au": "2/sk/a08451b220.mp3"
+    },
+    {
+     "zh": "今天晚上吃面条。",
+     "py": "Jīntiān wǎnshang chī miàntiáo.",
+     "vi": "Tối nay ăn mì.",
+     "au": "2/sk/3a4571a331.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "早上 中午 晚上",
+    "zǎoshang zhōngwǔ wǎnshang",
+    "Các buổi trong ngày"
+   ],
+   "w": [
+    "zaoshang",
+    "zhongwu",
+    "wanshang"
+   ],
+   "n": 3
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你早上几点起床？",
+    "",
+    "Bấm đồng hồ rồi nói cả câu"
+   ],
+   "q": {
+    "zh": "你早上几点起床？",
+    "py": "Nǐ zǎoshang jǐ diǎn qǐ chuáng?",
+    "vi": "Buổi sáng bạn dậy lúc mấy giờ?",
+    "au": "2/s/2-3_08.mp3"
+   },
+   "o": [
+    {
+     "img": "~6:00",
+     "s": {
+      "zh": "我早上六点起床。",
+      "py": "Wǒ zǎoshang liù diǎn qǐ chuáng.",
+      "vi": "Mình dậy lúc 6 giờ sáng.",
+      "au": "2/sk/988e47054b.mp3"
+     }
+    },
+    {
+     "img": "~7:00",
+     "s": {
+      "zh": "我早上七点起床。",
+      "py": "Wǒ zǎoshang qī diǎn qǐ chuáng.",
+      "vi": "Mình dậy lúc 7 giờ sáng.",
+      "au": "2/sk/b335a9ad8c.mp3"
+     }
+    },
+    {
+     "img": "~8:00",
+     "s": {
+      "zh": "我早上八点起床。",
+      "py": "Wǒ zǎoshang bā diǎn qǐ chuáng.",
+      "vi": "Mình dậy lúc 8 giờ sáng.",
+      "au": "2/sk/6fd783d3a0.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我早上＿＿起床。",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "dao",
+   "vd": [
+    {
+     "zh": "三点到五点",
+     "py": "Sān diǎn dào wǔ diǎn",
+     "vi": "từ 3 giờ đến 5 giờ",
+     "au": "2/sk/dcb3b1d536.mp3"
+    },
+    {
+     "zh": "星期一到星期五我去学校。",
+     "py": "Xīngqīyī dào Xīngqīwǔ wǒ qù xuéxiào.",
+     "vi": "Từ thứ Hai đến thứ Sáu mình đi học.",
+     "au": "2/sk/0abf67a9e5.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "ne",
+   "vd": [
+    {
+     "zh": "我七点起床，你呢？",
+     "py": "Wǒ qī diǎn qǐ chuáng, nǐ ne?",
+     "vi": "Mình dậy lúc 7 giờ, còn bạn?",
+     "au": "2/sk/e6401aea8a.mp3"
+    },
+    {
+     "zh": "我爱喝牛奶，你呢？",
+     "py": "Wǒ ài hē niúnǎi, nǐ ne?",
+     "vi": "Mình thích uống sữa, còn bạn?",
+     "au": "2/sk/2519a0e890.mp3"
+    }
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "2-bk1",
+   "o": [
+    {
+     "zh": "你早上几点起床？",
+     "py": "Nǐ zǎoshang jǐ diǎn qǐ chuáng?",
+     "vi": "Buổi sáng bạn dậy lúc mấy giờ?",
+     "au": "2/s/2-3_08.mp3"
+    },
+    {
+     "zh": "星期一到星期五我七点起床。",
+     "py": "Xīngqīyī dào Xīngqīwǔ wǒ qī diǎn qǐ chuáng.",
+     "vi": "Từ thứ Hai đến thứ Sáu mình dậy lúc 7 giờ.",
+     "au": "2/s/2-6_23.mp3"
+    },
+    {
+     "zh": "星期六和星期天呢？",
+     "py": "Xīngqīliù hé Xīngqītiān ne?",
+     "vi": "Thứ Bảy và Chủ nhật thì sao?",
+     "au": "2/s/2-11_03.mp3"
+    },
+    {
+     "zh": "星期六和星期天我十二点起床。",
+     "py": "Xīngqīliù hé Xīngqītiān wǒ shí'èr diǎn qǐ chuáng.",
+     "vi": "Thứ Bảy và Chủ nhật mình dậy lúc 12 giờ.",
+     "au": "2/s/2-14_23.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "2/s/2-3_08.mp3",
+    "2/s/2-6_23.mp3",
+    "2/s/2-11_03.mp3",
+    "2/s/2-14_23.mp3"
+   ],
+   "s": {
+    "zh": "他星期六早上几点起床？",
+    "py": "Tā Xīngqīliù zǎoshang jǐ diǎn qǐ chuáng?",
+    "vi": "Thứ Bảy bạn ấy dậy lúc mấy giờ?",
+    "au": "2/sk/4e71d2bf57.mp3"
+   },
+   "opts": [
+    "~7:00",
+    "~9:00",
+    "~12:00"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "tu",
+   "w": "yao",
+   "vd": [
+    {
+     "zh": "你要喝什么？",
+     "py": "Nǐ yào hē shénme?",
+     "vi": "Bạn muốn uống gì?",
+     "au": "2/sk/a431fc6952.mp3"
+    },
+    {
+     "zh": "我要喝水。",
+     "py": "Wǒ yào hē shuǐ.",
+     "vi": "Mình muốn uống nước.",
+     "au": "2/sk/dab27761cd.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "写字 — 看书",
+    "xiězì — kàn shū",
+    "Mở rộng: con muốn làm gì?"
+   ],
+   "w": [
+    "xie",
+    "kanshu"
+   ],
+   "n": 2
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你要做什么？",
+    "",
+    "Chọn việc con muốn làm"
+   ],
+   "q": {
+    "zh": "你要做什么？",
+    "py": "Nǐ yào zuò shénme?",
+    "vi": "Con muốn làm gì?",
+    "au": "2/s/2-26_03.mp3"
+   },
+   "o": [
+    {
+     "img": "kanshu",
+     "s": {
+      "zh": "我要看书。",
+      "py": "Wǒ yào kàn shū.",
+      "vi": "Con muốn đọc sách.",
+      "au": "2/sk/6babcdcfa7.mp3"
+     }
+    },
+    {
+     "img": "xie",
+     "s": {
+      "zh": "我要写字。",
+      "py": "Wǒ yào xiězì.",
+      "vi": "Con muốn viết chữ.",
+      "au": "2/sk/650dd0841c.mp3"
+     }
+    },
+    {
+     "img": "shuijiao",
+     "s": {
+      "zh": "我要睡觉。",
+      "py": "Wǒ yào shuì jiào.",
+      "vi": "Con muốn đi ngủ.",
+      "au": "2/sk/34ae758a2d.mp3"
+     }
+    },
+    {
+     "img": "dangao",
+     "s": {
+      "zh": "我要吃蛋糕。",
+      "py": "Wǒ yào chī dàngāo.",
+      "vi": "Con muốn ăn bánh ga-tô.",
+      "au": "2/sk/d3a093e05f.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我要＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "2-bk2",
+   "o": [
+    {
+     "zh": "妈妈，今天晚上我可以不睡觉吗？",
+     "py": "Māma, jīntiān wǎnshang wǒ kěyǐ bú shuì jiào ma?",
+     "vi": "Mẹ ơi, tối nay con không ngủ được không?",
+     "au": "2/s/2-20_53.mp3"
+    },
+    {
+     "zh": "你要做什么？",
+     "py": "Nǐ yào zuò shénme?",
+     "vi": "Con muốn làm gì?",
+     "au": "2/s/2-26_03.mp3"
+    },
+    {
+     "zh": "我要看小鱼几点睡觉。",
+     "py": "Wǒ yào kàn xiǎo yú jǐ diǎn shuì jiào.",
+     "vi": "Con muốn xem cá con mấy giờ đi ngủ.",
+     "au": "2/s/2-28_84.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "2/s/2-20_53.mp3",
+    "2/s/2-26_03.mp3",
+    "2/s/2-28_84.mp3"
+   ],
+   "s": {
+    "zh": "他要看什么？",
+    "py": "Tā yào kàn shénme?",
+    "vi": "Bạn ấy muốn xem gì?",
+    "au": "2/sk/dcc494d1ff.mp3"
+   },
+   "opts": [
+    "1:mao",
+    "1:yu",
+    "1:niao"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "qichuang",
+    "yao",
+    "ne",
+    "shuijiao",
+    "dao",
+    "wanshang"
+   ],
+   "n": 3
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "你早上几点起床？",
+      "py": "Nǐ zǎoshang jǐ diǎn qǐ chuáng?",
+      "vi": "Buổi sáng bạn dậy lúc mấy giờ?",
+      "au": "2/s/2-3_08.mp3"
+     },
+     {
+      "zh": "七点。",
+      "py": "Qī diǎn.",
+      "vi": "7 giờ.",
+      "au": "2/sk/43e0fa623b.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你要吃什么？",
+      "py": "Nǐ yào chī shénme?",
+      "vi": "Bạn muốn ăn gì?",
+      "au": "2/sk/f0f0d4f065.mp3"
+     },
+     {
+      "zh": "我要吃米饭。",
+      "py": "Wǒ yào chī mǐfàn.",
+      "vi": "Mình muốn ăn cơm.",
+      "au": "2/sk/3c55bdaf31.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "我爱喝牛奶，你呢？",
+      "py": "Wǒ ài hē niúnǎi, nǐ ne?",
+      "vi": "Mình thích uống sữa, còn bạn?",
+      "au": "2/sk/2519a0e890.mp3"
+     },
+     {
+      "zh": "我爱喝水。",
+      "py": "Wǒ ài hē shuǐ.",
+      "vi": "Mình thích uống nước.",
+      "au": "2/sk/0f6c0cf8f8.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "你怎么不起床？",
+    "Nǐ zěnme bù qǐ chuáng?",
+    "Truyện nhỏ: Sao bạn không dậy?"
+   ],
+   "o": [
+    [
+     "2-tr1",
+     {
+      "zh": "妈妈，我要和朋友们出去玩！\n去吧。",
+      "py": "Māma, wǒ yào hé péngyoumen chūqu wán!\nQù ba.",
+      "vi": "Mẹ ơi, con muốn ra ngoài chơi với các bạn!\nCon đi đi.",
+      "au": "2/s/4-6_39.mp3"
+     }
+    ],
+    [
+     "2-tr2",
+     {
+      "zh": "你们在哪儿？快出来玩吧！",
+      "py": "Nǐmen zài nǎr? Kuài chūlai wán ba!",
+      "vi": "Các bạn ở đâu? Mau ra chơi đi!",
+      "au": "2/s/4-13_09.mp3"
+     }
+    ],
+    [
+     "2-tr3",
+     {
+      "zh": "大熊哥哥，你今天怎么不起床？",
+      "py": "Dà xióng gēge, nǐ jīntiān zěnme bù qǐ chuáng?",
+      "vi": "Anh Gấu ơi, sao hôm nay anh không dậy?",
+      "au": "2/s/4-17_85.mp3"
+     }
+    ],
+    [
+     "2-tr4",
+     {
+      "zh": "青蛙弟弟，你今天怎么不起床？",
+      "py": "Qīngwā dìdi, nǐ jīntiān zěnme bù qǐ chuáng?",
+      "vi": "Em Ếch ơi, sao hôm nay em không dậy?",
+      "au": "2/s/4-23_18.mp3"
+     }
+    ],
+    [
+     "2-tr5",
+     {
+      "zh": "它们今天怎么都不起床？\n冬天它们每天睡觉，不起床。",
+      "py": "Tāmen jīntiān zěnme dōu bù qǐ chuáng?\nDōngtiān tāmen měi tiān shuì jiào, bù qǐ chuáng.",
+      "vi": "Sao hôm nay các bạn ấy đều không dậy?\nMùa đông ngày nào các bạn ấy cũng ngủ, không dậy.",
+      "au": "2/s/4-28_91.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "loi",
+   "t": [
+    "快快起床",
+    "",
+    "Đọc theo nhịp"
+   ],
+   "au": "2/s/ve.mp3",
+   "o": [
+    [
+     "2-day",
+     "快快起床，快快起床，七点啦，七点啦。",
+     "Kuài kuài qǐ chuáng, kuài kuài qǐ chuáng, qī diǎn la, qī diǎn la.",
+     "Mau dậy thôi, mau dậy thôi, 7 giờ rồi."
+    ],
+    [
+     "2-sang",
+     "太阳已经很高，太阳已经很高。快起床，快起床！",
+     "Tàiyáng yǐjīng hěn gāo, tàiyáng yǐjīng hěn gāo. Kuài qǐ chuáng, kuài qǐ chuáng!",
+     "Mặt trời lên cao rồi. Mau dậy, mau dậy!"
+    ],
+    [
+     "2-ngu",
+     "快快睡觉，快快睡觉，九点啦，九点啦。",
+     "Kuài kuài shuì jiào, kuài kuài shuì jiào, jiǔ diǎn la, jiǔ diǎn la.",
+     "Mau ngủ thôi, mau ngủ thôi, 9 giờ rồi."
+    ],
+    [
+     "2-toi",
+     "月亮已经很高，月亮已经很高。快睡觉，快睡觉！",
+     "Yuèliang yǐjīng hěn gāo, yuèliang yǐjīng hěn gāo. Kuài shuì jiào, kuài shuì jiào!",
+     "Mặt trăng lên cao rồi. Mau ngủ, mau ngủ!"
+    ]
+   ]
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "你",
+      "早上",
+      "几点",
+      "起床？"
+     ],
+     "s": {
+      "zh": "你早上几点起床？",
+      "py": "Nǐ zǎoshang jǐ diǎn qǐ chuáng?",
+      "vi": "Buổi sáng bạn dậy lúc mấy giờ?",
+      "au": "2/s/2-3_08.mp3"
+     }
+    },
+    {
+     "t": [
+      "我",
+      "晚上",
+      "九点",
+      "睡觉。"
+     ],
+     "s": {
+      "zh": "我晚上九点睡觉。",
+      "py": "Wǒ wǎnshang jiǔ diǎn shuì jiào.",
+      "vi": "Buổi tối mình ngủ lúc 9 giờ.",
+      "au": "2/sk/0ebf02b49f.mp3"
+     }
+    },
+    {
+     "t": [
+      "你",
+      "要",
+      "做",
+      "什么？"
+     ],
+     "s": {
+      "zh": "你要做什么？",
+      "py": "Nǐ yào zuò shénme?",
+      "vi": "Con muốn làm gì?",
+      "au": "2/s/2-26_03.mp3"
+     }
+    },
+    {
+     "t": [
+      "我",
+      "要",
+      "吃",
+      "蛋糕。"
+     ],
+     "s": {
+      "zh": "我要吃蛋糕。",
+      "py": "Wǒ yào chī dàngāo.",
+      "vi": "Mình muốn ăn bánh ga-tô.",
+      "au": "2/sk/d3a093e05f.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "qichuang",
+    "shuijiao",
+    "wanshang",
+    "dao",
+    "ne",
+    "yao"
+   ],
+   "n": 3,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "chem",
+  "the",
+  "cau",
+  "nha"
+ ],
+ "tv": [
+  "qichuang",
+  "shuijiao",
+  "zaoshang",
+  "wanshang",
+  "dao",
+  "ne",
+  "yao",
+  "keyi",
+  "zuo",
+  "shuohua",
+  "dian",
+  "jintian",
+  "mingtian",
+  "kanshu",
+  "zhongwu",
+  "xie"
+ ],
+ "noun": [
+  "qichuang",
+  "shuijiao",
+  "wanshang",
+  "zhongwu",
+  "kanshu",
+  "xie",
+  "zuo",
+  "shuohua",
+  "duibuqi",
+  "dangao",
+  "niunai",
+  "yu",
+  "mao",
+  "xuexiao"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "你",
+    "早上",
+    "几点",
+    "起床？"
+   ],
+   "s": {
+    "zh": "你早上几点起床？",
+    "py": "Nǐ zǎoshang jǐ diǎn qǐ chuáng?",
+    "vi": "Buổi sáng bạn dậy lúc mấy giờ?",
+    "au": "2/s/2-3_08.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "晚上",
+    "九点",
+    "睡觉。"
+   ],
+   "s": {
+    "zh": "我晚上九点睡觉。",
+    "py": "Wǒ wǎnshang jiǔ diǎn shuì jiào.",
+    "vi": "Buổi tối mình ngủ lúc 9 giờ.",
+    "au": "2/sk/0ebf02b49f.mp3"
+   }
+  },
+  {
+   "t": [
+    "你",
+    "要",
+    "做",
+    "什么？"
+   ],
+   "s": {
+    "zh": "你要做什么？",
+    "py": "Nǐ yào zuò shénme?",
+    "vi": "Con muốn làm gì?",
+    "au": "2/s/2-26_03.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "要",
+    "吃",
+    "蛋糕。"
+   ],
+   "s": {
+    "zh": "我要吃蛋糕。",
+    "py": "Wǒ yào chī dàngāo.",
+    "vi": "Mình muốn ăn bánh ga-tô.",
+    "au": "2/sk/d3a093e05f.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "七点",
+    "起床，",
+    "你呢？"
+   ],
+   "s": {
+    "zh": "我七点起床，你呢？",
+    "py": "Wǒ qī diǎn qǐ chuáng, nǐ ne?",
+    "vi": "Mình dậy lúc 7 giờ, còn bạn?",
+    "au": "2/sk/e6401aea8a.mp3"
+   }
+  },
+  {
+   "t": [
+    "星期天",
+    "我",
+    "去",
+    "商店。"
+   ],
+   "s": {
+    "zh": "星期天我去商店。",
+    "py": "Xīngqītiān wǒ qù shāngdiàn.",
+    "vi": "Chủ nhật mình đi cửa hàng.",
+    "au": "2/sk/bf5e49a2b4.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "zaoshang",
+    "wanshang",
+    "zhongwu",
+    "yu"
+   ],
+   3
+  ],
+  [
+   [
+    "qichuang",
+    "mao",
+    "shuijiao",
+    "kanshu"
+   ],
+   1
+  ],
+  [
+   [
+    "mifan",
+    "dangao",
+    "mian",
+    "x1"
+   ],
+   3
+  ],
+  [
+   [
+    "x1",
+    "x5",
+    "ne",
+    "x7"
+   ],
+   2
+  ]
+ ],
+ "viet": [
+  "早",
+  "上",
+  "晚"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "晚上",
+    "py": "wǎnshang",
+    "vi": "buổi tối",
+    "au": "w/wanshang.mp3"
+   },
+   "img": "2-toi",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "到",
+    "py": "dào",
+    "vi": "đến, tới",
+    "au": "w/dao.mp3"
+   },
+   "img": "1-xinloi",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我九点睡觉。",
+    "py": "Wǒ jiǔ diǎn shuì jiào.",
+    "vi": "Mình đi ngủ lúc 9 giờ.",
+    "au": "2/sk/74145d79bc.mp3"
+   },
+   "img": "2-ngu",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "三点到五点",
+    "py": "Sān diǎn dào wǔ diǎn",
+    "vi": "từ 3 giờ đến 5 giờ",
+    "au": "2/sk/dcb3b1d536.mp3"
+   },
+   "img": "2-viet",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你几点睡觉？\n我九点睡觉。",
+    "py": "Nǐ jǐ diǎn shuì jiào?\nWǒ jiǔ diǎn shuì jiào.",
+    "vi": "Bạn ngủ lúc mấy giờ?\nMình ngủ lúc 9 giờ.",
+    "au": "2/sk/46c0ab8072.mp3"
+   },
+   "opts": [
+    "~7:00",
+    "~9:00",
+    "~10:00"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你要喝什么？\n我要喝牛奶。",
+    "py": "Nǐ yào hē shénme?\nWǒ yào hē niúnǎi.",
+    "vi": "Bạn muốn uống gì?\nMình muốn uống sữa.",
+    "au": "2/sk/dec5e5ea61.mp3"
+   },
+   "opts": [
+    "1:niunai",
+    "1:shui",
+    "1:dangao"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你要做什么？\n我要看书。",
+    "py": "Nǐ yào zuò shénme?\nWǒ yào kàn shū.",
+    "vi": "Con muốn làm gì?\nCon muốn đọc sách.",
+    "au": "2/sk/ecc9798b11.mp3"
+   },
+   "opts": [
+    "2-viet",
+    "2-ngu",
+    "2-docsach"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "今天星期几？\n今天星期六。",
+    "py": "Jīntiān xīngqī jǐ?\nJīntiān Xīngqīliù.",
+    "vi": "Hôm nay thứ mấy?\nHôm nay thứ Bảy.",
+    "au": "2/sk/055de08ee1.mp3"
+   },
+   "opts": [
+    "@五",
+    "@六",
+    "@天"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "你早上几点起床？",
+    "py": "Nǐ zǎoshang jǐ diǎn qǐ chuáng?",
+    "vi": "Buổi sáng bạn dậy lúc mấy giờ?",
+    "au": "2/s/2-3_08.mp3"
+   },
+   "img": "2-day"
+  },
+  {
+   "s": {
+    "zh": "星期一到星期五我七点起床。",
+    "py": "Xīngqīyī dào Xīngqīwǔ wǒ qī diǎn qǐ chuáng.",
+    "vi": "Từ thứ Hai đến thứ Sáu mình dậy lúc 7 giờ.",
+    "au": "2/s/2-6_23.mp3"
+   },
+   "img": "~7:00"
+  },
+  {
+   "s": {
+    "zh": "我九点睡觉。",
+    "py": "Wǒ jiǔ diǎn shuì jiào.",
+    "vi": "Mình đi ngủ lúc 9 giờ.",
+    "au": "2/sk/74145d79bc.mp3"
+   },
+   "img": "2-ngu"
+  },
+  {
+   "s": {
+    "zh": "你要做什么？",
+    "py": "Nǐ yào zuò shénme?",
+    "vi": "Con muốn làm gì?",
+    "au": "2/s/2-26_03.mp3"
+   },
+   "img": "2-muon"
+  },
+  {
+   "s": {
+    "zh": "我要看小鱼几点睡觉。",
+    "py": "Wǒ yào kàn xiǎo yú jǐ diǎn shuì jiào.",
+    "vi": "Con muốn xem cá con mấy giờ đi ngủ.",
+    "au": "2/s/2-28_84.mp3"
+   },
+   "img": "1:yu"
+  },
+  {
+   "s": {
+    "zh": "我七点起床，你呢？",
+    "py": "Wǒ qī diǎn qǐ chuáng, nǐ ne?",
+    "vi": "Mình dậy lúc 7 giờ, còn bạn?",
+    "au": "2/sk/e6401aea8a.mp3"
+   },
+   "img": "2-ne"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "你早上几点起床？",
+    "py": "Nǐ zǎoshang jǐ diǎn qǐ chuáng?",
+    "vi": "Buổi sáng bạn dậy lúc mấy giờ?",
+    "au": "2/s/2-3_08.mp3"
+   },
+   "a": {
+    "zh": "我早上六点起床。",
+    "py": "Wǒ zǎoshang liù diǎn qǐ chuáng.",
+    "vi": "Mình dậy lúc 6 giờ sáng.",
+    "au": "2/sk/4ed0aa7375.mp3"
+   },
+   "keys": "点",
+   "img": "2-day"
+  },
+  {
+   "q": {
+    "zh": "你晚上几点睡觉？",
+    "py": "Nǐ wǎnshang jǐ diǎn shuì jiào?",
+    "vi": "Buổi tối bạn ngủ lúc mấy giờ?",
+    "au": "2/sk/535dae1b21.mp3"
+   },
+   "a": {
+    "zh": "我九点睡觉。",
+    "py": "Wǒ jiǔ diǎn shuì jiào.",
+    "vi": "Mình đi ngủ lúc 9 giờ.",
+    "au": "2/sk/74145d79bc.mp3"
+   },
+   "keys": "点",
+   "img": "2-ngu"
+  },
+  {
+   "q": {
+    "zh": "你要吃什么？",
+    "py": "Nǐ yào chī shénme?",
+    "vi": "Bạn muốn ăn gì?",
+    "au": "2/sk/300a2f24d5.mp3"
+   },
+   "a": {
+    "zh": "我要吃蛋糕。",
+    "py": "Wǒ yào chī dàngāo.",
+    "vi": "Mình muốn ăn bánh ga-tô.",
+    "au": "2/sk/d3a093e05f.mp3"
+   },
+   "keys": "吃",
+   "img": "2-muon"
+  },
+  {
+   "q": {
+    "zh": "今天星期几？",
+    "py": "Jīntiān xīngqī jǐ?",
+    "vi": "Hôm nay thứ mấy?",
+    "au": "2/sk/5262fb92ee.mp3"
+   },
+   "a": {
+    "zh": "今天星期五。",
+    "py": "Jīntiān Xīngqīwǔ.",
+    "vi": "Hôm nay thứ Sáu.",
+    "au": "2/sk/488ac48034.mp3"
+   },
+   "keys": "星期",
+   "img": ""
+  },
+  {
+   "q": {
+    "zh": "我爱喝牛奶，你呢？",
+    "py": "Wǒ ài hē niúnǎi, nǐ ne?",
+    "vi": "Mình thích uống sữa, còn bạn?",
+    "au": "2/sk/f917367a3d.mp3"
+   },
+   "a": {
+    "zh": "我爱喝水。",
+    "py": "Wǒ ài hē shuǐ.",
+    "vi": "Mình thích uống nước.",
+    "au": "2/sk/0f6c0cf8f8.mp3"
+   },
+   "keys": "喝|也",
+   "img": "1:niunai"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你明天几点去学校？\n九点。",
+      "py": "Nǐ míngtiān jǐ diǎn qù xuéxiào?\nJiǔ diǎn.",
+      "vi": "Mai con mấy giờ đến trường?\n9 giờ.",
+      "au": "2/s/5-7_05.mp3"
+     },
+     "opts": [
+      "~6:00",
+      "~9:00",
+      "~12:00"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "今天晚上我们吃什么？\n吃米饭，可以吗？",
+      "py": "Jīntiān wǎnshang wǒmen chī shénme?\nChī mǐfàn, kěyǐ ma?",
+      "vi": "Tối nay mình ăn gì?\nĂn cơm, được không?",
+      "au": "2/s/5-15_96.mp3"
+     },
+     "opts": [
+      "2-t2a",
+      "2-t2b",
+      "2-t2c"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "再见！\n再见！我们星期四见。",
+      "py": "Zàijiàn!\nZàijiàn! Wǒmen Xīngqīsì jiàn.",
+      "vi": "Tạm biệt!\nTạm biệt! Thứ Năm mình gặp nhé.",
+      "au": "2/s/5-24_78.mp3"
+     },
+     "opts": [
+      "2-t3a",
+      "2-t3b",
+      "2-t3c"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "爸爸，星期一我可以不去学校吗？\n不可以。",
+      "py": "Bàba, Xīngqīyī wǒ kěyǐ bú qù xuéxiào ma?\nBù kěyǐ.",
+      "vi": "Bố ơi, thứ Hai con không đi học được không?\nKhông được.",
+      "au": "2/s/5-32_60.mp3"
+     },
+     "opts": [
+      "2-t4a",
+      "2-t4b",
+      "2-t4c"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你早上吃什么？\n我吃面条。",
+      "py": "Nǐ zǎoshang chī shénme?\nWǒ chī miàntiáo.",
+      "vi": "Buổi sáng bạn ăn gì?\nMình ăn mì.",
+      "au": "2/sk/a3783344c1.mp3"
+     },
+     "opts": [
+      "1:mian",
+      "1:mifan",
+      "1:dangao"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "现在几点？\n七点，请起床！",
+      "py": "Xiànzài jǐ diǎn?\nQī diǎn, qǐng qǐ chuáng!",
+      "vi": "Bây giờ mấy giờ?\n7 giờ, mời con dậy!",
+      "au": "2/sk/d9db3a3e78.mp3"
+     },
+     "opts": [
+      "~9:00",
+      "~12:00",
+      "~7:00"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "妹妹在睡觉，请不要说话。",
+      "py": "Mèimei zài shuì jiào, qǐng bú yào shuōhuà.",
+      "vi": "Em gái đang ngủ, xin đừng nói chuyện.",
+      "au": "2/sk/062da68490.mp3"
+     },
+     "opts": [
+      "2-day",
+      "2-ngu",
+      "2-docsach"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "呢",
+      "py": "ne",
+      "vi": "…thì sao?"
+     },
+     "img": "2-ne",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "要",
+      "py": "yào",
+      "vi": "muốn"
+     },
+     "img": "2-toi",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "我要写字。",
+      "py": "Wǒ yào xiězì.",
+      "vi": "Con muốn viết chữ."
+     },
+     "img": "2-ne",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "我爱喝牛奶，你呢？",
+      "py": "Wǒ ài hē niúnǎi, nǐ ne?",
+      "vi": "Mình thích uống sữa, còn bạn?"
+     },
+     "img": "2-ne",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn tranh",
+   "vi": "doctranh",
+   "items": [
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "我晚上九点睡觉，你呢？\n我十点多睡觉。",
+      "py": "Wǒ wǎnshang jiǔ diǎn shuì jiào, nǐ ne?\nWǒ shí diǎn duō shuì jiào.",
+      "vi": "Buổi tối mình ngủ lúc 9 giờ, còn bạn?\nHơn 10 giờ mình ngủ."
+     },
+     "opts": [
+      "2-dA",
+      "2-dB",
+      "2-dC",
+      "2-dD"
+     ],
+     "ok": 3
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "你要吃苹果吗？\n不吃，谢谢！",
+      "py": "Nǐ yào chī píngguǒ ma?\nBù chī, xièxie!",
+      "vi": "Bạn muốn ăn táo không?\nMình không ăn, cảm ơn!"
+     },
+     "opts": [
+      "2-dA",
+      "2-dB",
+      "2-dC",
+      "2-dD"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "你早上几点起床？\n七点。",
+      "py": "Nǐ zǎoshang jǐ diǎn qǐ chuáng?\nQī diǎn.",
+      "vi": "Buổi sáng bạn dậy lúc mấy giờ?\n7 giờ."
+     },
+     "opts": [
+      "2-dA",
+      "2-dB",
+      "2-dC",
+      "2-dD"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "你星期几去中国？\n星期二。",
+      "py": "Nǐ xīngqī jǐ qù Zhōngguó?\nXīngqī'èr.",
+      "vi": "Thứ mấy bạn đi Trung Quốc?\nThứ Ba."
+     },
+     "opts": [
+      "2-dA",
+      "2-dB",
+      "2-dC",
+      "2-dD"
+     ],
+     "ok": 2
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "lohinh",
+   "dapnhanh"
+  ],
+  "hop": [
+   {
+    "k": "Nhìn đồng hồ, trả lời",
+    "img": "~7:00",
+    "q": "你几点起床？",
+    "qp": "Nǐ jǐ diǎn qǐ chuáng?",
+    "a": "我七点起床。",
+    "ap": "Wǒ qī diǎn qǐ chuáng."
+   },
+   {
+    "k": "Hỏi bạn một câu",
+    "q": "Dùng từ 呢",
+    "a": "我爱喝水，你呢？",
+    "ap": "Wǒ ài hē shuǐ, nǐ ne?"
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "img": "2-ngu",
+    "q": "Em gái đang ngủ.",
+    "a": "妹妹在睡觉。",
+    "ap": "Mèimei zài shuì jiào."
+   },
+   {
+    "k": "Nói lễ phép",
+    "img": "2-bai1",
+    "q": "Xin phép ngồi vào ghế",
+    "a": "我可以坐这儿吗？",
+    "ap": "Wǒ kěyǐ zuò zhèr ma?"
+   }
+  ],
+  "matthan": {
+   "w": [
+    "dangao",
+    "niunai",
+    "mifan",
+    "pingguo"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 2 – Bài 2 và Bài test 2, quay video đọc hai bài khóa rồi nộp lên Google Classroom.",
+ "houses": [
+  [
+   "早上",
+   "zǎoshang",
+   "Buổi sáng"
+  ],
+  [
+   "晚上",
+   "wǎnshang",
+   "Buổi tối"
+  ],
+  [
+   "吃喝",
+   "chī hē",
+   "Đồ ăn, đồ uống"
+  ],
+  [
+   "动物",
+   "dòngwù",
+   "Con vật"
+  ]
+ ],
+ "sort": [
+  [
+   "qichuang",
+   0
+  ],
+  [
+   "shuijiao",
+   1
+  ],
+  [
+   "mifan",
+   2
+  ],
+  [
+   "niunai",
+   2
+  ],
+  [
+   "dangao",
+   2
+  ],
+  [
+   "mian",
+   2
+  ],
+  [
+   "mao",
+   3
+  ],
+  [
+   "gou",
+   3
+  ],
+  [
+   "yu",
+   3
+  ],
+  [
+   "niao",
+   3
+  ]
+ ]
+}

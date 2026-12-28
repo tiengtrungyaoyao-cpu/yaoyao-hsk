@@ -1,0 +1,1574 @@
+{
+ "title": "书包里有两本书。",
+ "vi": "Bài 4 · Trong cặp có hai quyển sách.",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "书包里有两本书。",
+   "py": "Shūbāo lǐ yǒu liǎng běn shū.",
+   "vi": "Trong cặp có hai quyển sách.",
+   "so": "第四课",
+   "img": "4-bk1"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "4-mau",
+     "Hỏi và nói màu sắc"
+    ],
+    [
+     "4-haimeo",
+     "Đếm: 一只猫, 两本书"
+    ],
+    [
+     "4-ten",
+     "Giới thiệu tên bạn mèo"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "3-cap",
+     "q": {
+      "zh": "你的书包在哪儿？",
+      "py": "Nǐ de shūbāo zài nǎr?",
+      "vi": "Cặp của chị ở đâu?",
+      "au": "4/sk/1fde59b47f.mp3"
+     },
+     "a": {
+      "zh": "在桌子上。",
+      "py": "Zài zhuōzi shang.",
+      "vi": "Ở trên bàn.",
+      "au": "4/sk/c111f83371.mp3"
+     }
+    },
+    {
+     "img": "3-trong",
+     "q": {
+      "zh": "小猫在哪儿？",
+      "py": "Xiǎo māo zài nǎr?",
+      "vi": "Mèo con ở đâu?",
+      "au": "4/sk/f11cb4a337.mp3"
+     },
+     "a": {
+      "zh": "小猫在里面。",
+      "py": "Xiǎo māo zài lǐmian.",
+      "vi": "Mèo con ở bên trong.",
+      "au": "4/sk/8bc1c09d99.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "hongse",
+    "huangse",
+    "lvse",
+    "shubao",
+    "shu",
+    "mao"
+   ],
+   "n": 6
+  },
+  {
+   "k": "tu",
+   "w": "hongse",
+   "vd": [
+    {
+     "zh": "我喜欢红色。",
+     "py": "Wǒ xǐhuan hóngsè.",
+     "vi": "Mình thích màu đỏ.",
+     "au": "4/sk/6f5bab51e3.mp3"
+    },
+    {
+     "zh": "苹果是红色的。",
+     "py": "Píngguǒ shì hóngsè de.",
+     "vi": "Quả táo màu đỏ.",
+     "au": "4/sk/f3017c12d9.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "huangse",
+   "vd": [
+    {
+     "zh": "小鸟是黄色的。",
+     "py": "Xiǎo niǎo shì huángsè de.",
+     "vi": "Chim nhỏ màu vàng.",
+     "au": "4/sk/76b281a168.mp3"
+    },
+    {
+     "zh": "她的头发是黄色的。",
+     "py": "Tā de tóufa shì huángsè de.",
+     "vi": "Tóc bạn ấy màu vàng.",
+     "au": "4/sk/34dc6d6792.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "lvse",
+   "vd": [
+    {
+     "zh": "这是绿色的铅笔。",
+     "py": "Zhè shì lǜsè de qiānbǐ.",
+     "vi": "Đây là bút chì màu xanh lá.",
+     "au": "4/sk/38e8a1e0ed.mp3"
+    },
+    {
+     "zh": "我要绿色的。",
+     "py": "Wǒ yào lǜsè de.",
+     "vi": "Mình muốn cái màu xanh lá.",
+     "au": "4/sk/3d4db9ea2f.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "蓝色 黑色 白色",
+    "",
+    "Mở rộng: thêm ba màu nữa"
+   ],
+   "w": [
+    "lanse",
+    "heise",
+    "baise"
+   ],
+   "n": 3
+  },
+  {
+   "k": "tu",
+   "w": "zhi",
+   "vd": [
+    {
+     "zh": "我有一只小狗。",
+     "py": "Wǒ yǒu yì zhī xiǎo gǒu.",
+     "vi": "Mình có một con chó con.",
+     "au": "4/sk/4ca822128c.mp3"
+    },
+    {
+     "zh": "这儿有三只小鸟。",
+     "py": "Zhèr yǒu sān zhī xiǎo niǎo.",
+     "vi": "Ở đây có ba con chim nhỏ.",
+     "au": "4/sk/4b9b4b2eb8.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "mingzi",
+   "vd": [
+    {
+     "zh": "你叫什么名字？",
+     "py": "Nǐ jiào shénme míngzi?",
+     "vi": "Bạn tên là gì?",
+     "au": "4/sk/3523f99ca2.mp3"
+    },
+    {
+     "zh": "小猫的名字叫月月。",
+     "py": "Xiǎo māo de míngzi jiào Yuèyue.",
+     "vi": "Mèo con tên là Nguyệt Nguyệt.",
+     "au": "4/sk/47f36ac55f.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "piaoliang",
+   "vd": [
+    {
+     "zh": "姐姐真漂亮！",
+     "py": "Jiějie zhēn piàoliang!",
+     "vi": "Chị xinh thật!",
+     "au": "4/sk/f3dc31db1d.mp3"
+    },
+    {
+     "zh": "你的书包很漂亮。",
+     "py": "Nǐ de shūbāo hěn piàoliang.",
+     "vi": "Cặp của bạn rất đẹp.",
+     "au": "4/sk/007a935b45.mp3"
+    }
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "4-bk1",
+   "o": [
+    {
+     "zh": "我有一只猫，名字叫豆豆。",
+     "py": "Wǒ yǒu yì zhī māo, míngzi jiào Dòudou.",
+     "vi": "Mình có một con mèo, tên là Đậu Đậu.",
+     "au": "4/s/2-3_09.mp3"
+    },
+    {
+     "zh": "豆豆的眼睛很漂亮，",
+     "py": "Dòudou de yǎnjing hěn piàoliang,",
+     "vi": "Mắt của Đậu Đậu rất đẹp,",
+     "au": "4/s/2-7_44.mp3"
+    },
+    {
+     "zh": "一只是绿色的，一只是黄色的。",
+     "py": "Yì zhī shì lǜsè de, yì zhī shì huángsè de.",
+     "vi": "một bên màu xanh lá, một bên màu vàng.",
+     "au": "4/s/2-11_00.mp3"
+    },
+    {
+     "zh": "豆豆很喜欢吃鱼。",
+     "py": "Dòudou hěn xǐhuan chī yú.",
+     "vi": "Đậu Đậu rất thích ăn cá.",
+     "au": "4/s/2-16_90.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "4/s/2-3_09.mp3",
+    "4/s/2-7_44.mp3",
+    "4/s/2-11_00.mp3",
+    "4/s/2-16_90.mp3"
+   ],
+   "s": {
+    "zh": "豆豆喜欢吃什么？",
+    "py": "Dòudou xǐhuan chī shénme?",
+    "vi": "Đậu Đậu thích ăn gì?",
+    "au": "4/sk/dd0d6389d5.mp3"
+   },
+   "opts": [
+    "1:pingguo",
+    "1:mifan",
+    "1:yu"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "tu",
+   "w": "yanse",
+   "vd": [
+    {
+     "zh": "你喜欢什么颜色？",
+     "py": "Nǐ xǐhuan shénme yánsè?",
+     "vi": "Bạn thích màu gì?",
+     "au": "4/sk/93f8f3cecf.mp3"
+    },
+    {
+     "zh": "这是什么颜色？",
+     "py": "Zhè shì shénme yánsè?",
+     "vi": "Đây là màu gì?",
+     "au": "4/sk/825e4f7058.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "是什么颜色的？",
+    "",
+    "Nhìn màu rồi nói cả câu"
+   ],
+   "q": {
+    "zh": "你的书包是什么颜色的？",
+    "py": "Nǐ de shūbāo shì shénme yánsè de?",
+    "vi": "Cặp của cháu màu gì?",
+    "au": "4/s/2-21_35.mp3"
+   },
+   "o": [
+    {
+     "img": "hongse",
+     "s": {
+      "zh": "我的书包是红色的。",
+      "py": "Wǒ de shūbāo shì hóngsè de.",
+      "vi": "Cặp của mình màu đỏ.",
+      "au": "4/sk/344bfc5a62.mp3"
+     }
+    },
+    {
+     "img": "huangse",
+     "s": {
+      "zh": "我的书包是黄色的。",
+      "py": "Wǒ de shūbāo shì huángsè de.",
+      "vi": "Cặp của mình màu vàng.",
+      "au": "4/sk/274ff1ccba.mp3"
+     }
+    },
+    {
+     "img": "lvse",
+     "s": {
+      "zh": "我的书包是绿色的。",
+      "py": "Wǒ de shūbāo shì lǜsè de.",
+      "vi": "Cặp của mình màu xanh lá.",
+      "au": "4/sk/201e5ea0f7.mp3"
+     }
+    },
+    {
+     "img": "lanse",
+     "s": {
+      "zh": "我的书包是蓝色的。",
+      "py": "Wǒ de shūbāo shì lánsè de.",
+      "vi": "Cặp của mình màu xanh dương.",
+      "au": "4/sk/548c38b81c.mp3"
+     }
+    },
+    {
+     "img": "heise",
+     "s": {
+      "zh": "我的书包是黑色的。",
+      "py": "Wǒ de shūbāo shì hēisè de.",
+      "vi": "Cặp của mình màu đen.",
+      "au": "4/sk/131eb49b57.mp3"
+     }
+    },
+    {
+     "img": "baise",
+     "s": {
+      "zh": "我的书包是白色的。",
+      "py": "Wǒ de shūbāo shì báisè de.",
+      "vi": "Cặp của mình màu trắng.",
+      "au": "4/sk/dfe1d45883.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我的书包是＿＿的。",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "liang",
+   "vd": [
+    {
+     "zh": "我吃两个苹果。",
+     "py": "Wǒ chī liǎng ge píngguǒ.",
+     "vi": "Mình ăn hai quả táo.",
+     "au": "4/sk/0807eea1a3.mp3"
+    },
+    {
+     "zh": "我有两只猫。",
+     "py": "Wǒ yǒu liǎng zhī māo.",
+     "vi": "Mình có hai con mèo.",
+     "au": "4/sk/089171a9f6.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "ben",
+   "vd": [
+    {
+     "zh": "这儿有三本书。",
+     "py": "Zhèr yǒu sān běn shū.",
+     "vi": "Ở đây có ba quyển sách.",
+     "au": "4/sk/9b1813783d.mp3"
+    },
+    {
+     "zh": "我有两本书。",
+     "py": "Wǒ yǒu liǎng běn shū.",
+     "vi": "Mình có hai quyển sách.",
+     "au": "4/sk/508ce5324a.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "有几……？",
+    "",
+    "Đếm rồi nói cả câu"
+   ],
+   "q": {
+    "zh": "房间里有什么？",
+    "py": "Fángjiān lǐ yǒu shénme?",
+    "vi": "Trong phòng có gì?",
+    "au": "4/sk/1127566e8a.mp3"
+   },
+   "o": [
+    {
+     "img": "4-haimeo",
+     "s": {
+      "zh": "房间里有两只猫。",
+      "py": "Fángjiān lǐ yǒu liǎng zhī māo.",
+      "vi": "Trong phòng có hai con mèo.",
+      "au": "4/sk/975768b2c5.mp3"
+     }
+    },
+    {
+     "img": "ben",
+     "s": {
+      "zh": "房间里有两本书。",
+      "py": "Fángjiān lǐ yǒu liǎng běn shū.",
+      "vi": "Trong phòng có hai quyển sách.",
+      "au": "4/sk/60014fc5e2.mp3"
+     }
+    },
+    {
+     "img": "4-baichim",
+     "s": {
+      "zh": "房间里有三只鸟。",
+      "py": "Fángjiān lǐ yǒu sān zhī niǎo.",
+      "vi": "Trong phòng có ba con chim.",
+      "au": "4/sk/8eab3301c6.mp3"
+     }
+    },
+    {
+     "img": "4-haitao",
+     "s": {
+      "zh": "房间里有两个苹果。",
+      "py": "Fángjiān lǐ yǒu liǎng ge píngguǒ.",
+      "vi": "Trong phòng có hai quả táo.",
+      "au": "4/sk/aef4d56106.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "房间里有＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "4-bk2",
+   "o": [
+    {
+     "zh": "你的书包是什么颜色的？",
+     "py": "Nǐ de shūbāo shì shénme yánsè de?",
+     "vi": "Cặp của cháu màu gì?",
+     "au": "4/s/2-21_35.mp3"
+    },
+    {
+     "zh": "红色的。",
+     "py": "Hóngsè de.",
+     "vi": "Màu đỏ ạ.",
+     "au": "4/s/2-25_41.mp3"
+    },
+    {
+     "zh": "书包里有什么？",
+     "py": "Shūbāo lǐ yǒu shénme?",
+     "vi": "Trong cặp có gì?",
+     "au": "4/s/2-27_80.mp3"
+    },
+    {
+     "zh": "有两本书。",
+     "py": "Yǒu liǎng běn shū.",
+     "vi": "Có hai quyển sách ạ.",
+     "au": "4/s/2-30_92.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "4/s/2-21_35.mp3",
+    "4/s/2-25_41.mp3",
+    "4/s/2-27_80.mp3",
+    "4/s/2-30_92.mp3"
+   ],
+   "s": {
+    "zh": "书包是什么颜色的？",
+    "py": "Shūbāo shì shénme yánsè de?",
+    "vi": "Cái cặp màu gì?",
+    "au": "4/sk/1eef5e6e45.mp3"
+   },
+   "opts": [
+    "4-vang",
+    "4-do",
+    "4-xanhla"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "4/s/2-21_35.mp3",
+    "4/s/2-25_41.mp3",
+    "4/s/2-27_80.mp3",
+    "4/s/2-30_92.mp3"
+   ],
+   "s": {
+    "zh": "书包里有什么？",
+    "py": "Shūbāo lǐ yǒu shénme?",
+    "vi": "Trong cặp có gì?",
+    "au": "4/s/2-27_80.mp3"
+   },
+   "opts": [
+    "3-but",
+    "1:pingguo",
+    "4-quyen"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "zhi",
+    "mingzi",
+    "hongse",
+    "piaoliang",
+    "ben",
+    "liang",
+    "yanse",
+    "lvse",
+    "huangse"
+   ],
+   "n": 5
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "你的书包是什么颜色的？",
+      "py": "Nǐ de shūbāo shì shénme yánsè de?",
+      "vi": "Cặp của cháu màu gì?",
+      "au": "4/s/2-21_35.mp3"
+     },
+     {
+      "zh": "红色的。",
+      "py": "Hóngsè de.",
+      "vi": "Màu đỏ ạ.",
+      "au": "4/s/2-25_41.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "书包里有什么？",
+      "py": "Shūbāo lǐ yǒu shénme?",
+      "vi": "Trong cặp có gì?",
+      "au": "4/s/2-27_80.mp3"
+     },
+     {
+      "zh": "有两本书。",
+      "py": "Yǒu liǎng běn shū.",
+      "vi": "Có hai quyển sách ạ.",
+      "au": "4/s/2-30_92.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你叫什么名字？",
+      "py": "Nǐ jiào shénme míngzi?",
+      "vi": "Bạn tên là gì?",
+      "au": "4/sk/3523f99ca2.mp3"
+     },
+     {
+      "zh": "我叫月月。",
+      "py": "Wǒ jiào Yuèyue.",
+      "vi": "Mình tên là Nguyệt Nguyệt.",
+      "au": "4/sk/8585bca212.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "过马路",
+    "guò mǎlù",
+    "Truyện nhỏ: Qua đường"
+   ],
+   "o": [
+    [
+     "4-tr1",
+     {
+      "zh": "一二一，一二一。",
+      "py": "Yī èr yī, yī èr yī.",
+      "vi": "Một hai một, một hai một.",
+      "au": "4/s/3-6_26.mp3"
+     }
+    ],
+    [
+     "4-tr2",
+     {
+      "zh": "妈妈，现在可以过马路吗？\n现在是绿灯，可以过。",
+      "py": "Māma, xiànzài kěyǐ guò mǎlù ma?\nXiànzài shì lǜdēng, kěyǐ guò.",
+      "vi": "Mẹ ơi, bây giờ qua đường được chưa ạ?\nBây giờ là đèn xanh, qua được.",
+      "au": "4/s/3-11_48.mp3"
+     }
+    ],
+    [
+     "4-tr3",
+     {
+      "zh": "现在可以过马路吗？\n现在是黄灯，快！快！",
+      "py": "Xiànzài kěyǐ guò mǎlù ma?\nXiànzài shì huángdēng, kuài! Kuài!",
+      "vi": "Bây giờ qua đường được không ạ?\nBây giờ là đèn vàng, nhanh lên!",
+      "au": "4/s/3-20_53.mp3"
+     }
+    ],
+    [
+     "4-tr4",
+     {
+      "zh": "现在可以过马路吗？\n现在是红灯，不可以过。",
+      "py": "Xiànzài kěyǐ guò mǎlù ma?\nXiànzài shì hóngdēng, bù kěyǐ guò.",
+      "vi": "Bây giờ qua đường được không ạ?\nBây giờ là đèn đỏ, không được qua.",
+      "au": "4/s/3-27_46.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "书包",
+      "里",
+      "有",
+      "两本",
+      "书。"
+     ],
+     "s": {
+      "zh": "书包里有两本书。",
+      "py": "Shūbāo lǐ yǒu liǎng běn shū.",
+      "vi": "Trong cặp có hai quyển sách.",
+      "au": "4/sk/455aa17589.mp3"
+     }
+    },
+    {
+     "t": [
+      "我",
+      "有",
+      "一只",
+      "小猫。"
+     ],
+     "s": {
+      "zh": "我有一只小猫。",
+      "py": "Wǒ yǒu yì zhī xiǎo māo.",
+      "vi": "Mình có một con mèo con.",
+      "au": "4/sk/3332c8de18.mp3"
+     }
+    },
+    {
+     "t": [
+      "你的",
+      "书包",
+      "是",
+      "什么",
+      "颜色",
+      "的？"
+     ],
+     "s": {
+      "zh": "你的书包是什么颜色的？",
+      "py": "Nǐ de shūbāo shì shénme yánsè de?",
+      "vi": "Cặp của bạn màu gì?",
+      "au": "4/s/2-21_35.mp3"
+     }
+    },
+    {
+     "t": [
+      "苹果",
+      "是",
+      "红色",
+      "的。"
+     ],
+     "s": {
+      "zh": "苹果是红色的。",
+      "py": "Píngguǒ shì hóngsè de.",
+      "vi": "Quả táo màu đỏ.",
+      "au": "4/sk/f3017c12d9.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "hongse",
+    "huangse",
+    "lvse",
+    "zhi",
+    "mingzi",
+    "piaoliang",
+    "yanse",
+    "liang",
+    "ben"
+   ],
+   "n": 5,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "bong",
+  "chem",
+  "nha",
+  "cau"
+ ],
+ "tv": [
+  "hongse",
+  "huangse",
+  "lvse",
+  "zhi",
+  "mingzi",
+  "piaoliang",
+  "yanse",
+  "liang",
+  "ben",
+  "shubao",
+  "shu",
+  "qianbi",
+  "xihuan",
+  "heise",
+  "baise",
+  "lanse"
+ ],
+ "noun": [
+  "hongse",
+  "huangse",
+  "lvse",
+  "lanse",
+  "heise",
+  "baise",
+  "shu",
+  "shubao",
+  "qianbi",
+  "yizi",
+  "dianshi",
+  "chuang",
+  "gou",
+  "yu"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "书包",
+    "里",
+    "有",
+    "两本",
+    "书。"
+   ],
+   "s": {
+    "zh": "书包里有两本书。",
+    "py": "Shūbāo lǐ yǒu liǎng běn shū.",
+    "vi": "Trong cặp có hai quyển sách.",
+    "au": "4/sk/455aa17589.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "有",
+    "一只",
+    "小猫。"
+   ],
+   "s": {
+    "zh": "我有一只小猫。",
+    "py": "Wǒ yǒu yì zhī xiǎo māo.",
+    "vi": "Mình có một con mèo con.",
+    "au": "4/sk/3332c8de18.mp3"
+   }
+  },
+  {
+   "t": [
+    "你的",
+    "书包",
+    "是",
+    "什么",
+    "颜色",
+    "的？"
+   ],
+   "s": {
+    "zh": "你的书包是什么颜色的？",
+    "py": "Nǐ de shūbāo shì shénme yánsè de?",
+    "vi": "Cặp của bạn màu gì?",
+    "au": "4/s/2-21_35.mp3"
+   }
+  },
+  {
+   "t": [
+    "苹果",
+    "是",
+    "红色",
+    "的。"
+   ],
+   "s": {
+    "zh": "苹果是红色的。",
+    "py": "Píngguǒ shì hóngsè de.",
+    "vi": "Quả táo màu đỏ.",
+    "au": "4/sk/f3017c12d9.mp3"
+   }
+  },
+  {
+   "t": [
+    "小狗",
+    "的",
+    "名字",
+    "叫",
+    "豆豆。"
+   ],
+   "s": {
+    "zh": "小狗的名字叫豆豆。",
+    "py": "Xiǎo gǒu de míngzi jiào Dòudou.",
+    "vi": "Chó con tên là Đậu Đậu.",
+    "au": "4/sk/4ee5a3a075.mp3"
+   }
+  },
+  {
+   "t": [
+    "你",
+    "喜欢",
+    "什么",
+    "颜色？"
+   ],
+   "s": {
+    "zh": "你喜欢什么颜色？",
+    "py": "Nǐ xǐhuan shénme yánsè?",
+    "vi": "Bạn thích màu gì?",
+    "au": "4/sk/93f8f3cecf.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "hongse",
+    "huangse",
+    "shubao",
+    "lvse"
+   ],
+   2
+  ],
+  [
+   [
+    "ben",
+    "zhi",
+    "ge",
+    "yu"
+   ],
+   3
+  ],
+  [
+   [
+    "liang",
+    "san",
+    "si",
+    "mao"
+   ],
+   3
+  ],
+  [
+   [
+    "chuang",
+    "baise",
+    "heise",
+    "lanse"
+   ],
+   0
+  ]
+ ],
+ "viet": [
+  "两",
+  "本",
+  "红"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "颜色",
+    "py": "yánsè",
+    "vi": "màu sắc",
+    "au": "w/yanse.mp3"
+   },
+   "img": "4-mau",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "只",
+    "py": "zhī",
+    "vi": "con, chiếc (đếm con vật)",
+    "au": "w/zhi.mp3"
+   },
+   "img": "4-den",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "房间里有两只猫。",
+    "py": "Fángjiān lǐ yǒu liǎng zhī māo.",
+    "vi": "Trong phòng có hai con mèo.",
+    "au": "4/sk/975768b2c5.mp3"
+   },
+   "img": "4-haimeo",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我有两本书。",
+    "py": "Wǒ yǒu liǎng běn shū.",
+    "vi": "Mình có hai quyển sách.",
+    "au": "4/sk/508ce5324a.mp3"
+   },
+   "img": "4-mau",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你喜欢什么颜色？\n我喜欢绿色。",
+    "py": "Nǐ xǐhuan shénme yánsè?\nWǒ xǐhuan lǜsè.",
+    "vi": "Bạn thích màu gì?\nMình thích màu xanh lá.",
+    "au": "4/sk/7cfbc90dec.mp3"
+   },
+   "opts": [
+    "4-do",
+    "4-xanhla",
+    "4-vang"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你有几只猫？\n我有两只猫。",
+    "py": "Nǐ yǒu jǐ zhī māo?\nWǒ yǒu liǎng zhī māo.",
+    "vi": "Bạn có mấy con mèo?\nMình có hai con mèo.",
+    "au": "4/sk/5750e3e1a7.mp3"
+   },
+   "opts": [
+    "4-haimeo",
+    "4-mot",
+    "4-baichim"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "书包里有什么？\n有两本书。",
+    "py": "Shūbāo lǐ yǒu shénme?\nYǒu liǎng běn shū.",
+    "vi": "Trong cặp có gì?\nCó hai quyển sách ạ.",
+    "au": "4/sk/62b301cc91.mp3"
+   },
+   "opts": [
+    "3-but",
+    "4-haitao",
+    "4-quyen"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你要什么颜色的铅笔？\n我要黄色的。",
+    "py": "Nǐ yào shénme yánsè de qiānbǐ?\nWǒ yào huángsè de.",
+    "vi": "Bạn cần bút chì màu gì?\nMình cần màu vàng.",
+    "au": "4/sk/7e9952ce6b.mp3"
+   },
+   "opts": [
+    "4-den",
+    "4-vang",
+    "4-xanhduong"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "我有一只猫，名字叫豆豆。",
+    "py": "Wǒ yǒu yì zhī māo, míngzi jiào Dòudou.",
+    "vi": "Mình có một con mèo, tên là Đậu Đậu.",
+    "au": "4/s/2-3_09.mp3"
+   },
+   "img": "4-bk1"
+  },
+  {
+   "s": {
+    "zh": "豆豆的眼睛很漂亮，",
+    "py": "Dòudou de yǎnjing hěn piàoliang,",
+    "vi": "Mắt của Đậu Đậu rất đẹp,",
+    "au": "4/s/2-7_44.mp3"
+   },
+   "img": "4-dep"
+  },
+  {
+   "s": {
+    "zh": "你的书包是什么颜色的？",
+    "py": "Nǐ de shūbāo shì shénme yánsè de?",
+    "vi": "Cặp của cháu màu gì?",
+    "au": "4/s/2-21_35.mp3"
+   },
+   "img": "4-mau"
+  },
+  {
+   "s": {
+    "zh": "红色的。",
+    "py": "Hóngsè de.",
+    "vi": "Màu đỏ ạ.",
+    "au": "4/s/2-25_41.mp3"
+   },
+   "img": "4-do"
+  },
+  {
+   "s": {
+    "zh": "有两本书。",
+    "py": "Yǒu liǎng běn shū.",
+    "vi": "Có hai quyển sách ạ.",
+    "au": "4/s/2-30_92.mp3"
+   },
+   "img": "4-quyen"
+  },
+  {
+   "s": {
+    "zh": "豆豆很喜欢吃鱼。",
+    "py": "Dòudou hěn xǐhuan chī yú.",
+    "vi": "Đậu Đậu rất thích ăn cá.",
+    "au": "4/s/2-16_90.mp3"
+   },
+   "img": "4-bk1"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "你叫什么名字？",
+    "py": "Nǐ jiào shénme míngzi?",
+    "vi": "Bạn tên là gì?",
+    "au": "4/sk/3523f99ca2.mp3"
+   },
+   "a": {
+    "zh": "我叫月月。",
+    "py": "Wǒ jiào Yuèyue.",
+    "vi": "Mình tên là Nguyệt Nguyệt.",
+    "au": "4/sk/b56619bd4d.mp3"
+   },
+   "keys": "我|叫",
+   "img": "4-ten"
+  },
+  {
+   "q": {
+    "zh": "你喜欢什么颜色？",
+    "py": "Nǐ xǐhuan shénme yánsè?",
+    "vi": "Bạn thích màu gì?",
+    "au": "4/sk/93f8f3cecf.mp3"
+   },
+   "a": {
+    "zh": "我喜欢红色。",
+    "py": "Wǒ xǐhuan hóngsè.",
+    "vi": "Mình thích màu đỏ.",
+    "au": "4/sk/24fe752306.mp3"
+   },
+   "keys": "色",
+   "img": "4-mau"
+  },
+  {
+   "q": {
+    "zh": "苹果是什么颜色的？",
+    "py": "Píngguǒ shì shénme yánsè de?",
+    "vi": "Quả táo màu gì?",
+    "au": "4/sk/5c85c17c04.mp3"
+   },
+   "a": {
+    "zh": "苹果是红色的。",
+    "py": "Píngguǒ shì hóngsè de.",
+    "vi": "Quả táo màu đỏ.",
+    "au": "4/sk/0d98365594.mp3"
+   },
+   "keys": "红|绿",
+   "img": "1:pingguo"
+  },
+  {
+   "q": {
+    "zh": "这儿有几只猫？",
+    "py": "Zhèr yǒu jǐ zhī māo?",
+    "vi": "Ở đây có mấy con mèo?",
+    "au": "4/sk/15eeb6b176.mp3"
+   },
+   "a": {
+    "zh": "有两只猫。",
+    "py": "Yǒu liǎng zhī māo.",
+    "vi": "Có hai con mèo.",
+    "au": "4/sk/97a6492fdb.mp3"
+   },
+   "keys": "两|二",
+   "img": "4-haimeo"
+  },
+  {
+   "q": {
+    "zh": "你的书包里有什么？",
+    "py": "Nǐ de shūbāo lǐ yǒu shénme?",
+    "vi": "Trong cặp của bạn có gì?",
+    "au": "4/sk/f7a2fbf5d3.mp3"
+   },
+   "a": {
+    "zh": "有两本书和铅笔。",
+    "py": "Yǒu liǎng běn shū hé qiānbǐ.",
+    "vi": "Có hai quyển sách và bút chì.",
+    "au": "4/sk/10f54d1c7e.mp3"
+   },
+   "keys": "书|铅笔",
+   "img": "4-cap2"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你有绿色的铅笔吗？\n有，这儿有。",
+      "py": "Nǐ yǒu lǜsè de qiānbǐ ma?\nYǒu, zhèr yǒu.",
+      "vi": "Bạn có bút chì màu xanh lá không?\nCó, ở đây có.",
+      "au": "4/s/4-8_20.mp3"
+     },
+     "opts": [
+      "4-t1a",
+      "4-t1b",
+      "4-t1c"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你喜欢哪个椅子？\n我喜欢红色的那个。",
+      "py": "Nǐ xǐhuan nǎge yǐzi?\nWǒ xǐhuan hóngsè de nàge.",
+      "vi": "Bạn thích cái ghế nào?\nMình thích cái màu đỏ kia.",
+      "au": "4/s/4-16_80.mp3"
+     },
+     "opts": [
+      "4-t2a",
+      "4-t2b",
+      "4-t2c"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "我的铅笔在这儿。\n有绿色的吗？",
+      "py": "Wǒ de qiānbǐ zài zhèr.\nYǒu lǜsè de ma?",
+      "vi": "Bút chì của mình ở đây.\nCó màu xanh lá không?",
+      "au": "4/s/4-25_88.mp3"
+     },
+     "opts": [
+      "4-t3a",
+      "4-t3b",
+      "4-t3c"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你要什么颜色的？\n我要黄色的那个。",
+      "py": "Nǐ yào shénme yánsè de?\nWǒ yào huángsè de nàge.",
+      "vi": "Bạn muốn cái màu gì?\nMình muốn cái màu vàng kia.",
+      "au": "4/s/4-33_50.mp3"
+     },
+     "opts": [
+      "4-t4a",
+      "4-t4b",
+      "4-t4c"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你的椅子是什么颜色的？\n蓝色的。",
+      "py": "Nǐ de yǐzi shì shénme yánsè de?\nLánsè de.",
+      "vi": "Ghế của bạn màu gì?\nMàu xanh dương.",
+      "au": "4/sk/9d8d57a5ce.mp3"
+     },
+     "opts": [
+      "4-xanhduong",
+      "4-xanhla",
+      "4-den"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你吃几个苹果？\n两个。",
+      "py": "Nǐ chī jǐ ge píngguǒ?\nLiǎng ge.",
+      "vi": "Bạn ăn mấy quả táo?\nHai quả.",
+      "au": "4/sk/40b6aee268.mp3"
+     },
+     "opts": [
+      "4-baichim",
+      "4-haimeo",
+      "4-haitao"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "这儿有三只小鸟，真漂亮！",
+      "py": "Zhèr yǒu sān zhī xiǎo niǎo, zhēn piàoliang!",
+      "vi": "Ở đây có ba con chim nhỏ, đẹp thật!",
+      "au": "4/sk/8988aa0bf6.mp3"
+     },
+     "opts": [
+      "4-haimeo",
+      "4-baichim",
+      "1:gou"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "黄色",
+      "py": "huángsè",
+      "vi": "màu vàng"
+     },
+     "img": "4-vang",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "本",
+      "py": "běn",
+      "vi": "quyển"
+     },
+     "img": "4-vang",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "这儿有三本书。",
+      "py": "Zhèr yǒu sān běn shū.",
+      "vi": "Ở đây có ba quyển sách."
+     },
+     "img": "4-mau",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "这是什么颜色？",
+      "py": "Zhè shì shénme yánsè?",
+      "vi": "Đây là màu gì?"
+     },
+     "img": "4-mau",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn từ điền vào chỗ trống",
+   "vi": "dientu",
+   "items": [
+    {
+     "k": "fill",
+     "s": {
+      "zh": "我有（　）只鸟，喜欢吗？\n喜欢，真好玩儿。",
+      "py": "Wǒ yǒu (　) zhī niǎo, xǐhuan ma?\nXǐhuan, zhēn hǎowánr.",
+      "vi": "Mình có hai con chim, bạn thích không?\nThích, vui quá."
+     },
+     "opts": [
+      [
+       "黄",
+       "huáng"
+      ],
+      [
+       "两",
+       "liǎng"
+      ],
+      [
+       "漂亮",
+       "piàoliang"
+      ],
+      [
+       "名字",
+       "míngzi"
+      ]
+     ],
+     "ok": 1
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "那个人叫什么（　）？\n对不起，你说谁？",
+      "py": "Nàge rén jiào shénme (　)?\nDuìbuqǐ, nǐ shuō shéi?",
+      "vi": "Người kia tên là gì?\nXin lỗi, bạn nói ai?"
+     },
+     "opts": [
+      [
+       "黄",
+       "huáng"
+      ],
+      [
+       "两",
+       "liǎng"
+      ],
+      [
+       "漂亮",
+       "piàoliang"
+      ],
+      [
+       "名字",
+       "míngzi"
+      ]
+     ],
+     "ok": 3
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你的小猫是什么颜色的？\n我的小猫是（　）色的。",
+      "py": "Nǐ de xiǎo māo shì shénme yánsè de?\nWǒ de xiǎo māo shì (　) sè de.",
+      "vi": "Mèo con của bạn màu gì?\nMèo con của mình màu vàng."
+     },
+     "opts": [
+      [
+       "黄",
+       "huáng"
+      ],
+      [
+       "两",
+       "liǎng"
+      ],
+      [
+       "漂亮",
+       "piàoliang"
+      ],
+      [
+       "名字",
+       "míngzi"
+      ]
+     ],
+     "ok": 0
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你的眼睛真（　）。\n是吗？谢谢你！",
+      "py": "Nǐ de yǎnjing zhēn (　).\nShì ma? Xièxie nǐ!",
+      "vi": "Mắt bạn đẹp thật.\nThế à? Cảm ơn bạn!"
+     },
+     "opts": [
+      [
+       "黄",
+       "huáng"
+      ],
+      [
+       "两",
+       "liǎng"
+      ],
+      [
+       "漂亮",
+       "piàoliang"
+      ],
+      [
+       "名字",
+       "míngzi"
+      ]
+     ],
+     "ok": 2
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "dapnhanh",
+   "matthan"
+  ],
+  "hop": [
+   {
+    "k": "Nhìn màu, trả lời",
+    "img": "4-xanhla",
+    "q": "这是什么颜色？",
+    "qp": "Zhè shì shénme yánsè?",
+    "a": "这是绿色。",
+    "ap": "Zhè shì lǜsè."
+   },
+   {
+    "k": "Đếm và nói",
+    "img": "4-haimeo",
+    "q": "这儿有几只猫？",
+    "qp": "Zhèr yǒu jǐ zhī māo?",
+    "a": "这儿有两只猫。",
+    "ap": "Zhèr yǒu liǎng zhī māo."
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "q": "Trong cặp có hai quyển sách.",
+    "a": "书包里有两本书。",
+    "ap": "Shūbāo lǐ yǒu liǎng běn shū."
+   },
+   {
+    "k": "Ôn Bài 3",
+    "img": "3-duoi",
+    "q": "小猫在哪儿？",
+    "qp": "Xiǎo māo zài nǎr?",
+    "a": "小猫在下边。",
+    "ap": "Xiǎo māo zài xiàbian."
+   }
+  ],
+  "matthan": {
+   "w": [
+    "shu",
+    "shubao",
+    "qianbi",
+    "yizi",
+    "pingguo"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 2 – Bài 4 và Bài test 4, tô màu một con vật rồi giới thiệu tên và màu của nó, quay video nộp lên Google Classroom.",
+ "houses": [
+  [
+   "颜色",
+   "yánsè",
+   "Màu sắc"
+  ],
+  [
+   "动物",
+   "dòngwù",
+   "Con vật"
+  ],
+  [
+   "房间",
+   "fángjiān",
+   "Đồ trong phòng"
+  ],
+  [
+   "书包",
+   "shūbāo",
+   "Đồ trong cặp"
+  ]
+ ],
+ "sort": [
+  [
+   "hongse",
+   0
+  ],
+  [
+   "lanse",
+   0
+  ],
+  [
+   "huangse",
+   0
+  ],
+  [
+   "heise",
+   0
+  ],
+  [
+   "mao",
+   1
+  ],
+  [
+   "gou",
+   1
+  ],
+  [
+   "yu",
+   1
+  ],
+  [
+   "chuang",
+   2
+  ],
+  [
+   "zhuozi",
+   2
+  ],
+  [
+   "yizi",
+   2
+  ],
+  [
+   "dianshi",
+   2
+  ],
+  [
+   "shu",
+   3
+  ],
+  [
+   "qianbi",
+   3
+  ]
+ ]
+}

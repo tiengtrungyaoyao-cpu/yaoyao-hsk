@@ -1,0 +1,1586 @@
+{
+ "title": "我来北京一年了。",
+ "vi": "Bài 11 · Mình đến Bắc Kinh được một năm rồi.",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "我来北京一年了。",
+   "py": "Wǒ lái Běijīng yì nián le.",
+   "vi": "Mình đến Bắc Kinh được một năm rồi.",
+   "so": "第十一课",
+   "img": "11-bk1"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "11-phut",
+     "Nói giờ có “零”, nói mấy phút"
+    ],
+    [
+     "11-den",
+     "Nói đến đây bao lâu rồi"
+    ],
+    [
+     "11-caolen",
+     "Kể mình đã thay đổi: 高了, 长了"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "10-daudau",
+     "q": {
+      "zh": "你怎么了？",
+      "py": "Nǐ zěnme le?",
+      "vi": "Con sao thế?",
+      "au": "11/sk/7f5671f48e.mp3"
+     },
+     "a": {
+      "zh": "我头疼。",
+      "py": "Wǒ tóu téng.",
+      "vi": "Mình đau đầu.",
+      "au": "11/sk/d652c50080.mp3"
+     }
+    },
+    {
+     "img": "~3:10",
+     "q": {
+      "zh": "现在几点？",
+      "py": "Xiànzài jǐ diǎn?",
+      "vi": "Bây giờ mấy giờ?",
+      "au": "11/sk/d27df5e734.mp3"
+     },
+     "a": {
+      "zh": "三点十分。",
+      "py": "Sān diǎn shí fēn.",
+      "vi": "3 giờ 10 phút.",
+      "au": "11/sk/e420f39fc6.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "x1",
+    "dianshi",
+    "kanshu",
+    "xuexiao",
+    "beijing",
+    "shuijiao"
+   ],
+   "n": 6
+  },
+  {
+   "k": "tu",
+   "w": "ling",
+   "vd": [
+    {
+     "zh": "三点零五分",
+     "py": "Sān diǎn líng wǔ fēn",
+     "vi": "3 giờ 05 phút",
+     "au": "11/sk/75c9ca2e32.mp3"
+    },
+    {
+     "zh": "他的房间是六零七。",
+     "py": "Tā de fángjiān shì liù líng qī.",
+     "vi": "Phòng của bạn ấy là 607.",
+     "au": "11/sk/b77b8f3818.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "几点了？",
+    "",
+    "Nhìn đồng hồ rồi nói"
+   ],
+   "q": {
+    "zh": "几点了？",
+    "py": "Jǐ diǎn le?",
+    "vi": "Mấy giờ rồi?",
+    "au": "11/sk/b5f22996f6.mp3"
+   },
+   "o": [
+    {
+     "img": "~3:05",
+     "s": {
+      "zh": "三点零五了。",
+      "py": "Sān diǎn líng wǔ le.",
+      "vi": "3 giờ 05 rồi.",
+      "au": "11/s/2-6_52.mp3"
+     }
+    },
+    {
+     "img": "~10:07",
+     "s": {
+      "zh": "十点零七了。",
+      "py": "Shí diǎn líng qī le.",
+      "vi": "10 giờ 07 rồi.",
+      "au": "11/sk/05ac022d44.mp3"
+     }
+    },
+    {
+     "img": "~2:08",
+     "s": {
+      "zh": "两点零八了。",
+      "py": "Liǎng diǎn líng bā le.",
+      "vi": "2 giờ 08 rồi.",
+      "au": "11/sk/5e9fd2c32a.mp3"
+     }
+    },
+    {
+     "img": "~6:03",
+     "s": {
+      "zh": "六点零三了。",
+      "py": "Liù diǎn líng sān le.",
+      "vi": "6 giờ 03 rồi.",
+      "au": "11/sk/1b865881bc.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "＿＿了。",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "wan",
+   "vd": [
+    {
+     "zh": "我们去那儿玩儿。",
+     "py": "Wǒmen qù nàr wánr.",
+     "vi": "Chúng mình ra kia chơi đi.",
+     "au": "11/sk/6d10979fa1.mp3"
+    },
+    {
+     "zh": "小猫喜欢玩儿。",
+     "py": "Xiǎo māo xǐhuan wánr.",
+     "vi": "Mèo con thích chơi.",
+     "au": "11/sk/757559a213.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "fenzhong",
+   "vd": [
+    {
+     "zh": "我可以玩十分钟吗？",
+     "py": "Wǒ kěyǐ wán shí fēnzhōng ma?",
+     "vi": "Mình chơi mười phút được không?",
+     "au": "11/s/4-16_68.mp3"
+    },
+    {
+     "zh": "看五分钟电视",
+     "py": "Kàn wǔ fēnzhōng diànshì",
+     "vi": "xem ti vi năm phút",
+     "au": "11/sk/f1faa80649.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "可以玩几分钟？",
+    "",
+    "Xin phép mẹ"
+   ],
+   "q": {
+    "zh": "你要玩几分钟？",
+    "py": "Nǐ yào wán jǐ fēnzhōng?",
+    "vi": "Con muốn chơi mấy phút?",
+    "au": "11/sk/70d194bed3.mp3"
+   },
+   "o": [
+    {
+     "img": "11-p5",
+     "s": {
+      "zh": "我可以玩五分钟吗？",
+      "py": "Wǒ kěyǐ wán wǔ fēnzhōng ma?",
+      "vi": "Con chơi năm phút được không ạ?",
+      "au": "11/sk/284d5442a2.mp3"
+     }
+    },
+    {
+     "img": "11-p10",
+     "s": {
+      "zh": "我可以玩十分钟吗？",
+      "py": "Wǒ kěyǐ wán shí fēnzhōng ma?",
+      "vi": "Con chơi mười phút được không ạ?",
+      "au": "11/s/4-16_68.mp3"
+     }
+    },
+    {
+     "img": "11-p20",
+     "s": {
+      "zh": "我可以玩二十分钟吗？",
+      "py": "Wǒ kěyǐ wán èrshí fēnzhōng ma?",
+      "vi": "Con chơi hai mươi phút được không ạ?",
+      "au": "11/sk/d93ef8f30a.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我可以玩＿＿吗？",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "11-bk1",
+   "o": [
+    {
+     "zh": "妈妈，几点了？",
+     "py": "Māma, jǐ diǎn le?",
+     "vi": "Mẹ ơi, mấy giờ rồi?",
+     "au": "11/s/2-3_76.mp3"
+    },
+    {
+     "zh": "三点零五了。",
+     "py": "Sān diǎn líng wǔ le.",
+     "vi": "3 giờ 05 rồi.",
+     "au": "11/s/2-6_52.mp3"
+    },
+    {
+     "zh": "我可以去那儿玩十分钟吗？",
+     "py": "Wǒ kěyǐ qù nàr wán shí fēnzhōng ma?",
+     "vi": "Con ra kia chơi mười phút được không ạ?",
+     "au": "11/s/2-9_56.mp3"
+    },
+    {
+     "zh": "可以。",
+     "py": "Kěyǐ.",
+     "vi": "Được.",
+     "au": "11/s/2-14_01.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "11/s/2-3_76.mp3",
+    "11/s/2-6_52.mp3",
+    "11/s/2-9_56.mp3",
+    "11/s/2-14_01.mp3"
+   ],
+   "s": {
+    "zh": "现在几点了？",
+    "py": "Xiànzài jǐ diǎn le?",
+    "vi": "Bây giờ mấy giờ rồi?",
+    "au": "11/s/4-10_23.mp3"
+   },
+   "opts": [
+    "~5:03",
+    "~3:50",
+    "~3:05"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "tu",
+   "w": "lai",
+   "vd": [
+    {
+     "zh": "我来北京玩儿。",
+     "py": "Wǒ lái Běijīng wánr.",
+     "vi": "Mình đến Bắc Kinh chơi.",
+     "au": "11/sk/8ba975dbfb.mp3"
+    },
+    {
+     "zh": "你来我家吧！",
+     "py": "Nǐ lái wǒ jiā ba!",
+     "vi": "Bạn đến nhà mình đi!",
+     "au": "11/sk/2533c02618.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "nian",
+   "vd": [
+    {
+     "zh": "一年有十二个月。",
+     "py": "Yì nián yǒu shí'èr ge yuè.",
+     "vi": "Một năm có mười hai tháng.",
+     "au": "11/sk/8ad384c92b.mp3"
+    },
+    {
+     "zh": "我来北京一年了。",
+     "py": "Wǒ lái Běijīng yì nián le.",
+     "vi": "Mình đến Bắc Kinh được một năm rồi.",
+     "au": "11/sk/4d582fec77.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "今年",
+    "jīnnián",
+    "Mở rộng: năm nay con mấy tuổi?"
+   ],
+   "w": [
+    "nian",
+    "jinnian"
+   ],
+   "n": 2
+  },
+  {
+   "k": "tu",
+   "w": "xuexi",
+   "vd": [
+    {
+     "zh": "我在学校学习。",
+     "py": "Wǒ zài xuéxiào xuéxí.",
+     "vi": "Mình học ở trường.",
+     "au": "11/sk/cc42edc3f3.mp3"
+    },
+    {
+     "zh": "姐姐喜欢学习。",
+     "py": "Jiějie xǐhuan xuéxí.",
+     "vi": "Chị thích học.",
+     "au": "11/sk/543cdaed65.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "hanyu",
+   "vd": [
+    {
+     "zh": "我学习汉语一年了。",
+     "py": "Wǒ xuéxí Hànyǔ yì nián le.",
+     "vi": "Mình học tiếng Trung được một năm rồi.",
+     "au": "11/sk/1643a1e686.mp3"
+    },
+    {
+     "zh": "汉语很好玩儿。",
+     "py": "Hànyǔ hěn hǎowánr.",
+     "vi": "Tiếng Trung rất vui.",
+     "au": "11/sk/ea2d9663e9.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "yong",
+   "vd": [
+    {
+     "zh": "我可以用你的铅笔吗？",
+     "py": "Wǒ kěyǐ yòng nǐ de qiānbǐ ma?",
+     "vi": "Mình dùng bút chì của bạn được không?",
+     "au": "11/sk/c3622107be.mp3"
+    },
+    {
+     "zh": "你用这个吧。",
+     "py": "Nǐ yòng zhège ba.",
+     "vi": "Bạn dùng cái này đi.",
+     "au": "11/sk/a3c6755425.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "我可以用……吗？",
+    "",
+    "Mượn đồ lễ phép nhé"
+   ],
+   "q": {
+    "zh": "你要用什么？",
+    "py": "Nǐ yào yòng shénme?",
+    "vi": "Bạn cần dùng gì?",
+    "au": "11/sk/61024b07d1.mp3"
+   },
+   "o": [
+    {
+     "img": "qianbi",
+     "s": {
+      "zh": "我可以用你的铅笔吗？",
+      "py": "Wǒ kěyǐ yòng nǐ de qiānbǐ ma?",
+      "vi": "Mình dùng bút chì của bạn được không?",
+      "au": "11/sk/c3622107be.mp3"
+     }
+    },
+    {
+     "img": "shu",
+     "s": {
+      "zh": "我可以用你的书吗？",
+      "py": "Wǒ kěyǐ yòng nǐ de shū ma?",
+      "vi": "Mình dùng sách của bạn được không?",
+      "au": "11/sk/81ab226384.mp3"
+     }
+    },
+    {
+     "img": "yizi",
+     "s": {
+      "zh": "我可以用你的椅子吗？",
+      "py": "Wǒ kěyǐ yòng nǐ de yǐzi ma?",
+      "vi": "Mình dùng ghế của bạn được không?",
+      "au": "11/sk/5c640e8d3d.mp3"
+     }
+    },
+    {
+     "img": "zhuozi",
+     "s": {
+      "zh": "我可以用你的桌子吗？",
+      "py": "Wǒ kěyǐ yòng nǐ de zhuōzi ma?",
+      "vi": "Mình dùng bàn của bạn được không?",
+      "au": "11/sk/8eb53c5a6b.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我可以用你的＿＿吗？",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "dadianhua",
+   "vd": [
+    {
+     "zh": "妈妈在打电话。",
+     "py": "Māma zài dǎ diànhuà.",
+     "vi": "Mẹ đang gọi điện thoại.",
+     "au": "11/sk/28ad6245f0.mp3"
+    },
+    {
+     "zh": "我会用汉语打电话。",
+     "py": "Wǒ huì yòng Hànyǔ dǎ diànhuà.",
+     "vi": "Mình biết gọi điện bằng tiếng Trung.",
+     "au": "11/sk/b4b0fa4587.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "yiqian",
+   "vd": [
+    {
+     "zh": "我比以前高了。",
+     "py": "Wǒ bǐ yǐqián gāo le.",
+     "vi": "Mình cao hơn trước rồi.",
+     "au": "11/sk/b387329ccb.mp3"
+    },
+    {
+     "zh": "以前我不会说汉语。",
+     "py": "Yǐqián wǒ bú huì shuō Hànyǔ.",
+     "vi": "Trước đây mình không biết nói tiếng Trung.",
+     "au": "11/sk/315a0ed24b.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "……了",
+    "",
+    "Con đã thay đổi thế nào?"
+   ],
+   "q": {
+    "zh": "你怎么样了？",
+    "py": "Nǐ zěnmeyàng le?",
+    "vi": "Bạn thế nào rồi?",
+    "au": "11/sk/a75044eade.mp3"
+   },
+   "o": [
+    {
+     "img": "11-caolen",
+     "s": {
+      "zh": "我的个子高了。",
+      "py": "Wǒ de gèzi gāo le.",
+      "vi": "Mình cao lên rồi.",
+      "au": "11/sk/12acc93f8c.mp3"
+     }
+    },
+    {
+     "img": "toufa",
+     "s": {
+      "zh": "我的头发长了。",
+      "py": "Wǒ de tóufa cháng le.",
+      "vi": "Tóc mình dài ra rồi.",
+      "au": "11/sk/8eb8a961a1.mp3"
+     }
+    },
+    {
+     "img": "hanyu",
+     "s": {
+      "zh": "我会说汉语了。",
+      "py": "Wǒ huì shuō Hànyǔ le.",
+      "vi": "Mình biết nói tiếng Trung rồi.",
+      "au": "11/sk/d70cc18fa1.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "＿＿了。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "11-bk2",
+   "o": [
+    {
+     "zh": "我和爸爸妈妈来北京一年了。",
+     "py": "Wǒ hé bàba māma lái Běijīng yì nián le.",
+     "vi": "Mình và bố mẹ đến Bắc Kinh được một năm rồi.",
+     "au": "11/s/2-18_01.mp3"
+    },
+    {
+     "zh": "我喜欢学习汉语，现在会用汉语打电话了。",
+     "py": "Wǒ xǐhuan xuéxí Hànyǔ, xiànzài huì yòng Hànyǔ dǎ diànhuà le.",
+     "vi": "Mình thích học tiếng Trung, bây giờ biết gọi điện thoại bằng tiếng Trung rồi.",
+     "au": "11/s/2-23_42.mp3"
+    },
+    {
+     "zh": "我的个子高了，头发长了，",
+     "py": "Wǒ de gèzi gāo le, tóufa cháng le,",
+     "vi": "Mình cao lên rồi, tóc dài ra rồi,",
+     "au": "11/s/2-31_79.mp3"
+    },
+    {
+     "zh": "朋友们说我比以前漂亮了！",
+     "py": "Péngyoumen shuō wǒ bǐ yǐqián piàoliang le!",
+     "vi": "các bạn nói mình xinh hơn trước!",
+     "au": "11/s/2-36_76.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "11/s/2-18_01.mp3",
+    "11/s/2-23_42.mp3",
+    "11/s/2-31_79.mp3",
+    "11/s/2-36_76.mp3"
+   ],
+   "s": {
+    "zh": "她现在会做什么了？",
+    "py": "Tā xiànzài huì zuò shénme le?",
+    "vi": "Bây giờ bạn ấy biết làm gì rồi?",
+    "au": "11/sk/cd22b6c4a0.mp3"
+   },
+   "opts": [
+    "5-nau",
+    "11-goi",
+    "5-hat"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "cards",
+   "t": [
+    "小时 运动 下午",
+    "",
+    "Từ mới trong truyện"
+   ],
+   "w": [
+    "xiaoshi",
+    "yundong",
+    "xiawu"
+   ],
+   "n": 3
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "yong",
+    "dadianhua",
+    "yiqian",
+    "lai",
+    "nian",
+    "xuexi",
+    "wan",
+    "ling",
+    "hanyu",
+    "fenzhong"
+   ],
+   "n": 5
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "几点了？",
+      "py": "Jǐ diǎn le?",
+      "vi": "Mấy giờ rồi?",
+      "au": "11/sk/b5f22996f6.mp3"
+     },
+     {
+      "zh": "三点零五了。",
+      "py": "Sān diǎn líng wǔ le.",
+      "vi": "3 giờ 05 rồi.",
+      "au": "11/s/2-6_52.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你来北京几年了？",
+      "py": "Nǐ lái Běijīng jǐ nián le?",
+      "vi": "Bạn đến Bắc Kinh mấy năm rồi?",
+      "au": "11/sk/b021d8459a.mp3"
+     },
+     {
+      "zh": "一年了。",
+      "py": "Yì nián le.",
+      "vi": "Một năm rồi.",
+      "au": "11/sk/e5a897e4a4.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "我可以玩十分钟吗？",
+      "py": "Wǒ kěyǐ wán shí fēnzhōng ma?",
+      "vi": "Mình chơi mười phút được không?",
+      "au": "11/s/4-16_68.mp3"
+     },
+     {
+      "zh": "可以。",
+      "py": "Kěyǐ.",
+      "vi": "Được.",
+      "au": "11/s/2-14_01.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "我的星期天",
+    "wǒ de Xīngqītiān",
+    "Truyện nhỏ: Chủ nhật của mình"
+   ],
+   "o": [
+    [
+     "11-tr1",
+     {
+      "zh": "早上，我和爸爸运动两个小时。",
+      "py": "Zǎoshang, wǒ hé bàba yùndòng liǎng ge xiǎoshí.",
+      "vi": "Buổi sáng, mình và bố tập thể thao hai tiếng.",
+      "au": "11/s/3-7_51.mp3"
+     }
+    ],
+    [
+     "11-tr2",
+     {
+      "zh": "中午，我睡一个小时。",
+      "py": "Zhōngwǔ, wǒ shuì yí ge xiǎoshí.",
+      "vi": "Buổi trưa, mình ngủ một tiếng.",
+      "au": "11/s/3-13_71.mp3"
+     }
+    ],
+    [
+     "11-tr3",
+     {
+      "zh": "下午，我看一个小时电视。",
+      "py": "Xiàwǔ, wǒ kàn yí ge xiǎoshí diànshì.",
+      "vi": "Buổi chiều, mình xem ti vi một tiếng.",
+      "au": "11/s/3-18_47.mp3"
+     }
+    ],
+    [
+     "11-tr4",
+     {
+      "zh": "晚上，我看半个小时书。",
+      "py": "Wǎnshang, wǒ kàn bàn ge xiǎoshí shū.",
+      "vi": "Buổi tối, mình đọc sách nửa tiếng.",
+      "au": "11/s/3-23_66.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "我",
+      "来",
+      "北京",
+      "一年",
+      "了。"
+     ],
+     "s": {
+      "zh": "我来北京一年了。",
+      "py": "Wǒ lái Běijīng yì nián le.",
+      "vi": "Mình đến Bắc Kinh được một năm rồi.",
+      "au": "11/sk/4d582fec77.mp3"
+     }
+    },
+    {
+     "t": [
+      "我",
+      "可以",
+      "玩",
+      "十分钟",
+      "吗？"
+     ],
+     "s": {
+      "zh": "我可以玩十分钟吗？",
+      "py": "Wǒ kěyǐ wán shí fēnzhōng ma?",
+      "vi": "Mình chơi mười phút được không?",
+      "au": "11/s/4-16_68.mp3"
+     }
+    },
+    {
+     "t": [
+      "我",
+      "会",
+      "用",
+      "汉语",
+      "打电话。"
+     ],
+     "s": {
+      "zh": "我会用汉语打电话。",
+      "py": "Wǒ huì yòng Hànyǔ dǎ diànhuà.",
+      "vi": "Mình biết gọi điện thoại bằng tiếng Trung.",
+      "au": "11/sk/b4b0fa4587.mp3"
+     }
+    },
+    {
+     "t": [
+      "我",
+      "比",
+      "以前",
+      "高",
+      "了。"
+     ],
+     "s": {
+      "zh": "我比以前高了。",
+      "py": "Wǒ bǐ yǐqián gāo le.",
+      "vi": "Mình cao hơn trước rồi.",
+      "au": "11/sk/b387329ccb.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "ling",
+    "wan",
+    "fenzhong",
+    "lai",
+    "nian",
+    "xuexi",
+    "hanyu",
+    "yong",
+    "dadianhua",
+    "yiqian"
+   ],
+   "n": 5,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "bong",
+  "the",
+  "cau",
+  "khac"
+ ],
+ "tv": [
+  "ling",
+  "wan",
+  "fenzhong",
+  "lai",
+  "nian",
+  "xuexi",
+  "hanyu",
+  "yong",
+  "dadianhua",
+  "yiqian",
+  "yiyuan",
+  "zenmele",
+  "shuiguo",
+  "tongxue",
+  "xiaoshi",
+  "jinnian",
+  "yundong",
+  "xiawu"
+ ],
+ "noun": [
+  "wan",
+  "fenzhong",
+  "xiaoshi",
+  "xuexi",
+  "dadianhua",
+  "yundong",
+  "xiawu",
+  "lai",
+  "huahuar",
+  "yiyuan",
+  "xiongmao",
+  "hanyu",
+  "kanshu",
+  "dianshi"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "我",
+    "来",
+    "北京",
+    "一年",
+    "了。"
+   ],
+   "s": {
+    "zh": "我来北京一年了。",
+    "py": "Wǒ lái Běijīng yì nián le.",
+    "vi": "Mình đến Bắc Kinh được một năm rồi.",
+    "au": "11/sk/4d582fec77.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "可以",
+    "玩",
+    "十分钟",
+    "吗？"
+   ],
+   "s": {
+    "zh": "我可以玩十分钟吗？",
+    "py": "Wǒ kěyǐ wán shí fēnzhōng ma?",
+    "vi": "Mình chơi mười phút được không?",
+    "au": "11/s/4-16_68.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "会",
+    "用",
+    "汉语",
+    "打电话。"
+   ],
+   "s": {
+    "zh": "我会用汉语打电话。",
+    "py": "Wǒ huì yòng Hànyǔ dǎ diànhuà.",
+    "vi": "Mình biết gọi điện thoại bằng tiếng Trung.",
+    "au": "11/sk/b4b0fa4587.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "比",
+    "以前",
+    "高",
+    "了。"
+   ],
+   "s": {
+    "zh": "我比以前高了。",
+    "py": "Wǒ bǐ yǐqián gāo le.",
+    "vi": "Mình cao hơn trước rồi.",
+    "au": "11/sk/b387329ccb.mp3"
+   }
+  },
+  {
+   "t": [
+    "姐姐",
+    "喜欢",
+    "学习",
+    "汉语。"
+   ],
+   "s": {
+    "zh": "姐姐喜欢学习汉语。",
+    "py": "Jiějie xǐhuan xuéxí Hànyǔ.",
+    "vi": "Chị thích học tiếng Trung.",
+    "au": "11/sk/a22296dd17.mp3"
+   }
+  },
+  {
+   "t": [
+    "现在",
+    "三点",
+    "零五",
+    "了。"
+   ],
+   "s": {
+    "zh": "现在三点零五了。",
+    "py": "Xiànzài sān diǎn líng wǔ le.",
+    "vi": "Bây giờ 3 giờ 05 rồi.",
+    "au": "11/sk/7f6a8e72ef.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "fenzhong",
+    "xiaoshi",
+    "nian",
+    "yiyuan"
+   ],
+   3
+  ],
+  [
+   [
+    "xuexi",
+    "dadianhua",
+    "yundong",
+    "xigua"
+   ],
+   3
+  ],
+  [
+   [
+    "xiawu",
+    "ya",
+    "zaoshang",
+    "wanshang"
+   ],
+   1
+  ],
+  [
+   [
+    "yiyuan",
+    "xuexiao",
+    "beijing",
+    "yong"
+   ],
+   3
+  ],
+  [
+   [
+    "tou",
+    "jiao3",
+    "lai",
+    "shou"
+   ],
+   2
+  ]
+ ],
+ "viet": [
+  "来",
+  "年",
+  "学"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "用",
+    "py": "yòng",
+    "vi": "dùng",
+    "au": "11/sk/884038ced1.mp3"
+   },
+   "img": "11-dung",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "零",
+    "py": "líng",
+    "vi": "số không",
+    "au": "11/sk/7b2ef3c4b3.mp3"
+   },
+   "img": "11-goi",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我可以玩五分钟吗？",
+    "py": "Wǒ kěyǐ wán wǔ fēnzhōng ma?",
+    "vi": "Con chơi năm phút được không ạ?",
+    "au": "11/sk/284d5442a2.mp3"
+   },
+   "img": "11-p5",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我会说汉语了。",
+    "py": "Wǒ huì shuō Hànyǔ le.",
+    "vi": "Mình biết nói tiếng Trung rồi.",
+    "au": "11/sk/d70cc18fa1.mp3"
+   },
+   "img": "11-nam",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "几点了？\n两点零八了。",
+    "py": "Jǐ diǎn le?\nLiǎng diǎn líng bā le.",
+    "vi": "Mấy giờ rồi?\n2 giờ 08 rồi.",
+    "au": "11/sk/5b5f9b9897.mp3"
+   },
+   "opts": [
+    "~8:02",
+    "~2:08",
+    "~2:40"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "姐姐在做什么呢？\n她在打电话。",
+    "py": "Jiějie zài zuò shénme ne?\nTā zài dǎ diànhuà.",
+    "vi": "Chị đang làm gì thế?\nChị đang gọi điện thoại.",
+    "au": "11/sk/1175509274.mp3"
+   },
+   "opts": [
+    "11-goi",
+    "11-hoc",
+    "9-vetranh"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你昨天下午做什么了？\n我和爸爸运动了。",
+    "py": "Nǐ zuótiān xiàwǔ zuò shénme le?\nWǒ hé bàba yùndòng le.",
+    "vi": "Chiều qua bạn làm gì?\nMình và bố tập thể thao.",
+    "au": "11/sk/0be6185812.mp3"
+   },
+   "opts": [
+    "3-tv",
+    "11-hoc",
+    "11-thethao"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "我可以用你的铅笔吗？\n可以。",
+    "py": "Wǒ kěyǐ yòng nǐ de qiānbǐ ma?\nKěyǐ.",
+    "vi": "Mình dùng bút chì của bạn được không?\nĐược.",
+    "au": "11/sk/238539b1bc.mp3"
+   },
+   "opts": [
+    "3-sach",
+    "3-but",
+    "3-cap"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "妈妈，几点了？",
+    "py": "Māma, jǐ diǎn le?",
+    "vi": "Mẹ ơi, mấy giờ rồi?",
+    "au": "11/s/2-3_76.mp3"
+   },
+   "img": "~3:05"
+  },
+  {
+   "s": {
+    "zh": "三点零五了。",
+    "py": "Sān diǎn líng wǔ le.",
+    "vi": "3 giờ 05 rồi.",
+    "au": "11/s/2-6_52.mp3"
+   },
+   "img": "~3:05"
+  },
+  {
+   "s": {
+    "zh": "我可以去那儿玩十分钟吗？",
+    "py": "Wǒ kěyǐ qù nàr wán shí fēnzhōng ma?",
+    "vi": "Con ra kia chơi mười phút được không ạ?",
+    "au": "11/s/2-9_56.mp3"
+   },
+   "img": "11-choi"
+  },
+  {
+   "s": {
+    "zh": "我和爸爸妈妈来北京一年了。",
+    "py": "Wǒ hé bàba māma lái Běijīng yì nián le.",
+    "vi": "Mình và bố mẹ đến Bắc Kinh được một năm rồi.",
+    "au": "11/s/2-18_01.mp3"
+   },
+   "img": "11-bk2"
+  },
+  {
+   "s": {
+    "zh": "我喜欢学习汉语，现在会用汉语打电话了。",
+    "py": "Wǒ xǐhuan xuéxí Hànyǔ, xiànzài huì yòng Hànyǔ dǎ diànhuà le.",
+    "vi": "Mình thích học tiếng Trung, bây giờ biết gọi điện thoại bằng tiếng Trung rồi.",
+    "au": "11/s/2-23_42.mp3"
+   },
+   "img": "11-goi"
+  },
+  {
+   "s": {
+    "zh": "我的个子高了，头发长了，",
+    "py": "Wǒ de gèzi gāo le, tóufa cháng le,",
+    "vi": "Mình cao lên rồi, tóc dài ra rồi,",
+    "au": "11/s/2-31_79.mp3"
+   },
+   "img": "11-caolen"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "几点了？",
+    "py": "Jǐ diǎn le?",
+    "vi": "Mấy giờ rồi?",
+    "au": "11/sk/de2c476641.mp3"
+   },
+   "a": {
+    "zh": "十点零七了。",
+    "py": "Shí diǎn líng qī le.",
+    "vi": "10 giờ 07 rồi.",
+    "au": "11/sk/70c7ebafe9.mp3"
+   },
+   "keys": "点",
+   "img": "~10:07"
+  },
+  {
+   "q": {
+    "zh": "你学习汉语几年了？",
+    "py": "Nǐ xuéxí Hànyǔ jǐ nián le?",
+    "vi": "Bạn học tiếng Trung mấy năm rồi?",
+    "au": "11/sk/10bdf5528c.mp3"
+   },
+   "a": {
+    "zh": "我学习汉语一年了。",
+    "py": "Wǒ xuéxí Hànyǔ yì nián le.",
+    "vi": "Mình học tiếng Trung được một năm rồi.",
+    "au": "11/sk/822c173373.mp3"
+   },
+   "keys": "年",
+   "img": "11-hoc"
+  },
+  {
+   "q": {
+    "zh": "你今年几岁了？",
+    "py": "Nǐ jīnnián jǐ suì le?",
+    "vi": "Năm nay bạn mấy tuổi rồi?",
+    "au": "11/sk/036b7ba2c3.mp3"
+   },
+   "a": {
+    "zh": "我今年八岁了。",
+    "py": "Wǒ jīnnián bā suì le.",
+    "vi": "Năm nay mình 8 tuổi rồi.",
+    "au": "11/sk/6782bfdd8f.mp3"
+   },
+   "keys": "岁",
+   "img": "11-namnay"
+  },
+  {
+   "q": {
+    "zh": "你会用汉语打电话吗？",
+    "py": "Nǐ huì yòng Hànyǔ dǎ diànhuà ma?",
+    "vi": "Bạn biết gọi điện bằng tiếng Trung không?",
+    "au": "11/sk/b65f900084.mp3"
+   },
+   "a": {
+    "zh": "会。",
+    "py": "Huì.",
+    "vi": "Mình biết.",
+    "au": "11/sk/ae1aea007c.mp3"
+   },
+   "keys": "会",
+   "img": "11-goi"
+  },
+  {
+   "q": {
+    "zh": "星期天你做什么？",
+    "py": "Xīngqītiān nǐ zuò shénme?",
+    "vi": "Chủ nhật bạn làm gì?",
+    "au": "11/sk/b55804dd40.mp3"
+   },
+   "a": {
+    "zh": "我和爸爸运动。",
+    "py": "Wǒ hé bàba yùndòng.",
+    "vi": "Mình tập thể thao với bố.",
+    "au": "11/sk/f63c34ac4d.mp3"
+   },
+   "keys": "运动|看|玩|学习|去|画",
+   "img": "11-thethao"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Chọn chữ",
+   "vi": "chonchu",
+   "items": [
+    {
+     "k": "ltxt",
+     "s": {
+      "zh": "现在几点了？",
+      "py": "Xiànzài jǐ diǎn le?",
+      "vi": "Bây giờ mấy giờ rồi?",
+      "au": "11/s/4-10_23.mp3"
+     },
+     "opts": [
+      [
+       "再见",
+       "Zàijiàn"
+      ],
+      [
+       "两点零七",
+       "Liǎng diǎn líng qī"
+      ],
+      [
+       "星期一",
+       "Xīngqīyī"
+      ]
+     ],
+     "ok": 1
+    },
+    {
+     "k": "ltxt",
+     "s": {
+      "zh": "我可以玩十分钟吗？",
+      "py": "Wǒ kěyǐ wán shí fēnzhōng ma?",
+      "vi": "Mình chơi mười phút được không?",
+      "au": "11/s/4-16_68.mp3"
+     },
+     "opts": [
+      [
+       "可以",
+       "Kěyǐ"
+      ],
+      [
+       "几个椅子",
+       "Jǐ ge yǐzi"
+      ],
+      [
+       "不客气",
+       "Bú kèqi"
+      ]
+     ],
+     "ok": 0
+    },
+    {
+     "k": "ltxt",
+     "s": {
+      "zh": "你在做什么呢？",
+      "py": "Nǐ zài zuò shénme ne?",
+      "vi": "Bạn đang làm gì thế?",
+      "au": "11/s/4-22_39.mp3"
+     },
+     "opts": [
+      [
+       "八分钟",
+       "Bā fēnzhōng"
+      ],
+      [
+       "来北京",
+       "Lái Běijīng"
+      ],
+      [
+       "打电话",
+       "Dǎ diànhuà"
+      ]
+     ],
+     "ok": 2
+    },
+    {
+     "k": "ltxt",
+     "s": {
+      "zh": "你弟弟在哪个房间？",
+      "py": "Nǐ dìdi zài nǎge fángjiān?",
+      "vi": "Em trai bạn ở phòng nào?",
+      "au": "11/s/4-27_71.mp3"
+     },
+     "opts": [
+      [
+       "他在房间里",
+       "Tā zài fángjiān lǐ"
+      ],
+      [
+       "他在六零七",
+       "Tā zài liù líng qī"
+      ],
+      [
+       "他今年八岁了",
+       "Tā jīnnián bā suì le"
+      ]
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你可以玩二十分钟。",
+      "py": "Nǐ kěyǐ wán èrshí fēnzhōng.",
+      "vi": "Con được chơi hai mươi phút.",
+      "au": "11/sk/04769c0b77.mp3"
+     },
+     "opts": [
+      "11-p20",
+      "11-p10",
+      "11-p5"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "下午你去哪儿？\n我去医院看爷爷。",
+      "py": "Xiàwǔ nǐ qù nǎr?\nWǒ qù yīyuàn kàn yéye.",
+      "vi": "Buổi chiều bạn đi đâu?\nMình đến bệnh viện thăm ông.",
+      "au": "11/sk/8de01af81a.mp3"
+     },
+     "opts": [
+      "1:xuexiao",
+      "1:shangdian",
+      "10-benhvien"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你在学习吗？\n没有，我在玩儿。",
+      "py": "Nǐ zài xuéxí ma?\nMéiyǒu, wǒ zài wánr.",
+      "vi": "Bạn đang học à?\nKhông, mình đang chơi.",
+      "au": "11/sk/b8a78a003d.mp3"
+     },
+     "opts": [
+      "11-hoc",
+      "11-choi",
+      "11-goi"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "玩儿",
+      "py": "wánr",
+      "vi": "chơi"
+     },
+     "img": "11-choi",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "来",
+      "py": "lái",
+      "vi": "đến"
+     },
+     "img": "11-chieu",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "一年有十二个月。",
+      "py": "Yì nián yǒu shí'èr ge yuè.",
+      "vi": "Một năm có mười hai tháng."
+     },
+     "img": "11-phut",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "我可以玩十分钟吗？",
+      "py": "Wǒ kěyǐ wán shí fēnzhōng ma?",
+      "vi": "Mình chơi mười phút được không?"
+     },
+     "img": "11-phut",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn tranh",
+   "vi": "doctranh",
+   "items": [
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "现在几点了？\n九点。",
+      "py": "Xiànzài jǐ diǎn le?\nJiǔ diǎn.",
+      "vi": "Bây giờ mấy giờ rồi?\n9 giờ."
+     },
+     "opts": [
+      "11-dA",
+      "11-dB",
+      "11-dC",
+      "11-dD"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "我的头发长吗？\n很长。",
+      "py": "Wǒ de tóufa cháng ma?\nHěn cháng.",
+      "vi": "Tóc mình dài không?\nRất dài."
+     },
+     "opts": [
+      "11-dA",
+      "11-dB",
+      "11-dC",
+      "11-dD"
+     ],
+     "ok": 3
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "你会用汉语打电话吗？\n会。",
+      "py": "Nǐ huì yòng Hànyǔ dǎ diànhuà ma?\nHuì.",
+      "vi": "Bạn biết gọi điện bằng tiếng Trung không?\nMình biết."
+     },
+     "opts": [
+      "11-dA",
+      "11-dB",
+      "11-dC",
+      "11-dD"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "谁的个子高？\n姐姐的个子比弟弟高。",
+      "py": "Shéi de gèzi gāo?\nJiějie de gèzi bǐ dìdi gāo.",
+      "vi": "Ai cao hơn?\nChị cao hơn em trai."
+     },
+     "opts": [
+      "11-dA",
+      "11-dB",
+      "11-dC",
+      "11-dD"
+     ],
+     "ok": 2
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "lohinh",
+   "dapnhanh"
+  ],
+  "hop": [
+   {
+    "k": "Nhìn đồng hồ, trả lời",
+    "img": "~3:05",
+    "q": "几点了？",
+    "qp": "Jǐ diǎn le?",
+    "a": "三点零五了。",
+    "ap": "Sān diǎn líng wǔ le."
+   },
+   {
+    "k": "Kể thật",
+    "img": "11-hoc",
+    "q": "你学习汉语几年了？",
+    "qp": "Nǐ xuéxí Hànyǔ jǐ nián le?",
+    "a": "我学习汉语一年了。",
+    "ap": "Wǒ xuéxí Hànyǔ yì nián le."
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "q": "Mình cao hơn trước rồi.",
+    "a": "我比以前高了。",
+    "ap": "Wǒ bǐ yǐqián gāo le."
+   },
+   {
+    "k": "Ôn Bài 10",
+    "img": "10-dauran",
+    "q": "你怎么了？",
+    "qp": "Nǐ zěnme le?",
+    "a": "我牙疼。",
+    "ap": "Wǒ yá téng."
+   }
+  ],
+  "matthan": {
+   "w": [
+    "shu",
+    "qianbi",
+    "dianshi",
+    "xiangjiao"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 2 – Bài 11 và Bài test 11, kể một ngày Chủ nhật của con, quay video nộp lên Google Classroom."
+}

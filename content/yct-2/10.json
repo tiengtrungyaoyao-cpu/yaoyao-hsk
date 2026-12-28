@@ -1,0 +1,1468 @@
+{
+ "title": "你怎么了？",
+ "vi": "Bài 10 · Con sao thế?",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "你怎么了？",
+   "py": "Nǐ zěnme le?",
+   "vi": "Con sao thế?",
+   "so": "第十课",
+   "img": "10-bk1"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "10-saothe",
+     "Hỏi thăm: 你怎么了？"
+    ],
+    [
+     "10-dauchan",
+     "Nói mình đau ở đâu"
+    ],
+    [
+     "10-het",
+     "Nói: hết đau rồi, không … nữa"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "9-xong",
+     "q": {
+      "zh": "你今天吃什么了？",
+      "py": "Nǐ jīntiān chī shénme le?",
+      "vi": "Hôm nay bạn ăn gì rồi?",
+      "au": "10/sk/d46b0add53.mp3"
+     },
+     "a": {
+      "zh": "我吃了两个包子。",
+      "py": "Wǒ chī le liǎng ge bāozi.",
+      "vi": "Mình đã ăn hai cái bánh bao.",
+      "au": "10/sk/f3b6db5908.mp3"
+     }
+    },
+    {
+     "img": "9-vetranh",
+     "q": {
+      "zh": "你昨天做什么了？",
+      "py": "Nǐ zuótiān zuò shénme le?",
+      "vi": "Hôm qua bạn đã làm gì?",
+      "au": "10/sk/074b29dc7d.mp3"
+     },
+     "a": {
+      "zh": "我画画儿了。",
+      "py": "Wǒ huà huàr le.",
+      "vi": "Con vẽ tranh.",
+      "au": "10/sk/47cdbd948b.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "shou",
+    "yanjing",
+    "erduo",
+    "bizi",
+    "toufa",
+    "yisheng"
+   ],
+   "n": 6
+  },
+  {
+   "k": "tu",
+   "w": "jiao3",
+   "vd": [
+    {
+     "zh": "我的脚很大。",
+     "py": "Wǒ de jiǎo hěn dà.",
+     "vi": "Bàn chân mình rất to.",
+     "au": "10/sk/9b090e070b.mp3"
+    },
+    {
+     "zh": "你的脚真小！",
+     "py": "Nǐ de jiǎo zhēn xiǎo!",
+     "vi": "Chân bạn nhỏ thật!",
+     "au": "10/sk/1756541112.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "头 牙 肚子 腿",
+    "",
+    "Mở rộng: cơ thể của mình"
+   ],
+   "w": [
+    "tou",
+    "ya",
+    "duzi",
+    "tui"
+   ],
+   "n": 4
+  },
+  {
+   "k": "tu",
+   "w": "teng",
+   "vd": [
+    {
+     "zh": "疼不疼？",
+     "py": "Téng bu téng?",
+     "vi": "Có đau không?",
+     "au": "10/sk/c5075bc64b.mp3"
+    },
+    {
+     "zh": "我脚疼。",
+     "py": "Wǒ jiǎo téng.",
+     "vi": "Mình đau chân.",
+     "au": "10/sk/0b8f7dd30a.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "zenmele",
+   "vd": [
+    {
+     "zh": "弟弟怎么了？",
+     "py": "Dìdi zěnme le?",
+     "vi": "Em trai sao thế?",
+     "au": "10/sk/fc4458fa54.mp3"
+    },
+    {
+     "zh": "你怎么了？",
+     "py": "Nǐ zěnme le?",
+     "vi": "Con sao thế?",
+     "au": "10/s/2-12_10.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你怎么了？",
+    "",
+    "Bấm tranh rồi nói đau ở đâu"
+   ],
+   "q": {
+    "zh": "你怎么了？",
+    "py": "Nǐ zěnme le?",
+    "vi": "Con sao thế?",
+    "au": "10/s/2-12_10.mp3"
+   },
+   "o": [
+    {
+     "img": "10-dauchan",
+     "s": {
+      "zh": "我脚疼。",
+      "py": "Wǒ jiǎo téng.",
+      "vi": "Con đau chân.",
+      "au": "10/sk/0b8f7dd30a.mp3"
+     }
+    },
+    {
+     "img": "10-daudau",
+     "s": {
+      "zh": "我头疼。",
+      "py": "Wǒ tóu téng.",
+      "vi": "Con đau đầu.",
+      "au": "10/sk/e8270f7566.mp3"
+     }
+    },
+    {
+     "img": "10-dauran",
+     "s": {
+      "zh": "我牙疼。",
+      "py": "Wǒ yá téng.",
+      "vi": "Con đau răng.",
+      "au": "10/sk/939dffb7cd.mp3"
+     }
+    },
+    {
+     "img": "10-daubung",
+     "s": {
+      "zh": "我肚子疼。",
+      "py": "Wǒ dùzi téng.",
+      "vi": "Con đau bụng.",
+      "au": "10/sk/b5e8ef8d06.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我＿＿疼。",
+    ""
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "发烧 — 咳嗽",
+    "fā shāo — késou",
+    "Mở rộng: con bị ốm"
+   ],
+   "w": [
+    "fashao",
+    "kesou"
+   ],
+   "n": 2
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "10-bk1",
+   "o": [
+    {
+     "zh": "明明，起床！",
+     "py": "Míngming, qǐ chuáng!",
+     "vi": "Minh Minh, dậy đi con!",
+     "au": "10/s/2-2_72.mp3"
+    },
+    {
+     "zh": "妈妈，我今天不去学校了，可以吗？",
+     "py": "Māma, wǒ jīntiān bú qù xuéxiào le, kěyǐ ma?",
+     "vi": "Mẹ ơi, hôm nay con không đi học nữa được không?",
+     "au": "10/s/2-5_90.mp3"
+    },
+    {
+     "zh": "你怎么了？",
+     "py": "Nǐ zěnme le?",
+     "vi": "Con sao thế?",
+     "au": "10/s/2-12_10.mp3"
+    },
+    {
+     "zh": "我脚疼！",
+     "py": "Wǒ jiǎo téng!",
+     "vi": "Con đau chân!",
+     "au": "10/s/2-14_60.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "10/s/2-2_72.mp3",
+    "10/s/2-5_90.mp3",
+    "10/s/2-12_10.mp3",
+    "10/s/2-14_60.mp3"
+   ],
+   "s": {
+    "zh": "明明怎么了？",
+    "py": "Míngming zěnme le?",
+    "vi": "Minh Minh sao thế?",
+    "au": "10/sk/860b6fe326.mp3"
+   },
+   "opts": [
+    "10-dauran",
+    "10-daudau",
+    "10-dauchan"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "tu",
+   "w": "yiyuan",
+   "vd": [
+    {
+     "zh": "这是医院。",
+     "py": "Zhè shì yīyuàn.",
+     "vi": "Đây là bệnh viện.",
+     "au": "10/sk/f5a241b933.mp3"
+    },
+    {
+     "zh": "我不要去医院。",
+     "py": "Wǒ bú yào qù yīyuàn.",
+     "vi": "Con không muốn đi bệnh viện.",
+     "au": "10/sk/a7e1f7c5a1.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "yisheng",
+   "vd": [
+    {
+     "zh": "他是医院的医生。",
+     "py": "Tā shì yīyuàn de yīshēng.",
+     "vi": "Chú ấy là bác sĩ của bệnh viện.",
+     "au": "10/sk/78a67da1a4.mp3"
+    },
+    {
+     "zh": "我们去看医生。",
+     "py": "Wǒmen qù kàn yīshēng.",
+     "vi": "Mẹ con mình đi khám bác sĩ.",
+     "au": "10/s/2-17_35.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "不……了",
+    "",
+    "Không … nữa"
+   ],
+   "q": {
+    "zh": "你怎么了？",
+    "py": "Nǐ zěnme le?",
+    "vi": "Con sao thế?",
+    "au": "10/s/2-12_10.mp3"
+   },
+   "o": [
+    {
+     "img": "10-het",
+     "s": {
+      "zh": "我不疼了。",
+      "py": "Wǒ bù téng le.",
+      "vi": "Mình không đau nữa.",
+      "au": "10/sk/5e1601561b.mp3"
+     }
+    },
+    {
+     "img": "10-khongdihoc",
+     "s": {
+      "zh": "我不去学校了。",
+      "py": "Wǒ bú qù xuéxiào le.",
+      "vi": "Mình không đi học nữa.",
+      "au": "10/sk/c0636aff1c.mp3"
+     }
+    },
+    {
+     "img": "9-chuaxong",
+     "s": {
+      "zh": "我不吃了。",
+      "py": "Wǒ bù chī le.",
+      "vi": "Mình không ăn nữa.",
+      "au": "10/sk/c2273d24a3.mp3"
+     }
+    },
+    {
+     "img": "10-hetsua",
+     "s": {
+      "zh": "我不喝牛奶了。",
+      "py": "Wǒ bù hē niúnǎi le.",
+      "vi": "Mình không uống sữa nữa.",
+      "au": "10/sk/7f5d85fd9c.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我＿＿了。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "10-bk2",
+   "o": [
+    {
+     "zh": "我们去看医生。",
+     "py": "Wǒmen qù kàn yīshēng.",
+     "vi": "Mẹ con mình đi khám bác sĩ.",
+     "au": "10/s/2-17_35.mp3"
+    },
+    {
+     "zh": "妈妈，我不去医院，我去学校。",
+     "py": "Māma, wǒ bú qù yīyuàn, wǒ qù xuéxiào.",
+     "vi": "Mẹ ơi, con không đi bệnh viện, con đi học.",
+     "au": "10/s/2-20_17.mp3"
+    },
+    {
+     "zh": "去学校？你脚不疼了？",
+     "py": "Qù xuéxiào? Nǐ jiǎo bù téng le?",
+     "vi": "Đi học? Chân con hết đau rồi à?",
+     "au": "10/s/2-25_39.mp3"
+    },
+    {
+     "zh": "不疼了！",
+     "py": "Bù téng le!",
+     "vi": "Hết đau rồi ạ!",
+     "au": "10/s/2-30_03.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "10/s/2-17_35.mp3",
+    "10/s/2-20_17.mp3",
+    "10/s/2-25_39.mp3",
+    "10/s/2-30_03.mp3"
+   ],
+   "s": {
+    "zh": "明明要去哪儿？",
+    "py": "Míngming yào qù nǎr?",
+    "vi": "Minh Minh muốn đi đâu?",
+    "au": "10/sk/1c21f0aeab.mp3"
+   },
+   "opts": [
+    "10-benhvien",
+    "1:xuexiao",
+    "1:shangdian"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "yisheng",
+    "jiao3",
+    "teng",
+    "zenmele",
+    "yiyuan"
+   ],
+   "n": 5
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "你怎么了？",
+      "py": "Nǐ zěnme le?",
+      "vi": "Con sao thế?",
+      "au": "10/s/2-12_10.mp3"
+     },
+     {
+      "zh": "我头疼。",
+      "py": "Wǒ tóu téng.",
+      "vi": "Mình đau đầu.",
+      "au": "10/sk/e8270f7566.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你脚不疼了？",
+      "py": "Nǐ jiǎo bù téng le?",
+      "vi": "Chân bạn hết đau rồi à?",
+      "au": "10/sk/d4559eb947.mp3"
+     },
+     {
+      "zh": "不疼了！",
+      "py": "Bù téng le!",
+      "vi": "Hết đau rồi ạ!",
+      "au": "10/s/2-30_03.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "妈妈去哪儿了？",
+      "py": "Māma qù nǎr le?",
+      "vi": "Mẹ đi đâu rồi?",
+      "au": "10/sk/850cd6888e.mp3"
+     },
+     {
+      "zh": "她去医院了。",
+      "py": "Tā qù yīyuàn le.",
+      "vi": "Chị ấy đi bệnh viện rồi.",
+      "au": "10/sk/077869fe08.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "好朋友",
+    "hǎo péngyou",
+    "Truyện nhỏ: Bạn tốt"
+   ],
+   "o": [
+    [
+     "10-tr1",
+     {
+      "zh": "你们好！\n你是谁？我们不认识你！",
+      "py": "Nǐmen hǎo!\nNǐ shì shéi? Wǒmen bú rènshi nǐ!",
+      "vi": "Chào các bạn!\nBạn là ai? Chúng mình không quen bạn!",
+      "au": "10/s/3-6_72.mp3"
+     }
+    ],
+    [
+     "10-tr2",
+     {
+      "zh": "我以前是毛毛虫，现在是小蝴蝶了！",
+      "py": "Wǒ yǐqián shì máomaochóng, xiànzài shì xiǎo húdié le!",
+      "vi": "Trước đây mình là sâu róm, bây giờ là bướm nhỏ rồi!",
+      "au": "10/s/3-12_52.mp3"
+     }
+    ],
+    [
+     "10-tr3",
+     {
+      "zh": "你会飞了！\n你比以前漂亮了！",
+      "py": "Nǐ huì fēi le!\nNǐ bǐ yǐqián piàoliang le!",
+      "vi": "Bạn biết bay rồi!\nBạn đẹp hơn trước rồi!",
+      "au": "10/s/3-18_56.mp3"
+     }
+    ],
+    [
+     "10-tr4",
+     {
+      "zh": "以前我们是好朋友，现在还是好朋友！",
+      "py": "Yǐqián wǒmen shì hǎo péngyou, xiànzài háishi hǎo péngyou!",
+      "vi": "Trước đây chúng mình là bạn tốt, bây giờ vẫn là bạn tốt!",
+      "au": "10/s/3-24_76.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "我",
+      "今天",
+      "不去",
+      "学校",
+      "了。"
+     ],
+     "s": {
+      "zh": "我今天不去学校了。",
+      "py": "Wǒ jīntiān bú qù xuéxiào le.",
+      "vi": "Hôm nay mình không đi học nữa.",
+      "au": "10/sk/677c8ad1e8.mp3"
+     }
+    },
+    {
+     "t": [
+      "你的",
+      "脚",
+      "还",
+      "疼",
+      "吗？"
+     ],
+     "s": {
+      "zh": "你的脚还疼吗？",
+      "py": "Nǐ de jiǎo hái téng ma?",
+      "vi": "Chân bạn còn đau không?",
+      "au": "10/sk/2db0bdc1e6.mp3"
+     }
+    },
+    {
+     "t": [
+      "我们",
+      "去",
+      "医院",
+      "看医生。"
+     ],
+     "s": {
+      "zh": "我们去医院看医生。",
+      "py": "Wǒmen qù yīyuàn kàn yīshēng.",
+      "vi": "Mẹ con mình đi bệnh viện khám bác sĩ.",
+      "au": "10/sk/cb3b20579e.mp3"
+     }
+    },
+    {
+     "t": [
+      "家里",
+      "没有",
+      "牛奶",
+      "了。"
+     ],
+     "s": {
+      "zh": "家里没有牛奶了。",
+      "py": "Jiā li méiyǒu niúnǎi le.",
+      "vi": "Trong nhà hết sữa rồi.",
+      "au": "10/sk/e24bb17cba.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "jiao3",
+    "teng",
+    "zenmele",
+    "yiyuan",
+    "yisheng"
+   ],
+   "n": 5,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "nghe",
+  "chem",
+  "nha",
+  "khac"
+ ],
+ "tv": [
+  "jiao3",
+  "tou",
+  "ya",
+  "duzi",
+  "teng",
+  "zenmele",
+  "yiyuan",
+  "yisheng",
+  "shou",
+  "erduo",
+  "shuiguo",
+  "le",
+  "hua4",
+  "pengyou",
+  "tui",
+  "fashao",
+  "kesou"
+ ],
+ "noun": [
+  "jiao3",
+  "tou",
+  "ya",
+  "duzi",
+  "tui",
+  "yiyuan",
+  "yisheng",
+  "fashao",
+  "kesou",
+  "shou",
+  "yanjing",
+  "erduo",
+  "bizi",
+  "xuexiao",
+  "bingqilin",
+  "xiongmao"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "我",
+    "今天",
+    "不去",
+    "学校",
+    "了。"
+   ],
+   "s": {
+    "zh": "我今天不去学校了。",
+    "py": "Wǒ jīntiān bú qù xuéxiào le.",
+    "vi": "Hôm nay mình không đi học nữa.",
+    "au": "10/sk/677c8ad1e8.mp3"
+   }
+  },
+  {
+   "t": [
+    "你的",
+    "脚",
+    "还",
+    "疼",
+    "吗？"
+   ],
+   "s": {
+    "zh": "你的脚还疼吗？",
+    "py": "Nǐ de jiǎo hái téng ma?",
+    "vi": "Chân bạn còn đau không?",
+    "au": "10/sk/2db0bdc1e6.mp3"
+   }
+  },
+  {
+   "t": [
+    "我们",
+    "去",
+    "医院",
+    "看医生。"
+   ],
+   "s": {
+    "zh": "我们去医院看医生。",
+    "py": "Wǒmen qù yīyuàn kàn yīshēng.",
+    "vi": "Mẹ con mình đi bệnh viện khám bác sĩ.",
+    "au": "10/sk/cb3b20579e.mp3"
+   }
+  },
+  {
+   "t": [
+    "家里",
+    "没有",
+    "牛奶",
+    "了。"
+   ],
+   "s": {
+    "zh": "家里没有牛奶了。",
+    "py": "Jiā li méiyǒu niúnǎi le.",
+    "vi": "Trong nhà hết sữa rồi.",
+    "au": "10/sk/e24bb17cba.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "的",
+    "头",
+    "不疼",
+    "了。"
+   ],
+   "s": {
+    "zh": "我的头不疼了。",
+    "py": "Wǒ de tóu bù téng le.",
+    "vi": "Đầu mình hết đau rồi.",
+    "au": "10/sk/2abd5aaff0.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "吃了",
+    "很多",
+    "冰淇淋，",
+    "肚子",
+    "疼。"
+   ],
+   "s": {
+    "zh": "我吃了很多冰淇淋，肚子疼。",
+    "py": "Wǒ chī le hěn duō bīngqílín, dùzi téng.",
+    "vi": "Mình ăn nhiều kem nên đau bụng.",
+    "au": "10/sk/f24e75aff0.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "jiao3",
+    "shou",
+    "tou",
+    "xiangjiao"
+   ],
+   3
+  ],
+  [
+   [
+    "yiyuan",
+    "xuexiao",
+    "shangdian",
+    "ya"
+   ],
+   3
+  ],
+  [
+   [
+    "fashao",
+    "huahuar",
+    "kesou",
+    "teng"
+   ],
+   1
+  ],
+  [
+   [
+    "yisheng",
+    "laoshi",
+    "xuesheng",
+    "bingqilin"
+   ],
+   3
+  ]
+ ],
+ "viet": [
+  "头",
+  "牙",
+  "手"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "医生",
+    "py": "yīshēng",
+    "vi": "bác sĩ",
+    "au": "5/sk/b2b320e9a0.mp3"
+   },
+   "img": "5-bacsi",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "怎么了",
+    "py": "zěnme le",
+    "vi": "sao thế, bị làm sao",
+    "au": "10/sk/6c44b6b968.mp3"
+   },
+   "img": "10-ho",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我不吃了。",
+    "py": "Wǒ bù chī le.",
+    "vi": "Mình không ăn nữa.",
+    "au": "10/sk/c2273d24a3.mp3"
+   },
+   "img": "9-chuaxong",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我脚疼。",
+    "py": "Wǒ jiǎo téng.",
+    "vi": "Mình đau chân.",
+    "au": "10/sk/0b8f7dd30a.mp3"
+   },
+   "img": "10-daubung",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你怎么了？\n我牙疼。",
+    "py": "Nǐ zěnme le?\nWǒ yá téng.",
+    "vi": "Bạn sao thế?\nMình đau răng.",
+    "au": "10/sk/d2c6a77359.mp3"
+   },
+   "opts": [
+    "10-dauchan",
+    "10-dauran",
+    "10-daubung"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你去哪儿？\n我去医院看医生。",
+    "py": "Nǐ qù nǎr?\nWǒ qù yīyuàn kàn yīshēng.",
+    "vi": "Bạn đi đâu?\nMình đi bệnh viện khám bác sĩ.",
+    "au": "10/sk/bb61562d50.mp3"
+   },
+   "opts": [
+    "10-benhvien",
+    "1:xuexiao",
+    "1:shangdian"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "妹妹怎么了？\n她发烧了。",
+    "py": "Mèimei zěnme le?\nTā fā shāo le.",
+    "vi": "Em gái sao thế?\nEm bị sốt.",
+    "au": "10/sk/cb60043657.mp3"
+   },
+   "opts": [
+    "10-dauchan",
+    "10-dauran",
+    "10-sot"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你头还疼吗？\n不疼了！",
+    "py": "Nǐ tóu hái téng ma?\nBù téng le!",
+    "vi": "Đầu bạn còn đau không?\nHết đau rồi!",
+    "au": "10/sk/e4302f7163.mp3"
+   },
+   "opts": [
+    "10-daudau",
+    "10-het",
+    "10-ho"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "你怎么了？",
+    "py": "Nǐ zěnme le?",
+    "vi": "Con sao thế?",
+    "au": "10/s/2-12_10.mp3"
+   },
+   "img": "10-saothe"
+  },
+  {
+   "s": {
+    "zh": "我脚疼！",
+    "py": "Wǒ jiǎo téng!",
+    "vi": "Con đau chân!",
+    "au": "10/s/2-14_60.mp3"
+   },
+   "img": "10-dauchan"
+  },
+  {
+   "s": {
+    "zh": "妈妈，我今天不去学校了，可以吗？",
+    "py": "Māma, wǒ jīntiān bú qù xuéxiào le, kěyǐ ma?",
+    "vi": "Mẹ ơi, hôm nay con không đi học nữa được không?",
+    "au": "10/s/2-5_90.mp3"
+   },
+   "img": "10-khongdihoc"
+  },
+  {
+   "s": {
+    "zh": "我们去看医生。",
+    "py": "Wǒmen qù kàn yīshēng.",
+    "vi": "Mẹ con mình đi khám bác sĩ.",
+    "au": "10/s/2-17_35.mp3"
+   },
+   "img": "5-bacsi"
+  },
+  {
+   "s": {
+    "zh": "不疼了！",
+    "py": "Bù téng le!",
+    "vi": "Hết đau rồi ạ!",
+    "au": "10/s/2-30_03.mp3"
+   },
+   "img": "10-het"
+  },
+  {
+   "s": {
+    "zh": "我以前是毛毛虫，现在是小蝴蝶了！",
+    "py": "Wǒ yǐqián shì máomaochóng, xiànzài shì xiǎo húdié le!",
+    "vi": "Trước đây mình là sâu róm, bây giờ là bướm nhỏ rồi!",
+    "au": "10/s/3-12_52.mp3"
+   },
+   "img": "10-tr2"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "你怎么了？",
+    "py": "Nǐ zěnme le?",
+    "vi": "Con sao thế?",
+    "au": "10/s/2-12_10.mp3"
+   },
+   "a": {
+    "zh": "我头疼。",
+    "py": "Wǒ tóu téng.",
+    "vi": "Mình đau đầu.",
+    "au": "10/sk/d652c50080.mp3"
+   },
+   "keys": "疼",
+   "img": "10-daudau"
+  },
+  {
+   "q": {
+    "zh": "你脚不疼了？",
+    "py": "Nǐ jiǎo bù téng le?",
+    "vi": "Chân bạn hết đau rồi à?",
+    "au": "10/sk/d03827041d.mp3"
+   },
+   "a": {
+    "zh": "不疼了，谢谢！",
+    "py": "Bù téng le, xièxie!",
+    "vi": "Hết đau rồi, cảm ơn!",
+    "au": "10/sk/56b74403f6.mp3"
+   },
+   "keys": "疼",
+   "img": "10-het"
+  },
+  {
+   "q": {
+    "zh": "你要去医院吗？",
+    "py": "Nǐ yào qù yīyuàn ma?",
+    "vi": "Con có muốn đi bệnh viện không?",
+    "au": "10/sk/93b728273c.mp3"
+   },
+   "a": {
+    "zh": "我不要去医院。",
+    "py": "Wǒ bú yào qù yīyuàn.",
+    "vi": "Con không muốn đi bệnh viện.",
+    "au": "10/sk/45390c9d2e.mp3"
+   },
+   "keys": "去|医院",
+   "img": "10-benhvien"
+  },
+  {
+   "q": {
+    "zh": "家里有牛奶吗？",
+    "py": "Jiā li yǒu niúnǎi ma?",
+    "vi": "Trong nhà có sữa không?",
+    "au": "10/sk/3aa66b2046.mp3"
+   },
+   "a": {
+    "zh": "家里没有牛奶了。",
+    "py": "Jiā li méiyǒu niúnǎi le.",
+    "vi": "Trong nhà hết sữa rồi.",
+    "au": "10/sk/e24bb17cba.mp3"
+   },
+   "keys": "没有|有",
+   "img": "10-hetsua"
+  },
+  {
+   "q": {
+    "zh": "你今天怎么不去学校？",
+    "py": "Nǐ jīntiān zěnme bú qù xuéxiào?",
+    "vi": "Sao hôm nay bạn không đi học?",
+    "au": "10/sk/64e2eb8e51.mp3"
+   },
+   "a": {
+    "zh": "我发烧了。",
+    "py": "Wǒ fā shāo le.",
+    "vi": "Mình bị sốt.",
+    "au": "10/sk/8f04b93424.mp3"
+   },
+   "keys": "疼|发烧|咳嗽|医",
+   "img": "10-sot"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你姐姐去哪儿了？\n她去医院了。",
+      "py": "Nǐ jiějie qù nǎr le?\nTā qù yīyuàn le.",
+      "vi": "Chị bạn đi đâu rồi?\nChị ấy đi bệnh viện rồi.",
+      "au": "10/s/4-7_76.mp3"
+     },
+     "opts": [
+      "10-t1a",
+      "10-t1b",
+      "10-t1c"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你的脚怎么样了？\n好多了，谢谢你。",
+      "py": "Nǐ de jiǎo zěnmeyàng le?\nHǎo duō le, xièxie nǐ.",
+      "vi": "Chân bạn thế nào rồi?\nĐỡ nhiều rồi, cảm ơn bạn.",
+      "au": "10/s/4-15_15.mp3"
+     },
+     "opts": [
+      "10-t2a",
+      "10-t2b",
+      "10-t2c"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "医生，我的耳朵好了吗？\n我看看。",
+      "py": "Yīshēng, wǒ de ěrduo hǎo le ma?\nWǒ kànkan.",
+      "vi": "Bác sĩ ơi, tai cháu khỏi chưa ạ?\nĐể bác xem.",
+      "au": "10/s/4-23_79.mp3"
+     },
+     "opts": [
+      "10-t3a",
+      "10-t3b",
+      "10-t3c"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "他怎么了？\n没关系，他觉得不好吃。",
+      "py": "Tā zěnme le?\nMéi guānxi, tā juéde bù hǎochī.",
+      "vi": "Em ấy sao thế?\nKhông sao, em ấy thấy không ngon.",
+      "au": "10/s/4-32_51.mp3"
+     },
+     "opts": [
+      "10-t4a",
+      "10-t4b",
+      "10-t4c"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你怎么了？\n我肚子疼。",
+      "py": "Nǐ zěnme le?\nWǒ dùzi téng.",
+      "vi": "Bạn sao thế?\nMình đau bụng.",
+      "au": "10/sk/96cbababfa.mp3"
+     },
+     "opts": [
+      "10-daubung",
+      "10-daudau",
+      "10-dauran"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你今天去学校吗？\n不去，我咳嗽。",
+      "py": "Nǐ jīntiān qù xuéxiào ma?\nBú qù, wǒ késou.",
+      "vi": "Hôm nay bạn đi học không?\nKhông, mình bị ho.",
+      "au": "10/sk/da0fca74a5.mp3"
+     },
+     "opts": [
+      "10-dauchan",
+      "10-het",
+      "10-ho"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "妈妈，我要喝牛奶。\n家里没有牛奶了。",
+      "py": "Māma, wǒ yào hē niúnǎi.\nJiā li méiyǒu niúnǎi le.",
+      "vi": "Mẹ ơi, con muốn uống sữa.\nTrong nhà hết sữa rồi.",
+      "au": "10/sk/077e328b90.mp3"
+     },
+     "opts": [
+      "9-chuaxong",
+      "10-hetsua",
+      "10-khongdihoc"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "疼",
+      "py": "téng",
+      "vi": "đau"
+     },
+     "img": "10-dau2",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "医院",
+      "py": "yīyuàn",
+      "vi": "bệnh viện"
+     },
+     "img": "10-ho",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "我肚子疼。",
+      "py": "Wǒ dùzi téng.",
+      "vi": "Con đau bụng."
+     },
+     "img": "10-hetsua",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "我不喝牛奶了。",
+      "py": "Wǒ bù hē niúnǎi le.",
+      "vi": "Mình không uống sữa nữa."
+     },
+     "img": "10-hetsua",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn từ điền vào chỗ trống",
+   "vi": "dientu",
+   "items": [
+    {
+     "k": "fill",
+     "s": {
+      "zh": "妈妈，家里没有牛奶（　）。\n我明天去买。",
+      "py": "Māma, jiā li méiyǒu niúnǎi (　).\nWǒ míngtiān qù mǎi.",
+      "vi": "Mẹ ơi, trong nhà hết sữa rồi.\nMai mẹ đi mua."
+     },
+     "opts": [
+      [
+       "怎么",
+       "zěnme"
+      ],
+      [
+       "不",
+       "bù"
+      ],
+      [
+       "了",
+       "le"
+      ],
+      [
+       "可以",
+       "kěyǐ"
+      ]
+     ],
+     "ok": 2
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "请喝茶。\n（　）喝了，我现在要去学校。",
+      "py": "Qǐng hē chá.\n (　) Hē le, wǒ xiànzài yào qù xuéxiào.",
+      "vi": "Mời bạn uống trà.\nMình không uống nữa, bây giờ mình phải đến trường."
+     },
+     "opts": [
+      [
+       "怎么",
+       "zěnme"
+      ],
+      [
+       "不",
+       "bù"
+      ],
+      [
+       "了",
+       "le"
+      ],
+      [
+       "可以",
+       "kěyǐ"
+      ]
+     ],
+     "ok": 1
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "姐姐，你的手（　）了？\n没关系。",
+      "py": "Jiějie, nǐ de shǒu (　) le?\nMéi guānxi.",
+      "vi": "Chị ơi, tay chị sao thế?\nKhông sao đâu."
+     },
+     "opts": [
+      [
+       "怎么",
+       "zěnme"
+      ],
+      [
+       "不",
+       "bù"
+      ],
+      [
+       "了",
+       "le"
+      ],
+      [
+       "可以",
+       "kěyǐ"
+      ]
+     ],
+     "ok": 0
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "今天中午吃米饭，（　）吗？\n可以。",
+      "py": "Jīntiān zhōngwǔ chī mǐfàn, (　) ma?\nKěyǐ.",
+      "vi": "Trưa nay ăn cơm, được không?\nĐược."
+     },
+     "opts": [
+      [
+       "怎么",
+       "zěnme"
+      ],
+      [
+       "不",
+       "bù"
+      ],
+      [
+       "了",
+       "le"
+      ],
+      [
+       "可以",
+       "kěyǐ"
+      ]
+     ],
+     "ok": 3
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "dapnhanh",
+   "lohinh"
+  ],
+  "hop": [
+   {
+    "k": "Đóng vai bác sĩ",
+    "img": "5-bacsi",
+    "q": "你怎么了？",
+    "qp": "Nǐ zěnme le?",
+    "a": "我牙疼。",
+    "ap": "Wǒ yá téng."
+   },
+   {
+    "k": "Làm động tác",
+    "q": "我肚子疼！",
+    "qp": "Wǒ dùzi téng!",
+    "a": "Ôm bụng",
+    "ap": "cả lớp hỏi: 你怎么了？"
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "q": "Hôm nay mình không đi học nữa.",
+    "a": "我今天不去学校了。",
+    "ap": "Wǒ jīntiān bú qù xuéxiào le."
+   },
+   {
+    "k": "Ôn Bài 9",
+    "img": "9-chuaxong",
+    "q": "Đổi sang “chưa ăn”: 我吃水果了。",
+    "a": "我没吃水果。",
+    "ap": "Wǒ méi chī shuǐguǒ."
+   }
+  ],
+  "matthan": {
+   "w": [
+    "xiangjiao",
+    "bingqilin",
+    "baozi",
+    "pingguo"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 2 – Bài 10 và Bài test 10, đóng vai bác sĩ – bệnh nhân với bố mẹ, quay video nộp lên Google Classroom.",
+ "houses": [
+  [
+   "身体",
+   "shēntǐ",
+   "Cơ thể"
+  ],
+  [
+   "水果",
+   "shuǐguǒ",
+   "Hoa quả"
+  ],
+  [
+   "人",
+   "rén",
+   "Người"
+  ],
+  [
+   "动物",
+   "dòngwù",
+   "Con vật"
+  ]
+ ],
+ "sort": [
+  [
+   "jiao3",
+   0
+  ],
+  [
+   "shou",
+   0
+  ],
+  [
+   "erduo",
+   0
+  ],
+  [
+   "yanjing",
+   0
+  ],
+  [
+   "bizi",
+   0
+  ],
+  [
+   "xiangjiao",
+   1
+  ],
+  [
+   "xigua",
+   1
+  ],
+  [
+   "putao",
+   1
+  ],
+  [
+   "yisheng",
+   2
+  ],
+  [
+   "chushi",
+   2
+  ],
+  [
+   "laoshi",
+   2
+  ],
+  [
+   "xiongmao",
+   3
+  ],
+  [
+   "mao",
+   3
+  ],
+  [
+   "niao",
+   3
+  ]
+ ]
+}

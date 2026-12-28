@@ -1,0 +1,81 @@
+{
+ "book": "yct-2",
+ "title": "YCT标准教程 2",
+ "tu": "tu",
+ "open": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "lessons": [
+  [
+   "我可以坐这儿吗？",
+   "Mình ngồi đây được không?",
+   "1-ngoi"
+  ],
+  [
+   "你早上几点起床？",
+   "Buổi sáng bạn dậy lúc mấy giờ?",
+   "2-day"
+  ],
+  [
+   "你的铅笔呢？",
+   "Bút chì của bạn đâu?",
+   "3-bk1"
+  ],
+  [
+   "书包里有两本书。",
+   "Trong cặp có hai quyển sách.",
+   "4-bk1"
+  ],
+  [
+   "你会不会做饭？",
+   "Bạn biết nấu ăn không?",
+   "5-bk1"
+  ],
+  [
+   "包子多少钱一个？",
+   "Bánh bao bao nhiêu tiền một cái?",
+   "6-bk1"
+  ],
+  [
+   "今天比昨天热。",
+   "Hôm nay nóng hơn hôm qua.",
+   "7-nong"
+  ],
+  [
+   "马丁比我大三岁。",
+   "Martin lớn hơn mình ba tuổi.",
+   "8-bk2"
+  ],
+  [
+   "你今天做什么了？",
+   "Hôm nay con đã làm gì?",
+   "9-bk2"
+  ],
+  [
+   "你怎么了？",
+   "Bạn sao thế?",
+   "10-bk1"
+  ],
+  [
+   "我来北京一年了。",
+   "Mình đến Bắc Kinh được một năm rồi.",
+   "11-bk2"
+  ],
+  [
+   "复习",
+   "Ôn tập cả cuốn",
+   "12-sach"
+  ]
+ ]
+}

@@ -1,0 +1,1564 @@
+{
+ "title": "你的铅笔呢？",
+ "vi": "Bài 3 · Bút chì của bạn đâu?",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "你的铅笔呢？",
+   "py": "Nǐ de qiānbǐ ne?",
+   "vi": "Bút chì của bạn đâu?",
+   "so": "第三课",
+   "img": "3-bk1"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "3-phong",
+     "Gọi tên đồ vật trong phòng"
+    ],
+    [
+     "3-but",
+     "Hỏi: …của bạn đâu?"
+    ],
+    [
+     "3-tren",
+     "Nói vật ở trên, ở trong"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "2-day",
+     "q": {
+      "zh": "你早上几点起床？",
+      "py": "Nǐ zǎoshang jǐ diǎn qǐ chuáng?",
+      "vi": "Buổi sáng bạn dậy lúc mấy giờ?",
+      "au": "3/sk/8438a9255d.mp3"
+     },
+     "a": {
+      "zh": "我六点起床。",
+      "py": "Wǒ liù diǎn qǐ chuáng.",
+      "vi": "Mình dậy lúc 6 giờ.",
+      "au": "3/sk/7bb790b69c.mp3"
+     }
+    },
+    {
+     "img": "1:mao",
+     "q": {
+      "zh": "小猫在哪儿？",
+      "py": "Xiǎo māo zài nǎr?",
+      "vi": "Mèo con ở đâu?",
+      "au": "3/sk/f11cb4a337.mp3"
+     },
+     "a": {
+      "zh": "小猫在这儿。",
+      "py": "Xiǎo māo zài zhèr.",
+      "vi": "Mèo con ở đây.",
+      "au": "3/sk/00690c1a56.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "shubao",
+    "qianbi",
+    "chuang",
+    "zhuozi",
+    "yizi",
+    "dianshi"
+   ],
+   "n": 6
+  },
+  {
+   "k": "tu",
+   "w": "fangjian",
+   "vd": [
+    {
+     "zh": "这是我的房间。",
+     "py": "Zhè shì wǒ de fángjiān.",
+     "vi": "Đây là phòng của mình.",
+     "au": "3/sk/ebc82ffd9f.mp3"
+    },
+    {
+     "zh": "我的房间很大。",
+     "py": "Wǒ de fángjiān hěn dà.",
+     "vi": "Phòng của mình rất to.",
+     "au": "3/sk/b4fdc4f47d.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "chuang",
+   "vd": [
+    {
+     "zh": "这是谁的床？",
+     "py": "Zhè shì shéi de chuáng?",
+     "vi": "Đây là giường của ai?",
+     "au": "3/sk/dc207fda87.mp3"
+    },
+    {
+     "zh": "我的床很小。",
+     "py": "Wǒ de chuáng hěn xiǎo.",
+     "vi": "Giường của mình rất nhỏ.",
+     "au": "3/sk/83b94da8df.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "dianshi",
+   "vd": [
+    {
+     "zh": "我喜欢看电视。",
+     "py": "Wǒ xǐhuan kàn diànshì.",
+     "vi": "Mình thích xem ti vi.",
+     "au": "3/sk/dab56dbcf5.mp3"
+    },
+    {
+     "zh": "房间里没有电视。",
+     "py": "Fángjiān lǐ méiyǒu diànshì.",
+     "vi": "Trong phòng không có ti vi.",
+     "au": "3/sk/1f31cfc484.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "zhuozi",
+   "vd": [
+    {
+     "zh": "这是老师的桌子。",
+     "py": "Zhè shì lǎoshī de zhuōzi.",
+     "vi": "Đây là bàn của cô giáo.",
+     "au": "3/sk/06c36bc1ec.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "yizi",
+   "vd": [
+    {
+     "zh": "请坐这个椅子。",
+     "py": "Qǐng zuò zhège yǐzi.",
+     "vi": "Mời bạn ngồi cái ghế này.",
+     "au": "3/sk/d927524c74.mp3"
+    },
+    {
+     "zh": "我有一个小椅子。",
+     "py": "Wǒ yǒu yí ge xiǎo yǐzi.",
+     "vi": "Mình có một cái ghế nhỏ.",
+     "au": "3/sk/993a06e52c.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "qianbi",
+   "vd": [
+    {
+     "zh": "这是谁的铅笔？",
+     "py": "Zhè shì shéi de qiānbǐ?",
+     "vi": "Đây là bút chì của ai?",
+     "au": "3/sk/7c6b69964f.mp3"
+    },
+    {
+     "zh": "你的铅笔呢？",
+     "py": "Nǐ de qiānbǐ ne?",
+     "vi": "Bút chì của bạn đâu?",
+     "au": "3/sk/7c93cc955b.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "书",
+    "shū",
+    "Mở rộng: 书 + 包 = 书包"
+   ],
+   "w": [
+    "shu",
+    "shubao"
+   ],
+   "n": 2
+  },
+  {
+   "k": "tu",
+   "w": "shubao",
+   "vd": [
+    {
+     "zh": "你的书包真大！",
+     "py": "Nǐ de shūbāo zhēn dà!",
+     "vi": "Cặp của bạn to thật!",
+     "au": "3/sk/03e3ec4883.mp3"
+    },
+    {
+     "zh": "我的书包呢？",
+     "py": "Wǒ de shūbāo ne?",
+     "vi": "Cặp của mình đâu?",
+     "au": "3/sk/8ce4f0c61b.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你的……呢？",
+    "",
+    "Hỏi xem đồ của bạn đâu"
+   ],
+   "q": {
+    "zh": "你要什么？",
+    "py": "Nǐ yào shénme?",
+    "vi": "Bạn cần gì?",
+    "au": "3/sk/5383f8f898.mp3"
+   },
+   "o": [
+    {
+     "img": "qianbi",
+     "s": {
+      "zh": "我的铅笔呢？",
+      "py": "Wǒ de qiānbǐ ne?",
+      "vi": "Bút chì của mình đâu?",
+      "au": "3/sk/bc80f9f8ce.mp3"
+     }
+    },
+    {
+     "img": "shubao",
+     "s": {
+      "zh": "我的书包呢？",
+      "py": "Wǒ de shūbāo ne?",
+      "vi": "Cặp sách của mình đâu?",
+      "au": "3/sk/8ce4f0c61b.mp3"
+     }
+    },
+    {
+     "img": "shu",
+     "s": {
+      "zh": "我的书呢？",
+      "py": "Wǒ de shū ne?",
+      "vi": "Sách của mình đâu?",
+      "au": "3/sk/d89b2d7056.mp3"
+     }
+    },
+    {
+     "img": "yizi",
+     "s": {
+      "zh": "我的椅子呢？",
+      "py": "Wǒ de yǐzi ne?",
+      "vi": "Ghế của mình đâu?",
+      "au": "3/sk/0098deba3f.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我的＿＿呢？",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "limian",
+   "vd": [
+    {
+     "zh": "书包里面有书。",
+     "py": "Shūbāo lǐmian yǒu shū.",
+     "vi": "Trong cặp có sách.",
+     "au": "3/sk/5a1e5da0df.mp3"
+    },
+    {
+     "zh": "苹果在里面。",
+     "py": "Píngguǒ zài lǐmian.",
+     "vi": "Quả táo ở bên trong.",
+     "au": "3/sk/c1536ef5a7.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "shangbian",
+   "vd": [
+    {
+     "zh": "小猫在上边。",
+     "py": "Xiǎo māo zài shàngbian.",
+     "vi": "Mèo con ở trên.",
+     "au": "3/sk/ef59ade98b.mp3"
+    },
+    {
+     "zh": "书在桌子上。",
+     "py": "Shū zài zhuōzi shang.",
+     "vi": "Sách ở trên bàn.",
+     "au": "3/sk/2bc99c71ae.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "小猫在哪儿？",
+    "Xiǎo māo zài nǎr?",
+    "Mở rộng: mèo con ở đâu?"
+   ],
+   "w": [
+    "shangbian",
+    "xiabian",
+    "limian",
+    "zuobian",
+    "youbian"
+   ],
+   "n": 3
+  },
+  {
+   "k": "thay",
+   "t": [
+    "小猫在哪儿？",
+    "",
+    "Bấm tranh rồi nói cả câu"
+   ],
+   "q": {
+    "zh": "小猫在哪儿？",
+    "py": "Xiǎo māo zài nǎr?",
+    "vi": "Mèo con ở đâu?",
+    "au": "3/sk/f11cb4a337.mp3"
+   },
+   "o": [
+    {
+     "img": "shangbian",
+     "s": {
+      "zh": "小猫在上边。",
+      "py": "Xiǎo māo zài shàngbian.",
+      "vi": "Mèo con ở bên trên.",
+      "au": "3/sk/ef59ade98b.mp3"
+     }
+    },
+    {
+     "img": "xiabian",
+     "s": {
+      "zh": "小猫在下边。",
+      "py": "Xiǎo māo zài xiàbian.",
+      "vi": "Mèo con ở bên dưới.",
+      "au": "3/sk/6ef7b2dfdb.mp3"
+     }
+    },
+    {
+     "img": "limian",
+     "s": {
+      "zh": "小猫在里面。",
+      "py": "Xiǎo māo zài lǐmian.",
+      "vi": "Mèo con ở bên trong.",
+      "au": "3/sk/b000a95645.mp3"
+     }
+    },
+    {
+     "img": "zuobian",
+     "s": {
+      "zh": "小猫在左边。",
+      "py": "Xiǎo māo zài zuǒbian.",
+      "vi": "Mèo con ở bên trái.",
+      "au": "3/sk/862b2faed4.mp3"
+     }
+    },
+    {
+     "img": "youbian",
+     "s": {
+      "zh": "小猫在右边。",
+      "py": "Xiǎo māo zài yòubian.",
+      "vi": "Mèo con ở bên phải.",
+      "au": "3/sk/e14e383e5a.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "小猫在＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "airen",
+   "vd": [
+    {
+     "zh": "他的个子很矮。",
+     "py": "Tā de gèzi hěn ǎi.",
+     "vi": "Bạn ấy rất thấp.",
+     "au": "3/sk/4d51f2fba9.mp3"
+    },
+    {
+     "zh": "这个桌子很矮。",
+     "py": "Zhège zhuōzi hěn ǎi.",
+     "vi": "Cái bàn này rất thấp.",
+     "au": "3/sk/ff4cb4b18f.mp3"
+    }
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "3-bk1",
+   "o": [
+    {
+     "zh": "姐姐，你的铅笔呢？",
+     "py": "Jiějie, nǐ de qiānbǐ ne?",
+     "vi": "Chị ơi, bút chì của chị đâu?",
+     "au": "3/s/2-2_35.mp3"
+    },
+    {
+     "zh": "在我的书包里。",
+     "py": "Zài wǒ de shūbāo lǐ.",
+     "vi": "Ở trong cặp của chị.",
+     "au": "3/s/2-5_82.mp3"
+    },
+    {
+     "zh": "你的书包在哪儿？",
+     "py": "Nǐ de shūbāo zài nǎr?",
+     "vi": "Cặp của chị ở đâu?",
+     "au": "3/s/2-9_11.mp3"
+    },
+    {
+     "zh": "在桌子上。",
+     "py": "Zài zhuōzi shang.",
+     "vi": "Ở trên bàn.",
+     "au": "3/s/2-12_07.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "3/s/2-2_35.mp3",
+    "3/s/2-5_82.mp3",
+    "3/s/2-9_11.mp3",
+    "3/s/2-12_07.mp3"
+   ],
+   "s": {
+    "zh": "她的铅笔在哪儿？",
+    "py": "Tā de qiānbǐ zài nǎr?",
+    "vi": "Bút chì của chị ấy ở đâu?",
+    "au": "3/sk/c4b73843e3.mp3"
+   },
+   "opts": [
+    "3-ghe",
+    "3-giuong",
+    "3-cap"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "3/s/2-2_35.mp3",
+    "3/s/2-5_82.mp3",
+    "3/s/2-9_11.mp3",
+    "3/s/2-12_07.mp3"
+   ],
+   "s": {
+    "zh": "她的书包呢？",
+    "py": "Tā de shūbāo ne?",
+    "vi": "Còn cặp của chị ấy?",
+    "au": "3/sk/e37358dbd0.mp3"
+   },
+   "opts": [
+    "3-ban",
+    "3-ghe",
+    "3-giuong"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "3-bk2",
+   "o": [
+    {
+     "zh": "你们看，这是七个小矮人的房间，",
+     "py": "Nǐmen kàn, zhè shì qī ge xiǎo ǎirén de fángjiān,",
+     "vi": "Các bạn nhìn này, đây là phòng của bảy chú lùn,",
+     "au": "3/s/2-15_56.mp3"
+    },
+    {
+     "zh": "里面有小床、小桌子和小椅子。",
+     "py": "Lǐmian yǒu xiǎo chuáng, xiǎo zhuōzi hé xiǎo yǐzi.",
+     "vi": "bên trong có giường nhỏ, bàn nhỏ và ghế nhỏ.",
+     "au": "3/s/2-19_68.mp3"
+    },
+    {
+     "zh": "电视在哪儿呢？",
+     "py": "Diànshì zài nǎr ne?",
+     "vi": "Thế ti vi ở đâu?",
+     "au": "3/s/2-24_87.mp3"
+    },
+    {
+     "zh": "房间里面没有电视。",
+     "py": "Fángjiān lǐmian méiyǒu diànshì.",
+     "vi": "Trong phòng không có ti vi.",
+     "au": "3/s/2-27_56.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "3/s/2-15_56.mp3",
+    "3/s/2-19_68.mp3",
+    "3/s/2-24_87.mp3",
+    "3/s/2-27_56.mp3"
+   ],
+   "s": {
+    "zh": "房间里没有什么？",
+    "py": "Fángjiān lǐ méiyǒu shénme?",
+    "vi": "Trong phòng không có gì?",
+    "au": "3/sk/4ff7cb267e.mp3"
+   },
+   "opts": [
+    "3-ghe",
+    "3-tv",
+    "3-giuong"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "zhuozi",
+    "shangbian",
+    "dianshi",
+    "limian",
+    "yizi",
+    "airen",
+    "fangjian",
+    "shubao",
+    "qianbi",
+    "chuang"
+   ],
+   "n": 5
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "你的书包在哪儿？",
+      "py": "Nǐ de shūbāo zài nǎr?",
+      "vi": "Cặp của chị ở đâu?",
+      "au": "3/s/2-9_11.mp3"
+     },
+     {
+      "zh": "在桌子上。",
+      "py": "Zài zhuōzi shang.",
+      "vi": "Ở trên bàn.",
+      "au": "3/s/2-12_07.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你的铅笔呢？",
+      "py": "Nǐ de qiānbǐ ne?",
+      "vi": "Bút chì của bạn đâu?",
+      "au": "3/sk/7c93cc955b.mp3"
+     },
+     {
+      "zh": "在我的书包里。",
+      "py": "Zài wǒ de shūbāo lǐ.",
+      "vi": "Ở trong cặp của chị.",
+      "au": "3/s/2-5_82.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你要做什么？",
+      "py": "Nǐ yào zuò shénme?",
+      "vi": "Con muốn làm gì?",
+      "au": "3/sk/cabb9be6bf.mp3"
+     },
+     {
+      "zh": "我要看电视。",
+      "py": "Wǒ yào kàn diànshì.",
+      "vi": "Mình muốn xem ti vi.",
+      "au": "3/sk/ac8b325383.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "找东西",
+    "zhǎo dōngxi",
+    "Truyện nhỏ: Tìm đồ"
+   ],
+   "o": [
+    [
+     "3-tr1",
+     {
+      "zh": "妈妈，我的铅笔呢？\n在书包里。",
+      "py": "Māma, wǒ de qiānbǐ ne?\nZài shūbāo lǐ.",
+      "vi": "Mẹ ơi, bút chì của con đâu?\nỞ trong cặp.",
+      "au": "3/s/4-6_46.mp3"
+     }
+    ],
+    [
+     "3-tr2",
+     {
+      "zh": "我的书包呢？\n在椅子上。",
+      "py": "Wǒ de shūbāo ne?\nZài yǐzi shang.",
+      "vi": "Cặp của con đâu?\nỞ trên ghế.",
+      "au": "3/s/4-12_10.mp3"
+     }
+    ],
+    [
+     "3-tr3",
+     {
+      "zh": "我的钱包呢？\n在房间里。",
+      "py": "Wǒ de qiánbāo ne?\nZài fángjiān lǐ.",
+      "vi": "Ví của anh đâu?\nỞ trong phòng.",
+      "au": "3/s/4-16_81.mp3"
+     }
+    ],
+    [
+     "3-tr4",
+     {
+      "zh": "我的眼镜呢？\n在你的鼻子上。",
+      "py": "Wǒ de yǎnjìng ne?\nZài nǐ de bízi shang.",
+      "vi": "Kính của anh đâu?\nỞ trên mũi của anh.",
+      "au": "3/s/4-21_38.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "loi",
+   "t": [
+    "上，下，左，右",
+    "",
+    "Vừa đọc vừa chỉ tay"
+   ],
+   "au": "3/s/ve.mp3",
+   "o": [
+    [
+     "3-len",
+     "上，下，左，右，上，下，左，右，",
+     "Shàng, xià, zuǒ, yòu, shàng, xià, zuǒ, yòu,",
+     "Trên, dưới, trái, phải,"
+    ],
+    [
+     "3-xuong",
+     "在上边，在下边，在左边，在右边，",
+     "Zài shàngbian, zài xiàbian, zài zuǒbian, zài yòubian,",
+     "Ở trên, ở dưới, bên trái, bên phải,"
+    ],
+    [
+     "3-sangtrai",
+     "向上看，向下看，",
+     "Xiàng shàng kàn, xiàng xià kàn,",
+     "Nhìn lên trên, nhìn xuống dưới,"
+    ],
+    [
+     "3-sangphai",
+     "向左看，向右看。",
+     "Xiàng zuǒ kàn, xiàng yòu kàn.",
+     "Nhìn sang trái, nhìn sang phải."
+    ]
+   ]
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "我的",
+      "书包",
+      "在",
+      "桌子",
+      "上。"
+     ],
+     "s": {
+      "zh": "我的书包在桌子上。",
+      "py": "Wǒ de shūbāo zài zhuōzi shang.",
+      "vi": "Cặp của mình ở trên bàn.",
+      "au": "3/sk/dc6c2b67d6.mp3"
+     }
+    },
+    {
+     "t": [
+      "你的",
+      "铅笔",
+      "在",
+      "哪儿？"
+     ],
+     "s": {
+      "zh": "你的铅笔在哪儿？",
+      "py": "Nǐ de qiānbǐ zài nǎr?",
+      "vi": "Bút chì của bạn ở đâu?",
+      "au": "3/sk/1f2f4e9ea7.mp3"
+     }
+    },
+    {
+     "t": [
+      "房间",
+      "里面",
+      "没有",
+      "电视。"
+     ],
+     "s": {
+      "zh": "房间里面没有电视。",
+      "py": "Fángjiān lǐmian méiyǒu diànshì.",
+      "vi": "Trong phòng không có ti vi.",
+      "au": "3/s/2-27_56.mp3"
+     }
+    },
+    {
+     "t": [
+      "我的",
+      "书",
+      "在",
+      "书包",
+      "里。"
+     ],
+     "s": {
+      "zh": "我的书在书包里。",
+      "py": "Wǒ de shū zài shūbāo lǐ.",
+      "vi": "Sách của mình ở trong cặp.",
+      "au": "3/s/5-11_91.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "fangjian",
+    "chuang",
+    "dianshi",
+    "zhuozi",
+    "yizi",
+    "qianbi",
+    "shubao",
+    "limian",
+    "shangbian",
+    "airen"
+   ],
+   "n": 5,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "nghe",
+  "bong",
+  "the",
+  "khac"
+ ],
+ "tv": [
+  "fangjian",
+  "chuang",
+  "dianshi",
+  "zhuozi",
+  "yizi",
+  "qianbi",
+  "shubao",
+  "limian",
+  "shangbian",
+  "airen",
+  "yao",
+  "qichuang",
+  "shuijiao",
+  "keyi",
+  "shu",
+  "xiabian",
+  "zuobian",
+  "youbian"
+ ],
+ "noun": [
+  "fangjian",
+  "chuang",
+  "dianshi",
+  "zhuozi",
+  "yizi",
+  "qianbi",
+  "shu",
+  "shubao",
+  "shuijiao",
+  "qichuang",
+  "pingguo",
+  "mao",
+  "gou",
+  "niunai"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "我的",
+    "书包",
+    "在",
+    "桌子",
+    "上。"
+   ],
+   "s": {
+    "zh": "我的书包在桌子上。",
+    "py": "Wǒ de shūbāo zài zhuōzi shang.",
+    "vi": "Cặp của mình ở trên bàn.",
+    "au": "3/sk/dc6c2b67d6.mp3"
+   }
+  },
+  {
+   "t": [
+    "你的",
+    "铅笔",
+    "在",
+    "哪儿？"
+   ],
+   "s": {
+    "zh": "你的铅笔在哪儿？",
+    "py": "Nǐ de qiānbǐ zài nǎr?",
+    "vi": "Bút chì của bạn ở đâu?",
+    "au": "3/sk/1f2f4e9ea7.mp3"
+   }
+  },
+  {
+   "t": [
+    "房间",
+    "里面",
+    "没有",
+    "电视。"
+   ],
+   "s": {
+    "zh": "房间里面没有电视。",
+    "py": "Fángjiān lǐmian méiyǒu diànshì.",
+    "vi": "Trong phòng không có ti vi.",
+    "au": "3/s/2-27_56.mp3"
+   }
+  },
+  {
+   "t": [
+    "我的",
+    "书",
+    "在",
+    "书包",
+    "里。"
+   ],
+   "s": {
+    "zh": "我的书在书包里。",
+    "py": "Wǒ de shū zài shūbāo lǐ.",
+    "vi": "Sách của mình ở trong cặp.",
+    "au": "3/s/5-11_91.mp3"
+   }
+  },
+  {
+   "t": [
+    "小猫",
+    "在",
+    "椅子",
+    "上。"
+   ],
+   "s": {
+    "zh": "小猫在椅子上。",
+    "py": "Xiǎo māo zài yǐzi shang.",
+    "vi": "Mèo con ở trên ghế.",
+    "au": "3/sk/674df97cdf.mp3"
+   }
+  },
+  {
+   "t": [
+    "弟弟",
+    "有",
+    "很多",
+    "铅笔。"
+   ],
+   "s": {
+    "zh": "弟弟有很多铅笔。",
+    "py": "Dìdi yǒu hěn duō qiānbǐ.",
+    "vi": "Em trai có rất nhiều bút chì.",
+    "au": "3/sk/5caf15ce21.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "zhuozi",
+    "yizi",
+    "chuang",
+    "gou"
+   ],
+   3
+  ],
+  [
+   [
+    "shangbian",
+    "qianbi",
+    "xiabian",
+    "limian"
+   ],
+   1
+  ],
+  [
+   [
+    "shu",
+    "shubao",
+    "qianbi",
+    "niunai"
+   ],
+   3
+  ],
+  [
+   [
+    "zuobian",
+    "youbian",
+    "shuijiao",
+    "shangbian"
+   ],
+   2
+  ],
+  [
+   [
+    "mao",
+    "dianshi",
+    "yu",
+    "niao"
+   ],
+   1
+  ]
+ ],
+ "viet": [
+  "上",
+  "下",
+  "书"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "书包",
+    "py": "shūbāo",
+    "vi": "cặp sách",
+    "au": "w/shubao.mp3"
+   },
+   "img": "3-cap",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "矮",
+    "py": "ǎi",
+    "vi": "thấp, lùn",
+    "au": "w/airen.mp3"
+   },
+   "img": "3-giuong",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "房间里没有电视。",
+    "py": "Fángjiān lǐ méiyǒu diànshì.",
+    "vi": "Trong phòng không có ti vi.",
+    "au": "3/sk/1f31cfc484.mp3"
+   },
+   "img": "3-tv",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "这是谁的铅笔？",
+    "py": "Zhè shì shéi de qiānbǐ?",
+    "vi": "Đây là bút chì của ai?",
+    "au": "3/sk/7c6b69964f.mp3"
+   },
+   "img": "3-tren",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "我的书包呢？\n在椅子上。",
+    "py": "Wǒ de shūbāo ne?\nZài yǐzi shang.",
+    "vi": "Cặp của con đâu?\nỞ trên ghế.",
+    "au": "3/s/4-12_10.mp3"
+   },
+   "opts": [
+    "3-ban",
+    "3-ghe",
+    "3-giuong"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你要做什么？\n我要看电视。",
+    "py": "Nǐ yào zuò shénme?\nWǒ yào kàn diànshì.",
+    "vi": "Con muốn làm gì?\nMình muốn xem ti vi.",
+    "au": "3/sk/bae0480cf8.mp3"
+   },
+   "opts": [
+    "3-tv",
+    "3-sach",
+    "3-giuong"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "小猫在哪儿？\n小猫在里面。",
+    "py": "Xiǎo māo zài nǎr?\nXiǎo māo zài lǐmian.",
+    "vi": "Mèo con ở đâu?\nMèo con ở bên trong.",
+    "au": "3/sk/829bc15af5.mp3"
+   },
+   "opts": [
+    "3-tren",
+    "3-duoi",
+    "3-trong"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "这是谁的铅笔？\n这是我的铅笔。",
+    "py": "Zhè shì shéi de qiānbǐ?\nZhè shì wǒ de qiānbǐ.",
+    "vi": "Đây là bút chì của ai?\nĐây là bút chì của mình.",
+    "au": "3/sk/3c9f0fb310.mp3"
+   },
+   "opts": [
+    "3-sach",
+    "3-but",
+    "3-cap"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "姐姐，你的铅笔呢？",
+    "py": "Jiějie, nǐ de qiānbǐ ne?",
+    "vi": "Chị ơi, bút chì của chị đâu?",
+    "au": "3/s/2-2_35.mp3"
+   },
+   "img": "3-bk1"
+  },
+  {
+   "s": {
+    "zh": "在我的书包里。",
+    "py": "Zài wǒ de shūbāo lǐ.",
+    "vi": "Ở trong cặp của chị.",
+    "au": "3/s/2-5_82.mp3"
+   },
+   "img": "3-cap"
+  },
+  {
+   "s": {
+    "zh": "在桌子上。",
+    "py": "Zài zhuōzi shang.",
+    "vi": "Ở trên bàn.",
+    "au": "3/s/2-12_07.mp3"
+   },
+   "img": "3-ban"
+  },
+  {
+   "s": {
+    "zh": "房间里面没有电视。",
+    "py": "Fángjiān lǐmian méiyǒu diànshì.",
+    "vi": "Trong phòng không có ti vi.",
+    "au": "3/s/2-27_56.mp3"
+   },
+   "img": "3-tv"
+  },
+  {
+   "s": {
+    "zh": "我的书在书包里。",
+    "py": "Wǒ de shū zài shūbāo lǐ.",
+    "vi": "Sách của mình ở trong cặp.",
+    "au": "3/s/5-11_91.mp3"
+   },
+   "img": "3-sach"
+  },
+  {
+   "s": {
+    "zh": "小猫在上边。",
+    "py": "Xiǎo māo zài shàngbian.",
+    "vi": "Mèo con ở bên trên.",
+    "au": "3/sk/ef59ade98b.mp3"
+   },
+   "img": "3-tren"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "你的铅笔在哪儿？",
+    "py": "Nǐ de qiānbǐ zài nǎr?",
+    "vi": "Bút chì của bạn ở đâu?",
+    "au": "3/sk/ecdf4d46d5.mp3"
+   },
+   "a": {
+    "zh": "在书包里。",
+    "py": "Zài shūbāo lǐ.",
+    "vi": "Ở trong cặp.",
+    "au": "3/sk/0f63ff80c9.mp3"
+   },
+   "keys": "在",
+   "img": "3-but"
+  },
+  {
+   "q": {
+    "zh": "小猫在哪儿？",
+    "py": "Xiǎo māo zài nǎr?",
+    "vi": "Mèo con ở đâu?",
+    "au": "3/sk/f11cb4a337.mp3"
+   },
+   "a": {
+    "zh": "小猫在上边。",
+    "py": "Xiǎo māo zài shàngbian.",
+    "vi": "Mèo con ở bên trên.",
+    "au": "3/sk/ef59ade98b.mp3"
+   },
+   "keys": "上",
+   "img": "3-tren"
+  },
+  {
+   "q": {
+    "zh": "你喜欢看电视吗？",
+    "py": "Nǐ xǐhuan kàn diànshì ma?",
+    "vi": "Bạn thích xem ti vi không?",
+    "au": "3/sk/f708c680f1.mp3"
+   },
+   "a": {
+    "zh": "喜欢。",
+    "py": "Xǐhuan.",
+    "vi": "Mình thích.",
+    "au": "3/sk/101a67836a.mp3"
+   },
+   "keys": "喜欢",
+   "img": "3-tv"
+  },
+  {
+   "q": {
+    "zh": "你的房间里有什么？",
+    "py": "Nǐ de fángjiān lǐ yǒu shénme?",
+    "vi": "Phòng của bạn có gì?",
+    "au": "3/sk/b688335bfb.mp3"
+   },
+   "a": {
+    "zh": "有床、桌子和椅子。",
+    "py": "Yǒu chuáng, zhuōzi hé yǐzi.",
+    "vi": "Có giường, bàn và ghế.",
+    "au": "3/sk/3eef7896f0.mp3"
+   },
+   "keys": "床|桌子|椅子|电视|书",
+   "img": "3-phong"
+  },
+  {
+   "q": {
+    "zh": "书包里有什么？",
+    "py": "Shūbāo lǐ yǒu shénme?",
+    "vi": "Trong cặp có gì?",
+    "au": "3/sk/6a8a045cf6.mp3"
+   },
+   "a": {
+    "zh": "有书和铅笔。",
+    "py": "Yǒu shū hé qiānbǐ.",
+    "vi": "Có sách và bút chì.",
+    "au": "3/sk/89a016d5ed.mp3"
+   },
+   "keys": "书|铅笔",
+   "img": "3-cap"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "里面没有苹果。",
+      "py": "Lǐmian méiyǒu píngguǒ.",
+      "vi": "Bên trong không có táo.",
+      "au": "3/s/5-6_71.mp3"
+     },
+     "opts": [
+      "3-tA",
+      "3-tB",
+      "3-tC",
+      "3-tD"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "我的书在书包里。",
+      "py": "Wǒ de shū zài shūbāo lǐ.",
+      "vi": "Sách của mình ở trong cặp.",
+      "au": "3/s/5-11_91.mp3"
+     },
+     "opts": [
+      "3-tA",
+      "3-tB",
+      "3-tC",
+      "3-tD"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "我弟弟有很多铅笔。",
+      "py": "Wǒ dìdi yǒu hěn duō qiānbǐ.",
+      "vi": "Em trai mình có rất nhiều bút chì.",
+      "au": "3/s/5-17_51.mp3"
+     },
+     "opts": [
+      "3-tA",
+      "3-tB",
+      "3-tC",
+      "3-tD"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "猫在桌子上。",
+      "py": "Māo zài zhuōzi shang.",
+      "vi": "Con mèo ở trên bàn.",
+      "au": "3/s/5-23_41.mp3"
+     },
+     "opts": [
+      "3-tA",
+      "3-tB",
+      "3-tC",
+      "3-tD"
+     ],
+     "ok": 3
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "我的铅笔呢？\n在床上。",
+      "py": "Wǒ de qiānbǐ ne?\nZài chuáng shang.",
+      "vi": "Bút chì của mình đâu?\nỞ trên giường.",
+      "au": "3/sk/37ac8d39f2.mp3"
+     },
+     "opts": [
+      "3-giuong",
+      "3-ghe",
+      "3-ban"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你晚上几点看电视？\n八点。",
+      "py": "Nǐ wǎnshang jǐ diǎn kàn diànshì?\nBā diǎn.",
+      "vi": "Buổi tối bạn xem ti vi lúc mấy giờ?\n8 giờ.",
+      "au": "3/sk/cb2fd71ec7.mp3"
+     },
+     "opts": [
+      "~6:00",
+      "~10:00",
+      "~8:00"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "小狗在哪儿？\n在房间里。",
+      "py": "Xiǎo gǒu zài nǎr?\nZài fángjiān lǐ.",
+      "vi": "Chó con ở đâu?\nỞ trong phòng.",
+      "au": "3/sk/0723a09149.mp3"
+     },
+     "opts": [
+      "1:xuexiao",
+      "3-phong",
+      "1:shangdian"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "看电视",
+      "py": "Kàn diànshì",
+      "vi": "xem ti vi"
+     },
+     "img": "3-r5",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "桌子和椅子",
+      "py": "Zhuōzi hé yǐzi",
+      "vi": "bàn và ghế"
+     },
+     "img": "3-r6",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "在上边",
+      "py": "Zài shàngbian",
+      "vi": "ở bên trên"
+     },
+     "img": "3-r7",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "在里面",
+      "py": "Zài lǐmian",
+      "vi": "ở bên trong"
+     },
+     "img": "3-r8",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn từ điền vào chỗ trống",
+   "vi": "dientu",
+   "items": [
+    {
+     "k": "fill",
+     "s": {
+      "zh": "我的书包（　）？\n在桌子上。",
+      "py": "Wǒ de shūbāo (　)?\nZài zhuōzi shang.",
+      "vi": "Cặp của mình đâu?\nỞ trên bàn."
+     },
+     "opts": [
+      [
+       "在",
+       "zài"
+      ],
+      [
+       "呢",
+       "ne"
+      ],
+      [
+       "里",
+       "lǐ"
+      ],
+      [
+       "有",
+       "yǒu"
+      ]
+     ],
+     "ok": 1
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "铅笔（　）哪儿？\n在椅子上。",
+      "py": "Qiānbǐ (　) nǎr?\nZài yǐzi shang.",
+      "vi": "Bút chì ở đâu?\nỞ trên ghế."
+     },
+     "opts": [
+      [
+       "在",
+       "zài"
+      ],
+      [
+       "呢",
+       "ne"
+      ],
+      [
+       "里",
+       "lǐ"
+      ],
+      [
+       "有",
+       "yǒu"
+      ]
+     ],
+     "ok": 0
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "房间里（　）什么？\n有小床。",
+      "py": "Fángjiān lǐ (　) shénme?\nYǒu xiǎo chuáng.",
+      "vi": "Trong phòng có gì?\nCó giường nhỏ."
+     },
+     "opts": [
+      [
+       "在",
+       "zài"
+      ],
+      [
+       "呢",
+       "ne"
+      ],
+      [
+       "里",
+       "lǐ"
+      ],
+      [
+       "有",
+       "yǒu"
+      ]
+     ],
+     "ok": 3
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你的书在哪儿？\n在书包（　）。",
+      "py": "Nǐ de shū zài nǎr?\nZài shūbāo (　).",
+      "vi": "Sách của bạn ở đâu?\nỞ trong cặp."
+     },
+     "opts": [
+      [
+       "在",
+       "zài"
+      ],
+      [
+       "呢",
+       "ne"
+      ],
+      [
+       "里",
+       "lǐ"
+      ],
+      [
+       "有",
+       "yǒu"
+      ]
+     ],
+     "ok": 2
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "matthan",
+   "lohinh"
+  ],
+  "hop": [
+   {
+    "k": "Nhìn tranh, trả lời",
+    "img": "3-duoi",
+    "q": "小猫在哪儿？",
+    "qp": "Xiǎo māo zài nǎr?",
+    "a": "小猫在下边。",
+    "ap": "Xiǎo māo zài xiàbian."
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "q": "Cặp của mình đâu?",
+    "a": "我的书包呢？",
+    "ap": "Wǒ de shūbāo ne?"
+   },
+   {
+    "k": "Làm động tác",
+    "q": "请坐在椅子上！",
+    "qp": "Qǐng zuò zài yǐzi shang!",
+    "a": "Ngồi lên ghế",
+    "ap": "và đọc lại cả câu"
+   },
+   {
+    "k": "Kể 3 đồ vật",
+    "img": "3-phong",
+    "q": "房间里有什么？",
+    "qp": "Fángjiān lǐ yǒu shénme?",
+    "a": "有床、桌子和椅子。",
+    "ap": "Yǒu chuáng, zhuōzi hé yǐzi."
+   }
+  ],
+  "matthan": {
+   "w": [
+    "qianbi",
+    "shubao",
+    "shu",
+    "yizi",
+    "dianshi"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 2 – Bài 3 và Bài test 3, vẽ căn phòng của con rồi giới thiệu, quay video nộp lên Google Classroom."
+}

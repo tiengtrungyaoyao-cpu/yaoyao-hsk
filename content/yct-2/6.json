@@ -1,0 +1,1731 @@
+{
+ "title": "包子多少钱一个？",
+ "vi": "Bài 6 · Bánh bao bao nhiêu tiền một cái?",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "包子多少钱一个？",
+   "py": "Bāozi duōshao qián yí ge?",
+   "vi": "Bánh bao bao nhiêu tiền một cái?",
+   "so": "第六课",
+   "img": "6-bk1"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "6-tien",
+     "Hỏi giá: 多少钱？"
+    ],
+    [
+     "6-mua",
+     "Đi mua đồ ăn, đồ uống"
+    ],
+    [
+     "6-dat",
+     "Nói đắt quá!"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "5-hanyu",
+     "q": {
+      "zh": "你会不会说汉语？",
+      "py": "Nǐ huì bu huì shuō Hànyǔ?",
+      "vi": "Bạn biết nói tiếng Trung không?",
+      "au": "6/sk/01535eae5b.mp3"
+     },
+     "a": {
+      "zh": "我会说汉语。",
+      "py": "Wǒ huì shuō Hànyǔ.",
+      "vi": "Mình biết nói tiếng Trung.",
+      "au": "6/sk/f2167d94d8.mp3"
+     }
+    },
+    {
+     "img": "5-banhbao",
+     "q": {
+      "zh": "你要吃什么？",
+      "py": "Nǐ yào chī shénme?",
+      "vi": "Bạn muốn ăn gì?",
+      "au": "6/sk/300a2f24d5.mp3"
+     },
+     "a": {
+      "zh": "我要吃包子。",
+      "py": "Wǒ yào chī bāozi.",
+      "vi": "Em muốn ăn bánh bao.",
+      "au": "6/sk/cc7cf29dfb.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "baozi",
+    "shui",
+    "niunai",
+    "dangao",
+    "pingguo",
+    "mian"
+   ],
+   "n": 6
+  },
+  {
+   "k": "tu",
+   "w": "qian",
+   "vd": [
+    {
+     "zh": "这是谁的钱？",
+     "py": "Zhè shì shéi de qián?",
+     "vi": "Đây là tiền của ai?",
+     "au": "6/sk/2a2ca0ad61.mp3"
+    },
+    {
+     "zh": "我没有钱。",
+     "py": "Wǒ méiyǒu qián.",
+     "vi": "Mình không có tiền.",
+     "au": "6/sk/c5a9d7665e.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "kuai",
+   "vd": [
+    {
+     "zh": "我有五块钱。",
+     "py": "Wǒ yǒu wǔ kuài qián.",
+     "vi": "Mình có năm đồng.",
+     "au": "6/sk/3f5e4b8b8a.mp3"
+    },
+    {
+     "zh": "这是十块钱。",
+     "py": "Zhè shì shí kuài qián.",
+     "vi": "Đây là mười đồng.",
+     "au": "6/sk/6a9b9b4112.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "几块钱？",
+    "",
+    "Nhìn tiền rồi nói"
+   ],
+   "q": {
+    "zh": "你有几块钱？",
+    "py": "Nǐ yǒu jǐ kuài qián?",
+    "vi": "Bạn có mấy đồng?",
+    "au": "6/sk/5567d29ae5.mp3"
+   },
+   "o": [
+    {
+     "img": "6-g1",
+     "s": {
+      "zh": "我有一块钱。",
+      "py": "Wǒ yǒu yí kuài qián.",
+      "vi": "Mình có 1 đồng.",
+      "au": "6/sk/ec6c07ea3c.mp3"
+     }
+    },
+    {
+     "img": "6-g2",
+     "s": {
+      "zh": "我有两块钱。",
+      "py": "Wǒ yǒu liǎng kuài qián.",
+      "vi": "Mình có 2 đồng.",
+      "au": "6/sk/db6ecb8725.mp3"
+     }
+    },
+    {
+     "img": "6-g5",
+     "s": {
+      "zh": "我有五块钱。",
+      "py": "Wǒ yǒu wǔ kuài qián.",
+      "vi": "Mình có 5 đồng.",
+      "au": "6/sk/3f5e4b8b8a.mp3"
+     }
+    },
+    {
+     "img": "6-g10",
+     "s": {
+      "zh": "我有十块钱。",
+      "py": "Wǒ yǒu shí kuài qián.",
+      "vi": "Mình có 10 đồng.",
+      "au": "6/sk/f2fbae210f.mp3"
+     }
+    },
+    {
+     "img": "6-g20",
+     "s": {
+      "zh": "我有二十块钱。",
+      "py": "Wǒ yǒu èrshí kuài qián.",
+      "vi": "Mình có 20 đồng.",
+      "au": "6/sk/1b194345bc.mp3"
+     }
+    },
+    {
+     "img": "6-g50",
+     "s": {
+      "zh": "我有五十块钱。",
+      "py": "Wǒ yǒu wǔshí kuài qián.",
+      "vi": "Mình có 50 đồng.",
+      "au": "6/sk/abb484e2a5.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我有＿＿钱。",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "duoshao",
+   "vd": [
+    {
+     "zh": "包子多少钱？",
+     "py": "Bāozi duōshao qián?",
+     "vi": "Bánh bao bao nhiêu tiền?",
+     "au": "6/sk/994f3751bc.mp3"
+    },
+    {
+     "zh": "这个书包多少钱？",
+     "py": "Zhège shūbāo duōshao qián?",
+     "vi": "Cái cặp này bao nhiêu tiền?",
+     "au": "6/sk/7b35835554.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "cha",
+   "vd": [
+    {
+     "zh": "爸爸爱喝茶。",
+     "py": "Bàba ài hē chá.",
+     "vi": "Bố thích uống trà.",
+     "au": "6/sk/61e3eb0607.mp3"
+    },
+    {
+     "zh": "你要喝什么茶？",
+     "py": "Nǐ yào hē shénme chá?",
+     "vi": "Bạn muốn uống trà gì?",
+     "au": "6/sk/26e83b6c06.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "你要喝什么？",
+    "",
+    "Mở rộng: đồ uống"
+   ],
+   "w": [
+    "lvcha",
+    "hongcha",
+    "naicha",
+    "guozhi",
+    "kele"
+   ],
+   "n": 3
+  },
+  {
+   "k": "tu",
+   "w": "mai",
+   "vd": [
+    {
+     "zh": "我去商店买包子。",
+     "py": "Wǒ qù shāngdiàn mǎi bāozi.",
+     "vi": "Mình đi cửa hàng mua bánh bao.",
+     "au": "6/sk/bd3d35f099.mp3"
+    },
+    {
+     "zh": "你要买什么？",
+     "py": "Nǐ yào mǎi shénme?",
+     "vi": "Bạn muốn mua gì?",
+     "au": "6/sk/b19d66ade7.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你买什么？",
+    "",
+    "Đi chợ nào"
+   ],
+   "q": {
+    "zh": "你买什么？",
+    "py": "Nǐ mǎi shénme?",
+    "vi": "Con mua gì?",
+    "au": "6/s/2-3_33.mp3"
+   },
+   "o": [
+    {
+     "img": "baozi",
+     "s": {
+      "zh": "我买包子。",
+      "py": "Wǒ mǎi bāozi.",
+      "vi": "Mình mua bánh bao.",
+      "au": "6/sk/89df784ed3.mp3"
+     }
+    },
+    {
+     "img": "naicha",
+     "s": {
+      "zh": "我买奶茶。",
+      "py": "Wǒ mǎi nǎichá.",
+      "vi": "Mình mua trà sữa.",
+      "au": "6/sk/806fee25c6.mp3"
+     }
+    },
+    {
+     "img": "hua",
+     "s": {
+      "zh": "我买花。",
+      "py": "Wǒ mǎi huā.",
+      "vi": "Mình mua hoa.",
+      "au": "6/sk/36507d851c.mp3"
+     }
+    },
+    {
+     "img": "shu",
+     "s": {
+      "zh": "我买书。",
+      "py": "Wǒ mǎi shū.",
+      "vi": "Mình mua sách.",
+      "au": "6/sk/f70658290f.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我买＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "6-bk1",
+   "o": [
+    {
+     "zh": "你买什么？",
+     "py": "Nǐ mǎi shénme?",
+     "vi": "Con mua gì?",
+     "au": "6/s/2-3_33.mp3"
+    },
+    {
+     "zh": "包子多少钱一个？",
+     "py": "Bāozi duōshao qián yí ge?",
+     "vi": "Bánh bao bao nhiêu tiền một cái ạ?",
+     "au": "6/s/2-6_35.mp3"
+    },
+    {
+     "zh": "两块钱一个，五块钱三个。",
+     "py": "Liǎng kuài qián yí ge, wǔ kuài qián sān ge.",
+     "vi": "Hai đồng một cái, năm đồng ba cái.",
+     "au": "6/s/2-9_75.mp3"
+    },
+    {
+     "zh": "我要三个。谢谢！",
+     "py": "Wǒ yào sān ge. Xièxie!",
+     "vi": "Cho con ba cái. Con cảm ơn!",
+     "au": "6/s/2-15_06.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "6/s/2-3_33.mp3",
+    "6/s/2-6_35.mp3",
+    "6/s/2-9_75.mp3",
+    "6/s/2-15_06.mp3"
+   ],
+   "s": {
+    "zh": "三个包子多少钱？",
+    "py": "Sān ge bāozi duōshao qián?",
+    "vi": "Ba cái bánh bao bao nhiêu tiền?",
+    "au": "6/sk/583f84bf68.mp3"
+   },
+   "opts": [
+    "6-g2",
+    "6-g10",
+    "6-g5"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "tu",
+   "w": "bei",
+   "vd": [
+    {
+     "zh": "我要一杯水。",
+     "py": "Wǒ yào yì bēi shuǐ.",
+     "vi": "Mình muốn một cốc nước.",
+     "au": "6/sk/3979ef652d.mp3"
+    },
+    {
+     "zh": "两杯茶，谢谢！",
+     "py": "Liǎng bēi chá, xièxie!",
+     "vi": "Cho hai cốc trà, cảm ơn!",
+     "au": "6/sk/ef8b8f3816.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "多少钱一杯？",
+    "",
+    "Hỏi giá đồ uống"
+   ],
+   "q": {
+    "zh": "你要喝什么？",
+    "py": "Nǐ yào hē shénme?",
+    "vi": "Bạn muốn uống gì?",
+    "au": "6/sk/a431fc6952.mp3"
+   },
+   "o": [
+    {
+     "img": "lvcha",
+     "s": {
+      "zh": "绿茶多少钱一杯？",
+      "py": "Lǜchá duōshao qián yì bēi?",
+      "vi": "Trà xanh bao nhiêu tiền một cốc?",
+      "au": "6/sk/9a0886cb48.mp3"
+     }
+    },
+    {
+     "img": "naicha",
+     "s": {
+      "zh": "奶茶多少钱一杯？",
+      "py": "Nǎichá duōshao qián yì bēi?",
+      "vi": "Trà sữa bao nhiêu tiền một cốc?",
+      "au": "6/sk/f01fa6f691.mp3"
+     }
+    },
+    {
+     "img": "guozhi",
+     "s": {
+      "zh": "果汁多少钱一杯？",
+      "py": "Guǒzhī duōshao qián yì bēi?",
+      "vi": "Nước ép bao nhiêu tiền một cốc?",
+      "au": "6/sk/f18f9756db.mp3"
+     }
+    },
+    {
+     "img": "kele",
+     "s": {
+      "zh": "可乐多少钱一杯？",
+      "py": "Kělè duōshao qián yì bēi?",
+      "vi": "Cô-ca bao nhiêu tiền một cốc?",
+      "au": "6/sk/2c17937ecf.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "＿＿多少钱一杯？",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "taiguile",
+   "vd": [
+    {
+     "zh": "一百块？太贵了！",
+     "py": "Yìbǎi kuài? Tài guì le!",
+     "vi": "Một trăm đồng á? Đắt quá!",
+     "au": "6/sk/7c3d76da01.mp3"
+    },
+    {
+     "zh": "这个太贵了，我不买。",
+     "py": "Zhège tài guì le, wǒ bù mǎi.",
+     "vi": "Cái này đắt quá, mình không mua.",
+     "au": "6/sk/f2f8b832f8.mp3"
+    }
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "6-bk2",
+   "o": [
+    {
+     "zh": "有绿茶吗？",
+     "py": "Yǒu lǜchá ma?",
+     "vi": "Có trà xanh không?",
+     "au": "6/s/2-20_23.mp3"
+    },
+    {
+     "zh": "有。",
+     "py": "Yǒu.",
+     "vi": "Có ạ.",
+     "au": "6/s/2-23_33.mp3"
+    },
+    {
+     "zh": "多少钱一杯？",
+     "py": "Duōshao qián yì bēi?",
+     "vi": "Bao nhiêu tiền một cốc?",
+     "au": "6/s/2-25_40.mp3"
+    },
+    {
+     "zh": "五十块。",
+     "py": "Wǔshí kuài.",
+     "vi": "Năm mươi đồng ạ.",
+     "au": "6/s/2-28_30.mp3"
+    },
+    {
+     "zh": "五十块？！太贵了！",
+     "py": "Wǔshí kuài?! Tài guì le!",
+     "vi": "Năm mươi đồng?! Đắt quá!",
+     "au": "6/s/2-30_68.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "6/s/2-20_23.mp3",
+    "6/s/2-23_33.mp3",
+    "6/s/2-25_40.mp3",
+    "6/s/2-28_30.mp3",
+    "6/s/2-30_68.mp3"
+   ],
+   "s": {
+    "zh": "绿茶多少钱一杯？",
+    "py": "Lǜchá duōshao qián yì bēi?",
+    "vi": "Trà xanh bao nhiêu tiền một cốc?",
+    "au": "6/sk/9a0886cb48.mp3"
+   },
+   "opts": [
+    "6-g5",
+    "6-g50",
+    "6-g100"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "taiguile",
+    "mai",
+    "qian",
+    "cha",
+    "kuai",
+    "bei",
+    "duoshao"
+   ],
+   "n": 4
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "包子多少钱一个？",
+      "py": "Bāozi duōshao qián yí ge?",
+      "vi": "Bánh bao bao nhiêu tiền một cái ạ?",
+      "au": "6/s/2-6_35.mp3"
+     },
+     {
+      "zh": "两块钱一个。",
+      "py": "Liǎng kuài qián yí ge.",
+      "vi": "Hai đồng một cái.",
+      "au": "6/sk/826b9c74ab.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你买什么？",
+      "py": "Nǐ mǎi shénme?",
+      "vi": "Con mua gì?",
+      "au": "6/s/2-3_33.mp3"
+     },
+     {
+      "zh": "我买包子。",
+      "py": "Wǒ mǎi bāozi.",
+      "vi": "Mình mua bánh bao.",
+      "au": "6/sk/89df784ed3.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "有绿茶吗？",
+      "py": "Yǒu lǜchá ma?",
+      "vi": "Có trà xanh không?",
+      "au": "6/s/2-20_23.mp3"
+     },
+     {
+      "zh": "有，五块一杯。",
+      "py": "Yǒu, wǔ kuài yì bēi.",
+      "vi": "Có, năm đồng một cốc.",
+      "au": "6/sk/8b6fe6eea2.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "买花",
+    "mǎi huā",
+    "Truyện nhỏ: Mua hoa"
+   ],
+   "o": [
+    [
+     "6-tr1",
+     {
+      "zh": "你好！你买什么？",
+      "py": "Nǐ hǎo! Nǐ mǎi shénme?",
+      "vi": "Chào anh! Anh mua gì ạ?",
+      "au": "6/s/4-6_49.mp3"
+     }
+    ],
+    [
+     "6-tr2",
+     {
+      "zh": "玫瑰花多少钱一枝？\n十块。",
+      "py": "Méiguihuā duōshao qián yì zhī?\nShí kuài.",
+      "vi": "Hoa hồng bao nhiêu tiền một bông?\nMười đồng.",
+      "au": "6/s/4-10_00.mp3"
+     }
+    ],
+    [
+     "6-tr3",
+     {
+      "zh": "太贵了！昨天五块吧？\n对，昨天二月十三号，今天二月十四号。",
+      "py": "Tài guì le! Zuótiān wǔ kuài ba?\nDuì, zuótiān èr yuè shísān hào, jīntiān èr yuè shísì hào.",
+      "vi": "Đắt quá! Hôm qua năm đồng mà?\nĐúng ạ, hôm qua là 13 tháng 2, hôm nay là 14 tháng 2.",
+      "au": "6/s/4-15_60.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "loi",
+   "t": [
+    "你拍一，我拍一",
+    "",
+    "Vừa đọc vừa vỗ tay với bạn"
+   ],
+   "au": "6/s/ve.mp3",
+   "o": [
+    [
+     "6-g1",
+     "你拍一，我拍一，一支铅笔一块一；",
+     "Nǐ pāi yī, wǒ pāi yī, yì zhī qiānbǐ yí kuài yī;",
+     "Bạn vỗ một, mình vỗ một, một cái bút chì một đồng một;"
+    ],
+    [
+     "6-g2",
+     "你拍二，我拍二，两支铅笔两块二；",
+     "Nǐ pāi èr, wǒ pāi èr, liǎng zhī qiānbǐ liǎng kuài èr;",
+     "Bạn vỗ hai, mình vỗ hai, hai cái bút chì hai đồng hai;"
+    ],
+    [
+     "6-butdem",
+     "你拍三，我拍三，三支铅笔三块三；",
+     "Nǐ pāi sān, wǒ pāi sān, sān zhī qiānbǐ sān kuài sān;",
+     "Bạn vỗ ba, mình vỗ ba, ba cái bút chì ba đồng ba;"
+    ],
+    [
+     "6-tien",
+     "你拍四，我拍四，四支铅笔四块四；",
+     "Nǐ pāi sì, wǒ pāi sì, sì zhī qiānbǐ sì kuài sì;",
+     "Bạn vỗ bốn, mình vỗ bốn, bốn cái bút chì bốn đồng bốn;"
+    ],
+    [
+     "6-g5",
+     "你拍五，我拍五，五支铅笔五块五！",
+     "Nǐ pāi wǔ, wǒ pāi wǔ, wǔ zhī qiānbǐ wǔ kuài wǔ!",
+     "Bạn vỗ năm, mình vỗ năm, năm cái bút chì năm đồng năm!"
+    ]
+   ]
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "包子",
+      "多少",
+      "钱",
+      "一个？"
+     ],
+     "s": {
+      "zh": "包子多少钱一个？",
+      "py": "Bāozi duōshao qián yí ge?",
+      "vi": "Bánh bao bao nhiêu tiền một cái?",
+      "au": "6/s/2-6_35.mp3"
+     }
+    },
+    {
+     "t": [
+      "我",
+      "要",
+      "一杯",
+      "绿茶。"
+     ],
+     "s": {
+      "zh": "我要一杯绿茶。",
+      "py": "Wǒ yào yì bēi lǜchá.",
+      "vi": "Mình muốn một cốc trà xanh.",
+      "au": "6/sk/e975dde2be.mp3"
+     }
+    },
+    {
+     "t": [
+      "我",
+      "去",
+      "商店",
+      "买",
+      "奶茶。"
+     ],
+     "s": {
+      "zh": "我去商店买奶茶。",
+      "py": "Wǒ qù shāngdiàn mǎi nǎichá.",
+      "vi": "Mình đi cửa hàng mua trà sữa.",
+      "au": "6/sk/6abe902961.mp3"
+     }
+    },
+    {
+     "t": [
+      "这个",
+      "书包",
+      "太贵了！"
+     ],
+     "s": {
+      "zh": "这个书包太贵了！",
+      "py": "Zhège shūbāo tài guì le!",
+      "vi": "Cái cặp này đắt quá!",
+      "au": "6/sk/bbdeb72270.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "qian",
+    "kuai",
+    "duoshao",
+    "cha",
+    "mai",
+    "bei",
+    "taiguile"
+   ],
+   "n": 4,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "goimon",
+  "chem",
+  "cau",
+  "nha"
+ ],
+ "tv": [
+  "qian",
+  "kuai",
+  "duoshao",
+  "cha",
+  "mai",
+  "bei",
+  "taiguile",
+  "baozi",
+  "haochi",
+  "zuofan",
+  "hui",
+  "liang",
+  "shangdian",
+  "naicha",
+  "lvcha",
+  "hongcha",
+  "guozhi",
+  "kele",
+  "hua"
+ ],
+ "noun": [
+  "qian",
+  "cha",
+  "naicha",
+  "guozhi",
+  "kele",
+  "hua",
+  "mai",
+  "taiguile",
+  "baozi",
+  "dangao",
+  "shubao",
+  "shu",
+  "qianbi",
+  "yisheng",
+  "chushi"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "包子",
+    "多少",
+    "钱",
+    "一个？"
+   ],
+   "s": {
+    "zh": "包子多少钱一个？",
+    "py": "Bāozi duōshao qián yí ge?",
+    "vi": "Bánh bao bao nhiêu tiền một cái?",
+    "au": "6/s/2-6_35.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "要",
+    "一杯",
+    "绿茶。"
+   ],
+   "s": {
+    "zh": "我要一杯绿茶。",
+    "py": "Wǒ yào yì bēi lǜchá.",
+    "vi": "Mình muốn một cốc trà xanh.",
+    "au": "6/sk/e975dde2be.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "去",
+    "商店",
+    "买",
+    "奶茶。"
+   ],
+   "s": {
+    "zh": "我去商店买奶茶。",
+    "py": "Wǒ qù shāngdiàn mǎi nǎichá.",
+    "vi": "Mình đi cửa hàng mua trà sữa.",
+    "au": "6/sk/6abe902961.mp3"
+   }
+  },
+  {
+   "t": [
+    "这个",
+    "书包",
+    "太贵了！"
+   ],
+   "s": {
+    "zh": "这个书包太贵了！",
+    "py": "Zhège shūbāo tài guì le!",
+    "vi": "Cái cặp này đắt quá!",
+    "au": "6/sk/bbdeb72270.mp3"
+   }
+  },
+  {
+   "t": [
+    "果汁",
+    "五块",
+    "钱",
+    "一杯。"
+   ],
+   "s": {
+    "zh": "果汁五块钱一杯。",
+    "py": "Guǒzhī wǔ kuài qián yì bēi.",
+    "vi": "Nước ép năm đồng một cốc.",
+    "au": "6/sk/2dd14017a8.mp3"
+   }
+  },
+  {
+   "t": [
+    "你",
+    "要",
+    "买",
+    "什么？"
+   ],
+   "s": {
+    "zh": "你要买什么？",
+    "py": "Nǐ yào mǎi shénme?",
+    "vi": "Bạn muốn mua gì?",
+    "au": "6/sk/b19d66ade7.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "naicha",
+    "guozhi",
+    "shu",
+    "lvcha"
+   ],
+   2
+  ],
+  [
+   [
+    "qian",
+    "baozi",
+    "mian",
+    "dangao"
+   ],
+   0
+  ],
+  [
+   [
+    "yisheng",
+    "chushi",
+    "laoshi",
+    "kele"
+   ],
+   3
+  ],
+  [
+   [
+    "ben",
+    "zhi",
+    "bei",
+    "hua"
+   ],
+   3
+  ],
+  [
+   [
+    "mai",
+    "huangse",
+    "chi",
+    "he"
+   ],
+   1
+  ]
+ ],
+ "viet": [
+  "买",
+  "茶",
+  "多"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "杯",
+    "py": "bēi",
+    "vi": "cốc, ly",
+    "au": "6/sk/8e7ca69e62.mp3"
+   },
+   "img": "6-coc",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "钱",
+    "py": "qián",
+    "vi": "tiền",
+    "au": "6/sk/9ab4c9e9c1.mp3"
+   },
+   "img": "6-tra",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我有两块钱。",
+    "py": "Wǒ yǒu liǎng kuài qián.",
+    "vi": "Mình có 2 đồng.",
+    "au": "6/sk/db6ecb8725.mp3"
+   },
+   "img": "6-g2",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "一百块？太贵了！",
+    "py": "Yìbǎi kuài? Tài guì le!",
+    "vi": "Một trăm đồng á? Đắt quá!",
+    "au": "6/sk/7c3d76da01.mp3"
+   },
+   "img": "6-tra",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你买什么？\n我买一杯奶茶。",
+    "py": "Nǐ mǎi shénme?\nWǒ mǎi yì bēi nǎichá.",
+    "vi": "Bạn mua gì?\nMình mua một cốc trà sữa.",
+    "au": "6/sk/f552722341.mp3"
+   },
+   "opts": [
+    "6-coca",
+    "6-trasua",
+    "6-nuocep"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "这本书多少钱？\n二十块。",
+    "py": "Zhè běn shū duōshao qián?\nÈrshí kuài.",
+    "vi": "Quyển sách này bao nhiêu tiền?\n20 đồng.",
+    "au": "6/sk/7a69b76a85.mp3"
+   },
+   "opts": [
+    "6-g20",
+    "6-g2",
+    "6-g10"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "有果汁吗？\n没有果汁，有可乐。",
+    "py": "Yǒu guǒzhī ma?\nMéiyǒu guǒzhī, yǒu kělè.",
+    "vi": "Có nước ép không?\nKhông có nước ép, có cô-ca.",
+    "au": "6/sk/4f9cadbd59.mp3"
+   },
+   "opts": [
+    "6-nuocep",
+    "6-tra",
+    "6-coca"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "妈妈去哪儿？\n妈妈去买花。",
+    "py": "Māma qù nǎr?\nMāma qù mǎi huā.",
+    "vi": "Mẹ đi đâu?\nMẹ đi mua hoa.",
+    "au": "6/sk/a593e653ee.mp3"
+   },
+   "opts": [
+    "6-tra",
+    "6-hoa",
+    "6-sachmoi"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "包子多少钱一个？",
+    "py": "Bāozi duōshao qián yí ge?",
+    "vi": "Bánh bao bao nhiêu tiền một cái ạ?",
+    "au": "6/s/2-6_35.mp3"
+   },
+   "img": "5-banhbao"
+  },
+  {
+   "s": {
+    "zh": "两块钱一个，五块钱三个。",
+    "py": "Liǎng kuài qián yí ge, wǔ kuài qián sān ge.",
+    "vi": "Hai đồng một cái, năm đồng ba cái.",
+    "au": "6/s/2-9_75.mp3"
+   },
+   "img": "6-g2"
+  },
+  {
+   "s": {
+    "zh": "我要三个。谢谢！",
+    "py": "Wǒ yào sān ge. Xièxie!",
+    "vi": "Cho con ba cái. Con cảm ơn!",
+    "au": "6/s/2-15_06.mp3"
+   },
+   "img": "6-bk1"
+  },
+  {
+   "s": {
+    "zh": "有绿茶吗？",
+    "py": "Yǒu lǜchá ma?",
+    "vi": "Có trà xanh không?",
+    "au": "6/s/2-20_23.mp3"
+   },
+   "img": "6-traxanh"
+  },
+  {
+   "s": {
+    "zh": "多少钱一杯？",
+    "py": "Duōshao qián yì bēi?",
+    "vi": "Bao nhiêu tiền một cốc?",
+    "au": "6/s/2-25_40.mp3"
+   },
+   "img": "6-coc"
+  },
+  {
+   "s": {
+    "zh": "五十块？！太贵了！",
+    "py": "Wǔshí kuài?! Tài guì le!",
+    "vi": "Năm mươi đồng?! Đắt quá!",
+    "au": "6/s/2-30_68.mp3"
+   },
+   "img": "6-dat"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "你要买什么？",
+    "py": "Nǐ yào mǎi shénme?",
+    "vi": "Bạn muốn mua gì?",
+    "au": "6/sk/8e43b88d91.mp3"
+   },
+   "a": {
+    "zh": "我要买包子。",
+    "py": "Wǒ yào mǎi bāozi.",
+    "vi": "Mình muốn mua bánh bao.",
+    "au": "6/sk/9d89adf318.mp3"
+   },
+   "keys": "买",
+   "img": "6-mua"
+  },
+  {
+   "q": {
+    "zh": "奶茶多少钱一杯？",
+    "py": "Nǎichá duōshao qián yì bēi?",
+    "vi": "Trà sữa bao nhiêu tiền một cốc?",
+    "au": "6/sk/f01fa6f691.mp3"
+   },
+   "a": {
+    "zh": "五块钱一杯。",
+    "py": "Wǔ kuài qián yì bēi.",
+    "vi": "Năm đồng một cốc.",
+    "au": "6/sk/9a868b4a48.mp3"
+   },
+   "keys": "块",
+   "img": "6-g5"
+  },
+  {
+   "q": {
+    "zh": "你要喝什么？",
+    "py": "Nǐ yào hē shénme?",
+    "vi": "Bạn muốn uống gì?",
+    "au": "6/sk/aacddb4561.mp3"
+   },
+   "a": {
+    "zh": "我要喝果汁。",
+    "py": "Wǒ yào hē guǒzhī.",
+    "vi": "Mình muốn uống nước ép.",
+    "au": "6/sk/500ed47790.mp3"
+   },
+   "keys": "喝|茶|汁|水|奶",
+   "img": "6-tra"
+  },
+  {
+   "q": {
+    "zh": "你有几块钱？",
+    "py": "Nǐ yǒu jǐ kuài qián?",
+    "vi": "Bạn có mấy đồng?",
+    "au": "6/sk/2deb37ff5b.mp3"
+   },
+   "a": {
+    "zh": "我有十块钱。",
+    "py": "Wǒ yǒu shí kuài qián.",
+    "vi": "Mình có mười đồng.",
+    "au": "6/sk/65b93100fb.mp3"
+   },
+   "keys": "块|钱",
+   "img": "6-g10"
+  },
+  {
+   "q": {
+    "zh": "一杯水一百块，你买不买？",
+    "py": "Yì bēi shuǐ yìbǎi kuài, nǐ mǎi bu mǎi?",
+    "vi": "Một cốc nước 100 đồng, bạn có mua không?",
+    "au": "6/sk/37cf055b94.mp3"
+   },
+   "a": {
+    "zh": "太贵了，我不买。",
+    "py": "Tài guì le, wǒ bù mǎi.",
+    "vi": "Đắt quá, mình không mua.",
+    "au": "6/sk/fe2e6d5cb4.mp3"
+   },
+   "keys": "贵|不买",
+   "img": "6-dat"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "喝茶吗？\n好的，谢谢你！",
+      "py": "Hē chá ma?\nHǎode, xièxie nǐ!",
+      "vi": "Bạn uống trà không?\nCó, cảm ơn bạn!",
+      "au": "6/s/5-7_33.mp3"
+     },
+     "opts": [
+      "6-tA",
+      "6-tB",
+      "6-tC",
+      "6-tD"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "我要买那个绿的。\n那个红的也很好。",
+      "py": "Wǒ yào mǎi nàge lǜ de.\nNàge hóng de yě hěn hǎo.",
+      "vi": "Mình muốn mua cái xanh kia.\nCái đỏ kia cũng rất đẹp.",
+      "au": "6/s/5-15_55.mp3"
+     },
+     "opts": [
+      "6-tA",
+      "6-tB",
+      "6-tC",
+      "6-tD"
+     ],
+     "ok": 3
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "姐姐，我们有几块钱？\n五块。",
+      "py": "Jiějie, wǒmen yǒu jǐ kuài qián?\nWǔ kuài.",
+      "vi": "Chị ơi, mình có mấy đồng?\nNăm đồng.",
+      "au": "6/s/5-24_92.mp3"
+     },
+     "opts": [
+      "6-tA",
+      "6-tB",
+      "6-tC",
+      "6-tD"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "那是多少钱？\n我看看，一块、两块……",
+      "py": "Nà shì duōshao qián?\nWǒ kànkan, yí kuài, liǎng kuài…",
+      "vi": "Kia là bao nhiêu tiền?\nĐể em xem, một đồng, hai đồng…",
+      "au": "6/s/5-33_08.mp3"
+     },
+     "opts": [
+      "6-tA",
+      "6-tB",
+      "6-tC",
+      "6-tD"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "蛋糕多少钱一个？\n十块钱一个。",
+      "py": "Dàngāo duōshao qián yí ge?\nShí kuài qián yí ge.",
+      "vi": "Bánh ga-tô bao nhiêu tiền một cái?\nMười đồng một cái.",
+      "au": "6/sk/89cd3e1cee.mp3"
+     },
+     "opts": [
+      "6-g10",
+      "6-g5",
+      "6-g50"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你要红茶吗？\n不要，我要一杯果汁。",
+      "py": "Nǐ yào hóngchá ma?\nBú yào, wǒ yào yì bēi guǒzhī.",
+      "vi": "Bạn lấy hồng trà không?\nKhông, mình lấy một cốc nước ép.",
+      "au": "6/sk/81e95ec0fc.mp3"
+     },
+     "opts": [
+      "6-hongtra",
+      "6-coca",
+      "6-nuocep"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "这个书包一百块。\n太贵了！",
+      "py": "Zhège shūbāo yìbǎi kuài.\nTài guì le!",
+      "vi": "Cái cặp này 100 đồng.\nĐắt quá!",
+      "au": "6/sk/e17752b0b5.mp3"
+     },
+     "opts": [
+      "6-mua",
+      "6-dat",
+      "6-hoa"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "块",
+      "py": "kuài",
+      "vi": "đồng (tệ)"
+     },
+     "img": "6-xu",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "多少",
+      "py": "duōshao",
+      "vi": "bao nhiêu"
+     },
+     "img": "1:dangao",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "爸爸爱喝茶。",
+      "py": "Bàba ài hē chá.",
+      "vi": "Bố thích uống trà."
+     },
+     "img": "6-mua",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "我去商店买包子。",
+      "py": "Wǒ qù shāngdiàn mǎi bāozi.",
+      "vi": "Mình đi cửa hàng mua bánh bao."
+     },
+     "img": "6-mua",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn từ điền vào chỗ trống",
+   "vi": "dientu",
+   "items": [
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你（　）什么？\n我买苹果。",
+      "py": "Nǐ (　) shénme?\nWǒ mǎi píngguǒ.",
+      "vi": "Bạn mua gì?\nMình mua táo."
+     },
+     "opts": [
+      [
+       "多少",
+       "duōshao"
+      ],
+      [
+       "买",
+       "mǎi"
+      ],
+      [
+       "块",
+       "kuài"
+      ],
+      [
+       "茶",
+       "chá"
+      ]
+     ],
+     "ok": 1
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "小朋友，两个五是（　）？\n是十。",
+      "py": "Xiǎo péngyou, liǎng ge wǔ shì (　)?\nShì shí.",
+      "vi": "Bạn nhỏ, hai số 5 là bao nhiêu?\nLà 10."
+     },
+     "opts": [
+      [
+       "多少",
+       "duōshao"
+      ],
+      [
+       "买",
+       "mǎi"
+      ],
+      [
+       "块",
+       "kuài"
+      ],
+      [
+       "茶",
+       "chá"
+      ]
+     ],
+     "ok": 0
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "这个铅笔多少钱？\n三（　）。",
+      "py": "Zhège qiānbǐ duōshao qián?\nSān (　).",
+      "vi": "Cái bút chì này bao nhiêu tiền?\nBa đồng."
+     },
+     "opts": [
+      [
+       "多少",
+       "duōshao"
+      ],
+      [
+       "买",
+       "mǎi"
+      ],
+      [
+       "块",
+       "kuài"
+      ],
+      [
+       "茶",
+       "chá"
+      ]
+     ],
+     "ok": 2
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "请坐，你喝什么？喝（　）？\n我不喝了。",
+      "py": "Qǐng zuò, nǐ hē shénme? Hē (　)?\nWǒ bù hē le.",
+      "vi": "Mời ngồi, bạn uống gì? Uống trà nhé?\nMình không uống nữa."
+     },
+     "opts": [
+      [
+       "多少",
+       "duōshao"
+      ],
+      [
+       "买",
+       "mǎi"
+      ],
+      [
+       "块",
+       "kuài"
+      ],
+      [
+       "茶",
+       "chá"
+      ]
+     ],
+     "ok": 3
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "nhahang",
+   "matthan"
+  ],
+  "hop": [
+   {
+    "k": "Nhìn tiền, trả lời",
+    "img": "6-g50",
+    "q": "这是多少钱？",
+    "qp": "Zhè shì duōshao qián?",
+    "a": "这是五十块钱。",
+    "ap": "Zhè shì wǔshí kuài qián."
+   },
+   {
+    "k": "Đóng vai người bán",
+    "img": "5-banhbao",
+    "q": "包子多少钱一个？",
+    "qp": "Bāozi duōshao qián yí ge?",
+    "a": "两块钱一个。",
+    "ap": "Liǎng kuài qián yí ge."
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "q": "Trà xanh bao nhiêu tiền một cốc?",
+    "a": "绿茶多少钱一杯？",
+    "ap": "Lǜchá duōshao qián yì bēi?"
+   },
+   {
+    "k": "Ôn Bài 5",
+    "img": "5-daubep",
+    "q": "你爸爸是不是厨师？",
+    "qp": "Nǐ bàba shì bu shì chúshī?",
+    "a": "不是，我爸爸是医生。",
+    "ap": "Bú shì, wǒ bàba shì yīshēng."
+   }
+  ],
+  "matthan": {
+   "w": [
+    "baozi",
+    "naicha",
+    "guozhi",
+    "kele",
+    "dangao"
+   ]
+  },
+  "nhahang": {
+   "an": [
+    "baozi",
+    "mian",
+    "mifan",
+    "dangao",
+    "pingguo"
+   ],
+   "uong": [
+    "lvcha",
+    "naicha",
+    "guozhi",
+    "kele",
+    "niunai"
+   ],
+   "gia": {
+    "baozi": 2,
+    "mian": 16,
+    "mifan": 3,
+    "dangao": 18,
+    "pingguo": 6,
+    "lvcha": 5,
+    "naicha": 12,
+    "guozhi": 10,
+    "kele": 4,
+    "niunai": 8
+   },
+   "loi": [
+    {
+     "zh": "你买什么？",
+     "py": "Nǐ mǎi shénme?",
+     "vi": "Con mua gì?",
+     "au": "6/s/2-3_33.mp3"
+    },
+    {
+     "zh": "多少钱？",
+     "py": "Duōshao qián?",
+     "vi": "Bao nhiêu tiền ạ?",
+     "au": "6/sk/46dc2ca8da.mp3"
+    },
+    {
+     "zh": "谢谢！",
+     "py": "Xièxie!",
+     "vi": "Cảm ơn!",
+     "au": "6/sk/81bd2d5c4a.mp3"
+    }
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 2 – Bài 6 và Bài test 6, đóng vai người mua – người bán với bố mẹ, quay video nộp lên Google Classroom.",
+ "goimon": [
+  {
+   "s": {
+    "zh": "我要一杯绿茶。",
+    "py": "Wǒ yào yì bēi lǜchá.",
+    "vi": "Mình muốn một cốc trà xanh.",
+    "au": "6/sk/e975dde2be.mp3"
+   },
+   "ok": "lvcha",
+   "be": "1:11-be1"
+  },
+  {
+   "s": {
+    "zh": "我要喝奶茶。",
+    "py": "Wǒ yào hē nǎichá.",
+    "vi": "Mình muốn uống trà sữa.",
+    "au": "6/sk/e098de0a8f.mp3"
+   },
+   "ok": "naicha",
+   "be": "1:11-be2"
+  },
+  {
+   "s": {
+    "zh": "我买两个包子。",
+    "py": "Wǒ mǎi liǎng ge bāozi.",
+    "vi": "Mình mua hai cái bánh bao.",
+    "au": "6/sk/61afbde620.mp3"
+   },
+   "ok": "baozi",
+   "be": "1:11-be1"
+  },
+  {
+   "s": {
+    "zh": "果汁多少钱一杯？",
+    "py": "Guǒzhī duōshao qián yì bēi?",
+    "vi": "Nước ép bao nhiêu tiền một cốc?",
+    "au": "6/sk/f18f9756db.mp3"
+   },
+   "ok": "guozhi",
+   "be": "1:11-be2"
+  },
+  {
+   "s": {
+    "zh": "可乐多少钱一杯？",
+    "py": "Kělè duōshao qián yì bēi?",
+    "vi": "Cô-ca bao nhiêu tiền một cốc?",
+    "au": "6/sk/2c17937ecf.mp3"
+   },
+   "ok": "kele",
+   "be": "1:11-be1"
+  },
+  {
+   "s": {
+    "zh": "我要一个蛋糕。",
+    "py": "Wǒ yào yí ge dàngāo.",
+    "vi": "Mình muốn một cái bánh ga-tô.",
+    "au": "6/sk/cb619a2980.mp3"
+   },
+   "ok": "dangao",
+   "be": "1:11-be2"
+  }
+ ],
+ "mon": [
+  "lvcha",
+  "naicha",
+  "baozi",
+  "guozhi",
+  "kele",
+  "dangao",
+  "niunai",
+  "shui"
+ ],
+ "houses": [
+  [
+   "吃的",
+   "chī de",
+   "Đồ ăn"
+  ],
+  [
+   "喝的",
+   "hē de",
+   "Đồ uống"
+  ],
+  [
+   "书包",
+   "shūbāo",
+   "Đồ trong cặp"
+  ],
+  [
+   "动物",
+   "dòngwù",
+   "Con vật"
+  ]
+ ],
+ "sort": [
+  [
+   "baozi",
+   0
+  ],
+  [
+   "mian",
+   0
+  ],
+  [
+   "dangao",
+   0
+  ],
+  [
+   "naicha",
+   1
+  ],
+  [
+   "guozhi",
+   1
+  ],
+  [
+   "cha",
+   1
+  ],
+  [
+   "kele",
+   1
+  ],
+  [
+   "shu",
+   2
+  ],
+  [
+   "qianbi",
+   2
+  ],
+  [
+   "mao",
+   3
+  ],
+  [
+   "gou",
+   3
+  ],
+  [
+   "yu",
+   3
+  ]
+ ]
+}

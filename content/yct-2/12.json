@@ -1,0 +1,1544 @@
+{
+ "title": "复习",
+ "vi": "Bài 12 · Ôn tập cả cuốn",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "复习",
+   "py": "Fùxí",
+   "vi": "Ôn tập cả cuốn",
+   "so": "第十二课",
+   "img": "12-sach"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "12-sach",
+     "Nhớ lại từ của 11 bài"
+    ],
+    [
+     "5-hanyu",
+     "Hỏi và trả lời thật nhanh"
+    ],
+    [
+     "12-sao",
+     "Làm bài kiểm tra cuối cuốn"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "11-hoc",
+     "q": {
+      "zh": "你学习汉语几年了？",
+      "py": "Nǐ xuéxí Hànyǔ jǐ nián le?",
+      "vi": "Bạn học tiếng Trung mấy năm rồi?",
+      "au": "12/sk/10bdf5528c.mp3"
+     },
+     "a": {
+      "zh": "我学习汉语一年了。",
+      "py": "Wǒ xuéxí Hànyǔ yì nián le.",
+      "vi": "Mình học tiếng Trung được một năm rồi.",
+      "au": "12/sk/822c173373.mp3"
+     }
+    },
+    {
+     "img": "11-caolen",
+     "q": {
+      "zh": "你比以前高了吗？",
+      "py": "Nǐ bǐ yǐqián gāo le ma?",
+      "vi": "Bạn cao hơn trước chưa?",
+      "au": "12/sk/0786a9ae0a.mp3"
+     },
+     "a": {
+      "zh": "我比以前高了。",
+      "py": "Wǒ bǐ yǐqián gāo le.",
+      "vi": "Mình cao hơn trước rồi.",
+      "au": "12/sk/a722afceab.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "dianshi",
+    "qianbi",
+    "fangjian",
+    "shubao",
+    "yisheng",
+    "dadianhua",
+    "tongxue",
+    "yizi",
+    "xiangjiao"
+   ],
+   "n": 5
+  },
+  {
+   "k": "cards",
+   "t": [
+    "身体",
+    "shēntǐ",
+    "Cơ thể"
+   ],
+   "w": [
+    "tou",
+    "shou",
+    "jiao3",
+    "yanjing",
+    "erduo",
+    "duzi"
+   ],
+   "n": 3
+  },
+  {
+   "k": "cards",
+   "t": [
+    "颜色",
+    "yánsè",
+    "Màu sắc"
+   ],
+   "w": [
+    "hongse",
+    "huangse",
+    "lvse",
+    "lanse",
+    "heise",
+    "baise"
+   ],
+   "n": 3
+  },
+  {
+   "k": "cards",
+   "t": [
+    "房间 书包",
+    "",
+    "Đồ vật quanh con"
+   ],
+   "w": [
+    "chuang",
+    "zhuozi",
+    "yizi",
+    "dianshi",
+    "shu",
+    "qianbi"
+   ],
+   "n": 3
+  },
+  {
+   "k": "cards",
+   "t": [
+    "吃的 喝的",
+    "",
+    "Đồ ăn, đồ uống"
+   ],
+   "w": [
+    "baozi",
+    "bingqilin",
+    "xigua",
+    "caomei",
+    "naicha",
+    "guozhi",
+    "cha",
+    "kele"
+   ],
+   "n": 4
+  },
+  {
+   "k": "cards",
+   "t": [
+    "天气",
+    "tiānqì",
+    "Thời tiết"
+   ],
+   "w": [
+    "qingtian",
+    "yintian",
+    "xiayu",
+    "xiaxue",
+    "guafeng"
+   ],
+   "n": 3
+  },
+  {
+   "k": "cards",
+   "t": [
+    "人",
+    "",
+    "Người quanh con"
+   ],
+   "w": [
+    "yeye",
+    "nainai",
+    "didi",
+    "pengyou",
+    "xuesheng",
+    "yisheng",
+    "chushi"
+   ],
+   "n": 4
+  },
+  {
+   "k": "cards",
+   "t": [
+    "做什么？",
+    "",
+    "Con làm gì?"
+   ],
+   "w": [
+    "qichuang",
+    "shuijiao",
+    "changge",
+    "tiaowu",
+    "huahuar",
+    "xuexi",
+    "yundong",
+    "dadianhua"
+   ],
+   "n": 4
+  },
+  {
+   "k": "talk",
+   "t": [
+    "问答",
+    "wèndá",
+    "Nhìn tranh, hỏi và trả lời"
+   ],
+   "o": [
+    {
+     "img": "5-nau",
+     "q": {
+      "zh": "你会做饭吗？",
+      "py": "Nǐ huì zuò fàn ma?",
+      "vi": "Bạn biết nấu ăn không?",
+      "au": "12/sk/d63557ad8d.mp3"
+     },
+     "a": {
+      "zh": "我会做饭。",
+      "py": "Wǒ huì zuò fàn.",
+      "vi": "Mình biết nấu ăn.",
+      "au": "12/sk/8fea734b9f.mp3"
+     }
+    },
+    {
+     "img": "~5:00",
+     "q": {
+      "zh": "他几点起床？",
+      "py": "Tā jǐ diǎn qǐ chuáng?",
+      "vi": "Bạn ấy dậy lúc mấy giờ?",
+      "au": "12/sk/ea4ca5cb37.mp3"
+     },
+     "a": {
+      "zh": "他五点起床。",
+      "py": "Tā wǔ diǎn qǐ chuáng.",
+      "vi": "Bạn ấy dậy lúc 5 giờ.",
+      "au": "12/sk/4c9e47a14f.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "问答",
+    "wèndá",
+    "Nhìn tranh, hỏi và trả lời"
+   ],
+   "o": [
+    {
+     "img": "8-hon3",
+     "q": {
+      "zh": "哥哥比妹妹高吗？",
+      "py": "Gēge bǐ mèimei gāo ma?",
+      "vi": "Anh cao hơn em gái à?",
+      "au": "12/sk/1f9d663b07.mp3"
+     },
+     "a": {
+      "zh": "哥哥比妹妹高。",
+      "py": "Gēge bǐ mèimei gāo.",
+      "vi": "Anh cao hơn em gái.",
+      "au": "12/sk/4a39202e18.mp3"
+     }
+    },
+    {
+     "img": "12-capsach",
+     "q": {
+      "zh": "书包多少钱？",
+      "py": "Shūbāo duōshao qián?",
+      "vi": "Cặp sách bao nhiêu tiền?",
+      "au": "12/sk/2e4a860f85.mp3"
+     },
+     "a": {
+      "zh": "书包五十块钱。",
+      "py": "Shūbāo wǔshí kuài qián.",
+      "vi": "Cặp sách 50 đồng.",
+      "au": "12/sk/dfa53627c1.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "问答",
+    "wèndá",
+    "Nhìn tranh, hỏi và trả lời"
+   ],
+   "o": [
+    {
+     "img": "1:mao",
+     "q": {
+      "zh": "她画了什么？",
+      "py": "Tā huà le shénme?",
+      "vi": "Bạn ấy đã vẽ gì?",
+      "au": "12/sk/18fb849487.mp3"
+     },
+     "a": {
+      "zh": "她画了一只猫。",
+      "py": "Tā huà le yì zhī māo.",
+      "vi": "Bạn ấy vẽ một con mèo.",
+      "au": "12/sk/999353c288.mp3"
+     }
+    },
+    {
+     "img": "12-r-but",
+     "q": {
+      "zh": "铅笔在哪儿？",
+      "py": "Qiānbǐ zài nǎr?",
+      "vi": "Bút chì ở đâu?",
+      "au": "12/sk/01da9bac5c.mp3"
+     },
+     "a": {
+      "zh": "铅笔在桌子上。",
+      "py": "Qiānbǐ zài zhuōzi shang.",
+      "vi": "Bút chì ở trên bàn.",
+      "au": "12/sk/89b616e6d6.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "pengyou",
+    "hui",
+    "huahuar",
+    "mai",
+    "shubao",
+    "piaoliang",
+    "keyi",
+    "dadianhua",
+    "tianqi",
+    "qichuang",
+    "xuexi",
+    "yiyuan"
+   ],
+   "n": 6
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "你怎么了？",
+      "py": "Nǐ zěnme le?",
+      "vi": "Con sao thế?",
+      "au": "12/sk/7f5671f48e.mp3"
+     },
+     {
+      "zh": "我脚疼！",
+      "py": "Wǒ jiǎo téng!",
+      "vi": "Mình đau chân!",
+      "au": "12/sk/3ff7b70ad7.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "书包里有什么？",
+      "py": "Shūbāo lǐ yǒu shénme?",
+      "vi": "Trong cặp có gì?",
+      "au": "12/sk/6a8a045cf6.mp3"
+     },
+     {
+      "zh": "有两本书。",
+      "py": "Yǒu liǎng běn shū.",
+      "vi": "Có hai quyển sách.",
+      "au": "12/sk/cc6f169123.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你今天做什么了？",
+      "py": "Nǐ jīntiān zuò shénme le?",
+      "vi": "Hôm nay con đã làm gì?",
+      "au": "12/sk/62935fd412.mp3"
+     },
+     {
+      "zh": "我画画儿了。",
+      "py": "Wǒ huà huàr le.",
+      "vi": "Mình vẽ tranh.",
+      "au": "12/sk/47cdbd948b.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "小黄",
+    "Xiǎo Huáng",
+    "Đọc truyện: Mèo Tiểu Hoàng"
+   ],
+   "o": [
+    [
+     "1:mao",
+     {
+      "zh": "你看，这只小黄猫是我的好朋友，它的名字叫小黄。",
+      "py": "Nǐ kàn, zhè zhī xiǎo huáng māo shì wǒ de hǎo péngyou, tā de míngzi jiào Xiǎo Huáng.",
+      "vi": "Bạn nhìn này, chú mèo vàng này là bạn tốt của mình, tên là Tiểu Hoàng.",
+      "au": "12/sk/13145436b4.mp3"
+     }
+    ],
+    [
+     "12-meongu",
+     {
+      "zh": "小黄白天睡觉，晚上不睡觉。",
+      "py": "Xiǎo Huáng báitiān shuì jiào, wǎnshang bú shuì jiào.",
+      "vi": "Tiểu Hoàng ban ngày ngủ, buổi tối không ngủ.",
+      "au": "12/sk/eced33533d.mp3"
+     }
+    ],
+    [
+     "12-meosua",
+     {
+      "zh": "它不喜欢吃鱼，喜欢喝奶。",
+      "py": "Tā bù xǐhuan chī yú, xǐhuan hē nǎi.",
+      "vi": "Bạn ấy không thích ăn cá, thích uống sữa.",
+      "au": "12/sk/861804122d.mp3"
+     }
+    ],
+    [
+     "12-meogiay",
+     {
+      "zh": "小黄现在一个月了，比我的鞋大了。",
+      "py": "Xiǎo Huáng xiànzài yí ge yuè le, bǐ wǒ de xié dà le.",
+      "vi": "Tiểu Hoàng bây giờ được một tháng rồi, to hơn giày của mình rồi.",
+      "au": "12/sk/db31f6effb.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "看图",
+    "",
+    "Tranh nào KHÔNG đúng với truyện?"
+   ],
+   "nghe": [
+    "12/sk/861804122d.mp3"
+   ],
+   "s": {
+    "zh": "小黄喜欢什么？",
+    "py": "Xiǎo Huáng xǐhuan shénme?",
+    "vi": "Tiểu Hoàng thích gì? Con tìm tranh không đúng nhé.",
+    "au": "12/sk/a4cbfd52a6.mp3"
+   },
+   "opts": [
+    "12-meoca",
+    "12-meosua",
+    "12-meongu"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "我",
+      "吃了",
+      "两个",
+      "大",
+      "苹果。"
+     ],
+     "s": {
+      "zh": "我吃了两个大苹果。",
+      "py": "Wǒ chī le liǎng ge dà píngguǒ.",
+      "vi": "Mình đã ăn hai quả táo to.",
+      "au": "12/sk/74fee44b67.mp3"
+     }
+    },
+    {
+     "t": [
+      "哥哥",
+      "比",
+      "我",
+      "高",
+      "很多。"
+     ],
+     "s": {
+      "zh": "哥哥比我高很多。",
+      "py": "Gēge bǐ wǒ gāo hěn duō.",
+      "vi": "Anh cao hơn mình nhiều.",
+      "au": "12/sk/8492251bf9.mp3"
+     }
+    },
+    {
+     "t": [
+      "请",
+      "不要",
+      "说话。"
+     ],
+     "s": {
+      "zh": "请不要说话。",
+      "py": "Qǐng bú yào shuōhuà.",
+      "vi": "Xin đừng nói chuyện.",
+      "au": "12/sk/aa3938b3f0.mp3"
+     }
+    },
+    {
+     "t": [
+      "今天",
+      "天气",
+      "真",
+      "热！"
+     ],
+     "s": {
+      "zh": "今天天气真热！",
+      "py": "Jīntiān tiānqì zhēn rè!",
+      "vi": "Hôm nay thời tiết nóng thật!",
+      "au": "12/sk/eddaef1e17.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "keyi",
+    "qichuang",
+    "shubao",
+    "piaoliang",
+    "hui",
+    "mai",
+    "tianqi",
+    "pengyou",
+    "huahuar",
+    "yiyuan",
+    "xuexi",
+    "dadianhua"
+   ],
+   "n": 6,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "nghe",
+  "bong",
+  "nha",
+  "cau"
+ ],
+ "tv": [
+  "qichuang",
+  "shuijiao",
+  "zhuozi",
+  "yizi",
+  "dianshi",
+  "qianbi",
+  "shubao",
+  "baozi",
+  "yisheng",
+  "chushi",
+  "naicha",
+  "xiayu",
+  "xiaxue",
+  "pengyou",
+  "didi",
+  "xiangjiao",
+  "xiongmao",
+  "yiyuan",
+  "jiao3",
+  "dadianhua",
+  "yundong",
+  "hongse",
+  "lvse",
+  "keyi",
+  "zuo",
+  "yao",
+  "ne",
+  "liang",
+  "hui",
+  "zuofan",
+  "mai",
+  "duoshao",
+  "leng",
+  "re",
+  "bi",
+  "zuotian",
+  "juede",
+  "tongxue",
+  "xuesheng",
+  "le",
+  "teng",
+  "lai",
+  "xuexi",
+  "hanyu"
+ ],
+ "noun": [
+  "qichuang",
+  "shuijiao",
+  "zhuozi",
+  "yizi",
+  "dianshi",
+  "qianbi",
+  "shubao",
+  "baozi",
+  "yisheng",
+  "chushi",
+  "naicha",
+  "xiayu",
+  "xiaxue",
+  "pengyou",
+  "didi",
+  "xiangjiao",
+  "xiongmao",
+  "yiyuan",
+  "jiao3",
+  "dadianhua",
+  "yundong",
+  "hongse",
+  "lvse"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "我",
+    "吃了",
+    "两个",
+    "大",
+    "苹果。"
+   ],
+   "s": {
+    "zh": "我吃了两个大苹果。",
+    "py": "Wǒ chī le liǎng ge dà píngguǒ.",
+    "vi": "Mình đã ăn hai quả táo to.",
+    "au": "12/sk/74fee44b67.mp3"
+   }
+  },
+  {
+   "t": [
+    "哥哥",
+    "比",
+    "我",
+    "高",
+    "很多。"
+   ],
+   "s": {
+    "zh": "哥哥比我高很多。",
+    "py": "Gēge bǐ wǒ gāo hěn duō.",
+    "vi": "Anh cao hơn mình nhiều.",
+    "au": "12/sk/8492251bf9.mp3"
+   }
+  },
+  {
+   "t": [
+    "请",
+    "不要",
+    "说话。"
+   ],
+   "s": {
+    "zh": "请不要说话。",
+    "py": "Qǐng bú yào shuōhuà.",
+    "vi": "Xin đừng nói chuyện.",
+    "au": "12/sk/aa3938b3f0.mp3"
+   }
+  },
+  {
+   "t": [
+    "今天",
+    "天气",
+    "真",
+    "热！"
+   ],
+   "s": {
+    "zh": "今天天气真热！",
+    "py": "Jīntiān tiānqì zhēn rè!",
+    "vi": "Hôm nay thời tiết nóng thật!",
+    "au": "12/sk/eddaef1e17.mp3"
+   }
+  },
+  {
+   "t": [
+    "书包",
+    "里",
+    "有",
+    "两本",
+    "书。"
+   ],
+   "s": {
+    "zh": "书包里有两本书。",
+    "py": "Shūbāo lǐ yǒu liǎng běn shū.",
+    "vi": "Trong cặp có hai quyển sách.",
+    "au": "12/sk/455aa17589.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "会",
+    "用",
+    "汉语",
+    "打电话。"
+   ],
+   "s": {
+    "zh": "我会用汉语打电话。",
+    "py": "Wǒ huì yòng Hànyǔ dǎ diànhuà.",
+    "vi": "Mình biết gọi điện thoại bằng tiếng Trung.",
+    "au": "12/sk/b4b0fa4587.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "hongse",
+    "huangse",
+    "lvse",
+    "yizi"
+   ],
+   3
+  ],
+  [
+   [
+    "zuotian",
+    "yisheng",
+    "jintian",
+    "mingtian"
+   ],
+   1
+  ],
+  [
+   [
+    "tou",
+    "shou",
+    "jiao3",
+    "qian"
+   ],
+   3
+  ],
+  [
+   [
+    "ben",
+    "zhi",
+    "bei",
+    "xiaxue"
+   ],
+   3
+  ],
+  [
+   [
+    "shangbian",
+    "limian",
+    "naicha",
+    "xiabian"
+   ],
+   2
+  ]
+ ],
+ "viet": [
+  "学",
+  "生",
+  "们"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "书包",
+    "py": "shūbāo",
+    "vi": "cặp sách",
+    "au": "w/shubao.mp3"
+   },
+   "img": "3-cap",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "买",
+    "py": "mǎi",
+    "vi": "mua",
+    "au": "6/sk/24a7cfe69b.mp3"
+   },
+   "img": "3-ban",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "小猫在上边。",
+    "py": "Xiǎo māo zài shàngbian.",
+    "vi": "Mèo con ở trên.",
+    "au": "12/sk/ef59ade98b.mp3"
+   },
+   "img": "3-tren",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我牙疼。",
+    "py": "Wǒ yá téng.",
+    "vi": "Mình đau răng.",
+    "au": "12/sk/939dffb7cd.mp3"
+   },
+   "img": "9-gautruc",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你怎么了？\n我头疼。",
+    "py": "Nǐ zěnme le?\nWǒ tóu téng.",
+    "vi": "Con sao thế?\nMình đau đầu.",
+    "au": "12/sk/a00b2f374f.mp3"
+   },
+   "opts": [
+    "10-dauran",
+    "10-daudau",
+    "10-dauchan"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你买什么？\n我买一杯奶茶。",
+    "py": "Nǐ mǎi shénme?\nWǒ mǎi yì bēi nǎichá.",
+    "vi": "Bạn mua gì?\nMình mua một cốc trà sữa.",
+    "au": "12/sk/f552722341.mp3"
+   },
+   "opts": [
+    "6-trasua",
+    "6-coca",
+    "6-tra"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "我的书包呢？\n在椅子上。",
+    "py": "Wǒ de shūbāo ne?\nZài yǐzi shang.",
+    "vi": "Cặp của con đâu?\nỞ trên ghế.",
+    "au": "12/sk/f4ac8effa4.mp3"
+   },
+   "opts": [
+    "3-ban",
+    "3-giuong",
+    "3-ghe"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你昨天做什么了？\n我画画儿了。",
+    "py": "Nǐ zuótiān zuò shénme le?\nWǒ huà huàr le.",
+    "vi": "Hôm qua bạn đã làm gì?\nMình vẽ tranh.",
+    "au": "12/sk/3895ceaf7d.mp3"
+   },
+   "opts": [
+    "3-tv",
+    "9-vetranh",
+    "11-goi"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "你看，这只小黄猫是我的好朋友，它的名字叫小黄。",
+    "py": "Nǐ kàn, zhè zhī xiǎo huáng māo shì wǒ de hǎo péngyou, tā de míngzi jiào Xiǎo Huáng.",
+    "vi": "Bạn nhìn này, chú mèo vàng này là bạn tốt của mình, tên là Tiểu Hoàng.",
+    "au": "12/sk/13145436b4.mp3"
+   },
+   "img": "1:mao"
+  },
+  {
+   "s": {
+    "zh": "我会说汉语。",
+    "py": "Wǒ huì shuō Hànyǔ.",
+    "vi": "Mình biết nói tiếng Trung.",
+    "au": "12/sk/661f6876bb.mp3"
+   },
+   "img": "5-hanyu"
+  },
+  {
+   "s": {
+    "zh": "我比以前高了。",
+    "py": "Wǒ bǐ yǐqián gāo le.",
+    "vi": "Mình cao hơn trước rồi.",
+    "au": "12/sk/b387329ccb.mp3"
+   },
+   "img": "8-caohon"
+  },
+  {
+   "s": {
+    "zh": "太贵了！",
+    "py": "Tài guì le!",
+    "vi": "Đắt quá!",
+    "au": "12/sk/eeacd0ee9f.mp3"
+   },
+   "img": "6-dat"
+  },
+  {
+   "s": {
+    "zh": "你怎么了？",
+    "py": "Nǐ zěnme le?",
+    "vi": "Con sao thế?",
+    "au": "12/sk/7f5671f48e.mp3"
+   },
+   "img": "10-saothe"
+  },
+  {
+   "s": {
+    "zh": "我会用汉语打电话。",
+    "py": "Wǒ huì yòng Hànyǔ dǎ diànhuà.",
+    "vi": "Mình biết gọi điện thoại bằng tiếng Trung.",
+    "au": "12/sk/b4b0fa4587.mp3"
+   },
+   "img": "11-goi"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "你会不会说汉语？",
+    "py": "Nǐ huì bu huì shuō Hànyǔ?",
+    "vi": "Bạn biết nói tiếng Trung không?",
+    "au": "12/sk/01535eae5b.mp3"
+   },
+   "a": {
+    "zh": "我会说汉语。",
+    "py": "Wǒ huì shuō Hànyǔ.",
+    "vi": "Mình biết nói tiếng Trung.",
+    "au": "12/sk/f2167d94d8.mp3"
+   },
+   "keys": "会",
+   "img": "5-hanyu"
+  },
+  {
+   "q": {
+    "zh": "你的书包是什么颜色的？",
+    "py": "Nǐ de shūbāo shì shénme yánsè de?",
+    "vi": "Cặp của cháu màu gì?",
+    "au": "12/sk/1e72aa0510.mp3"
+   },
+   "a": {
+    "zh": "红色的。",
+    "py": "Hóngsè de.",
+    "vi": "Màu đỏ ạ.",
+    "au": "12/sk/2c96380aa3.mp3"
+   },
+   "keys": "色",
+   "img": "3-cap"
+  },
+  {
+   "q": {
+    "zh": "今天天气怎么样？",
+    "py": "Jīntiān tiānqì zěnmeyàng?",
+    "vi": "Thời tiết hôm nay thế nào?",
+    "au": "12/sk/c35f386fff.mp3"
+   },
+   "a": {
+    "zh": "今天天气很好。",
+    "py": "Jīntiān tiānqì hěn hǎo.",
+    "vi": "Thời tiết hôm nay rất đẹp.",
+    "au": "12/sk/f32d72ff24.mp3"
+   },
+   "keys": "天气|热|冷|晴|雨|好",
+   "img": "7-nang"
+  },
+  {
+   "q": {
+    "zh": "你今天吃什么了？",
+    "py": "Nǐ jīntiān chī shénme le?",
+    "vi": "Hôm nay bạn ăn gì rồi?",
+    "au": "12/sk/d46b0add53.mp3"
+   },
+   "a": {
+    "zh": "我吃了两个包子。",
+    "py": "Wǒ chī le liǎng ge bāozi.",
+    "vi": "Mình đã ăn hai cái bánh bao.",
+    "au": "12/sk/f3b6db5908.mp3"
+   },
+   "keys": "吃",
+   "img": "9-xong"
+  },
+  {
+   "q": {
+    "zh": "你学习汉语几年了？",
+    "py": "Nǐ xuéxí Hànyǔ jǐ nián le?",
+    "vi": "Bạn học tiếng Trung mấy năm rồi?",
+    "au": "12/sk/10bdf5528c.mp3"
+   },
+   "a": {
+    "zh": "我学习汉语一年了。",
+    "py": "Wǒ xuéxí Hànyǔ yì nián le.",
+    "vi": "Mình học tiếng Trung được một năm rồi.",
+    "au": "12/sk/822c173373.mp3"
+   },
+   "keys": "年",
+   "img": "11-hoc"
+  },
+  {
+   "q": {
+    "zh": "你有几个好朋友？",
+    "py": "Nǐ yǒu jǐ ge hǎo péngyou?",
+    "vi": "Bạn có mấy người bạn tốt?",
+    "au": "12/sk/c9b4fa1460.mp3"
+   },
+   "a": {
+    "zh": "我有三个好朋友。",
+    "py": "Wǒ yǒu sān ge hǎo péngyou.",
+    "vi": "Mình có ba người bạn tốt.",
+    "au": "12/sk/ddc363a06e.mp3"
+   },
+   "keys": "个|朋友",
+   "img": "8-ban"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Đúng hay sai",
+   "vi": "dungsai",
+   "items": [
+    {
+     "k": "tf",
+     "s": {
+      "zh": "我脚疼。",
+      "py": "Wǒ jiǎo téng.",
+      "vi": "Con đau chân.",
+      "au": "12/sk/0b8f7dd30a.mp3"
+     },
+     "img": "10-dauchan",
+     "ok": 1
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "昨天下雪，很冷。",
+      "py": "Zuótiān xià xuě, hěn lěng.",
+      "vi": "Hôm qua tuyết rơi, rất lạnh.",
+      "au": "12/sk/f205b31cb8.mp3"
+     },
+     "img": "7-nang",
+     "ok": 0
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "爸爸在做饭。",
+      "py": "Bàba zài zuò fàn.",
+      "vi": "Bố đang nấu ăn.",
+      "au": "12/sk/9c5619bbe0.mp3"
+     },
+     "img": "5-nau",
+     "ok": 1
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "小猫在下边。",
+      "py": "Xiǎo māo zài xiàbian.",
+      "vi": "Mèo con ở dưới.",
+      "au": "12/sk/6ef7b2dfdb.mp3"
+     },
+     "img": "3-tren",
+     "ok": 0
+    }
+   ]
+  },
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "包子多少钱一个？\n两块钱一个。",
+      "py": "Bāozi duōshao qián yí ge?\nLiǎng kuài qián yí ge.",
+      "vi": "Bánh bao bao nhiêu tiền một cái ạ?\nHai đồng một cái.",
+      "au": "12/sk/2858701b6d.mp3"
+     },
+     "opts": [
+      "6-g2",
+      "6-g5",
+      "6-g20"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你早上几点起床？\n七点。",
+      "py": "Nǐ zǎoshang jǐ diǎn qǐ chuáng?\nQī diǎn.",
+      "vi": "Buổi sáng bạn dậy lúc mấy giờ?\n7 giờ.",
+      "au": "12/sk/327698650d.mp3"
+     },
+     "opts": [
+      "~9:00",
+      "~6:00",
+      "~7:00"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你哥哥是学生吗？\n他是医生。",
+      "py": "Nǐ gēge shì xuésheng ma?\nTā shì yīshēng.",
+      "vi": "Anh bạn là học sinh à?\nAnh mình là bác sĩ.",
+      "au": "12/sk/7d8f5d9492.mp3"
+     },
+     "opts": [
+      "8-sinhvien",
+      "5-bacsi",
+      "5-daubep"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "他画了什么？\n他画了一只大熊猫。",
+      "py": "Tā huà le shénme?\nTā huà le yì zhī dà xióngmāo.",
+      "vi": "Bạn ấy vẽ gì?\nBạn ấy vẽ một con gấu trúc lớn.",
+      "au": "12/sk/b8a666a236.mp3"
+     },
+     "opts": [
+      "9-gautruc",
+      "1:gou",
+      "1:niao"
+     ],
+     "ok": 0
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "漂亮",
+      "py": "piàoliang",
+      "vi": "đẹp"
+     },
+     "img": "4-dep",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "可以",
+      "py": "kěyǐ",
+      "vi": "có thể, được phép"
+     },
+     "img": "9-gautruc",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "熊猫很可爱。",
+      "py": "Xióngmāo hěn kě'ài.",
+      "vi": "Gấu trúc rất đáng yêu."
+     },
+     "img": "7-mua",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "今天下雨。",
+      "py": "Jīntiān xià yǔ.",
+      "vi": "Hôm nay trời mưa."
+     },
+     "img": "7-mua",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn từ điền vào chỗ trống",
+   "vi": "dientu",
+   "items": [
+    {
+     "k": "fill",
+     "s": {
+      "zh": "我吃（　）两个大苹果。",
+      "py": "Wǒ chī (　) liǎng ge dà píngguǒ.",
+      "vi": "Mình đã ăn hai quả táo to."
+     },
+     "opts": [
+      [
+       "真",
+       "zhēn"
+      ],
+      [
+       "了",
+       "le"
+      ],
+      [
+       "比",
+       "bǐ"
+      ],
+      [
+       "不",
+       "bù"
+      ],
+      [
+       "没有",
+       "méiyǒu"
+      ]
+     ],
+     "ok": 1
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "哥哥（　）我高很多。",
+      "py": "Gēge (　) wǒ gāo hěn duō.",
+      "vi": "Anh cao hơn mình nhiều."
+     },
+     "opts": [
+      [
+       "真",
+       "zhēn"
+      ],
+      [
+       "了",
+       "le"
+      ],
+      [
+       "比",
+       "bǐ"
+      ],
+      [
+       "不",
+       "bù"
+      ],
+      [
+       "没有",
+       "méiyǒu"
+      ]
+     ],
+     "ok": 2
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "昨天是星期六，我（　）去学校。",
+      "py": "Zuótiān shì Xīngqīliù, wǒ (　) qù xuéxiào.",
+      "vi": "Hôm qua là thứ Bảy, mình không đi học."
+     },
+     "opts": [
+      [
+       "真",
+       "zhēn"
+      ],
+      [
+       "了",
+       "le"
+      ],
+      [
+       "比",
+       "bǐ"
+      ],
+      [
+       "不",
+       "bù"
+      ],
+      [
+       "没有",
+       "méiyǒu"
+      ]
+     ],
+     "ok": 4
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "姐姐的头发长（　）。",
+      "py": "Jiějie de tóufa cháng (　).",
+      "vi": "Tóc chị dài ra rồi."
+     },
+     "opts": [
+      [
+       "真",
+       "zhēn"
+      ],
+      [
+       "了",
+       "le"
+      ],
+      [
+       "比",
+       "bǐ"
+      ],
+      [
+       "不",
+       "bù"
+      ],
+      [
+       "没有",
+       "méiyǒu"
+      ]
+     ],
+     "ok": 1
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "请（　）要说话。",
+      "py": "Qǐng (　) yào shuōhuà.",
+      "vi": "Xin đừng nói chuyện."
+     },
+     "opts": [
+      [
+       "真",
+       "zhēn"
+      ],
+      [
+       "了",
+       "le"
+      ],
+      [
+       "比",
+       "bǐ"
+      ],
+      [
+       "不",
+       "bù"
+      ],
+      [
+       "没有",
+       "méiyǒu"
+      ]
+     ],
+     "ok": 3
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "今天天气（　）热！",
+      "py": "Jīntiān tiānqì (　) rè!",
+      "vi": "Hôm nay thời tiết nóng thật!"
+     },
+     "opts": [
+      [
+       "真",
+       "zhēn"
+      ],
+      [
+       "了",
+       "le"
+      ],
+      [
+       "比",
+       "bǐ"
+      ],
+      [
+       "不",
+       "bù"
+      ],
+      [
+       "没有",
+       "méiyǒu"
+      ]
+     ],
+     "ok": 0
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "lohinh",
+   "dapnhanh"
+  ],
+  "hop": [
+   {
+    "k": "Nói tiếng Trung",
+    "q": "Hôm nay nóng hơn hôm qua.",
+    "a": "今天比昨天热。",
+    "ap": "Jīntiān bǐ zuótiān rè."
+   },
+   {
+    "k": "Hỏi giá",
+    "img": "5-banhbao",
+    "q": "Dùng 多少钱",
+    "a": "包子多少钱一个？",
+    "ap": "Bāozi duōshao qián yí ge?"
+   },
+   {
+    "k": "Kể 3 món đồ",
+    "img": "3-phong",
+    "q": "房间里有什么？",
+    "qp": "Fángjiān lǐ yǒu shénme?",
+    "a": "有床、桌子和椅子。",
+    "ap": "Yǒu chuáng, zhuōzi hé yǐzi."
+   },
+   {
+    "k": "Trả lời thật",
+    "img": "11-hoc",
+    "q": "你学习汉语几年了？",
+    "qp": "Nǐ xuéxí Hànyǔ jǐ nián le?",
+    "a": "我学习汉语一年了。",
+    "ap": "Wǒ xuéxí Hànyǔ yì nián le."
+   }
+  ],
+  "matthan": {
+   "w": [
+    "xiangjiao",
+    "baozi",
+    "naicha",
+    "xigua",
+    "bingqilin"
+   ]
+  }
+ },
+ "btvn": "quay video 1 phút giới thiệu bản thân bằng tiếng Trung (tên, tuổi, gia đình, món con thích, con biết làm gì) rồi nộp lên Google Classroom.",
+ "houses": [
+  [
+   "房间",
+   "fángjiān",
+   "Đồ trong phòng"
+  ],
+  [
+   "吃喝",
+   "chī hē",
+   "Đồ ăn, đồ uống"
+  ],
+  [
+   "人",
+   "rén",
+   "Người"
+  ],
+  [
+   "天气",
+   "tiānqì",
+   "Thời tiết"
+  ]
+ ],
+ "sort": [
+  [
+   "chuang",
+   0
+  ],
+  [
+   "zhuozi",
+   0
+  ],
+  [
+   "yizi",
+   0
+  ],
+  [
+   "dianshi",
+   0
+  ],
+  [
+   "baozi",
+   1
+  ],
+  [
+   "naicha",
+   1
+  ],
+  [
+   "xiangjiao",
+   1
+  ],
+  [
+   "cha",
+   1
+  ],
+  [
+   "yisheng",
+   2
+  ],
+  [
+   "didi",
+   2
+  ],
+  [
+   "xuesheng",
+   2
+  ],
+  [
+   "yeye",
+   2
+  ],
+  [
+   "xiayu",
+   3
+  ],
+  [
+   "xiaxue",
+   3
+  ],
+  [
+   "qingtian",
+   3
+  ]
+ ]
+}

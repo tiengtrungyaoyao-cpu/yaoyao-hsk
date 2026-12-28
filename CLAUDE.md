@@ -226,6 +226,13 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - Slide 热身 của bài YCT: bấm tranh hiện đủ chữ Hán, phiên âm, nghĩa và có đọc (cô nhắc 27/12/2026), không chỉ hiện nghĩa.
 - Nguồn trên máy cô: `C:\Users\phung\OneDrive\Documents\YCT` (YCT1–YCT4: sách, activity book, TEST+BTVN, PPT từng bài, âm sách YCT1).
 
+## YCT 2 (28/12/2026, cô yêu cầu làm trước YCT 1 Bài 1–10) — đủ Bài 1–11 + Bài 12 Ôn tập
+- `yct.js` nay chạy NHIỀU CUỐN: `CUON` lấy từ `?c=2` (nhớ trên máy `yct-cuon`), nút YCT 1 / YCT 2 ở trang chủ khu YCT; tiến độ `progress_book` book `yct-2`, ô "YCT 2" ở Cuốn được mở; đường vào lớp có `c=`. Tệp ảnh, âm tiền tố `1:` = lấy từ kho YCT 1. Hàm máy chủ mới `yct_lop` (cuối `supabase/9-yct-ma-lop.sql`) cho biết lớp học cuốn nào để tự mở đúng cuốn; chưa chạy thì vẫn vào bằng `yct_vao_lop`, bé tự bấm nút cuốn. Phòng chơi báo cuốn qua trường `c`.
+- Nội dung: mỗi bài một tệp `tools/yct2/baiN.py` CHỈ có nội dung (từ, câu, ảnh, trò, đề); khung `khung.py` (phiên âm tự sinh, chặn từ chưa học, đọc máy), `hinh.py` (cắt tranh sách / ghép biểu tượng Fluent Emoji MIT), `chay.py`. Chạy `python3 tools/yct2/chay.py N|all <tư liệu>` → `hz_data.py` → `phat_am.py`. `tu.json` = kho từ cả cuốn (kèm từ YCT 1, `b`=0), `nghia.json` = nghĩa câu đã dùng, `anh.json` = ảnh đã vẽ theo spec nào. YCT 1 Bài 1–10 và YCT 3–4 nên làm theo khung này.
+- Tư liệu (`/home/claude/yct2`, mất khi hết phiên): `sach200/p-XX.jpg` (trang PDF sách 200 dpi; trang PDF = trang in + 2, bản quét THIẾU trang in 45, 53, 55, 59 trở đi), `am/N-k.mp3` = băng sách NẰM TRONG PPT của từng bài, `fe/` = `npm pack @iconify-json/fluent-emoji`. Băng từ mới N-1 chỉ có ở Bài 1–4; bài khóa Bài 9 không có băng → giọng máy (kiểm ASR).
+- **PPT YCT 2 là bài giảng của cô Lucy (乐易学), có ghi "chỉ dùng dạy cá nhân, không chia sẻ công khai"** → web KHÔNG lấy ảnh, video, slide của PPT này; chỉ theo thứ tự dạy và dùng băng sách. Tranh = tranh sách + biểu tượng.
+- Dạng câu kiểm tra mới trong yct.js: `rpic` (đọc → chọn tranh), `ltxt` (nghe → chọn chữ), nhóm `choncau`. Đáp án bài Test sách do Claude tự giải (bản quét thiếu trang đáp án).
+
 ## Chấm phát âm (28/12/2026, cả hai web, cô yêu cầu: nói sai vẫn báo đúng, điện thoại không dùng được)
 - `phatam.js` + `lib/phatam/` (dùng chung, giữ hai web giống nhau; khu YCT cũng dùng) thay hẳn bộ nghe của trình duyệt. Ghi âm Web Audio → mô hình âm vị nhỏ (sherpa-onnx kws-zipformer-wenetspeech-3.3M, Apache 2.0, ~5 MB + onnxruntime-web 1.17.3) nghe từng thanh mẫu, vận mẫu có thanh → đối chiếu câu mẫu → thêm mạng nhỏ `thanh.json` kiểm cao độ giọng (tập từ âm trên web) để đọc ngang thanh bị trừ. Chạy trong máy học viên, KHÔNG gửi, KHÔNG lưu giọng.
 - Kết quả: phần trăm + sao (≥88% 3 sao, ≥72% 2 sao, ≥45% 1 sao), điểm Âm đầu / Vần / Thanh điệu, chữ đỏ kèm lời chỉ sai. `S.sk…a[id]`: `sc` cao nhất, `ls` lần vừa nói, `m`, `hd`, `pt`. Điểm cũ không có `ls` bị thay khi nói lại.
@@ -256,4 +263,4 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - HSK 1: ĐỦ 28 buổi (p1–p4, Bài 1–15, x1–x5, r1–r3, kt) + test 1–3.
 - HSK 2: Bài 9–15, x3–x5, r1, r2, kt, test 2–3. Đã có Bài 1–8, x1, x2, r3, test 1. r3 phần Bài 8–15 cần đối chiếu lại với sách.
 - HSK 3: Bài 2–18, x1–x6, r1, r2, kt; Bài 1 còn thiếu BTVN (chờ SBT).
-- YCT 1: Bài 1–10 (đang có Ôn tập và Bài 11).
+- YCT 1: Bài 1–10 (đang có Ôn tập và Bài 11). YCT 2: đủ. YCT 3–4: chưa làm.

@@ -1,0 +1,1568 @@
+{
+ "title": "你会不会做饭？",
+ "vi": "Bài 5 · Bạn biết nấu ăn không?",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "你会不会做饭？",
+   "py": "Nǐ huì bu huì zuò fàn?",
+   "vi": "Bạn biết nấu ăn không?",
+   "so": "第五课",
+   "img": "5-bk1"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "5-nau",
+     "Nói mình biết làm gì"
+    ],
+    [
+     "5-bacsi",
+     "Hỏi nghề của bố mẹ"
+    ],
+    [
+     "5-ngon",
+     "Khen món ăn ngon"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "4-mau",
+     "q": {
+      "zh": "你喜欢什么颜色？",
+      "py": "Nǐ xǐhuan shénme yánsè?",
+      "vi": "Bạn thích màu gì?",
+      "au": "5/sk/93f8f3cecf.mp3"
+     },
+     "a": {
+      "zh": "我喜欢绿色。",
+      "py": "Wǒ xǐhuan lǜsè.",
+      "vi": "Mình thích màu xanh lá.",
+      "au": "5/sk/8288db6b3b.mp3"
+     }
+    },
+    {
+     "img": "4-haimeo",
+     "q": {
+      "zh": "这儿有几只猫？",
+      "py": "Zhèr yǒu jǐ zhī māo?",
+      "vi": "Ở đây có mấy con mèo?",
+      "au": "5/sk/15eeb6b176.mp3"
+     },
+     "a": {
+      "zh": "有两只猫。",
+      "py": "Yǒu liǎng zhī māo.",
+      "vi": "Có hai con mèo.",
+      "au": "5/sk/97a6492fdb.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "mifan",
+    "mian",
+    "dangao",
+    "pingguo",
+    "baozi",
+    "laoshi"
+   ],
+   "n": 6
+  },
+  {
+   "k": "tu",
+   "w": "baozi",
+   "vd": [
+    {
+     "zh": "我喜欢吃包子。",
+     "py": "Wǒ xǐhuan chī bāozi.",
+     "vi": "Mình thích ăn bánh bao.",
+     "au": "5/sk/afb5aca6a1.mp3"
+    },
+    {
+     "zh": "你要吃几个包子？",
+     "py": "Nǐ yào chī jǐ ge bāozi?",
+     "vi": "Bạn muốn ăn mấy cái bánh bao?",
+     "au": "5/sk/ed9668422f.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "yisheng",
+   "vd": [
+    {
+     "zh": "我妈妈是医生。",
+     "py": "Wǒ māma shì yīshēng.",
+     "vi": "Mẹ mình là bác sĩ.",
+     "au": "5/sk/8c4907a580.mp3"
+    },
+    {
+     "zh": "他是医生。",
+     "py": "Tā shì yīshēng.",
+     "vi": "Chú ấy là bác sĩ.",
+     "au": "5/sk/8343e7a48e.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "chushi",
+   "vd": [
+    {
+     "zh": "我爸爸是厨师。",
+     "py": "Wǒ bàba shì chúshī.",
+     "vi": "Bố mình là đầu bếp.",
+     "au": "5/sk/115cf4bbcf.mp3"
+    },
+    {
+     "zh": "你爸爸是厨师吗？",
+     "py": "Nǐ bàba shì chúshī ma?",
+     "vi": "Bố bạn là đầu bếp à?",
+     "au": "5/sk/3020b008f7.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "医生 厨师 老师",
+    "",
+    "Bố mẹ con làm nghề gì?"
+   ],
+   "w": [
+    "yisheng",
+    "chushi",
+    "laoshi"
+   ],
+   "n": 3
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你妈妈是不是……？",
+    "",
+    "Bấm tranh rồi trả lời"
+   ],
+   "q": {
+    "zh": "你妈妈是不是老师？",
+    "py": "Nǐ māma shì bu shì lǎoshī?",
+    "vi": "Mẹ bạn có phải là cô giáo không?",
+    "au": "5/sk/274afe70e1.mp3"
+   },
+   "o": [
+    {
+     "img": "yisheng",
+     "s": {
+      "zh": "不是，我妈妈是医生。",
+      "py": "Bú shì, wǒ māma shì yīshēng.",
+      "vi": "Không phải, mẹ mình là bác sĩ.",
+      "au": "5/s/2-23_80.mp3"
+     }
+    },
+    {
+     "img": "chushi",
+     "s": {
+      "zh": "不是，我妈妈是厨师。",
+      "py": "Bú shì, wǒ māma shì chúshī.",
+      "vi": "Không phải, mẹ mình là đầu bếp.",
+      "au": "5/sk/261fed5776.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "不是，我妈妈是＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "zuofan",
+   "vd": [
+    {
+     "zh": "妈妈在做饭。",
+     "py": "Māma zài zuò fàn.",
+     "vi": "Mẹ đang nấu ăn.",
+     "au": "5/sk/e9d5783a7c.mp3"
+    },
+    {
+     "zh": "我们喜欢做饭。",
+     "py": "Wǒmen xǐhuan zuò fàn.",
+     "vi": "Chúng mình thích nấu ăn.",
+     "au": "5/sk/636b9c7fca.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "hui",
+   "vd": [
+    {
+     "zh": "我会做饭。",
+     "py": "Wǒ huì zuò fàn.",
+     "vi": "Mình biết nấu ăn.",
+     "au": "5/sk/f700a7d484.mp3"
+    },
+    {
+     "zh": "弟弟不会做饭。",
+     "py": "Dìdi bú huì zuò fàn.",
+     "vi": "Em trai không biết nấu ăn.",
+     "au": "5/sk/02436b218b.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "会唱歌 会跳舞 会说汉语",
+    "",
+    "Mở rộng: con biết làm gì?"
+   ],
+   "w": [
+    "changge",
+    "tiaowu",
+    "hanyu"
+   ],
+   "n": 3
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你会不会……？",
+    "",
+    "Hỏi bạn xem"
+   ],
+   "q": {
+    "zh": "你会不会说汉语？",
+    "py": "Nǐ huì bu huì shuō Hànyǔ?",
+    "vi": "Bạn biết nói tiếng Trung không?",
+    "au": "5/sk/9a77b78e05.mp3"
+   },
+   "o": [
+    {
+     "img": "hanyu",
+     "s": {
+      "zh": "我会说汉语。",
+      "py": "Wǒ huì shuō Hànyǔ.",
+      "vi": "Mình biết nói tiếng Trung.",
+      "au": "5/sk/661f6876bb.mp3"
+     }
+    },
+    {
+     "img": "changge",
+     "s": {
+      "zh": "我会唱歌。",
+      "py": "Wǒ huì chàng gē.",
+      "vi": "Mình biết hát.",
+      "au": "5/sk/79057def2e.mp3"
+     }
+    },
+    {
+     "img": "tiaowu",
+     "s": {
+      "zh": "我会跳舞。",
+      "py": "Wǒ huì tiàowǔ.",
+      "vi": "Mình biết múa.",
+      "au": "5/sk/169569e2b2.mp3"
+     }
+    },
+    {
+     "img": "zuofan",
+     "s": {
+      "zh": "我会做饭。",
+      "py": "Wǒ huì zuò fàn.",
+      "vi": "Mình biết nấu ăn.",
+      "au": "5/sk/f700a7d484.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我会＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "5-bk1",
+   "o": [
+    {
+     "zh": "姐姐，你会不会做饭？",
+     "py": "Jiějie, nǐ huì bu huì zuò fàn?",
+     "vi": "Chị ơi, chị biết nấu ăn không?",
+     "au": "5/s/2-0_71.mp3"
+    },
+    {
+     "zh": "会。你要吃什么？",
+     "py": "Huì. Nǐ yào chī shénme?",
+     "vi": "Biết. Em muốn ăn gì?",
+     "au": "5/s/2-4_41.mp3"
+    },
+    {
+     "zh": "我要吃包子。",
+     "py": "Wǒ yào chī bāozi.",
+     "vi": "Em muốn ăn bánh bao.",
+     "au": "5/s/2-7_70.mp3"
+    },
+    {
+     "zh": "我不会做包子。",
+     "py": "Wǒ bú huì zuò bāozi.",
+     "vi": "Chị không biết làm bánh bao.",
+     "au": "5/s/2-10_44.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "5/s/2-0_71.mp3",
+    "5/s/2-4_41.mp3",
+    "5/s/2-7_70.mp3",
+    "5/s/2-10_44.mp3"
+   ],
+   "s": {
+    "zh": "弟弟要吃什么？",
+    "py": "Dìdi yào chī shénme?",
+    "vi": "Em trai muốn ăn gì?",
+    "au": "5/sk/d5983f17d0.mp3"
+   },
+   "opts": [
+    "1:mian",
+    "1:dangao",
+    "5-banhbao"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "5/s/2-0_71.mp3",
+    "5/s/2-4_41.mp3",
+    "5/s/2-7_70.mp3",
+    "5/s/2-10_44.mp3"
+   ],
+   "s": {
+    "zh": "姐姐会不会做包子？",
+    "py": "Jiějie huì bu huì zuò bāozi?",
+    "vi": "Chị có biết làm bánh bao không?",
+    "au": "5/sk/aa6731a8f9.mp3"
+   },
+   "opts": [
+    "5-chuabiet",
+    "5-biet",
+    "1:mian"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "tu",
+   "w": "haochi",
+   "vd": [
+    {
+     "zh": "包子很好吃。",
+     "py": "Bāozi hěn hǎochī.",
+     "vi": "Bánh bao rất ngon.",
+     "au": "5/sk/065947f1cd.mp3"
+    },
+    {
+     "zh": "这个不好吃。",
+     "py": "Zhège bù hǎochī.",
+     "vi": "Món này không ngon.",
+     "au": "5/sk/bbf8610947.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "真好吃！",
+    "",
+    "Khen món ăn nào"
+   ],
+   "q": {
+    "zh": "好吃不好吃？",
+    "py": "Hǎochī bu hǎochī?",
+    "vi": "Ngon không?",
+    "au": "5/sk/7d02e8c323.mp3"
+   },
+   "o": [
+    {
+     "img": "baozi",
+     "s": {
+      "zh": "这个包子真好吃！",
+      "py": "Zhège bāozi zhēn hǎochī!",
+      "vi": "Bánh bao này ngon thật!",
+      "au": "5/s/2-14_62.mp3"
+     }
+    },
+    {
+     "img": "dangao",
+     "s": {
+      "zh": "这个蛋糕真好吃！",
+      "py": "Zhège dàngāo zhēn hǎochī!",
+      "vi": "Bánh ga-tô này ngon thật!",
+      "au": "5/sk/f1a6d4a339.mp3"
+     }
+    },
+    {
+     "img": "pingguo",
+     "s": {
+      "zh": "这个苹果真好吃！",
+      "py": "Zhège píngguǒ zhēn hǎochī!",
+      "vi": "Quả táo này ngon thật!",
+      "au": "5/sk/f4312333e3.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "这个＿＿真好吃！",
+    ""
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "是不是 会不会 要不要",
+    "",
+    "Hỏi kiểu “có… không?”"
+   ],
+   "w": [
+    "chushi",
+    "hui",
+    "yao"
+   ],
+   "n": 3
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "5-bk2",
+   "o": [
+    {
+     "zh": "这个包子真好吃！",
+     "py": "Zhège bāozi zhēn hǎochī!",
+     "vi": "Cái bánh bao này ngon thật!",
+     "au": "5/s/2-14_62.mp3"
+    },
+    {
+     "zh": "这是我妈妈做的。",
+     "py": "Zhè shì wǒ māma zuò de.",
+     "vi": "Đây là mẹ mình làm đấy.",
+     "au": "5/s/2-18_04.mp3"
+    },
+    {
+     "zh": "你妈妈是不是厨师？",
+     "py": "Nǐ māma shì bu shì chúshī?",
+     "vi": "Mẹ bạn có phải là đầu bếp không?",
+     "au": "5/s/2-20_58.mp3"
+    },
+    {
+     "zh": "不是，我妈妈是医生。",
+     "py": "Bú shì, wǒ māma shì yīshēng.",
+     "vi": "Không phải, mẹ mình là bác sĩ.",
+     "au": "5/s/2-23_80.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "5/s/2-14_62.mp3",
+    "5/s/2-18_04.mp3",
+    "5/s/2-20_58.mp3",
+    "5/s/2-23_80.mp3"
+   ],
+   "s": {
+    "zh": "他妈妈是不是医生？",
+    "py": "Tā māma shì bu shì yīshēng?",
+    "vi": "Mẹ bạn ấy có phải là bác sĩ không?",
+    "au": "5/sk/1ff67c393c.mp3"
+   },
+   "opts": [
+    "5-daubep",
+    "5-bacsi",
+    "5-cogiao"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "hui",
+    "chushi",
+    "haochi",
+    "zuofan",
+    "baozi",
+    "yisheng"
+   ],
+   "n": 3
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "你会不会做饭？",
+      "py": "Nǐ huì bu huì zuò fàn?",
+      "vi": "Bạn biết nấu ăn không?",
+      "au": "5/sk/cfbd47b1f4.mp3"
+     },
+     {
+      "zh": "我不会做饭。",
+      "py": "Wǒ bú huì zuò fàn.",
+      "vi": "Mình không biết nấu ăn.",
+      "au": "5/sk/e331d937dc.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你妈妈是不是厨师？",
+      "py": "Nǐ māma shì bu shì chúshī?",
+      "vi": "Mẹ bạn có phải là đầu bếp không?",
+      "au": "5/s/2-20_58.mp3"
+     },
+     {
+      "zh": "不是，我妈妈是医生。",
+      "py": "Bú shì, wǒ māma shì yīshēng.",
+      "vi": "Không phải, mẹ mình là bác sĩ.",
+      "au": "5/s/2-23_80.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你要吃什么？",
+      "py": "Nǐ yào chī shénme?",
+      "vi": "Bạn muốn ăn gì?",
+      "au": "5/sk/f0f0d4f065.mp3"
+     },
+     {
+      "zh": "我要吃包子。",
+      "py": "Wǒ yào chī bāozi.",
+      "vi": "Em muốn ăn bánh bao.",
+      "au": "5/s/2-7_70.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "丑小鸭",
+    "Chǒuxiǎoyā",
+    "Truyện nhỏ: Vịt con xấu xí"
+   ],
+   "o": [
+    [
+     "5-tr1",
+     {
+      "zh": "妹妹漂亮不漂亮？\n她不漂亮。",
+      "py": "Mèimei piàoliang bu piàoliang?\nTā bú piàoliang.",
+      "vi": "Em gái có xinh không?\nEm không xinh.",
+      "au": "5/s/3-6_21.mp3"
+     }
+    ],
+    [
+     "5-tr2",
+     {
+      "zh": "你喜欢不喜欢妹妹？\n我不喜欢她，她太难看了。",
+      "py": "Nǐ xǐhuan bu xǐhuan mèimei?\nWǒ bù xǐhuan tā, tā tài nánkàn le.",
+      "vi": "Bạn có thích em không?\nMình không thích, em xấu quá.",
+      "au": "5/s/3-13_15.mp3"
+     }
+    ],
+    [
+     "5-tr3",
+     {
+      "zh": "妈妈，你爱不爱我？\n妈妈爱你。",
+      "py": "Māma, nǐ ài bu ài wǒ?\nMāma ài nǐ.",
+      "vi": "Mẹ ơi, mẹ có yêu con không?\nMẹ yêu con.",
+      "au": "5/s/3-21_10.mp3"
+     }
+    ],
+    [
+     "5-tr4",
+     {
+      "zh": "妈妈，我没有朋友。",
+      "py": "Māma, wǒ méiyǒu péngyou.",
+      "vi": "Mẹ ơi, con không có bạn.",
+      "au": "5/s/3-28_02.mp3"
+     }
+    ],
+    [
+     "5-tr5",
+     {
+      "zh": "太冷了，太冷了！",
+      "py": "Tài lěng le, tài lěng le!",
+      "vi": "Lạnh quá, lạnh quá!",
+      "au": "5/s/3-33_09.mp3"
+     }
+    ],
+    [
+     "5-tr6",
+     {
+      "zh": "你会不会飞？\n我试试……",
+      "py": "Nǐ huì bu huì fēi?\nWǒ shìshi…",
+      "vi": "Bạn biết bay không?\nĐể mình thử…",
+      "au": "5/s/3-36_42.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "你",
+      "会不会",
+      "做饭？"
+     ],
+     "s": {
+      "zh": "你会不会做饭？",
+      "py": "Nǐ huì bu huì zuò fàn?",
+      "vi": "Bạn biết nấu ăn không?",
+      "au": "5/sk/cfbd47b1f4.mp3"
+     }
+    },
+    {
+     "t": [
+      "我",
+      "不会",
+      "做",
+      "包子。"
+     ],
+     "s": {
+      "zh": "我不会做包子。",
+      "py": "Wǒ bú huì zuò bāozi.",
+      "vi": "Mình không biết làm bánh bao.",
+      "au": "5/s/2-10_44.mp3"
+     }
+    },
+    {
+     "t": [
+      "这个",
+      "包子",
+      "真",
+      "好吃！"
+     ],
+     "s": {
+      "zh": "这个包子真好吃！",
+      "py": "Zhège bāozi zhēn hǎochī!",
+      "vi": "Cái bánh bao này ngon thật!",
+      "au": "5/s/2-14_62.mp3"
+     }
+    },
+    {
+     "t": [
+      "你",
+      "妈妈",
+      "是不是",
+      "医生？"
+     ],
+     "s": {
+      "zh": "你妈妈是不是医生？",
+      "py": "Nǐ māma shì bu shì yīshēng?",
+      "vi": "Mẹ bạn có phải là bác sĩ không?",
+      "au": "5/sk/e968cc58c9.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "baozi",
+    "yisheng",
+    "chushi",
+    "zuofan",
+    "hui",
+    "haochi"
+   ],
+   "n": 3,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "goimon",
+  "nghe",
+  "the",
+  "khac"
+ ],
+ "tv": [
+  "baozi",
+  "yisheng",
+  "chushi",
+  "zuofan",
+  "hui",
+  "haochi",
+  "piaoliang",
+  "yanse",
+  "mingzi",
+  "yao",
+  "zhen",
+  "laoshi",
+  "changge",
+  "tiaowu",
+  "hanyu"
+ ],
+ "noun": [
+  "baozi",
+  "yisheng",
+  "chushi",
+  "zuofan",
+  "changge",
+  "tiaowu",
+  "haochi",
+  "mian",
+  "mifan",
+  "dangao",
+  "pingguo",
+  "qianbi",
+  "shubao",
+  "shuijiao"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "你",
+    "会不会",
+    "做饭？"
+   ],
+   "s": {
+    "zh": "你会不会做饭？",
+    "py": "Nǐ huì bu huì zuò fàn?",
+    "vi": "Bạn biết nấu ăn không?",
+    "au": "5/sk/cfbd47b1f4.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "不会",
+    "做",
+    "包子。"
+   ],
+   "s": {
+    "zh": "我不会做包子。",
+    "py": "Wǒ bú huì zuò bāozi.",
+    "vi": "Mình không biết làm bánh bao.",
+    "au": "5/s/2-10_44.mp3"
+   }
+  },
+  {
+   "t": [
+    "这个",
+    "包子",
+    "真",
+    "好吃！"
+   ],
+   "s": {
+    "zh": "这个包子真好吃！",
+    "py": "Zhège bāozi zhēn hǎochī!",
+    "vi": "Cái bánh bao này ngon thật!",
+    "au": "5/s/2-14_62.mp3"
+   }
+  },
+  {
+   "t": [
+    "你",
+    "妈妈",
+    "是不是",
+    "医生？"
+   ],
+   "s": {
+    "zh": "你妈妈是不是医生？",
+    "py": "Nǐ māma shì bu shì yīshēng?",
+    "vi": "Mẹ bạn có phải là bác sĩ không?",
+    "au": "5/sk/e968cc58c9.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "会",
+    "说",
+    "汉语。"
+   ],
+   "s": {
+    "zh": "我会说汉语。",
+    "py": "Wǒ huì shuō Hànyǔ.",
+    "vi": "Mình biết nói tiếng Trung.",
+    "au": "5/sk/661f6876bb.mp3"
+   }
+  },
+  {
+   "t": [
+    "爸爸",
+    "在",
+    "做饭。"
+   ],
+   "s": {
+    "zh": "爸爸在做饭。",
+    "py": "Bàba zài zuò fàn.",
+    "vi": "Bố đang nấu ăn.",
+    "au": "5/sk/9c5619bbe0.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "yisheng",
+    "laoshi",
+    "chushi",
+    "baozi"
+   ],
+   3
+  ],
+  [
+   [
+    "changge",
+    "zhuozi",
+    "tiaowu",
+    "zuofan"
+   ],
+   1
+  ],
+  [
+   [
+    "baozi",
+    "mian",
+    "hongse",
+    "dangao"
+   ],
+   2
+  ],
+  [
+   [
+    "haochi",
+    "piaoliang",
+    "gao",
+    "shu"
+   ],
+   3
+  ],
+  [
+   [
+    "mao",
+    "gou",
+    "yu",
+    "yisheng"
+   ],
+   3
+  ]
+ ],
+ "viet": [
+  "会",
+  "包",
+  "医"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "医生",
+    "py": "yīshēng",
+    "vi": "bác sĩ",
+    "au": "5/sk/b2b320e9a0.mp3"
+   },
+   "img": "5-bacsi",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "包子",
+    "py": "bāozi",
+    "vi": "bánh bao",
+    "au": "5/sk/98aeef5517.mp3"
+   },
+   "img": "5-nau",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我爸爸是厨师。",
+    "py": "Wǒ bàba shì chúshī.",
+    "vi": "Bố mình là đầu bếp.",
+    "au": "5/sk/115cf4bbcf.mp3"
+   },
+   "img": "5-daubep",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我会说汉语。",
+    "py": "Wǒ huì shuō Hànyǔ.",
+    "vi": "Mình biết nói tiếng Trung.",
+    "au": "5/sk/661f6876bb.mp3"
+   },
+   "img": "1:pingguo",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你爸爸是医生吗？\n不是，他是厨师。",
+    "py": "Nǐ bàba shì yīshēng ma?\nBú shì, tā shì chúshī.",
+    "vi": "Bố bạn là bác sĩ à?\nKhông, bố mình là đầu bếp.",
+    "au": "5/sk/dc2542a27d.mp3"
+   },
+   "opts": [
+    "5-bacsi",
+    "5-daubep",
+    "5-cogiao"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你要吃什么？\n我要吃包子。",
+    "py": "Nǐ yào chī shénme?\nWǒ yào chī bāozi.",
+    "vi": "Bạn muốn ăn gì?\nEm muốn ăn bánh bao.",
+    "au": "5/sk/0d9794ac41.mp3"
+   },
+   "opts": [
+    "5-banhbao",
+    "1:mian",
+    "1:pingguo"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你姐姐会做什么？\n她会唱歌。",
+    "py": "Nǐ jiějie huì zuò shénme?\nTā huì chàng gē.",
+    "vi": "Chị bạn biết làm gì?\nChị ấy biết hát.",
+    "au": "5/sk/ec574f4e1d.mp3"
+   },
+   "opts": [
+    "5-mua",
+    "5-nau",
+    "5-hat"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "妈妈在做什么？\n妈妈在做饭。",
+    "py": "Māma zài zuò shénme?\nMāma zài zuò fàn.",
+    "vi": "Mẹ đang làm gì?\nMẹ đang nấu ăn.",
+    "au": "5/sk/3ca90f71be.mp3"
+   },
+   "opts": [
+    "2-ngu",
+    "5-nau",
+    "5-hat"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "姐姐，你会不会做饭？",
+    "py": "Jiějie, nǐ huì bu huì zuò fàn?",
+    "vi": "Chị ơi, chị biết nấu ăn không?",
+    "au": "5/s/2-0_71.mp3"
+   },
+   "img": "5-bk1"
+  },
+  {
+   "s": {
+    "zh": "我要吃包子。",
+    "py": "Wǒ yào chī bāozi.",
+    "vi": "Em muốn ăn bánh bao.",
+    "au": "5/s/2-7_70.mp3"
+   },
+   "img": "5-banhbao"
+  },
+  {
+   "s": {
+    "zh": "我不会做包子。",
+    "py": "Wǒ bú huì zuò bāozi.",
+    "vi": "Chị không biết làm bánh bao.",
+    "au": "5/s/2-10_44.mp3"
+   },
+   "img": "5-chuabiet"
+  },
+  {
+   "s": {
+    "zh": "这个包子真好吃！",
+    "py": "Zhège bāozi zhēn hǎochī!",
+    "vi": "Cái bánh bao này ngon thật!",
+    "au": "5/s/2-14_62.mp3"
+   },
+   "img": "5-ngon"
+  },
+  {
+   "s": {
+    "zh": "你妈妈是不是厨师？",
+    "py": "Nǐ māma shì bu shì chúshī?",
+    "vi": "Mẹ bạn có phải là đầu bếp không?",
+    "au": "5/s/2-20_58.mp3"
+   },
+   "img": "5-daubep"
+  },
+  {
+   "s": {
+    "zh": "不是，我妈妈是医生。",
+    "py": "Bú shì, wǒ māma shì yīshēng.",
+    "vi": "Không phải, mẹ mình là bác sĩ.",
+    "au": "5/s/2-23_80.mp3"
+   },
+   "img": "5-bacsi"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "你会不会说汉语？",
+    "py": "Nǐ huì bu huì shuō Hànyǔ?",
+    "vi": "Bạn biết nói tiếng Trung không?",
+    "au": "5/sk/01535eae5b.mp3"
+   },
+   "a": {
+    "zh": "我会说汉语。",
+    "py": "Wǒ huì shuō Hànyǔ.",
+    "vi": "Mình biết nói tiếng Trung.",
+    "au": "5/sk/f2167d94d8.mp3"
+   },
+   "keys": "会",
+   "img": "5-hanyu"
+  },
+  {
+   "q": {
+    "zh": "你会不会做饭？",
+    "py": "Nǐ huì bu huì zuò fàn?",
+    "vi": "Bạn biết nấu ăn không?",
+    "au": "5/sk/cfbd47b1f4.mp3"
+   },
+   "a": {
+    "zh": "我不会做饭。",
+    "py": "Wǒ bú huì zuò fàn.",
+    "vi": "Mình không biết nấu ăn.",
+    "au": "5/sk/e331d937dc.mp3"
+   },
+   "keys": "会",
+   "img": "5-nau"
+  },
+  {
+   "q": {
+    "zh": "你爸爸是不是医生？",
+    "py": "Nǐ bàba shì bu shì yīshēng?",
+    "vi": "Bố bạn có phải là bác sĩ không?",
+    "au": "5/sk/393a92bb1e.mp3"
+   },
+   "a": {
+    "zh": "不是，我爸爸是老师。",
+    "py": "Bú shì, wǒ bàba shì lǎoshī.",
+    "vi": "Không, bố mình là thầy giáo.",
+    "au": "5/sk/57ca47c3fe.mp3"
+   },
+   "keys": "是",
+   "img": "5-bacsi"
+  },
+  {
+   "q": {
+    "zh": "包子好吃不好吃？",
+    "py": "Bāozi hǎochī bu hǎochī?",
+    "vi": "Bánh bao có ngon không?",
+    "au": "5/sk/b68532ecf5.mp3"
+   },
+   "a": {
+    "zh": "包子很好吃。",
+    "py": "Bāozi hěn hǎochī.",
+    "vi": "Bánh bao rất ngon.",
+    "au": "5/sk/d7b5c5356a.mp3"
+   },
+   "keys": "好吃",
+   "img": "5-banhbao"
+  },
+  {
+   "q": {
+    "zh": "你妈妈会做什么？",
+    "py": "Nǐ māma huì zuò shénme?",
+    "vi": "Mẹ bạn biết nấu món gì?",
+    "au": "5/sk/16d9036730.mp3"
+   },
+   "a": {
+    "zh": "我妈妈会做面条。",
+    "py": "Wǒ māma huì zuò miàntiáo.",
+    "vi": "Mẹ mình biết nấu mì.",
+    "au": "5/sk/f1ccaefcb6.mp3"
+   },
+   "keys": "会|做",
+   "img": "1:mian"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "妈妈，你的个子真高！",
+      "py": "Māma, nǐ de gèzi zhēn gāo!",
+      "vi": "Mẹ ơi, mẹ cao thật!",
+      "au": "5/s/4-8_05.mp3"
+     },
+     "opts": [
+      "5-tA",
+      "5-tB",
+      "5-tC",
+      "5-tD"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "今天的饭不好吃。",
+      "py": "Jīntiān de fàn bù hǎochī.",
+      "vi": "Cơm hôm nay không ngon.",
+      "au": "5/s/4-13_84.mp3"
+     },
+     "opts": [
+      "5-tA",
+      "5-tB",
+      "5-tC",
+      "5-tD"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "我爱做饭。",
+      "py": "Wǒ ài zuò fàn.",
+      "vi": "Mình thích nấu ăn.",
+      "au": "5/s/4-18_96.mp3"
+     },
+     "opts": [
+      "5-tA",
+      "5-tB",
+      "5-tC",
+      "5-tD"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你看，这个苹果大不大？",
+      "py": "Nǐ kàn, zhège píngguǒ dà bu dà?",
+      "vi": "Bạn nhìn này, quả táo này có to không?",
+      "au": "5/s/4-23_92.mp3"
+     },
+     "opts": [
+      "5-tA",
+      "5-tB",
+      "5-tC",
+      "5-tD"
+     ],
+     "ok": 3
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你会不会跳舞？\n我会跳舞，不会唱歌。",
+      "py": "Nǐ huì bu huì tiàowǔ?\nWǒ huì tiàowǔ, bú huì chàng gē.",
+      "vi": "Bạn biết múa không?\nMình biết múa, không biết hát.",
+      "au": "5/sk/9dd1c3261f.mp3"
+     },
+     "opts": [
+      "5-mua",
+      "5-hat",
+      "5-nau"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "这个好吃吗？\n不好吃。",
+      "py": "Zhège hǎochī ma?\nBù hǎochī.",
+      "vi": "Món này ngon không?\nKhông ngon.",
+      "au": "5/sk/59045c5bd2.mp3"
+     },
+     "opts": [
+      "5-ngon",
+      "5-biet",
+      "5-khongngon"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "他是谁？\n他是我爸爸，他是医生。",
+      "py": "Tā shì shéi?\nTā shì wǒ bàba, tā shì yīshēng.",
+      "vi": "Chú ấy là ai?\nLà bố mình, bố mình là bác sĩ.",
+      "au": "5/sk/4a93a4e77f.mp3"
+     },
+     "opts": [
+      "5-daubep",
+      "5-bacsi",
+      "5-hat"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "好吃",
+      "py": "hǎochī",
+      "vi": "ngon"
+     },
+     "img": "5-ngon",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "厨师",
+      "py": "chúshī",
+      "vi": "đầu bếp"
+     },
+     "img": "5-nau",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "这个苹果真好吃！",
+      "py": "Zhège píngguǒ zhēn hǎochī!",
+      "vi": "Quả táo này ngon thật!"
+     },
+     "img": "5-bacsi",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "我妈妈是医生。",
+      "py": "Wǒ māma shì yīshēng.",
+      "vi": "Mẹ mình là bác sĩ."
+     },
+     "img": "5-bacsi",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn câu trả lời",
+   "vi": "choncau",
+   "items": [
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你妈妈是做什么的？",
+      "py": "Nǐ māma shì zuò shénme de?",
+      "vi": "Mẹ bạn làm nghề gì?"
+     },
+     "opts": [
+      [
+       "包子。",
+       "Bāozi."
+      ],
+      [
+       "她不会。",
+       "Tā bú huì."
+      ],
+      [
+       "我要。",
+       "Wǒ yào."
+      ],
+      [
+       "医生。",
+       "Yīshēng."
+      ]
+     ],
+     "ok": 3
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "这个你要不要？",
+      "py": "Zhège nǐ yào bú yào?",
+      "vi": "Cái này bạn có lấy không?"
+     },
+     "opts": [
+      [
+       "包子。",
+       "Bāozi."
+      ],
+      [
+       "她不会。",
+       "Tā bú huì."
+      ],
+      [
+       "我要。",
+       "Wǒ yào."
+      ],
+      [
+       "医生。",
+       "Yīshēng."
+      ]
+     ],
+     "ok": 2
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你姐姐会不会做面条儿？",
+      "py": "Nǐ jiějie huì bu huì zuò miàntiáor?",
+      "vi": "Chị bạn có biết nấu mì không?"
+     },
+     "opts": [
+      [
+       "包子。",
+       "Bāozi."
+      ],
+      [
+       "她不会。",
+       "Tā bú huì."
+      ],
+      [
+       "我要。",
+       "Wǒ yào."
+      ],
+      [
+       "医生。",
+       "Yīshēng."
+      ]
+     ],
+     "ok": 1
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "明天早上我们吃什么？",
+      "py": "Míngtiān zǎoshang wǒmen chī shénme?",
+      "vi": "Sáng mai mình ăn gì?"
+     },
+     "opts": [
+      [
+       "包子。",
+       "Bāozi."
+      ],
+      [
+       "她不会。",
+       "Tā bú huì."
+      ],
+      [
+       "我要。",
+       "Wǒ yào."
+      ],
+      [
+       "医生。",
+       "Yīshēng."
+      ]
+     ],
+     "ok": 0
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "lohinh",
+   "dapnhanh"
+  ],
+  "hop": [
+   {
+    "k": "Trả lời thật",
+    "img": "5-hanyu",
+    "q": "你会不会说汉语？",
+    "qp": "Nǐ huì bu huì shuō Hànyǔ?",
+    "a": "我会说汉语。",
+    "ap": "Wǒ huì shuō Hànyǔ."
+   },
+   {
+    "k": "Làm động tác",
+    "q": "请唱歌！",
+    "qp": "Qǐng chàng gē!",
+    "a": "Hát một câu",
+    "ap": "cả lớp vỗ tay"
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "img": "5-ngon",
+    "q": "Bánh bao này ngon thật!",
+    "a": "这个包子真好吃！",
+    "ap": "Zhège bāozi zhēn hǎochī!"
+   },
+   {
+    "k": "Ôn Bài 4",
+    "img": "4-xanhla",
+    "q": "这是什么颜色？",
+    "qp": "Zhè shì shénme yánsè?",
+    "a": "这是绿色。",
+    "ap": "Zhè shì lǜsè."
+   }
+  ],
+  "matthan": {
+   "w": [
+    "baozi",
+    "mian",
+    "dangao",
+    "mifan",
+    "pingguo"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 2 – Bài 5 và Bài test 5, quay video giới thiệu gia đình (bố mẹ làm nghề gì, biết nấu món gì) rồi nộp lên Google Classroom.",
+ "goimon": [
+  {
+   "s": {
+    "zh": "我要吃包子。",
+    "py": "Wǒ yào chī bāozi.",
+    "vi": "Em muốn ăn bánh bao.",
+    "au": "5/s/2-7_70.mp3"
+   },
+   "ok": "baozi",
+   "be": "1:11-be1"
+  },
+  {
+   "s": {
+    "zh": "我要吃面条。",
+    "py": "Wǒ yào chī miàntiáo.",
+    "vi": "Mình muốn ăn mì.",
+    "au": "5/sk/170cef3fe9.mp3"
+   },
+   "ok": "mian",
+   "be": "1:11-be2"
+  },
+  {
+   "s": {
+    "zh": "我要一个苹果。",
+    "py": "Wǒ yào yí ge píngguǒ.",
+    "vi": "Mình muốn một quả táo.",
+    "au": "5/sk/454a2c9ab6.mp3"
+   },
+   "ok": "pingguo",
+   "be": "1:11-be1"
+  },
+  {
+   "s": {
+    "zh": "我爱吃蛋糕。",
+    "py": "Wǒ ài chī dàngāo.",
+    "vi": "Mình thích ăn bánh ga-tô.",
+    "au": "5/sk/bcf6b20f05.mp3"
+   },
+   "ok": "dangao",
+   "be": "1:11-be2"
+  },
+  {
+   "s": {
+    "zh": "我要吃米饭。",
+    "py": "Wǒ yào chī mǐfàn.",
+    "vi": "Mình muốn ăn cơm.",
+    "au": "5/sk/3c55bdaf31.mp3"
+   },
+   "ok": "mifan",
+   "be": "1:11-be1"
+  },
+  {
+   "s": {
+    "zh": "这个包子真好吃！",
+    "py": "Zhège bāozi zhēn hǎochī!",
+    "vi": "Cái bánh bao này ngon thật!",
+    "au": "5/s/2-14_62.mp3"
+   },
+   "ok": "baozi",
+   "be": "1:11-be2"
+  }
+ ],
+ "mon": [
+  "baozi",
+  "mian",
+  "pingguo",
+  "dangao",
+  "mifan",
+  "niunai",
+  "shui"
+ ]
+}

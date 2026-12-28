@@ -1,0 +1,1507 @@
+{
+ "title": "今天比昨天热。",
+ "vi": "Bài 7 · Hôm nay nóng hơn hôm qua.",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "今天比昨天热。",
+   "py": "Jīntiān bǐ zuótiān rè.",
+   "vi": "Hôm nay nóng hơn hôm qua.",
+   "so": "第七课",
+   "img": "7-bk1"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "7-thoitiet",
+     "Hỏi thời tiết thế nào"
+    ],
+    [
+     "7-hon",
+     "So sánh: A 比 B …"
+    ],
+    [
+     "7-thay",
+     "Nói mình thấy thế nào"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "6-g5",
+     "q": {
+      "zh": "奶茶多少钱一杯？",
+      "py": "Nǎichá duōshao qián yì bēi?",
+      "vi": "Trà sữa bao nhiêu tiền một cốc?",
+      "au": "7/sk/f01fa6f691.mp3"
+     },
+     "a": {
+      "zh": "五块钱一杯。",
+      "py": "Wǔ kuài qián yì bēi.",
+      "vi": "Năm đồng một cốc.",
+      "au": "7/sk/9a868b4a48.mp3"
+     }
+    },
+    {
+     "img": "6-traxanh",
+     "q": {
+      "zh": "你要喝什么？",
+      "py": "Nǐ yào hē shénme?",
+      "vi": "Bạn muốn uống gì?",
+      "au": "7/sk/aacddb4561.mp3"
+     },
+     "a": {
+      "zh": "我要喝绿茶。",
+      "py": "Wǒ yào hē lǜchá.",
+      "vi": "Mình muốn uống trà xanh.",
+      "au": "7/sk/56224a3203.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "qingtian",
+    "xiayu",
+    "xiaxue",
+    "guafeng",
+    "cha",
+    "shui"
+   ],
+   "n": 6
+  },
+  {
+   "k": "tu",
+   "w": "leng",
+   "vd": [
+    {
+     "zh": "我很冷。",
+     "py": "Wǒ hěn lěng.",
+     "vi": "Mình rất lạnh.",
+     "au": "7/sk/a02a0961b4.mp3"
+    },
+    {
+     "zh": "你冷不冷？",
+     "py": "Nǐ lěng bu lěng?",
+     "vi": "Bạn có lạnh không?",
+     "au": "7/sk/6787dc142a.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "re",
+   "vd": [
+    {
+     "zh": "今天真热！",
+     "py": "Jīntiān zhēn rè!",
+     "vi": "Hôm nay nóng thật!",
+     "au": "7/sk/0f57f3232a.mp3"
+    },
+    {
+     "zh": "今天不热。",
+     "py": "Jīntiān bú rè.",
+     "vi": "Hôm nay không nóng.",
+     "au": "7/sk/70368cedf6.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "beijing",
+   "vd": [
+    {
+     "zh": "爸爸在北京。",
+     "py": "Bàba zài Běijīng.",
+     "vi": "Bố ở Bắc Kinh.",
+     "au": "7/sk/a9d4667b99.mp3"
+    },
+    {
+     "zh": "我要去北京。",
+     "py": "Wǒ yào qù Běijīng.",
+     "vi": "Mình muốn đi Bắc Kinh.",
+     "au": "7/sk/f1ac538380.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "niuyue",
+   "vd": [
+    {
+     "zh": "姐姐在纽约。",
+     "py": "Jiějie zài Niǔyuē.",
+     "vi": "Chị ở New York.",
+     "au": "7/sk/ccf6705f06.mp3"
+    },
+    {
+     "zh": "纽约很冷。",
+     "py": "Niǔyuē hěn lěng.",
+     "vi": "New York rất lạnh.",
+     "au": "7/sk/28dc4ea733.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "冰水 — 热水",
+    "bīngshuǐ — rèshuǐ",
+    "Nước đá, nước nóng"
+   ],
+   "w": [
+    "bingshui",
+    "reshui"
+   ],
+   "n": 2
+  },
+  {
+   "k": "tu",
+   "w": "bingshui",
+   "vd": [
+    {
+     "zh": "我要喝冰水。",
+     "py": "Wǒ yào hē bīngshuǐ.",
+     "vi": "Mình muốn uống nước đá.",
+     "au": "7/sk/f30f2edacb.mp3"
+    },
+    {
+     "zh": "一杯冰水，谢谢！",
+     "py": "Yì bēi bīngshuǐ, xièxie!",
+     "vi": "Cho một cốc nước đá, cảm ơn!",
+     "au": "7/sk/1ab566b9dd.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "tianqi",
+   "vd": [
+    {
+     "zh": "今天天气很好。",
+     "py": "Jīntiān tiānqì hěn hǎo.",
+     "vi": "Thời tiết hôm nay rất đẹp.",
+     "au": "7/sk/f32d72ff24.mp3"
+    },
+    {
+     "zh": "北京天气很冷。",
+     "py": "Běijīng tiānqì hěn lěng.",
+     "vi": "Thời tiết Bắc Kinh rất lạnh.",
+     "au": "7/sk/48732f7562.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "晴天 阴天 下雨 下雪 刮风",
+    "",
+    "Mở rộng: thời tiết"
+   ],
+   "w": [
+    "qingtian",
+    "yintian",
+    "xiayu",
+    "xiaxue",
+    "guafeng"
+   ],
+   "n": 3
+  },
+  {
+   "k": "tu",
+   "w": "zenmeyang",
+   "vd": [
+    {
+     "zh": "今天天气怎么样？",
+     "py": "Jīntiān tiānqì zěnmeyàng?",
+     "vi": "Thời tiết hôm nay thế nào?",
+     "au": "7/sk/f8363bc019.mp3"
+    },
+    {
+     "zh": "这个包子怎么样？",
+     "py": "Zhège bāozi zěnmeyàng?",
+     "vi": "Cái bánh bao này thế nào?",
+     "au": "7/sk/b8050787e3.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "今天天气怎么样？",
+    "",
+    "Con là người dự báo thời tiết"
+   ],
+   "q": {
+    "zh": "今天天气怎么样？",
+    "py": "Jīntiān tiānqì zěnmeyàng?",
+    "vi": "Thời tiết hôm nay thế nào?",
+    "au": "7/sk/f8363bc019.mp3"
+   },
+   "o": [
+    {
+     "img": "qingtian",
+     "s": {
+      "zh": "今天是晴天。",
+      "py": "Jīntiān shì qíngtiān.",
+      "vi": "Hôm nay trời nắng.",
+      "au": "7/sk/42598f5fc8.mp3"
+     }
+    },
+    {
+     "img": "yintian",
+     "s": {
+      "zh": "今天是阴天。",
+      "py": "Jīntiān shì yīntiān.",
+      "vi": "Hôm nay trời âm u.",
+      "au": "7/sk/c14ac5bb8b.mp3"
+     }
+    },
+    {
+     "img": "xiayu",
+     "s": {
+      "zh": "今天下雨。",
+      "py": "Jīntiān xià yǔ.",
+      "vi": "Hôm nay trời mưa.",
+      "au": "7/sk/97103ff47a.mp3"
+     }
+    },
+    {
+     "img": "xiaxue",
+     "s": {
+      "zh": "今天下雪。",
+      "py": "Jīntiān xià xuě.",
+      "vi": "Hôm nay có tuyết rơi.",
+      "au": "7/sk/38686d0df5.mp3"
+     }
+    },
+    {
+     "img": "guafeng",
+     "s": {
+      "zh": "今天刮风。",
+      "py": "Jīntiān guā fēng.",
+      "vi": "Hôm nay có gió.",
+      "au": "7/sk/27728b1f2e.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "今天＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "zuotian",
+   "vd": [
+    {
+     "zh": "昨天是星期天。",
+     "py": "Zuótiān shì Xīngqītiān.",
+     "vi": "Hôm qua là Chủ nhật.",
+     "au": "7/sk/4c04eb79e0.mp3"
+    },
+    {
+     "zh": "昨天很热。",
+     "py": "Zuótiān hěn rè.",
+     "vi": "Hôm qua rất nóng.",
+     "au": "7/sk/c13740a109.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "bi",
+   "vd": [
+    {
+     "zh": "小狗比小猫大。",
+     "py": "Xiǎo gǒu bǐ xiǎo māo dà.",
+     "vi": "Chó con to hơn mèo con.",
+     "au": "7/sk/c4ce4f9451.mp3"
+    },
+    {
+     "zh": "哥哥比我高。",
+     "py": "Gēge bǐ wǒ gāo.",
+     "vi": "Anh cao hơn mình.",
+     "au": "7/sk/69cb4eb93d.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "A 比 B ……",
+    "",
+    "Nhìn tranh rồi so sánh"
+   ],
+   "q": {
+    "zh": "你看，怎么样？",
+    "py": "Nǐ kàn, zěnmeyàng?",
+    "vi": "Bạn nhìn này, thế nào?",
+    "au": "7/sk/81285bac14.mp3"
+   },
+   "o": [
+    {
+     "img": "7-hon",
+     "s": {
+      "zh": "大象比小狗大。",
+      "py": "Dàxiàng bǐ xiǎo gǒu dà.",
+      "vi": "Voi to hơn chó con.",
+      "au": "7/sk/3c7c34fd9d.mp3"
+     }
+    },
+    {
+     "img": "7-meochim",
+     "s": {
+      "zh": "小猫比小鸟大。",
+      "py": "Xiǎo māo bǐ xiǎo niǎo dà.",
+      "vi": "Mèo con to hơn chim con.",
+      "au": "7/sk/e7ea374e17.mp3"
+     }
+    },
+    {
+     "img": "7-caolun",
+     "s": {
+      "zh": "爸爸比我高。",
+      "py": "Bàba bǐ wǒ gāo.",
+      "vi": "Bố cao hơn mình.",
+      "au": "7/sk/2fd12f370d.mp3"
+     }
+    },
+    {
+     "img": "7-nong",
+     "s": {
+      "zh": "今天比昨天热。",
+      "py": "Jīntiān bǐ zuótiān rè.",
+      "vi": "Hôm nay nóng hơn hôm qua.",
+      "au": "7/sk/98dfa941f1.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "7-bk1",
+   "o": [
+    {
+     "zh": "北京天气怎么样？",
+     "py": "Běijīng tiānqì zěnmeyàng?",
+     "vi": "Thời tiết Bắc Kinh thế nào?",
+     "au": "7/s/2-3_90.mp3"
+    },
+    {
+     "zh": "很好，不冷也不热。纽约呢？",
+     "py": "Hěn hǎo, bù lěng yě bú rè. Niǔyuē ne?",
+     "vi": "Rất đẹp, không lạnh cũng không nóng. Còn New York?",
+     "au": "7/s/2-7_35.mp3"
+    },
+    {
+     "zh": "纽约今天比昨天热。",
+     "py": "Niǔyuē jīntiān bǐ zuótiān rè.",
+     "vi": "New York hôm nay nóng hơn hôm qua.",
+     "au": "7/s/2-12_09.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "7/s/2-3_90.mp3",
+    "7/s/2-7_35.mp3",
+    "7/s/2-12_09.mp3"
+   ],
+   "s": {
+    "zh": "纽约今天天气怎么样？",
+    "py": "Niǔyuē jīntiān tiānqì zěnmeyàng?",
+    "vi": "Hôm nay thời tiết New York thế nào?",
+    "au": "7/sk/79bc4a6912.mp3"
+   },
+   "opts": [
+    "7-lanh",
+    "7-tuyet",
+    "7-nong"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "tu",
+   "w": "juede",
+   "vd": [
+    {
+     "zh": "我觉得很冷。",
+     "py": "Wǒ juéde hěn lěng.",
+     "vi": "Mình thấy rất lạnh.",
+     "au": "7/sk/64973cd7f4.mp3"
+    },
+    {
+     "zh": "你觉得这本书怎么样？",
+     "py": "Nǐ juéde zhè běn shū zěnmeyàng?",
+     "vi": "Bạn thấy quyển sách này thế nào?",
+     "au": "7/sk/ad168adb52.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "haohe",
+   "vd": [
+    {
+     "zh": "奶茶很好喝。",
+     "py": "Nǎichá hěn hǎohē.",
+     "vi": "Trà sữa rất ngon.",
+     "au": "7/sk/26e84b610c.mp3"
+    },
+    {
+     "zh": "我觉得冰水好喝。",
+     "py": "Wǒ juéde bīngshuǐ hǎohē.",
+     "vi": "Mình thấy nước đá ngon.",
+     "au": "7/sk/1fdfb7e53c.mp3"
+    }
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "7-bk2",
+   "o": [
+    {
+     "zh": "我喜欢喝冰水，爸爸妈妈喜欢喝热水。",
+     "py": "Wǒ xǐhuan hē bīngshuǐ, bàba māma xǐhuan hē rèshuǐ.",
+     "vi": "Mình thích uống nước đá, bố mẹ thích uống nước nóng.",
+     "au": "7/s/2-18_56.mp3"
+    },
+    {
+     "zh": "我觉得冰水比热水好喝，",
+     "py": "Wǒ juéde bīngshuǐ bǐ rèshuǐ hǎohē,",
+     "vi": "Mình thấy nước đá ngon hơn nước nóng,",
+     "au": "7/s/2-24_74.mp3"
+    },
+    {
+     "zh": "爸爸妈妈觉得热水比冰水好喝。",
+     "py": "Bàba māma juéde rèshuǐ bǐ bīngshuǐ hǎohē.",
+     "vi": "bố mẹ thấy nước nóng ngon hơn nước đá.",
+     "au": "7/s/2-28_85.mp3"
+    },
+    {
+     "zh": "他们不热吗？",
+     "py": "Tāmen bú rè ma?",
+     "vi": "Bố mẹ không nóng sao?",
+     "au": "7/s/2-33_83.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "7/s/2-18_56.mp3",
+    "7/s/2-24_74.mp3",
+    "7/s/2-28_85.mp3",
+    "7/s/2-33_83.mp3"
+   ],
+   "s": {
+    "zh": "爸爸觉得热水和冰水哪个好喝？",
+    "py": "Bàba juéde rèshuǐ hé bīngshuǐ nǎge hǎohē?",
+    "vi": "Bố thấy nước nóng và nước đá, cái nào ngon?",
+    "au": "7/sk/78393c73af.mp3"
+   },
+   "opts": [
+    "7-nuocda",
+    "7-nuocnong",
+    "6-coca"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "tianqi",
+    "beijing",
+    "zenmeyang",
+    "leng",
+    "zuotian",
+    "bingshui",
+    "bi",
+    "juede",
+    "niuyue",
+    "haohe",
+    "re"
+   ],
+   "n": 6
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "今天天气怎么样？",
+      "py": "Jīntiān tiānqì zěnmeyàng?",
+      "vi": "Thời tiết hôm nay thế nào?",
+      "au": "7/sk/f8363bc019.mp3"
+     },
+     {
+      "zh": "今天很热。",
+      "py": "Jīntiān hěn rè.",
+      "vi": "Hôm nay rất nóng.",
+      "au": "7/sk/35e0fa3451.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你要喝什么？",
+      "py": "Nǐ yào hē shénme?",
+      "vi": "Bạn muốn uống gì?",
+      "au": "7/sk/a431fc6952.mp3"
+     },
+     {
+      "zh": "我要喝冰水。",
+      "py": "Wǒ yào hē bīngshuǐ.",
+      "vi": "Mình muốn uống nước đá.",
+      "au": "7/sk/f30f2edacb.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你觉得奶茶怎么样？",
+      "py": "Nǐ juéde nǎichá zěnmeyàng?",
+      "vi": "Bạn thấy trà sữa thế nào?",
+      "au": "7/sk/a0883f68ec.mp3"
+     },
+     {
+      "zh": "奶茶很好喝。",
+      "py": "Nǎichá hěn hǎohē.",
+      "vi": "Trà sữa rất ngon.",
+      "au": "7/sk/26e84b610c.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "比一比",
+    "bǐ yi bǐ",
+    "Truyện nhỏ: So một chút"
+   ],
+   "o": [
+    [
+     "7-tr1",
+     {
+      "zh": "哥哥比我聪明。",
+      "py": "Gēge bǐ wǒ cōngming.",
+      "vi": "Anh thông minh hơn mình.",
+      "au": "7/s/4-5_95.mp3"
+     }
+    ],
+    [
+     "7-tr2",
+     {
+      "zh": "姐姐比我漂亮。",
+      "py": "Jiějie bǐ wǒ piàoliang.",
+      "vi": "Chị xinh hơn mình.",
+      "au": "7/s/4-8_23.mp3"
+     }
+    ],
+    [
+     "7-tr3",
+     {
+      "zh": "我不聪明，也不漂亮。",
+      "py": "Wǒ bù cōngming, yě bú piàoliang.",
+      "vi": "Mình không thông minh, cũng không xinh.",
+      "au": "7/s/4-10_58.mp3"
+     }
+    ],
+    [
+     "7-tr4",
+     {
+      "zh": "你很可爱，我们爱你！",
+      "py": "Nǐ hěn kě'ài, wǒmen ài nǐ!",
+      "vi": "Em rất đáng yêu, anh chị yêu em!",
+      "au": "7/s/4-15_75.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "loi",
+   "t": [
+    "天气怎么样？",
+    "Tiānqì zěnmeyàng?",
+    "Hát cùng cô"
+   ],
+   "au": "7/s/ve.mp3",
+   "o": [
+    [
+     "7-v1",
+     "纽约天气怎么样？天气怎么样？",
+     "Niǔyuē tiānqì zěnmeyàng? Tiānqì zěnmeyàng?",
+     "Thời tiết New York thế nào?"
+    ],
+    [
+     "7-v2",
+     "纽约比北京冷，冷，冷，冷，冷，冷。",
+     "Niǔyuē bǐ Běijīng lěng, lěng, lěng, lěng, lěng, lěng.",
+     "New York lạnh hơn Bắc Kinh."
+    ],
+    [
+     "7-v3",
+     "悉尼天气怎么样？天气怎么样？",
+     "Xīní tiānqì zěnmeyàng? Tiānqì zěnmeyàng?",
+     "Thời tiết Sydney thế nào?"
+    ],
+    [
+     "7-v4",
+     "悉尼比北京热，热，热，热，热，热。",
+     "Xīní bǐ Běijīng rè, rè, rè, rè, rè, rè.",
+     "Sydney nóng hơn Bắc Kinh."
+    ]
+   ]
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "今天",
+      "比",
+      "昨天",
+      "热。"
+     ],
+     "s": {
+      "zh": "今天比昨天热。",
+      "py": "Jīntiān bǐ zuótiān rè.",
+      "vi": "Hôm nay nóng hơn hôm qua.",
+      "au": "7/sk/98dfa941f1.mp3"
+     }
+    },
+    {
+     "t": [
+      "北京",
+      "天气",
+      "怎么样？"
+     ],
+     "s": {
+      "zh": "北京天气怎么样？",
+      "py": "Běijīng tiānqì zěnmeyàng?",
+      "vi": "Thời tiết Bắc Kinh thế nào?",
+      "au": "7/s/2-3_90.mp3"
+     }
+    },
+    {
+     "t": [
+      "哥哥",
+      "比",
+      "我",
+      "高。"
+     ],
+     "s": {
+      "zh": "哥哥比我高。",
+      "py": "Gēge bǐ wǒ gāo.",
+      "vi": "Anh cao hơn mình.",
+      "au": "7/sk/69cb4eb93d.mp3"
+     }
+    },
+    {
+     "t": [
+      "我",
+      "觉得",
+      "冰水",
+      "很",
+      "好喝。"
+     ],
+     "s": {
+      "zh": "我觉得冰水很好喝。",
+      "py": "Wǒ juéde bīngshuǐ hěn hǎohē.",
+      "vi": "Mình thấy nước đá rất ngon.",
+      "au": "7/sk/984192cf0b.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "leng",
+    "re",
+    "beijing",
+    "niuyue",
+    "bingshui",
+    "tianqi",
+    "zenmeyang",
+    "zuotian",
+    "bi",
+    "juede",
+    "haohe"
+   ],
+   "n": 6,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "bong",
+  "the",
+  "cau",
+  "khac"
+ ],
+ "tv": [
+  "leng",
+  "re",
+  "beijing",
+  "niuyue",
+  "bingshui",
+  "tianqi",
+  "zenmeyang",
+  "bi",
+  "zuotian",
+  "juede",
+  "haohe",
+  "duoshao",
+  "mai",
+  "hui",
+  "reshui",
+  "qingtian",
+  "yintian",
+  "xiayu",
+  "xiaxue",
+  "guafeng"
+ ],
+ "noun": [
+  "leng",
+  "re",
+  "beijing",
+  "niuyue",
+  "bingshui",
+  "reshui",
+  "qingtian",
+  "yintian",
+  "xiayu",
+  "xiaxue",
+  "guafeng",
+  "naicha",
+  "baozi",
+  "hua",
+  "yisheng"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "今天",
+    "比",
+    "昨天",
+    "热。"
+   ],
+   "s": {
+    "zh": "今天比昨天热。",
+    "py": "Jīntiān bǐ zuótiān rè.",
+    "vi": "Hôm nay nóng hơn hôm qua.",
+    "au": "7/sk/98dfa941f1.mp3"
+   }
+  },
+  {
+   "t": [
+    "北京",
+    "天气",
+    "怎么样？"
+   ],
+   "s": {
+    "zh": "北京天气怎么样？",
+    "py": "Běijīng tiānqì zěnmeyàng?",
+    "vi": "Thời tiết Bắc Kinh thế nào?",
+    "au": "7/s/2-3_90.mp3"
+   }
+  },
+  {
+   "t": [
+    "哥哥",
+    "比",
+    "我",
+    "高。"
+   ],
+   "s": {
+    "zh": "哥哥比我高。",
+    "py": "Gēge bǐ wǒ gāo.",
+    "vi": "Anh cao hơn mình.",
+    "au": "7/sk/69cb4eb93d.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "觉得",
+    "冰水",
+    "很",
+    "好喝。"
+   ],
+   "s": {
+    "zh": "我觉得冰水很好喝。",
+    "py": "Wǒ juéde bīngshuǐ hěn hǎohē.",
+    "vi": "Mình thấy nước đá rất ngon.",
+    "au": "7/sk/984192cf0b.mp3"
+   }
+  },
+  {
+   "t": [
+    "今天",
+    "不冷",
+    "也",
+    "不热。"
+   ],
+   "s": {
+    "zh": "今天不冷也不热。",
+    "py": "Jīntiān bù lěng yě bú rè.",
+    "vi": "Hôm nay không lạnh cũng không nóng.",
+    "au": "7/sk/63873b176e.mp3"
+   }
+  },
+  {
+   "t": [
+    "昨天",
+    "是",
+    "晴天。"
+   ],
+   "s": {
+    "zh": "昨天是晴天。",
+    "py": "Zuótiān shì qíngtiān.",
+    "vi": "Hôm qua trời nắng.",
+    "au": "7/sk/37928edeca.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "xiayu",
+    "xiaxue",
+    "guafeng",
+    "kele"
+   ],
+   3
+  ],
+  [
+   [
+    "zuotian",
+    "jintian",
+    "mingtian",
+    "cha"
+   ],
+   3
+  ],
+  [
+   [
+    "leng",
+    "baozi",
+    "re",
+    "gao"
+   ],
+   1
+  ],
+  [
+   [
+    "bingshui",
+    "reshui",
+    "yizi",
+    "naicha"
+   ],
+   2
+  ],
+  [
+   [
+    "beijing",
+    "niuyue",
+    "haochi",
+    "xuexiao"
+   ],
+   2
+  ]
+ ],
+ "viet": [
+  "冷",
+  "比",
+  "昨"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "天气",
+    "py": "tiānqì",
+    "vi": "thời tiết",
+    "au": "7/sk/be0aebf20b.mp3"
+   },
+   "img": "7-thoitiet",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "热",
+    "py": "rè",
+    "vi": "nóng",
+    "au": "7/sk/b9b94ba58b.mp3"
+   },
+   "img": "7-lanh",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "今天是晴天。",
+    "py": "Jīntiān shì qíngtiān.",
+    "vi": "Hôm nay trời nắng.",
+    "au": "7/sk/42598f5fc8.mp3"
+   },
+   "img": "7-nang",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我要去北京。",
+    "py": "Wǒ yào qù Běijīng.",
+    "vi": "Mình muốn đi Bắc Kinh.",
+    "au": "7/sk/f1ac538380.mp3"
+   },
+   "img": "7-caolun",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "今天天气怎么样？\n今天下雨。",
+    "py": "Jīntiān tiānqì zěnmeyàng?\nJīntiān xià yǔ.",
+    "vi": "Hôm nay thời tiết thế nào?\nHôm nay mưa.",
+    "au": "7/sk/b0f64a7abd.mp3"
+   },
+   "opts": [
+    "7-nang",
+    "7-mua",
+    "7-tuyet"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你喝冰水吗？\n不，我觉得很冷，我要喝热水。",
+    "py": "Nǐ hē bīngshuǐ ma?\nBù, wǒ juéde hěn lěng, wǒ yào hē rèshuǐ.",
+    "vi": "Bạn uống nước đá không?\nKhông, mình thấy lạnh, mình muốn uống nước nóng.",
+    "au": "7/sk/982cd72ed8.mp3"
+   },
+   "opts": [
+    "7-nuocnong",
+    "7-nuocda",
+    "6-coca"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你爸爸在哪儿？\n他在北京。",
+    "py": "Nǐ bàba zài nǎr?\nTā zài Běijīng.",
+    "vi": "Bố bạn ở đâu?\nBố mình ở Bắc Kinh.",
+    "au": "7/sk/cfaaee2b24.mp3"
+   },
+   "opts": [
+    "7-newyork",
+    "1:jia",
+    "7-bacKinh"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "昨天热不热？\n昨天比今天热。",
+    "py": "Zuótiān rè bu rè?\nZuótiān bǐ jīntiān rè.",
+    "vi": "Hôm qua có nóng không?\nHôm qua nóng hơn hôm nay.",
+    "au": "7/sk/1cff6ea819.mp3"
+   },
+   "opts": [
+    "7-lanh",
+    "7-nong",
+    "7-tuyet"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "北京天气怎么样？",
+    "py": "Běijīng tiānqì zěnmeyàng?",
+    "vi": "Thời tiết Bắc Kinh thế nào?",
+    "au": "7/s/2-3_90.mp3"
+   },
+   "img": "7-bacKinh"
+  },
+  {
+   "s": {
+    "zh": "很好，不冷也不热。纽约呢？",
+    "py": "Hěn hǎo, bù lěng yě bú rè. Niǔyuē ne?",
+    "vi": "Rất đẹp, không lạnh cũng không nóng. Còn New York?",
+    "au": "7/s/2-7_35.mp3"
+   },
+   "img": "7-nang"
+  },
+  {
+   "s": {
+    "zh": "纽约今天比昨天热。",
+    "py": "Niǔyuē jīntiān bǐ zuótiān rè.",
+    "vi": "New York hôm nay nóng hơn hôm qua.",
+    "au": "7/s/2-12_09.mp3"
+   },
+   "img": "7-nong"
+  },
+  {
+   "s": {
+    "zh": "我觉得冰水比热水好喝，",
+    "py": "Wǒ juéde bīngshuǐ bǐ rèshuǐ hǎohē,",
+    "vi": "Mình thấy nước đá ngon hơn nước nóng,",
+    "au": "7/s/2-24_74.mp3"
+   },
+   "img": "7-nuocda"
+  },
+  {
+   "s": {
+    "zh": "哥哥比我高。",
+    "py": "Gēge bǐ wǒ gāo.",
+    "vi": "Anh cao hơn mình.",
+    "au": "7/sk/69cb4eb93d.mp3"
+   },
+   "img": "7-caolun"
+  },
+  {
+   "s": {
+    "zh": "你很可爱，我们爱你！",
+    "py": "Nǐ hěn kě'ài, wǒmen ài nǐ!",
+    "vi": "Em rất đáng yêu, anh chị yêu em!",
+    "au": "7/s/4-15_75.mp3"
+   },
+   "img": "7-tr4"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "今天天气怎么样？",
+    "py": "Jīntiān tiānqì zěnmeyàng?",
+    "vi": "Thời tiết hôm nay thế nào?",
+    "au": "7/sk/c35f386fff.mp3"
+   },
+   "a": {
+    "zh": "今天天气很好。",
+    "py": "Jīntiān tiānqì hěn hǎo.",
+    "vi": "Thời tiết hôm nay rất đẹp.",
+    "au": "7/sk/f32d72ff24.mp3"
+   },
+   "keys": "天气|热|冷|晴|雨|好",
+   "img": "7-thoitiet"
+  },
+  {
+   "q": {
+    "zh": "今天热不热？",
+    "py": "Jīntiān rè bu rè?",
+    "vi": "Hôm nay có nóng không?",
+    "au": "7/sk/aa0f3ce4c0.mp3"
+   },
+   "a": {
+    "zh": "今天很热。",
+    "py": "Jīntiān hěn rè.",
+    "vi": "Hôm nay rất nóng.",
+    "au": "7/sk/2a654abfe6.mp3"
+   },
+   "keys": "热",
+   "img": "7-nong"
+  },
+  {
+   "q": {
+    "zh": "你觉得冰水好喝吗？",
+    "py": "Nǐ juéde bīngshuǐ hǎohē ma?",
+    "vi": "Bạn thấy nước đá ngon không?",
+    "au": "7/sk/84907fb132.mp3"
+   },
+   "a": {
+    "zh": "我觉得很好喝。",
+    "py": "Wǒ juéde hěn hǎohē.",
+    "vi": "Mình thấy rất ngon.",
+    "au": "7/sk/df042f67a8.mp3"
+   },
+   "keys": "好喝",
+   "img": "7-nuocda"
+  },
+  {
+   "q": {
+    "zh": "你和爸爸谁高？",
+    "py": "Nǐ hé bàba shéi gāo?",
+    "vi": "Con và bố ai cao hơn?",
+    "au": "7/sk/2cb5329465.mp3"
+   },
+   "a": {
+    "zh": "爸爸比我高。",
+    "py": "Bàba bǐ wǒ gāo.",
+    "vi": "Bố cao hơn mình.",
+    "au": "7/sk/36d54be37a.mp3"
+   },
+   "keys": "比|高",
+   "img": "7-caolun"
+  },
+  {
+   "q": {
+    "zh": "你喜欢下雨吗？",
+    "py": "Nǐ xǐhuan xià yǔ ma?",
+    "vi": "Bạn thích trời mưa không?",
+    "au": "7/sk/0ac9b4c436.mp3"
+   },
+   "a": {
+    "zh": "不喜欢，我喜欢晴天。",
+    "py": "Bù xǐhuan, wǒ xǐhuan qíngtiān.",
+    "vi": "Không, mình thích trời nắng.",
+    "au": "7/sk/c9bb0a12ff.mp3"
+   },
+   "keys": "喜欢",
+   "img": "7-mua"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "妹妹爱喝热牛奶。",
+      "py": "Mèimei ài hē rè niúnǎi.",
+      "vi": "Em gái thích uống sữa nóng.",
+      "au": "7/s/5-8_18.mp3"
+     },
+     "opts": [
+      "7-tA",
+      "7-tB",
+      "7-tC",
+      "7-tD"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "爸爸的个子比我高。",
+      "py": "Bàba de gèzi bǐ wǒ gāo.",
+      "vi": "Bố cao hơn mình.",
+      "au": "7/s/5-14_66.mp3"
+     },
+     "opts": [
+      "7-tA",
+      "7-tB",
+      "7-tC",
+      "7-tD"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你看，我的书包怎么样？",
+      "py": "Nǐ kàn, wǒ de shūbāo zěnmeyàng?",
+      "vi": "Bạn nhìn này, cặp của mình thế nào?",
+      "au": "7/s/5-20_91.mp3"
+     },
+     "opts": [
+      "7-tA",
+      "7-tB",
+      "7-tC",
+      "7-tD"
+     ],
+     "ok": 3
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你觉得这儿的面条好吃不好吃？",
+      "py": "Nǐ juéde zhèr de miàntiáo hǎochī bu hǎochī?",
+      "vi": "Bạn thấy mì ở đây có ngon không?",
+      "au": "7/s/5-27_99.mp3"
+     },
+     "opts": [
+      "7-tA",
+      "7-tB",
+      "7-tC",
+      "7-tD"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "昨天下雪，很冷。",
+      "py": "Zuótiān xià xuě, hěn lěng.",
+      "vi": "Hôm qua tuyết rơi, rất lạnh.",
+      "au": "7/sk/f205b31cb8.mp3"
+     },
+     "opts": [
+      "7-tuyet",
+      "7-mua",
+      "7-nang"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你觉得奶茶好喝吗？\n很好喝！",
+      "py": "Nǐ juéde nǎichá hǎohē ma?\nHěn hǎohē!",
+      "vi": "Bạn thấy trà sữa ngon không?\nRất ngon!",
+      "au": "7/sk/0c021ab9e9.mp3"
+     },
+     "opts": [
+      "6-tra",
+      "6-coca",
+      "6-trasua"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "小狗和小猫谁大？\n小狗比小猫大。",
+      "py": "Xiǎo gǒu hé xiǎo māo shéi dà?\nXiǎo gǒu bǐ xiǎo māo dà.",
+      "vi": "Chó con và mèo con ai to hơn?\nChó con to hơn mèo con.",
+      "au": "7/sk/be792125ea.mp3"
+     },
+     "opts": [
+      "1:mao",
+      "1:gou",
+      "1:niao"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "比",
+      "py": "bǐ",
+      "vi": "hơn (so sánh)"
+     },
+     "img": "7-hon",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "觉得",
+      "py": "juéde",
+      "vi": "cảm thấy, thấy là"
+     },
+     "img": "7-tuyet",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "哥哥比我高。",
+      "py": "Gēge bǐ wǒ gāo.",
+      "vi": "Anh cao hơn mình."
+     },
+     "img": "7-nong",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "昨天很热。",
+      "py": "Zuótiān hěn rè.",
+      "vi": "Hôm qua rất nóng."
+     },
+     "img": "7-nong",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn tranh",
+   "vi": "doctranh",
+   "items": [
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "我们两个人谁的手大？\n你的手比我的小。",
+      "py": "Wǒmen liǎng ge rén shéi de shǒu dà?\nNǐ de shǒu bǐ wǒ de xiǎo.",
+      "vi": "Hai chúng mình tay ai to hơn?\nTay bạn nhỏ hơn tay mình."
+     },
+     "opts": [
+      "7-dA",
+      "7-dB",
+      "7-dC",
+      "7-dD"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "今天天气怎么样？\n比昨天冷。",
+      "py": "Jīntiān tiānqì zěnmeyàng?\nBǐ zuótiān lěng.",
+      "vi": "Hôm nay thời tiết thế nào?\nLạnh hơn hôm qua."
+     },
+     "opts": [
+      "7-dA",
+      "7-dB",
+      "7-dC",
+      "7-dD"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "这茶好喝不好喝？\n很好喝！",
+      "py": "Zhè chá hǎohē bu hǎohē?\nHěn hǎohē!",
+      "vi": "Trà này có ngon không?\nRất ngon!"
+     },
+     "opts": [
+      "7-dA",
+      "7-dB",
+      "7-dC",
+      "7-dD"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "我的汉语怎么样？\n很好，很好！",
+      "py": "Wǒ de Hànyǔ zěnmeyàng?\nHěn hǎo, hěn hǎo!",
+      "vi": "Tiếng Trung của mình thế nào?\nRất tốt, rất tốt!"
+     },
+     "opts": [
+      "7-dA",
+      "7-dB",
+      "7-dC",
+      "7-dD"
+     ],
+     "ok": 3
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "lohinh",
+   "matthan"
+  ],
+  "hop": [
+   {
+    "k": "Dự báo thời tiết",
+    "img": "7-mua",
+    "q": "今天天气怎么样？",
+    "qp": "Jīntiān tiānqì zěnmeyàng?",
+    "a": "今天下雨。",
+    "ap": "Jīntiān xià yǔ."
+   },
+   {
+    "k": "So sánh",
+    "img": "7-hon",
+    "q": "Dùng từ 比",
+    "a": "大象比小狗大。",
+    "ap": "Dàxiàng bǐ xiǎo gǒu dà."
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "q": "Mình thấy trà sữa rất ngon.",
+    "a": "我觉得奶茶很好喝。",
+    "ap": "Wǒ juéde nǎichá hěn hǎohē."
+   },
+   {
+    "k": "Ôn Bài 6",
+    "img": "6-g20",
+    "q": "这是多少钱？",
+    "qp": "Zhè shì duōshao qián?",
+    "a": "这是二十块钱。",
+    "ap": "Zhè shì èrshí kuài qián."
+   }
+  ],
+  "matthan": {
+   "w": [
+    "qingtian",
+    "xiayu",
+    "xiaxue",
+    "guafeng",
+    "yintian"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 2 – Bài 7 và Bài test 7, làm người dự báo thời tiết ba ngày tới, quay video nộp lên Google Classroom."
+}

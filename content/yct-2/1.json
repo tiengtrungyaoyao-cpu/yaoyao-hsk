@@ -1,0 +1,1450 @@
+{
+ "title": "我可以坐这儿吗？",
+ "vi": "Bài 1 · Mình ngồi đây được không?",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "我可以坐这儿吗？",
+   "py": "Wǒ kěyǐ zuò zhèr ma?",
+   "vi": "Mình ngồi đây được không?",
+   "so": "第一课",
+   "img": "1-bk1"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "1-duoc",
+     "Xin phép: con có thể… không?"
+    ],
+    [
+     "1-camon",
+     "Nói cảm ơn, xin lỗi lễ phép"
+    ],
+    [
+     "1-dungnoi",
+     "Nhắc bạn đừng làm gì"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "1-chishenme1",
+     "q": {
+      "zh": "你吃什么？",
+      "py": "Nǐ chī shénme?",
+      "vi": "Bạn ăn gì?",
+      "au": "1/sk/2f81f47261.mp3"
+     },
+     "a": {
+      "zh": "我吃苹果。",
+      "py": "Wǒ chī píngguǒ.",
+      "vi": "Mình ăn táo.",
+      "au": "1/sk/f61ac2767d.mp3"
+     }
+    },
+    {
+     "img": "1:xuexiao",
+     "q": {
+      "zh": "你姐姐在家吗？",
+      "py": "Nǐ jiějie zài jiā ma?",
+      "vi": "Chị bạn có ở nhà không?",
+      "au": "1/sk/770c282b6b.mp3"
+     },
+     "a": {
+      "zh": "不在，她在学校。",
+      "py": "Bú zài, tā zài xuéxiào.",
+      "vi": "Không, chị ấy ở trường.",
+      "au": "1/sk/741a88e915.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "shui",
+    "dangao",
+    "zaijian",
+    "xuexiao",
+    "pingguo",
+    "niunai"
+   ],
+   "n": 6
+  },
+  {
+   "k": "tu",
+   "w": "keyi",
+   "vd": [
+    {
+     "zh": "我可以喝水吗？",
+     "py": "Wǒ kěyǐ hē shuǐ ma?",
+     "vi": "Con uống nước được không ạ?",
+     "au": "1/sk/1662fa986b.mp3"
+    },
+    {
+     "zh": "可以。",
+     "py": "Kěyǐ.",
+     "vi": "Được.",
+     "au": "1/sk/54b13eac76.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "可以 — 不可以",
+    "kěyǐ — bù kěyǐ",
+    "Được hay không được?"
+   ],
+   "w": [
+    "keyi",
+    "bukeyi"
+   ],
+   "n": 2
+  },
+  {
+   "k": "thay",
+   "t": [
+    "我可以……吗？",
+    "",
+    "Xin phép cô nhé"
+   ],
+   "q": {
+    "zh": "可以吗？",
+    "py": "Kěyǐ ma?",
+    "vi": "Được không ạ?",
+    "au": "1/sk/3eb468b1fd.mp3"
+   },
+   "o": [
+    {
+     "img": "shui",
+     "s": {
+      "zh": "我可以喝水吗？",
+      "py": "Wǒ kěyǐ hē shuǐ ma?",
+      "vi": "Con uống nước được không ạ?",
+      "au": "1/sk/1662fa986b.mp3"
+     }
+    },
+    {
+     "img": "dangao",
+     "s": {
+      "zh": "我可以吃蛋糕吗？",
+      "py": "Wǒ kěyǐ chī dàngāo ma?",
+      "vi": "Con ăn bánh ga-tô được không ạ?",
+      "au": "1/sk/18334ca124.mp3"
+     }
+    },
+    {
+     "img": "niunai",
+     "s": {
+      "zh": "我可以喝牛奶吗？",
+      "py": "Wǒ kěyǐ hē niúnǎi ma?",
+      "vi": "Con uống sữa được không ạ?",
+      "au": "1/sk/2ad63cfe7c.mp3"
+     }
+    },
+    {
+     "img": "shangdian",
+     "s": {
+      "zh": "我可以去商店吗？",
+      "py": "Wǒ kěyǐ qù shāngdiàn ma?",
+      "vi": "Con đi cửa hàng được không ạ?",
+      "au": "1/sk/d07dbf62e0.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我可以＿＿吗？",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "zuo",
+   "vd": [
+    {
+     "zh": "我坐这儿。",
+     "py": "Wǒ zuò zhèr.",
+     "vi": "Mình ngồi đây.",
+     "au": "1/sk/b10b81e347.mp3"
+    },
+    {
+     "zh": "妈妈坐那儿。",
+     "py": "Māma zuò nàr.",
+     "vi": "Mẹ ngồi ở kia.",
+     "au": "1/sk/ac03a38576.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "坐下 — 站起来",
+    "zuòxia — zhàn qǐlai",
+    "Mở rộng: nghe rồi làm theo"
+   ],
+   "w": [
+    "zuoxia",
+    "zhanqilai"
+   ],
+   "n": 2
+  },
+  {
+   "k": "tu",
+   "w": "qing",
+   "vd": [
+    {
+     "zh": "请坐。",
+     "py": "Qǐng zuò.",
+     "vi": "Mời ngồi.",
+     "au": "1/s/5-8_53.mp3"
+    },
+    {
+     "zh": "请喝水。",
+     "py": "Qǐng hē shuǐ.",
+     "vi": "Mời bạn uống nước.",
+     "au": "1/sk/56503dcd60.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "bukeqi",
+   "vd": [
+    {
+     "zh": "谢谢你！",
+     "py": "Xièxie nǐ!",
+     "vi": "Cảm ơn bạn!",
+     "au": "1/sk/b948db2c24.mp3"
+    },
+    {
+     "zh": "不客气。",
+     "py": "Bú kèqi.",
+     "vi": "Không có gì.",
+     "au": "1/s/2-10_82.mp3"
+    }
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "1-bk1",
+   "o": [
+    {
+     "zh": "你好，我可以坐这儿吗？",
+     "py": "Nǐ hǎo, wǒ kěyǐ zuò zhèr ma?",
+     "vi": "Chào bạn, mình ngồi đây được không?",
+     "au": "1/s/2-3_14.mp3"
+    },
+    {
+     "zh": "可以。请坐。",
+     "py": "Kěyǐ. Qǐng zuò.",
+     "vi": "Được. Mời bạn ngồi.",
+     "au": "1/s/2-6_61.mp3"
+    },
+    {
+     "zh": "谢谢！",
+     "py": "Xièxie!",
+     "vi": "Cảm ơn!",
+     "au": "1/s/2-9_24.mp3"
+    },
+    {
+     "zh": "不客气。",
+     "py": "Bú kèqi.",
+     "vi": "Không có gì.",
+     "au": "1/s/2-10_82.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "1/s/2-3_14.mp3",
+    "1/s/2-6_61.mp3",
+    "1/s/2-9_24.mp3",
+    "1/s/2-10_82.mp3"
+   ],
+   "s": {
+    "zh": "他可以坐这儿吗？",
+    "py": "Tā kěyǐ zuò zhèr ma?",
+    "vi": "Bạn ấy ngồi đây được không?",
+    "au": "1/sk/96e826d99c.mp3"
+   },
+   "opts": [
+    "1-khong",
+    "1:zaijian",
+    "1-duoc"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "tu",
+   "w": "buyao",
+   "vd": [
+    {
+     "zh": "不要喝这个。",
+     "py": "Bú yào hē zhège.",
+     "vi": "Đừng uống cái này.",
+     "au": "1/sk/d2f1de6b1e.mp3"
+    },
+    {
+     "zh": "不要去那儿。",
+     "py": "Bú yào qù nàr.",
+     "vi": "Đừng đi đến đó.",
+     "au": "1/sk/93579f9342.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "shuohua",
+   "vd": [
+    {
+     "zh": "他们在说话。",
+     "py": "Tāmen zài shuōhuà.",
+     "vi": "Các bạn ấy đang nói chuyện.",
+     "au": "1/sk/e8c8c9be34.mp3"
+    },
+    {
+     "zh": "请不要说话。",
+     "py": "Qǐng bú yào shuōhuà.",
+     "vi": "Xin đừng nói chuyện.",
+     "au": "1/s/2-13_75.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "请不要……",
+    "",
+    "Nhắc bạn nhé"
+   ],
+   "q": {
+    "zh": "不要说话！",
+    "py": "Bú yào shuōhuà!",
+    "vi": "Đừng nói chuyện!",
+    "au": "1/sk/63af763d2a.mp3"
+   },
+   "o": [
+    {
+     "img": "shuohua",
+     "s": {
+      "zh": "请不要说话。",
+      "py": "Qǐng bú yào shuōhuà.",
+      "vi": "Xin đừng nói chuyện.",
+      "au": "1/s/2-13_75.mp3"
+     }
+    },
+    {
+     "img": "zhanqilai",
+     "s": {
+      "zh": "请不要站起来。",
+      "py": "Qǐng bú yào zhàn qǐlai.",
+      "vi": "Xin đừng đứng lên.",
+      "au": "1/sk/1666e84b97.mp3"
+     }
+    },
+    {
+     "img": "zuoxia",
+     "s": {
+      "zh": "请不要坐下。",
+      "py": "Qǐng bú yào zuòxia.",
+      "vi": "Xin đừng ngồi xuống.",
+      "au": "1/sk/98af31aa9e.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "请不要＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "duibuqi",
+   "vd": [
+    {
+     "zh": "老师，对不起！",
+     "py": "Lǎoshī, duìbuqǐ!",
+     "vi": "Thưa cô, em xin lỗi ạ!",
+     "au": "1/sk/1df64928f1.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "meiguanxi",
+   "vd": [
+    {
+     "zh": "对不起！",
+     "py": "Duìbuqǐ!",
+     "vi": "Xin lỗi!",
+     "au": "1/sk/614bc12c08.mp3"
+    },
+    {
+     "zh": "没关系。",
+     "py": "Méi guānxi.",
+     "vi": "Không sao đâu.",
+     "au": "1/s/2-19_49.mp3"
+    }
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "1-bk2",
+   "o": [
+    {
+     "zh": "请不要说话。",
+     "py": "Qǐng bú yào shuōhuà.",
+     "vi": "Xin đừng nói chuyện.",
+     "au": "1/s/2-13_75.mp3"
+    },
+    {
+     "zh": "好的，对不起。",
+     "py": "Hǎode, duìbuqǐ.",
+     "vi": "Vâng, xin lỗi.",
+     "au": "1/s/2-16_64.mp3"
+    },
+    {
+     "zh": "没关系。",
+     "py": "Méi guānxi.",
+     "vi": "Không sao đâu.",
+     "au": "1/s/2-19_49.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "1/s/2-13_75.mp3",
+    "1/s/2-16_64.mp3",
+    "1/s/2-19_49.mp3"
+   ],
+   "s": {
+    "zh": "他们可以说话吗？",
+    "py": "Tāmen kěyǐ shuōhuà ma?",
+    "vi": "Các bạn ấy nói chuyện được không?",
+    "au": "1/sk/2dd320b8fb.mp3"
+   },
+   "opts": [
+    "1-duoc",
+    "1-khong",
+    "1-ngoi"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "qing",
+    "buyao",
+    "keyi",
+    "meiguanxi",
+    "shuohua",
+    "zuo",
+    "duibuqi",
+    "bukeqi"
+   ],
+   "n": 4
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "谢谢你！",
+      "py": "Xièxie nǐ!",
+      "vi": "Cảm ơn bạn!",
+      "au": "1/sk/b948db2c24.mp3"
+     },
+     {
+      "zh": "不客气。",
+      "py": "Bú kèqi.",
+      "vi": "Không có gì.",
+      "au": "1/s/2-10_82.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "对不起！",
+      "py": "Duìbuqǐ!",
+      "vi": "Xin lỗi!",
+      "au": "1/sk/614bc12c08.mp3"
+     },
+     {
+      "zh": "没关系。",
+      "py": "Méi guānxi.",
+      "vi": "Không sao đâu.",
+      "au": "1/s/2-19_49.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你喝水吗？",
+      "py": "Nǐ hē shuǐ ma?",
+      "vi": "Bạn uống nước không?",
+      "au": "1/sk/0dea7add76.mp3"
+     },
+     {
+      "zh": "不喝，谢谢。",
+      "py": "Bù hē, xièxie.",
+      "vi": "Mình không uống, cảm ơn.",
+      "au": "1/sk/4fa1e54c91.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "灰姑娘",
+    "Huīgūniang",
+    "Truyện nhỏ: Cô bé Lọ Lem"
+   ],
+   "o": [
+    [
+     "1-tr1",
+     {
+      "zh": "我可以去吗？\n不可以。",
+      "py": "Wǒ kěyǐ qù ma?\nBù kěyǐ.",
+      "vi": "Con đi được không ạ?\nKhông được.",
+      "au": "1/s/4-5_54.mp3"
+     }
+    ],
+    [
+     "1-tr2",
+     {
+      "zh": "我可以穿吗？\n可以。\n谢谢你！",
+      "py": "Wǒ kěyǐ chuān ma?\nKěyǐ.\nXièxie nǐ!",
+      "vi": "Con mặc được không ạ?\nĐược chứ.\nCảm ơn bà!",
+      "au": "1/s/4-9_87.mp3"
+     }
+    ],
+    [
+     "1-tr3",
+     {
+      "zh": "我可以请你跳舞吗？\n好的。",
+      "py": "Wǒ kěyǐ qǐng nǐ tiàowǔ ma?\nHǎode.",
+      "vi": "Tôi mời cô nhảy được không?\nVâng.",
+      "au": "1/s/4-16_77.mp3"
+     }
+    ],
+    [
+     "1-tr4",
+     {
+      "zh": "你去哪儿？",
+      "py": "Nǐ qù nǎr?",
+      "vi": "Cô đi đâu vậy?",
+      "au": "1/s/4-22_56.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "loi",
+   "t": [
+    "谢谢，不客气",
+    "",
+    "Đọc theo nhịp"
+   ],
+   "au": "1/s/ve.mp3",
+   "o": [
+    [
+     "1-camon",
+     "爸爸，爸爸，谢谢您。妈妈，妈妈，谢谢您。",
+     "Bàba, bàba, xièxie nín. Māma, māma, xièxie nín.",
+     "Bố ơi, cảm ơn bố. Mẹ ơi, cảm ơn mẹ."
+    ],
+    [
+     "1-khongcogi",
+     "不客气，不客气。",
+     "Bú kèqi, bú kèqi.",
+     "Không có gì, không có gì."
+    ],
+    [
+     "1-xinloi",
+     "哥哥，哥哥，对不起。姐姐，姐姐，对不起。",
+     "Gēge, gēge, duìbuqǐ. Jiějie, jiějie, duìbuqǐ.",
+     "Anh ơi, em xin lỗi. Chị ơi, em xin lỗi."
+    ],
+    [
+     "1-khongsao",
+     "没关系，没关系。",
+     "Méi guānxi, méi guānxi.",
+     "Không sao đâu, không sao đâu."
+    ]
+   ]
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "我",
+      "可以",
+      "坐",
+      "这儿",
+      "吗？"
+     ],
+     "s": {
+      "zh": "我可以坐这儿吗？",
+      "py": "Wǒ kěyǐ zuò zhèr ma?",
+      "vi": "Mình ngồi đây được không?",
+      "au": "1/sk/cdc0c3710d.mp3"
+     }
+    },
+    {
+     "t": [
+      "请",
+      "不要",
+      "说话。"
+     ],
+     "s": {
+      "zh": "请不要说话。",
+      "py": "Qǐng bú yào shuōhuà.",
+      "vi": "Xin đừng nói chuyện.",
+      "au": "1/s/2-13_75.mp3"
+     }
+    },
+    {
+     "t": [
+      "他们",
+      "在",
+      "说话。"
+     ],
+     "s": {
+      "zh": "他们在说话。",
+      "py": "Tāmen zài shuōhuà.",
+      "vi": "Các bạn ấy đang nói chuyện.",
+      "au": "1/sk/e8c8c9be34.mp3"
+     }
+    },
+    {
+     "t": [
+      "我",
+      "可以",
+      "喝",
+      "牛奶",
+      "吗？"
+     ],
+     "s": {
+      "zh": "我可以喝牛奶吗？",
+      "py": "Wǒ kěyǐ hē niúnǎi ma?",
+      "vi": "Con uống sữa được không ạ?",
+      "au": "1/sk/2ad63cfe7c.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "keyi",
+    "zuo",
+    "qing",
+    "bukeqi",
+    "buyao",
+    "shuohua",
+    "duibuqi",
+    "meiguanxi"
+   ],
+   "n": 4,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "nghe",
+  "bong",
+  "cau",
+  "khac"
+ ],
+ "tv": [
+  "keyi",
+  "zuo",
+  "qing",
+  "bukeqi",
+  "buyao",
+  "shuohua",
+  "duibuqi",
+  "meiguanxi",
+  "xiexie",
+  "zaijian",
+  "laoshi",
+  "zher",
+  "nar4",
+  "xuexiao",
+  "bukeyi",
+  "zuoxia",
+  "zhanqilai"
+ ],
+ "noun": [
+  "zuo",
+  "shuohua",
+  "duibuqi",
+  "keyi",
+  "bukeyi",
+  "zhanqilai",
+  "zuoxia",
+  "shui",
+  "dangao",
+  "niunai",
+  "mifan",
+  "pingguo",
+  "shangdian",
+  "xuexiao"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "我",
+    "可以",
+    "坐",
+    "这儿",
+    "吗？"
+   ],
+   "s": {
+    "zh": "我可以坐这儿吗？",
+    "py": "Wǒ kěyǐ zuò zhèr ma?",
+    "vi": "Mình ngồi đây được không?",
+    "au": "1/sk/cdc0c3710d.mp3"
+   }
+  },
+  {
+   "t": [
+    "请",
+    "不要",
+    "说话。"
+   ],
+   "s": {
+    "zh": "请不要说话。",
+    "py": "Qǐng bú yào shuōhuà.",
+    "vi": "Xin đừng nói chuyện.",
+    "au": "1/s/2-13_75.mp3"
+   }
+  },
+  {
+   "t": [
+    "他们",
+    "在",
+    "说话。"
+   ],
+   "s": {
+    "zh": "他们在说话。",
+    "py": "Tāmen zài shuōhuà.",
+    "vi": "Các bạn ấy đang nói chuyện.",
+    "au": "1/sk/e8c8c9be34.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "可以",
+    "喝",
+    "牛奶",
+    "吗？"
+   ],
+   "s": {
+    "zh": "我可以喝牛奶吗？",
+    "py": "Wǒ kěyǐ hē niúnǎi ma?",
+    "vi": "Con uống sữa được không ạ?",
+    "au": "1/sk/2ad63cfe7c.mp3"
+   }
+  },
+  {
+   "t": [
+    "妈妈",
+    "坐",
+    "那儿。"
+   ],
+   "s": {
+    "zh": "妈妈坐那儿。",
+    "py": "Māma zuò nàr.",
+    "vi": "Mẹ ngồi ở kia.",
+    "au": "1/sk/ac03a38576.mp3"
+   }
+  },
+  {
+   "t": [
+    "老师，",
+    "我",
+    "可以",
+    "说话",
+    "吗？"
+   ],
+   "s": {
+    "zh": "老师，我可以说话吗？",
+    "py": "Lǎoshī, wǒ kěyǐ shuōhuà ma?",
+    "vi": "Thưa cô, em nói được không ạ?",
+    "au": "1/sk/09374854a1.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "zuo",
+    "zhanqilai",
+    "shuohua",
+    "pingguo"
+   ],
+   3
+  ],
+  [
+   [
+    "duibuqi",
+    "niunai",
+    "xiexie",
+    "bukeqi"
+   ],
+   1
+  ],
+  [
+   [
+    "mao",
+    "gou",
+    "qing",
+    "yu"
+   ],
+   2
+  ],
+  [
+   [
+    "laoshi",
+    "gege",
+    "jiejie",
+    "buyao"
+   ],
+   3
+  ],
+  [
+   [
+    "shui",
+    "niunai",
+    "zuo",
+    "mifan"
+   ],
+   2
+  ]
+ ],
+ "viet": [
+  "坐",
+  "请",
+  "不"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "对不起",
+    "py": "duìbuqǐ",
+    "vi": "xin lỗi",
+    "au": "w/duibuqi.mp3"
+   },
+   "img": "1-xinloi",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "说话",
+    "py": "shuōhuà",
+    "vi": "nói chuyện",
+    "au": "w/shuohua.mp3"
+   },
+   "img": "1:niunai",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "谢谢你！",
+    "py": "Xièxie nǐ!",
+    "vi": "Cảm ơn bạn!",
+    "au": "1/sk/b948db2c24.mp3"
+   },
+   "img": "1-khongcogi",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "请坐。",
+    "py": "Qǐng zuò.",
+    "vi": "Mời ngồi.",
+    "au": "1/s/5-8_53.mp3"
+   },
+   "img": "1-noi",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "我可以吃蛋糕吗？\n可以。",
+    "py": "Wǒ kěyǐ chī dàngāo ma?\nKěyǐ.",
+    "vi": "Con ăn bánh được không ạ?\nĐược.",
+    "au": "1/sk/6e39338646.mp3"
+   },
+   "opts": [
+    "1:pingguo",
+    "1:dangao",
+    "1:mifan"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你去哪儿？\n我去学校。",
+    "py": "Nǐ qù nǎr?\nWǒ qù xuéxiào.",
+    "vi": "Bạn đi đâu?\nMình đi đến trường.",
+    "au": "1/sk/6fae32327d.mp3"
+   },
+   "opts": [
+    "1:xuexiao",
+    "1:shangdian",
+    "1:jia"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "妈妈，对不起。\n没关系。",
+    "py": "Māma, duìbuqǐ.\nMéi guānxi.",
+    "vi": "Mẹ ơi, con xin lỗi.\nKhông sao đâu.",
+    "au": "1/sk/7bf94fd87a.mp3"
+   },
+   "opts": [
+    "1-ngoi",
+    "1-noi",
+    "1-xinloi"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "请坐，你喝什么？\n我喝水，谢谢。",
+    "py": "Qǐng zuò, nǐ hē shénme?\nWǒ hē shuǐ, xièxie.",
+    "vi": "Mời ngồi, bạn uống gì?\nMình uống nước, cảm ơn.",
+    "au": "1/sk/fbd4e0bedf.mp3"
+   },
+   "opts": [
+    "1:niunai",
+    "1:shui",
+    "1:dangao"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "你好，我可以坐这儿吗？",
+    "py": "Nǐ hǎo, wǒ kěyǐ zuò zhèr ma?",
+    "vi": "Chào bạn, mình ngồi đây được không?",
+    "au": "1/s/2-3_14.mp3"
+   },
+   "img": "1-bk1"
+  },
+  {
+   "s": {
+    "zh": "请坐。",
+    "py": "Qǐng zuò.",
+    "vi": "Mời ngồi.",
+    "au": "1/s/5-8_53.mp3"
+   },
+   "img": "1-ngoi"
+  },
+  {
+   "s": {
+    "zh": "谢谢你！",
+    "py": "Xièxie nǐ!",
+    "vi": "Cảm ơn bạn!",
+    "au": "1/sk/b948db2c24.mp3"
+   },
+   "img": "1-camon"
+  },
+  {
+   "s": {
+    "zh": "不客气。",
+    "py": "Bú kèqi.",
+    "vi": "Không có gì.",
+    "au": "1/s/2-10_82.mp3"
+   },
+   "img": "1-khongcogi"
+  },
+  {
+   "s": {
+    "zh": "请不要说话。",
+    "py": "Qǐng bú yào shuōhuà.",
+    "vi": "Xin đừng nói chuyện.",
+    "au": "1/s/2-13_75.mp3"
+   },
+   "img": "1-im"
+  },
+  {
+   "s": {
+    "zh": "好的，对不起。",
+    "py": "Hǎode, duìbuqǐ.",
+    "vi": "Vâng, xin lỗi.",
+    "au": "1/s/2-16_64.mp3"
+   },
+   "img": "1-xinloi"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "谢谢你！",
+    "py": "Xièxie nǐ!",
+    "vi": "Cảm ơn bạn!",
+    "au": "1/sk/a9c37a2f93.mp3"
+   },
+   "a": {
+    "zh": "不客气。",
+    "py": "Bú kèqi.",
+    "vi": "Không có gì.",
+    "au": "1/s/2-10_82.mp3"
+   },
+   "keys": "不客气",
+   "img": "1-camon"
+  },
+  {
+   "q": {
+    "zh": "对不起！",
+    "py": "Duìbuqǐ!",
+    "vi": "Xin lỗi!",
+    "au": "1/sk/c01e430b89.mp3"
+   },
+   "a": {
+    "zh": "没关系。",
+    "py": "Méi guānxi.",
+    "vi": "Không sao đâu.",
+    "au": "1/s/2-19_49.mp3"
+   },
+   "keys": "没关系",
+   "img": "1-xinloi"
+  },
+  {
+   "q": {
+    "zh": "我可以坐这儿吗？",
+    "py": "Wǒ kěyǐ zuò zhèr ma?",
+    "vi": "Mình ngồi đây được không?",
+    "au": "1/sk/ad1930a1ba.mp3"
+   },
+   "a": {
+    "zh": "可以，请坐。",
+    "py": "Kěyǐ, qǐng zuò.",
+    "vi": "Được, mời bạn ngồi.",
+    "au": "1/sk/cd0dd1e173.mp3"
+   },
+   "keys": "可以|坐",
+   "img": "1-ngoi"
+  },
+  {
+   "q": {
+    "zh": "你喝水吗？",
+    "py": "Nǐ hē shuǐ ma?",
+    "vi": "Bạn uống nước không?",
+    "au": "1/sk/224e2c97bc.mp3"
+   },
+   "a": {
+    "zh": "不喝，谢谢。",
+    "py": "Bù hē, xièxie.",
+    "vi": "Mình không uống, cảm ơn.",
+    "au": "1/sk/ac2a30ea46.mp3"
+   },
+   "keys": "喝|谢谢",
+   "img": "1:shui"
+  },
+  {
+   "q": {
+    "zh": "你爱吃什么？",
+    "py": "Nǐ ài chī shénme?",
+    "vi": "Bạn thích ăn gì?",
+    "au": "1/sk/090de157f2.mp3"
+   },
+   "a": {
+    "zh": "我爱吃蛋糕。",
+    "py": "Wǒ ài chī dàngāo.",
+    "vi": "Mình thích ăn bánh ga-tô.",
+    "au": "1/sk/bcf6b20f05.mp3"
+   },
+   "keys": "吃",
+   "img": "1:dangao"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Đúng hay sai",
+   "vi": "dungsai",
+   "items": [
+    {
+     "k": "tf",
+     "s": {
+      "zh": "请坐。",
+      "py": "Qǐng zuò.",
+      "vi": "Mời ngồi.",
+      "au": "1/s/5-8_53.mp3"
+     },
+     "img": "1-t1",
+     "ok": 0
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "谢谢妈妈！",
+      "py": "Xièxie māma!",
+      "vi": "Con cảm ơn mẹ!",
+      "au": "1/s/5-11_93.mp3"
+     },
+     "img": "1-t2",
+     "ok": 1
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "请不要说话。",
+      "py": "Qǐng bú yào shuōhuà.",
+      "vi": "Xin đừng nói chuyện.",
+      "au": "1/s/2-13_75.mp3"
+     },
+     "img": "1-t3",
+     "ok": 1
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "今天吃面条，可以吗？\n好的。",
+      "py": "Jīntiān chī miàntiáo, kěyǐ ma?\nHǎode.",
+      "vi": "Hôm nay ăn mì, được không?\nVâng ạ.",
+      "au": "1/s/5-20_42.mp3"
+     },
+     "img": "1-t4",
+     "ok": 0
+    }
+   ]
+  },
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "我可以喝牛奶吗？\n不可以，喝水。",
+      "py": "Wǒ kěyǐ hē niúnǎi ma?\nBù kěyǐ, hē shuǐ.",
+      "vi": "Con uống sữa được không ạ?\nKhông, uống nước đi.",
+      "au": "1/sk/c2dc9bd2ba.mp3"
+     },
+     "opts": [
+      "1:shui",
+      "1:niunai",
+      "1:pingguo"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "请站起来。",
+      "py": "Qǐng zhàn qǐlai.",
+      "vi": "Mời em đứng lên.",
+      "au": "1/sk/1e81755468.mp3"
+     },
+     "opts": [
+      "1-xuong",
+      "1-noi",
+      "1-dung"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "老师好！\n你好，请坐。",
+      "py": "Lǎoshī hǎo!\nNǐ hǎo, qǐng zuò.",
+      "vi": "Em chào cô ạ!\nChào em, mời em ngồi.",
+      "au": "1/sk/597adde384.mp3"
+     },
+     "opts": [
+      "1-xinloi",
+      "1-ngoi",
+      "1-dung"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "坐",
+      "py": "zuò",
+      "vi": "ngồi"
+     },
+     "img": "1-ngoi",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "不客气",
+      "py": "bú kèqi",
+      "vi": "không có gì"
+     },
+     "img": "1-duoc",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "他们在说话。",
+      "py": "Tāmen zài shuōhuà.",
+      "vi": "Các bạn ấy đang nói chuyện."
+     },
+     "img": "1-dungnoi",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "不要去那儿。",
+      "py": "Bú yào qù nàr.",
+      "vi": "Đừng đi đến đó."
+     },
+     "img": "1-dungnoi",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn câu trả lời",
+   "vi": "choncau",
+   "items": [
+    {
+     "k": "fill",
+     "s": {
+      "zh": "谢谢。",
+      "py": "Xièxie.",
+      "vi": "Cảm ơn."
+     },
+     "opts": [
+      [
+       "不，谢谢。",
+       "Bù, xièxie."
+      ],
+      [
+       "可以，请坐。",
+       "Kěyǐ, qǐng zuò."
+      ],
+      [
+       "不客气。",
+       "Bú kèqi."
+      ],
+      [
+       "好的，对不起。",
+       "Hǎode, duìbuqǐ."
+      ]
+     ],
+     "ok": 2
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你喝水吗？",
+      "py": "Nǐ hē shuǐ ma?",
+      "vi": "Bạn uống nước không?"
+     },
+     "opts": [
+      [
+       "不，谢谢。",
+       "Bù, xièxie."
+      ],
+      [
+       "可以，请坐。",
+       "Kěyǐ, qǐng zuò."
+      ],
+      [
+       "不客气。",
+       "Bú kèqi."
+      ],
+      [
+       "好的，对不起。",
+       "Hǎode, duìbuqǐ."
+      ]
+     ],
+     "ok": 0
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "请不要说话。",
+      "py": "Qǐng bú yào shuōhuà.",
+      "vi": "Xin đừng nói chuyện."
+     },
+     "opts": [
+      [
+       "不，谢谢。",
+       "Bù, xièxie."
+      ],
+      [
+       "可以，请坐。",
+       "Kěyǐ, qǐng zuò."
+      ],
+      [
+       "不客气。",
+       "Bú kèqi."
+      ],
+      [
+       "好的，对不起。",
+       "Hǎode, duìbuqǐ."
+      ]
+     ],
+     "ok": 3
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你好，我可以坐这儿吗？",
+      "py": "Nǐ hǎo, wǒ kěyǐ zuò zhèr ma?",
+      "vi": "Chào bạn, mình ngồi đây được không?"
+     },
+     "opts": [
+      [
+       "不，谢谢。",
+       "Bù, xièxie."
+      ],
+      [
+       "可以，请坐。",
+       "Kěyǐ, qǐng zuò."
+      ],
+      [
+       "不客气。",
+       "Bú kèqi."
+      ],
+      [
+       "好的，对不起。",
+       "Hǎode, duìbuqǐ."
+      ]
+     ],
+     "ok": 1
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "dapnhanh",
+   "matthan"
+  ],
+  "hop": [
+   {
+    "k": "Nói tiếng Trung",
+    "q": "Con uống nước được không ạ?",
+    "a": "我可以喝水吗？",
+    "ap": "Wǒ kěyǐ hē shuǐ ma?"
+   },
+   {
+    "k": "Làm động tác",
+    "q": "请站起来！",
+    "qp": "Qǐng zhàn qǐlai!",
+    "a": "Đứng lên",
+    "ap": "rồi nói: 谢谢老师！"
+   },
+   {
+    "k": "Trả lời nhanh",
+    "img": "1-xinloi",
+    "q": "对不起！",
+    "qp": "Duìbuqǐ!",
+    "a": "没关系。",
+    "ap": "Méi guānxi."
+   },
+   {
+    "k": "Đặt câu",
+    "img": "1-noi",
+    "q": "Dùng từ 不要",
+    "a": "请不要说话。",
+    "ap": "Qǐng bú yào shuōhuà."
+   }
+  ],
+  "matthan": {
+   "w": [
+    "dangao",
+    "pingguo",
+    "niunai",
+    "shui",
+    "mifan"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 2 – Bài 1 và Bài test 1, quay video đọc hai bài khóa rồi nộp lên Google Classroom."
+}

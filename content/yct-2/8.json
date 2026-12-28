@@ -1,0 +1,1401 @@
+{
+ "title": "马丁比我大三岁。",
+ "vi": "Bài 8 · Martin lớn hơn mình ba tuổi.",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "马丁比我大三岁。",
+   "py": "Mǎdīng bǐ wǒ dà sān suì.",
+   "vi": "Martin lớn hơn mình ba tuổi.",
+   "so": "第八课",
+   "img": "8-bk1"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "8-ban",
+     "Giới thiệu bạn bè, bạn cùng lớp"
+    ],
+    [
+     "8-hon3",
+     "So tuổi: lớn hơn mấy tuổi"
+    ],
+    [
+     "8-caohon",
+     "So chiều cao: cao hơn nhiều"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "7-mua",
+     "q": {
+      "zh": "今天天气怎么样？",
+      "py": "Jīntiān tiānqì zěnmeyàng?",
+      "vi": "Thời tiết hôm nay thế nào?",
+      "au": "8/sk/c35f386fff.mp3"
+     },
+     "a": {
+      "zh": "今天下雨。",
+      "py": "Jīntiān xià yǔ.",
+      "vi": "Hôm nay trời mưa.",
+      "au": "8/sk/ca8ab53047.mp3"
+     }
+    },
+    {
+     "img": "7-hon",
+     "q": {
+      "zh": "大象大不大？",
+      "py": "Dàxiàng dà bu dà?",
+      "vi": "Voi có to không?",
+      "au": "8/sk/b3395d329a.mp3"
+     },
+     "a": {
+      "zh": "很大，大象比小狗大。",
+      "py": "Hěn dà, dàxiàng bǐ xiǎo gǒu dà.",
+      "vi": "Rất to, voi to hơn chó con.",
+      "au": "8/sk/e2c3a7c3bc.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "baba",
+    "mama",
+    "gege",
+    "jiejie",
+    "didi",
+    "meimei"
+   ],
+   "n": 6
+  },
+  {
+   "k": "tu",
+   "w": "didi",
+   "vd": [
+    {
+     "zh": "这是我弟弟，他三岁。",
+     "py": "Zhè shì wǒ dìdi, tā sān suì.",
+     "vi": "Đây là em trai mình, em 3 tuổi.",
+     "au": "8/sk/e2bda2e277.mp3"
+    },
+    {
+     "zh": "弟弟比我小。",
+     "py": "Dìdi bǐ wǒ xiǎo.",
+     "vi": "Em trai nhỏ hơn mình.",
+     "au": "8/sk/65e9961baf.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "家人",
+    "",
+    "Mở rộng: người trong nhà"
+   ],
+   "w": [
+    "yeye",
+    "nainai",
+    "baba",
+    "mama",
+    "didi",
+    "meimei"
+   ],
+   "n": 3
+  },
+  {
+   "k": "tu",
+   "w": "pengyou",
+   "vd": [
+    {
+     "zh": "他是我的朋友。",
+     "py": "Tā shì wǒ de péngyou.",
+     "vi": "Bạn ấy là bạn mình.",
+     "au": "8/sk/20ded24e11.mp3"
+    },
+    {
+     "zh": "我有三个好朋友。",
+     "py": "Wǒ yǒu sān ge hǎo péngyou.",
+     "vi": "Mình có ba người bạn tốt.",
+     "au": "8/sk/a1692b801d.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "tongxue",
+   "vd": [
+    {
+     "zh": "她是我同学。",
+     "py": "Tā shì wǒ tóngxué.",
+     "vi": "Bạn ấy là bạn cùng lớp của mình.",
+     "au": "8/sk/b8f96983bb.mp3"
+    },
+    {
+     "zh": "我的同学会说汉语。",
+     "py": "Wǒ de tóngxué huì shuō Hànyǔ.",
+     "vi": "Bạn cùng lớp của mình biết nói tiếng Trung.",
+     "au": "8/sk/3f93b70c74.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "xuesheng",
+   "vd": [
+    {
+     "zh": "我是学生。",
+     "py": "Wǒ shì xuésheng.",
+     "vi": "Mình là học sinh.",
+     "au": "8/sk/e35ac2ad00.mp3"
+    },
+    {
+     "zh": "那儿有很多学生。",
+     "py": "Nàr yǒu hěn duō xuésheng.",
+     "vi": "Ở kia có rất nhiều học sinh.",
+     "au": "8/sk/80c8a8a2a6.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "小学生 中学生 大学生",
+    "",
+    "Mở rộng: học sinh các cấp"
+   ],
+   "w": [
+    "xiaoxuesheng",
+    "zhongxuesheng",
+    "daxuesheng"
+   ],
+   "n": 3
+  },
+  {
+   "k": "tu",
+   "w": "ye",
+   "vd": [
+    {
+     "zh": "我是学生，她也是学生。",
+     "py": "Wǒ shì xuésheng, tā yě shì xuésheng.",
+     "vi": "Mình là học sinh, bạn ấy cũng là học sinh.",
+     "au": "8/sk/e84b7b48d4.mp3"
+    },
+    {
+     "zh": "我也喜欢吃苹果。",
+     "py": "Wǒ yě xǐhuan chī píngguǒ.",
+     "vi": "Mình cũng thích ăn táo.",
+     "au": "8/sk/a564c681e6.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "他也是……",
+    "",
+    "Nói thêm “cũng”"
+   ],
+   "q": {
+    "zh": "哥哥是学生，弟弟呢？",
+    "py": "Gēge shì xuésheng, dìdi ne?",
+    "vi": "Anh là học sinh, còn em trai?",
+    "au": "8/sk/e90be5083e.mp3"
+   },
+   "o": [
+    {
+     "img": "xuesheng",
+     "s": {
+      "zh": "弟弟也是学生。",
+      "py": "Dìdi yě shì xuésheng.",
+      "vi": "Em trai cũng là học sinh.",
+      "au": "8/sk/a67cc342ee.mp3"
+     }
+    },
+    {
+     "img": "xiaoxuesheng",
+     "s": {
+      "zh": "弟弟也是小学生。",
+      "py": "Dìdi yě shì xiǎoxuéshēng.",
+      "vi": "Em trai cũng là học sinh tiểu học.",
+      "au": "8/sk/4f6409c8b5.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "弟弟也是＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "A 比 B 大三岁",
+    "",
+    "Hơn mấy tuổi?"
+   ],
+   "q": {
+    "zh": "你姐姐多大？",
+    "py": "Nǐ jiějie duō dà?",
+    "vi": "Chị bạn bao nhiêu tuổi?",
+    "au": "8/sk/48cd47e817.mp3"
+   },
+   "o": [
+    {
+     "img": "#1",
+     "s": {
+      "zh": "姐姐比我大一岁。",
+      "py": "Jiějie bǐ wǒ dà yī suì.",
+      "vi": "Chị lớn hơn mình 1 tuổi.",
+      "au": "8/sk/7e9f03c963.mp3"
+     }
+    },
+    {
+     "img": "#2",
+     "s": {
+      "zh": "姐姐比我大两岁。",
+      "py": "Jiějie bǐ wǒ dà liǎng suì.",
+      "vi": "Chị lớn hơn mình 2 tuổi.",
+      "au": "8/sk/b120f254e6.mp3"
+     }
+    },
+    {
+     "img": "#3",
+     "s": {
+      "zh": "姐姐比我大三岁。",
+      "py": "Jiějie bǐ wǒ dà sān suì.",
+      "vi": "Chị lớn hơn mình 3 tuổi.",
+      "au": "8/sk/85b0d9e78c.mp3"
+     }
+    },
+    {
+     "img": "#5",
+     "s": {
+      "zh": "姐姐比我大五岁。",
+      "py": "Jiějie bǐ wǒ dà wǔ suì.",
+      "vi": "Chị lớn hơn mình 5 tuổi.",
+      "au": "8/sk/1d678c15fc.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "姐姐比我大＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "A 比 B 高很多",
+    "",
+    "Hơn nhiều"
+   ],
+   "q": {
+    "zh": "谁高？",
+    "py": "Shéi gāo?",
+    "vi": "Ai cao hơn?",
+    "au": "8/sk/f05d18c812.mp3"
+   },
+   "o": [
+    {
+     "img": "8-hon3",
+     "s": {
+      "zh": "哥哥比妹妹高很多。",
+      "py": "Gēge bǐ mèimei gāo hěn duō.",
+      "vi": "Anh cao hơn em gái nhiều.",
+      "au": "8/sk/f4aa1dba06.mp3"
+     }
+    },
+    {
+     "img": "8-caohon",
+     "s": {
+      "zh": "长颈鹿比小狗高很多。",
+      "py": "Chángjǐnglù bǐ xiǎo gǒu gāo hěn duō.",
+      "vi": "Hươu cao cổ cao hơn chó con nhiều.",
+      "au": "8/sk/b109703a02.mp3"
+     }
+    },
+    {
+     "img": "7-caolun",
+     "s": {
+      "zh": "爸爸比我高很多。",
+      "py": "Bàba bǐ wǒ gāo hěn duō.",
+      "vi": "Bố cao hơn mình nhiều.",
+      "au": "8/sk/1391d189e1.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "8-bk1",
+   "o": [
+    {
+     "zh": "哥哥比姐姐高，姐姐比我高，",
+     "py": "Gēge bǐ jiějie gāo, jiějie bǐ wǒ gāo,",
+     "vi": "Anh cao hơn chị, chị cao hơn mình,",
+     "au": "8/s/2-3_57.mp3"
+    },
+    {
+     "zh": "我比弟弟、妹妹高。",
+     "py": "Wǒ bǐ dìdi, mèimei gāo.",
+     "vi": "mình cao hơn em trai, em gái.",
+     "au": "8/s/2-8_26.mp3"
+    },
+    {
+     "zh": "我们比大黄高很多。",
+     "py": "Wǒmen bǐ Dàhuáng gāo hěn duō.",
+     "vi": "Chúng mình cao hơn Đại Hoàng nhiều.",
+     "au": "8/s/2-11_30.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "8/s/2-3_57.mp3",
+    "8/s/2-8_26.mp3",
+    "8/s/2-11_30.mp3"
+   ],
+   "s": {
+    "zh": "大黄是谁？",
+    "py": "Dàhuáng shì shéi?",
+    "vi": "Đại Hoàng là ai?",
+    "au": "8/sk/aa90e1e44d.mp3"
+   },
+   "opts": [
+    "1:mao",
+    "1:gege",
+    "1:gou"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "8/s/2-3_57.mp3",
+    "8/s/2-8_26.mp3",
+    "8/s/2-11_30.mp3"
+   ],
+   "s": {
+    "zh": "他比谁高？",
+    "py": "Tā bǐ shéi gāo?",
+    "vi": "Bạn ấy cao hơn ai?",
+    "au": "8/sk/c953ab6361.mp3"
+   },
+   "opts": [
+    "8-emtrai",
+    "1:gege",
+    "1:jiejie"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "8-bk2",
+   "o": [
+    {
+     "zh": "这是苏珊，这是马丁，他们是我的好朋友。",
+     "py": "Zhè shì Sūshān, zhè shì Mǎdīng, tāmen shì wǒ de hǎo péngyou.",
+     "vi": "Đây là Susan, đây là Martin, các bạn ấy là bạn tốt của mình.",
+     "au": "8/s/2-16_58.mp3"
+    },
+    {
+     "zh": "苏珊和马丁是同学，也是小学生。",
+     "py": "Sūshān hé Mǎdīng shì tóngxué, yě shì xiǎoxuéshēng.",
+     "vi": "Susan và Martin là bạn cùng lớp, cũng là học sinh tiểu học.",
+     "au": "8/s/2-25_46.mp3"
+    },
+    {
+     "zh": "马丁比我大三岁，",
+     "py": "Mǎdīng bǐ wǒ dà sān suì,",
+     "vi": "Martin lớn hơn mình ba tuổi,",
+     "au": "8/s/2-33_03.mp3"
+    },
+    {
+     "zh": "苏珊比我大两岁。",
+     "py": "Sūshān bǐ wǒ dà liǎng suì.",
+     "vi": "Susan lớn hơn mình hai tuổi.",
+     "au": "8/s/2-36_74.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "8/s/2-16_58.mp3",
+    "8/s/2-25_46.mp3",
+    "8/s/2-33_03.mp3",
+    "8/s/2-36_74.mp3"
+   ],
+   "s": {
+    "zh": "马丁比我大几岁？",
+    "py": "Mǎdīng bǐ wǒ dà jǐ suì?",
+    "vi": "Martin lớn hơn mình mấy tuổi?",
+    "au": "8/sk/68dcc0bc9f.mp3"
+   },
+   "opts": [
+    "#2",
+    "#3",
+    "#5"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "pengyou",
+    "tongxue",
+    "ye",
+    "didi",
+    "xuesheng"
+   ],
+   "n": 5
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "他是谁？",
+      "py": "Tā shì shéi?",
+      "vi": "Bạn ấy là ai?",
+      "au": "8/sk/210fff12d1.mp3"
+     },
+     {
+      "zh": "他是我同学。",
+      "py": "Tā shì wǒ tóngxué.",
+      "vi": "Bạn ấy là bạn cùng lớp của mình.",
+      "au": "8/sk/5d15a1bf48.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你弟弟几岁？",
+      "py": "Nǐ dìdi jǐ suì?",
+      "vi": "Em trai bạn mấy tuổi?",
+      "au": "8/s/4-7_96.mp3"
+     },
+     {
+      "zh": "他三岁。",
+      "py": "Tā sān suì.",
+      "vi": "Em 3 tuổi.",
+      "au": "8/sk/3444d26ea4.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你和哥哥谁高？",
+      "py": "Nǐ hé gēge shéi gāo?",
+      "vi": "Bạn và anh ai cao hơn?",
+      "au": "8/sk/91363dafb4.mp3"
+     },
+     {
+      "zh": "哥哥比我高很多。",
+      "py": "Gēge bǐ wǒ gāo hěn duō.",
+      "vi": "Anh cao hơn mình nhiều.",
+      "au": "8/sk/8492251bf9.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "比高矮",
+    "bǐ gāo ǎi",
+    "Truyện nhỏ: So cao thấp"
+   ],
+   "o": [
+    [
+     "8-tr1",
+     {
+      "zh": "我比你高，哈哈。",
+      "py": "Wǒ bǐ nǐ gāo, hāha.",
+      "vi": "Mình cao hơn bạn, ha ha.",
+      "au": "8/s/3-5_69.mp3"
+     }
+    ],
+    [
+     "8-tr2",
+     {
+      "zh": "我比你高得多，哈哈。",
+      "py": "Wǒ bǐ nǐ gāo de duō, hāha.",
+      "vi": "Mình cao hơn bạn nhiều, ha ha.",
+      "au": "8/s/3-8_99.mp3"
+     }
+    ],
+    [
+     "8-tr3",
+     {
+      "zh": "我比你矮。",
+      "py": "Wǒ bǐ nǐ ǎi.",
+      "vi": "Mình thấp hơn bạn.",
+      "au": "8/s/3-13_29.mp3"
+     }
+    ],
+    [
+     "8-tr4",
+     {
+      "zh": "我比你矮，可是我也能做很多事。",
+      "py": "Wǒ bǐ nǐ ǎi, kěshì wǒ yě néng zuò hěn duō shì.",
+      "vi": "Mình thấp hơn bạn, nhưng mình cũng làm được nhiều việc.",
+      "au": "8/s/3-16_71.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "姐姐",
+      "比",
+      "我",
+      "大",
+      "两岁。"
+     ],
+     "s": {
+      "zh": "姐姐比我大两岁。",
+      "py": "Jiějie bǐ wǒ dà liǎng suì.",
+      "vi": "Chị lớn hơn mình hai tuổi.",
+      "au": "8/sk/b120f254e6.mp3"
+     }
+    },
+    {
+     "t": [
+      "他们",
+      "也是",
+      "小学生。"
+     ],
+     "s": {
+      "zh": "他们也是小学生。",
+      "py": "Tāmen yě shì xiǎoxuéshēng.",
+      "vi": "Các bạn ấy cũng là học sinh tiểu học.",
+      "au": "8/sk/a4e8523b28.mp3"
+     }
+    },
+    {
+     "t": [
+      "哥哥",
+      "比",
+      "弟弟",
+      "高",
+      "很多。"
+     ],
+     "s": {
+      "zh": "哥哥比弟弟高很多。",
+      "py": "Gēge bǐ dìdi gāo hěn duō.",
+      "vi": "Anh cao hơn em trai nhiều.",
+      "au": "8/sk/96ce7f4327.mp3"
+     }
+    },
+    {
+     "t": [
+      "她",
+      "是",
+      "我的",
+      "好",
+      "朋友。"
+     ],
+     "s": {
+      "zh": "她是我的好朋友。",
+      "py": "Tā shì wǒ de hǎo péngyou.",
+      "vi": "Bạn ấy là bạn tốt của mình.",
+      "au": "8/sk/4a82673c00.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "didi",
+    "pengyou",
+    "tongxue",
+    "xuesheng",
+    "ye"
+   ],
+   "n": 5,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "nghe",
+  "chem",
+  "cau",
+  "khac"
+ ],
+ "tv": [
+  "didi",
+  "meimei",
+  "pengyou",
+  "tongxue",
+  "xuesheng",
+  "ye",
+  "bi",
+  "gao",
+  "airen",
+  "sui",
+  "yeye",
+  "nainai",
+  "tianqi",
+  "juede",
+  "xiaoxuesheng",
+  "zhongxuesheng",
+  "daxuesheng"
+ ],
+ "noun": [
+  "didi",
+  "meimei",
+  "gege",
+  "jiejie",
+  "baba",
+  "mama",
+  "yeye",
+  "nainai",
+  "pengyou",
+  "xuesheng",
+  "xiaoxuesheng",
+  "daxuesheng",
+  "yisheng",
+  "chushi"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "姐姐",
+    "比",
+    "我",
+    "大",
+    "两岁。"
+   ],
+   "s": {
+    "zh": "姐姐比我大两岁。",
+    "py": "Jiějie bǐ wǒ dà liǎng suì.",
+    "vi": "Chị lớn hơn mình hai tuổi.",
+    "au": "8/sk/b120f254e6.mp3"
+   }
+  },
+  {
+   "t": [
+    "他们",
+    "也是",
+    "小学生。"
+   ],
+   "s": {
+    "zh": "他们也是小学生。",
+    "py": "Tāmen yě shì xiǎoxuéshēng.",
+    "vi": "Các bạn ấy cũng là học sinh tiểu học.",
+    "au": "8/sk/a4e8523b28.mp3"
+   }
+  },
+  {
+   "t": [
+    "哥哥",
+    "比",
+    "弟弟",
+    "高",
+    "很多。"
+   ],
+   "s": {
+    "zh": "哥哥比弟弟高很多。",
+    "py": "Gēge bǐ dìdi gāo hěn duō.",
+    "vi": "Anh cao hơn em trai nhiều.",
+    "au": "8/sk/96ce7f4327.mp3"
+   }
+  },
+  {
+   "t": [
+    "她",
+    "是",
+    "我的",
+    "好",
+    "朋友。"
+   ],
+   "s": {
+    "zh": "她是我的好朋友。",
+    "py": "Tā shì wǒ de hǎo péngyou.",
+    "vi": "Bạn ấy là bạn tốt của mình.",
+    "au": "8/sk/4a82673c00.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "有",
+    "三个",
+    "好",
+    "朋友。"
+   ],
+   "s": {
+    "zh": "我有三个好朋友。",
+    "py": "Wǒ yǒu sān ge hǎo péngyou.",
+    "vi": "Mình có ba người bạn tốt.",
+    "au": "8/sk/a1692b801d.mp3"
+   }
+  },
+  {
+   "t": [
+    "我的",
+    "同学",
+    "会",
+    "说",
+    "汉语。"
+   ],
+   "s": {
+    "zh": "我的同学会说汉语。",
+    "py": "Wǒ de tóngxué huì shuō Hànyǔ.",
+    "vi": "Bạn cùng lớp của mình biết nói tiếng Trung.",
+    "au": "8/sk/3f93b70c74.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "didi",
+    "meimei",
+    "gege",
+    "hua"
+   ],
+   3
+  ],
+  [
+   [
+    "xuesheng",
+    "laoshi",
+    "yisheng",
+    "naicha"
+   ],
+   3
+  ],
+  [
+   [
+    "gao",
+    "da",
+    "didi",
+    "airen"
+   ],
+   2
+  ],
+  [
+   [
+    "yeye",
+    "xiayu",
+    "nainai",
+    "baba"
+   ],
+   1
+  ],
+  [
+   [
+    "pengyou",
+    "tongxue",
+    "xuesheng",
+    "leng"
+   ],
+   3
+  ]
+ ],
+ "viet": [
+  "友",
+  "同",
+  "也"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "学生",
+    "py": "xuésheng",
+    "vi": "học sinh",
+    "au": "8/sk/53e481552e.mp3"
+   },
+   "img": "8-hocsinh",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "朋友",
+    "py": "péngyou",
+    "vi": "bạn bè",
+    "au": "8/sk/e3e378c2b6.mp3"
+   },
+   "img": "8-ba",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "长颈鹿比小狗高很多。",
+    "py": "Chángjǐnglù bǐ xiǎo gǒu gāo hěn duō.",
+    "vi": "Hươu cao cổ cao hơn chó con nhiều.",
+    "au": "8/sk/b109703a02.mp3"
+   },
+   "img": "8-caohon",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我也喜欢吃苹果。",
+    "py": "Wǒ yě xǐhuan chī píngguǒ.",
+    "vi": "Mình cũng thích ăn táo.",
+    "au": "8/sk/a564c681e6.mp3"
+   },
+   "img": "8-hon3",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "他是谁？\n他是我爷爷。",
+    "py": "Tā shì shéi?\nTā shì wǒ yéye.",
+    "vi": "Ông ấy là ai?\nLà ông nội mình.",
+    "au": "8/sk/8037289fee.mp3"
+   },
+   "opts": [
+    "8-ba",
+    "8-ong",
+    "1:baba"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你哥哥是学生吗？\n他是大学生。",
+    "py": "Nǐ gēge shì xuésheng ma?\nTā shì dàxuéshēng.",
+    "vi": "Anh bạn là học sinh à?\nAnh mình là sinh viên.",
+    "au": "8/sk/bafc84f0d4.mp3"
+   },
+   "opts": [
+    "8-sinhvien",
+    "8-tieuhoc",
+    "5-bacsi"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你姐姐比你大几岁？\n大五岁。",
+    "py": "Nǐ jiějie bǐ nǐ dà jǐ suì?\nDà wǔ suì.",
+    "vi": "Chị bạn lớn hơn bạn mấy tuổi?\n5 tuổi.",
+    "au": "8/sk/2515f112bc.mp3"
+   },
+   "opts": [
+    "#4",
+    "#3",
+    "#5"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你家有小狗吗？\n没有，我家有小猫。",
+    "py": "Nǐ jiā yǒu xiǎo gǒu ma?\nMéiyǒu, wǒ jiā yǒu xiǎo māo.",
+    "vi": "Nhà bạn có chó con không?\nKhông, nhà mình có mèo con.",
+    "au": "8/sk/7be907a9f9.mp3"
+   },
+   "opts": [
+    "1:gou",
+    "1:mao",
+    "1:yu"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "哥哥比姐姐高，姐姐比我高，",
+    "py": "Gēge bǐ jiějie gāo, jiějie bǐ wǒ gāo,",
+    "vi": "Anh cao hơn chị, chị cao hơn mình,",
+    "au": "8/s/2-3_57.mp3"
+   },
+   "img": "8-bk1"
+  },
+  {
+   "s": {
+    "zh": "我们比大黄高很多。",
+    "py": "Wǒmen bǐ Dàhuáng gāo hěn duō.",
+    "vi": "Chúng mình cao hơn Đại Hoàng nhiều.",
+    "au": "8/s/2-11_30.mp3"
+   },
+   "img": "8-caohon"
+  },
+  {
+   "s": {
+    "zh": "我们两个人是好朋友。",
+    "py": "Wǒmen liǎng ge rén shì hǎo péngyou.",
+    "vi": "Hai chúng mình là bạn tốt.",
+    "au": "8/s/4-18_08.mp3"
+   },
+   "img": "8-ban"
+  },
+  {
+   "s": {
+    "zh": "苏珊和马丁是同学，也是小学生。",
+    "py": "Sūshān hé Mǎdīng shì tóngxué, yě shì xiǎoxuéshēng.",
+    "vi": "Susan và Martin là bạn cùng lớp, cũng là học sinh tiểu học.",
+    "au": "8/s/2-25_46.mp3"
+   },
+   "img": "8-cunglop"
+  },
+  {
+   "s": {
+    "zh": "马丁比我大三岁，",
+    "py": "Mǎdīng bǐ wǒ dà sān suì,",
+    "vi": "Martin lớn hơn mình ba tuổi,",
+    "au": "8/s/2-33_03.mp3"
+   },
+   "img": "#3"
+  },
+  {
+   "s": {
+    "zh": "苏珊比我大两岁。",
+    "py": "Sūshān bǐ wǒ dà liǎng suì.",
+    "vi": "Susan lớn hơn mình hai tuổi.",
+    "au": "8/s/2-36_74.mp3"
+   },
+   "img": "#2"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "你是学生吗？",
+    "py": "Nǐ shì xuésheng ma?",
+    "vi": "Bạn là học sinh à?",
+    "au": "8/sk/0d1faa4718.mp3"
+   },
+   "a": {
+    "zh": "是，我是小学生。",
+    "py": "Shì, wǒ shì xiǎoxuéshēng.",
+    "vi": "Đúng, mình là học sinh tiểu học.",
+    "au": "8/sk/1e1cab6d11.mp3"
+   },
+   "keys": "是",
+   "img": "8-hocsinh"
+  },
+  {
+   "q": {
+    "zh": "你有几个好朋友？",
+    "py": "Nǐ yǒu jǐ ge hǎo péngyou?",
+    "vi": "Bạn có mấy người bạn tốt?",
+    "au": "8/sk/c9b4fa1460.mp3"
+   },
+   "a": {
+    "zh": "我有三个好朋友。",
+    "py": "Wǒ yǒu sān ge hǎo péngyou.",
+    "vi": "Mình có ba người bạn tốt.",
+    "au": "8/sk/ddc363a06e.mp3"
+   },
+   "keys": "个|朋友",
+   "img": "8-ban"
+  },
+  {
+   "q": {
+    "zh": "你和妈妈谁高？",
+    "py": "Nǐ hé māma shéi gāo?",
+    "vi": "Con và mẹ ai cao hơn?",
+    "au": "8/sk/ad4eae6460.mp3"
+   },
+   "a": {
+    "zh": "妈妈比我高。",
+    "py": "Māma bǐ wǒ gāo.",
+    "vi": "Mẹ cao hơn mình.",
+    "au": "8/sk/dc0cd349b4.mp3"
+   },
+   "keys": "高",
+   "img": "8-hon3"
+  },
+  {
+   "q": {
+    "zh": "你有弟弟吗？",
+    "py": "Nǐ yǒu dìdi ma?",
+    "vi": "Bạn có em trai không?",
+    "au": "8/sk/c69098d69e.mp3"
+   },
+   "a": {
+    "zh": "有，我有一个弟弟。",
+    "py": "Yǒu, wǒ yǒu yí ge dìdi.",
+    "vi": "Có, mình có một em trai.",
+    "au": "8/sk/7eb2505fa5.mp3"
+   },
+   "keys": "有",
+   "img": "8-emtrai"
+  },
+  {
+   "q": {
+    "zh": "你弟弟几岁？",
+    "py": "Nǐ dìdi jǐ suì?",
+    "vi": "Em trai bạn mấy tuổi?",
+    "au": "8/s/4-7_96.mp3"
+   },
+   "a": {
+    "zh": "他比我小两岁。",
+    "py": "Tā bǐ wǒ xiǎo liǎng suì.",
+    "vi": "Em nhỏ hơn mình hai tuổi.",
+    "au": "8/sk/5f93ea3e7d.mp3"
+   },
+   "keys": "岁",
+   "img": "8-emtrai"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你弟弟几岁？",
+      "py": "Nǐ dìdi jǐ suì?",
+      "vi": "Em trai bạn mấy tuổi?",
+      "au": "8/s/4-7_96.mp3"
+     },
+     "opts": [
+      "8-tA",
+      "8-tB",
+      "8-tC",
+      "8-tD"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "这儿有四个学生。",
+      "py": "Zhèr yǒu sì ge xuésheng.",
+      "vi": "Ở đây có bốn học sinh.",
+      "au": "8/s/4-13_44.mp3"
+     },
+     "opts": [
+      "8-tA",
+      "8-tB",
+      "8-tC",
+      "8-tD"
+     ],
+     "ok": 3
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "我们两个人是好朋友。",
+      "py": "Wǒmen liǎng ge rén shì hǎo péngyou.",
+      "vi": "Hai chúng mình là bạn tốt.",
+      "au": "8/s/4-18_08.mp3"
+     },
+     "opts": [
+      "8-tA",
+      "8-tB",
+      "8-tC",
+      "8-tD"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "我的个子比你高。",
+      "py": "Wǒ de gèzi bǐ nǐ gāo.",
+      "vi": "Mình cao hơn bạn.",
+      "au": "8/s/4-24_30.mp3"
+     },
+     "opts": [
+      "8-tA",
+      "8-tB",
+      "8-tC",
+      "8-tD"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "这是我奶奶，她七十岁。",
+      "py": "Zhè shì wǒ nǎinai, tā qīshí suì.",
+      "vi": "Đây là bà nội mình, bà 70 tuổi.",
+      "au": "8/sk/4dab8d8f52.mp3"
+     },
+     "opts": [
+      "8-ba",
+      "8-ong",
+      "1:mama"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你同学比你高吗？\n她比我矮。",
+      "py": "Nǐ tóngxué bǐ nǐ gāo ma?\nTā bǐ wǒ ǎi.",
+      "vi": "Bạn cùng lớp có cao hơn bạn không?\nBạn ấy thấp hơn mình.",
+      "au": "8/sk/93ca63e2ec.mp3"
+     },
+     "opts": [
+      "8-caohon",
+      "8-xeptuoi",
+      "8-hon3"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你爸爸是老师吗？\n不是，他是医生。",
+      "py": "Nǐ bàba shì lǎoshī ma?\nBú shì, tā shì yīshēng.",
+      "vi": "Bố bạn là thầy giáo à?\nKhông, bố mình là bác sĩ.",
+      "au": "8/sk/66285c2592.mp3"
+     },
+     "opts": [
+      "5-daubep",
+      "5-bacsi",
+      "8-sinhvien"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "弟弟",
+      "py": "dìdi",
+      "vi": "em trai"
+     },
+     "img": "8-emtrai",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "也",
+      "py": "yě",
+      "vi": "cũng"
+     },
+     "img": "8-ong",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "哥哥比妹妹高很多。",
+      "py": "Gēge bǐ mèimei gāo hěn duō.",
+      "vi": "Anh cao hơn em gái nhiều."
+     },
+     "img": "7-caolun",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "爸爸比我高很多。",
+      "py": "Bàba bǐ wǒ gāo hěn duō.",
+      "vi": "Bố cao hơn mình nhiều."
+     },
+     "img": "7-caolun",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn tranh",
+   "vi": "doctranh",
+   "items": [
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "这个人是谁？\n她是妈妈的一个好朋友。",
+      "py": "Zhège rén shì shéi?\nTā shì māma de yí ge hǎo péngyou.",
+      "vi": "Người này là ai?\nCô ấy là bạn tốt của mẹ."
+     },
+     "opts": [
+      "8-dA",
+      "8-dB",
+      "8-dC",
+      "8-dD"
+     ],
+     "ok": 3
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "你认识她吗？\n她是我同学。",
+      "py": "Nǐ rènshi tā ma?\nTā shì wǒ tóngxué.",
+      "vi": "Bạn quen bạn ấy không?\nBạn ấy là bạn cùng lớp của mình."
+     },
+     "opts": [
+      "8-dA",
+      "8-dB",
+      "8-dC",
+      "8-dD"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "你弟弟多大？\n七岁，他比我小两岁。",
+      "py": "Nǐ dìdi duō dà?\nQī suì, tā bǐ wǒ xiǎo liǎng suì.",
+      "vi": "Em trai bạn mấy tuổi?\n7 tuổi, em nhỏ hơn mình hai tuổi."
+     },
+     "opts": [
+      "8-dA",
+      "8-dB",
+      "8-dC",
+      "8-dD"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "你们谁高？\n他比我高很多。",
+      "py": "Nǐmen shéi gāo?\nTā bǐ wǒ gāo hěn duō.",
+      "vi": "Hai bạn ai cao hơn?\nBạn ấy cao hơn mình nhiều."
+     },
+     "opts": [
+      "8-dA",
+      "8-dB",
+      "8-dC",
+      "8-dD"
+     ],
+     "ok": 2
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "dapnhanh",
+   "lohinh"
+  ],
+  "hop": [
+   {
+    "k": "So sánh",
+    "img": "8-caohon",
+    "q": "长颈鹿和小狗谁高？",
+    "qp": "Chángjǐnglù hé xiǎo gǒu shéi gāo?",
+    "a": "长颈鹿比小狗高很多。",
+    "ap": "Chángjǐnglù bǐ xiǎo gǒu gāo hěn duō."
+   },
+   {
+    "k": "Làm động tác",
+    "q": "请两个同学比一比，谁高？",
+    "qp": "Qǐng liǎng ge tóngxué bǐ yi bǐ, shéi gāo?",
+    "a": "Hai bạn đứng cạnh nhau",
+    "ap": "rồi nói: …比…高"
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "q": "Chị lớn hơn mình hai tuổi.",
+    "a": "姐姐比我大两岁。",
+    "ap": "Jiějie bǐ wǒ dà liǎng suì."
+   },
+   {
+    "k": "Ôn Bài 7",
+    "img": "7-tuyet",
+    "q": "今天天气怎么样？",
+    "qp": "Jīntiān tiānqì zěnmeyàng?",
+    "a": "今天下雪，很冷。",
+    "ap": "Jīntiān xià xuě, hěn lěng."
+   }
+  ],
+  "matthan": {
+   "w": [
+    "mao",
+    "gou",
+    "yu",
+    "niao"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 2 – Bài 8 và Bài test 8, quay video giới thiệu một người bạn tốt (mấy tuổi, ai cao hơn) rồi nộp lên Google Classroom."
+}
