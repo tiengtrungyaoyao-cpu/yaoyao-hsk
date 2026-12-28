@@ -45,6 +45,8 @@ def doan(n):
 
 def de_thi(key, title, phut):
     """đề thử HSK cấp 1 (3.0): nghe 4 phần, đọc 4 phần, mỗi phần 5 câu"""
+    if key in ('r2', 'kt'):   # đề thi thử của cô (28/12/2026), y nguyên
+        from de_thi_hsk1 import khoa_cu; return khoa_cu(key)
     D = DE[key]; N1 = [('h', x) for x in D]
     A = lambda s, t: [L(s, t)]
     nghe1 = [ltf(w, a) for w, a in D['ltf']]

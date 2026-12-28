@@ -30,7 +30,7 @@ Mẫu xem ở Bài 5 web 瑶瑶书院. Hàm dựng sẵn ở `tools/hsk2_khung.p
 - Trước quy tắc có chỗ học viên hay sai → thêm slide một câu to để hỏi (`dung_khong`, vd. 他比我很高。), không ghi đáp án.
 - Từ vựng mở rộng LUÔN có ảnh minh họa (`ext_cards`); slide văn hóa trang trí kiểu Trung Quốc (`con_so`). `phuong_huong` = bảng tổng kết vị trí, phương hướng.
 - Bài 8: 比较句 (1) gồm 比 · 没有 (so sánh kém) · 吗？; ảnh phim và con số đang là hình tự thiết kế, cô gửi ảnh thật thì lưu `tools/anh-mo-rong/phim|con-so/` rồi chạy `anh_hsk2_bai8.py` + dung_slides + bai_noi.
-- Đề thử HSK 1 ở r1, r2, kt do Claude TỰ SOẠN theo dạng đề (nghe 20, đọc 20), không phải đề của cô; cô có sẵn Đề 1, Đề 2 kèm mp3 + đáp án trong `HSK1/ĐỀ THI THỬ HSK1 MỚI…` → đã hỏi cô có muốn thay không.
+- **Khoa Cử r2 = Đề 1, kt = Đề 2 của cô** (中文水平考试 HSK（一级）全真模拟题 1–2 trong `HSK1/ĐỀ THI THỬ HSK1 MỚI…`; cô chốt 28/12/2026): y nguyên câu, tranh, băng nghe. `tools/de_thi_hsk1.py <thư mục có d1.pdf, d1.mp3, seg1.json…>` cắt tranh + âm và ghi skills-r2/kt; `on_tap_hsk1.py` tự lấy. Tệp “(ĐA)” chỉ có lời nghe → đáp án do Claude giải. Khoa Cử r1 vẫn là đề tự soạn; cô sẽ gửi thêm đề. skills.js (hai web): `lpic` nhận 6 ảnh, `doc:1` = đọc câu chọn ảnh.
 
 ## Chốt riêng cho web HSK (10/12/2026)
 - Tên: **瑶瑶仙门 · YAOYAO HSK**. Repo `tiengtrungyaoyao-cpu/yaoyao-hsk`, nhánh `main`.
