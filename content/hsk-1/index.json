@@ -177,6 +177,10 @@
   "15": {
    "title": "大兴机场见！ · Hẹn gặp ở sân bay Đại Hưng!",
    "file": "15.json"
+  },
+  "r3": {
+   "title": "语法总结 · Tổng hợp ngữ pháp HSK 1",
+   "file": "r3.json"
   }
  },
  "tests": [

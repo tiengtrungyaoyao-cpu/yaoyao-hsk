@@ -235,3 +235,11 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - `#tui-tong-hop` = Tổng hợp từ vựng: mỗi từ kèm câu ví dụ của `camNang.vocab` (cột 4) + ô gõ lại câu, so chữ ngay, lưu `S.go[từ]`; có nút Ẩn câu mẫu. Bài mới chỉ cần `camNang.vocab` đủ câu ví dụ là tự có.
 - `#tui-ngu-phap` = tra ngữ pháp cả cuốn, tự gom từ `camNang.gram`.
 - Buổi `r3` 语法总结 (HSK 1, HSK 2; `NP_HALLS` = Giảng Đường, Lôi Đài, Du Nghệ) = Tổng hợp ngữ pháp dạng bài giảng như r4 web Boya.
+- r3 dựng bằng `python3 tools/dung_slides_r3.py hsk-1|hsk-2` (hàm chép từ `dung_slides_r4.py` Boya; nội dung + dữ liệu Lôi Đài ở `tools/ngu_phap_hsk1.py`, `ngu_phap_hsk2.py`; ghi slides-r3.json, r3.json, index.json). HSK 1: 52 slide, HSK 2: 45 slide, không phiên âm, ví dụ chỉ chữ Hán. **HSK 2 Bài 8–15 soạn theo TÊN điểm ở mục lục, CHƯA đối chiếu sách**: câu so sánh ghi nhãn chung "Bài 8–13", chưa có “有”字句(2) Bài 15 → khi có sách thì sửa.
+- Máy cô: chế độ tự động đã chặn xin quyền thư mục `HSK 3.0` (28/12/2026) → cần cô tự bấm Add folder.
+
+## Còn thiếu trên web (rà 28/12/2026)
+- HSK 1: p1–p4 (phát âm, chữ Hán), x1–x5 (Tổng kết), r1, r2 (Ôn tập), kt (Thi cuối khóa). Bài 1–15, r3, test 1–3 đã có.
+- HSK 2: Bài 8–15, x3–x5, r1, r2, kt, test 2–3. Đã có Bài 1–7, x1, x2, r3, test 1.
+- HSK 3: Bài 2–18, x1–x6, r1, r2, kt; Bài 1 còn thiếu BTVN (chờ SBT).
+- YCT 1: Bài 1–10 (đang có Ôn tập và Bài 11).

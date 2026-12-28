@@ -160,6 +160,10 @@
   "x2": {
    "title": "学习小结二 · Tổng kết 2 · Bài 4–6",
    "file": "x2.json"
+  },
+  "r3": {
+   "title": "语法总结 · Tổng hợp ngữ pháp HSK 2",
+   "file": "r3.json"
   }
  },
  "tests": [
