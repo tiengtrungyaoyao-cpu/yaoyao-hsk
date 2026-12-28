@@ -326,26 +326,22 @@ function thi(){const Q=D.thi.flatMap(p=>p.items.map(x=>({...x,g:p.vi,part:p.t}))
  const img=q=>q.k==='pic'?q.opts[q.ok]:q.img,ans=q=>q.k==='fill'?q.opts[q.ok][0]:q.k==='pic'?'Tranh bên cạnh':q.ok?'Đúng':'Sai';
  finish(b,'thi',pt>=90?3:pt>=70?2:1,()=>thi(),`<h2 style="margin-top:22px">${pt} điểm · đúng ${f}/${n} câu</h2><p>${parts.join('<br>')}</p>${bad.length?`<b>Con xem lại các câu này nhé</b><div class="rev">${bad.map(([q])=>`<div><span class="ph">${img(q)?pic(img(q)):''}</span><span><span class="zh">${esc(q.s.zh).replace('\n',' ')}</span><br><span class="py">${esc(q.s.py).replace('\n',' ')}</span><br>Đáp án: <span class="zh">${ans(q)}</span></span></div>`).join('')}</div>`:''}`);$('[data-a]',b).textContent='Làm lại'})}
 /* ---------- nói: trình duyệt nghe giúp; máy không có thì ghi âm để nghe lại ---------- */
-const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let REC=null;
-const DG={0:'零',1:'一',2:'二',3:'三',4:'四',5:'五',6:'六',7:'七',8:'八',9:'九',10:'十'},norm=t=>t.replace(/10|\d/g,m=>DG[m]).replace(/[她它]/g,'他').replace(/[^\u4e00-\u9fff]/g,'');
-const lcs=(a,b)=>{const m=Array(b.length+1).fill(0);for(const c of a){let p=0;for(let j=1;j<=b.length;j++){const t=m[j];m[j]=c===b[j-1]?p+1:Math.max(m[j],m[j-1]);p=t}}return m[b.length]};
-function hear(btn,cb){if(REC){REC();return}let over=0,got=[],q;if(AU)AU.pause();btn.classList.add('on');
- if(!SR){let mr;REC=()=>{if(mr&&mr.state==='recording')mr.stop();else{REC=null;btn.classList.remove('on')}};
-  (navigator.mediaDevices?navigator.mediaDevices.getUserMedia({audio:true}):Promise.reject()).then(s=>{const c=[];mr=new MediaRecorder(s);mr.ondataavailable=e=>c.push(e.data);mr.onstop=()=>{s.getTracks().forEach(t=>t.stop());REC=null;btn.classList.remove('on');cb({url:URL.createObjectURL(new Blob(c,{type:mr.mimeType}))})};mr.start();setTimeout(()=>mr.state==='recording'&&mr.stop(),15000)}).catch(()=>{REC=null;btn.classList.remove('on');cb({err:'Con nhờ bố mẹ cho phép dùng micro nhé.'})});return}
- const r=new SR();r.lang='zh-CN';r.interimResults=true;r.maxAlternatives=3;r.continuous=!/iP(hone|ad)|Macintosh/.test(navigator.userAgent);
- const stop=x=>{if(over)return;over=1;clearTimeout(q);clearTimeout(to);REC=null;btn.classList.remove('on');try{r.abort()}catch(e){}if(x!==true)cb(got.length?{alts:got}:{err:x||'Cô chưa nghe thấy. Con nói to hơn nhé.'})};
- let to=setTimeout(()=>stop(),18000);REC=c=>{if(c===true)return stop(true);try{r.stop()}catch(e){}setTimeout(stop,1300)};
- r.onresult=e=>{const R=[...e.results],best=R.map(x=>x[0].transcript).join('');got=[best,...R.flatMap((x,i)=>[...x].slice(1).map(a=>R.map((y,j)=>j===i?a.transcript:y[0].transcript).join('')))];clearTimeout(q);q=setTimeout(stop,2200)};
- r.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed')stop('Con nhờ bố mẹ cho phép dùng micro nhé.');else if(e.error==='network')stop('Mạng đang yếu, con thử lại nhé.')};r.onend=()=>stop();try{r.start()}catch(e){stop('Micro đang bận, con thử lại nhé.')}}
+const PA=window.YaoPhatAm,VOICE=!!(PA&&PA.can());let REC=null;
+/* chấm phát âm bằng phatam.js: nghe từng âm, từng thanh trên máy bé, không gửi giọng đi đâu */
+const MICE={mic:'Con nhờ bố mẹ cho phép dùng micro nhé.',none:'Máy này không có micro.',busy:'Micro đang bận, con thử lại nhé.',tai:'Mạng đang yếu, con thử lại nhé.'};
+function hear(btn,cb,tg){if(REC){REC();return}if(AU)AU.pause();if(!VOICE){cb({err:'Con nhờ bố mẹ mở trang này bằng '+(/iP(hone|ad)|Macintosh/.test(navigator.userAgent)?'Safari':'Chrome')+' để dùng micro nhé.'});return}
+ btn.classList.add('on');const r=PA.record({limit:12000,quiet:1.5});REC=c=>{c===true?r.cancel():r.stop()};PA.load().catch(()=>{});
+ r.done.then(async v=>{REC=null;btn.classList.remove('on');if(!v)return;if(!v.voice){cb({err:'Cô chưa nghe thấy. Con nói to hơn nhé.'});return}
+  btn.disabled=true;cb({wait:PA.ready()?'Cô đang chấm…':'Cô đang chuẩn bị, con chờ một chút nhé…'});try{const M=await PA.loadMap(DIR+'phat-am.json');await PA.load();await wait(30);cb({r:await PA.judge(v.x,tg,M),url:v.url})}catch(e){cb({err:MICE.tai})}btn.disabled=false}).catch(e=>{REC=null;btn.classList.remove('on');cb({err:MICE[PA.errMsg(e)]||MICE.mic})})}
 function speak(title,key,Q,v){const b=stage(title,PYV);wirePV();let i=0;const sc=[];
  const draw=async()=>{if(i>=Q.length)return finish(b,key,Math.max(1,Math.round(sc.reduce((a,x)=>a+(x||0),0)/Q.length)),()=>speak(title,key,Q,v));const x=Q[i],s=x.q||x.a;
   b.innerHTML=`<div class="qz">${prog(i,Q.length)}${x.img?`<div class="one" style="height:clamp(120px,26vh,230px)">${pic(x.img)}</div>`:''}<div class="rd">${txt(s)}</div>${x.q?`<div data-m><button class="btn w" type="button" data-mau>Xem câu mẫu</button></div>`:''}<div class="sayb"><button class="spk sm" type="button" data-s aria-label="Nghe">${SPK}</button><button class="mic" type="button" data-mic aria-label="Bấm rồi nói">${MIC}</button></div><div class="fbk" aria-live="polite">Bấm mic rồi nói</div><button class="btn" type="button" data-nx>Câu tiếp</button></div>`;
   const fk=$('.fbk',b);$('[data-s]',b).onclick=()=>play(s.au);$('[data-nx]',b).onclick=()=>{if(REC)REC(true);run++;i++;draw()};
   if(x.q)$('[data-mau]',b).onclick=()=>{$('[data-m]',b).innerHTML=`<div class="rd" style="background:var(--pinkbg)">${txt(x.a)}</div>`;play(x.a.au)};
   $('[data-mic]',b).onclick=e=>{fk.textContent='Cô đang nghe con nói…';hear(e.currentTarget,o=>{if(!fk.isConnected)return;if(o.err){fk.textContent=o.err;return}
-   if(o.url){sc[i]=Math.max(sc[i]||0,2);fk.innerHTML='Con nghe lại giọng mình nhé: <audio controls src="'+o.url+'"></audio>';return}
-   let n;if(x.q){const t=o.alts.map(norm),re=new RegExp(x.keys);n=t.some(a=>re.test(a)&&a.length>=3)?3:t.some(a=>re.test(a)||a.length>=3)?2:1}else{const T=norm(x.a.zh),r=Math.max(...o.alts.map(a=>lcs(norm(a),T)/T.length));n=r>=.8?3:r>=.5?2:1}
-   sc[i]=Math.max(sc[i]||0,n);n>1?ding():bup();fk.innerHTML=`${stars(n)}<br>Cô nghe được: <span class="zh" style="font-size:24px">${esc(o.alts[0])}</span>`;if(S.vi)vi(n>1?'gioi':'thulai')})};
+   if(o.wait){fk.textContent=o.wait;return}
+   const R=o.r,n=R.sc>=.85?3:R.sc>=.6?2:1;
+   sc[i]=Math.max(sc[i]||0,n);n>1?ding():bup();fk.innerHTML=`${stars(n)} <b>${Math.round(R.sc*100)}%</b><br><span class="zh" style="font-size:30px">${R.m.map(([c,v])=>`<span style="color:${v===0?'#d5322a':v>0?'#1f8a5b':'inherit'}">${esc(c)}</span>`).join('')}</span> <button class="btn w" type="button" data-nl>Nghe giọng con</button>`;{const nl=$('[data-nl]',fk);if(nl)nl.onclick=()=>new Audio(o.url).play()}if(S.vi)vi(n>1?'gioi':'thulai')},x.q?{kind:'free',acc:[x.a.zh],keys:x.keys?[String(x.keys).split('|')]:[]}:{kind:'say',acc:[x.a.zh]})};
   const r=run;if(!i)await vi(v);if(r===run&&fk.isConnected)play(s.au)};draw()}
 /* ---------- khởi động ---------- */
 app.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=$('button',f);b.disabled=true;

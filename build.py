@@ -32,18 +32,20 @@ stamp=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7)))
 build=stamp.strftime('%d/%m %H:%M')+' · '+ref
 p=os.path.join(dist,'index.html');html=open(p,encoding='utf-8').read().replace('__BUILD__',build)
 # chống trình duyệt giữ bản cũ: gắn mã phiên bản vào tệp js/css
-for f in ['presenter.js','games.js','skills.js','games.css','skills.css','play.js','play.css']:
+for f in ['presenter.js','games.js','phatam.js','skills.js','games.css','skills.css','play.js','play.css']:
     html=html.replace('"'+f+'"','"'+f+'?v='+(ref or 'x')+stamp.strftime('%m%d%H%M')+'"')
 open(p,'w',encoding='utf-8').write(html)
 for d in ['img','h','m','icons','content','fonts','g','lib']: shutil.copytree(os.path.join(root,d),os.path.join(dist,d))
-for f in ['supabase.js','manifest.webmanifest','presenter.js','games.js','games.css','skills.js','skills.css','play.js','play.css']: shutil.copy(os.path.join(root,f),dist)
+for f in ['supabase.js','manifest.webmanifest','phatam.js','presenter.js','games.js','games.css','skills.js','skills.css','play.js','play.css']: shutil.copy(os.path.join(root,f),dist)
 # khu YCT Thiếu nhi (trang riêng yct.html)
 for f in ['yct.css','yct.js']: shutil.copy(os.path.join(root,f),dist)
 y=open(os.path.join(root,'yct.html'),encoding='utf-8').read().replace('__BUILD__',build)
-for f in ['yct.css','yct.js']: y=y.replace('"'+f+'"','"'+f+'?v='+(ref or 'x')+stamp.strftime('%m%d%H%M')+'"')
+for f in ['yct.css','yct.js','phatam.js']: y=y.replace('"'+f+'"','"'+f+'?v='+(ref or 'x')+stamp.strftime('%m%d%H%M')+'"')
 open(os.path.join(dist,'yct.html'),'w',encoding='utf-8').write(y)
 # tiêu đề cache cho Cloudflare Pages
-open(os.path.join(dist,'_headers'),'w').write('''/index.html
+open(os.path.join(dist,'_headers'),'w').write('''/lib/phatam/*
+  Cache-Control: public, max-age=2592000
+/index.html
   Cache-Control: no-cache
 /yct*
   Cache-Control: no-cache

@@ -8,7 +8,8 @@ const DATA={},LOADING={};
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const SKH=['van-thanh','luan-dao','tang-thu','han-mac','luyen-cong','on-co','khoa-cu'];
 const CJK=/[\u3400-\u9fff]/;
-const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+/* Chấm nói bằng phatam.js (28/12/2026): nghe từng âm, từng thanh ngay trên máy, không dùng bộ nghe của trình duyệt */
+const PA=window.YaoPhatAm,VOICE=!!(PA&&PA.can()),INAPP=/Zalo|FBAN|FBAV|FB_IAB|Instagram|Line\/|MicroMessenger|TikTok|musical_ly/i.test(navigator.userAgent);
 const CAN_REC=!!(navigator.mediaDevices&&window.MediaRecorder);
 let PY=true,SLOW=false,VI={};
 try{PY=localStorage.getItem('yy-sk-py')!=='0'}catch(e){}
@@ -44,16 +45,6 @@ const bump=(x,hi)=>x>=hi?1:Math.round(x*100)/100;
 function typedScore(it,v){const ks=it.keys&&it.keys.length?keyScore(v,it.keys,it.forbid):0;
  const acc=[].concat(it.acc||[],it.model||[]);const ss=acc.length?Math.max(...acc.map(a=>bump(sim(v,a),.92))):0;
  if(it.forbid&&it.forbid.some(f=>norm(v).includes(norm(f))))return 0;return Math.round(Math.max(ks,ss)*100)/100}
-function speechScore(it,heard){const hs=[].concat(heard).filter(Boolean);if(!hs.length)return 0;let best=0;
- hs.forEach(h=>{let s=0;
-  if(it.type==='say')s=bump(sim(h,it.zh),.88);
-  else if(it.type==='passage-line')s=bump(sim(h,it.t),.85);
-  else if(it.type==='ask')s=bump(Math.max(0,...(it.acc||[it.model]).map(a=>sim(h,a))),.8);
-  else if(it.type==='chat'){if(it.prefix&&it.prefix.some(p=>norm(h).startsWith(norm(p))&&norm(h).length>norm(p).length))s=1;
-   else s=bump(Math.max(0,...(it.acc||[it.model]).map(a=>sim(h,a))),.8)}
-  else if(it.type==='picsay')s=Math.max(keyScore(h,it.keys),bump(sim(h,it.model),.8));
-  best=Math.max(best,s)});return best}
-
 /* ---------- đơn vị chấm của từng câu ---------- */
 function units(it,id){switch(it.type){
  case 'lfill':return it.tts.map((l,g)=>l.gap?id+'-'+g:null).filter(Boolean);
@@ -95,19 +86,17 @@ const mic=(id,label,big)=>big?`<button type="button" class="sk-mic big" data-sk-
 /* Luyện nói kiểu mới (cô duyệt 10/12/2026): câu mẫu tô màu từng chữ, sao 1–3, Giọng mẫu / Giọng em, Nói lại, Câu tiếp.
    Giọng em chỉ giữ trong máy (không lưu lên máy chủ); ghi song song chỉ trên máy tính vì điện thoại dễ tranh micro với bộ nhận giọng. */
 const MINE={};
-const starN=sc=>sc>=.9?3:sc>=.7?2:sc>0?1:0;
-const STARMSG=['Chưa nghe rõ, em nghe mẫu rồi nói lại nhé.','Cố thêm chút nữa: nghe mẫu rồi nói lại nhé.','Tốt lắm! Chữ đỏ: bấm vào để nghe rồi đọc lại.','Tuyệt vời! 太棒了！'];
-const stars=(sc,cap)=>{const k=Math.min(starN(sc),cap?2:3);return `<div class="sk-stars" role="img" aria-label="${k} sao">${[0,1,2].map(i=>`<span class="${i<k?'on':''}">★</span>`).join('')}</div><div class="sk-smsg">${STARMSG[k]}</div>`};
-function marks(t,h){const T=[...String(t||'')],H=[...norm(h)],idx=[],tn=[];T.forEach((c,i)=>{const x=norm(c);if(x){idx.push(i);tn.push(x)}});
- const m=tn.length,n=H.length,D=Array.from({length:m+1},()=>new Array(n+1).fill(0));
- for(let i=m-1;i>=0;i--)for(let j=n-1;j>=0;j--)D[i][j]=tn[i]===H[j]?D[i+1][j+1]+1:Math.max(D[i+1][j],D[i][j+1]);
- const ok=new Set();let i=0,j=0;while(i<m&&j<n){if(tn[i]===H[j]){ok.add(idx[i]);i++;j++}else if(D[i+1][j]>=D[i][j+1])i++;else j++}
- return T.map((c,k)=>!norm(c)?`<span class="ch p">${esc(c)}</span>`:ok.has(k)?`<span class="ch ok">${esc(c)}</span>`:`<button type="button" class="ch no" data-sk-say="${esc(c)}" aria-label="Nghe chữ ${esc(c)}">${esc(c)}</button>`).join('')}
-const spoke=(a,t)=>!a?'':`<div class="sk-res">${stars(a.sc,t&&a.heard!=null&&/class="ch no"/.test(marks(t,a.heard)))}${a.self!=null&&a.rec?`<audio controls src="${esc(a.rec)}"></audio>`:''}</div>`;
+const starN=sc=>sc>=.88?3:sc>=.72?2:sc>=.45?1:0;
+const STARMSG=['Chưa đúng câu mẫu. Em bấm Giọng mẫu nghe lại rồi nói lại nhé.','Cố thêm chút nữa. Em xem các chữ đỏ rồi nói lại nhé.','Tốt lắm! Sửa các chữ đỏ để được 3 sao.','Phát âm rất chuẩn! 太棒了！'];
+const stars=sc=>{const k=starN(sc);return `<div class="sk-stars" role="img" aria-label="${k} sao">${[0,1,2].map(i=>`<span class="${i<k?'on':''}">★</span>`).join('')}</div>`};
+/* a: {sc: điểm cao nhất, ls: điểm lần vừa nói, m: chữ đúng/sai, hd: máy nghe được, pt: [âm đầu, vần, thanh]} */
+const marks=(t,a)=>a&&a.m&&a.m.length?a.m.map(([c,v])=>v<0?`<span class="ch p">${esc(c)}</span>`:v?`<span class="ch ok">${esc(c)}</span>`:`<button type="button" class="ch no" data-sk-say="${esc(c)}" aria-label="Nghe chữ ${esc(c)}">${esc(c)}</button>`).join(''):esc(t);
+const hints=a=>{if(a.ls<.4)return '';const L=(a.m||[]).filter(x=>x[1]===0&&x[2]);return L.length?`<ul class="sk-hint">${L.slice(0,6).map(x=>`<li><b class="zh">${esc(x[0])}</b> ${esc(x[2])}</li>`).join('')}</ul>`:''};
+const spoke=(a,sm)=>{if(!a)return '';if(a.ls==null)return `<div class="sk-res sm">${stars(a.sc)}<div class="sk-smsg">Điểm cũ. Em nói lại để máy chấm từng âm nhé.</div></div>`;const P=a.pt;
+ return `<div class="sk-res${sm?' sm':''}"><div class="sk-pc"><b>${pct(a.ls)}<small>%</small></b>${stars(a.ls)}</div><div class="sk-smsg">${STARMSG[starN(a.ls)]}${a.sc>a.ls?` Cao nhất: ${pct(a.sc)}%.`:''}</div>${P?`<div class="sk-pt">${['Âm đầu','Vần','Thanh điệu'].map((l,i)=>P[i]==null?'':`<span class="${P[i]>=80?'ok':P[i]>=55?'mid':'no'}">${l} <b>${P[i]}%</b></span>`).join('')}</div>`:''}${hints(a)}</div>`};
 const mineBtn=id=>MINE[id]?`<button type="button" class="sk-play" data-sk-play="${esc(MINE[id])}"><span aria-hidden="true">▶</span> Giọng em</button>`:'';
 const nextBtn=id=>`<button type="button" class="sk-next" data-sk-next="${esc(id)}">Câu tiếp ›</button>`;
-function heardBox(a){if(!a)return '';if(a.self!=null)return `<div class="fb ${a.sc>=.9?'ok':a.sc>=.6?'mid':'no'}"><b>Em tự chấm: ${pct(a.sc)}/100</b>${a.rec?`<audio controls src="${esc(a.rec)}"></audio>`:''}</div>`;
- return `<div class="fb ${a.sc>=.9?'ok':a.sc>=.6?'mid':'no'}"><b>${pct(a.sc)}/100</b> · Máy nghe được: <span class="zh">${esc(a.heard||'(không rõ)')}</span>${a.sc<.9?'<br><small>Bấm 🎤 nói lại để cải thiện điểm.</small>':''}</div>`}
+const heardBox=a=>a?(a.ls!=null?`<div class="sk-said">${a.m&&a.m.length?`<span class="zh">${marks('',a)}</span>`:''}<small class="py">Máy nghe được: ${esc(a.hd||'(không rõ)')}</small></div>`:'')+spoke(a):'';
 
 /* ---------- từng dạng câu ---------- */
 function item(n,k,it,id,num){const s=st(n,k),a=s.a[id];const head=t=>`<div class="qh"><span class="qn">${num}</span>${t||''}</div>`;
@@ -132,10 +121,10 @@ function item(n,k,it,id,num){const s=st(n,k),a=s.a[id];const head=t=>`<div class
     t=esc(l.t.slice(0,i))+bl+esc(l.t.slice(i+l.gap.length))}
    return `<div class="sk-line"><span class="who zh">${esc(who(n,l.s))}</span><span><span class="zh sent">${t}</span>${x&&l.p?`<small class="py">${esc(l.p)}</small>`:''}${x&&it.ex&&it.ex[l.gap]?`<small class="ex">${esc(it.ex[l.gap])}</small>`:''}</span></div>`}).join('')}
   ${sel!=null?`<div class="tiles">${it.bank.map(b=>`<button type="button" class="tile zh" data-sk-fill="${id}|${sel}|${esc(b)}">${esc(b)}</button>`).join('')}</div>`:''}</div>`}
- case 'say':return `<div class="q sk-sp">${head()}<div class="sk-say">${PY?`<div class="py">${esc(it.p)}</div>`:''}<div class="zh big">${a&&a.heard!=null?marks(it.zh,a.heard):esc(it.zh)}</div><div class="vi">${esc(it.vi||'')}</div></div>
-  ${spoke(a,it.zh)}<div class="row sk-acts">${playBtn(au,'Giọng mẫu')}${mineBtn(id)}${micBtns(id,a?'Nói lại':'Nói')}${a?nextBtn(id):''}</div></div>`;
+ case 'say':return `<div class="q sk-sp">${head()}<div class="sk-say">${PY?`<div class="py">${esc(it.p)}</div>`:''}<div class="zh big">${marks(it.zh,a)}</div><div class="vi">${esc(it.vi||'')}</div></div>
+  ${spoke(a)}<div class="row sk-acts">${playBtn(au,'Giọng mẫu')}${mineBtn(id)}${micBtns(id,a?'Nói lại':'Nói')}${a?nextBtn(id):''}</div></div>`;
  case 'chat':return `<div class="q sk-chat">${head()}<div class="bub yy"><img src="img/nv/av/yaoyao.webp" alt=""><div><div class="zh">${esc(it.zh)}</div>${PY?`<small class="py">${esc(it.p)}</small>`:''}<div>${playBtn(au,'Nghe')}</div></div></div>
-  ${it.pic?pic(n,it.pic,'sm'):''}<div class="bub me">${a?`<div class="zh">${esc(a.heard||'🎙')}</div>`:'<div class="hint">Đến lượt em trả lời…</div>'}<div class="row">${micBtns(id,'Trả lời')}</div></div>
+  ${it.pic?pic(n,it.pic,'sm'):''}<div class="bub me">${a?'<div class="hint">Em đã trả lời</div>':'<div class="hint">Đến lượt em trả lời…</div>'}<div class="row">${micBtns(id,'Trả lời')}</div></div>
   ${a?heardBox(a)+`<div class="sk-model">Câu trả lời mẫu: <span class="zh">${esc(it.model)}</span> <small>${esc(it.mp||'')}</small>${it.ex?`<br><small>${esc(it.ex)}</small>`:''}</div>`:''}</div>`;
  case 'mcq':{const long=it.opts.some(o=>String(o).length>6);
   return `<div class="q">${head((it.au?playBtn(au,it.al||'Nghe'):'')+(it.zh?`<span class="zh big">${esc(it.zh)}</span>`:'')+(it.q?`<span>${esc(it.q)}</span>`:''))}${it.zh&&PY&&it.qp?`<div class="py">${esc(it.qp)}</div>`:''}${it.pic?pic(n,it.pic,'sm'):''}
@@ -148,8 +137,8 @@ function item(n,k,it,id,num){const s=st(n,k),a=s.a[id];const head=t=>`<div class
  case 'passage':{const show=VI[id],multi=new Set(it.lines.map(l=>l.s)).size>1;
   return `<div class="q sk-psg"><div class="qh"><span class="qn">${num}</span><span class="zh big">${esc(it.title||'')}</span></div>
   <div class="row">${playBtn(au,'Đọc mẫu cả đoạn')}${DATA[n]&&DATA[n].noPy?'':`<button type="button" class="sk-tog${PY?' on':''}" data-sk-py="1">Phiên âm: ${PY?'bật':'tắt'}</button>`}<button type="button" class="sk-tog${show?' on':''}" data-sk-vi="${id}">Nghĩa: ${show?'bật':'tắt'}</button></div>
-  <ol class="sk-lines">${it.lines.map((l,g)=>{const u=id+'-'+g,x=s.a[u];return `<li>${PY?`<div class="py">${esc(l.p)}</div>`:''}<div class="zh txt">${multi?`<span class="who">${esc(who(n,l.s))}：</span>`:''}${x&&x.heard!=null?marks(l.t,x.heard):esc(l.t)}</div>${show?`<div class="vi">${esc(l.vi)}</div>`:''}
-   <div class="row">${playBtn(l.au?C.CONTENT+l.au:'','Mẫu')}${mineBtn(u)}${micBtns(u,x?'Đọc lại':'Em đọc')}</div>${x?`<div class="sk-res sm">${stars(x.sc,x.heard!=null&&/class="ch no"/.test(marks(l.t,x.heard)))}</div>`:''}</li>`}).join('')}</ol>
+  <ol class="sk-lines">${it.lines.map((l,g)=>{const u=id+'-'+g,x=s.a[u];return `<li>${PY?`<div class="py">${esc(l.p)}</div>`:''}<div class="zh txt">${multi?`<span class="who">${esc(who(n,l.s))}：</span>`:''}${marks(l.t,x)}</div>${show?`<div class="vi">${esc(l.vi)}</div>`:''}
+   <div class="row">${playBtn(l.au?C.CONTENT+l.au:'','Mẫu')}${mineBtn(u)}${micBtns(u,x?'Đọc lại':'Em đọc')}</div>${spoke(x,1)}</li>`}).join('')}</ol>
   ${CAN_REC?`<div class="sk-whole"><b>Ghi âm cả đoạn</b> để tự nghe lại: ${RECW===id?`<button type="button" class="sk-mic on" data-sk-recw="${id}">■ Dừng</button>`:`<button type="button" class="sk-mic" data-sk-recw="${id}">⏺ Ghi âm</button>`}${WHOLE[id]?`<audio controls src="${esc(WHOLE[id])}"></audio>`:''}</div>`:''}</div>`}
  case 'rtf':return `<div class="q">${head(`<span class="zh big">${esc(it.zh)}</span>`)}${PY?`<div class="py">${esc(it.p)}</div>`:''}
   <div class="tfb">${[true,false].map(b=>{let c='';if(a){if(b===it.ans)c=' ok';else if(a.v===b)c=' no'}return `<button type="button" class="opt${c}" ${a?'disabled':''} data-sk-pick="${id}|${b}">${b?'✓ Đúng':'✗ Sai'}</button>`}).join('')}</div>${a?fb(a.sc===1,esc(it.ex||'')):''}</div>`;
@@ -179,9 +168,8 @@ function item(n,k,it,id,num){const s=st(n,k),a=s.a[id];const head=t=>`<div class
   ${a&&!HIDE?fb(a.sc===1,`<span class="zh">${esc(it.as||it.ans+'。')}</span> <small>${esc(it.ap||'')}</small> · ${esc(it.ex||'')}`):`<div class="tiles">${it.tiles.map((t,j)=>`<button type="button" class="tile zh" ${pick.includes(j)?'disabled':''} data-sk-tile="${id}|${j}">${esc(t)}</button>`).join('')}<button type="button" class="tile undo" data-sk-untile="${id}">Xoá</button></div>`}</div>`}
  }
  return ''}
-function micBtns(id,label,big){if(SR)return mic(id,label,big);
- if(CAN_REC)return REC===id?`<button type="button" class="sk-mic on" data-sk-rec="${esc(id)}">■ Dừng</button>`:`<button type="button" class="sk-mic" data-sk-rec="${esc(id)}">⏺ Ghi âm ${label?'· '+label:''}</button>`;
- return '<small>Máy này chưa hỗ trợ micro trên web. Em mở bằng Chrome hoặc Safari mới nhất nhé.</small>'}
+const NOMIC=()=>`<div class="sk-nomic"><b>${INAPP?'Em đang mở web trong Zalo/Facebook nên không dùng được micro.':'Trình duyệt này không dùng được micro.'}</b> Em mở bằng <b>${IOS?'Safari':'Chrome'}</b> rồi luyện nói nhé. <button type="button" class="opt" data-sk-link="1">Chép địa chỉ trang</button></div>`;
+function micBtns(id,label,big){return VOICE?mic(id,label,big):NOMIC()}
 function shuffle(arr,seed){const a=arr.slice();let x=seed||1;for(let i=a.length-1;i>0;i--){x=(x*9301+49297)%233280;const j=Math.floor(x/233280*(i+1));[a[i],a[j]]=[a[j],a[i]]}
  if(a.every((v,i)=>v===arr[i])&&a.length>1)a.push(a.shift());return a}
 
@@ -189,10 +177,10 @@ function shuffle(arr,seed){const a=arr.slice();let x=seed||1;for(let i=a.length-
 function chatThread(n,k,p,pi){const s=st(n,k);let out='',open=true;
  p.items.forEach((it,ii)=>{if(!open)return;const id=pi+'-'+ii,a=s.a[id],au=it.au?C.CONTENT+it.au:'';
   out+=(it.q?`<div class="sk-task">${esc(it.q)}</div>`:'')+`<div class="bub yy"><img src="img/nv/av/yaoyao.webp" alt=""><div><div class="zh">${esc(it.zh)}</div>${PY?`<small class="py">${esc(it.p)}</small>`:''}<div>${playBtn(au,'Nghe',it.zh)}</div></div></div>${it.pic?pic(n,it.pic,'sm'):''}`;
-  if(a){const v=a.sc>=.8?['ok','Trả lời đúng ý ✓']:a.sc>=.5?['mid','Gần đúng ý']:['no','Chưa đúng ý, em xem câu mẫu rồi nói lại nhé'];
-   out+=`<div class="bub me ${v[0]}"><div class="zh">${esc(a.heard||'🎙')}</div><div class="vd">${v[1]}</div>${a.self!=null&&a.rec?`<audio controls src="${esc(a.rec)}"></audio>`:''}<div class="row">${mineBtn(id)}${micBtns(id,'Nói lại')}</div>
+  if(a){const g=a.ls==null?a.sc:a.ls,v=a.ok===false||g<.45?['no','Chưa đúng ý, em xem câu mẫu rồi nói lại nhé']:g>=.72?['ok','Trả lời đúng ý ✓']:['mid','Đúng ý, phát âm cần rõ hơn'];
+   out+=`<div class="bub me ${v[0]}"><div class="vd">${v[1]}</div>${heardBox(a)}<div class="row">${mineBtn(id)}${micBtns(id,'Nói lại')}</div>
     <div class="sk-model">Mẫu: <span class="zh">${esc(it.model)}</span> <small>${esc(it.mp||'')}</small>${it.ex?`<br><small>${esc(it.ex)}</small>`:''}</div></div>`}
-  else{out+=`<div class="sk-turn">${micBtns(id,'Trả lời',true)}<small>${SR?'Bấm rồi trả lời · tự dừng khi em im lặng':'Bấm để ghi âm câu trả lời'}</small>${!SR&&SELF[id]?rateBox(id):''}</div>`;open=false}});
+  else{out+=`<div class="sk-turn">${micBtns(id,'Trả lời',true)}${VOICE?'<small>Bấm rồi trả lời · tự dừng khi em im lặng</small>':''}</div>`;open=false}});
  return `<div class="q sk-chat sk-thread">${out}</div>`}
 
 /* ---------- Luyện Công: trộn câu tự chấm ---------- */
@@ -210,9 +198,9 @@ function body(n,k){const H=hallData(n,k);
   <div class="sk-tools"><button type="button" class="sk-tog${SLOW?' on':''}" data-sk-slow="1">🐢 Nghe chậm</button>${k!=='han-mac'&&!(DATA[n]&&DATA[n].noPy)?`<button type="button" class="sk-tog${PY?' on':''}" data-sk-py="1">Phiên âm</button>`:''}${r.done?`<button type="button" class="sk-tog" data-sk-reset="${k}">↺ Làm lại</button>`:''}</div></div>`;
  if(k==='luyen-cong')return `<div id="sk" data-n="${esc(n)}" data-k="${k}">${top}${mixBody(n)}</div>`;
  if(H.test)return `<div id="sk" data-n="${esc(n)}" data-k="${k}">${testBody(n,k,H)}</div>`;
- let num=0;
+ let num=0;if(k==='luan-dao')setTimeout(warm,600);
  return `<div id="sk" data-n="${esc(n)}" data-k="${k}">${top}${H.cast?castStrip(n,H.cast):''}
- ${(k==='luan-dao'||k==='tang-thu')&&!SR?`<div class="note">${CAN_REC?'Máy này không chấm giọng nói tự động được: em ghi âm, nghe lại rồi tự chấm. Chấm tự động chạy trên Chrome (Android, máy tính) và Safari (iPhone).':'Máy này chưa dùng được micro trên web.'}</div>`:''}
+ ${k==='luan-dao'?(VOICE?`<div class="note sk-howto">Máy nghe <b>từng âm đầu, vần và thanh điệu</b> rồi chấm theo phần trăm: từ 88% được 3 sao, 72% được 2 sao, 45% được 1 sao. Chữ đỏ là chữ cần sửa. Em nói gần micro, ở chỗ bớt ồn nhé.</div>`:NOMIC()):''}
  ${H.parts.map((p,pi)=>`<div class="part"><h3>${esc(p.t)}</h3>${p.hsk?`<span class="sk-hsk">${esc(p.hsk)}</span>`:''}${p.note?`<p class="sk-note">${esc(p.note)}</p>`:''}${p.items.length&&p.items.every(it=>it.type==='chat')?(num+=p.items.length,chatThread(n,k,p,pi)):p.items.map((it,ii)=>{if(it.type!=='card')num++;return item(n,k,it,pi+'-'+ii,num)}).join('')}</div>`).join('')}
  ${r.done===r.total&&r.total?doneBox(n,k,r):''}</div>`}
 function partScores(n,k){const H=hallData(n,k),s=st(n,k);if(!H||!H.parts)return [];
@@ -268,80 +256,42 @@ function find(n,k,id){if(k==='luyen-cong'){const base=id.replace(/-\d+$/,'');con
 function refresh(){const el=document.getElementById('sk');if(!el){if(location.hash.match(/^#bai-/))C.rerender();return}
  const y=scrollY;const n=el.dataset.n,k=el.dataset.k;const html=body(n,k);if(html==null)return;el.outerHTML=html;scrollTo(0,y);mount()}
 
-/* ---------- nhận dạng giọng nói ---------- */
-/* Sửa 10/12/2026: câu thứ hai trở đi không nhận. Nguyên nhân: lượt nghe trước chưa đóng hẳn (LISTEN còn giữ)
-   thì mọi lần bấm mic sau chỉ tắt nó; Safari iPhone kẹt micro với kiểu nghe liên tục.
-   Cách làm mới: mỗi lượt một bộ nghe riêng; bấm mic câu khác thì huỷ lượt cũ và mở lượt mới ngay;
-   có hẹn giờ cứu nếu trình duyệt không báo kết thúc; Safari nghe từng đoạn rồi tự mở lại để câu dài không bị cắt. */
+/* ---------- ghi âm + chấm phát âm (phatam.js) ---------- */
 const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
-const SAFARI=IOS||(/Safari/.test(navigator.userAgent)&&!/Chrome|Chromium|Android|Edg/.test(navigator.userAgent));
-let LISTEN=null;
-/* iPhone: bộ nghe trước phải tắt hẳn mới mở được bộ nghe mới (câu thứ hai không nhận) — 18/12/2026 */
-let LASTREC=null,LASTEND=0;
+let LISTEN=null,WARM=0;
+const warm=()=>{if(WARM||!VOICE)return;WARM=1;PA.loadMap(C.CONTENT+'phat-am.json');PA.load().catch(()=>{WARM=0})};
+const MICERR={mic:'Em cho phép web dùng micro rồi thử lại nhé (bấm biểu tượng ổ khoá cạnh địa chỉ web).',none:'Máy này không thấy micro.',busy:'Micro đang bận. Em đóng ứng dụng khác đang dùng micro rồi thử lại nhé.',tai:'Chưa tải được bộ chấm phát âm. Em kiểm tra mạng rồi thử lại nhé.'};
 function listen(n,k,id,btn){
- if(LISTEN){const same=LISTEN.id===id;LISTEN.end(!same);if(same)return}
+ if(LISTEN){const same=LISTEN.id===id;if(LISTEN.wait)return;LISTEN.r[same?'stop':'cancel']();if(same)return}
  const it=find(n,k,id.split('-').length>2&&k!=='luyen-cong'?id.split('-').slice(0,2).join('-'):id);if(!it)return;
- let target=it;if(it.type==='passage'){const g=+id.split('-')[2];target={type:'passage-line',t:it.lines[g].t}}
- /* tự dừng khi im lặng ~2,2 giây hoặc hết thời gian theo độ dài câu (8 giây + 0,7 giây mỗi chữ, tối đa 40 giây) */
- const tl=norm(target.zh||target.t||target.model||((target.acc||[])[0])||'').length;
- const LIMIT=Math.min(40000,8000+tl*700),t0=Date.now();
- /* Safari iPhone đôi khi trả đoạn sau đã gồm cả đoạn trước: ghép mà không lặp */
- const join=a=>a.reduce((o,t)=>o&&t.startsWith(o)?t:o+t,'');
- let done=[],finals=[],interim='',quiet=0,over=false,rec=null,stopping=false,tries=0;
+ let tg;if(it.type==='passage')tg={kind:'say',acc:[it.lines[+id.split('-')[2]].t]};else if(it.type==='say')tg={kind:'say',acc:[it.zh]};
+ else tg={kind:'free',acc:[].concat(it.acc||[],String(it.model||'').split(/\s*\/\s*/)).filter(Boolean),prefix:it.prefix,keys:it.keys,forbid:it.forbid,q:it.type==='chat'?it.zh:''};
+ const len=Math.max(...tg.acc.map(t=>norm(t).length));
  try{if(AU)AU.pause();speechSynthesis.cancel()}catch(e){}
- btn.classList.add('on');btn.innerHTML=btn.classList.contains('big')?'<span aria-hidden="true">■</span>':'<span aria-hidden="true">●</span> Đang nghe… nói xong bấm để dừng';
- const live=()=>{if(btn.parentNode.parentNode.querySelector('.sk-live'))return;const h=document.createElement('div');h.className='sk-live';h.innerHTML='<i></i><i></i><i></i> <span>Máy đang nghe em…</span>';btn.parentNode.after(h)};live();
- const DUAL=CAN_REC&&!IOS&&!/Android|Mobi/i.test(navigator.userAgent);let mr=null,chunks=[];
- if(DUAL)navigator.mediaDevices.getUserMedia({audio:true}).then(sm=>{if(over){sm.getTracks().forEach(t=>t.stop());return}mr=new MediaRecorder(sm);mr.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};
-  mr.onstop=()=>{sm.getTracks().forEach(t=>t.stop());if(chunks.length&&!mr._cancel){if(MINE[id])URL.revokeObjectURL(MINE[id]);MINE[id]=URL.createObjectURL(new Blob(chunks,{type:mr.mimeType||'audio/webm'}));refresh()}};mr.start()}).catch(()=>{});
- const S={id,end:null};LISTEN=S;
- const finish=(cancel)=>{if(over)return;
-  /* iPhone thường chỉ trả chữ khi đã dừng nghe: dừng rồi chờ tối đa 1,5 giây lấy kết quả cuối (18/12/2026) */
-  if(!cancel&&rec&&!stopping){stopping=true;clearTimeout(quiet);rec.onend=()=>finish(false);rec.onerror=null;try{rec.stop()}catch(e){}setTimeout(()=>finish(false),1500);return}
-  over=true;clearTimeout(to);clearTimeout(quiet);clearTimeout(rescue);
-  if(mr&&mr.state==='recording'){mr._cancel=!!cancel;try{mr.stop()}catch(e){}}
-  if(rec){rec.onresult=rec.onerror=rec.onend=null;try{cancel?rec.abort():rec.stop()}catch(e){}}
-  if(LISTEN===S)LISTEN=null;
-  if(cancel){refresh();return}
-  const segs=done.concat(finals);const best=segs.map(a=>a[0]);let all=[];
-  if(best.length){all.push(join(best)+interim);segs.forEach((a,i)=>a.slice(1).forEach(alt=>{const c=best.slice();c[i]=alt;all.push(join(c)+interim)}))}
-  else if(interim)all=[interim];
-  all=[...new Set(all.map(x=>x.trim()).filter(Boolean))];
-  if(all.length){const sc=speechScore(target,all);const heard=all.reduce((b,x)=>speechScore(target,[x])>speechScore(target,[b])?x:b,all[0]);const prev=st(n,k).a[id];
-   if(!prev||prev.sc==null||sc>=prev.sc)record(n,k,id,{heard,sc});else C.toast('Lần này '+starN(sc)+' sao, giữ lần tốt hơn ('+starN(prev.sc)+' sao).');
-   if(it.type==='chat'&&!prev){const[pi,ii]=id.split('-').map(Number),nx=find(n,k,pi+'-'+(ii+1));if(nx&&nx.type==='chat'&&nx.au)setTimeout(()=>play(C.CONTENT+nx.au),400)}}
-  else C.toast('Chưa nghe thấy tiếng, em bấm 🎤 nói lại to và rõ hơn nhé.');
-  refresh()};
- S.end=cancel=>finish(cancel);
- const to=setTimeout(()=>finish(false),LIMIT);
- const rescue=setTimeout(()=>finish(false),LIMIT+4000);
- const start=()=>{
-  rec=new SR();const me=rec;LASTREC=me;me.addEventListener('end',()=>{LASTEND=Date.now();if(LASTREC===me)LASTREC=null});rec.lang='zh-CN';rec.interimResults=true;rec.maxAlternatives=3;rec.continuous=!SAFARI;
-  rec.onresult=e=>{finals=[];interim='';
-   for(let i=0;i<e.results.length;i++){const R=e.results[i];if(R.isFinal){const alts=[];for(let j=0;j<R.length;j++)alts.push(R[j].transcript);finals.push(alts)}else interim+=R[0].transcript}
-   
-   clearTimeout(quiet);quiet=setTimeout(()=>finish(false),interim?3500:2200)};
-  rec.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed'){C.toast('Em cho phép web dùng micro rồi thử lại nhé.');finish(true)}
-   else if(e.error==='network'){C.toast('Chấm giọng nói cần mạng, em kiểm tra kết nối nhé.');finish(true)}
-   else if(e.error==='audio-capture'){C.toast('Micro đang bận. Em đóng ứng dụng khác đang dùng micro rồi thử lại nhé.');finish(true)}};
-  rec.onend=()=>{if(over)return;
-   /* Safari dừng sau mỗi đoạn: giữ đoạn đã nghe, mở lại nếu còn thời gian và chưa im lặng đủ lâu */
-   done=done.concat(finals);finals=[];
-   if(SAFARI&&Date.now()-t0<LIMIT-1000&&(done.length||interim||tries<25)){tries++;const keep=interim;interim='';if(keep)done.push([keep]);setTimeout(()=>{if(over)return;try{start()}catch(e){finish(false)}},IOS?300:0)}
-   else finish(false)};
-  rec.start()};
- const go=()=>{if(over||rec)return;try{start()}catch(e){finish(true)}};
- const wait=LASTREC?700:Math.max(0,400-(Date.now()-LASTEND));
- if(LASTREC){const old=LASTREC;old.addEventListener('end',()=>setTimeout(go,150),{once:true});try{old.abort()}catch(e){}setTimeout(()=>{if(!rec)go()},wait)}
- else if(IOS&&wait>0)setTimeout(go,wait);else go()}
+ const box=document.createElement('div');box.className='sk-live';box.innerHTML='<b class="lv"><i></i></b> <span>Đang mở micro…</span>';btn.parentNode.after(box);const say=t=>{const e=box.querySelector('span');if(e)e.textContent=t};
+ btn.classList.add('on');btn.innerHTML=btn.classList.contains('big')?'<span aria-hidden="true">■</span>':'<span aria-hidden="true">■</span> Nói xong bấm để dừng';
+ const L={id,wait:false};LISTEN=L;
+ /* gọi ghi âm ngay trong lúc bấm nút: iPhone bắt buộc */
+ L.r=PA.record({limit:Math.min(40000,7000+len*700),quiet:len>12?1.9:1.5,onstart:()=>say('Máy đang nghe em…'),onlevel:v=>{const i=box.querySelector('i');if(i)i.style.width=Math.round(Math.sqrt(v)*100)+'%'}});
+ warm();
+ L.r.done.then(async v=>{if(!v){if(LISTEN===L)LISTEN=null;refresh();return}
+  if(!v.voice){LISTEN=null;C.toast('Chưa nghe thấy tiếng, em bấm 🎤 nói to và gần micro hơn nhé.');refresh();return}
+  L.wait=true;btn.disabled=true;say(PA.ready()?'Đang chấm…':'Đang tải bộ chấm phát âm (chỉ lần đầu)…');
+  if(MINE[id])URL.revokeObjectURL(MINE[id]);MINE[id]=v.url;
+  try{const M=await PA.loadMap(C.CONTENT+'phat-am.json');await PA.load();say('Đang chấm…');await new Promise(r=>setTimeout(r,30));
+   const r=await PA.judge(v.x,tg,M),prev=st(n,k).a[id],old=prev&&prev.ls!=null?prev.sc:0;
+   const o={sc:Math.max(old||0,r.sc),ls:r.sc,m:r.m,hd:r.hd,pt:r.pt,ok:r.ok};if(r.echo)C.toast('Em đang nhắc lại câu hỏi. Em trả lời câu hỏi đó nhé.');if(prev){delete prev.heard;delete prev.self;delete prev.rec}
+   record(n,k,id,o);
+   if(it.type==='chat'&&!prev){const[pi,ii]=id.split('-').map(Number),nx=find(n,k,pi+'-'+(ii+1));if(nx&&nx.type==='chat'&&nx.au)setTimeout(()=>play(C.CONTENT+nx.au),700)}
+  }catch(e){WARM=0;C.toast(MICERR.tai)}
+  LISTEN=null;refresh()}).catch(e=>{if(LISTEN===L)LISTEN=null;C.toast(MICERR[PA.errMsg(e)]||MICERR.mic);refresh()})}
 
-/* ---------- ghi âm (máy không có nhận dạng) ---------- */
+/* ---------- ghi âm cả đoạn để tự nghe lại ---------- */
 let REC=null,RECW=null,MR=null;const WHOLE={};
 async function recToggle(id,whole,done){if(MR&&MR.state==='recording'){MR.stop();return}
  try{const stream=await navigator.mediaDevices.getUserMedia({audio:true});const chunks=[];MR=new MediaRecorder(stream);
   MR.ondataavailable=e=>chunks.push(e.data);MR.onstop=()=>{stream.getTracks().forEach(t=>t.stop());const url=URL.createObjectURL(new Blob(chunks,{type:MR.mimeType||'audio/webm'}));MR=null;if(whole){RECW=null}else REC=null;done(url);refresh()};
   MR.start();if(whole)RECW=id;else REC=id;refresh()}catch(e){C.toast('Em cho phép web dùng micro rồi thử lại nhé.')}}
-const SELF={};
 
 /* ---------- Hanzi Writer ---------- */
 let HWL=null;const WR={};
@@ -377,9 +327,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||
  if(D.skCheck){const id=D.skCheck,it=find(n,k,id);const ta=document.querySelector(`[data-sk-txt="${id}"]`);const v=(ta&&ta.value||'').trim();if(!v){C.toast('Em gõ câu trả lời trước nhé.');return}
   record(n,k,id,{v,sc:typedScore(it,v)});refresh();return}
  if(D.skMic){listen(n,k,D.skMic,b);return}
+ if(D.skLink){(navigator.clipboard?navigator.clipboard.writeText(location.href):Promise.reject()).then(()=>C.toast('Đã chép địa chỉ. Em dán vào '+(IOS?'Safari':'Chrome')+' nhé.')).catch(()=>prompt('Em chép địa chỉ này:',location.href));return}
  if(D.skNext){const all=[...document.querySelectorAll('#sk .q')],cur=b.closest('.q'),nx=all[all.indexOf(cur)+1];if(nx){nx.scrollIntoView({behavior:'smooth',block:'center'});nx.classList.add('flash');setTimeout(()=>nx.classList.remove('flash'),1400)}else C.toast('Đây là câu cuối rồi.');return}
- if(D.skRec){const id=D.skRec;recToggle(id,false,url=>{SELF[id]=url;st(n,k).rate=id});return}
- if(D.skRate){const[id,v]=D.skRate.split('|');record(n,k,id,{self:1,sc:+v,rec:SELF[id]||''});refresh();return}
  if(D.skRecw){recToggle(D.skRecw,true,url=>{WHOLE[D.skRecw]=url});return}
  if(D.skAnim){const w=WR['hz-'+D.skAnim];if(w){w.cancelQuiz&&w.cancelQuiz();w.animateCharacter()}return}
  if(D.skQuiz){const id=D.skQuiz,w=WR['hz-'+id];if(!w)return;w.showOutline();w.hideCharacter();
@@ -388,17 +337,13 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||
 });
 document.addEventListener('input',e=>{const t=e.target;if(!t.dataset||!t.dataset.skTxt)return;const[n,k]=ctxOf(t);const s=st(n,k);s.draft=s.draft||{};s.draft[t.dataset.skTxt]=t.value.slice(0,200);saveSoon()});
 
-/* tự chấm khi không có nhận dạng: chèn nút sau khi ghi âm */
 const _item=item;
 item=function(n,k,it,id,num){
  if(HIDE){const S0=st(n,k),U=units(it,id),keep={};U.forEach(u=>{keep[u]=S0.a[u];delete S0.a[u]});let h;try{h=_item(n,k,it,id,num)}finally{U.forEach(u=>{if(keep[u])S0.a[u]=keep[u]})}
   if(!TXT.includes(it.type))U.forEach(u=>{const x=keep[u];if(x&&x.v!=null)h=h.replace(new RegExp(`class="([^"]*)"((?:(?!<button)[^>])*data-sk-pick="${u.replace(/[-]/g,'\\-')}\\|${String(x.v)}")`),'class="$1 sel"$2')});
   return h}
  let h=_item(n,k,it,id,num);
- if(!SR&&['say','chat','picsay','ask'].includes(it.type)&&SELF[id]&&!st(n,k).a[id])h=h.replace(/<\/div>$/,rateBox(id)+'</div>');
- if(!SR&&it.type==='passage')it.lines.forEach((_,g)=>{const u=id+'-'+g;if(SELF[u]&&!st(n,k).a[u])h=h.replace(`data-sk-rec="${u}"`,`data-sk-rec="${u}"`).replace(new RegExp(`(<button[^>]*data-sk-rec="${u}"[^>]*>[^<]*</button>)`),`$1${rateBox(u)}`)});
  return h};
-function rateBox(id){return `<div class="sk-rate"><audio controls src="${esc(SELF[id])}"></audio><span>Em nghe lại và tự chấm:</span><button type="button" class="opt" data-sk-rate="${id}|1">Tốt</button><button type="button" class="opt" data-sk-rate="${id}|0.7">Khá</button><button type="button" class="opt" data-sk-rate="${id}|0.4">Chưa tốt</button></div>`}
 
 window.YaoSkills={
  init(ctx){C=ctx},
