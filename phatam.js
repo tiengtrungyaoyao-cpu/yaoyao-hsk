@@ -57,8 +57,8 @@ async function logp(E,T,d){const R=new Float32Array(T*320);for(let t=0;t<T;t++)R
  const l=(await joi.run({encoder_out:new ort.Tensor('float32',E,[T,320]),decoder_out:new ort.Tensor('float32',R,[T,320])})).logit.data,V=TOK.length,o=new Float32Array(l.length);
  for(let t=0;t<T;t++){let m=-1e9,s=0;for(let v=0;v<V;v++)m=Math.max(m,l[t*V+v]);for(let v=0;v<V;v++)s+=Math.exp(l[t*V+v]-m);s=Math.log(s);for(let v=0;v<V;v++)o[t*V+v]=l[t*V+v]-m-s}return o}
 /* nghe tự do: trả về dãy âm tiết máy nghe được [{i,f,n,t}] */
-async function greedy(E,T){let c=[0,0];const out=[];const V=TOK.length;for(let t=0;t<T;t++){const l=await logp(E.subarray(t*320,(t+1)*320),1,await ctx(c[0],c[1]));let b=0;for(let v=1;v<V;v++)if(l[v]>l[b])b=v;if(b>2){out.push([b,t,Math.exp(l[b])]);c=[c[1],b]}}
- const S=[];let cur=null;out.forEach(([v,t,p])=>{const x=info[v];if(!x)return;if(x.i){cur={i:x.i,f:'',n:0,t,p};S.push(cur)}else{if(!cur||cur.f){cur={i:'',f:'',n:0,t,p};S.push(cur)}cur.f=x.f;cur.n=x.n;cur.t=t;cur.p=Math.min(cur.p,p)}});return S.filter(s=>s.f)}
+async function greedy(E,T){let c=[0,0];const out=[];const V=TOK.length;for(let t=0;t<T;t++){const l=await logp(E.subarray(t*320,(t+1)*320),1,await ctx(c[0],c[1]));let b=0;for(let v=1;v<V;v++)if(l[v]>l[b])b=v;if(b>2){out.push([b,t,Math.exp(l[b]),l]);c=[c[1],b]}}
+ const S=[];let cur=null;out.forEach(([v,t,p,l])=>{const x=info[v];if(!x)return;if(x.i){cur={i:x.i,f:'',n:0,t,p,li:l};S.push(cur)}else{if(!cur||cur.f){cur={i:'',f:'',n:0,t,p};S.push(cur)}cur.f=x.f;cur.n=x.n;cur.t=t;cur.lf=l;cur.p=Math.min(cur.p,p)}});return S.filter(s=>s.f)}
 
 /* ---------- cao độ giọng (F0), bước 10 ms ---------- */
 function pitch(x){const n=x.length>>1,y=new Float32Array(n);for(let i=1;i<n;i++)y[i]=(x[2*i-1]+2*x[2*i]+(x[2*i+1]||0))/4;   // 8 kHz
@@ -134,6 +134,40 @@ function loi(r){const w=viet(r.need.i,r.need.f,r.need.n[0]);if(r.pr<.25)return`$
  if(!e.length&&r.t<.5)e.push(r.ht&&!r.need.n.includes(r.ht)?`em đọc thanh ${r.ht===5?'nhẹ':r.ht}, cần thanh ${r.need.n[0]===5?'nhẹ':r.need.n[0]}`:`thanh ${r.need.n[0]} chưa rõ`);
  return e.length?w+': '+e.join('; '):''}
 const BAD=r=>r.pr<.25||r.f<.5||(r.i!=null&&r.i<.5)||r.t<.5;
+/* ---------- nghe câu trả lời tự do (28/12/2026) ----------
+   Trò chuyện, nhìn tranh nói: em nói câu nào thì viết ra đúng câu đó bằng chữ Hán rồi chấm phát âm theo câu ấy, KHÔNG ép theo câu mẫu.
+   Từ điển + thói quen ghép chữ lấy từ mọi câu của cuốn (phat-am.json) và các câu gợi ý của chính câu hỏi. */
+const THEM='河内:he2 nei4;胡志明市:hu2 zhi4 ming2 shi4;岘港:xian4 gang3;海防:hai3 fang2;顺化:shun4 hua4;北京:bei3 jing1;上海:shang4 hai3;越南:yue4 nan2;中国:zhong1 guo2;医生:yi1 sheng1;老师:lao3 shi1;学生:xue2 sheng51;工人:gong1 ren2;会计:kuai4 ji4;公司:gong1 si1;汉语:han4 yu3;中文:zhong1 wen2;英语:ying1 yu3;音乐:yin1 yue4;电影:dian4 ying3;电视:dian4 shi4;跑步:pao3 bu4;游泳:you2 yong3;唱歌:chang4 ge1;看书:kan4 shu1;睡觉:shui4 jiao4;咖啡:ka1 fei1;奶茶:nai3 cha2;米饭:mi3 fan4;面条:mian4 tiao2;饺子:jiao3 zi5;苹果:ping2 guo3;自行车:zi4 xing2 che1;摩托车:mo2 tuo1 che1;出租车:chu1 zu1 che1;火车:huo3 che1;飞机:fei1 ji1;红色:hong2 se4;白色:bai2 se4;黑色:hei1 se4;蓝色:lan2 se4;二十八:er4 shi2 ba1;三十一:san1 shi2 yi1';
+const SO=new Set('零一二三四五六七八九十'),lop=c=>SO.has(c)?'#':c,NNG=new WeakMap();
+function hocCau(L,seq,w){let a='^';const ad=c=>{const k=lop(c),m=L.b.get(a)||new Map();m.set(k,(m.get(k)||0)+w);L.b.set(a,m);L.n.set(a,(L.n.get(a)||0)+w);L.u.set(k,(L.u.get(k)||0)+w);L.N+=w;a=k};seq.forEach(ad);ad('$')}
+const tach=(t,M,C)=>{const seq=[];parse(t,M).T.length;const T=(M&&M[bo(t)])||[...bo(t)].map(c=>[c,CHU[c]||'']);const ra=[];let cur=[];T.forEach(([d,p])=>{const S=(p||'').split(' ').map(x=>x&&syl1(x,d)).filter(y=>y&&fId[y.f]);if(!S.length){if(cur.length)ra.push(cur);cur=[];return}
+  const k=d+'|'+p;if(C&&!C.has(k))C.set(k,{d,S});cur.push(d)});if(cur.length)ra.push(cur);return ra};
+function ngonNgu(M){if(M&&NNG.has(M))return NNG.get(M);const L={b:new Map(),n:new Map(),u:new Map(),N:0},C=new Map();
+ for(const t in M||{})tach(t,M,C).forEach(q=>hocCau(L,q,1));
+ const X={};THEM.split(';').forEach(z=>{const[w,p]=z.split(':'),a=p.split(' ');X[w]=[...w].map((c,i)=>[c,a[i]])});for(const w in X)tach(w,X,C).forEach(q=>{let a=null;q.forEach(c=>{const k=lop(c);L.u.set(k,(L.u.get(k)||0)+1);L.N++;if(a){const m=L.b.get(a)||new Map();m.set(k,(m.get(k)||0)+1);L.b.set(a,m);L.n.set(a,(L.n.get(a)||0)+1)}a=k})});
+ '零:ling2;一:yi124;二:er4;三:san1;四:si4;五:wu3;六:liu4;七:qi1;八:ba1;九:jiu3;十:shi2;百:bai3'.split(';').forEach(z=>{const[d,p]=z.split(':');C.set(d+'|'+p,{d,S:[syl1(p,d)]})});
+ const r={L,C:[...C.values()].filter(c=>c.S[0])};if(M)NNG.set(M,r);return r}
+async function likeli(E,T,S){const V=TOK.length,seq=[];S.forEach(s=>{if(s.i&&iId[s.i])seq.push([iId[s.i]]);const F=fId[s.f];if(F)seq.push([finTok(s),Object.values(F)])});
+ const U=seq.length,L=[],c=[0,0].concat(seq.map(q=>q[0]));for(let u=0;u<=U;u++)L.push(await logp(E,T,await ctx(c[u],c[u+1])));
+ const em=(u,t)=>{const[id,all]=seq[u];if(!all)return L[u][t*V+id];let m=-1e9,e=0;all.forEach(v=>{const z=L[u][t*V+v];e+=Math.exp(z)});m=Math.log(e+1e-12);return .75*m+.25*L[u][t*V+id]};
+ let P=new Float64Array(U+1).fill(-1e9);P[0]=0;for(let t=0;t<T;t++){const Q=new Float64Array(U+1);for(let u=0;u<=U;u++)Q[u]=Math.max(P[u]+L[u][t*V],u?P[u-1]+em(u-1,t):-1e9);P=Q}return P[U]}
+async function ngheTuDo(E,T,g,it,M){const G=ngonNgu(M),L=G.L,R={b:new Map(),n:new Map(),u:new Map(),N:0},Cx=new Map();
+ [].concat(it.acc||[],it.prefix||[],[].concat(...(it.keys||[]).map(k=>[].concat(k)))).forEach(t=>tach(t,M,Cx).forEach(q=>hocCau(R,q,1)));if(it.q)tach(it.q,M,Cx).forEach(q=>hocCau(R,q,.5));
+ const co=new Set(G.C.map(c=>c.d+c.S.map(s=>s.i+s.f).join())),CH=G.C.concat([...Cx.values()].filter(c=>!co.has(c.d+c.S.map(s=>s.i+s.f).join())));
+ const pr=(a,c)=>{const x=lop(a),y=lop(c),f=(D,l)=>{const m=D.b.get(x);return m?(m.get(y)||0)/(D.n.get(x)+l):0},u=((L.u.get(y)||0)+.2)/(L.N+400),n=L.n.get(x)||0,l1=n/(n+3),p1=l1*f(L,0)+(1-l1)*u;const nr=R.n.get(x)||0,l2=nr?.35:0;return Math.log((1-l2)*p1+l2*f(R,0)+1e-6)+(y==='#'?-1.6:0)};
+ const n=g.length,mI=(s,i)=>{const z=s.li&&iId[i]?s.li[iId[i]]:-3.2;return Math.max(-7,z)},mF=(s,y)=>{const F=fId[y.f];let e=0;for(const k in F)e+=Math.exp(s.lf[F[k]]);let t=0;y.n.forEach(k=>{if(F[k])t+=Math.exp(s.lf[F[k]])});return Math.max(-7,Math.log(e+1e-9))+.35*Math.max(-3,Math.log((t+1e-4)/(e+1e-4)))};
+ const am=(s,y)=>(y.i?mI(s,y.i):s.i?-2.6:0)+mF(s,y);
+ /* mỗi âm tiết giữ các chữ khớp nhất */
+ const K=[];for(let j=0;j<n;j++){const q=[];CH.forEach(c=>{if(j+c.S.length>n)return;let v=0;for(let k=0;k<c.S.length&&v>-9*c.S.length;k++)v+=am(g[j+k],c.S[k]);if(v>-9*c.S.length)q.push([v,c])});q.sort((a,b)=>b[0]-a[0]);K.push(q.slice(0,45))}
+ const LM=.55,them=CH.filter(c=>c.S.length===1&&(SO.has(c.d)||/[的了是我在有很不]/.test(c.d)));
+ let B=Array.from({length:n+1},()=>new Map());const put=(j,h)=>{const k=h.a+'|'+(h.w.length?h.w[h.w.length-1].d:'');const o=B[j].get(k)||[];o.push(h);o.sort((x,y)=>y.v-x.v);B[j].set(k,o.slice(0,3))};put(0,{v:0,a:'^',w:[],x:0});
+ for(let j=0;j<=n;j++){let H=[].concat(...B[j].values()).sort((a,b)=>b.v-a.v).slice(0,60);
+  if(j&&j<n)H.slice(0,12).forEach(h=>{if(h.x)return;them.forEach(c=>{H.push({v:h.v-3.6+LM*pr(h.a,c.d),a:c.d,w:h.w.concat(c),x:1})})});
+  if(j===n){B[n]=H;break}
+  H.forEach(h=>{K[j].forEach(([v,c])=>put(j+c.S.length,{v:h.v+v+LM*pr(h.a,c.d),a:c.d,w:h.w.concat(c),x:0}));put(j+1,{v:h.v-8.5,a:h.a,w:h.w,x:0})})}
+ const seen=new Set(),top=[];B[n].map(h=>Object.assign(h,{v:h.v+LM*pr(h.a,'$')})).sort((a,b)=>b.v-a.v).forEach(h=>{const t=h.w.map(c=>c.d).join('');if(h.w.length&&!seen.has(t)&&top.length<7){seen.add(t);top.push(h)}});
+ let best=null;for(const h of top){const S=[].concat(...h.w.map(c=>c.S)),am_=await likeli(E,T,S);let a='^',l=0;h.w.forEach(c=>{l+=pr(a,c.d);a=c.d});l+=pr(a,'$');h.z=am_+.7*l;if(!best||h.z>best.z)best=h}
+ if(!best)return null;const S=[],D=[];best.w.forEach(c=>{D.push([c.d,c.S.map(s=>{S.push(Object.assign({},s,{h:c.d}));return S.length-1})])});return{T:D,S,t:best.w.map(c=>c.d).join(''),top}}
 /* it: {kind:'say'|'free', acc:[câu…], prefix, keys, forbid} → {sc, m:[[chữ,1|0|-1,lời nhắc]…], hd:'phiên âm máy nghe', pt:[âm đầu,vần,thanh], ok} */
 async function judge(x,it,M){const pre=await encode(x),g=await greedy(pre.E,pre.T),hd=g.map(s=>viet(s.i,s.f,s.n)).join(' ');
  const near=(a,b)=>a.i===b.i&&a.f===b.f?1:a.f===b.f||(a.i&&a.i===b.i)?.45:0;
@@ -142,15 +176,18 @@ async function judge(x,it,M){const pre=await encode(x),g=await greedy(pre.E,pre.
  let b=C[0],bv=-1;C.forEach(c=>{const v=cov(c.S);if(v>bv){bv=v;b=c}});
  const pack=(r,T)=>{const m=T.map(([d,ix])=>{if(!ix.length)return[d,-1];const q=ix.map(i=>r.q[i]),e=q.filter(BAD);return e.length?[d,0,e.map(loi).filter(Boolean).join('; ')]:[d,1]});
   const av=f=>{const v=r.q.map(f).filter(z=>z!=null);return v.length?Math.round(v.reduce((a,c)=>a+c,0)/v.length*100):null};return{sc:r.sc,m,hd,pt:[av(q=>q.i),av(q=>q.f),av(q=>q.t)]}};
- const r=pack(await grade(x,b.S,pre,g),b.T);if(it.kind==='say'||r.sc>=.6)return Object.assign(r,{ok:r.sc>=.5});
+ const r=pack(await grade(x,b.S,pre,g),b.T);if(it.kind==='say')return Object.assign(r,{ok:r.sc>=.5});if(b.S.length===g.length&&b.S.every((s,k)=>s.i===g[k].i&&s.f===g[k].f))return Object.assign(r,{ok:true});
  const has=(S,from)=>{for(let k=from||0;k+S.length<=g.length;k++)if(S.every((s,j)=>near(s,g[k+j])>=.45)&&S.reduce((a,s,j)=>a+near(s,g[k+j]),0)/S.length>=.7)return k;return-1};
  if(it.forbid&&it.forbid.some(f=>{const S=parse(f,M).S;return S.length&&has(S)>=0}))return Object.assign(r,{sc:Math.min(r.sc,.3)});
  /* nhắc lại nguyên câu hỏi thì không tính là trả lời */
  if(it.q){const S=parse(it.q,M).S;if(S.length&&cov(S)>=.75&&cov(S)>bv)return Object.assign(r,{sc:Math.min(r.sc,.3),ok:false,echo:1})}
- /* trả lời tự do: đúng mở đầu + có nói tiếp → chấm phát âm phần mở đầu */
- for(const pf of it.prefix||[]){const P=parse(pf,M);if(!P.S.length||g.length<=P.S.length||has(P.S)!==0)continue;const cut=Math.max(0,Math.round((g[P.S.length-1].t*.04-PRE/SR+.32)*SR));const q=pack(await grade(x.slice(0,Math.min(x.length,cut)),P.S),P.T);q.hd=hd;q.m.push(['…',-1]);q.free=1;q.ok=true;q.sc=Math.max(.6,q.sc);return q}
- if(it.keys&&it.keys.length){const hit=it.keys.filter(k=>[].concat(k).some(w=>{const S=parse(w,M).S;return S.length&&has(S)>=0})).length/it.keys.length;if(hit*.85>r.sc)return{sc:Math.round(hit*85)/100,m:[],hd,pt:null,free:1,ok:hit===1}}
- return Object.assign(r,{ok:false})}
+ /* trả lời tự do: viết ra câu em vừa nói rồi chấm phát âm theo chính câu đó; đúng ý = có mở đầu / từ khóa hợp với câu hỏi */
+ if(!(it.prefix||[]).length&&bv>=.9)return Object.assign(r,{ok:true});   // nói câu hỏi, nhìn tranh: gần trùng câu mẫu thì chấm theo mẫu
+ const N=await ngheTuDo(pre.E,pre.T,g,it,M);if(!N||!N.S.length)return Object.assign(r,{ok:false});
+ const q=pack(await grade(x,N.S,pre,g),N.T),co=w=>{const t=bo(w).replace(/[^\u4e00-\u9fff]/g,'');return t&&N.t.includes(t)};
+ const kh=(it.keys||[]).length?it.keys.filter(k=>[].concat(k).some(co)).length/it.keys.length:0,ok=it.keys&&it.keys.length?kh===1:(it.prefix||[]).some(co)||it.acc.some(co)||bv>=.8;
+ if(r.sc>=q.sc&&r.sc>=.6&&N.t===b.T.filter(a=>a[1].length).map(a=>a[0]).join(''))return Object.assign(r,{ok:true,txt:N.t});
+ q.txt=N.t;q.free=1;q.ok=!!ok;if(!ok)q.sc=Math.min(q.sc,.6);return q}
 
 /* ---------- ghi âm (mọi máy) ---------- */
 function resample(b,from){if(from===SR)return b;const r=from/SR,n=Math.floor(b.length/r),o=new Float32Array(n),h=Math.ceil(r*8);
@@ -179,6 +216,6 @@ function trim(x){const H=160,n=Math.floor(x.length/H),e=new Float32Array(n);let 
  if(v<12||mx<.006)return{x:x.slice(0,0),url:'',voice:0};a=Math.max(0,a-20);b=Math.min(n,b+25);const y=x.slice(a*H,b*H);return{x:y,url:root.URL&&URL.createObjectURL?wavURL(y):'',voice:v/100}}
 const errMsg=e=>{const n=e&&e.name;return n==='NotAllowedError'||n==='SecurityError'?'mic':n==='NotFoundError'?'none':n==='NotReadableError'||n==='AbortError'?'busy':'tai'};
 
-root.YaoPhatAm={load,loadMap,judge,parse,can,record,grade,analyse,greedy,encode,resample,trim,errMsg,ready:()=>!!enc,_:{fbank,pitch,toneFeat,CFG,fId,iId}};
+root.YaoPhatAm={ngheTuDo,load,loadMap,judge,parse,can,record,grade,analyse,greedy,encode,resample,trim,errMsg,ready:()=>!!enc,_:{fbank,pitch,toneFeat,CFG,fId,iId}};
 })(typeof window!=='undefined'?window:globalThis);
 if(typeof module!=='undefined')module.exports=globalThis.YaoPhatAm;

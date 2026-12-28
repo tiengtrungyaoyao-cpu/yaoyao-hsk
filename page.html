@@ -529,6 +529,7 @@ const lessons=()=>`<section class="band"><div class="wrap">
  <div class="legend"><span><img src="m/bud0.webp" alt="" class="lg"> Chưa học</span><span><img src="m/bud1.webp" alt="" class="lg"> Đang học</span><span><img src="m/bud2.webp" alt="" class="lg"> Đã học xong</span></div>
  ${PRE.length?`<div class="grp"><b>入门 · Nhập môn</b><span>${PRE.length} buổi trước Bài 1</span></div>
  <div class="map pre">${PRE.map(p=>TILE(p[0],p[3])).join('')}</div>`:''}
+ ${STAFF()&&TESTS.length?`<a class="card yt-link" href="#ket-qua-test" style="margin-top:14px"><span class="lab">Dành cho giáo viên</span><br><span class="big">Mở bài test và xem kết quả</span></a>`:''}
  <div class="grp"><b>正课 · ${TOTAL} bài</b><span>Bài 1 đến Bài ${TOTAL} · 学习小结 sau Bài ${XJS.map(x=>x[4]).join(', ')} · ôn tập sau Bài 10 và Bài ${TOTAL}${TESTS.length?` · test sau Bài ${TESTS.map(t=>t.den).join(', ')}`:''}</span></div>
  <div class="map">${MAIN.map(n=>{const r=revOf(n),t=TESTS.find(x=>String(x.den)===n);return (r?TILE(n,r[3],xjOf(n)?'rev xjt':'rev'):TILE(n,cn(+n)))+(t?`<a class="les test" href="#test-${BOOK}-${t.k}"><span class="cal" style="font-size:34px">测</span><span class="n">Bài test ${t.k}</span><span class="st">Bài ${t.tu}–${t.den} · trên lớp</span></a>`:'')}).join('')}</div>
  <div class="grp"><b>结业 · Thi cuối khóa</b><span>đề thi theo dạng HSK 3.0 và HSKK</span></div>

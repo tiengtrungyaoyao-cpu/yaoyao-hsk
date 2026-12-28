@@ -96,7 +96,7 @@ const spoke=(a,sm)=>{if(!a)return '';if(a.ls==null)return `<div class="sk-res sm
  return `<div class="sk-res${sm?' sm':''}"><div class="sk-pc"><b>${pct(a.ls)}<small>%</small></b>${stars(a.ls)}</div><div class="sk-smsg">${STARMSG[starN(a.ls)]}${a.sc>a.ls?` Cao nhất: ${pct(a.sc)}%.`:''}</div>${P?`<div class="sk-pt">${['Âm đầu','Vần','Thanh điệu'].map((l,i)=>P[i]==null?'':`<span class="${P[i]>=80?'ok':P[i]>=55?'mid':'no'}">${l} <b>${P[i]}%</b></span>`).join('')}</div>`:''}${hints(a)}</div>`};
 const mineBtn=id=>MINE[id]?`<button type="button" class="sk-play" data-sk-play="${esc(MINE[id])}"><span aria-hidden="true">▶</span> Giọng em</button>`:'';
 const nextBtn=id=>`<button type="button" class="sk-next" data-sk-next="${esc(id)}">Câu tiếp ›</button>`;
-const heardBox=a=>a?(a.ls!=null?`<div class="sk-said">${a.m&&a.m.length?`<span class="zh">${marks('',a)}</span>`:''}<small class="py">Máy nghe được: ${esc(a.hd||'(không rõ)')}</small></div>`:'')+spoke(a):'';
+const heardBox=a=>a?(a.ls!=null?`<div class="sk-said">${a.txt?'<small>Câu em vừa nói:</small><br>':''}${a.m&&a.m.length?`<span class="zh">${marks('',a)}</span>`:''}<small class="py">Máy nghe được: ${esc(a.hd||'(không rõ)')}</small></div>`:'')+spoke(a):'';
 
 /* ---------- từng dạng câu ---------- */
 function item(n,k,it,id,num){const s=st(n,k),a=s.a[id];const head=t=>`<div class="qh"><span class="qn">${num}</span>${t||''}</div>`;
@@ -125,7 +125,7 @@ function item(n,k,it,id,num){const s=st(n,k),a=s.a[id];const head=t=>`<div class
   ${spoke(a)}<div class="row sk-acts">${playBtn(au,'Giọng mẫu')}${mineBtn(id)}${micBtns(id,a?'Nói lại':'Nói')}${a?nextBtn(id):''}</div></div>`;
  case 'chat':return `<div class="q sk-chat">${head()}<div class="bub yy"><img src="img/nv/av/yaoyao.webp" alt=""><div><div class="zh">${esc(it.zh)}</div>${PY?`<small class="py">${esc(it.p)}</small>`:''}<div>${playBtn(au,'Nghe')}</div></div></div>
   ${it.pic?pic(n,it.pic,'sm'):''}<div class="bub me">${a?'<div class="hint">Em đã trả lời</div>':'<div class="hint">Đến lượt em trả lời…</div>'}<div class="row">${micBtns(id,'Trả lời')}</div></div>
-  ${a?heardBox(a)+`<div class="sk-model">Câu trả lời mẫu: <span class="zh">${esc(it.model)}</span> <small>${esc(it.mp||'')}</small>${it.ex?`<br><small>${esc(it.ex)}</small>`:''}</div>`:''}</div>`;
+  ${a?heardBox(a)+`<div class="sk-model">Gợi ý một cách trả lời (em không cần nói giống): <span class="zh">${esc(it.model)}</span> <small>${esc(it.mp||'')}</small>${it.ex?`<br><small>${esc(it.ex)}</small>`:''}</div>`:''}</div>`;
  case 'mcq':{const long=it.opts.some(o=>String(o).length>6);
   return `<div class="q">${head((it.au?playBtn(au,it.al||'Nghe'):'')+(it.zh?`<span class="zh big">${esc(it.zh)}</span>`:'')+(it.q?`<span>${esc(it.q)}</span>`:''))}${it.zh&&PY&&it.qp?`<div class="py">${esc(it.qp)}</div>`:''}${it.pic?pic(n,it.pic,'sm'):''}
   <div class="${long?'sk-list':'opts'}">${it.opts.map((o,i)=>{let c='';if(a){if(i===it.ans)c=' ok';else if(a.v===i)c=' no'}return `<button type="button" class="opt${long?' left':''}${c}" ${a?'disabled':''} data-sk-pick="${id}|${i}">${long?`<b>${'ABCDEF'[i]}</b> `:''}<span class="${it.vi?'':'zh'}">${esc(o)}</span>${PY&&it.op?`<small class="py">${esc(it.op[i])}</small>`:''}</button>`}).join('')}</div>
@@ -178,9 +178,9 @@ function shuffle(arr,seed){const a=arr.slice();let x=seed||1;for(let i=a.length-
 function chatThread(n,k,p,pi){const s=st(n,k);let out='',open=true;
  p.items.forEach((it,ii)=>{if(!open)return;const id=pi+'-'+ii,a=s.a[id],au=it.au?C.CONTENT+it.au:'';
   out+=(it.q?`<div class="sk-task">${esc(it.q)}</div>`:'')+`<div class="bub yy"><img src="img/nv/av/yaoyao.webp" alt=""><div><div class="zh">${esc(it.zh)}</div>${PY?`<small class="py">${esc(it.p)}</small>`:''}<div>${playBtn(au,'Nghe',it.zh)}</div></div></div>${it.pic?pic(n,it.pic,'sm'):''}`;
-  if(a){const g=a.ls==null?a.sc:a.ls,v=a.ok===false||g<.45?['no','Chưa đúng ý, em xem câu mẫu rồi nói lại nhé']:g>=.72?['ok','Trả lời đúng ý ✓']:['mid','Đúng ý, phát âm cần rõ hơn'];
+  if(a){const g=a.ls==null?a.sc:a.ls,v=a.ok===false||g<.45?['no',a.txt&&a.ok===false?'Máy chưa chắc câu này trả lời đúng câu hỏi. Em nói rõ hơn nhé':'Chưa rõ, em nói lại nhé']:g>=.72?['ok','Trả lời đúng ý ✓']:['mid','Đúng ý, phát âm cần rõ hơn'];
    out+=`<div class="bub me ${v[0]}"><div class="vd">${v[1]}</div>${heardBox(a)}<div class="row">${mineBtn(id)}${micBtns(id,'Nói lại')}</div>
-    <div class="sk-model">Mẫu: <span class="zh">${esc(it.model)}</span> <small>${esc(it.mp||'')}</small>${it.ex?`<br><small>${esc(it.ex)}</small>`:''}</div></div>`}
+    <div class="sk-model">Gợi ý một cách trả lời (em không cần nói giống): <span class="zh">${esc(it.model)}</span> <small>${esc(it.mp||'')}</small>${it.ex?`<br><small>${esc(it.ex)}</small>`:''}</div></div>`}
   else{out+=`<div class="sk-turn">${micBtns(id,'Trả lời',true)}${VOICE?'<small>Bấm rồi trả lời · tự dừng khi em im lặng</small>':''}</div>`;open=false}});
  return `<div class="q sk-chat sk-thread">${out}</div>`}
 
@@ -281,7 +281,7 @@ function listen(n,k,id,btn){
   if(MINE[id])URL.revokeObjectURL(MINE[id]);MINE[id]=v.url;
   try{const M=await PA.loadMap(C.CONTENT+'phat-am.json');await PA.load();say('Đang chấm…');await new Promise(r=>setTimeout(r,30));
    const r=await PA.judge(v.x,tg,M),prev=st(n,k).a[id],old=prev&&prev.ls!=null?prev.sc:0;
-   const o={sc:Math.max(old||0,r.sc),ls:r.sc,m:r.m,hd:r.hd,pt:r.pt,ok:r.ok};if(r.echo)C.toast('Em đang nhắc lại câu hỏi. Em trả lời câu hỏi đó nhé.');if(prev){delete prev.heard;delete prev.self;delete prev.rec}
+   const o={sc:Math.max(old||0,r.sc),ls:r.sc,m:r.m,hd:r.hd,pt:r.pt,ok:r.ok,txt:r.txt};if(r.echo)C.toast('Em đang nhắc lại câu hỏi. Em trả lời câu hỏi đó nhé.');if(prev){delete prev.heard;delete prev.self;delete prev.rec}
    record(n,k,id,o);
    if(it.type==='chat'&&!prev){const[pi,ii]=id.split('-').map(Number),nx=find(n,k,pi+'-'+(ii+1));if(nx&&nx.type==='chat'&&nx.au)setTimeout(()=>play(C.CONTENT+nx.au),700)}
   }catch(e){WARM=0;C.toast(MICERR.tai)}

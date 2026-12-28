@@ -270,3 +270,6 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - HSK 3: Bài 2–18, x1–x6, r1, r2, kt; Bài 1 còn thiếu BTVN (chờ SBT).
 - YCT 1, YCT 2: đủ. YCT 3–4: chưa làm.
 - Boya Sơ cấp 1: ĐỦ trọn cuốn (p1–p4, Bài 1–30, r1–r4, kt, test 1–6) 28/12/2026.
+
+## Luyện nói tự do (28/12/2026)
+- Trò chuyện / nhìn tranh nói: máy viết ra câu em vừa nói rồi chấm theo chính câu đó (`ngheTuDo` trong phatam.js), không ép theo câu mẫu. Chi tiết ở CLAUDE.md web Boya. Lối vào mở bài test có thêm ở đầu danh sách bài và trong ô 测 (chỉ giáo viên thấy).

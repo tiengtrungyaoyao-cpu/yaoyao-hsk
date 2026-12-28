@@ -39,7 +39,7 @@ function gate(d,b,k,lop){const me=C.me(),staff=C.staff(),old=(()=>{try{return JS
   <label>Mã lớp<input id="ktLop" maxlength="20" required autocapitalize="characters" value="${esc((lop||(!staff&&me&&me.class_code)||old.lop||'').toUpperCase())}" placeholder="Ví dụ HY01-K01"></label>
   <button class="btn" type="submit">Bắt đầu làm bài</button><p id="ktMsg" role="alert"></p>
   <ul><li>Câu hỏi của mỗi bạn được xáo thứ tự khác nhau.</li><li>Bài tự lưu khi em làm. Hết giờ bài tự nộp.</li><li>Máy ghi lại mỗi lần em rời khỏi trang làm bài.</li><li>Phần tự luận gõ bằng bàn phím tiếng Trung.</li></ul>
-  ${staff?'<button class="btn ghost" type="button" id="ktThu">Cô xem thử (không lưu)</button>':''}</form>`);
+  ${staff?'<a class="btn" href="#ket-qua-test" style="text-align:center">Mở bài test cho lớp, xem kết quả</a><button class="btn ghost" type="button" id="ktThu">Cô xem thử (không lưu)</button>':''}</form>`);
  const begin=(o)=>{R=Object.assign({b,k,ans:{},out:0,start:Date.now()},o);put();paper(d);scrollTo(0,0)};
  $('#ktGate').onsubmit=async e=>{e.preventDefault();const ten=$('#ktTen').value.trim(),l=$('#ktLop').value.trim().toUpperCase(),bt=$('#ktGate .btn'),id=uid();if(!C.sb){$('#ktMsg').textContent='Chưa nối được máy chủ. Em tải lại trang nhé.';return}
   bt.disabled=true;$('#ktMsg').textContent='';const{error}=await C.sb.rpc('yy_test_vao',{p_id:id,p_book:b,p_test:k,p_name:ten,p_class:l}).then(r=>r,x=>({error:x}));bt.disabled=false;
