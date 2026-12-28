@@ -233,6 +233,11 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - **PPT YCT 2 là bài giảng của cô Lucy (乐易学), có ghi "chỉ dùng dạy cá nhân, không chia sẻ công khai"** → web KHÔNG lấy ảnh, video, slide của PPT này; chỉ theo thứ tự dạy và dùng băng sách. Tranh = tranh sách + biểu tượng.
 - Dạng câu kiểm tra mới trong yct.js: `rpic` (đọc → chọn tranh), `ltxt` (nghe → chọn chữ), nhóm `choncau`. Đáp án bài Test sách do Claude tự giải (bản quét thiếu trang đáp án).
 
+## YCT 1 Bài 1–10 (28/12/2026) — YCT 1 nay đủ Bài 1–11 + Ôn tập
+- Dùng CHUNG khung `tools/yct2/`, bật bằng biến `YCT=1`: nội dung ở `tools/yct1b/baiN.py`, chạy `YCT=1 python3 tools/yct2/chay.py N|all <tư liệu>` → `hz_data.py` → `phat_am.py` → `build.py`. Từ gốc lấy ở `on-tap.json` (`b` = bài học từ đó, chặn dùng sớm); kho từ `content/yct-1/tu.json`. Bài 11 và Ôn tập giữ nguyên bản cũ. Bảng từ có cột thứ 8 = số băng; spec ảnh `('tep', đường dẫn)` = ảnh có sẵn trong repo (cờ nước).
+- Tư liệu `/home/claude/yct1` (mất khi hết phiên): sách 200 dpi, `am/N-k.mp3` trên máy cô (thư mục YCT/YCT1, chỉ đọc). Bài kiểm tra gồm nguyên bài Test của sách, đáp án theo sách tr.62. Tranh = tranh sách + biểu tượng Fluent; KHÔNG lấy slide, video của PPT.
+- **Nguồn ảnh cần cô quyết**: PPT YCT 1 cũng của cô Lucy, ghi không chia sẻ công khai. Bài 11, Ôn tập YCT 1 làm trước đây có dùng ảnh minh họa từ và 2 video lấy từ PPT này; YCT 1 Bài 1–10 và YCT 2 mượn lại một số ảnh từ đó. Đã báo cô 28/12/2026, chờ cô trả lời có thay hay không.
+
 ## Chấm phát âm (28/12/2026, cả hai web, cô yêu cầu: nói sai vẫn báo đúng, điện thoại không dùng được)
 - `phatam.js` + `lib/phatam/` (dùng chung, giữ hai web giống nhau; khu YCT cũng dùng) thay hẳn bộ nghe của trình duyệt. Ghi âm Web Audio → mô hình âm vị nhỏ (sherpa-onnx kws-zipformer-wenetspeech-3.3M, Apache 2.0, ~5 MB + onnxruntime-web 1.17.3) nghe từng thanh mẫu, vận mẫu có thanh → đối chiếu câu mẫu → thêm mạng nhỏ `thanh.json` kiểm cao độ giọng (tập từ âm trên web) để đọc ngang thanh bị trừ. Chạy trong máy học viên, KHÔNG gửi, KHÔNG lưu giọng.
 - Kết quả: phần trăm + sao (≥88% 3 sao, ≥72% 2 sao, ≥45% 1 sao), điểm Âm đầu / Vần / Thanh điệu, chữ đỏ kèm lời chỉ sai. `S.sk…a[id]`: `sc` cao nhất, `ls` lần vừa nói, `m`, `hd`, `pt`. Điểm cũ không có `ls` bị thay khi nói lại.
@@ -263,4 +268,4 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - HSK 1: ĐỦ 28 buổi (p1–p4, Bài 1–15, x1–x5, r1–r3, kt) + test 1–3.
 - HSK 2: Bài 9–15, x3–x5, r1, r2, kt, test 2–3. Đã có Bài 1–8, x1, x2, r3, test 1. r3 phần Bài 8–15 cần đối chiếu lại với sách.
 - HSK 3: Bài 2–18, x1–x6, r1, r2, kt; Bài 1 còn thiếu BTVN (chờ SBT).
-- YCT 1: Bài 1–10 (đang có Ôn tập và Bài 11). YCT 2: đủ. YCT 3–4: chưa làm.
+- YCT 1, YCT 2: đủ. YCT 3–4: chưa làm.

@@ -1,0 +1,1406 @@
+{
+ "title": "我六岁。",
+ "vi": "Bài 5 · Mình 6 tuổi.",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "我六岁。",
+   "py": "Wǒ liù suì.",
+   "vi": "Mình 6 tuổi.",
+   "so": "第五课",
+   "img": "5-bk1"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "5-maytuoi",
+     "Hỏi tuổi: 几岁, 多大"
+    ],
+    [
+     "5-be6",
+     "Nói mình mấy tuổi"
+    ],
+    [
+     "5-cung",
+     "Nói “cũng”: 也"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "4-n4",
+     "q": {
+      "zh": "你家有几口人？",
+      "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+      "vi": "Nhà bạn có mấy người?",
+      "au": "5/sk/82ab0c4ae9.mp3"
+     },
+     "a": {
+      "zh": "我家有四口人。",
+      "py": "Wǒ jiā yǒu sì kǒu rén.",
+      "vi": "Nhà mình có bốn người.",
+      "au": "5/sk/aacd582e69.mp3"
+     }
+    },
+    {
+     "img": "4-bk2",
+     "q": {
+      "zh": "你有姐姐吗？",
+      "py": "Nǐ yǒu jiějie ma?",
+      "vi": "Bạn có chị gái không?",
+      "au": "5/sk/8099e91809.mp3"
+     },
+     "a": {
+      "zh": "没有。我有一个妹妹。",
+      "py": "Méiyǒu. Wǒ yǒu yí ge mèimei.",
+      "vi": "Không có. Mình có một em gái.",
+      "au": "5/sk/b68baf86fb.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "shiyi",
+    "shier",
+    "shiwu",
+    "ershi",
+    "sanshi",
+    "yibai"
+   ],
+   "n": 6
+  },
+  {
+   "k": "cards",
+   "t": [
+    "十一 到 一百",
+    "",
+    "Đếm số lớn hơn 10"
+   ],
+   "w": [
+    "shiyi",
+    "shier",
+    "shiwu",
+    "ershi",
+    "sanshi",
+    "wushi",
+    "yibai"
+   ],
+   "n": 4
+  },
+  {
+   "k": "tu",
+   "w": "sui",
+   "vd": [
+    {
+     "zh": "你几岁？",
+     "py": "Nǐ jǐ suì?",
+     "vi": "Bạn mấy tuổi?",
+     "au": "5/sk/27fa1484fe.mp3"
+    },
+    {
+     "zh": "妹妹三岁。",
+     "py": "Mèimei sān suì.",
+     "vi": "Em gái 3 tuổi.",
+     "au": "5/sk/23df3e248b.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你几岁？",
+    "",
+    "Bấm tranh rồi trả lời"
+   ],
+   "q": {
+    "zh": "你几岁？",
+    "py": "Nǐ jǐ suì?",
+    "vi": "Bạn mấy tuổi?",
+    "au": "5/sk/27fa1484fe.mp3"
+   },
+   "o": [
+    {
+     "img": "5-be6",
+     "s": {
+      "zh": "我六岁。",
+      "py": "Wǒ liù suì.",
+      "vi": "Mình 6 tuổi.",
+      "au": "5/s/2-6_29.mp3"
+     }
+    },
+    {
+     "img": "5-be7",
+     "s": {
+      "zh": "我七岁。",
+      "py": "Wǒ qī suì.",
+      "vi": "Mình 7 tuổi.",
+      "au": "5/s/4-13_64.mp3"
+     }
+    },
+    {
+     "img": "5-be8",
+     "s": {
+      "zh": "我八岁。",
+      "py": "Wǒ bā suì.",
+      "vi": "Mình 8 tuổi.",
+      "au": "5/sk/2a0709a7a4.mp3"
+     }
+    },
+    {
+     "img": "5-be10",
+     "s": {
+      "zh": "我十岁。",
+      "py": "Wǒ shí suì.",
+      "vi": "Mình 10 tuổi.",
+      "au": "5/sk/f48ddf3ac6.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我＿＿岁。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "5-bk1",
+   "o": [
+    {
+     "zh": "月月，你几岁？",
+     "py": "Yuèyue, nǐ jǐ suì?",
+     "vi": "Nguyệt Nguyệt, cháu mấy tuổi?",
+     "au": "5/s/2-2_98.mp3"
+    },
+    {
+     "zh": "我六岁。",
+     "py": "Wǒ liù suì.",
+     "vi": "Cháu 6 tuổi.",
+     "au": "5/s/2-6_29.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "5/s/2-2_98.mp3",
+    "5/s/2-6_29.mp3"
+   ],
+   "s": {
+    "zh": "月月几岁？",
+    "py": "Yuèyue jǐ suì?",
+    "vi": "Nguyệt Nguyệt mấy tuổi?",
+    "au": "5/sk/638bb4a35d.mp3"
+   },
+   "opts": [
+    "#9",
+    "#5",
+    "#6"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "tu",
+   "w": "duoda",
+   "vd": [
+    {
+     "zh": "你哥哥多大？",
+     "py": "Nǐ gēge duō dà?",
+     "vi": "Anh trai bạn bao nhiêu tuổi?",
+     "au": "5/s/2-11_65.mp3"
+    },
+    {
+     "zh": "老师，您多大？",
+     "py": "Lǎoshī, nín duō dà?",
+     "vi": "Cô ơi, cô bao nhiêu tuổi ạ?",
+     "au": "5/sk/a0bc917985.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "爷爷 奶奶 弟弟",
+    "",
+    "Mở rộng: người trong nhà"
+   ],
+   "w": [
+    "yeye",
+    "nainai",
+    "didi"
+   ],
+   "n": 3
+  },
+  {
+   "k": "tu",
+   "w": "ye",
+   "vd": [
+    {
+     "zh": "我是越南人，她也是越南人。",
+     "py": "Wǒ shì Yuènán rén, tā yě shì Yuènán rén.",
+     "vi": "Mình là người Việt Nam, bạn ấy cũng là người Việt Nam.",
+     "au": "5/sk/4e2bc87057.mp3"
+    },
+    {
+     "zh": "我八岁，他也八岁。",
+     "py": "Wǒ bā suì, tā yě bā suì.",
+     "vi": "Mình 8 tuổi, bạn ấy cũng 8 tuổi.",
+     "au": "5/sk/f99934c966.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "他也……岁",
+    "",
+    "Nói thêm “cũng”"
+   ],
+   "q": {
+    "zh": "他多大？",
+    "py": "Tā duō dà?",
+    "vi": "Bạn ấy bao nhiêu tuổi?",
+    "au": "5/sk/9db8377ebc.mp3"
+   },
+   "o": [
+    {
+     "img": "#6",
+     "s": {
+      "zh": "他也六岁。",
+      "py": "Tā yě liù suì.",
+      "vi": "Bạn ấy cũng 6 tuổi.",
+      "au": "5/s/2-13_88.mp3"
+     }
+    },
+    {
+     "img": "#9",
+     "s": {
+      "zh": "他也九岁。",
+      "py": "Tā yě jiǔ suì.",
+      "vi": "Bạn ấy cũng 9 tuổi.",
+      "au": "5/sk/e40aebc28f.mp3"
+     }
+    },
+    {
+     "img": "#12",
+     "s": {
+      "zh": "他也十二岁。",
+      "py": "Tā yě shí'èr suì.",
+      "vi": "Bạn ấy cũng 12 tuổi.",
+      "au": "5/sk/4cb7861e83.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "他也＿＿岁。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "5-bk2",
+   "o": [
+    {
+     "zh": "你哥哥多大？",
+     "py": "Nǐ gēge duō dà?",
+     "vi": "Anh trai cháu bao nhiêu tuổi?",
+     "au": "5/s/2-11_65.mp3"
+    },
+    {
+     "zh": "他也六岁。",
+     "py": "Tā yě liù suì.",
+     "vi": "Anh ấy cũng 6 tuổi.",
+     "au": "5/s/2-13_88.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "5/s/2-11_65.mp3",
+    "5/s/2-13_88.mp3"
+   ],
+   "s": {
+    "zh": "她哥哥多大？",
+    "py": "Tā gēge duō dà?",
+    "vi": "Anh trai bạn ấy bao nhiêu tuổi?",
+    "au": "5/sk/a77b2d5ef2.mp3"
+   },
+   "opts": [
+    "#10",
+    "#6",
+    "#8"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "ershi",
+    "yibai",
+    "didi",
+    "yeye",
+    "nainai",
+    "sui",
+    "duoda",
+    "shiyi",
+    "ye"
+   ],
+   "n": 5
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "你几岁？",
+      "py": "Nǐ jǐ suì?",
+      "vi": "Bạn mấy tuổi?",
+      "au": "5/sk/27fa1484fe.mp3"
+     },
+     {
+      "zh": "我七岁。",
+      "py": "Wǒ qī suì.",
+      "vi": "Mình 7 tuổi.",
+      "au": "5/s/4-13_64.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你哥哥多大？",
+      "py": "Nǐ gēge duō dà?",
+      "vi": "Anh trai bạn bao nhiêu tuổi?",
+      "au": "5/s/2-11_65.mp3"
+     },
+     {
+      "zh": "他十二岁。",
+      "py": "Tā shí'èr suì.",
+      "vi": "Anh ấy 12 tuổi.",
+      "au": "5/sk/036042e427.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你家有几口人？",
+      "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+      "vi": "Nhà bạn có mấy người?",
+      "au": "5/sk/39debbb2f2.mp3"
+     },
+     {
+      "zh": "四口人。",
+      "py": "Sì kǒu rén.",
+      "vi": "Bốn người.",
+      "au": "5/sk/6df7274cdc.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "我家的相册",
+    "wǒ jiā de xiàngcè",
+    "Truyện nhỏ: Quyển ảnh nhà mình"
+   ],
+   "o": [
+    [
+     "5-tr1",
+     {
+      "zh": "弟弟一岁，妹妹也一岁。",
+      "py": "Dìdi yí suì, mèimei yě yí suì.",
+      "vi": "Em trai 1 tuổi, em gái cũng 1 tuổi.",
+      "au": "5/s/4-7_36.mp3"
+     }
+    ],
+    [
+     "5-tr2",
+     {
+      "zh": "我七岁。",
+      "py": "Wǒ qī suì.",
+      "vi": "Mình 7 tuổi.",
+      "au": "5/s/4-13_64.mp3"
+     }
+    ],
+    [
+     "5-tr3",
+     {
+      "zh": "爸爸三十五岁，妈妈也三十五岁。",
+      "py": "Bàba sānshíwǔ suì, māma yě sānshíwǔ suì.",
+      "vi": "Bố 35 tuổi, mẹ cũng 35 tuổi.",
+      "au": "5/s/4-17_30.mp3"
+     }
+    ],
+    [
+     "5-tr4",
+     {
+      "zh": "爷爷六十岁，奶奶也六十岁。",
+      "py": "Yéye liùshí suì, nǎinai yě liùshí suì.",
+      "vi": "Ông 60 tuổi, bà cũng 60 tuổi.",
+      "au": "5/s/4-26_62.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "loi",
+   "t": [
+    "你几岁？",
+    "Nǐ jǐ suì?",
+    "Hát đối đáp"
+   ],
+   "au": "5/s/ve.mp3",
+   "o": [
+    [
+     "laoshi",
+     "玛丽，玛丽，你几岁？",
+     "Mǎlì, Mǎlì, nǐ jǐ suì?",
+     "Mary, Mary, con mấy tuổi?"
+    ],
+    [
+     "5-be8",
+     "八岁，八岁，我八岁。",
+     "Bā suì, bā suì, wǒ bā suì.",
+     "Tám tuổi, tám tuổi, con tám tuổi."
+    ],
+    [
+     "laoshi",
+     "老师，老师，您多大？",
+     "Lǎoshī, lǎoshī, nín duō dà?",
+     "Cô ơi, cô ơi, cô bao nhiêu tuổi?"
+    ],
+    [
+     "5-biMat",
+     "秘密，秘密，是秘密。",
+     "Mìmì, mìmì, shì mìmì.",
+     "Bí mật, bí mật, là bí mật."
+    ]
+   ]
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "你",
+      "哥哥",
+      "多大？"
+     ],
+     "s": {
+      "zh": "你哥哥多大？",
+      "py": "Nǐ gēge duō dà?",
+      "vi": "Anh trai bạn bao nhiêu tuổi?",
+      "au": "5/s/2-11_65.mp3"
+     }
+    },
+    {
+     "t": [
+      "我",
+      "妹妹",
+      "也",
+      "六岁。"
+     ],
+     "s": {
+      "zh": "我妹妹也六岁。",
+      "py": "Wǒ mèimei yě liù suì.",
+      "vi": "Em gái mình cũng 6 tuổi.",
+      "au": "5/sk/18a4fe747f.mp3"
+     }
+    },
+    {
+     "t": [
+      "他",
+      "是",
+      "我",
+      "弟弟。"
+     ],
+     "s": {
+      "zh": "他是我弟弟。",
+      "py": "Tā shì wǒ dìdi.",
+      "vi": "Đây là em trai mình.",
+      "au": "5/sk/9a4376b2f9.mp3"
+     }
+    },
+    {
+     "t": [
+      "爸爸",
+      "三十五",
+      "岁。"
+     ],
+     "s": {
+      "zh": "爸爸三十五岁。",
+      "py": "Bàba sānshíwǔ suì.",
+      "vi": "Bố 35 tuổi.",
+      "au": "5/sk/b915672734.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "sui",
+    "duoda",
+    "ye",
+    "shiyi",
+    "ershi",
+    "yibai",
+    "didi",
+    "yeye",
+    "nainai"
+   ],
+   "n": 5,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "nghe",
+  "bong",
+  "nha",
+  "khac"
+ ],
+ "tv": [
+  "sui",
+  "duoda",
+  "ye",
+  "shiyi",
+  "shier",
+  "ershi",
+  "yibai",
+  "didi",
+  "yeye",
+  "nainai",
+  "jia",
+  "gege",
+  "you",
+  "ji",
+  "shiwu",
+  "sanshi",
+  "wushi"
+ ],
+ "noun": [
+  "shiyi",
+  "shier",
+  "shiwu",
+  "ershi",
+  "sanshi",
+  "wushi",
+  "yibai",
+  "didi",
+  "yeye",
+  "nainai",
+  "baba",
+  "mama",
+  "gege",
+  "jiejie",
+  "meimei",
+  "jia"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "你",
+    "哥哥",
+    "多大？"
+   ],
+   "s": {
+    "zh": "你哥哥多大？",
+    "py": "Nǐ gēge duō dà?",
+    "vi": "Anh trai bạn bao nhiêu tuổi?",
+    "au": "5/s/2-11_65.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "妹妹",
+    "也",
+    "六岁。"
+   ],
+   "s": {
+    "zh": "我妹妹也六岁。",
+    "py": "Wǒ mèimei yě liù suì.",
+    "vi": "Em gái mình cũng 6 tuổi.",
+    "au": "5/sk/18a4fe747f.mp3"
+   }
+  },
+  {
+   "t": [
+    "他",
+    "是",
+    "我",
+    "弟弟。"
+   ],
+   "s": {
+    "zh": "他是我弟弟。",
+    "py": "Tā shì wǒ dìdi.",
+    "vi": "Đây là em trai mình.",
+    "au": "5/sk/9a4376b2f9.mp3"
+   }
+  },
+  {
+   "t": [
+    "爸爸",
+    "三十五",
+    "岁。"
+   ],
+   "s": {
+    "zh": "爸爸三十五岁。",
+    "py": "Bàba sānshíwǔ suì.",
+    "vi": "Bố 35 tuổi.",
+    "au": "5/sk/b915672734.mp3"
+   }
+  },
+  {
+   "t": [
+    "你",
+    "几",
+    "岁？"
+   ],
+   "s": {
+    "zh": "你几岁？",
+    "py": "Nǐ jǐ suì?",
+    "vi": "Bạn mấy tuổi?",
+    "au": "5/sk/27fa1484fe.mp3"
+   }
+  },
+  {
+   "t": [
+    "奶奶",
+    "也",
+    "六十",
+    "岁。"
+   ],
+   "s": {
+    "zh": "奶奶也六十岁。",
+    "py": "Nǎinai yě liùshí suì.",
+    "vi": "Bà cũng 60 tuổi.",
+    "au": "5/sk/3e324c3dce.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "shiyi",
+    "ershi",
+    "nainai",
+    "yibai"
+   ],
+   2
+  ],
+  [
+   [
+    "yeye",
+    "nainai",
+    "didi",
+    "zhongguo"
+   ],
+   3
+  ],
+  [
+   [
+    "baba",
+    "sanshi",
+    "mama",
+    "gege"
+   ],
+   1
+  ],
+  [
+   [
+    "sui",
+    "laoshi",
+    "didi",
+    "ta"
+   ],
+   0
+  ]
+ ],
+ "viet": [
+  "六",
+  "七",
+  "八",
+  "九",
+  "十"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "弟弟",
+    "py": "dìdi",
+    "vi": "em trai",
+    "au": "5/sk/c55514ca66.mp3"
+   },
+   "img": "5-emtrai",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "二十",
+    "py": "èrshí",
+    "vi": "20",
+    "au": "5/sk/6a96294c05.mp3"
+   },
+   "img": "jiejie",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我是越南人，她也是越南人。",
+    "py": "Wǒ shì Yuènán rén, tā yě shì Yuènán rén.",
+    "vi": "Mình là người Việt Nam, bạn ấy cũng là người Việt Nam.",
+    "au": "5/sk/4e2bc87057.mp3"
+   },
+   "img": "3-coviet",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "他也十二岁。",
+    "py": "Tā yě shí'èr suì.",
+    "vi": "Bạn ấy cũng 12 tuổi.",
+    "au": "5/sk/4cb7861e83.mp3"
+   },
+   "img": "#6",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你几岁？\n我八岁。",
+    "py": "Nǐ jǐ suì?\nWǒ bā suì.",
+    "vi": "Bạn mấy tuổi?\nMình 8 tuổi.",
+    "au": "5/sk/c04af901be.mp3"
+   },
+   "opts": [
+    "5-be6",
+    "5-be8",
+    "5-be10"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你爷爷多大？\n他六十岁。",
+    "py": "Nǐ yéye duō dà?\nTā liùshí suì.",
+    "vi": "Ông bạn bao nhiêu tuổi?\nÔng 60 tuổi.",
+    "au": "5/sk/dff44e32b0.mp3"
+   },
+   "opts": [
+    "#60",
+    "#16",
+    "#50"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "他是谁？\n他是我弟弟，他一岁。",
+    "py": "Tā shì shéi?\nTā shì wǒ dìdi, tā yí suì.",
+    "vi": "Đây là ai?\nLà em trai mình, em 1 tuổi.",
+    "au": "5/sk/44c70382b6.mp3"
+   },
+   "opts": [
+    "5-ong",
+    "gege",
+    "5-emtrai"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "十五",
+    "py": "Shíwǔ",
+    "vi": "mười lăm",
+    "au": "5/sk/abbdeca4c7.mp3"
+   },
+   "opts": [
+    "#50",
+    "#15",
+    "#5"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "月月，你几岁？",
+    "py": "Yuèyue, nǐ jǐ suì?",
+    "vi": "Nguyệt Nguyệt, cháu mấy tuổi?",
+    "au": "5/s/2-2_98.mp3"
+   },
+   "img": "5-bk1"
+  },
+  {
+   "s": {
+    "zh": "我六岁。",
+    "py": "Wǒ liù suì.",
+    "vi": "Cháu 6 tuổi.",
+    "au": "5/s/2-6_29.mp3"
+   },
+   "img": "5-be6"
+  },
+  {
+   "s": {
+    "zh": "你哥哥多大？",
+    "py": "Nǐ gēge duō dà?",
+    "vi": "Anh trai cháu bao nhiêu tuổi?",
+    "au": "5/s/2-11_65.mp3"
+   },
+   "img": "gege"
+  },
+  {
+   "s": {
+    "zh": "他也六岁。",
+    "py": "Tā yě liù suì.",
+    "vi": "Anh ấy cũng 6 tuổi.",
+    "au": "5/s/2-13_88.mp3"
+   },
+   "img": "#6"
+  },
+  {
+   "s": {
+    "zh": "弟弟一岁，妹妹也一岁。",
+    "py": "Dìdi yí suì, mèimei yě yí suì.",
+    "vi": "Em trai 1 tuổi, em gái cũng 1 tuổi.",
+    "au": "5/s/4-7_36.mp3"
+   },
+   "img": "5-tr1"
+  },
+  {
+   "s": {
+    "zh": "爷爷六十岁，奶奶也六十岁。",
+    "py": "Yéye liùshí suì, nǎinai yě liùshí suì.",
+    "vi": "Ông 60 tuổi, bà cũng 60 tuổi.",
+    "au": "5/s/4-26_62.mp3"
+   },
+   "img": "5-tr4"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "你几岁？",
+    "py": "Nǐ jǐ suì?",
+    "vi": "Bạn mấy tuổi?",
+    "au": "5/sk/d0a638501b.mp3"
+   },
+   "a": {
+    "zh": "我八岁。",
+    "py": "Wǒ bā suì.",
+    "vi": "Mình 8 tuổi.",
+    "au": "5/sk/41a00328d3.mp3"
+   },
+   "keys": "岁",
+   "img": "5-be8"
+  },
+  {
+   "q": {
+    "zh": "你爸爸多大？",
+    "py": "Nǐ bàba duō dà?",
+    "vi": "Bố con bao nhiêu tuổi?",
+    "au": "5/sk/ae897cbc45.mp3"
+   },
+   "a": {
+    "zh": "我爸爸三十五岁。",
+    "py": "Wǒ bàba sānshíwǔ suì.",
+    "vi": "Bố mình 35 tuổi.",
+    "au": "5/sk/bf0995561e.mp3"
+   },
+   "keys": "岁",
+   "img": "gege"
+  },
+  {
+   "q": {
+    "zh": "你家有几口人？",
+    "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+    "vi": "Nhà bạn có mấy người?",
+    "au": "5/sk/82ab0c4ae9.mp3"
+   },
+   "a": {
+    "zh": "我家有四口人。",
+    "py": "Wǒ jiā yǒu sì kǒu rén.",
+    "vi": "Nhà mình có bốn người.",
+    "au": "5/sk/aacd582e69.mp3"
+   },
+   "keys": "口|人",
+   "img": "4-n4"
+  },
+  {
+   "q": {
+    "zh": "你是哪国人？",
+    "py": "Nǐ shì nǎ guó rén?",
+    "vi": "Bạn là người nước nào?",
+    "au": "5/sk/79f58e7349.mp3"
+   },
+   "a": {
+    "zh": "我是越南人。",
+    "py": "Wǒ shì Yuènán rén.",
+    "vi": "Mình là người Việt Nam.",
+    "au": "5/sk/d5f1f150d2.mp3"
+   },
+   "keys": "越南|人",
+   "img": "3-nuoc"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Đúng hay sai",
+   "vi": "dungsai",
+   "items": [
+    {
+     "k": "tf",
+     "s": {
+      "zh": "五",
+      "py": "Wǔ",
+      "vi": "năm",
+      "au": "5/s/5-10_51.mp3"
+     },
+     "img": "5-t1",
+     "ok": 0
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "我的哥哥",
+      "py": "Wǒ de gēge",
+      "vi": "anh trai của mình",
+      "au": "5/s/5-16_79.mp3"
+     },
+     "img": "5-t2",
+     "ok": 1
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "月月，你几岁？\n我六岁。",
+      "py": "Yuèyue, nǐ jǐ suì?\nWǒ liù suì.",
+      "vi": "Nguyệt Nguyệt, bạn mấy tuổi?\nMình 6 tuổi.",
+      "au": "5/s/5-24_53.mp3"
+     },
+     "img": "5-t3",
+     "ok": 0
+    }
+   ]
+  },
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "二十",
+      "py": "Èrshí",
+      "vi": "hai mươi",
+      "au": "5/sk/0e8b28d781.mp3"
+     },
+     "opts": [
+      "#20",
+      "#12",
+      "#2"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "我妹妹六岁。",
+      "py": "Wǒ mèimei liù suì.",
+      "vi": "Em gái mình 6 tuổi.",
+      "au": "5/sk/04431c996d.mp3"
+     },
+     "opts": [
+      "5-be7",
+      "5-be10",
+      "5-be6"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "她是谁？\n她是我奶奶。",
+      "py": "Tā shì shéi?\nTā shì wǒ nǎinai.",
+      "vi": "Bà ấy là ai?\nLà bà nội mình.",
+      "au": "5/sk/14064ef5d7.mp3"
+     },
+     "opts": [
+      "5-ong",
+      "5-ba",
+      "mama"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "一百",
+      "py": "Yìbǎi",
+      "vi": "một trăm",
+      "au": "5/sk/ed7a01f7c2.mp3"
+     },
+     "opts": [
+      "#100",
+      "#10",
+      "#11"
+     ],
+     "ok": 0
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "多大",
+      "py": "duō dà",
+      "vi": "bao nhiêu tuổi"
+     },
+     "img": "5-maytuoi",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "十一",
+      "py": "shíyī",
+      "vi": "11"
+     },
+     "img": "jiejie",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "他也六岁。",
+      "py": "Tā yě liù suì.",
+      "vi": "Bạn ấy cũng 6 tuổi."
+     },
+     "img": "#9",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "他也九岁。",
+      "py": "Tā yě jiǔ suì.",
+      "vi": "Bạn ấy cũng 9 tuổi."
+     },
+     "img": "#9",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn từ điền vào chỗ trống",
+   "vi": "dientu",
+   "items": [
+    {
+     "k": "fill",
+     "img": "5-r4",
+     "s": {
+      "zh": "你家（　）几口人？\n四口人。",
+      "py": "Nǐ jiā (　) jǐ kǒu rén?\nSì kǒu rén.",
+      "vi": "Nhà bạn có mấy người?\nBốn người."
+     },
+     "opts": [
+      [
+       "九",
+       "jiǔ"
+      ],
+      [
+       "是",
+       "shì"
+      ],
+      [
+       "哪",
+       "nǎ"
+      ],
+      [
+       "有",
+       "yǒu"
+      ]
+     ],
+     "ok": 3
+    },
+    {
+     "k": "fill",
+     "img": "5-r5",
+     "s": {
+      "zh": "你是（　）国人？\n我是中国人。",
+      "py": "Nǐ shì (　) guó rén?\nWǒ shì Zhōngguó rén.",
+      "vi": "Bạn là người nước nào?\nMình là người Trung Quốc."
+     },
+     "opts": [
+      [
+       "九",
+       "jiǔ"
+      ],
+      [
+       "是",
+       "shì"
+      ],
+      [
+       "哪",
+       "nǎ"
+      ],
+      [
+       "有",
+       "yǒu"
+      ]
+     ],
+     "ok": 2
+    },
+    {
+     "k": "fill",
+     "img": "5-r6",
+     "s": {
+      "zh": "哪个（　）你哥哥？\n七号。",
+      "py": "Nǎge (　) nǐ gēge?\nQī hào.",
+      "vi": "Ai là anh trai bạn?\nSố 7."
+     },
+     "opts": [
+      [
+       "九",
+       "jiǔ"
+      ],
+      [
+       "是",
+       "shì"
+      ],
+      [
+       "哪",
+       "nǎ"
+      ],
+      [
+       "有",
+       "yǒu"
+      ]
+     ],
+     "ok": 1
+    },
+    {
+     "k": "fill",
+     "img": "5-r7",
+     "s": {
+      "zh": "你八岁吗？\n不，我（　）岁。",
+      "py": "Nǐ bā suì ma?\nBù, wǒ (　) suì.",
+      "vi": "Bạn 8 tuổi à?\nKhông, mình 9 tuổi."
+     },
+     "opts": [
+      [
+       "九",
+       "jiǔ"
+      ],
+      [
+       "是",
+       "shì"
+      ],
+      [
+       "哪",
+       "nǎ"
+      ],
+      [
+       "有",
+       "yǒu"
+      ]
+     ],
+     "ok": 0
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "dapnhanh",
+   "matthan"
+  ],
+  "hop": [
+   {
+    "k": "Trả lời thật",
+    "img": "5-maytuoi",
+    "q": "你几岁？",
+    "qp": "Nǐ jǐ suì?",
+    "a": "我八岁。",
+    "ap": "Wǒ bā suì."
+   },
+   {
+    "k": "Đọc số",
+    "img": "#35",
+    "q": "Số này đọc thế nào?",
+    "a": "三十五",
+    "ap": "Sānshíwǔ"
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "img": "5-cung",
+    "q": "Bạn ấy cũng 8 tuổi.",
+    "a": "他也八岁。",
+    "ap": "Tā yě bā suì."
+   },
+   {
+    "k": "Ôn Bài 4",
+    "img": "4-n3",
+    "q": "他家有几口人？",
+    "qp": "Tā jiā yǒu jǐ kǒu rén?",
+    "a": "他家有三口人。",
+    "ap": "Tā jiā yǒu sān kǒu rén."
+   }
+  ],
+  "matthan": {
+   "w": [
+    "yeye",
+    "nainai",
+    "didi",
+    "baba",
+    "mama",
+    "gege"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 1 – Bài 5, hỏi tuổi 3 người trong nhà rồi kể lại, quay video nộp lên Google Classroom.",
+ "houses": [
+  [
+   "家人",
+   "jiārén",
+   "Người trong nhà"
+  ],
+  [
+   "数字",
+   "shùzì",
+   "Con số"
+  ],
+  [
+   "国家",
+   "guójiā",
+   "Đất nước"
+  ],
+  [
+   "高兴吗？",
+   "gāoxìng ma?",
+   "Vui hay không?"
+  ]
+ ],
+ "sort": [
+  [
+   "yeye",
+   0
+  ],
+  [
+   "nainai",
+   0
+  ],
+  [
+   "didi",
+   0
+  ],
+  [
+   "mama",
+   0
+  ],
+  [
+   "shiyi",
+   1
+  ],
+  [
+   "ershi",
+   1
+  ],
+  [
+   "yibai",
+   1
+  ],
+  [
+   "zhongguo",
+   2
+  ],
+  [
+   "yuenan",
+   2
+  ],
+  [
+   "gaoxing",
+   3
+  ],
+  [
+   "bugaoxing",
+   3
+  ]
+ ]
+}

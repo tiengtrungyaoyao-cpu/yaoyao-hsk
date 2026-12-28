@@ -1,0 +1,1507 @@
+{
+ "title": "你的个子真高！",
+ "vi": "Bài 6 · Bạn cao thật đấy!",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "你的个子真高！",
+   "py": "Nǐ de gèzi zhēn gāo!",
+   "vi": "Bạn cao thật đấy!",
+   "so": "第六课",
+   "img": "6-bk2"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "yanjing",
+     "Gọi tên các bộ phận trên mặt"
+    ],
+    [
+     "6-cao",
+     "Tả: to, nhỏ, dài, cao"
+    ],
+    [
+     "6-that",
+     "Khen: 真高！真大！"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "5-maytuoi",
+     "q": {
+      "zh": "你几岁？",
+      "py": "Nǐ jǐ suì?",
+      "vi": "Bạn mấy tuổi?",
+      "au": "6/sk/d0a638501b.mp3"
+     },
+     "a": {
+      "zh": "我八岁。",
+      "py": "Wǒ bā suì.",
+      "vi": "Mình 8 tuổi.",
+      "au": "6/sk/41a00328d3.mp3"
+     }
+    },
+    {
+     "img": "5-ong",
+     "q": {
+      "zh": "你爷爷多大？",
+      "py": "Nǐ yéye duō dà?",
+      "vi": "Ông bạn bao nhiêu tuổi?",
+      "au": "6/sk/0b0c8c234a.mp3"
+     },
+     "a": {
+      "zh": "他六十岁。",
+      "py": "Tā liùshí suì.",
+      "vi": "Ông 60 tuổi.",
+      "au": "6/sk/484b1a5c83.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "toufa",
+    "yanjing",
+    "bizi",
+    "erduo",
+    "shou"
+   ],
+   "n": 5
+  },
+  {
+   "k": "tu",
+   "w": "toufa",
+   "vd": [
+    {
+     "zh": "我有头发。",
+     "py": "Wǒ yǒu tóufa.",
+     "vi": "Mình có tóc.",
+     "au": "6/sk/dcf7c4fdde.mp3"
+    },
+    {
+     "zh": "弟弟没有头发。",
+     "py": "Dìdi méiyǒu tóufa.",
+     "vi": "Em trai không có tóc.",
+     "au": "6/sk/6b4d42e28e.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "yanjing",
+   "vd": [
+    {
+     "zh": "我有两个眼睛。",
+     "py": "Wǒ yǒu liǎng ge yǎnjing.",
+     "vi": "Mình có hai mắt.",
+     "au": "6/sk/98e6cd8720.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "bizi",
+   "vd": [
+    {
+     "zh": "你有几个鼻子？",
+     "py": "Nǐ yǒu jǐ ge bízi?",
+     "vi": "Bạn có mấy cái mũi?",
+     "au": "6/sk/7e1710ec65.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "erduo",
+   "vd": [
+    {
+     "zh": "我有两个耳朵。",
+     "py": "Wǒ yǒu liǎng ge ěrduo.",
+     "vi": "Mình có hai cái tai.",
+     "au": "6/sk/53029ee5f8.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "shou",
+   "vd": [
+    {
+     "zh": "我有两个手。",
+     "py": "Wǒ yǒu liǎng ge shǒu.",
+     "vi": "Mình có hai tay.",
+     "au": "6/sk/66ef533758.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "嘴巴",
+    "zuǐba",
+    "Mở rộng: chỉ vào mặt mình nhé"
+   ],
+   "w": [
+    "toufa",
+    "yanjing",
+    "bizi",
+    "zui",
+    "erduo"
+   ],
+   "n": 3
+  },
+  {
+   "k": "tu",
+   "w": "de",
+   "vd": [
+    {
+     "zh": "我的耳朵",
+     "py": "Wǒ de ěrduo",
+     "vi": "tai của mình",
+     "au": "6/sk/646e359806.mp3"
+    },
+    {
+     "zh": "妹妹的眼睛",
+     "py": "Mèimei de yǎnjing",
+     "vi": "mắt của em gái",
+     "au": "6/sk/86b6f9cb3b.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "我的……",
+    "",
+    "Chỉ vào người rồi nói"
+   ],
+   "q": {
+    "zh": "谁的？",
+    "py": "Shéi de?",
+    "vi": "Của ai?",
+    "au": "6/sk/b1091cfafc.mp3"
+   },
+   "o": [
+    {
+     "img": "toufa",
+     "s": {
+      "zh": "我的头发",
+      "py": "Wǒ de tóufa",
+      "vi": "tóc của mình",
+      "au": "6/sk/f834de9186.mp3"
+     }
+    },
+    {
+     "img": "yanjing",
+     "s": {
+      "zh": "我的眼睛",
+      "py": "Wǒ de yǎnjing",
+      "vi": "mắt của mình",
+      "au": "6/sk/84131ad9aa.mp3"
+     }
+    },
+    {
+     "img": "bizi",
+     "s": {
+      "zh": "我的鼻子",
+      "py": "Wǒ de bízi",
+      "vi": "mũi của mình",
+      "au": "6/sk/475c01c921.mp3"
+     }
+    },
+    {
+     "img": "erduo",
+     "s": {
+      "zh": "我的耳朵",
+      "py": "Wǒ de ěrduo",
+      "vi": "tai của mình",
+      "au": "6/sk/646e359806.mp3"
+     }
+    },
+    {
+     "img": "shou",
+     "s": {
+      "zh": "我的手",
+      "py": "Wǒ de shǒu",
+      "vi": "tay của mình",
+      "au": "6/sk/6f84d9ee2c.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我的＿＿",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "xiao",
+   "vd": [
+    {
+     "zh": "妹妹的手很小。",
+     "py": "Mèimei de shǒu hěn xiǎo.",
+     "vi": "Tay em gái rất nhỏ.",
+     "au": "6/sk/43e3972d1c.mp3"
+    },
+    {
+     "zh": "我的鼻子很小。",
+     "py": "Wǒ de bízi hěn xiǎo.",
+     "vi": "Mũi mình rất nhỏ.",
+     "au": "6/sk/d6a3aacf6d.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "da",
+   "vd": [
+    {
+     "zh": "爸爸的手很大。",
+     "py": "Bàba de shǒu hěn dà.",
+     "vi": "Tay bố rất to.",
+     "au": "6/sk/ec0af0bdbe.mp3"
+    },
+    {
+     "zh": "我的家很大。",
+     "py": "Wǒ de jiā hěn dà.",
+     "vi": "Nhà mình rất to.",
+     "au": "6/sk/8d8d577da0.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "chang",
+   "vd": [
+    {
+     "zh": "姐姐的头发很长。",
+     "py": "Jiějie de tóufa hěn cháng.",
+     "vi": "Tóc chị gái rất dài.",
+     "au": "6/sk/d6ea0a1285.mp3"
+    },
+    {
+     "zh": "我的头发不长。",
+     "py": "Wǒ de tóufa bù cháng.",
+     "vi": "Tóc mình không dài.",
+     "au": "6/sk/b55cf5bbf2.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "大 小 长",
+    "",
+    "Con vật nào, tả thế nào?"
+   ],
+   "w": [
+    "da",
+    "xiao",
+    "chang"
+   ],
+   "n": 3
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "6-bk1",
+   "o": [
+    {
+     "zh": "妹妹的眼睛很小，",
+     "py": "Mèimei de yǎnjing hěn xiǎo,",
+     "vi": "Mắt em gái rất nhỏ,",
+     "au": "6/s/2-2_71.mp3"
+    },
+    {
+     "zh": "耳朵很小，",
+     "py": "Ěrduo hěn xiǎo,",
+     "vi": "tai rất nhỏ,",
+     "au": "6/s/2-6_59.mp3"
+    },
+    {
+     "zh": "手不大，",
+     "py": "Shǒu bú dà,",
+     "vi": "tay không to,",
+     "au": "6/s/2-9_21.mp3"
+    },
+    {
+     "zh": "头发不长。",
+     "py": "Tóufa bù cháng.",
+     "vi": "tóc không dài.",
+     "au": "6/s/2-11_40.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "6/s/2-2_71.mp3",
+    "6/s/2-6_59.mp3",
+    "6/s/2-9_21.mp3",
+    "6/s/2-11_40.mp3"
+   ],
+   "s": {
+    "zh": "妹妹的什么很小？",
+    "py": "Mèimei de shénme hěn xiǎo?",
+    "vi": "Cái gì của em gái rất nhỏ?",
+    "au": "6/sk/bf10b20d0b.mp3"
+   },
+   "opts": [
+    "jia",
+    "laoshi",
+    "yanjing"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "tu",
+   "w": "gezi",
+   "vd": [
+    {
+     "zh": "我的个子不大。",
+     "py": "Wǒ de gèzi bú dà.",
+     "vi": "Vóc dáng mình không to.",
+     "au": "6/sk/4851f59b55.mp3"
+    },
+    {
+     "zh": "你的个子很大。",
+     "py": "Nǐ de gèzi hěn dà.",
+     "vi": "Vóc dáng bạn rất to.",
+     "au": "6/sk/90d8f51b57.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "gao",
+   "vd": [
+    {
+     "zh": "爸爸的个子很高。",
+     "py": "Bàba de gèzi hěn gāo.",
+     "vi": "Bố rất cao.",
+     "au": "6/sk/c563b498fd.mp3"
+    },
+    {
+     "zh": "我的个子不高。",
+     "py": "Wǒ de gèzi bù gāo.",
+     "vi": "Mình không cao.",
+     "au": "6/sk/49cbbe317a.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "zhen",
+   "vd": [
+    {
+     "zh": "姐姐的头发真长！",
+     "py": "Jiějie de tóufa zhēn cháng!",
+     "vi": "Tóc chị dài thật!",
+     "au": "6/sk/52215510bb.mp3"
+    },
+    {
+     "zh": "你的手真小！",
+     "py": "Nǐ de shǒu zhēn xiǎo!",
+     "vi": "Tay bạn nhỏ thật!",
+     "au": "6/sk/26555d8df3.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "大象 — 长颈鹿",
+    "dàxiàng — chángjǐnglù",
+    "Mở rộng: hai con vật to"
+   ],
+   "w": [
+    "daxiang",
+    "changjinglu"
+   ],
+   "n": 2
+  },
+  {
+   "k": "thay",
+   "t": [
+    "真……！",
+    "",
+    "Khen các con vật"
+   ],
+   "q": {
+    "zh": "你好！",
+    "py": "Nǐ hǎo!",
+    "vi": "Xin chào!",
+    "au": "6/sk/29cb8ffc96.mp3"
+   },
+   "o": [
+    {
+     "img": "6-voi",
+     "s": {
+      "zh": "大象的鼻子真长！",
+      "py": "Dàxiàng de bízi zhēn cháng!",
+      "vi": "Mũi voi dài thật!",
+      "au": "6/sk/5f6344689a.mp3"
+     }
+    },
+    {
+     "img": "6-huou",
+     "s": {
+      "zh": "长颈鹿真高！",
+      "py": "Chángjǐnglù zhēn gāo!",
+      "vi": "Hươu cao cổ cao thật!",
+      "au": "6/sk/3e05fa2136.mp3"
+     }
+    },
+    {
+     "img": "6-taito",
+     "s": {
+      "zh": "大象的耳朵真大！",
+      "py": "Dàxiàng de ěrduo zhēn dà!",
+      "vi": "Tai voi to thật!",
+      "au": "6/sk/57d99cf796.mp3"
+     }
+    },
+    {
+     "img": "6-matnho",
+     "s": {
+      "zh": "你的眼睛真小！",
+      "py": "Nǐ de yǎnjing zhēn xiǎo!",
+      "vi": "Mắt bạn nhỏ thật!",
+      "au": "6/sk/b9dca03f1a.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "＿＿！",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "6-bk2",
+   "o": [
+    {
+     "zh": "你的个子真高！",
+     "py": "Nǐ de gèzi zhēn gāo!",
+     "vi": "Bạn cao thật đấy!",
+     "au": "6/s/2-17_97.mp3"
+    },
+    {
+     "zh": "你的鼻子真长！",
+     "py": "Nǐ de bízi zhēn cháng!",
+     "vi": "Mũi bạn dài thật đấy!",
+     "au": "6/s/2-21_86.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "6/s/2-17_97.mp3",
+    "6/s/2-21_86.mp3"
+   ],
+   "s": {
+    "zh": "谁的个子高？",
+    "py": "Shéi de gèzi gāo?",
+    "vi": "Ai cao?",
+    "au": "6/sk/e3a65e4994.mp3"
+   },
+   "opts": [
+    "6-voi",
+    "6-huou",
+    "6-nho"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "6/s/2-17_97.mp3",
+    "6/s/2-21_86.mp3"
+   ],
+   "s": {
+    "zh": "谁的鼻子长？",
+    "py": "Shéi de bízi cháng?",
+    "vi": "Mũi ai dài?",
+    "au": "6/sk/6052358af3.mp3"
+   },
+   "opts": [
+    "6-huou",
+    "6-nho",
+    "6-voi"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "gezi",
+    "yanjing",
+    "da",
+    "shou",
+    "toufa",
+    "zhen",
+    "gao",
+    "chang",
+    "erduo",
+    "bizi",
+    "de",
+    "xiao"
+   ],
+   "n": 6
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "谁的鼻子长？",
+      "py": "Shéi de bízi cháng?",
+      "vi": "Mũi ai dài?",
+      "au": "6/sk/6052358af3.mp3"
+     },
+     {
+      "zh": "大象的鼻子长。",
+      "py": "Dàxiàng de bízi cháng.",
+      "vi": "Mũi voi dài.",
+      "au": "6/sk/b17b1c8fef.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你有几个耳朵？",
+      "py": "Nǐ yǒu jǐ ge ěrduo?",
+      "vi": "Bạn có mấy cái tai?",
+      "au": "6/sk/f4f1af5f5d.mp3"
+     },
+     {
+      "zh": "两个。",
+      "py": "Liǎng ge.",
+      "vi": "Hai cái.",
+      "au": "6/sk/db43d8bd3a.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你的个子高吗？",
+      "py": "Nǐ de gèzi gāo ma?",
+      "vi": "Bạn có cao không?",
+      "au": "6/sk/f3f9ccce96.mp3"
+     },
+     {
+      "zh": "不高。",
+      "py": "Bù gāo.",
+      "vi": "Không cao.",
+      "au": "6/sk/e84f2ff01f.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "小蝌蚪找妈妈",
+    "xiǎo kēdǒu zhǎo māma",
+    "Truyện nhỏ: Nòng nọc tìm mẹ"
+   ],
+   "o": [
+    [
+     "6-tr1",
+     {
+      "zh": "你是我们的妈妈吗？\n我不是。你们的妈妈眼睛很大。",
+      "py": "Nǐ shì wǒmen de māma ma?\nWǒ bú shì. Nǐmen de māma yǎnjing hěn dà.",
+      "vi": "Cô có phải là mẹ của chúng cháu không?\nKhông phải. Mẹ các cháu mắt rất to.",
+      "au": "6/s/4-7_53.mp3"
+     }
+    ],
+    [
+     "6-tr2",
+     {
+      "zh": "你是我们的妈妈吗？\n我不是。你们的妈妈有四条腿。",
+      "py": "Nǐ shì wǒmen de māma ma?\nWǒ bú shì. Nǐmen de māma yǒu sì tiáo tuǐ.",
+      "vi": "Cô có phải là mẹ của chúng cháu không?\nKhông phải. Mẹ các cháu có bốn chân.",
+      "au": "6/s/4-17_75.mp3"
+     }
+    ],
+    [
+     "6-tr3",
+     {
+      "zh": "你是我们的妈妈吗？\n我不是。你们的妈妈没有尾巴。",
+      "py": "Nǐ shì wǒmen de māma ma?\nWǒ bú shì. Nǐmen de māma méiyǒu wěiba.",
+      "vi": "Cô có phải là mẹ của chúng cháu không?\nKhông phải. Mẹ các cháu không có đuôi.",
+      "au": "6/s/4-27_34.mp3"
+     }
+    ],
+    [
+     "6-tr4",
+     {
+      "zh": "你是我们的妈妈吗？\n我是你们的妈妈。我爱你们。\n妈妈！妈妈！",
+      "py": "Nǐ shì wǒmen de māma ma?\nWǒ shì nǐmen de māma. Wǒ ài nǐmen.\nMāma! Māma!",
+      "vi": "Cô có phải là mẹ của chúng cháu không?\nMẹ là mẹ của các con đây. Mẹ yêu các con.\nMẹ ơi! Mẹ ơi!",
+      "au": "6/s/4-38_14.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "loi",
+   "t": [
+    "头、肩膀、膝盖、脚",
+    "",
+    "Vừa hát vừa chỉ"
+   ],
+   "au": "6/s/ve.mp3",
+   "o": [
+    [
+     "6-s1",
+     "头、肩膀、膝盖、脚、膝盖、脚，",
+     "Tóu, jiānbǎng, xīgài, jiǎo, xīgài, jiǎo,",
+     "Đầu, vai, gối, chân, gối, chân,"
+    ],
+    [
+     "6-s2",
+     "头、肩膀、膝盖、脚、膝盖、脚。",
+     "Tóu, jiānbǎng, xīgài, jiǎo, xīgài, jiǎo.",
+     "Đầu, vai, gối, chân, gối, chân."
+    ],
+    [
+     "6-s4",
+     "眼睛、耳朵、嘴巴和鼻子，",
+     "Yǎnjing, ěrduo, zuǐba hé bízi,",
+     "Mắt, tai, miệng và mũi,"
+    ],
+    [
+     "6-s3",
+     "头、肩膀、膝盖、脚、膝盖、脚。",
+     "Tóu, jiānbǎng, xīgài, jiǎo, xīgài, jiǎo.",
+     "đầu, vai, gối, chân, gối, chân."
+    ]
+   ]
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "你的",
+      "个子",
+      "真",
+      "高！"
+     ],
+     "s": {
+      "zh": "你的个子真高！",
+      "py": "Nǐ de gèzi zhēn gāo!",
+      "vi": "Bạn cao thật đấy!",
+      "au": "6/s/2-17_97.mp3"
+     }
+    },
+    {
+     "t": [
+      "妹妹",
+      "的",
+      "眼睛",
+      "很",
+      "小。"
+     ],
+     "s": {
+      "zh": "妹妹的眼睛很小。",
+      "py": "Mèimei de yǎnjing hěn xiǎo.",
+      "vi": "Mắt em gái rất nhỏ.",
+      "au": "6/sk/aaf4333483.mp3"
+     }
+    },
+    {
+     "t": [
+      "姐姐",
+      "的",
+      "头发",
+      "很",
+      "长。"
+     ],
+     "s": {
+      "zh": "姐姐的头发很长。",
+      "py": "Jiějie de tóufa hěn cháng.",
+      "vi": "Tóc chị gái rất dài.",
+      "au": "6/sk/d6ea0a1285.mp3"
+     }
+    },
+    {
+     "t": [
+      "大象",
+      "的",
+      "鼻子",
+      "真",
+      "长！"
+     ],
+     "s": {
+      "zh": "大象的鼻子真长！",
+      "py": "Dàxiàng de bízi zhēn cháng!",
+      "vi": "Mũi voi dài thật!",
+      "au": "6/sk/5f6344689a.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "toufa",
+    "yanjing",
+    "bizi",
+    "erduo",
+    "shou",
+    "de",
+    "xiao",
+    "da",
+    "chang",
+    "gezi",
+    "gao",
+    "zhen"
+   ],
+   "n": 6,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "chem",
+  "the",
+  "cau",
+  "khac"
+ ],
+ "tv": [
+  "toufa",
+  "yanjing",
+  "bizi",
+  "erduo",
+  "shou",
+  "de",
+  "xiao",
+  "da",
+  "chang",
+  "gezi",
+  "zhen",
+  "gao",
+  "sui",
+  "ye",
+  "zui",
+  "daxiang",
+  "changjinglu"
+ ],
+ "noun": [
+  "toufa",
+  "yanjing",
+  "bizi",
+  "erduo",
+  "shou",
+  "zui",
+  "daxiang",
+  "changjinglu",
+  "baba",
+  "didi",
+  "yeye",
+  "jia",
+  "laoshi",
+  "yuenan"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "你的",
+    "个子",
+    "真",
+    "高！"
+   ],
+   "s": {
+    "zh": "你的个子真高！",
+    "py": "Nǐ de gèzi zhēn gāo!",
+    "vi": "Bạn cao thật đấy!",
+    "au": "6/s/2-17_97.mp3"
+   }
+  },
+  {
+   "t": [
+    "妹妹",
+    "的",
+    "眼睛",
+    "很",
+    "小。"
+   ],
+   "s": {
+    "zh": "妹妹的眼睛很小。",
+    "py": "Mèimei de yǎnjing hěn xiǎo.",
+    "vi": "Mắt em gái rất nhỏ.",
+    "au": "6/sk/aaf4333483.mp3"
+   }
+  },
+  {
+   "t": [
+    "姐姐",
+    "的",
+    "头发",
+    "很",
+    "长。"
+   ],
+   "s": {
+    "zh": "姐姐的头发很长。",
+    "py": "Jiějie de tóufa hěn cháng.",
+    "vi": "Tóc chị gái rất dài.",
+    "au": "6/sk/d6ea0a1285.mp3"
+   }
+  },
+  {
+   "t": [
+    "大象",
+    "的",
+    "鼻子",
+    "真",
+    "长！"
+   ],
+   "s": {
+    "zh": "大象的鼻子真长！",
+    "py": "Dàxiàng de bízi zhēn cháng!",
+    "vi": "Mũi voi dài thật!",
+    "au": "6/sk/5f6344689a.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "有",
+    "两个",
+    "耳朵。"
+   ],
+   "s": {
+    "zh": "我有两个耳朵。",
+    "py": "Wǒ yǒu liǎng ge ěrduo.",
+    "vi": "Mình có hai cái tai.",
+    "au": "6/sk/53029ee5f8.mp3"
+   }
+  },
+  {
+   "t": [
+    "爸爸",
+    "的",
+    "手",
+    "很",
+    "大。"
+   ],
+   "s": {
+    "zh": "爸爸的手很大。",
+    "py": "Bàba de shǒu hěn dà.",
+    "vi": "Tay bố rất to.",
+    "au": "6/sk/ec0af0bdbe.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "yanjing",
+    "bizi",
+    "erduo",
+    "baba"
+   ],
+   3
+  ],
+  [
+   [
+    "da",
+    "xiao",
+    "jia",
+    "gao"
+   ],
+   2
+  ],
+  [
+   [
+    "daxiang",
+    "shou",
+    "toufa",
+    "zui"
+   ],
+   0
+  ],
+  [
+   [
+    "shiyi",
+    "ershi",
+    "yibai",
+    "chang"
+   ],
+   3
+  ],
+  [
+   [
+    "yeye",
+    "yanjing",
+    "nainai",
+    "didi"
+   ],
+   1
+  ]
+ ],
+ "viet": [
+  "大",
+  "小",
+  "手"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "个子",
+    "py": "gèzi",
+    "vi": "vóc dáng",
+    "au": "w/gezi.mp3"
+   },
+   "img": "6-dang",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "耳朵",
+    "py": "ěrduo",
+    "vi": "tai",
+    "au": "w/erduo.mp3"
+   },
+   "img": "5-emtrai",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我的家很大。",
+    "py": "Wǒ de jiā hěn dà.",
+    "vi": "Nhà mình rất to.",
+    "au": "6/sk/8d8d577da0.mp3"
+   },
+   "img": "jia",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我的个子不大。",
+    "py": "Wǒ de gèzi bú dà.",
+    "vi": "Vóc dáng mình không to.",
+    "au": "6/sk/4851f59b55.mp3"
+   },
+   "img": "yanjing",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "我的鼻子很小。",
+    "py": "Wǒ de bízi hěn xiǎo.",
+    "vi": "Mũi mình rất nhỏ.",
+    "au": "6/sk/d6a3aacf6d.mp3"
+   },
+   "opts": [
+    "erduo",
+    "bizi",
+    "shou"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "谁的头发很长？\n我妈妈的头发很长。",
+    "py": "Shéi de tóufa hěn cháng?\nWǒ māma de tóufa hěn cháng.",
+    "vi": "Tóc ai rất dài?\nTóc mẹ mình rất dài.",
+    "au": "6/sk/9d5effa672.mp3"
+   },
+   "opts": [
+    "6-dai",
+    "5-emtrai",
+    "6-thap"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你的手真大！",
+    "py": "Nǐ de shǒu zhēn dà!",
+    "vi": "Tay bạn to thật!",
+    "au": "6/sk/7da2a71844.mp3"
+   },
+   "opts": [
+    "yanjing",
+    "6-mieng",
+    "shou"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "谁的个子很高？\n长颈鹿。",
+    "py": "Shéi de gèzi hěn gāo?\nChángjǐnglù.",
+    "vi": "Ai rất cao?\nHươu cao cổ.",
+    "au": "6/sk/b8466b7558.mp3"
+   },
+   "opts": [
+    "6-nho",
+    "6-huou",
+    "6-thap"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "妹妹的眼睛很小，",
+    "py": "Mèimei de yǎnjing hěn xiǎo,",
+    "vi": "Mắt em gái rất nhỏ,",
+    "au": "6/s/2-2_71.mp3"
+   },
+   "img": "6-bk1"
+  },
+  {
+   "s": {
+    "zh": "耳朵很小，",
+    "py": "Ěrduo hěn xiǎo,",
+    "vi": "tai rất nhỏ,",
+    "au": "6/s/2-6_59.mp3"
+   },
+   "img": "erduo"
+  },
+  {
+   "s": {
+    "zh": "你的个子真高！",
+    "py": "Nǐ de gèzi zhēn gāo!",
+    "vi": "Bạn cao thật đấy!",
+    "au": "6/s/2-17_97.mp3"
+   },
+   "img": "6-huou"
+  },
+  {
+   "s": {
+    "zh": "你的鼻子真长！",
+    "py": "Nǐ de bízi zhēn cháng!",
+    "vi": "Mũi bạn dài thật đấy!",
+    "au": "6/s/2-21_86.mp3"
+   },
+   "img": "6-voi"
+  },
+  {
+   "s": {
+    "zh": "姐姐的头发很长。",
+    "py": "Jiějie de tóufa hěn cháng.",
+    "vi": "Tóc chị gái rất dài.",
+    "au": "6/sk/d6ea0a1285.mp3"
+   },
+   "img": "6-dai"
+  },
+  {
+   "s": {
+    "zh": "我是你们的妈妈。我爱你们。",
+    "py": "Wǒ shì nǐmen de māma. Wǒ ài nǐmen.",
+    "vi": "Mẹ là mẹ của các con. Mẹ yêu các con.",
+    "au": "6/sk/5fdf2ad126.mp3"
+   },
+   "img": "6-tr4"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "谁的鼻子长？",
+    "py": "Shéi de bízi cháng?",
+    "vi": "Mũi ai dài?",
+    "au": "6/sk/6052358af3.mp3"
+   },
+   "a": {
+    "zh": "大象的鼻子长。",
+    "py": "Dàxiàng de bízi cháng.",
+    "vi": "Mũi voi dài.",
+    "au": "6/sk/ff67682218.mp3"
+   },
+   "keys": "大象",
+   "img": "6-voi"
+  },
+  {
+   "q": {
+    "zh": "你爸爸的个子高吗？",
+    "py": "Nǐ bàba de gèzi gāo ma?",
+    "vi": "Bố con có cao không?",
+    "au": "6/sk/bee99b4aad.mp3"
+   },
+   "a": {
+    "zh": "我爸爸的个子很高。",
+    "py": "Wǒ bàba de gèzi hěn gāo.",
+    "vi": "Bố mình rất cao.",
+    "au": "6/sk/a2e10100e1.mp3"
+   },
+   "keys": "高",
+   "img": "6-cao"
+  },
+  {
+   "q": {
+    "zh": "你的头发长吗？",
+    "py": "Nǐ de tóufa cháng ma?",
+    "vi": "Tóc con có dài không?",
+    "au": "6/sk/88bfe160f1.mp3"
+   },
+   "a": {
+    "zh": "我的头发不长。",
+    "py": "Wǒ de tóufa bù cháng.",
+    "vi": "Tóc mình không dài.",
+    "au": "6/sk/8cba1b9278.mp3"
+   },
+   "keys": "长",
+   "img": "toufa"
+  },
+  {
+   "q": {
+    "zh": "你几岁？",
+    "py": "Nǐ jǐ suì?",
+    "vi": "Bạn mấy tuổi?",
+    "au": "6/sk/d0a638501b.mp3"
+   },
+   "a": {
+    "zh": "我八岁。",
+    "py": "Wǒ bā suì.",
+    "vi": "Mình 8 tuổi.",
+    "au": "6/sk/41a00328d3.mp3"
+   },
+   "keys": "岁",
+   "img": "5-maytuoi"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Đúng hay sai",
+   "vi": "dungsai",
+   "items": [
+    {
+     "k": "tf",
+     "s": {
+      "zh": "眼睛",
+      "py": "Yǎnjing",
+      "vi": "mắt",
+      "au": "6/s/5-9_22.mp3"
+     },
+     "img": "6-t1",
+     "ok": 1
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "头发",
+      "py": "Tóufa",
+      "vi": "tóc",
+      "au": "6/s/5-15_87.mp3"
+     },
+     "img": "6-t2",
+     "ok": 0
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "手",
+      "py": "Shǒu",
+      "vi": "tay",
+      "au": "6/s/5-22_04.mp3"
+     },
+     "img": "6-t3",
+     "ok": 1
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "鼻子",
+      "py": "Bízi",
+      "vi": "mũi",
+      "au": "6/s/5-30_29.mp3"
+     },
+     "img": "6-t4",
+     "ok": 0
+    }
+   ]
+  },
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "嘴巴",
+      "py": "Zuǐba",
+      "vi": "miệng",
+      "au": "6/sk/b7d055109e.mp3"
+     },
+     "opts": [
+      "6-mieng",
+      "bizi",
+      "yanjing"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "长颈鹿真高！",
+      "py": "Chángjǐnglù zhēn gāo!",
+      "vi": "Hươu cao cổ cao thật!",
+      "au": "6/sk/3e05fa2136.mp3"
+     },
+     "opts": [
+      "6-voi",
+      "6-nho",
+      "6-huou"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "耳朵",
+      "py": "Ěrduo",
+      "vi": "tai",
+      "au": "6/sk/8a886335ff.mp3"
+     },
+     "opts": [
+      "shou",
+      "erduo",
+      "toufa"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "的",
+      "py": "de",
+      "vi": "của"
+     },
+     "img": "6-cua",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "大",
+      "py": "dà",
+      "vi": "to"
+     },
+     "img": "5-emtrai",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "我的眼睛",
+      "py": "Wǒ de yǎnjing",
+      "vi": "mắt của mình"
+     },
+     "img": "6-voi",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "大象的鼻子真长！",
+      "py": "Dàxiàng de bízi zhēn cháng!",
+      "vi": "Mũi voi dài thật!"
+     },
+     "img": "6-voi",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn tranh",
+   "vi": "doctranh",
+   "items": [
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "我的鼻子很长。",
+      "py": "Wǒ de bízi hěn cháng.",
+      "vi": "Mũi mình rất dài."
+     },
+     "opts": [
+      "6-dA",
+      "6-dB",
+      "6-dC",
+      "6-dD"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "她的头发很长。",
+      "py": "Tā de tóufa hěn cháng.",
+      "vi": "Tóc bạn ấy rất dài."
+     },
+     "opts": [
+      "6-dA",
+      "6-dB",
+      "6-dC",
+      "6-dD"
+     ],
+     "ok": 3
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "他的个子不高。",
+      "py": "Tā de gèzi bù gāo.",
+      "vi": "Bạn ấy không cao."
+     },
+     "opts": [
+      "6-dA",
+      "6-dB",
+      "6-dC",
+      "6-dD"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "这是我的耳朵。",
+      "py": "Zhè shì wǒ de ěrduo.",
+      "vi": "Đây là tai của mình."
+     },
+     "opts": [
+      "6-dA",
+      "6-dB",
+      "6-dC",
+      "6-dD"
+     ],
+     "ok": 1
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "lohinh",
+   "dapnhanh"
+  ],
+  "hop": [
+   {
+    "k": "Làm động tác",
+    "q": "眼睛、耳朵、嘴巴、鼻子！",
+    "qp": "Yǎnjing, ěrduo, zuǐba, bízi!",
+    "a": "Chỉ thật nhanh vào mặt mình",
+    "ap": "cả đội cùng làm"
+   },
+   {
+    "k": "Khen một câu",
+    "img": "6-huou",
+    "q": "Dùng từ 真",
+    "a": "你的个子真高！",
+    "ap": "Nǐ de gèzi zhēn gāo!"
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "img": "6-dai",
+    "q": "Tóc chị gái rất dài.",
+    "a": "姐姐的头发很长。",
+    "ap": "Jiějie de tóufa hěn cháng."
+   },
+   {
+    "k": "Ôn Bài 5",
+    "img": "#60",
+    "q": "Số này đọc thế nào?",
+    "a": "六十",
+    "ap": "Liùshí"
+   }
+  ],
+  "matthan": {
+   "w": [
+    "toufa",
+    "yanjing",
+    "bizi",
+    "erduo",
+    "shou",
+    "zui"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 1 – Bài 6, vẽ một con vật hoặc một người bạn rồi tả (mắt, mũi, tóc, cao hay thấp), quay video nộp lên Google Classroom."
+}

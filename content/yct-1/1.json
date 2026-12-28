@@ -1,0 +1,1179 @@
+{
+ "title": "你好！",
+ "vi": "Bài 1 · Xin chào!",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "你好！",
+   "py": "Nǐ hǎo!",
+   "vi": "Xin chào!",
+   "so": "第一课",
+   "img": "1-bk1"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "1-vay",
+     "Chào bạn, chào thầy cô"
+    ],
+    [
+     "1-bk3",
+     "Nói lời tạm biệt"
+    ],
+    [
+     "1-sap",
+     "Đếm từ 1 đến 10"
+    ]
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "yi",
+    "er",
+    "san",
+    "si",
+    "wu"
+   ],
+   "n": 5
+  },
+  {
+   "k": "cards",
+   "t": [
+    "六 七 八 九 十",
+    "liù qī bā jiǔ shí",
+    "Đếm tiếp nào"
+   ],
+   "w": [
+    "liu",
+    "qi",
+    "ba",
+    "jiu",
+    "shi"
+   ],
+   "n": 3
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "laoshi",
+    "hao",
+    "shi",
+    "ni",
+    "zaijian",
+    "liu",
+    "jiu",
+    "ba",
+    "qi"
+   ],
+   "n": 5
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "老师好！",
+      "py": "Lǎoshī hǎo!",
+      "vi": "Em chào cô ạ!",
+      "au": "1/s/2-9_13.mp3"
+     },
+     {
+      "zh": "你好！",
+      "py": "Nǐ hǎo!",
+      "vi": "Xin chào!",
+      "au": "1/s/2-2_76.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "再见！",
+      "py": "Zàijiàn!",
+      "vi": "Tạm biệt!",
+      "au": "1/s/2-16_12.mp3"
+     },
+     {
+      "zh": "再见！",
+      "py": "Zàijiàn!",
+      "vi": "Tạm biệt!",
+      "au": "1/s/2-16_12.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    1,
+    0
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "数字手势",
+    "shùzì shǒushì",
+    "Giơ tay đếm số kiểu Trung Quốc"
+   ],
+   "o": [
+    [
+     "1-n1",
+     {
+      "zh": "一",
+      "py": "Yī",
+      "vi": "một",
+      "au": "1/sk/92e17a6766.mp3"
+     }
+    ],
+    [
+     "1-n2",
+     {
+      "zh": "二",
+      "py": "Èr",
+      "vi": "hai",
+      "au": "1/sk/ec000438c6.mp3"
+     }
+    ],
+    [
+     "1-n3",
+     {
+      "zh": "三",
+      "py": "Sān",
+      "vi": "ba",
+      "au": "1/sk/212499f635.mp3"
+     }
+    ],
+    [
+     "1-n4",
+     {
+      "zh": "四",
+      "py": "Sì",
+      "vi": "bốn",
+      "au": "1/sk/1ea12dfd29.mp3"
+     }
+    ],
+    [
+     "1-n5",
+     {
+      "zh": "五",
+      "py": "Wǔ",
+      "vi": "năm",
+      "au": "1/sk/d5d8a95de8.mp3"
+     }
+    ],
+    [
+     "1-n6",
+     {
+      "zh": "六",
+      "py": "Liù",
+      "vi": "sáu",
+      "au": "1/s/4-7_08.mp3"
+     }
+    ],
+    [
+     "1-n7",
+     {
+      "zh": "七",
+      "py": "Qī",
+      "vi": "bảy",
+      "au": "1/sk/dce017e4ec.mp3"
+     }
+    ],
+    [
+     "1-n8",
+     {
+      "zh": "八",
+      "py": "Bā",
+      "vi": "tám",
+      "au": "1/sk/10ad24f99f.mp3"
+     }
+    ],
+    [
+     "1-n9",
+     {
+      "zh": "九",
+      "py": "Jiǔ",
+      "vi": "chín",
+      "au": "1/sk/c2b33c9d24.mp3"
+     }
+    ],
+    [
+     "1-n10",
+     {
+      "zh": "十",
+      "py": "Shí",
+      "vi": "mười",
+      "au": "1/sk/1df9353419.mp3"
+     }
+    ]
+   ],
+   "n": 5
+  },
+  {
+   "k": "tu",
+   "w": "ni",
+   "vd": [
+    {
+     "zh": "你好！",
+     "py": "Nǐ hǎo!",
+     "vi": "Xin chào!",
+     "au": "1/s/2-2_76.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "hao",
+   "vd": [
+    {
+     "zh": "你好！",
+     "py": "Nǐ hǎo!",
+     "vi": "Xin chào!",
+     "au": "1/s/2-2_76.mp3"
+    },
+    {
+     "zh": "老师好！",
+     "py": "Lǎoshī hǎo!",
+     "vi": "Em chào cô ạ!",
+     "au": "1/s/2-9_13.mp3"
+    }
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "1-bk1",
+   "o": [
+    {
+     "zh": "你好！",
+     "py": "Nǐ hǎo!",
+     "vi": "Xin chào!",
+     "au": "1/s/2-2_76.mp3"
+    },
+    {
+     "zh": "你好。",
+     "py": "Nǐ hǎo.",
+     "vi": "Xin chào.",
+     "au": "1/s/4-15_14.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "1/s/2-2_76.mp3",
+    "1/s/4-15_14.mp3"
+   ],
+   "s": {
+    "zh": "你好！",
+    "py": "Nǐ hǎo!",
+    "vi": "Xin chào!",
+    "au": "1/s/2-2_76.mp3"
+   },
+   "opts": [
+    "zaijian",
+    "laoshi",
+    "1-vay"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "tu",
+   "w": "laoshi",
+   "vd": [
+    {
+     "zh": "老师好！",
+     "py": "Lǎoshī hǎo!",
+     "vi": "Em chào cô ạ!",
+     "au": "1/s/2-9_13.mp3"
+    },
+    {
+     "zh": "老师，您好！",
+     "py": "Lǎoshī, nín hǎo!",
+     "vi": "Em chào thầy ạ!",
+     "au": "1/sk/c0858bf82c.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "你 — 您",
+    "nǐ — nín",
+    "Với người lớn thì nói 您"
+   ],
+   "w": [
+    "ni",
+    "nin"
+   ],
+   "n": 2
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "1-bk2",
+   "o": [
+    {
+     "zh": "老师好！",
+     "py": "Lǎoshī hǎo!",
+     "vi": "Em chào cô ạ!",
+     "au": "1/s/2-9_13.mp3"
+    },
+    {
+     "zh": "你好！",
+     "py": "Nǐ hǎo!",
+     "vi": "Xin chào!",
+     "au": "1/s/2-2_76.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "1/s/2-9_13.mp3",
+    "1/s/2-2_76.mp3"
+   ],
+   "s": {
+    "zh": "老师好！",
+    "py": "Lǎoshī hǎo!",
+    "vi": "Em chào cô ạ!",
+    "au": "1/s/2-9_13.mp3"
+   },
+   "opts": [
+    "#6",
+    "laoshi",
+    "zaijian"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "tu",
+   "w": "zaijian",
+   "vd": [
+    {
+     "zh": "再见！",
+     "py": "Zàijiàn!",
+     "vi": "Tạm biệt!",
+     "au": "1/s/2-16_12.mp3"
+    },
+    {
+     "zh": "老师再见！",
+     "py": "Lǎoshī zàijiàn!",
+     "vi": "Em chào cô, em về ạ!",
+     "au": "1/s/4-23_81.mp3"
+    }
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文三",
+    "kèwén sān",
+    "Bài khóa 3"
+   ],
+   "img": "1-bk3",
+   "o": [
+    {
+     "zh": "再见！",
+     "py": "Zàijiàn!",
+     "vi": "Tạm biệt!",
+     "au": "1/s/2-16_12.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "1/s/2-16_12.mp3"
+   ],
+   "s": {
+    "zh": "再见！",
+    "py": "Zàijiàn!",
+    "vi": "Tạm biệt!",
+    "au": "1/s/2-16_12.mp3"
+   },
+   "opts": [
+    "1-bk3",
+    "1-bk1",
+    "1-bk2"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "loi",
+   "t": [
+    "你好",
+    "nǐ hǎo",
+    "Hát cùng cô"
+   ],
+   "au": "1/s/ve.mp3",
+   "o": [
+    [
+     "1-vay",
+     "你好，你好，你好，你好。",
+     "Nǐ hǎo, nǐ hǎo, nǐ hǎo, nǐ hǎo.",
+     "Xin chào, xin chào."
+    ],
+    [
+     "1-ban",
+     "你好吗？你好吗？",
+     "Nǐ hǎo ma? Nǐ hǎo ma?",
+     "Bạn có khỏe không?"
+    ],
+    [
+     "1-tot",
+     "我很好，再见。我很好，再见。",
+     "Wǒ hěn hǎo, zàijiàn. Wǒ hěn hǎo, zàijiàn.",
+     "Mình rất khỏe, tạm biệt."
+    ],
+    [
+     "zaijian",
+     "再见，再见。",
+     "Zàijiàn, zàijiàn.",
+     "Tạm biệt, tạm biệt."
+    ]
+   ]
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "你",
+      "好！"
+     ],
+     "s": {
+      "zh": "你好！",
+      "py": "Nǐ hǎo!",
+      "vi": "Xin chào!",
+      "au": "1/s/2-2_76.mp3"
+     }
+    },
+    {
+     "t": [
+      "老师",
+      "好！"
+     ],
+     "s": {
+      "zh": "老师好！",
+      "py": "Lǎoshī hǎo!",
+      "vi": "Em chào cô ạ!",
+      "au": "1/s/2-9_13.mp3"
+     }
+    },
+    {
+     "t": [
+      "老师",
+      "再见！"
+     ],
+     "s": {
+      "zh": "老师再见！",
+      "py": "Lǎoshī zàijiàn!",
+      "vi": "Em chào cô, em về ạ!",
+      "au": "1/s/4-23_81.mp3"
+     }
+    },
+    {
+     "t": [
+      "一",
+      "二",
+      "三",
+      "四",
+      "五"
+     ],
+     "s": {
+      "zh": "一二三四五",
+      "py": "Yī èr sān sì wǔ",
+      "vi": "1 2 3 4 5",
+      "au": "1/sk/ff96c5eb87.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "ni",
+    "hao",
+    "laoshi",
+    "zaijian",
+    "liu",
+    "qi",
+    "ba",
+    "jiu",
+    "shi"
+   ],
+   "n": 5,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "nghe",
+  "bong",
+  "the",
+  "khac"
+ ],
+ "tv": [
+  "ni",
+  "hao",
+  "laoshi",
+  "zaijian",
+  "yi",
+  "er",
+  "san",
+  "si",
+  "wu",
+  "liu",
+  "qi",
+  "ba",
+  "jiu",
+  "shi",
+  "nihao1",
+  "nin"
+ ],
+ "noun": [
+  "yi",
+  "er",
+  "san",
+  "si",
+  "wu",
+  "liu",
+  "qi",
+  "ba",
+  "jiu",
+  "shi",
+  "laoshi",
+  "zaijian",
+  "nihao1",
+  "ni",
+  "hao"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "你",
+    "好！"
+   ],
+   "s": {
+    "zh": "你好！",
+    "py": "Nǐ hǎo!",
+    "vi": "Xin chào!",
+    "au": "1/s/2-2_76.mp3"
+   }
+  },
+  {
+   "t": [
+    "老师",
+    "好！"
+   ],
+   "s": {
+    "zh": "老师好！",
+    "py": "Lǎoshī hǎo!",
+    "vi": "Em chào cô ạ!",
+    "au": "1/s/2-9_13.mp3"
+   }
+  },
+  {
+   "t": [
+    "老师",
+    "再见！"
+   ],
+   "s": {
+    "zh": "老师再见！",
+    "py": "Lǎoshī zàijiàn!",
+    "vi": "Em chào cô, em về ạ!",
+    "au": "1/s/4-23_81.mp3"
+   }
+  },
+  {
+   "t": [
+    "一",
+    "二",
+    "三",
+    "四",
+    "五"
+   ],
+   "s": {
+    "zh": "一二三四五",
+    "py": "Yī èr sān sì wǔ",
+    "vi": "1 2 3 4 5",
+    "au": "1/sk/ff96c5eb87.mp3"
+   }
+  },
+  {
+   "t": [
+    "六",
+    "七",
+    "八",
+    "九",
+    "十"
+   ],
+   "s": {
+    "zh": "六七八九十",
+    "py": "Liù qī bā jiǔ shí",
+    "vi": "6 7 8 9 10",
+    "au": "1/sk/7113bdc54a.mp3"
+   }
+  },
+  {
+   "t": [
+    "十",
+    "九",
+    "八",
+    "七",
+    "六"
+   ],
+   "s": {
+    "zh": "十九八七六",
+    "py": "Shí jiǔ bā qī liù",
+    "vi": "10 9 8 7 6",
+    "au": "1/sk/48f2c85ca6.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "yi",
+    "er",
+    "san",
+    "laoshi"
+   ],
+   3
+  ],
+  [
+   [
+    "liu",
+    "zaijian",
+    "qi",
+    "ba"
+   ],
+   1
+  ],
+  [
+   [
+    "ni",
+    "nin",
+    "laoshi",
+    "shi"
+   ],
+   3
+  ],
+  [
+   [
+    "wu",
+    "jiu",
+    "hao",
+    "si"
+   ],
+   2
+  ]
+ ],
+ "viet": [
+  "一",
+  "二",
+  "三",
+  "四",
+  "五"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "七",
+    "py": "qī",
+    "vi": "bảy",
+    "au": "w/qi.mp3"
+   },
+   "img": "#7",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "你",
+    "py": "nǐ",
+    "vi": "bạn",
+    "au": "w/ni.mp3"
+   },
+   "img": "#1",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "再见！",
+    "py": "Zàijiàn!",
+    "vi": "Tạm biệt!",
+    "au": "1/s/2-16_12.mp3"
+   },
+   "img": "1-bk3",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "五",
+    "py": "Wǔ",
+    "vi": "năm",
+    "au": "1/sk/d5d8a95de8.mp3"
+   },
+   "img": "1-kinh",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "三",
+    "py": "Sān",
+    "vi": "ba",
+    "au": "1/sk/212499f635.mp3"
+   },
+   "opts": [
+    "#5",
+    "#3",
+    "#8"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "九",
+    "py": "Jiǔ",
+    "vi": "chín",
+    "au": "1/sk/c2b33c9d24.mp3"
+   },
+   "opts": [
+    "#9",
+    "#6",
+    "#7"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "老师再见！",
+    "py": "Lǎoshī zàijiàn!",
+    "vi": "Em chào cô, em về ạ!",
+    "au": "1/s/4-23_81.mp3"
+   },
+   "opts": [
+    "1-bk1",
+    "1-bk2",
+    "1-bk3"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "老师好！\n你好！",
+    "py": "Lǎoshī hǎo!\nNǐ hǎo!",
+    "vi": "Em chào cô ạ!\nChào em!",
+    "au": "1/sk/a34d668d26.mp3"
+   },
+   "opts": [
+    "1-bk3",
+    "1-bk2",
+    "1-bk1"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "你好！",
+    "py": "Nǐ hǎo!",
+    "vi": "Xin chào!",
+    "au": "1/s/2-2_76.mp3"
+   },
+   "img": "1-bk1"
+  },
+  {
+   "s": {
+    "zh": "老师好！",
+    "py": "Lǎoshī hǎo!",
+    "vi": "Em chào cô ạ!",
+    "au": "1/s/2-9_13.mp3"
+   },
+   "img": "1-bk2"
+  },
+  {
+   "s": {
+    "zh": "再见！",
+    "py": "Zàijiàn!",
+    "vi": "Tạm biệt!",
+    "au": "1/s/2-16_12.mp3"
+   },
+   "img": "1-bk3"
+  },
+  {
+   "s": {
+    "zh": "老师再见！",
+    "py": "Lǎoshī zàijiàn!",
+    "vi": "Em chào cô, em về ạ!",
+    "au": "1/s/4-23_81.mp3"
+   },
+   "img": "1-ban3"
+  },
+  {
+   "s": {
+    "zh": "一二三四五",
+    "py": "Yī èr sān sì wǔ",
+    "vi": "một hai ba bốn năm",
+    "au": "1/sk/ff96c5eb87.mp3"
+   },
+   "img": "1-n5"
+  },
+  {
+   "s": {
+    "zh": "六七八九十",
+    "py": "Liù qī bā jiǔ shí",
+    "vi": "sáu bảy tám chín mười",
+    "au": "1/sk/7113bdc54a.mp3"
+   },
+   "img": "1-n10"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "你好！",
+    "py": "Nǐ hǎo!",
+    "vi": "Xin chào!",
+    "au": "1/s/2-2_76.mp3"
+   },
+   "a": {
+    "zh": "你好！",
+    "py": "Nǐ hǎo!",
+    "vi": "Xin chào!",
+    "au": "1/s/2-2_76.mp3"
+   },
+   "keys": "你好|好",
+   "img": "1-bk1"
+  },
+  {
+   "q": {
+    "zh": "再见！",
+    "py": "Zàijiàn!",
+    "vi": "Tạm biệt!",
+    "au": "1/s/2-16_12.mp3"
+   },
+   "a": {
+    "zh": "再见！",
+    "py": "Zàijiàn!",
+    "vi": "Tạm biệt!",
+    "au": "1/s/2-16_12.mp3"
+   },
+   "keys": "再见",
+   "img": "1-bk3"
+  },
+  {
+   "q": {
+    "zh": "老师好！",
+    "py": "Lǎoshī hǎo!",
+    "vi": "Em chào cô ạ!",
+    "au": "1/s/2-9_13.mp3"
+   },
+   "a": {
+    "zh": "你好！",
+    "py": "Nǐ hǎo!",
+    "vi": "Xin chào!",
+    "au": "1/s/2-2_76.mp3"
+   },
+   "keys": "好",
+   "img": "laoshi"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "六",
+      "py": "Liù",
+      "vi": "sáu",
+      "au": "1/s/4-7_08.mp3"
+     },
+     "opts": [
+      "1-t1a",
+      "1-t1b",
+      "1-t1c"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你好。",
+      "py": "Nǐ hǎo.",
+      "vi": "Xin chào.",
+      "au": "1/s/4-15_14.mp3"
+     },
+     "opts": [
+      "1-t2a",
+      "1-t2b",
+      "1-t2c"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "老师再见！",
+      "py": "Lǎoshī zàijiàn!",
+      "vi": "Em chào cô, em về ạ!",
+      "au": "1/s/4-23_81.mp3"
+     },
+     "opts": [
+      "1-t3a",
+      "1-t3b",
+      "1-t3c"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "八",
+      "py": "Bā",
+      "vi": "tám",
+      "au": "1/sk/10ad24f99f.mp3"
+     },
+     "opts": [
+      "#8",
+      "#1",
+      "#10"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "四",
+      "py": "Sì",
+      "vi": "bốn",
+      "au": "1/sk/1ea12dfd29.mp3"
+     },
+     "opts": [
+      "#10",
+      "#1",
+      "#4"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "再见！",
+      "py": "Zàijiàn!",
+      "vi": "Tạm biệt!",
+      "au": "1/s/2-16_12.mp3"
+     },
+     "opts": [
+      "1-bk1",
+      "1-bk3",
+      "#2"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "十",
+      "py": "Shí",
+      "vi": "mười",
+      "au": "1/sk/1df9353419.mp3"
+     },
+     "opts": [
+      "#10",
+      "#4",
+      "#7"
+     ],
+     "ok": 0
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "七",
+      "py": "Qī",
+      "vi": "bảy"
+     },
+     "img": "1-r4",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "老师",
+      "py": "Lǎoshī",
+      "vi": "cô giáo"
+     },
+     "img": "1-r5",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "再见",
+      "py": "Zàijiàn",
+      "vi": "tạm biệt"
+     },
+     "img": "1-r6",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn câu trả lời",
+   "vi": "choncau",
+   "items": [
+    {
+     "k": "fill",
+     "s": {
+      "zh": "老师好！",
+      "py": "Lǎoshī hǎo!",
+      "vi": "Em chào cô ạ!"
+     },
+     "opts": [
+      [
+       "你好！",
+       "Nǐ hǎo!"
+      ],
+      [
+       "再见！",
+       "Zàijiàn!"
+      ]
+     ],
+     "ok": 0
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "老师再见！",
+      "py": "Lǎoshī zàijiàn!",
+      "vi": "Em chào cô, em về ạ!"
+     },
+     "opts": [
+      [
+       "你好！",
+       "Nǐ hǎo!"
+      ],
+      [
+       "再见！",
+       "Zàijiàn!"
+      ]
+     ],
+     "ok": 1
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "dapnhanh",
+   "lohinh"
+  ],
+  "hop": [
+   {
+    "k": "Đọc to",
+    "img": "1-n8",
+    "q": "Tay này là số mấy?",
+    "a": "八",
+    "ap": "Bā"
+   },
+   {
+    "k": "Đếm ngược",
+    "q": "五 四 三 二 一",
+    "qp": "Wǔ sì sān èr yī",
+    "a": "Đếm thật nhanh",
+    "ap": "cả đội vỗ tay"
+   },
+   {
+    "k": "Chào hỏi",
+    "img": "laoshi",
+    "q": "Gặp cô giáo con nói gì?",
+    "a": "老师好！",
+    "ap": "Lǎoshī hǎo!"
+   },
+   {
+    "k": "Làm động tác",
+    "q": "再见！",
+    "qp": "Zàijiàn!",
+    "a": "Vẫy tay và nói 再见",
+    "ap": "với cả lớp"
+   }
+  ],
+  "matthan": {
+   "w": [
+    "laoshi",
+    "zaijian",
+    "ni",
+    "hao"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 1 – Bài 1, chào ông bà bố mẹ bằng tiếng Trung và đếm từ 1 đến 10, quay video nộp lên Google Classroom."
+}

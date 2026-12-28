@@ -38,11 +38,13 @@ def cat_sach(a, TL):
     im.thumbnail((900, 900)); return im
 def ve(ds, TL, out):
     """ds: {tên: spec}; bỏ qua ảnh đã có cùng spec"""
-    os.makedirs(out, exist_ok=True); so = out + '../../../../tools/yct2/anh.json'; cu = json.load(open(so)) if os.path.exists(so) else {}
+    os.makedirs(out, exist_ok=True); so = os.path.dirname(os.path.abspath(__file__)) + ('/../yct1b' if '/yct-1/' in out else '') + '/anh.json'; cu = json.load(open(so)) if os.path.exists(so) else {}
     can = {k: v for k, v in ds.items() if cu.get(k) != json.loads(json.dumps(v)) or not os.path.exists(f'{out}{k}.webp')}
     em = {k: v for k, v in can.items() if isinstance(v, str)}
+    G = os.path.dirname(os.path.abspath(__file__)) + '/../../'
     for k, v in can.items():
-        if not isinstance(v, str): cat_sach(v, TL).save(f'{out}{k}.webp', quality=82)
+        if isinstance(v, (tuple, list)) and v[0] == 'tep': im = Image.open(G + v[1]); im.thumbnail((640, 640)); im.save(f'{out}{k}.webp', quality=86)  # ('tep', đường dẫn trong repo)
+        elif not isinstance(v, str): cat_sach(v, TL).save(f'{out}{k}.webp', quality=82)
     if em:
         from playwright.sync_api import sync_playwright
         with sync_playwright() as p:

@@ -1,0 +1,1480 @@
+{
+ "title": "现在几点？",
+ "vi": "Bài 10 · Bây giờ mấy giờ?",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "现在几点？",
+   "py": "Xiànzài jǐ diǎn?",
+   "vi": "Bây giờ mấy giờ?",
+   "so": "第十课",
+   "img": "10-bk1"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "10-bayGio",
+     "Hỏi và nói giờ"
+    ],
+    [
+     "10-gap",
+     "Hẹn bạn mấy giờ gặp"
+    ],
+    [
+     "10-somqua",
+     "Kêu: sớm quá!"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "9-tuan",
+     "q": {
+      "zh": "今天星期几？",
+      "py": "Jīntiān xīngqī jǐ?",
+      "vi": "Hôm nay thứ mấy?",
+      "au": "10/sk/5262fb92ee.mp3"
+     },
+     "a": {
+      "zh": "今天星期五。",
+      "py": "Jīntiān Xīngqīwǔ.",
+      "vi": "Hôm nay thứ Sáu.",
+      "au": "10/sk/488ac48034.mp3"
+     }
+    },
+    {
+     "img": "shengri",
+     "q": {
+      "zh": "你的生日是几月几号？",
+      "py": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+      "vi": "Sinh nhật bạn là ngày mấy tháng mấy?",
+      "au": "10/sk/78af492c8c.mp3"
+     },
+     "a": {
+      "zh": "六月一号。",
+      "py": "Liù yuè yī hào.",
+      "vi": "Ngày 1 tháng 6.",
+      "au": "10/sk/ae51b219a6.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "shi",
+    "shiyi",
+    "shier",
+    "shiwu",
+    "ershi",
+    "sanshi"
+   ],
+   "n": 6
+  },
+  {
+   "k": "tu",
+   "w": "dian",
+   "vd": [
+    {
+     "zh": "三点",
+     "py": "Sān diǎn",
+     "vi": "3 giờ",
+     "au": "10/sk/9500af770e.mp3"
+    },
+    {
+     "zh": "几点？",
+     "py": "Jǐ diǎn?",
+     "vi": "Mấy giờ?",
+     "au": "10/sk/42737c4c30.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "xianzai",
+   "vd": [
+    {
+     "zh": "现在几点？",
+     "py": "Xiànzài jǐ diǎn?",
+     "vi": "Bây giờ mấy giờ?",
+     "au": "10/sk/d0f44ff903.mp3"
+    },
+    {
+     "zh": "现在八点。",
+     "py": "Xiànzài bā diǎn.",
+     "vi": "Bây giờ 8 giờ.",
+     "au": "10/sk/8c7e3bc941.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "现在几点？",
+    "",
+    "Bấm đồng hồ rồi trả lời"
+   ],
+   "q": {
+    "zh": "现在几点？",
+    "py": "Xiànzài jǐ diǎn?",
+    "vi": "Bây giờ mấy giờ?",
+    "au": "10/sk/d0f44ff903.mp3"
+   },
+   "o": [
+    {
+     "img": "~1:00",
+     "s": {
+      "zh": "现在一点。",
+      "py": "Xiànzài yī diǎn.",
+      "vi": "Bây giờ 1 giờ.",
+      "au": "10/sk/3a3d460953.mp3"
+     }
+    },
+    {
+     "img": "~4:00",
+     "s": {
+      "zh": "现在四点。",
+      "py": "Xiànzài sì diǎn.",
+      "vi": "Bây giờ 4 giờ.",
+      "au": "10/sk/ec9d01a379.mp3"
+     }
+    },
+    {
+     "img": "~6:00",
+     "s": {
+      "zh": "现在六点。",
+      "py": "Xiànzài liù diǎn.",
+      "vi": "Bây giờ 6 giờ.",
+      "au": "10/sk/7f36b6a08d.mp3"
+     }
+    },
+    {
+     "img": "~9:00",
+     "s": {
+      "zh": "现在九点。",
+      "py": "Xiànzài jiǔ diǎn.",
+      "vi": "Bây giờ 9 giờ.",
+      "au": "10/sk/f09f8944f7.mp3"
+     }
+    },
+    {
+     "img": "~12:00",
+     "s": {
+      "zh": "现在十二点。",
+      "py": "Xiànzài shí'èr diǎn.",
+      "vi": "Bây giờ 12 giờ.",
+      "au": "10/sk/c5cf859b8a.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "现在＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "fen",
+   "vd": [
+    {
+     "zh": "一点十分",
+     "py": "Yī diǎn shí fēn",
+     "vi": "1 giờ 10 phút",
+     "au": "10/sk/007383dc3a.mp3"
+    },
+    {
+     "zh": "现在十点二十分。",
+     "py": "Xiànzài shí diǎn èrshí fēn.",
+     "vi": "Bây giờ 10 giờ 20 phút.",
+     "au": "10/sk/730701ec35.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "半",
+    "bàn",
+    "Mở rộng: 7 giờ rưỡi = 七点半"
+   ],
+   "w": [
+    "ban4"
+   ],
+   "n": 1
+  },
+  {
+   "k": "thay",
+   "t": [
+    "几点几分？",
+    "",
+    "Có cả phút và “rưỡi”"
+   ],
+   "q": {
+    "zh": "现在几点？",
+    "py": "Xiànzài jǐ diǎn?",
+    "vi": "Bây giờ mấy giờ?",
+    "au": "10/sk/d0f44ff903.mp3"
+   },
+   "o": [
+    {
+     "img": "~7:10",
+     "s": {
+      "zh": "现在七点十分。",
+      "py": "Xiànzài qī diǎn shí fēn.",
+      "vi": "Bây giờ 7 giờ 10 phút.",
+      "au": "10/sk/6fe20a0159.mp3"
+     }
+    },
+    {
+     "img": "~2:30",
+     "s": {
+      "zh": "现在两点半。",
+      "py": "Xiànzài liǎng diǎn bàn.",
+      "vi": "Bây giờ 2 giờ rưỡi.",
+      "au": "10/sk/3723a70ed2.mp3"
+     }
+    },
+    {
+     "img": "~5:15",
+     "s": {
+      "zh": "现在五点十五分。",
+      "py": "Xiànzài wǔ diǎn shíwǔ fēn.",
+      "vi": "Bây giờ 5 giờ 15 phút.",
+      "au": "10/sk/271309f730.mp3"
+     }
+    },
+    {
+     "img": "~10:30",
+     "s": {
+      "zh": "现在十点半。",
+      "py": "Xiànzài shí diǎn bàn.",
+      "vi": "Bây giờ 10 giờ rưỡi.",
+      "au": "10/sk/9b7caad13b.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "现在＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "10-bk1",
+   "o": [
+    {
+     "zh": "妈妈，现在几点？",
+     "py": "Māma, xiànzài jǐ diǎn?",
+     "vi": "Mẹ ơi, bây giờ mấy giờ?",
+     "au": "10/s/2-3_30.mp3"
+    },
+    {
+     "zh": "十一点十分。",
+     "py": "Shíyī diǎn shí fēn.",
+     "vi": "11 giờ 10 phút.",
+     "au": "10/s/2-7_55.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "10/s/2-3_30.mp3",
+    "10/s/2-7_55.mp3"
+   ],
+   "s": {
+    "zh": "现在几点？",
+    "py": "Xiànzài jǐ diǎn?",
+    "vi": "Bây giờ mấy giờ?",
+    "au": "10/sk/d0f44ff903.mp3"
+   },
+   "opts": [
+    "~10:11",
+    "~2:50",
+    "~11:10"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "tu",
+   "w": "jian",
+   "vd": [
+    {
+     "zh": "明天见！",
+     "py": "Míngtiān jiàn!",
+     "vi": "Mai gặp nhé!",
+     "au": "10/sk/12e3d6219c.mp3"
+    },
+    {
+     "zh": "我们星期天见。",
+     "py": "Wǒmen Xīngqītiān jiàn.",
+     "vi": "Chủ nhật chúng mình gặp nhé.",
+     "au": "10/sk/f979bb11c8.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "zaoshang",
+   "vd": [
+    {
+     "zh": "早上我去学校。",
+     "py": "Zǎoshang wǒ qù xuéxiào.",
+     "vi": "Buổi sáng mình đi học.",
+     "au": "10/sk/0b2d79e607.mp3"
+    },
+    {
+     "zh": "早上七点见。",
+     "py": "Zǎoshang qī diǎn jiàn.",
+     "vi": "7 giờ sáng gặp nhé.",
+     "au": "10/sk/25716e3343.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "早上 晚上",
+    "zǎoshang wǎnshang",
+    "Mở rộng: buổi sáng, buổi tối"
+   ],
+   "w": [
+    "zaoshang",
+    "wanshang",
+    "qichuang",
+    "shuijiao"
+   ],
+   "n": 4
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你几点……？",
+    "",
+    "Kể một ngày của con"
+   ],
+   "q": {
+    "zh": "你几点去学校？",
+    "py": "Nǐ jǐ diǎn qù xuéxiào?",
+    "vi": "Bạn đi học lúc mấy giờ?",
+    "au": "10/sk/b237413fe6.mp3"
+   },
+   "o": [
+    {
+     "img": "10-day",
+     "s": {
+      "zh": "我早上六点起床。",
+      "py": "Wǒ zǎoshang liù diǎn qǐ chuáng.",
+      "vi": "Mình dậy lúc 6 giờ sáng.",
+      "au": "10/sk/988e47054b.mp3"
+     }
+    },
+    {
+     "img": "xuexiao",
+     "s": {
+      "zh": "我早上七点去学校。",
+      "py": "Wǒ zǎoshang qī diǎn qù xuéxiào.",
+      "vi": "Mình đi học lúc 7 giờ sáng.",
+      "au": "10/sk/84dc9374ab.mp3"
+     }
+    },
+    {
+     "img": "10-ngu",
+     "s": {
+      "zh": "我晚上九点睡觉。",
+      "py": "Wǒ wǎnshang jiǔ diǎn shuì jiào.",
+      "vi": "Mình đi ngủ lúc 9 giờ tối.",
+      "au": "10/sk/0ebf02b49f.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "taizaole",
+   "vd": [
+    {
+     "zh": "四点起床？太早了！",
+     "py": "Sì diǎn qǐ chuáng? Tài zǎo le!",
+     "vi": "4 giờ dậy á? Sớm quá!",
+     "au": "10/sk/94564a6e5a.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "明天几点见？",
+    "",
+    "Hẹn giờ gặp bạn"
+   ],
+   "q": {
+    "zh": "明天几点见？",
+    "py": "Míngtiān jǐ diǎn jiàn?",
+    "vi": "Ngày mai mấy giờ gặp?",
+    "au": "10/s/2-13_28.mp3"
+   },
+   "o": [
+    {
+     "img": "~8:00",
+     "s": {
+      "zh": "八点见。",
+      "py": "Bā diǎn jiàn.",
+      "vi": "8 giờ gặp nhé.",
+      "au": "10/sk/391caec8db.mp3"
+     }
+    },
+    {
+     "img": "~9:30",
+     "s": {
+      "zh": "九点半见。",
+      "py": "Jiǔ diǎn bàn jiàn.",
+      "vi": "9 giờ rưỡi gặp nhé.",
+      "au": "10/sk/affc8c76f1.mp3"
+     }
+    },
+    {
+     "img": "~3:00",
+     "s": {
+      "zh": "三点见。",
+      "py": "Sān diǎn jiàn.",
+      "vi": "3 giờ gặp nhé.",
+      "au": "10/sk/50b71b6c47.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "＿＿见。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "10-bk2",
+   "o": [
+    {
+     "zh": "明天几点见？",
+     "py": "Míngtiān jǐ diǎn jiàn?",
+     "vi": "Ngày mai mấy giờ gặp?",
+     "au": "10/s/2-13_28.mp3"
+    },
+    {
+     "zh": "早上五点。",
+     "py": "Zǎoshang wǔ diǎn.",
+     "vi": "5 giờ sáng.",
+     "au": "10/s/2-17_07.mp3"
+    },
+    {
+     "zh": "太早了！",
+     "py": "Tài zǎo le!",
+     "vi": "Sớm quá!",
+     "au": "10/s/2-20_21.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "10/s/2-13_28.mp3",
+    "10/s/2-17_07.mp3",
+    "10/s/2-20_21.mp3"
+   ],
+   "s": {
+    "zh": "明天几点见？",
+    "py": "Míngtiān jǐ diǎn jiàn?",
+    "vi": "Ngày mai mấy giờ gặp?",
+    "au": "10/s/2-13_28.mp3"
+   },
+   "opts": [
+    "~7:00",
+    "~5:00",
+    "~11:00"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "zaoshang",
+    "dian",
+    "jian",
+    "xianzai",
+    "taizaole",
+    "fen"
+   ],
+   "n": 3
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "现在几点？",
+      "py": "Xiànzài jǐ diǎn?",
+      "vi": "Bây giờ mấy giờ?",
+      "au": "10/sk/d0f44ff903.mp3"
+     },
+     {
+      "zh": "十点半。",
+      "py": "Shí diǎn bàn.",
+      "vi": "10 giờ rưỡi.",
+      "au": "10/sk/26dce78341.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "明天几点见？",
+      "py": "Míngtiān jǐ diǎn jiàn?",
+      "vi": "Ngày mai mấy giờ gặp?",
+      "au": "10/s/2-13_28.mp3"
+     },
+     {
+      "zh": "早上八点见。",
+      "py": "Zǎoshang bā diǎn jiàn.",
+      "vi": "8 giờ sáng gặp nhé.",
+      "au": "10/sk/4d0ac6369a.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "今天星期几？",
+      "py": "Jīntiān xīngqī jǐ?",
+      "vi": "Hôm nay thứ mấy?",
+      "au": "10/sk/5262fb92ee.mp3"
+     },
+     {
+      "zh": "今天星期六。",
+      "py": "Jīntiān Xīngqīliù.",
+      "vi": "Hôm nay thứ Bảy.",
+      "au": "10/sk/07181d3a76.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "现在几点？",
+    "Xiànzài jǐ diǎn?",
+    "Truyện nhỏ: Bây giờ các nơi mấy giờ?"
+   ],
+   "o": [
+    [
+     "10-tr1",
+     {
+      "zh": "纽约现在十二点。",
+      "py": "Niǔyuē xiànzài shí'èr diǎn.",
+      "vi": "New York bây giờ 12 giờ.",
+      "au": "10/sk/4d61d24e40.mp3"
+     }
+    ],
+    [
+     "10-tr2",
+     {
+      "zh": "北京现在一点。",
+      "py": "Běijīng xiànzài yī diǎn.",
+      "vi": "Bắc Kinh bây giờ 1 giờ.",
+      "au": "10/sk/8ee501853c.mp3"
+     }
+    ],
+    [
+     "10-tr3",
+     {
+      "zh": "悉尼现在四点。",
+      "py": "Xīní xiànzài sì diǎn.",
+      "vi": "Sydney bây giờ 4 giờ.",
+      "au": "10/sk/f5a8c320d3.mp3"
+     }
+    ],
+    [
+     "10-tr4",
+     {
+      "zh": "北极现在五点。",
+      "py": "Běijí xiànzài wǔ diǎn.",
+      "vi": "Bắc Cực bây giờ 5 giờ.",
+      "au": "10/sk/96b8a7cc7c.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "loi",
+   "t": [
+    "现在几点？",
+    "Xiànzài jǐ diǎn?",
+    "Hát cùng cô"
+   ],
+   "au": "10/s/ve.mp3",
+   "o": [
+    [
+     "10-h1",
+     "现在几点？现在几点？",
+     "Xiànzài jǐ diǎn? Xiànzài jǐ diǎn?",
+     "Bây giờ mấy giờ? Bây giờ mấy giờ?"
+    ],
+    [
+     "~1:00",
+     "现在一点，一一一。",
+     "Xiànzài yī diǎn, yī yī yī.",
+     "Bây giờ 1 giờ, một một một."
+    ],
+    [
+     "10-h2",
+     "现在几点？现在几点？",
+     "Xiànzài jǐ diǎn? Xiànzài jǐ diǎn?",
+     "Bây giờ mấy giờ? Bây giờ mấy giờ?"
+    ],
+    [
+     "~3:00",
+     "现在三点，三三三。",
+     "Xiànzài sān diǎn, sān sān sān.",
+     "Bây giờ 3 giờ, ba ba ba."
+    ]
+   ]
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "现在",
+      "几点？"
+     ],
+     "s": {
+      "zh": "现在几点？",
+      "py": "Xiànzài jǐ diǎn?",
+      "vi": "Bây giờ mấy giờ?",
+      "au": "10/sk/d0f44ff903.mp3"
+     }
+    },
+    {
+     "t": [
+      "我们明天",
+      "八点",
+      "见。"
+     ],
+     "s": {
+      "zh": "我们明天八点见。",
+      "py": "Wǒmen míngtiān bā diǎn jiàn.",
+      "vi": "Mai 8 giờ chúng mình gặp nhé.",
+      "au": "10/sk/6770903fd3.mp3"
+     }
+    },
+    {
+     "t": [
+      "我",
+      "早上七点",
+      "去",
+      "学校。"
+     ],
+     "s": {
+      "zh": "我早上七点去学校。",
+      "py": "Wǒ zǎoshang qī diǎn qù xuéxiào.",
+      "vi": "Mình đi học lúc 7 giờ sáng.",
+      "au": "10/sk/84dc9374ab.mp3"
+     }
+    },
+    {
+     "t": [
+      "现在",
+      "十一点",
+      "十分。"
+     ],
+     "s": {
+      "zh": "现在十一点十分。",
+      "py": "Xiànzài shíyī diǎn shí fēn.",
+      "vi": "Bây giờ 11 giờ 10 phút.",
+      "au": "10/sk/ef06cdb0be.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "dian",
+    "xianzai",
+    "fen",
+    "jian",
+    "zaoshang",
+    "taizaole"
+   ],
+   "n": 3,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "nghe",
+  "chem",
+  "the",
+  "khac"
+ ],
+ "tv": [
+  "xianzai",
+  "dian",
+  "fen",
+  "jian",
+  "zaoshang",
+  "wanshang",
+  "taizaole",
+  "qichuang",
+  "shuijiao",
+  "jintian",
+  "mingtian",
+  "xihuan",
+  "shengri",
+  "ban4"
+ ],
+ "noun": [
+  "qichuang",
+  "shuijiao",
+  "zaoshang",
+  "wanshang",
+  "taizaole",
+  "jian",
+  "xuexiao",
+  "shengri",
+  "x1",
+  "x6",
+  "gongyuan",
+  "jintian",
+  "mingtian",
+  "ban4"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "现在",
+    "几点？"
+   ],
+   "s": {
+    "zh": "现在几点？",
+    "py": "Xiànzài jǐ diǎn?",
+    "vi": "Bây giờ mấy giờ?",
+    "au": "10/sk/d0f44ff903.mp3"
+   }
+  },
+  {
+   "t": [
+    "我们明天",
+    "八点",
+    "见。"
+   ],
+   "s": {
+    "zh": "我们明天八点见。",
+    "py": "Wǒmen míngtiān bā diǎn jiàn.",
+    "vi": "Mai 8 giờ chúng mình gặp nhé.",
+    "au": "10/sk/6770903fd3.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "早上七点",
+    "去",
+    "学校。"
+   ],
+   "s": {
+    "zh": "我早上七点去学校。",
+    "py": "Wǒ zǎoshang qī diǎn qù xuéxiào.",
+    "vi": "Mình đi học lúc 7 giờ sáng.",
+    "au": "10/sk/84dc9374ab.mp3"
+   }
+  },
+  {
+   "t": [
+    "现在",
+    "十一点",
+    "十分。"
+   ],
+   "s": {
+    "zh": "现在十一点十分。",
+    "py": "Xiànzài shíyī diǎn shí fēn.",
+    "vi": "Bây giờ 11 giờ 10 phút.",
+    "au": "10/sk/ef06cdb0be.mp3"
+   }
+  },
+  {
+   "t": [
+    "你",
+    "几点",
+    "睡觉？"
+   ],
+   "s": {
+    "zh": "你几点睡觉？",
+    "py": "Nǐ jǐ diǎn shuì jiào?",
+    "vi": "Bạn đi ngủ lúc mấy giờ?",
+    "au": "10/sk/71111f5f98.mp3"
+   }
+  },
+  {
+   "t": [
+    "早上",
+    "五点",
+    "太早了！"
+   ],
+   "s": {
+    "zh": "早上五点太早了！",
+    "py": "Zǎoshang wǔ diǎn tài zǎo le!",
+    "vi": "5 giờ sáng sớm quá!",
+    "au": "10/sk/0d030d442e.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "dian",
+    "fen",
+    "ban4",
+    "gou"
+   ],
+   3
+  ],
+  [
+   [
+    "zaoshang",
+    "wanshang",
+    "shangdian",
+    "jintian"
+   ],
+   2
+  ],
+  [
+   [
+    "qichuang",
+    "yanjing",
+    "shuijiao",
+    "qu"
+   ],
+   1
+  ],
+  [
+   [
+    "x1",
+    "x5",
+    "x7",
+    "shier"
+   ],
+   3
+  ],
+  [
+   [
+    "mao",
+    "niu",
+    "jian",
+    "hou"
+   ],
+   2
+  ]
+ ],
+ "viet": [
+  "早",
+  "见",
+  "点"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "太早了",
+    "py": "tài zǎo le",
+    "vi": "sớm quá",
+    "au": "w/taizaole.mp3"
+   },
+   "img": "10-somqua",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "分",
+    "py": "fēn",
+    "vi": "phút",
+    "au": "w/fen.mp3"
+   },
+   "img": "shengri",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "现在一点。",
+    "py": "Xiànzài yī diǎn.",
+    "vi": "Bây giờ 1 giờ.",
+    "au": "10/sk/3a3d460953.mp3"
+   },
+   "img": "~1:00",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "四点起床？太早了！",
+    "py": "Sì diǎn qǐ chuáng? Tài zǎo le!",
+    "vi": "4 giờ dậy á? Sớm quá!",
+    "au": "10/sk/94564a6e5a.mp3"
+   },
+   "img": "~2:30",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "现在几点？\n现在两点。",
+    "py": "Xiànzài jǐ diǎn?\nXiànzài liǎng diǎn.",
+    "vi": "Bây giờ mấy giờ?\nBây giờ 2 giờ.",
+    "au": "10/sk/bf50681546.mp3"
+   },
+   "opts": [
+    "~12:00",
+    "~2:00",
+    "~10:00"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你几点起床？\n六点半。",
+    "py": "Nǐ jǐ diǎn qǐ chuáng?\nLiù diǎn bàn.",
+    "vi": "Bạn dậy lúc mấy giờ?\n6 giờ rưỡi.",
+    "au": "10/sk/5adbebff4c.mp3"
+   },
+   "opts": [
+    "~6:30",
+    "~6:00",
+    "~7:30"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "我们几点见？\n八点十分。",
+    "py": "Wǒmen jǐ diǎn jiàn?\nBā diǎn shí fēn.",
+    "vi": "Mấy giờ chúng mình gặp?\n8 giờ 10 phút.",
+    "au": "10/sk/90f16adfbc.mp3"
+   },
+   "opts": [
+    "~10:08",
+    "~8:30",
+    "~8:10"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "弟弟在哪儿？\n弟弟在家，他在睡觉。",
+    "py": "Dìdi zài nǎr?\nDìdi zài jiā, tā zài shuì jiào.",
+    "vi": "Em trai ở đâu?\nEm ở nhà, em đang ngủ.",
+    "au": "10/sk/b96e20d449.mp3"
+   },
+   "opts": [
+    "10-day",
+    "10-ngu",
+    "xuexiao"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "妈妈，现在几点？",
+    "py": "Māma, xiànzài jǐ diǎn?",
+    "vi": "Mẹ ơi, bây giờ mấy giờ?",
+    "au": "10/s/2-3_30.mp3"
+   },
+   "img": "10-bk1"
+  },
+  {
+   "s": {
+    "zh": "十一点十分。",
+    "py": "Shíyī diǎn shí fēn.",
+    "vi": "11 giờ 10 phút.",
+    "au": "10/s/2-7_55.mp3"
+   },
+   "img": "~11:10"
+  },
+  {
+   "s": {
+    "zh": "明天几点见？",
+    "py": "Míngtiān jǐ diǎn jiàn?",
+    "vi": "Ngày mai mấy giờ gặp?",
+    "au": "10/s/2-13_28.mp3"
+   },
+   "img": "10-gap"
+  },
+  {
+   "s": {
+    "zh": "早上五点。",
+    "py": "Zǎoshang wǔ diǎn.",
+    "vi": "5 giờ sáng.",
+    "au": "10/s/2-17_07.mp3"
+   },
+   "img": "~5:00"
+  },
+  {
+   "s": {
+    "zh": "太早了！",
+    "py": "Tài zǎo le!",
+    "vi": "Sớm quá!",
+    "au": "10/s/2-20_21.mp3"
+   },
+   "img": "10-somqua"
+  },
+  {
+   "s": {
+    "zh": "我晚上九点睡觉。",
+    "py": "Wǒ wǎnshang jiǔ diǎn shuì jiào.",
+    "vi": "Mình đi ngủ lúc 9 giờ tối.",
+    "au": "10/sk/0ebf02b49f.mp3"
+   },
+   "img": "10-ngu"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "现在几点？",
+    "py": "Xiànzài jǐ diǎn?",
+    "vi": "Bây giờ mấy giờ?",
+    "au": "10/sk/d27df5e734.mp3"
+   },
+   "a": {
+    "zh": "现在十点半。",
+    "py": "Xiànzài shí diǎn bàn.",
+    "vi": "Bây giờ 10 giờ rưỡi.",
+    "au": "10/sk/9a4a7748e7.mp3"
+   },
+   "keys": "点",
+   "img": "~10:30"
+  },
+  {
+   "q": {
+    "zh": "你几点起床？",
+    "py": "Nǐ jǐ diǎn qǐ chuáng?",
+    "vi": "Bạn dậy lúc mấy giờ?",
+    "au": "10/sk/730e4fd46a.mp3"
+   },
+   "a": {
+    "zh": "我早上六点起床。",
+    "py": "Wǒ zǎoshang liù diǎn qǐ chuáng.",
+    "vi": "Mình dậy lúc 6 giờ sáng.",
+    "au": "10/sk/4ed0aa7375.mp3"
+   },
+   "keys": "点",
+   "img": "10-day"
+  },
+  {
+   "q": {
+    "zh": "你几点睡觉？",
+    "py": "Nǐ jǐ diǎn shuì jiào?",
+    "vi": "Bạn đi ngủ lúc mấy giờ?",
+    "au": "10/sk/570afb7ff1.mp3"
+   },
+   "a": {
+    "zh": "我晚上九点睡觉。",
+    "py": "Wǒ wǎnshang jiǔ diǎn shuì jiào.",
+    "vi": "Mình đi ngủ lúc 9 giờ tối.",
+    "au": "10/sk/18531ac0fb.mp3"
+   },
+   "keys": "点",
+   "img": "10-ngu"
+  },
+  {
+   "q": {
+    "zh": "明天几点见？",
+    "py": "Míngtiān jǐ diǎn jiàn?",
+    "vi": "Ngày mai mấy giờ gặp?",
+    "au": "10/s/2-13_28.mp3"
+   },
+   "a": {
+    "zh": "早上八点见。",
+    "py": "Zǎoshang bā diǎn jiàn.",
+    "vi": "8 giờ sáng gặp nhé.",
+    "au": "10/sk/4d0ac6369a.mp3"
+   },
+   "keys": "点",
+   "img": "10-gap"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "四点",
+      "py": "Sì diǎn",
+      "vi": "4 giờ",
+      "au": "10/s/5-6_54.mp3"
+     },
+     "opts": [
+      "10-t1a",
+      "10-t1b",
+      "10-t1c"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "七点",
+      "py": "Qī diǎn",
+      "vi": "7 giờ",
+      "au": "10/s/5-13_13.mp3"
+     },
+     "opts": [
+      "10-t2a",
+      "10-t2b",
+      "10-t2c"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "十四号",
+      "py": "Shísì hào",
+      "vi": "ngày 14",
+      "au": "10/s/5-20_22.mp3"
+     },
+     "opts": [
+      "10-t3a",
+      "10-t3b",
+      "10-t3c"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "现在三点二十分。",
+      "py": "Xiànzài sān diǎn èrshí fēn.",
+      "vi": "Bây giờ 3 giờ 20 phút.",
+      "au": "10/sk/f5d29c6e4d.mp3"
+     },
+     "opts": [
+      "~3:20",
+      "~2:15",
+      "~4:20"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你几点去学校？\n七点。",
+      "py": "Nǐ jǐ diǎn qù xuéxiào?\nQī diǎn.",
+      "vi": "Bạn đi học lúc mấy giờ?\n7 giờ.",
+      "au": "10/sk/82a43f9f48.mp3"
+     },
+     "opts": [
+      "~11:00",
+      "~5:00",
+      "~7:00"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "早上四点起床？太早了！",
+      "py": "Zǎoshang sì diǎn qǐ chuáng? Tài zǎo le!",
+      "vi": "4 giờ sáng dậy á? Sớm quá!",
+      "au": "10/sk/f9865d49fc.mp3"
+     },
+     "opts": [
+      "10-ngu",
+      "10-somqua",
+      "xuexiao"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "现在",
+      "py": "xiànzài",
+      "vi": "bây giờ"
+     },
+     "img": "10-bayGio",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "见",
+      "py": "jiàn",
+      "vi": "gặp"
+     },
+     "img": "8-congvien",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "现在两点半。",
+      "py": "Xiànzài liǎng diǎn bàn.",
+      "vi": "Bây giờ 2 giờ rưỡi."
+     },
+     "img": "~7:00",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "早上七点见。",
+      "py": "Zǎoshang qī diǎn jiàn.",
+      "vi": "7 giờ sáng gặp nhé."
+     },
+     "img": "~7:00",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn từ điền vào chỗ trống",
+   "vi": "dientu",
+   "items": [
+    {
+     "k": "fill",
+     "img": "10-r4",
+     "s": {
+      "zh": "爸爸，（　）几点？\n十二点。",
+      "py": "Bàba, (　) jǐ diǎn?\nShí'èr diǎn.",
+      "vi": "Bố ơi, bây giờ mấy giờ?\n12 giờ."
+     },
+     "opts": [
+      [
+       "我们",
+       "wǒmen"
+      ],
+      [
+       "商店",
+       "shāngdiàn"
+      ],
+      [
+       "三",
+       "sān"
+      ],
+      [
+       "现在",
+       "xiànzài"
+      ]
+     ],
+     "ok": 3
+    },
+    {
+     "k": "fill",
+     "img": "10-r5",
+     "s": {
+      "zh": "星期二（　）几点见？\n八点。",
+      "py": "Xīngqī'èr (　) jǐ diǎn jiàn?\nBā diǎn.",
+      "vi": "Thứ Ba chúng mình mấy giờ gặp?\n8 giờ."
+     },
+     "opts": [
+      [
+       "我们",
+       "wǒmen"
+      ],
+      [
+       "商店",
+       "shāngdiàn"
+      ],
+      [
+       "三",
+       "sān"
+      ],
+      [
+       "现在",
+       "xiànzài"
+      ]
+     ],
+     "ok": 0
+    },
+    {
+     "k": "fill",
+     "img": "10-r6",
+     "s": {
+      "zh": "这儿有几个人？\n这儿有（　）个人。",
+      "py": "Zhèr yǒu jǐ ge rén?\nZhèr yǒu (　) gè rén.",
+      "vi": "Ở đây có mấy người?\nỞ đây có ba người."
+     },
+     "opts": [
+      [
+       "我们",
+       "wǒmen"
+      ],
+      [
+       "商店",
+       "shāngdiàn"
+      ],
+      [
+       "三",
+       "sān"
+      ],
+      [
+       "现在",
+       "xiànzài"
+      ]
+     ],
+     "ok": 2
+    },
+    {
+     "k": "fill",
+     "img": "10-r7",
+     "s": {
+      "zh": "明天几点去（　）？\n八点。",
+      "py": "Míngtiān jǐ diǎn qù (　)?\nBā diǎn.",
+      "vi": "Mai mấy giờ đi cửa hàng?\n8 giờ."
+     },
+     "opts": [
+      [
+       "我们",
+       "wǒmen"
+      ],
+      [
+       "商店",
+       "shāngdiàn"
+      ],
+      [
+       "三",
+       "sān"
+      ],
+      [
+       "现在",
+       "xiànzài"
+      ]
+     ],
+     "ok": 1
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "dapnhanh",
+   "lohinh"
+  ],
+  "hop": [
+   {
+    "k": "Nhìn đồng hồ, trả lời",
+    "img": "~9:30",
+    "q": "现在几点？",
+    "qp": "Xiànzài jǐ diǎn?",
+    "a": "现在九点半。",
+    "ap": "Xiànzài jiǔ diǎn bàn."
+   },
+   {
+    "k": "Làm đồng hồ",
+    "q": "三点！",
+    "qp": "Sān diǎn!",
+    "a": "Dùng hai tay làm kim đồng hồ",
+    "ap": "cả đội đọc: 现在三点"
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "q": "Mai 8 giờ gặp nhé.",
+    "a": "明天八点见。",
+    "ap": "Míngtiān bā diǎn jiàn."
+   },
+   {
+    "k": "Ôn Bài 9",
+    "img": "%12/25",
+    "q": "今天几月几号？",
+    "qp": "Jīntiān jǐ yuè jǐ hào?",
+    "a": "今天十二月二十五号。",
+    "ap": "Jīntiān shí'èr yuè èrshíwǔ hào."
+   }
+  ],
+  "matthan": {
+   "w": [
+    "shengri",
+    "xuexiao",
+    "mao",
+    "gou",
+    "laoshi"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 1 – Bài 10, kể một ngày của con (mấy giờ dậy, đi học, đi ngủ), quay video nộp lên Google Classroom."
+}

@@ -1,0 +1,1462 @@
+{
+ "title": "我家有四口人。",
+ "vi": "Bài 4 · Nhà mình có 4 người.",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "我家有四口人。",
+   "py": "Wǒ jiā yǒu sì kǒu rén.",
+   "vi": "Nhà mình có 4 người.",
+   "so": "第四课",
+   "img": "4-bk1"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "4-n4",
+     "Nói nhà mình có mấy người"
+    ],
+    [
+     "mama",
+     "Gọi tên người trong nhà"
+    ],
+    [
+     "4-khongco",
+     "Nói có và không có"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "3-nuoc",
+     "q": {
+      "zh": "你是哪国人？",
+      "py": "Nǐ shì nǎ guó rén?",
+      "vi": "Bạn là người nước nào?",
+      "au": "4/sk/79f58e7349.mp3"
+     },
+     "a": {
+      "zh": "我是越南人。",
+      "py": "Wǒ shì Yuènán rén.",
+      "vi": "Mình là người Việt Nam.",
+      "au": "4/sk/d5f1f150d2.mp3"
+     }
+    },
+    {
+     "img": "3-cogiao",
+     "q": {
+      "zh": "她是谁？",
+      "py": "Tā shì shéi?",
+      "vi": "Bạn ấy là ai?",
+      "au": "4/sk/56eb27264f.mp3"
+     },
+     "a": {
+      "zh": "她是老师。",
+      "py": "Tā shì lǎoshī.",
+      "vi": "Cô ấy là cô giáo.",
+      "au": "4/sk/19b61b8219.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "baba",
+    "mama",
+    "gege",
+    "jiejie",
+    "meimei",
+    "laoshi"
+   ],
+   "n": 6
+  },
+  {
+   "k": "tu",
+   "w": "baba",
+   "vd": [
+    {
+     "zh": "他是我爸爸。",
+     "py": "Tā shì wǒ bàba.",
+     "vi": "Đây là bố mình.",
+     "au": "4/sk/b9a1cca412.mp3"
+    },
+    {
+     "zh": "我爸爸是老师。",
+     "py": "Wǒ bàba shì lǎoshī.",
+     "vi": "Bố mình là thầy giáo.",
+     "au": "4/sk/e8685d8f21.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "mama",
+   "vd": [
+    {
+     "zh": "她是我妈妈。",
+     "py": "Tā shì wǒ māma.",
+     "vi": "Đây là mẹ mình.",
+     "au": "4/sk/d7dfd84470.mp3"
+    },
+    {
+     "zh": "妈妈很高兴。",
+     "py": "Māma hěn gāoxìng.",
+     "vi": "Mẹ rất vui.",
+     "au": "4/sk/60442e496a.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "jia",
+   "vd": [
+    {
+     "zh": "我家",
+     "py": "Wǒ jiā",
+     "vi": "nhà mình",
+     "au": "4/sk/7812702bde.mp3"
+    },
+    {
+     "zh": "你家",
+     "py": "Nǐ jiā",
+     "vi": "nhà bạn",
+     "au": "4/sk/b560a9a3ff.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "gege",
+   "vd": [
+    {
+     "zh": "他是我哥哥。",
+     "py": "Tā shì wǒ gēge.",
+     "vi": "Đây là anh trai mình.",
+     "au": "4/sk/10a83d3874.mp3"
+    },
+    {
+     "zh": "哥哥叫明明。",
+     "py": "Gēge jiào Míngming.",
+     "vi": "Anh trai tên là Minh Minh.",
+     "au": "4/sk/bae4627db5.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "jiejie",
+   "vd": [
+    {
+     "zh": "她是我姐姐。",
+     "py": "Tā shì wǒ jiějie.",
+     "vi": "Chị ấy là chị gái mình.",
+     "au": "4/s/5-37_40.mp3"
+    },
+    {
+     "zh": "姐姐很好。",
+     "py": "Jiějie hěn hǎo.",
+     "vi": "Chị gái rất tốt.",
+     "au": "4/sk/21b10d8fca.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "meimei",
+   "vd": [
+    {
+     "zh": "妹妹叫月月。",
+     "py": "Mèimei jiào Yuèyue.",
+     "vi": "Em gái tên là Nguyệt Nguyệt.",
+     "au": "4/sk/a425a272c8.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "他是谁？",
+    "",
+    "Bấm tranh rồi giới thiệu"
+   ],
+   "q": {
+    "zh": "她是谁？",
+    "py": "Tā shì shéi?",
+    "vi": "Bạn ấy là ai?",
+    "au": "4/sk/a1b1f8c279.mp3"
+   },
+   "o": [
+    {
+     "img": "baba",
+     "s": {
+      "zh": "他是我爸爸。",
+      "py": "Tā shì wǒ bàba.",
+      "vi": "Đây là bố mình.",
+      "au": "4/sk/b9a1cca412.mp3"
+     }
+    },
+    {
+     "img": "mama",
+     "s": {
+      "zh": "她是我妈妈。",
+      "py": "Tā shì wǒ māma.",
+      "vi": "Đây là mẹ mình.",
+      "au": "4/sk/d7dfd84470.mp3"
+     }
+    },
+    {
+     "img": "gege",
+     "s": {
+      "zh": "他是我哥哥。",
+      "py": "Tā shì wǒ gēge.",
+      "vi": "Đây là anh trai mình.",
+      "au": "4/sk/10a83d3874.mp3"
+     }
+    },
+    {
+     "img": "jiejie",
+     "s": {
+      "zh": "她是我姐姐。",
+      "py": "Tā shì wǒ jiějie.",
+      "vi": "Đây là chị gái mình.",
+      "au": "4/s/5-37_40.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "you",
+   "vd": [
+    {
+     "zh": "我有哥哥。",
+     "py": "Wǒ yǒu gēge.",
+     "vi": "Mình có anh trai.",
+     "au": "4/sk/9dd03bcf52.mp3"
+    },
+    {
+     "zh": "你有妹妹吗？",
+     "py": "Nǐ yǒu mèimei ma?",
+     "vi": "Bạn có em gái không?",
+     "au": "4/sk/7e41ed35ad.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "ji",
+   "vd": [
+    {
+     "zh": "几？",
+     "py": "Jǐ?",
+     "vi": "Mấy?",
+     "au": "4/sk/e12d4eff8d.mp3"
+    },
+    {
+     "zh": "一、二、三……几？",
+     "py": "Yī, èr, sān… jǐ?",
+     "vi": "Một, hai, ba… mấy?",
+     "au": "4/sk/3e184d3028.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "kou",
+   "vd": [
+    {
+     "zh": "四口人",
+     "py": "Sì kǒu rén",
+     "vi": "bốn người",
+     "au": "4/sk/be22c2fae6.mp3"
+    },
+    {
+     "zh": "你家有几口人？",
+     "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+     "vi": "Nhà bạn có mấy người?",
+     "au": "4/s/2-3_89.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "he2",
+   "vd": [
+    {
+     "zh": "爸爸和妈妈",
+     "py": "Bàba hé māma",
+     "vi": "bố và mẹ",
+     "au": "4/s/5-24_94.mp3"
+    },
+    {
+     "zh": "你和我",
+     "py": "Nǐ hé wǒ",
+     "vi": "bạn và mình",
+     "au": "4/sk/561241d3bd.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你家有几口人？",
+    "",
+    "Đếm rồi trả lời"
+   ],
+   "q": {
+    "zh": "你家有几口人？",
+    "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+    "vi": "Nhà bạn có mấy người?",
+    "au": "4/s/2-3_89.mp3"
+   },
+   "o": [
+    {
+     "img": "4-n3",
+     "s": {
+      "zh": "我家有三口人。",
+      "py": "Wǒ jiā yǒu sān kǒu rén.",
+      "vi": "Nhà mình có 3 người.",
+      "au": "4/sk/37fb1b8da4.mp3"
+     }
+    },
+    {
+     "img": "4-n4",
+     "s": {
+      "zh": "我家有四口人。",
+      "py": "Wǒ jiā yǒu sì kǒu rén.",
+      "vi": "Nhà mình có 4 người.",
+      "au": "4/sk/a19fcfb386.mp3"
+     }
+    },
+    {
+     "img": "4-n5",
+     "s": {
+      "zh": "我家有五口人。",
+      "py": "Wǒ jiā yǒu wǔ kǒu rén.",
+      "vi": "Nhà mình có 5 người.",
+      "au": "4/sk/dcaa184af1.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我家有＿＿口人。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "4-bk1",
+   "o": [
+    {
+     "zh": "你家有几口人？",
+     "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+     "vi": "Nhà bạn có mấy người?",
+     "au": "4/s/2-3_89.mp3"
+    },
+    {
+     "zh": "四口人，爸爸、妈妈、哥哥和我。",
+     "py": "Sì kǒu rén, bàba, māma, gēge hé wǒ.",
+     "vi": "Bốn người: bố, mẹ, anh trai và mình.",
+     "au": "4/s/2-7_25.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "4/s/2-3_89.mp3",
+    "4/s/2-7_25.mp3"
+   ],
+   "s": {
+    "zh": "他家有几口人？",
+    "py": "Tā jiā yǒu jǐ kǒu rén?",
+    "vi": "Nhà bạn ấy có mấy người?",
+    "au": "4/sk/0dbea5b5da.mp3"
+   },
+   "opts": [
+    "#3",
+    "#5",
+    "#4"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "tu",
+   "w": "meiyou",
+   "vd": [
+    {
+     "zh": "我没有哥哥。",
+     "py": "Wǒ méiyǒu gēge.",
+     "vi": "Mình không có anh trai.",
+     "au": "4/sk/1ba29f01de.mp3"
+    },
+    {
+     "zh": "他没有姐姐。",
+     "py": "Tā méiyǒu jiějie.",
+     "vi": "Bạn ấy không có chị gái.",
+     "au": "4/sk/63f2ff5ce2.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "ge",
+   "vd": [
+    {
+     "zh": "一个人",
+     "py": "Yí ge rén",
+     "vi": "một người",
+     "au": "4/s/5-16_58.mp3"
+    },
+    {
+     "zh": "我有两个姐姐。",
+     "py": "Wǒ yǒu liǎng ge jiějie.",
+     "vi": "Mình có hai chị gái.",
+     "au": "4/sk/a033270130.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你有……吗？",
+    "",
+    "Hỏi bạn xem"
+   ],
+   "q": {
+    "zh": "你有姐姐吗？",
+    "py": "Nǐ yǒu jiějie ma?",
+    "vi": "Bạn có chị gái không?",
+    "au": "4/s/2-17_44.mp3"
+   },
+   "o": [
+    {
+     "img": "meimei",
+     "s": {
+      "zh": "我有一个妹妹。",
+      "py": "Wǒ yǒu yí ge mèimei.",
+      "vi": "Mình có một em gái.",
+      "au": "4/sk/514f030e60.mp3"
+     }
+    },
+    {
+     "img": "gege",
+     "s": {
+      "zh": "我有一个哥哥。",
+      "py": "Wǒ yǒu yí ge gēge.",
+      "vi": "Mình có một anh trai.",
+      "au": "4/sk/29cdc81684.mp3"
+     }
+    },
+    {
+     "img": "jiejie",
+     "s": {
+      "zh": "我有一个姐姐。",
+      "py": "Wǒ yǒu yí ge jiějie.",
+      "vi": "Mình có một chị gái.",
+      "au": "4/sk/8125f56f17.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我有一个＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "4-bk2",
+   "o": [
+    {
+     "zh": "你有姐姐吗？",
+     "py": "Nǐ yǒu jiějie ma?",
+     "vi": "Bạn có chị gái không?",
+     "au": "4/s/2-17_44.mp3"
+    },
+    {
+     "zh": "没有。我有一个妹妹。",
+     "py": "Méiyǒu. Wǒ yǒu yí ge mèimei.",
+     "vi": "Không có. Mình có một em gái.",
+     "au": "4/s/2-21_39.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "4/s/2-17_44.mp3",
+    "4/s/2-21_39.mp3"
+   ],
+   "s": {
+    "zh": "他有谁？",
+    "py": "Tā yǒu shéi?",
+    "vi": "Bạn ấy có ai?",
+    "au": "4/sk/38a68a287f.mp3"
+   },
+   "opts": [
+    "jiejie",
+    "meimei",
+    "gege"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "gege",
+    "jiejie",
+    "mama",
+    "you",
+    "ji",
+    "he2",
+    "baba",
+    "meimei",
+    "meiyou",
+    "kou",
+    "jia",
+    "ge"
+   ],
+   "n": 6
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "你家有几口人？",
+      "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+      "vi": "Nhà bạn có mấy người?",
+      "au": "4/s/2-3_89.mp3"
+     },
+     {
+      "zh": "四口人。",
+      "py": "Sì kǒu rén.",
+      "vi": "Bốn người.",
+      "au": "4/sk/6df7274cdc.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你有姐姐吗？",
+      "py": "Nǐ yǒu jiějie ma?",
+      "vi": "Bạn có chị gái không?",
+      "au": "4/s/2-17_44.mp3"
+     },
+     {
+      "zh": "没有。",
+      "py": "Méiyǒu.",
+      "vi": "Không có.",
+      "au": "4/sk/8d6f1241d1.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "他是谁？",
+      "py": "Tā shì shéi?",
+      "vi": "Đây là ai?",
+      "au": "4/sk/210fff12d1.mp3"
+     },
+     {
+      "zh": "他是我哥哥。",
+      "py": "Tā shì wǒ gēge.",
+      "vi": "Đây là anh trai mình.",
+      "au": "4/sk/10a83d3874.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "我的家",
+    "wǒ de jiā",
+    "Truyện nhỏ: Nhà của mình"
+   ],
+   "o": [
+    [
+     "4-tr1",
+     {
+      "zh": "我家有三口人，爸爸、妈妈和我。",
+      "py": "Wǒ jiā yǒu sān kǒu rén, bàba, māma hé wǒ.",
+      "vi": "Nhà mình có ba người: bố, mẹ và mình.",
+      "au": "4/s/3-5_29.mp3"
+     }
+    ],
+    [
+     "4-tr2",
+     {
+      "zh": "我爱爸爸妈妈，爸爸妈妈也爱我。",
+      "py": "Wǒ ài bàba māma, bàba māma yě ài wǒ.",
+      "vi": "Mình yêu bố mẹ, bố mẹ cũng yêu mình.",
+      "au": "4/s/3-12_83.mp3"
+     }
+    ],
+    [
+     "4-tr3",
+     {
+      "zh": "我有一只小狗和一只小猫。\n小狗叫豆豆，小猫叫多多。",
+      "py": "Wǒ yǒu yì zhī xiǎo gǒu hé yì zhī xiǎo māo.\nXiǎo gǒu jiào Dòudou, xiǎo māo jiào Duōduo.",
+      "vi": "Mình có một chú chó con và một chú mèo con.\nChó con tên là Đậu Đậu, mèo con tên là Đa Đa.",
+      "au": "4/s/3-20_76.mp3"
+     }
+    ],
+    [
+     "4-tr4",
+     {
+      "zh": "豆豆爱多多，多多也爱豆豆。",
+      "py": "Dòudou ài Duōduo, Duōduo yě ài Dòudou.",
+      "vi": "Đậu Đậu yêu Đa Đa, Đa Đa cũng yêu Đậu Đậu.",
+      "au": "4/s/3-33_82.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "loi",
+   "t": [
+    "我爱我的家",
+    "wǒ ài wǒ de jiā",
+    "Đọc theo nhịp"
+   ],
+   "au": "4/s/ve.mp3",
+   "o": [
+    [
+     "4-vbo",
+     "爸爸，爸爸，好爸爸，我爱好爸爸。",
+     "Bàba, bàba, hǎo bàba, wǒ ài hǎo bàba.",
+     "Bố ơi, bố ơi, người bố tốt, con yêu bố."
+    ],
+    [
+     "4-vme",
+     "妈妈，妈妈，好妈妈，我爱好妈妈。",
+     "Māma, māma, hǎo māma, wǒ ài hǎo māma.",
+     "Mẹ ơi, mẹ ơi, người mẹ tốt, con yêu mẹ."
+    ],
+    [
+     "4-vanh",
+     "哥哥，哥哥，好哥哥，我爱好哥哥。",
+     "Gēge, gēge, hǎo gēge, wǒ ài hǎo gēge.",
+     "Anh ơi, anh ơi, người anh tốt, em yêu anh."
+    ],
+    [
+     "4-vchi",
+     "姐姐，姐姐，好姐姐，我爱好姐姐。",
+     "Jiějie, jiějie, hǎo jiějie, wǒ ài hǎo jiějie.",
+     "Chị ơi, chị ơi, người chị tốt, em yêu chị."
+    ],
+    [
+     "4-vnha",
+     "我爱我的家，嘿，我爱我的家。",
+     "Wǒ ài wǒ de jiā, hēi, wǒ ài wǒ de jiā.",
+     "Mình yêu nhà mình, hê, mình yêu nhà mình."
+    ]
+   ]
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "我家",
+      "有",
+      "四口",
+      "人。"
+     ],
+     "s": {
+      "zh": "我家有四口人。",
+      "py": "Wǒ jiā yǒu sì kǒu rén.",
+      "vi": "Nhà mình có bốn người.",
+      "au": "4/sk/a19fcfb386.mp3"
+     }
+    },
+    {
+     "t": [
+      "你",
+      "有",
+      "姐姐",
+      "吗？"
+     ],
+     "s": {
+      "zh": "你有姐姐吗？",
+      "py": "Nǐ yǒu jiějie ma?",
+      "vi": "Bạn có chị gái không?",
+      "au": "4/s/2-17_44.mp3"
+     }
+    },
+    {
+     "t": [
+      "我",
+      "有",
+      "一个",
+      "妹妹。"
+     ],
+     "s": {
+      "zh": "我有一个妹妹。",
+      "py": "Wǒ yǒu yí ge mèimei.",
+      "vi": "Mình có một em gái.",
+      "au": "4/sk/514f030e60.mp3"
+     }
+    },
+    {
+     "t": [
+      "他",
+      "是",
+      "我",
+      "哥哥。"
+     ],
+     "s": {
+      "zh": "他是我哥哥。",
+      "py": "Tā shì wǒ gēge.",
+      "vi": "Đây là anh trai mình.",
+      "au": "4/sk/10a83d3874.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "baba",
+    "mama",
+    "jia",
+    "gege",
+    "jiejie",
+    "meimei",
+    "you",
+    "ji",
+    "kou",
+    "he2",
+    "meiyou",
+    "ge"
+   ],
+   "n": 6,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "the",
+  "chem",
+  "cau",
+  "khac"
+ ],
+ "tv": [
+  "baba",
+  "mama",
+  "jia",
+  "gege",
+  "jiejie",
+  "meimei",
+  "you",
+  "ji",
+  "kou",
+  "he2",
+  "meiyou",
+  "ge",
+  "shei",
+  "ren"
+ ],
+ "noun": [
+  "baba",
+  "mama",
+  "gege",
+  "jiejie",
+  "meimei",
+  "jia",
+  "laoshi",
+  "zhongguo",
+  "yuenan",
+  "riben",
+  "gaoxing",
+  "zaijian",
+  "ta",
+  "ta1"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "我家",
+    "有",
+    "四口",
+    "人。"
+   ],
+   "s": {
+    "zh": "我家有四口人。",
+    "py": "Wǒ jiā yǒu sì kǒu rén.",
+    "vi": "Nhà mình có bốn người.",
+    "au": "4/sk/a19fcfb386.mp3"
+   }
+  },
+  {
+   "t": [
+    "你",
+    "有",
+    "姐姐",
+    "吗？"
+   ],
+   "s": {
+    "zh": "你有姐姐吗？",
+    "py": "Nǐ yǒu jiějie ma?",
+    "vi": "Bạn có chị gái không?",
+    "au": "4/s/2-17_44.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "有",
+    "一个",
+    "妹妹。"
+   ],
+   "s": {
+    "zh": "我有一个妹妹。",
+    "py": "Wǒ yǒu yí ge mèimei.",
+    "vi": "Mình có một em gái.",
+    "au": "4/sk/514f030e60.mp3"
+   }
+  },
+  {
+   "t": [
+    "他",
+    "是",
+    "我",
+    "哥哥。"
+   ],
+   "s": {
+    "zh": "他是我哥哥。",
+    "py": "Tā shì wǒ gēge.",
+    "vi": "Đây là anh trai mình.",
+    "au": "4/sk/10a83d3874.mp3"
+   }
+  },
+  {
+   "t": [
+    "你家",
+    "有",
+    "几口",
+    "人？"
+   ],
+   "s": {
+    "zh": "你家有几口人？",
+    "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+    "vi": "Nhà bạn có mấy người?",
+    "au": "4/s/2-3_89.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "没有",
+    "哥哥。"
+   ],
+   "s": {
+    "zh": "我没有哥哥。",
+    "py": "Wǒ méiyǒu gēge.",
+    "vi": "Mình không có anh trai.",
+    "au": "4/sk/1ba29f01de.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "baba",
+    "mama",
+    "zhongguo",
+    "gege"
+   ],
+   2
+  ],
+  [
+   [
+    "jiejie",
+    "meimei",
+    "gege",
+    "qi"
+   ],
+   3
+  ],
+  [
+   [
+    "yuenan",
+    "jia",
+    "riben",
+    "zhongguo"
+   ],
+   1
+  ],
+  [
+   [
+    "you",
+    "meiyou",
+    "er",
+    "shi4"
+   ],
+   2
+  ]
+ ],
+ "viet": [
+  "爸",
+  "妈",
+  "有",
+  "口"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "爸爸",
+    "py": "bàba",
+    "vi": "bố",
+    "au": "w/baba.mp3"
+   },
+   "img": "baba",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "姐姐",
+    "py": "jiějie",
+    "vi": "chị gái",
+    "au": "w/jiejie.mp3"
+   },
+   "img": "3-cotrung",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我家",
+    "py": "Wǒ jiā",
+    "vi": "nhà mình",
+    "au": "4/sk/7812702bde.mp3"
+   },
+   "img": "jia",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我有哥哥。",
+    "py": "Wǒ yǒu gēge.",
+    "vi": "Mình có anh trai.",
+    "au": "4/sk/9dd03bcf52.mp3"
+   },
+   "img": "mama",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你家有几口人？\n我家有五口人。",
+    "py": "Nǐ jiā yǒu jǐ kǒu rén?\nWǒ jiā yǒu wǔ kǒu rén.",
+    "vi": "Nhà bạn có mấy người?\nNhà mình có năm người.",
+    "au": "4/sk/c68ea09486.mp3"
+   },
+   "opts": [
+    "4-n3",
+    "4-n5",
+    "4-n4"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "他是谁？\n他是我爸爸。",
+    "py": "Tā shì shéi?\nTā shì wǒ bàba.",
+    "vi": "Đây là ai?\nLà bố mình.",
+    "au": "4/sk/54ae5e29af.mp3"
+   },
+   "opts": [
+    "baba",
+    "mama",
+    "gege"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你有妹妹吗？\n没有，我有一个哥哥。",
+    "py": "Nǐ yǒu mèimei ma?\nMéiyǒu, wǒ yǒu yí ge gēge.",
+    "vi": "Bạn có em gái không?\nKhông, mình có một anh trai.",
+    "au": "4/sk/923e69d0d4.mp3"
+   },
+   "opts": [
+    "meimei",
+    "jiejie",
+    "gege"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你妈妈是哪国人？\n我妈妈是越南人。",
+    "py": "Nǐ māma shì nǎ guó rén?\nWǒ māma shì Yuènán rén.",
+    "vi": "Mẹ bạn là người nước nào?\nMẹ mình là người Việt Nam.",
+    "au": "4/sk/ce11ca0680.mp3"
+   },
+   "opts": [
+    "3-cotrung",
+    "3-coviet",
+    "3-comy"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "你家有几口人？",
+    "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+    "vi": "Nhà bạn có mấy người?",
+    "au": "4/s/2-3_89.mp3"
+   },
+   "img": "4-bk1"
+  },
+  {
+   "s": {
+    "zh": "四口人，爸爸、妈妈、哥哥和我。",
+    "py": "Sì kǒu rén, bàba, māma, gēge hé wǒ.",
+    "vi": "Bốn người: bố, mẹ, anh trai và mình.",
+    "au": "4/s/2-7_25.mp3"
+   },
+   "img": "4-n4"
+  },
+  {
+   "s": {
+    "zh": "你有姐姐吗？",
+    "py": "Nǐ yǒu jiějie ma?",
+    "vi": "Bạn có chị gái không?",
+    "au": "4/s/2-17_44.mp3"
+   },
+   "img": "4-bk2"
+  },
+  {
+   "s": {
+    "zh": "没有。我有一个妹妹。",
+    "py": "Méiyǒu. Wǒ yǒu yí ge mèimei.",
+    "vi": "Không có. Mình có một em gái.",
+    "au": "4/s/2-21_39.mp3"
+   },
+   "img": "meimei"
+  },
+  {
+   "s": {
+    "zh": "我家有三口人，爸爸、妈妈和我。",
+    "py": "Wǒ jiā yǒu sān kǒu rén, bàba, māma hé wǒ.",
+    "vi": "Nhà mình có ba người: bố, mẹ và mình.",
+    "au": "4/s/3-5_29.mp3"
+   },
+   "img": "4-n3"
+  },
+  {
+   "s": {
+    "zh": "我爱我的家。",
+    "py": "Wǒ ài wǒ de jiā.",
+    "vi": "Mình yêu nhà mình.",
+    "au": "4/sk/e7f076068e.mp3"
+   },
+   "img": "4-vnha"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "你家有几口人？",
+    "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+    "vi": "Nhà bạn có mấy người?",
+    "au": "4/s/2-3_89.mp3"
+   },
+   "a": {
+    "zh": "我家有四口人。",
+    "py": "Wǒ jiā yǒu sì kǒu rén.",
+    "vi": "Nhà mình có bốn người.",
+    "au": "4/sk/aacd582e69.mp3"
+   },
+   "keys": "口|人",
+   "img": "4-n4"
+  },
+  {
+   "q": {
+    "zh": "你有姐姐吗？",
+    "py": "Nǐ yǒu jiějie ma?",
+    "vi": "Bạn có chị gái không?",
+    "au": "4/s/2-17_44.mp3"
+   },
+   "a": {
+    "zh": "没有。",
+    "py": "Méiyǒu.",
+    "vi": "Không có.",
+    "au": "4/sk/45a009ca83.mp3"
+   },
+   "keys": "有",
+   "img": "jiejie"
+  },
+  {
+   "q": {
+    "zh": "他是谁？",
+    "py": "Tā shì shéi?",
+    "vi": "Đây là ai?",
+    "au": "4/sk/a0b1339f50.mp3"
+   },
+   "a": {
+    "zh": "他是我哥哥。",
+    "py": "Tā shì wǒ gēge.",
+    "vi": "Đây là anh trai mình.",
+    "au": "4/sk/f489b550bb.mp3"
+   },
+   "keys": "哥哥",
+   "img": "gege"
+  },
+  {
+   "q": {
+    "zh": "你妈妈是哪国人？",
+    "py": "Nǐ māma shì nǎ guó rén?",
+    "vi": "Mẹ con là người nước nào?",
+    "au": "4/sk/c92099f0d8.mp3"
+   },
+   "a": {
+    "zh": "我妈妈是越南人。",
+    "py": "Wǒ māma shì Yuènán rén.",
+    "vi": "Mẹ mình là người Việt Nam.",
+    "au": "4/sk/81745392a1.mp3"
+   },
+   "keys": "人",
+   "img": "mama"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Đúng hay sai",
+   "vi": "dungsai",
+   "items": [
+    {
+     "k": "tf",
+     "s": {
+      "zh": "爸爸",
+      "py": "Bàba",
+      "vi": "bố",
+      "au": "4/s/5-8_84.mp3"
+     },
+     "img": "4-t1",
+     "ok": 1
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "一个人",
+      "py": "Yí ge rén",
+      "vi": "một người",
+      "au": "4/s/5-16_58.mp3"
+     },
+     "img": "4-t2",
+     "ok": 0
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "爸爸和妈妈",
+      "py": "Bàba hé māma",
+      "vi": "bố và mẹ",
+      "au": "4/s/5-24_94.mp3"
+     },
+     "img": "4-t3",
+     "ok": 0
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "她是我姐姐。",
+      "py": "Tā shì wǒ jiějie.",
+      "vi": "Chị ấy là chị gái mình.",
+      "au": "4/s/5-37_40.mp3"
+     },
+     "img": "4-t4",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "我家有三口人。",
+      "py": "Wǒ jiā yǒu sān kǒu rén.",
+      "vi": "Nhà mình có 3 người.",
+      "au": "4/sk/37fb1b8da4.mp3"
+     },
+     "opts": [
+      "4-n3",
+      "4-n4",
+      "4-n5"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "她是我妈妈。",
+      "py": "Tā shì wǒ māma.",
+      "vi": "Đây là mẹ mình.",
+      "au": "4/sk/d7dfd84470.mp3"
+     },
+     "opts": [
+      "baba",
+      "jiejie",
+      "mama"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你有哥哥吗？\n没有，我有两个姐姐。",
+      "py": "Nǐ yǒu gēge ma?\nMéiyǒu, wǒ yǒu liǎng ge jiějie.",
+      "vi": "Bạn có anh trai không?\nKhông, mình có hai chị gái.",
+      "au": "4/sk/0a6ef7ecc9.mp3"
+     },
+     "opts": [
+      "gege",
+      "4-2chi",
+      "4-1nguoi"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "和",
+      "py": "hé",
+      "vi": "và"
+     },
+     "img": "4-va",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "没有",
+      "py": "méiyǒu",
+      "vi": "không có"
+     },
+     "img": "laoshi",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "我有一个哥哥。",
+      "py": "Wǒ yǒu yí ge gēge.",
+      "vi": "Mình có một anh trai."
+     },
+     "img": "mama",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "她是我妈妈。",
+      "py": "Tā shì wǒ māma.",
+      "vi": "Đây là mẹ mình."
+     },
+     "img": "mama",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn tranh",
+   "vi": "doctranh",
+   "items": [
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "我家有四口人。",
+      "py": "Wǒ jiā yǒu sì kǒu rén.",
+      "vi": "Nhà mình có bốn người."
+     },
+     "opts": [
+      "4-dA",
+      "4-dB",
+      "4-dC",
+      "4-dD"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "我有一个姐姐。",
+      "py": "Wǒ yǒu yí ge jiějie.",
+      "vi": "Mình có một chị gái."
+     },
+     "opts": [
+      "4-dA",
+      "4-dB",
+      "4-dC",
+      "4-dD"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "他是我哥哥。",
+      "py": "Tā shì wǒ gēge.",
+      "vi": "Đây là anh trai mình."
+     },
+     "opts": [
+      "4-dA",
+      "4-dB",
+      "4-dC",
+      "4-dD"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "妈妈，再见！",
+      "py": "Māma, zàijiàn!",
+      "vi": "Con chào mẹ!"
+     },
+     "opts": [
+      "4-dA",
+      "4-dB",
+      "4-dC",
+      "4-dD"
+     ],
+     "ok": 3
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "matthan",
+   "lohinh"
+  ],
+  "hop": [
+   {
+    "k": "Đếm và nói",
+    "img": "4-n5",
+    "q": "他家有几口人？",
+    "qp": "Tā jiā yǒu jǐ kǒu rén?",
+    "a": "他家有五口人。",
+    "ap": "Tā jiā yǒu wǔ kǒu rén."
+   },
+   {
+    "k": "Trả lời thật",
+    "q": "你有妹妹吗？",
+    "qp": "Nǐ yǒu mèimei ma?",
+    "a": "我有一个妹妹。",
+    "ap": "Wǒ yǒu yí ge mèimei."
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "img": "mama",
+    "q": "Mình yêu mẹ.",
+    "a": "我爱妈妈。",
+    "ap": "Wǒ ài māma."
+   },
+   {
+    "k": "Ôn Bài 3",
+    "img": "3-comy",
+    "q": "他是哪国人？",
+    "qp": "Tā shì nǎ guó rén?",
+    "a": "他是美国人。",
+    "ap": "Tā shì Měiguó rén."
+   }
+  ],
+  "matthan": {
+   "w": [
+    "baba",
+    "mama",
+    "gege",
+    "jiejie",
+    "meimei"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 1 – Bài 4, vẽ gia đình rồi giới thiệu từng người, quay video nộp lên Google Classroom."
+}

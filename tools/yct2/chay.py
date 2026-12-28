@@ -1,6 +1,7 @@
 """python3 tools/yct2/chay.py <N[,N…]|all> <thư mục tư liệu>  → content/yct-2/N.json, tu.json, index.json"""
 import glob, importlib, json, os, random, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+if os.environ.get('YCT') == '1': sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)) + '/../yct1b')
 import khung as K, hinh
 from khung import c, w, ref, anh, KEY, TU, D2, M
 TL = os.path.abspath(sys.argv[2]); OUT = {}
@@ -16,7 +17,7 @@ def dung(n):
         a = ln.split(' '); k, h, p, v, im = a[:5]; p = p.replace('_', ' '); v = v.replace('_', ' ')
         assert k not in KEY, k
         TU[h] = (k, p, v, n); x = {'h': h, 'p': p, 'm': v, 'b': n, 'img': '' if im == '-' else im}
-        if len(a) > 5: K.cat(f'{TL}/am/{n}-1.mp3', float(a[5]), float(a[6]), f'w/{k}.mp3'); x['au'] = f'w/{k}.mp3'
+        if len(a) > 5: K.cat(f'{TL}/am/{n}-{a[7] if len(a) > 7 else 1}.mp3', float(a[5]), float(a[6]), f'w/{k}.mp3'); x['au'] = f'w/{k}.mp3'
         KEY[k] = x
     K.them(m.THEM, n)
     print(n, 'ảnh mới:', hinh.ve({f'{n}-{k}': v for k, v in m.IMG.items()}, TL, M + 'img/'))
@@ -32,7 +33,7 @@ def dung(n):
         K.B.cau[z] = {'zh': zz, 'py': K.py(zz), 'vi': v.replace('/', '\n'), 'au': o}
     sl = [{'k': 'bia', 'zh': m.TEN, 'py': K.py(m.TEN), 'vi': m.VI, 'so': f'第{TEN[n]}课', 'img': ref(m.BIA)},
           {'k': 'muctieu', 'o': [[ref(a), b] for a, b in m.MUCTIEU]},
-          {'k': 'talk', 't': ['复习', 'fùxí', 'Ôn bài cũ'], 'o': [{'img': ref(i), 'q': c(q, 'F'), 'a': c(a, 'M2')} for i, q, a in m.ON]},
+          *[{'k': 'talk', 't': ['复习', 'fùxí', 'Ôn bài cũ'], 'o': [{'img': ref(i), 'q': c(q, 'F'), 'a': c(a, 'M2')} for i, q, a in m.ON]}] * bool(m.ON),
           {'k': 'cards', 't': ['热身', 'rèshēn', 'Bấm tranh xem là gì?'], 'w': m.KHOI, 'n': min(6, len(m.KHOI)) if len(m.KHOI) <= 6 else (len(m.KHOI) + 1) // 2}]
     vd = []; day = []
     for s in m.BAI:
@@ -45,7 +46,7 @@ def dung(n):
                 k, h, g = x if isinstance(x, tuple) else (x, KEY[x]['h'], KEY[x]['m']); o.append({'img': k if k in KEY else ref(k), 's': c(z.replace('{}', h) + '|' + v.replace('{}', g))})
             sl.append({'k': 'thay', 't': tr(s[1]), 'q': c(s[2]), 'o': o, 'mau': [z.replace('{}', '＿＿'), '']}); vd += [(x['s'], KEY[x['img']]['img'] if x['img'] in KEY else x['img']) for x in o]
         elif t == 'bk':  # số, ảnh, [câu], câu hỏi, [3 ảnh], …
-            L = [c(x) for x in s[3]]; sl.append({'k': 'doan', 't': [f'课文{TEN[s[1]]}', 'kèwén ' + ['', 'yī', 'èr'][s[1]], f'Bài khóa {s[1]}'], 'img': ref(s[2]), 'o': L})
+            L = [c(x) for x in s[3]]; sl.append({'k': 'doan', 't': [f'课文{TEN[s[1]]}', 'kèwén ' + ['', 'yī', 'èr', 'sān'][s[1]], f'Bài khóa {s[1]}'], 'img': ref(s[2]), 'o': L})
             for j in range(4, len(s), 2):
                 o, ok = lua(s[1] + j, s[j + 1]); sl.append({'k': 'hoi', 't': ['听后回答', '', 'Nghe bài khóa rồi trả lời'], 'nghe': [x['au'] for x in L], 's': c(s[j]), 'opts': [ref(x) for x in o], 'ok': ok})
         elif t == 'talk': sl.append({'k': 'talk', 't': tr(s[1]), 'o': [{'img': ref(i), 'q': c(q, 'F'), 'a': c(a, 'M2')} for i, q, a in s[2]]})
@@ -54,7 +55,7 @@ def dung(n):
         elif t == 've':
             f, a, b = s[2]; o = f'{n}/s/ve.mp3'; os.path.exists(M + o) or K.cat(f'{TL}/am/{n}-{f}.mp3', a, b, o)
             sl.append({'k': 'loi', 't': tr(s[1]), 'au': o, 'o': [[ref(i) if i else '', z.split('|')[0], K.py(z.split('|')[0]), z.split('|')[1]] for i, z in s[3]]})
-    R = random.Random(n); x = list(dict.fromkeys(day)) or m.ONTU
+    R = random.Random(n); x = getattr(m, 'ONTU', None) or list(dict.fromkeys(day))
     noi = [[c(a), c(b)] for a, b in m.NOI]
     cq = [{'t': z[0].split(' '), 's': c(z[0].replace(' ', '') + '|' + z[1])} for z in [s.split('|') for s in m.XEP]]
     on = R.sample(x, len(x)); hang = lambda L: len(L) if len(L) <= 5 else (len(L) + 1) // 2
@@ -78,7 +79,7 @@ def dung(n):
     if te.get('tranh'): th.append({'t': 'Đọc · Chọn tranh', 'vi': 'doctranh', 'items': [{'k': 'rpic', 's': {y: z[y] for y in ('zh', 'py', 'vi')}, 'opts': [ref(y) for y in te['tranh'][0]], 'ok': ok} for z, ok in [(c(s), ok) for s, ok in te['tranh'][1]]]})
     if te.get('dien'):
         o = [[y, K.py(y).rstrip('.').lower()] for y in te['dien'][0]]; it = []
-        for s, ok in te['dien'][1]: z, v = s.split('|'); z = z.replace('/', '\n'); it.append({'k': 'fill', 's': {'zh': z, 'py': K.py(z), 'vi': v.replace('/', '\n')}, 'opts': o, 'ok': ok})
+        for s, ok, *hi in te['dien'][1]: z, v = s.split('|'); z = z.replace('/', '\n'); it.append({'k': 'fill', **({'img': ref(hi[0])} if hi else {}), 's': {'zh': z, 'py': K.py(z), 'vi': v.replace('/', '\n')}, 'opts': o, 'ok': ok})
         th.append({'t': 'Đọc · Chọn từ điền vào chỗ trống', 'vi': 'dientu', 'items': it})
     if te.get('dap'):
         o = [[y, K.py(y)] for y in te['dap'][0]]; th.append({'t': 'Đọc · Chọn câu trả lời', 'vi': 'choncau', 'items': [{'k': 'fill', 's': {y: z[y] for y in ('zh', 'py', 'vi')}, 'opts': o, 'ok': ok} for z, ok in [(c(s), ok) for s, ok in te['dap'][1]]]})
@@ -98,11 +99,11 @@ def dung(n):
     for f in os.listdir(sk):
         if f not in dung_: os.remove(sk + f)
     OUT.update(K.TTS); print(f'Bài {n}: {len(sl)} slide, kiểm tra {sum(len(p["items"]) for p in th)} câu, {len(K.TTS)} câu đọc máy')
-CO = sorted(int(os.path.basename(f)[3:-3]) for f in glob.glob(os.path.dirname(os.path.abspath(__file__)) + '/bai*.py'))
+CO = sorted(int(os.path.basename(f)[3:-3]) for f in glob.glob(K.TD + 'bai*.py'))
 LAM = CO if sys.argv[1] == 'all' else [int(x) for x in sys.argv[1].split(',')]
 for n in CO:
     if n > max(LAM): break
     SO_TU = n not in LAM; dung(n)
 cu = json.load(open(D2 + 'tu.json')) if os.path.exists(D2 + 'tu.json') else {}
-json.dump({**{k: v for k, v in cu.items() if v['b'] > max(LAM)}, **KEY}, open(D2 + 'tu.json', 'w'), ensure_ascii=False)
+json.dump({**{k: v for k, v in cu.items() if v['b'] > max(LAM) and k not in KEY}, **KEY}, open(D2 + 'tu.json', 'w'), ensure_ascii=False)
 json.dump(OUT, open(TL + '/tts.json', 'w'), ensure_ascii=False)

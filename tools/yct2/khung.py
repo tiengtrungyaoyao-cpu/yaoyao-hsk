@@ -4,19 +4,30 @@ Chuỗi câu viết "chữ Hán|nghĩa|ảnh"; '/' ngăn hai người nói. Phi�
 import hashlib, json, os, random, re, subprocess, sys
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, R + '/tools')
 import skills_audio as S
-D2 = R + '/content/yct-2/'; M = D2 + 'media/'
+C = os.environ.get('YCT', '2')  # cuốn đang dựng: YCT=1 → content/yct-1, nội dung ở tools/yct1b
+TD = R + ('/tools/yct1b/' if C == '1' else '/tools/yct2/')
+D2 = R + f'/content/yct-{C}/'; M = D2 + 'media/'
 Y1 = json.load(open(R + '/content/yct-1/on-tap.json'))['words']
 TU = {}      # chữ -> (khoá, phiên âm, nghĩa, bài)
 KEY = {}     # khoá -> dict từ
 for k, w in Y1.items():
+    if C == '1': KEY[k] = {**w, 'au': f'w/{k}.mp3'}; TU[w['h']] = TU.get(w['h']) or (k, w['p'], w['m'], w['b']); continue
     KEY[k] = {**w, 'b': 0, 'img': ('1:' + w['img'] if w['img'] and w['img'][0] not in '#@%~' else w['img']), 'au': '1:w/' + k + '.mp3'}
     TU[w['h']] = (k, w['p'], w['m'], 0)
 THEM = {}    # chữ -> phiên âm (từ chức năng, cụm có biến điệu, tên riêng)
 def them(s, b=0):
     for x in s.split(';'):
         if x.strip(): h, p = x.strip().split('=', 1); THEM[h] = (p, b)
-them('''不=bù;一=yī;一个=yí ge;一口=yì kǒu;一年=yì nián;一只=yì zhī;一本=yì běn;一杯=yì bēi;一块=yí kuài;一天=yì tiān;一起=yìqǐ;这个=zhège;那个=nàge;哪个=nǎge;几个=jǐ ge;三个=sān ge;四个=sì ge;五个=wǔ ge;六个=liù ge;八个=bā ge;小=xiǎo;小猫=xiǎo māo;小狗=xiǎo gǒu;小鸟=xiǎo niǎo;小鱼=xiǎo yú;他=tā;她=tā;他们=tāmen;她们=tāmen;它=tā;它们=tāmen;你=nǐ;我=wǒ;您=nín;月月=Yuèyue;明明=Míngming;越南人=Yuènán rén;越南=Yuènán;中国=Zhōngguó;月=yuè;号=hào;点=diǎn;分=fēn;星期=xīngqī;的=de;儿=r;今天=jīntiān;明天=míngtiān;好的=hǎode;太=tài;天=tiān;人=rén;国=guó;岁=suì;吃饭=chīfàn;饭=fàn;零=líng;十一=shíyī;十二=shí'èr;二十=èrshí;五十=wǔshí;三十=sānshí;了=le;这=zhè;那=nà;弟弟=dìdi;爷爷=yéye;奶奶=nǎinai;小朋友=xiǎo péngyou''')
-PM = {'，': ', ', '。': '. ', '？': '? ', '！': '! ', '、': ', ', '：': ': ', '；': '; ', '……': '… ', '\n': '\n', '（': ' (', '）': ') ', '　': '　', '＿': '＿', '“': '“', '”': '” ', ' ': ' '}
+if C == '2': them('''不=bù;一=yī;一个=yí ge;一口=yì kǒu;一年=yì nián;一只=yì zhī;一本=yì běn;一杯=yì bēi;一块=yí kuài;一天=yì tiān;一起=yìqǐ;这个=zhège;那个=nàge;哪个=nǎge;几个=jǐ ge;三个=sān ge;四个=sì ge;五个=wǔ ge;六个=liù ge;八个=bā ge;小=xiǎo;小猫=xiǎo māo;小狗=xiǎo gǒu;小鸟=xiǎo niǎo;小鱼=xiǎo yú;他=tā;她=tā;他们=tāmen;她们=tāmen;它=tā;它们=tāmen;你=nǐ;我=wǒ;您=nín;月月=Yuèyue;明明=Míngming;越南人=Yuènán rén;越南=Yuènán;中国=Zhōngguó;月=yuè;号=hào;点=diǎn;分=fēn;星期=xīngqī;的=de;儿=r;今天=jīntiān;明天=míngtiān;好的=hǎode;太=tài;天=tiān;人=rén;国=guó;岁=suì;吃饭=chīfàn;饭=fàn;零=líng;十一=shíyī;十二=shí'èr;二十=èrshí;五十=wǔshí;三十=sānshí;了=le;这=zhè;那=nà;弟弟=dìdi;爷爷=yéye;奶奶=nǎinai;小朋友=xiǎo péngyou''')
+else:
+    _S = ['', '一 yī', '二 èr', '三 sān', '四 sì', '五 wǔ', '六 liù', '七 qī', '八 bā', '九 jiǔ']
+    for a in range(1, 10):
+        for b in range(10):
+            if a == 1 and not b: continue
+            x, y, z = _S[a].split(), 0, _S[b].split() if b else ['', '']
+            h = ('' if a == 1 else x[0]) + '十' + z[0]; q = ('' if a == 1 else x[1]) + 'shí' + ("'" if b == 2 else '') + z[1]; THEM[h] = (q, 5)
+    them('一百=yìbǎi', 5)
+PM = {'，': ', ', '。': '. ', '？': '? ', '！': '! ', '、': ', ', '：': ': ', '；': '; ', '……': '… ', '\n': '\n', '·': ' · ', '（': ' (', '）': ') ', '　': '　', '＿': '＿', '“': '“', '”': '” ', ' ': ' '}
 T4 = 'àèìòùǜ'
 NAY = 99
 def tach(z):
@@ -56,7 +67,7 @@ def _au(z, v):
             S.concat(t, o); [os.remove(q) for q in t]
     return k
 class B: n = 0; img = {}; cau = {}
-_N = R + '/tools/yct2/nghia.json'  # nghĩa các câu đã dùng ở bài trước, khỏi gõ lại
+_N = TD + 'nghia.json'  # nghĩa các câu đã dùng ở bài trước, khỏi gõ lại
 NHO = json.load(open(_N)) if os.path.exists(_N) else {}
 import atexit; atexit.register(lambda: json.dump(NHO, open(_N, 'w'), ensure_ascii=False, indent=0))
 VO = ['F', 'M2', 'F2']

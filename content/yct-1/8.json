@@ -1,0 +1,1406 @@
+{
+ "title": "我去商店。",
+ "vi": "Bài 8 · Mình đi cửa hàng.",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "我去商店。",
+   "py": "Wǒ qù shāngdiàn.",
+   "vi": "Mình đi cửa hàng.",
+   "so": "第八课",
+   "img": "8-bk2"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "8-odau",
+     "Hỏi: bạn đi đâu, bạn ở đâu?"
+    ],
+    [
+     "xuexiao",
+     "Nói mình ở đâu, đi đâu"
+    ],
+    [
+     "8-camon",
+     "Nói cảm ơn"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "gou",
+     "q": {
+      "zh": "这是谁的狗？",
+      "py": "Zhè shì shéi de gǒu?",
+      "vi": "Đây là chó của ai?",
+      "au": "8/sk/a57ca6810d.mp3"
+     },
+     "a": {
+      "zh": "这是我的狗。",
+      "py": "Zhè shì wǒ de gǒu.",
+      "vi": "Đây là chó của mình.",
+      "au": "8/sk/e87fbea450.mp3"
+     }
+    },
+    {
+     "img": "niao",
+     "q": {
+      "zh": "那是什么？",
+      "py": "Nà shì shénme?",
+      "vi": "Kia là con gì?",
+      "au": "8/sk/506352be62.mp3"
+     },
+     "a": {
+      "zh": "那是小鸟。",
+      "py": "Nà shì xiǎo niǎo.",
+      "vi": "Kia là chim nhỏ.",
+      "au": "8/sk/a9b4d1603d.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "jia",
+    "xuexiao",
+    "shangdian",
+    "laoshi",
+    "baba",
+    "jiejie"
+   ],
+   "n": 6
+  },
+  {
+   "k": "tu",
+   "w": "xuexiao",
+   "vd": [
+    {
+     "zh": "这是我们学校。",
+     "py": "Zhè shì wǒmen xuéxiào.",
+     "vi": "Đây là trường của chúng mình.",
+     "au": "8/sk/dac1e5bb68.mp3"
+    },
+    {
+     "zh": "我的学校很大。",
+     "py": "Wǒ de xuéxiào hěn dà.",
+     "vi": "Trường mình rất to.",
+     "au": "8/sk/3435cf95c2.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "shangdian",
+   "vd": [
+    {
+     "zh": "那是商店。",
+     "py": "Nà shì shāngdiàn.",
+     "vi": "Kia là cửa hàng.",
+     "au": "8/sk/669301bc21.mp3"
+    },
+    {
+     "zh": "这儿有很多商店。",
+     "py": "Zhèr yǒu hěn duō shāngdiàn.",
+     "vi": "Ở đây có rất nhiều cửa hàng.",
+     "au": "8/sk/49ca472fc7.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "医院 公园",
+    "",
+    "Mở rộng: thêm hai nơi nữa"
+   ],
+   "w": [
+    "yiyuan",
+    "gongyuan",
+    "jia",
+    "xuexiao",
+    "shangdian"
+   ],
+   "n": 3
+  },
+  {
+   "k": "tu",
+   "w": "zai",
+   "vd": [
+    {
+     "zh": "我在家。",
+     "py": "Wǒ zài jiā.",
+     "vi": "Mình ở nhà.",
+     "au": "8/sk/b0aae30549.mp3"
+    },
+    {
+     "zh": "爸爸在商店。",
+     "py": "Bàba zài shāngdiàn.",
+     "vi": "Bố ở cửa hàng.",
+     "au": "8/sk/a6473df207.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "qu",
+   "vd": [
+    {
+     "zh": "我去学校。",
+     "py": "Wǒ qù xuéxiào.",
+     "vi": "Mình đi đến trường.",
+     "au": "8/sk/6658bfe271.mp3"
+    },
+    {
+     "zh": "妈妈去商店。",
+     "py": "Māma qù shāngdiàn.",
+     "vi": "Mẹ đi cửa hàng.",
+     "au": "8/sk/d02eed54cb.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "nar3",
+   "vd": [
+    {
+     "zh": "你去哪儿？",
+     "py": "Nǐ qù nǎr?",
+     "vi": "Bạn đi đâu?",
+     "au": "8/sk/32d0b4b1c4.mp3"
+    },
+    {
+     "zh": "小猫在哪儿？",
+     "py": "Xiǎo māo zài nǎr?",
+     "vi": "Mèo con ở đâu?",
+     "au": "8/sk/f11cb4a337.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你去哪儿？",
+    "",
+    "Bấm nơi con muốn đến"
+   ],
+   "q": {
+    "zh": "你去哪儿？",
+    "py": "Nǐ qù nǎr?",
+    "vi": "Bạn đi đâu?",
+    "au": "8/sk/32d0b4b1c4.mp3"
+   },
+   "o": [
+    {
+     "img": "xuexiao",
+     "s": {
+      "zh": "我去学校。",
+      "py": "Wǒ qù xuéxiào.",
+      "vi": "Mình đi đến trường.",
+      "au": "8/sk/6658bfe271.mp3"
+     }
+    },
+    {
+     "img": "shangdian",
+     "s": {
+      "zh": "我去商店。",
+      "py": "Wǒ qù shāngdiàn.",
+      "vi": "Mình đi cửa hàng.",
+      "au": "8/s/5-9_12.mp3"
+     }
+    },
+    {
+     "img": "yiyuan",
+     "s": {
+      "zh": "我去医院。",
+      "py": "Wǒ qù yīyuàn.",
+      "vi": "Mình đi bệnh viện.",
+      "au": "8/sk/1f4f7b8355.mp3"
+     }
+    },
+    {
+     "img": "gongyuan",
+     "s": {
+      "zh": "我去公园。",
+      "py": "Wǒ qù gōngyuán.",
+      "vi": "Mình đi công viên.",
+      "au": "8/sk/71e68bbd01.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我去＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你在哪儿？",
+    "",
+    "Bấm nơi con đang ở"
+   ],
+   "q": {
+    "zh": "你在哪儿？",
+    "py": "Nǐ zài nǎr?",
+    "vi": "Bạn ở đâu?",
+    "au": "8/sk/07da69a16e.mp3"
+   },
+   "o": [
+    {
+     "img": "jia",
+     "s": {
+      "zh": "我在家。",
+      "py": "Wǒ zài jiā.",
+      "vi": "Mình ở nhà.",
+      "au": "8/sk/b0aae30549.mp3"
+     }
+    },
+    {
+     "img": "xuexiao",
+     "s": {
+      "zh": "我在学校。",
+      "py": "Wǒ zài xuéxiào.",
+      "vi": "Mình ở trường.",
+      "au": "8/s/5-20_41.mp3"
+     }
+    },
+    {
+     "img": "shangdian",
+     "s": {
+      "zh": "我在商店。",
+      "py": "Wǒ zài shāngdiàn.",
+      "vi": "Mình ở cửa hàng.",
+      "au": "8/sk/51831ca4f8.mp3"
+     }
+    },
+    {
+     "img": "gongyuan",
+     "s": {
+      "zh": "我在公园。",
+      "py": "Wǒ zài gōngyuán.",
+      "vi": "Mình ở công viên.",
+      "au": "8/sk/7937a6dd9d.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我在＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "nimen",
+   "vd": [
+    {
+     "zh": "你们好！",
+     "py": "Nǐmen hǎo!",
+     "vi": "Chào các bạn!",
+     "au": "8/sk/60fa4cb424.mp3"
+    },
+    {
+     "zh": "你们去哪儿？",
+     "py": "Nǐmen qù nǎr?",
+     "vi": "Các bạn đi đâu?",
+     "au": "8/sk/69b513fbaa.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "women",
+   "vd": [
+    {
+     "zh": "我们去学校。",
+     "py": "Wǒmen qù xuéxiào.",
+     "vi": "Chúng mình đi đến trường.",
+     "au": "8/sk/8d070e6e75.mp3"
+    },
+    {
+     "zh": "我们很高兴。",
+     "py": "Wǒmen hěn gāoxìng.",
+     "vi": "Chúng mình rất vui.",
+     "au": "8/sk/628ebf0a2d.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "xiexie",
+   "vd": [
+    {
+     "zh": "谢谢老师！",
+     "py": "Xièxie lǎoshī!",
+     "vi": "Em cảm ơn cô ạ!",
+     "au": "8/sk/5a73e2f387.mp3"
+    },
+    {
+     "zh": "谢谢你们！",
+     "py": "Xièxie nǐmen!",
+     "vi": "Cảm ơn các bạn!",
+     "au": "8/sk/51f99d9925.mp3"
+    }
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "8-bk1",
+   "o": [
+    {
+     "zh": "你姐姐在家吗？",
+     "py": "Nǐ jiějie zài jiā ma?",
+     "vi": "Chị bạn có ở nhà không?",
+     "au": "8/s/2-2_66.mp3"
+    },
+    {
+     "zh": "不在，她在学校。",
+     "py": "Bú zài, tā zài xuéxiào.",
+     "vi": "Không, chị ấy ở trường.",
+     "au": "8/s/2-5_83.mp3"
+    },
+    {
+     "zh": "谢谢，再见！",
+     "py": "Xièxie, zàijiàn!",
+     "vi": "Cảm ơn, tạm biệt!",
+     "au": "8/s/2-10_94.mp3"
+    },
+    {
+     "zh": "再见！",
+     "py": "Zàijiàn!",
+     "vi": "Tạm biệt!",
+     "au": "8/s/2-13_99.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "8/s/2-2_66.mp3",
+    "8/s/2-5_83.mp3",
+    "8/s/2-10_94.mp3",
+    "8/s/2-13_99.mp3"
+   ],
+   "s": {
+    "zh": "他姐姐在哪儿？",
+    "py": "Tā jiějie zài nǎr?",
+    "vi": "Chị bạn ấy ở đâu?",
+    "au": "8/sk/545b30dd3c.mp3"
+   },
+   "opts": [
+    "jia",
+    "shangdian",
+    "xuexiao"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "8-bk2",
+   "o": [
+    {
+     "zh": "我去商店，你们去吗？",
+     "py": "Wǒ qù shāngdiàn, nǐmen qù ma?",
+     "vi": "Mẹ đi cửa hàng, các con có đi không?",
+     "au": "8/s/2-18_27.mp3"
+    },
+    {
+     "zh": "不去。我们在家。",
+     "py": "Bú qù. Wǒmen zài jiā.",
+     "vi": "Không đi. Bố con anh ở nhà.",
+     "au": "8/s/2-23_41.mp3"
+    },
+    {
+     "zh": "妈妈，我去。",
+     "py": "Māma, wǒ qù.",
+     "vi": "Mẹ ơi, con đi.",
+     "au": "8/s/2-27_83.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "8/s/2-18_27.mp3",
+    "8/s/2-23_41.mp3",
+    "8/s/2-27_83.mp3"
+   ],
+   "s": {
+    "zh": "妈妈去哪儿？",
+    "py": "Māma qù nǎr?",
+    "vi": "Mẹ đi đâu?",
+    "au": "8/sk/ac3819f61f.mp3"
+   },
+   "opts": [
+    "xuexiao",
+    "shangdian",
+    "8-benhvien"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "8/s/2-18_27.mp3",
+    "8/s/2-23_41.mp3",
+    "8/s/2-27_83.mp3"
+   ],
+   "s": {
+    "zh": "爸爸在哪儿？",
+    "py": "Bàba zài nǎr?",
+    "vi": "Bố ở đâu?",
+    "au": "8/sk/91a039be97.mp3"
+   },
+   "opts": [
+    "shangdian",
+    "xuexiao",
+    "jia"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "qu",
+    "zai",
+    "xiexie",
+    "shangdian",
+    "nar3",
+    "women",
+    "xuexiao",
+    "nimen"
+   ],
+   "n": 4
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "你姐姐在家吗？",
+      "py": "Nǐ jiějie zài jiā ma?",
+      "vi": "Chị bạn có ở nhà không?",
+      "au": "8/s/2-2_66.mp3"
+     },
+     {
+      "zh": "她不在。",
+      "py": "Tā bú zài.",
+      "vi": "Chị ấy không có nhà.",
+      "au": "8/sk/04dc68e417.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你去哪儿？",
+      "py": "Nǐ qù nǎr?",
+      "vi": "Bạn đi đâu?",
+      "au": "8/sk/32d0b4b1c4.mp3"
+     },
+     {
+      "zh": "我去商店。",
+      "py": "Wǒ qù shāngdiàn.",
+      "vi": "Mình đi cửa hàng.",
+      "au": "8/s/5-9_12.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你去学校吗？",
+      "py": "Nǐ qù xuéxiào ma?",
+      "vi": "Bạn đi đến trường à?",
+      "au": "8/sk/63c086ab0d.mp3"
+     },
+     {
+      "zh": "我不去学校。",
+      "py": "Wǒ bú qù xuéxiào.",
+      "vi": "Mình không đi đến trường.",
+      "au": "8/sk/1278b0ac0f.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "你们去哪儿？",
+    "Nǐmen qù nǎr?",
+    "Truyện nhỏ: Các bạn đi đâu?"
+   ],
+   "o": [
+    [
+     "8-tr1",
+     {
+      "zh": "加油！\n加油！",
+      "py": "Jiāyóu!\nJiāyóu!",
+      "vi": "Cố lên!\nCố lên!",
+      "au": "8/s/4-8_01.mp3"
+     }
+    ],
+    [
+     "8-tr2",
+     {
+      "zh": "医院到了。\n谢谢你们。",
+      "py": "Yīyuàn dào le.\nXièxie nǐmen.",
+      "vi": "Đến bệnh viện rồi.\nCảm ơn các bạn.",
+      "au": "8/s/4-13_49.mp3"
+     }
+    ],
+    [
+     "8-tr3",
+     {
+      "zh": "你们去哪儿？\n我去学校。\n我去商店。\n我回家。",
+      "py": "Nǐmen qù nǎr?\nWǒ qù xuéxiào.\nWǒ qù shāngdiàn.\nWǒ huí jiā.",
+      "vi": "Các bạn đi đâu?\nMình đi đến trường.\nMình đi cửa hàng.\nMình về nhà.",
+      "au": "8/s/4-20_09.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "loi",
+   "t": [
+    "鼻子在这儿",
+    "bízi zài zhèr",
+    "Đọc và chỉ vào mặt mình"
+   ],
+   "au": "8/s/ve.mp3",
+   "o": [
+    [
+     "bizi",
+     "鼻子，鼻子，鼻子在这儿。",
+     "Bízi, bízi, bízi zài zhèr.",
+     "Mũi, mũi, mũi ở đây."
+    ],
+    [
+     "erduo",
+     "耳朵，耳朵，耳朵在这儿。",
+     "Ěrduo, ěrduo, ěrduo zài zhèr.",
+     "Tai, tai, tai ở đây."
+    ],
+    [
+     "yanjing",
+     "眼睛，眼睛，眼睛在这儿。",
+     "Yǎnjing, yǎnjing, yǎnjing zài zhèr.",
+     "Mắt, mắt, mắt ở đây."
+    ],
+    [
+     "toufa",
+     "头发，头发，头发在这儿。",
+     "Tóufa, tóufa, tóufa zài zhèr.",
+     "Tóc, tóc, tóc ở đây."
+    ],
+    [
+     "shou",
+     "小手，小手，小手在那儿。",
+     "Xiǎo shǒu, xiǎo shǒu, xiǎo shǒu zài nàr.",
+     "Bàn tay nhỏ ở kia."
+    ]
+   ]
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "我",
+      "去",
+      "商店。"
+     ],
+     "s": {
+      "zh": "我去商店。",
+      "py": "Wǒ qù shāngdiàn.",
+      "vi": "Mình đi cửa hàng.",
+      "au": "8/s/5-9_12.mp3"
+     }
+    },
+    {
+     "t": [
+      "你",
+      "姐姐",
+      "在",
+      "家",
+      "吗？"
+     ],
+     "s": {
+      "zh": "你姐姐在家吗？",
+      "py": "Nǐ jiějie zài jiā ma?",
+      "vi": "Chị bạn có ở nhà không?",
+      "au": "8/s/2-2_66.mp3"
+     }
+    },
+    {
+     "t": [
+      "妈妈",
+      "在",
+      "哪儿？"
+     ],
+     "s": {
+      "zh": "妈妈在哪儿？",
+      "py": "Māma zài nǎr?",
+      "vi": "Mẹ ở đâu?",
+      "au": "8/sk/14d267857c.mp3"
+     }
+    },
+    {
+     "t": [
+      "我们",
+      "不去",
+      "学校。"
+     ],
+     "s": {
+      "zh": "我们不去学校。",
+      "py": "Wǒmen bú qù xuéxiào.",
+      "vi": "Chúng mình không đi đến trường.",
+      "au": "8/sk/a32908abce.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "xuexiao",
+    "shangdian",
+    "zai",
+    "qu",
+    "nar3",
+    "nimen",
+    "women",
+    "xiexie"
+   ],
+   "n": 4,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "nghe",
+  "chem",
+  "cau",
+  "khac"
+ ],
+ "tv": [
+  "xuexiao",
+  "shangdian",
+  "zai",
+  "xiexie",
+  "qu",
+  "nimen",
+  "women",
+  "nar3",
+  "jia",
+  "zher",
+  "nar4",
+  "kan",
+  "yiyuan",
+  "gongyuan",
+  "huijia"
+ ],
+ "noun": [
+  "xuexiao",
+  "shangdian",
+  "jia",
+  "yiyuan",
+  "gongyuan",
+  "huijia",
+  "xiexie",
+  "mao",
+  "gou",
+  "niao",
+  "hou",
+  "laoshi",
+  "yanjing",
+  "yeye"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "我",
+    "去",
+    "商店。"
+   ],
+   "s": {
+    "zh": "我去商店。",
+    "py": "Wǒ qù shāngdiàn.",
+    "vi": "Mình đi cửa hàng.",
+    "au": "8/s/5-9_12.mp3"
+   }
+  },
+  {
+   "t": [
+    "你",
+    "姐姐",
+    "在",
+    "家",
+    "吗？"
+   ],
+   "s": {
+    "zh": "你姐姐在家吗？",
+    "py": "Nǐ jiějie zài jiā ma?",
+    "vi": "Chị bạn có ở nhà không?",
+    "au": "8/s/2-2_66.mp3"
+   }
+  },
+  {
+   "t": [
+    "妈妈",
+    "在",
+    "哪儿？"
+   ],
+   "s": {
+    "zh": "妈妈在哪儿？",
+    "py": "Māma zài nǎr?",
+    "vi": "Mẹ ở đâu?",
+    "au": "8/sk/14d267857c.mp3"
+   }
+  },
+  {
+   "t": [
+    "我们",
+    "不去",
+    "学校。"
+   ],
+   "s": {
+    "zh": "我们不去学校。",
+    "py": "Wǒmen bú qù xuéxiào.",
+    "vi": "Chúng mình không đi đến trường.",
+    "au": "8/sk/a32908abce.mp3"
+   }
+  },
+  {
+   "t": [
+    "爸爸和妈妈",
+    "去",
+    "医院。"
+   ],
+   "s": {
+    "zh": "爸爸和妈妈去医院。",
+    "py": "Bàba hé māma qù yīyuàn.",
+    "vi": "Bố và mẹ đi bệnh viện.",
+    "au": "8/sk/9f0ba10380.mp3"
+   }
+  },
+  {
+   "t": [
+    "你们",
+    "去",
+    "哪儿？"
+   ],
+   "s": {
+    "zh": "你们去哪儿？",
+    "py": "Nǐmen qù nǎr?",
+    "vi": "Các bạn đi đâu?",
+    "au": "8/sk/69b513fbaa.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "xuexiao",
+    "shangdian",
+    "yiyuan",
+    "tu4"
+   ],
+   3
+  ],
+  [
+   [
+    "women",
+    "nimen",
+    "niu",
+    "wo"
+   ],
+   2
+  ],
+  [
+   [
+    "mao",
+    "jia",
+    "gou",
+    "yu"
+   ],
+   1
+  ],
+  [
+   [
+    "zher",
+    "nar4",
+    "nar3",
+    "didi"
+   ],
+   3
+  ],
+  [
+   [
+    "xiexie",
+    "zaijian",
+    "nihao1",
+    "zhu"
+   ],
+   3
+  ]
+ ],
+ "viet": [
+  "去",
+  "在",
+  "们"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "商店",
+    "py": "shāngdiàn",
+    "vi": "cửa hàng",
+    "au": "w/shangdian.mp3"
+   },
+   "img": "shangdian",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "你们",
+    "py": "nǐmen",
+    "vi": "các bạn",
+    "au": "w/nimen.mp3"
+   },
+   "img": "8-camon",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "爸爸在商店。",
+    "py": "Bàba zài shāngdiàn.",
+    "vi": "Bố ở cửa hàng.",
+    "au": "8/sk/a6473df207.mp3"
+   },
+   "img": "shangdian",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "谢谢你们！",
+    "py": "Xièxie nǐmen!",
+    "vi": "Cảm ơn các bạn!",
+    "au": "8/sk/51f99d9925.mp3"
+   },
+   "img": "8-cacban",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你去哪儿？\n我去医院。",
+    "py": "Nǐ qù nǎr?\nWǒ qù yīyuàn.",
+    "vi": "Bạn đi đâu?\nMình đi bệnh viện.",
+    "au": "8/sk/df1c4edf7a.mp3"
+   },
+   "opts": [
+    "8-congvien",
+    "8-benhvien",
+    "shangdian"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你爸爸在家吗？\n不在，他在商店。",
+    "py": "Nǐ bàba zài jiā ma?\nBú zài, tā zài shāngdiàn.",
+    "vi": "Bố bạn có ở nhà không?\nKhông, bố mình ở cửa hàng.",
+    "au": "8/sk/983b81652c.mp3"
+   },
+   "opts": [
+    "shangdian",
+    "jia",
+    "xuexiao"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "小狗在哪儿？\n小狗在公园。",
+    "py": "Xiǎo gǒu zài nǎr?\nXiǎo gǒu zài gōngyuán.",
+    "vi": "Chó con ở đâu?\nChó con ở công viên.",
+    "au": "8/sk/df080cb918.mp3"
+   },
+   "opts": [
+    "jia",
+    "8-benhvien",
+    "8-congvien"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "谢谢你！\n再见！",
+    "py": "Xièxie nǐ!\nZàijiàn!",
+    "vi": "Cảm ơn bạn!\nTạm biệt!",
+    "au": "8/sk/8b9a75a57e.mp3"
+   },
+   "opts": [
+    "8-khong",
+    "8-camon",
+    "mao"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "你姐姐在家吗？",
+    "py": "Nǐ jiějie zài jiā ma?",
+    "vi": "Chị bạn có ở nhà không?",
+    "au": "8/s/2-2_66.mp3"
+   },
+   "img": "jiejie"
+  },
+  {
+   "s": {
+    "zh": "不在，她在学校。",
+    "py": "Bú zài, tā zài xuéxiào.",
+    "vi": "Không, chị ấy ở trường.",
+    "au": "8/s/2-5_83.mp3"
+   },
+   "img": "xuexiao"
+  },
+  {
+   "s": {
+    "zh": "谢谢，再见！",
+    "py": "Xièxie, zàijiàn!",
+    "vi": "Cảm ơn, tạm biệt!",
+    "au": "8/s/2-10_94.mp3"
+   },
+   "img": "8-camon"
+  },
+  {
+   "s": {
+    "zh": "我去商店，你们去吗？",
+    "py": "Wǒ qù shāngdiàn, nǐmen qù ma?",
+    "vi": "Mẹ đi cửa hàng, các con có đi không?",
+    "au": "8/s/2-18_27.mp3"
+   },
+   "img": "shangdian"
+  },
+  {
+   "s": {
+    "zh": "不去。我们在家。",
+    "py": "Bú qù. Wǒmen zài jiā.",
+    "vi": "Không đi. Bố con anh ở nhà.",
+    "au": "8/s/2-23_41.mp3"
+   },
+   "img": "jia"
+  },
+  {
+   "s": {
+    "zh": "你去哪儿？",
+    "py": "Nǐ qù nǎr?",
+    "vi": "Bạn đi đâu?",
+    "au": "8/sk/32d0b4b1c4.mp3"
+   },
+   "img": "8-odau"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "你去哪儿？",
+    "py": "Nǐ qù nǎr?",
+    "vi": "Bạn đi đâu?",
+    "au": "8/sk/1fd66c3a4b.mp3"
+   },
+   "a": {
+    "zh": "我去学校。",
+    "py": "Wǒ qù xuéxiào.",
+    "vi": "Mình đi đến trường.",
+    "au": "8/sk/6658bfe271.mp3"
+   },
+   "keys": "去",
+   "img": "8-odau"
+  },
+  {
+   "q": {
+    "zh": "你在哪儿？",
+    "py": "Nǐ zài nǎr?",
+    "vi": "Bạn ở đâu?",
+    "au": "8/sk/5af0f39ab4.mp3"
+   },
+   "a": {
+    "zh": "我在家。",
+    "py": "Wǒ zài jiā.",
+    "vi": "Mình ở nhà.",
+    "au": "8/sk/2bbb5b8d30.mp3"
+   },
+   "keys": "在",
+   "img": "8-o"
+  },
+  {
+   "q": {
+    "zh": "你妈妈在哪儿？",
+    "py": "Nǐ māma zài nǎr?",
+    "vi": "Mẹ con ở đâu?",
+    "au": "8/sk/6dfaf3984c.mp3"
+   },
+   "a": {
+    "zh": "我妈妈在家。",
+    "py": "Wǒ māma zài jiā.",
+    "vi": "Mẹ mình ở nhà.",
+    "au": "8/sk/cafa136b34.mp3"
+   },
+   "keys": "在",
+   "img": "mama"
+  },
+  {
+   "q": {
+    "zh": "你属什么？",
+    "py": "Nǐ shǔ shénme?",
+    "vi": "Bạn tuổi con gì?",
+    "au": "8/sk/2e7495b765.mp3"
+   },
+   "a": {
+    "zh": "我属鸡。",
+    "py": "Wǒ shǔ jī.",
+    "vi": "Mình tuổi gà.",
+    "au": "8/sk/3511706b15.mp3"
+   },
+   "keys": "属|鼠|牛|虎|兔|龙|蛇|马|羊|猴|鸡|狗|猪",
+   "img": "8-ho7"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Đúng hay sai",
+   "vi": "dungsai",
+   "items": [
+    {
+     "k": "tf",
+     "s": {
+      "zh": "我去商店。",
+      "py": "Wǒ qù shāngdiàn.",
+      "vi": "Mình đi cửa hàng.",
+      "au": "8/s/5-9_12.mp3"
+     },
+     "img": "8-t1",
+     "ok": 0
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "我在学校。",
+      "py": "Wǒ zài xuéxiào.",
+      "vi": "Mình ở trường.",
+      "au": "8/s/5-20_41.mp3"
+     },
+     "img": "8-t2",
+     "ok": 1
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "你的耳朵在这儿。",
+      "py": "Nǐ de ěrduo zài zhèr.",
+      "vi": "Tai của bạn ở đây.",
+      "au": "8/s/5-32_17.mp3"
+     },
+     "img": "8-t3",
+     "ok": 0
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "我去学校，再见！",
+      "py": "Wǒ qù xuéxiào, zàijiàn!",
+      "vi": "Con đi học đây, tạm biệt!",
+      "au": "8/s/5-43_17.mp3"
+     },
+     "img": "8-t4",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "我们去公园。",
+      "py": "Wǒmen qù gōngyuán.",
+      "vi": "Chúng mình đi công viên.",
+      "au": "8/sk/8f4d19131e.mp3"
+     },
+     "opts": [
+      "8-congvien",
+      "xuexiao",
+      "8-benhvien"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "妹妹在哪儿？\n妹妹在家。",
+      "py": "Mèimei zài nǎr?\nMèimei zài jiā.",
+      "vi": "Em gái ở đâu?\nEm gái ở nhà.",
+      "au": "8/sk/76e939bec9.mp3"
+     },
+     "opts": [
+      "shangdian",
+      "xuexiao",
+      "jia"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "老师在学校吗？\n在。",
+      "py": "Lǎoshī zài xuéxiào ma?\nZài.",
+      "vi": "Cô giáo có ở trường không?\nCó.",
+      "au": "8/sk/08f0c3aa77.mp3"
+     },
+     "opts": [
+      "jia",
+      "xuexiao",
+      "8-congvien"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "在",
+      "py": "zài",
+      "vi": "ở"
+     },
+     "img": "8-o",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "学校",
+      "py": "xuéxiào",
+      "vi": "trường học"
+     },
+     "img": "7-khi",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "你们去哪儿？",
+      "py": "Nǐmen qù nǎr?",
+      "vi": "Các bạn đi đâu?"
+     },
+     "img": "8-odau",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "你去哪儿？",
+      "py": "Nǐ qù nǎr?",
+      "vi": "Bạn đi đâu?"
+     },
+     "img": "8-odau",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn tranh",
+   "vi": "doctranh",
+   "items": [
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "小鸟在那儿。",
+      "py": "Xiǎo niǎo zài nàr.",
+      "vi": "Chim nhỏ ở kia."
+     },
+     "opts": [
+      "8-dA",
+      "8-dB",
+      "8-dC",
+      "8-dD"
+     ],
+     "ok": 3
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "你去哪儿？学校？",
+      "py": "Nǐ qù nǎr? Xuéxiào?",
+      "vi": "Con đi đâu? Đến trường à?"
+     },
+     "opts": [
+      "8-dA",
+      "8-dB",
+      "8-dC",
+      "8-dD"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "她和爸爸妈妈去商店。",
+      "py": "Tā hé bàba māma qù shāngdiàn.",
+      "vi": "Bạn ấy cùng bố mẹ đi cửa hàng."
+     },
+     "opts": [
+      "8-dA",
+      "8-dB",
+      "8-dC",
+      "8-dD"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "老师，中国在这儿。",
+      "py": "Lǎoshī, Zhōngguó zài zhèr.",
+      "vi": "Cô ơi, Trung Quốc ở đây ạ."
+     },
+     "opts": [
+      "8-dA",
+      "8-dB",
+      "8-dC",
+      "8-dD"
+     ],
+     "ok": 1
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "matthan",
+   "dapnhanh"
+  ],
+  "hop": [
+   {
+    "k": "Trả lời nhanh",
+    "img": "xuexiao",
+    "q": "你去哪儿？",
+    "qp": "Nǐ qù nǎr?",
+    "a": "我去学校。",
+    "ap": "Wǒ qù xuéxiào."
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "q": "Các bạn đi đâu?",
+    "a": "你们去哪儿？",
+    "ap": "Nǐmen qù nǎr?"
+   },
+   {
+    "k": "Làm động tác",
+    "q": "鼻子在哪儿？",
+    "qp": "Bízi zài nǎr?",
+    "a": "Chỉ vào mũi và nói",
+    "ap": "鼻子在这儿！"
+   },
+   {
+    "k": "Ôn Bài 7",
+    "img": "7-khi",
+    "q": "这是什么？",
+    "qp": "Zhè shì shénme?",
+    "a": "这是猴。",
+    "ap": "Zhè shì hóu."
+   }
+  ],
+  "matthan": {
+   "w": [
+    "mao",
+    "gou",
+    "yu",
+    "niao",
+    "hou"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 1 – Bài 8, hỏi mỗi người trong nhà “你去哪儿？” rồi kể lại, quay video nộp lên Google Classroom."
+}

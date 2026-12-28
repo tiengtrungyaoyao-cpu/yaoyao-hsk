@@ -1,0 +1,1546 @@
+{
+ "title": "这是谁的狗？",
+ "vi": "Bài 7 · Đây là chó của ai?",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "这是谁的狗？",
+   "py": "Zhè shì shéi de gǒu?",
+   "vi": "Đây là chó của ai?",
+   "so": "第七课",
+   "img": "7-bk1"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "mao",
+     "Gọi tên các con vật"
+    ],
+    [
+     "gou",
+     "Hỏi: đây là… của ai?"
+    ],
+    [
+     "7-nhieu",
+     "Nói ở đây, ở kia có rất nhiều"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "6-voi",
+     "q": {
+      "zh": "谁的鼻子长？",
+      "py": "Shéi de bízi cháng?",
+      "vi": "Mũi ai dài?",
+      "au": "7/sk/6052358af3.mp3"
+     },
+     "a": {
+      "zh": "大象的鼻子长。",
+      "py": "Dàxiàng de bízi cháng.",
+      "vi": "Mũi voi dài.",
+      "au": "7/sk/ff67682218.mp3"
+     }
+    },
+    {
+     "img": "6-cao",
+     "q": {
+      "zh": "你爸爸的个子高吗？",
+      "py": "Nǐ bàba de gèzi gāo ma?",
+      "vi": "Bố con có cao không?",
+      "au": "7/sk/bee99b4aad.mp3"
+     },
+     "a": {
+      "zh": "我爸爸的个子很高。",
+      "py": "Wǒ bàba de gèzi hěn gāo.",
+      "vi": "Bố mình rất cao.",
+      "au": "7/sk/a2e10100e1.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "daxiang",
+    "changjinglu",
+    "mao",
+    "gou",
+    "yu",
+    "niao"
+   ],
+   "n": 6
+  },
+  {
+   "k": "tu",
+   "w": "mao",
+   "vd": [
+    {
+     "zh": "我有一只猫。",
+     "py": "Wǒ yǒu yì zhī māo.",
+     "vi": "Mình có một con mèo.",
+     "au": "7/sk/b6ba182acf.mp3"
+    },
+    {
+     "zh": "猫的眼睛很大。",
+     "py": "Māo de yǎnjing hěn dà.",
+     "vi": "Mắt mèo rất to.",
+     "au": "7/sk/0f549a1ee9.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "gou",
+   "vd": [
+    {
+     "zh": "你有小狗吗？",
+     "py": "Nǐ yǒu xiǎo gǒu ma?",
+     "vi": "Bạn có chó con không?",
+     "au": "7/sk/bd7092277a.mp3"
+    },
+    {
+     "zh": "我的狗很大。",
+     "py": "Wǒ de gǒu hěn dà.",
+     "vi": "Chó của mình rất to.",
+     "au": "7/sk/26454b756e.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "yu",
+   "vd": [
+    {
+     "zh": "我有小鱼。",
+     "py": "Wǒ yǒu xiǎo yú.",
+     "vi": "Mình có cá con.",
+     "au": "7/sk/2c18423148.mp3"
+    },
+    {
+     "zh": "小鱼没有手。",
+     "py": "Xiǎo yú méiyǒu shǒu.",
+     "vi": "Cá con không có tay.",
+     "au": "7/sk/4d3e3ebf4a.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "niao",
+   "vd": [
+    {
+     "zh": "小鸟很小。",
+     "py": "Xiǎo niǎo hěn xiǎo.",
+     "vi": "Chim nhỏ rất bé.",
+     "au": "7/sk/74322499f0.mp3"
+    },
+    {
+     "zh": "小鸟没有耳朵吗？",
+     "py": "Xiǎo niǎo méiyǒu ěrduo ma?",
+     "vi": "Chim nhỏ không có tai à?",
+     "au": "7/sk/95a2bdc753.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "zhe",
+   "vd": [
+    {
+     "zh": "这是我的狗。",
+     "py": "Zhè shì wǒ de gǒu.",
+     "vi": "Đây là chó của mình.",
+     "au": "7/s/2-6_08.mp3"
+    },
+    {
+     "zh": "这是谁的鱼？",
+     "py": "Zhè shì shéi de yú?",
+     "vi": "Đây là cá của ai?",
+     "au": "7/sk/d90cae5826.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "na4",
+   "vd": [
+    {
+     "zh": "那是明明的猫。",
+     "py": "Nà shì Míngming de māo.",
+     "vi": "Kia là mèo của Minh Minh.",
+     "au": "7/s/2-12_43.mp3"
+    },
+    {
+     "zh": "那是什么？",
+     "py": "Nà shì shénme?",
+     "vi": "Kia là con gì?",
+     "au": "7/sk/6b6681403e.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "这是什么？",
+    "",
+    "Bấm con vật rồi trả lời"
+   ],
+   "q": {
+    "zh": "这是什么？",
+    "py": "Zhè shì shénme?",
+    "vi": "Đây là con gì?",
+    "au": "7/sk/424ef0392d.mp3"
+   },
+   "o": [
+    {
+     "img": "mao",
+     "s": {
+      "zh": "这是猫。",
+      "py": "Zhè shì māo.",
+      "vi": "Đây là mèo.",
+      "au": "7/sk/0ff92ea07b.mp3"
+     }
+    },
+    {
+     "img": "gou",
+     "s": {
+      "zh": "这是狗。",
+      "py": "Zhè shì gǒu.",
+      "vi": "Đây là chó.",
+      "au": "7/sk/519cee12fb.mp3"
+     }
+    },
+    {
+     "img": "yu",
+     "s": {
+      "zh": "这是鱼。",
+      "py": "Zhè shì yú.",
+      "vi": "Đây là cá.",
+      "au": "7/sk/7d9eb368f0.mp3"
+     }
+    },
+    {
+     "img": "niao",
+     "s": {
+      "zh": "这是鸟。",
+      "py": "Zhè shì niǎo.",
+      "vi": "Đây là chim.",
+      "au": "7/sk/9a8d6f6dac.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "这是＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "那是谁的……？",
+    "",
+    "Bấm người rồi trả lời"
+   ],
+   "q": {
+    "zh": "那是谁的狗？",
+    "py": "Nà shì shéi de gǒu?",
+    "vi": "Kia là chó của ai?",
+    "au": "7/sk/3145373eea.mp3"
+   },
+   "o": [
+    {
+     "img": "baba",
+     "s": {
+      "zh": "那是爸爸的狗。",
+      "py": "Nà shì bàba de gǒu.",
+      "vi": "Kia là chó của bố.",
+      "au": "7/sk/81b4e60b02.mp3"
+     }
+    },
+    {
+     "img": "jiejie",
+     "s": {
+      "zh": "那是姐姐的狗。",
+      "py": "Nà shì jiějie de gǒu.",
+      "vi": "Kia là chó của chị gái.",
+      "au": "7/sk/875de22f2b.mp3"
+     }
+    },
+    {
+     "img": "5-ong",
+     "s": {
+      "zh": "那是爷爷的狗。",
+      "py": "Nà shì yéye de gǒu.",
+      "vi": "Kia là chó của ông.",
+      "au": "7/sk/9eca1d40f4.mp3"
+     }
+    },
+    {
+     "img": "laoshi",
+     "s": {
+      "zh": "那是老师的狗。",
+      "py": "Nà shì lǎoshī de gǒu.",
+      "vi": "Kia là chó của cô giáo.",
+      "au": "7/sk/5f4949d7d9.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "那是＿＿的狗。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "7-bk1",
+   "o": [
+    {
+     "zh": "这是谁的狗？",
+     "py": "Zhè shì shéi de gǒu?",
+     "vi": "Đây là chó của ai?",
+     "au": "7/s/2-2_84.mp3"
+    },
+    {
+     "zh": "这是我的狗。",
+     "py": "Zhè shì wǒ de gǒu.",
+     "vi": "Đây là chó của mình.",
+     "au": "7/s/2-6_08.mp3"
+    },
+    {
+     "zh": "那是谁的猫？",
+     "py": "Nà shì shéi de māo?",
+     "vi": "Kia là mèo của ai?",
+     "au": "7/s/2-9_40.mp3"
+    },
+    {
+     "zh": "那是明明的猫。",
+     "py": "Nà shì Míngming de māo.",
+     "vi": "Kia là mèo của Minh Minh.",
+     "au": "7/s/2-12_43.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "7/s/2-2_84.mp3",
+    "7/s/2-6_08.mp3",
+    "7/s/2-9_40.mp3",
+    "7/s/2-12_43.mp3"
+   ],
+   "s": {
+    "zh": "明明有什么？",
+    "py": "Míngming yǒu shénme?",
+    "vi": "Minh Minh có con gì?",
+    "au": "7/sk/4f20ff33af.mp3"
+   },
+   "opts": [
+    "gou",
+    "niao",
+    "mao"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "tu",
+   "w": "kan",
+   "vd": [
+    {
+     "zh": "你看，小鸟！",
+     "py": "Nǐ kàn, xiǎo niǎo!",
+     "vi": "Bạn nhìn kìa, chim nhỏ!",
+     "au": "7/sk/68b84b7de9.mp3"
+    },
+    {
+     "zh": "看，这是我的家。",
+     "py": "Kàn, zhè shì wǒ de jiā.",
+     "vi": "Nhìn này, đây là nhà mình.",
+     "au": "7/sk/1150b47bac.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "zher",
+   "vd": [
+    {
+     "zh": "小猫在这儿。",
+     "py": "Xiǎo māo zài zhèr.",
+     "vi": "Mèo con ở đây.",
+     "au": "7/sk/00690c1a56.mp3"
+    },
+    {
+     "zh": "这儿有一只小狗。",
+     "py": "Zhèr yǒu yì zhī xiǎo gǒu.",
+     "vi": "Ở đây có một con chó con.",
+     "au": "7/sk/d40b400e70.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "duo",
+   "vd": [
+    {
+     "zh": "很多小鱼",
+     "py": "Hěn duō xiǎo yú",
+     "vi": "rất nhiều cá con",
+     "au": "7/sk/cf20a5e084.mp3"
+    },
+    {
+     "zh": "这儿有很多人。",
+     "py": "Zhèr yǒu hěn duō rén.",
+     "vi": "Ở đây có rất nhiều người.",
+     "au": "7/sk/2d0c045902.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "nar4",
+   "vd": [
+    {
+     "zh": "小狗在那儿。",
+     "py": "Xiǎo gǒu zài nàr.",
+     "vi": "Chó con ở kia.",
+     "au": "7/sk/71a2ccec84.mp3"
+    },
+    {
+     "zh": "那儿有很多小鸟。",
+     "py": "Nàr yǒu hěn duō xiǎo niǎo.",
+     "vi": "Ở kia có rất nhiều chim nhỏ.",
+     "au": "7/sk/78551c5b05.mp3"
+    }
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "7-bk2",
+   "o": [
+    {
+     "zh": "你看，这儿有很多小鱼。",
+     "py": "Nǐ kàn, zhèr yǒu hěn duō xiǎo yú.",
+     "vi": "Bạn nhìn này, ở đây có rất nhiều cá con.",
+     "au": "7/s/2-17_82.mp3"
+    },
+    {
+     "zh": "你看，那儿有很多小鸟。",
+     "py": "Nǐ kàn, nàr yǒu hěn duō xiǎo niǎo.",
+     "vi": "Bạn nhìn kìa, ở kia có rất nhiều chim nhỏ.",
+     "au": "7/s/2-22_73.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "7/s/2-17_82.mp3",
+    "7/s/2-22_73.mp3"
+   ],
+   "s": {
+    "zh": "那儿有什么？",
+    "py": "Nàr yǒu shénme?",
+    "vi": "Ở kia có gì?",
+    "au": "7/sk/054c153c38.mp3"
+   },
+   "opts": [
+    "7-nhieu",
+    "7-nhieuchim",
+    "gou"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "cards",
+   "t": [
+    "十二生肖",
+    "shí'èr shēngxiào",
+    "Văn hóa: 12 con giáp của Trung Quốc (1)"
+   ],
+   "w": [
+    "shu3",
+    "niu",
+    "hu3",
+    "tu4",
+    "long",
+    "she"
+   ],
+   "n": 3
+  },
+  {
+   "k": "cards",
+   "t": [
+    "十二生肖",
+    "shí'èr shēngxiào",
+    "Văn hóa: 12 con giáp của Trung Quốc (2)"
+   ],
+   "w": [
+    "ma3",
+    "yang",
+    "hou",
+    "ji1",
+    "gou",
+    "zhu"
+   ],
+   "n": 3
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你属什么？",
+    "",
+    "Con tuổi con gì?"
+   ],
+   "q": {
+    "zh": "你属什么？",
+    "py": "Nǐ shǔ shénme?",
+    "vi": "Bạn tuổi con gì?",
+    "au": "7/sk/df55e3af0d.mp3"
+   },
+   "o": [
+    {
+     "img": "hou",
+     "s": {
+      "zh": "我属猴。",
+      "py": "Wǒ shǔ hóu.",
+      "vi": "Mình tuổi khỉ.",
+      "au": "7/sk/511fe61485.mp3"
+     }
+    },
+    {
+     "img": "ji1",
+     "s": {
+      "zh": "我属鸡。",
+      "py": "Wǒ shǔ jī.",
+      "vi": "Mình tuổi gà.",
+      "au": "7/sk/3511706b15.mp3"
+     }
+    },
+    {
+     "img": "gou",
+     "s": {
+      "zh": "我属狗。",
+      "py": "Wǒ shǔ gǒu.",
+      "vi": "Mình tuổi chó.",
+      "au": "7/sk/26cfd5132e.mp3"
+     }
+    },
+    {
+     "img": "zhu",
+     "s": {
+      "zh": "我属猪。",
+      "py": "Wǒ shǔ zhū.",
+      "vi": "Mình tuổi lợn.",
+      "au": "7/sk/6b53ad7a72.mp3"
+     }
+    },
+    {
+     "img": "shu3",
+     "s": {
+      "zh": "我属鼠。",
+      "py": "Wǒ shǔ shǔ.",
+      "vi": "Mình tuổi chuột.",
+      "au": "7/sk/b10122f65a.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我属＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "na4",
+    "yu",
+    "kan",
+    "nar4",
+    "mao",
+    "zher",
+    "zhe",
+    "gou",
+    "niao",
+    "duo"
+   ],
+   "n": 5
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "这是谁的狗？",
+      "py": "Zhè shì shéi de gǒu?",
+      "vi": "Đây là chó của ai?",
+      "au": "7/s/2-2_84.mp3"
+     },
+     {
+      "zh": "这是我的狗。",
+      "py": "Zhè shì wǒ de gǒu.",
+      "vi": "Đây là chó của mình.",
+      "au": "7/s/2-6_08.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "那是什么？",
+      "py": "Nà shì shénme?",
+      "vi": "Kia là con gì?",
+      "au": "7/sk/6b6681403e.mp3"
+     },
+     {
+      "zh": "那是小鸟。",
+      "py": "Nà shì xiǎo niǎo.",
+      "vi": "Kia là chim nhỏ.",
+      "au": "7/sk/a9b4d1603d.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你有小猫吗？",
+      "py": "Nǐ yǒu xiǎo māo ma?",
+      "vi": "Bạn có mèo con không?",
+      "au": "7/sk/53b42718ef.mp3"
+     },
+     {
+      "zh": "有，我有两只。",
+      "py": "Yǒu, wǒ yǒu liǎng zhī.",
+      "vi": "Có, mình có hai con.",
+      "au": "7/sk/46e57da9d4.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "loi",
+   "t": [
+    "动物歌",
+    "dòngwù gē",
+    "Đọc và bắt chước tiếng con vật"
+   ],
+   "au": "7/s/ve.mp3",
+   "o": [
+    [
+     "7-v1",
+     "小狗小狗，汪汪汪。",
+     "Xiǎo gǒu xiǎo gǒu, wāng wāng wāng.",
+     "Chó con chó con, gâu gâu gâu."
+    ],
+    [
+     "7-v2",
+     "小猫小猫，喵喵喵。",
+     "Xiǎo māo xiǎo māo, miāo miāo miāo.",
+     "Mèo con mèo con, meo meo meo."
+    ],
+    [
+     "7-v3",
+     "小牛小牛，哞哞哞。",
+     "Xiǎo niú xiǎo niú, mōu mōu mōu.",
+     "Bò con bò con, ụm bò ụm bò."
+    ],
+    [
+     "7-v4",
+     "小羊小羊，咩咩咩。",
+     "Xiǎo yáng xiǎo yáng, miē miē miē.",
+     "Cừu con cừu con, be be be."
+    ],
+    [
+     "gou",
+     "你追我赶真热闹！",
+     "Nǐ zhuī wǒ gǎn zhēn rènao!",
+     "Đuổi nhau chạy nhảy thật là vui!"
+    ]
+   ]
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "这",
+      "是",
+      "谁的",
+      "狗？"
+     ],
+     "s": {
+      "zh": "这是谁的狗？",
+      "py": "Zhè shì shéi de gǒu?",
+      "vi": "Đây là chó của ai?",
+      "au": "7/s/2-2_84.mp3"
+     }
+    },
+    {
+     "t": [
+      "那",
+      "是",
+      "明明",
+      "的",
+      "猫。"
+     ],
+     "s": {
+      "zh": "那是明明的猫。",
+      "py": "Nà shì Míngming de māo.",
+      "vi": "Kia là mèo của Minh Minh.",
+      "au": "7/s/2-12_43.mp3"
+     }
+    },
+    {
+     "t": [
+      "这儿",
+      "有",
+      "很多",
+      "小鱼。"
+     ],
+     "s": {
+      "zh": "这儿有很多小鱼。",
+      "py": "Zhèr yǒu hěn duō xiǎo yú.",
+      "vi": "Ở đây có rất nhiều cá con.",
+      "au": "7/sk/09cdae3806.mp3"
+     }
+    },
+    {
+     "t": [
+      "你看，",
+      "那儿",
+      "有",
+      "小鸟。"
+     ],
+     "s": {
+      "zh": "你看，那儿有小鸟。",
+      "py": "Nǐ kàn, nàr yǒu xiǎo niǎo.",
+      "vi": "Nhìn kìa, ở kia có chim nhỏ.",
+      "au": "7/sk/18c2bc82a7.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "mao",
+    "gou",
+    "yu",
+    "niao",
+    "zhe",
+    "na4",
+    "kan",
+    "zher",
+    "duo",
+    "nar4"
+   ],
+   "n": 5,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "nghe",
+  "bong",
+  "nha",
+  "cau"
+ ],
+ "tv": [
+  "mao",
+  "gou",
+  "yu",
+  "niao",
+  "zhe",
+  "na4",
+  "kan",
+  "zher",
+  "duo",
+  "nar4",
+  "de",
+  "shei",
+  "da",
+  "xiao",
+  "chang",
+  "shu3",
+  "niu",
+  "hu3",
+  "tu4",
+  "long",
+  "she",
+  "ma3",
+  "yang",
+  "hou",
+  "ji1",
+  "zhu"
+ ],
+ "noun": [
+  "mao",
+  "gou",
+  "yu",
+  "niao",
+  "shu3",
+  "niu",
+  "hu3",
+  "tu4",
+  "long",
+  "she",
+  "ma3",
+  "yang",
+  "hou",
+  "ji1",
+  "zhu",
+  "daxiang",
+  "changjinglu",
+  "erduo",
+  "shou"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "这",
+    "是",
+    "谁的",
+    "狗？"
+   ],
+   "s": {
+    "zh": "这是谁的狗？",
+    "py": "Zhè shì shéi de gǒu?",
+    "vi": "Đây là chó của ai?",
+    "au": "7/s/2-2_84.mp3"
+   }
+  },
+  {
+   "t": [
+    "那",
+    "是",
+    "明明",
+    "的",
+    "猫。"
+   ],
+   "s": {
+    "zh": "那是明明的猫。",
+    "py": "Nà shì Míngming de māo.",
+    "vi": "Kia là mèo của Minh Minh.",
+    "au": "7/s/2-12_43.mp3"
+   }
+  },
+  {
+   "t": [
+    "这儿",
+    "有",
+    "很多",
+    "小鱼。"
+   ],
+   "s": {
+    "zh": "这儿有很多小鱼。",
+    "py": "Zhèr yǒu hěn duō xiǎo yú.",
+    "vi": "Ở đây có rất nhiều cá con.",
+    "au": "7/sk/09cdae3806.mp3"
+   }
+  },
+  {
+   "t": [
+    "你看，",
+    "那儿",
+    "有",
+    "小鸟。"
+   ],
+   "s": {
+    "zh": "你看，那儿有小鸟。",
+    "py": "Nǐ kàn, nàr yǒu xiǎo niǎo.",
+    "vi": "Nhìn kìa, ở kia có chim nhỏ.",
+    "au": "7/sk/18c2bc82a7.mp3"
+   }
+  },
+  {
+   "t": [
+    "小猫",
+    "在",
+    "这儿。"
+   ],
+   "s": {
+    "zh": "小猫在这儿。",
+    "py": "Xiǎo māo zài zhèr.",
+    "vi": "Mèo con ở đây.",
+    "au": "7/sk/00690c1a56.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "有",
+    "一只",
+    "小狗。"
+   ],
+   "s": {
+    "zh": "我有一只小狗。",
+    "py": "Wǒ yǒu yì zhī xiǎo gǒu.",
+    "vi": "Mình có một con chó con.",
+    "au": "7/sk/4ca822128c.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "mao",
+    "gou",
+    "shou",
+    "yu"
+   ],
+   2
+  ],
+  [
+   [
+    "zhe",
+    "na4",
+    "niao",
+    "zher"
+   ],
+   2
+  ],
+  [
+   [
+    "long",
+    "hu3",
+    "ma3",
+    "mama"
+   ],
+   3
+  ],
+  [
+   [
+    "bizi",
+    "zhu",
+    "erduo",
+    "yanjing"
+   ],
+   1
+  ]
+ ],
+ "viet": [
+  "鸟",
+  "马",
+  "牛"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "那",
+    "py": "nà",
+    "vi": "kia, đó",
+    "au": "w/na4.mp3"
+   },
+   "img": "7-xa",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "狗",
+    "py": "gǒu",
+    "vi": "chó",
+    "au": "w/gou.mp3"
+   },
+   "img": "7-tho",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "看，这是我的家。",
+    "py": "Kàn, zhè shì wǒ de jiā.",
+    "vi": "Nhìn này, đây là nhà mình.",
+    "au": "7/sk/1150b47bac.mp3"
+   },
+   "img": "jia",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我属猪。",
+    "py": "Wǒ shǔ zhū.",
+    "vi": "Mình tuổi lợn.",
+    "au": "7/sk/6b53ad7a72.mp3"
+   },
+   "img": "yu",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "这是谁的鱼？\n这是我弟弟的鱼。",
+    "py": "Zhè shì shéi de yú?\nZhè shì wǒ dìdi de yú.",
+    "vi": "Đây là cá của ai?\nLà cá của em trai mình.",
+    "au": "7/sk/5e176c6650.mp3"
+   },
+   "opts": [
+    "mao",
+    "yu",
+    "niao"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你属什么？\n我属虎。",
+    "py": "Nǐ shǔ shénme?\nWǒ shǔ hǔ.",
+    "vi": "Bạn tuổi con gì?\nMình tuổi hổ.",
+    "au": "7/sk/5bb880f5c9.mp3"
+   },
+   "opts": [
+    "7-ho",
+    "7-tho",
+    "7-rong"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你看，那儿有很多小鸟。",
+    "py": "Nǐ kàn, nàr yǒu hěn duō xiǎo niǎo.",
+    "vi": "Bạn nhìn kìa, ở kia có rất nhiều chim nhỏ.",
+    "au": "7/s/2-22_73.mp3"
+   },
+   "opts": [
+    "7-nhieu",
+    "gou",
+    "7-nhieuchim"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "那是什么？\n那是大象，鼻子真长！",
+    "py": "Nà shì shénme?\nNà shì dàxiàng, bízi zhēn cháng!",
+    "vi": "Kia là con gì?\nLà voi, mũi dài thật!",
+    "au": "7/sk/a8179317bb.mp3"
+   },
+   "opts": [
+    "6-huou",
+    "6-voi",
+    "7-lon"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "这是谁的狗？",
+    "py": "Zhè shì shéi de gǒu?",
+    "vi": "Đây là chó của ai?",
+    "au": "7/s/2-2_84.mp3"
+   },
+   "img": "gou"
+  },
+  {
+   "s": {
+    "zh": "这是我的狗。",
+    "py": "Zhè shì wǒ de gǒu.",
+    "vi": "Đây là chó của mình.",
+    "au": "7/s/2-6_08.mp3"
+   },
+   "img": "gou"
+  },
+  {
+   "s": {
+    "zh": "那是明明的猫。",
+    "py": "Nà shì Míngming de māo.",
+    "vi": "Kia là mèo của Minh Minh.",
+    "au": "7/s/2-12_43.mp3"
+   },
+   "img": "mao"
+  },
+  {
+   "s": {
+    "zh": "你看，这儿有很多小鱼。",
+    "py": "Nǐ kàn, zhèr yǒu hěn duō xiǎo yú.",
+    "vi": "Bạn nhìn này, ở đây có rất nhiều cá con.",
+    "au": "7/s/2-17_82.mp3"
+   },
+   "img": "7-nhieu"
+  },
+  {
+   "s": {
+    "zh": "你看，那儿有很多小鸟。",
+    "py": "Nǐ kàn, nàr yǒu hěn duō xiǎo niǎo.",
+    "vi": "Bạn nhìn kìa, ở kia có rất nhiều chim nhỏ.",
+    "au": "7/s/2-22_73.mp3"
+   },
+   "img": "7-nhieuchim"
+  },
+  {
+   "s": {
+    "zh": "我属猴。",
+    "py": "Wǒ shǔ hóu.",
+    "vi": "Mình tuổi khỉ.",
+    "au": "7/sk/511fe61485.mp3"
+   },
+   "img": "7-khi"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "这是什么？",
+    "py": "Zhè shì shénme?",
+    "vi": "Đây là con gì?",
+    "au": "7/sk/08371f2a20.mp3"
+   },
+   "a": {
+    "zh": "这是狗。",
+    "py": "Zhè shì gǒu.",
+    "vi": "Đây là chó.",
+    "au": "7/sk/519cee12fb.mp3"
+   },
+   "keys": "狗",
+   "img": "gou"
+  },
+  {
+   "q": {
+    "zh": "你有小猫吗？",
+    "py": "Nǐ yǒu xiǎo māo ma?",
+    "vi": "Bạn có mèo con không?",
+    "au": "7/sk/21923573b8.mp3"
+   },
+   "a": {
+    "zh": "我有一只小猫。",
+    "py": "Wǒ yǒu yì zhī xiǎo māo.",
+    "vi": "Mình có một con mèo con.",
+    "au": "7/sk/0743dbfa6a.mp3"
+   },
+   "keys": "有",
+   "img": "mao"
+  },
+  {
+   "q": {
+    "zh": "你属什么？",
+    "py": "Nǐ shǔ shénme?",
+    "vi": "Bạn tuổi con gì?",
+    "au": "7/sk/2e7495b765.mp3"
+   },
+   "a": {
+    "zh": "我属鸡。",
+    "py": "Wǒ shǔ jī.",
+    "vi": "Mình tuổi gà.",
+    "au": "7/sk/3511706b15.mp3"
+   },
+   "keys": "属|鼠|牛|虎|兔|龙|蛇|马|羊|猴|鸡|狗|猪",
+   "img": "7-ho"
+  },
+  {
+   "q": {
+    "zh": "那是谁的鸟？",
+    "py": "Nà shì shéi de niǎo?",
+    "vi": "Kia là chim của ai?",
+    "au": "7/sk/eb54bd34ee.mp3"
+   },
+   "a": {
+    "zh": "那是爷爷的鸟。",
+    "py": "Nà shì yéye de niǎo.",
+    "vi": "Kia là chim của ông.",
+    "au": "7/sk/6900c04d1f.mp3"
+   },
+   "keys": "的",
+   "img": "niao"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Đúng hay sai",
+   "vi": "dungsai",
+   "items": [
+    {
+     "k": "tf",
+     "s": {
+      "zh": "鸟",
+      "py": "Niǎo",
+      "vi": "chim",
+      "au": "7/s/5-8_79.mp3"
+     },
+     "img": "7-t1",
+     "ok": 0
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "长耳朵",
+      "py": "Cháng ěrduo",
+      "vi": "tai dài",
+      "au": "7/s/5-16_35.mp3"
+     },
+     "img": "7-t2",
+     "ok": 0
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "这儿有很多小鸟。",
+      "py": "Zhèr yǒu hěn duō xiǎo niǎo.",
+      "vi": "Ở đây có rất nhiều chim nhỏ.",
+      "au": "7/s/5-24_90.mp3"
+     },
+     "img": "7-t3",
+     "ok": 1
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "看那儿，在那儿。",
+      "py": "Kàn nàr, zài nàr.",
+      "vi": "Nhìn kìa, ở kia kìa.",
+      "au": "7/s/5-35_53.mp3"
+     },
+     "img": "7-t4",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "这是我的小兔。",
+      "py": "Zhè shì wǒ de xiǎo tù.",
+      "vi": "Đây là thỏ con của mình.",
+      "au": "7/sk/1deb8462cb.mp3"
+     },
+     "opts": [
+      "7-tho",
+      "7-chuot",
+      "mao"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "这儿有很多小鱼。",
+      "py": "Zhèr yǒu hěn duō xiǎo yú.",
+      "vi": "Ở đây có rất nhiều cá con.",
+      "au": "7/sk/09cdae3806.mp3"
+     },
+     "opts": [
+      "7-nhieuchim",
+      "yu",
+      "7-nhieu"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你属龙吗？\n不是，我属蛇。",
+      "py": "Nǐ shǔ lóng ma?\nBú shì, wǒ shǔ shé.",
+      "vi": "Bạn tuổi rồng à?\nKhông, mình tuổi rắn.",
+      "au": "7/sk/757849f5d5.mp3"
+     },
+     "opts": [
+      "7-rong",
+      "7-ran",
+      "7-ngua"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "多",
+      "py": "duō",
+      "vi": "nhiều"
+     },
+     "img": "7-nhieu",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "这",
+      "py": "zhè",
+      "vi": "đây, này"
+     },
+     "img": "6-voi",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "这是鱼。",
+      "py": "Zhè shì yú.",
+      "vi": "Đây là cá."
+     },
+     "img": "niao",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "这是鸟。",
+      "py": "Zhè shì niǎo.",
+      "vi": "Đây là chim."
+     },
+     "img": "niao",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn tranh",
+   "vi": "doctranh",
+   "items": [
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "我的鱼在这儿。",
+      "py": "Wǒ de yú zài zhèr.",
+      "vi": "Cá của mình ở đây."
+     },
+     "opts": [
+      "7-dA",
+      "7-dB",
+      "7-dC",
+      "7-dD"
+     ],
+     "ok": 3
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "我很喜欢小鸟。",
+      "py": "Wǒ hěn xǐhuan xiǎo niǎo.",
+      "vi": "Mình rất thích chim nhỏ."
+     },
+     "opts": [
+      "7-dA",
+      "7-dB",
+      "7-dC",
+      "7-dD"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "小猫，你几岁？",
+      "py": "Xiǎo māo, nǐ jǐ suì?",
+      "vi": "Mèo con ơi, em mấy tuổi?"
+     },
+     "opts": [
+      "7-dA",
+      "7-dB",
+      "7-dC",
+      "7-dD"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "那个小狗叫多多。",
+      "py": "Nàge xiǎo gǒu jiào Duōduo.",
+      "vi": "Con chó kia tên là Đa Đa."
+     },
+     "opts": [
+      "7-dA",
+      "7-dB",
+      "7-dC",
+      "7-dD"
+     ],
+     "ok": 0
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "lohinh",
+   "matthan"
+  ],
+  "hop": [
+   {
+    "k": "Bắt chước",
+    "q": "小猫小猫！",
+    "qp": "Xiǎo māo xiǎo māo!",
+    "a": "Kêu 喵喵喵",
+    "ap": "cả đội cùng kêu"
+   },
+   {
+    "k": "Nhìn tranh, trả lời",
+    "img": "gou",
+    "q": "这是什么？",
+    "qp": "Zhè shì shénme?",
+    "a": "这是狗。",
+    "ap": "Zhè shì gǒu."
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "img": "mao",
+    "q": "Kia là mèo của ai?",
+    "a": "那是谁的猫？",
+    "ap": "Nà shì shéi de māo?"
+   },
+   {
+    "k": "Ôn Bài 6",
+    "img": "bizi",
+    "q": "Chỉ vào mũi rồi nói",
+    "a": "我的鼻子",
+    "ap": "Wǒ de bízi"
+   }
+  ],
+  "matthan": {
+   "w": [
+    "mao",
+    "gou",
+    "yu",
+    "niao",
+    "hou",
+    "zhu"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 1 – Bài 7, giới thiệu con vật con thích và hỏi cả nhà tuổi con gì, quay video nộp lên Google Classroom.",
+ "houses": [
+  [
+   "动物",
+   "dòngwù",
+   "Con vật"
+  ],
+  [
+   "身体",
+   "shēntǐ",
+   "Cơ thể"
+  ],
+  [
+   "家人",
+   "jiārén",
+   "Người trong nhà"
+  ],
+  [
+   "数字",
+   "shùzì",
+   "Con số"
+  ]
+ ],
+ "sort": [
+  [
+   "mao",
+   0
+  ],
+  [
+   "yu",
+   0
+  ],
+  [
+   "niao",
+   0
+  ],
+  [
+   "hu3",
+   0
+  ],
+  [
+   "erduo",
+   1
+  ],
+  [
+   "shou",
+   1
+  ],
+  [
+   "bizi",
+   1
+  ],
+  [
+   "baba",
+   2
+  ],
+  [
+   "nainai",
+   2
+  ],
+  [
+   "didi",
+   2
+  ],
+  [
+   "shier",
+   3
+  ],
+  [
+   "jiu",
+   3
+  ]
+ ]
+}

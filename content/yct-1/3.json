@@ -1,0 +1,1415 @@
+{
+ "title": "他是谁？",
+ "vi": "Bài 3 · Bạn ấy là ai?",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "他是谁？",
+   "py": "Tā shì shéi?",
+   "vi": "Bạn ấy là ai?",
+   "so": "第三课",
+   "img": "3-bk1"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "3-ai",
+     "Hỏi: bạn ấy là ai?"
+    ],
+    [
+     "3-nuoc",
+     "Hỏi: bạn là người nước nào?"
+    ],
+    [
+     "3-coviet",
+     "Gọi tên 5 đất nước"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "2-ten",
+     "q": {
+      "zh": "你叫什么？",
+      "py": "Nǐ jiào shénme?",
+      "vi": "Bạn tên là gì?",
+      "au": "3/sk/4674f45678.mp3"
+     },
+     "a": {
+      "zh": "我叫月月。",
+      "py": "Wǒ jiào Yuèyue.",
+      "vi": "Mình tên là Nguyệt Nguyệt.",
+      "au": "3/sk/b56619bd4d.mp3"
+     }
+    },
+    {
+     "img": "2-bk2",
+     "q": {
+      "zh": "你认识她吗？",
+      "py": "Nǐ rènshi tā ma?",
+      "vi": "Bạn có quen bạn ấy không?",
+      "au": "3/sk/f9d713261e.mp3"
+     },
+     "a": {
+      "zh": "不认识。",
+      "py": "Bú rènshi.",
+      "vi": "Không quen.",
+      "au": "3/sk/90d92af942.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "zhongguo",
+    "yuenan",
+    "meiguo",
+    "riben",
+    "yingguo"
+   ],
+   "n": 5
+  },
+  {
+   "k": "tu",
+   "w": "ta",
+   "vd": [
+    {
+     "zh": "他叫明明。",
+     "py": "Tā jiào Míngming.",
+     "vi": "Bạn ấy tên là Minh Minh.",
+     "au": "3/sk/ad6763ed01.mp3"
+    },
+    {
+     "zh": "我认识他。",
+     "py": "Wǒ rènshi tā.",
+     "vi": "Mình quen bạn ấy.",
+     "au": "3/sk/750be2e63c.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "shi4",
+   "vd": [
+    {
+     "zh": "他是明明。",
+     "py": "Tā shì Míngming.",
+     "vi": "Bạn ấy là Minh Minh.",
+     "au": "3/sk/9dea605e11.mp3"
+    },
+    {
+     "zh": "她是老师。",
+     "py": "Tā shì lǎoshī.",
+     "vi": "Cô ấy là giáo viên.",
+     "au": "3/sk/f481527d31.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "shei",
+   "vd": [
+    {
+     "zh": "她是谁？",
+     "py": "Tā shì shéi?",
+     "vi": "Bạn ấy là ai?",
+     "au": "3/sk/a1b1f8c279.mp3"
+    },
+    {
+     "zh": "谁是老师？",
+     "py": "Shéi shì lǎoshī?",
+     "vi": "Ai là cô giáo?",
+     "au": "3/sk/d5080a0611.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "他是谁？",
+    "",
+    "Bấm tranh rồi trả lời"
+   ],
+   "q": {
+    "zh": "她是谁？",
+    "py": "Tā shì shéi?",
+    "vi": "Bạn ấy là ai?",
+    "au": "3/sk/a1b1f8c279.mp3"
+   },
+   "o": [
+    {
+     "img": "3-cautrai",
+     "s": {
+      "zh": "他是明明。",
+      "py": "Tā shì Míngming.",
+      "vi": "Bạn ấy là Minh Minh.",
+      "au": "3/sk/9dea605e11.mp3"
+     }
+    },
+    {
+     "img": "3-cogai",
+     "s": {
+      "zh": "她是月月。",
+      "py": "Tā shì Yuèyue.",
+      "vi": "Bạn ấy là Nguyệt Nguyệt.",
+      "au": "3/sk/8b1ca48abb.mp3"
+     }
+    },
+    {
+     "img": "3-cogiao",
+     "s": {
+      "zh": "她是老师。",
+      "py": "Tā shì lǎoshī.",
+      "vi": "Cô ấy là cô giáo.",
+      "au": "3/sk/f481527d31.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "na3",
+   "vd": [
+    {
+     "zh": "哪国？",
+     "py": "Nǎ guó?",
+     "vi": "Nước nào?",
+     "au": "3/sk/9b183c7550.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "guo",
+   "vd": [
+    {
+     "zh": "中国",
+     "py": "Zhōngguó",
+     "vi": "Trung Quốc",
+     "au": "3/sk/68969795e1.mp3"
+    },
+    {
+     "zh": "越南",
+     "py": "Yuènán",
+     "vi": "Việt Nam",
+     "au": "3/sk/743f9b66f5.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "国家",
+    "guójiā",
+    "Mở rộng: tên các nước"
+   ],
+   "w": [
+    "zhongguo",
+    "yuenan",
+    "meiguo",
+    "riben",
+    "yingguo"
+   ],
+   "n": 3
+  },
+  {
+   "k": "tu",
+   "w": "ren",
+   "vd": [
+    {
+     "zh": "我是越南人。",
+     "py": "Wǒ shì Yuènán rén.",
+     "vi": "Mình là người Việt Nam.",
+     "au": "3/sk/51152cfc66.mp3"
+    },
+    {
+     "zh": "他是美国人。",
+     "py": "Tā shì Měiguó rén.",
+     "vi": "Chú ấy là người Mỹ.",
+     "au": "3/sk/ddf33cb49f.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "zhongguoren",
+   "vd": [
+    {
+     "zh": "她是中国人。",
+     "py": "Tā shì Zhōngguó rén.",
+     "vi": "Bạn ấy là người Trung Quốc.",
+     "au": "3/sk/c0f5b28496.mp3"
+    },
+    {
+     "zh": "你是中国人吗？",
+     "py": "Nǐ shì Zhōngguó rén ma?",
+     "vi": "Bạn là người Trung Quốc à?",
+     "au": "3/sk/a0935b3843.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你是哪国人？",
+    "",
+    "Bấm cờ rồi trả lời"
+   ],
+   "q": {
+    "zh": "你是哪国人？",
+    "py": "Nǐ shì nǎ guó rén?",
+    "vi": "Bạn là người nước nào?",
+    "au": "3/sk/97350a974f.mp3"
+   },
+   "o": [
+    {
+     "img": "yuenan",
+     "s": {
+      "zh": "我是越南人。",
+      "py": "Wǒ shì Yuènán rén.",
+      "vi": "Mình là người Việt Nam.",
+      "au": "3/sk/51152cfc66.mp3"
+     }
+    },
+    {
+     "img": "zhongguo",
+     "s": {
+      "zh": "我是中国人。",
+      "py": "Wǒ shì Zhōngguó rén.",
+      "vi": "Mình là người Trung Quốc.",
+      "au": "3/sk/bb1e6876f7.mp3"
+     }
+    },
+    {
+     "img": "meiguo",
+     "s": {
+      "zh": "我是美国人。",
+      "py": "Wǒ shì Měiguó rén.",
+      "vi": "Mình là người Mỹ.",
+      "au": "3/sk/823ce99067.mp3"
+     }
+    },
+    {
+     "img": "riben",
+     "s": {
+      "zh": "我是日本人。",
+      "py": "Wǒ shì Rìběn rén.",
+      "vi": "Mình là người Nhật Bản.",
+      "au": "3/sk/6714260d92.mp3"
+     }
+    },
+    {
+     "img": "yingguo",
+     "s": {
+      "zh": "我是英国人。",
+      "py": "Wǒ shì Yīngguó rén.",
+      "vi": "Mình là người Anh.",
+      "au": "3/sk/7249e625b9.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我是＿＿人。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "3-bk1",
+   "o": [
+    {
+     "zh": "他是谁？",
+     "py": "Tā shì shéi?",
+     "vi": "Chú ấy là ai?",
+     "au": "3/s/2-2_84.mp3"
+    },
+    {
+     "zh": "他是成龙。",
+     "py": "Tā shì Chéng Lóng.",
+     "vi": "Chú ấy là Thành Long.",
+     "au": "3/s/2-4_36.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "3/s/2-2_84.mp3",
+    "3/s/2-4_36.mp3"
+   ],
+   "s": {
+    "zh": "他叫什么？",
+    "py": "Tā jiào shénme?",
+    "vi": "Chú ấy tên là gì?",
+    "au": "3/sk/886c858614.mp3"
+   },
+   "opts": [
+    "3-cogai",
+    "3-cautrai",
+    "3-bk1"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "3-bk2",
+   "o": [
+    {
+     "zh": "成龙是哪国人？",
+     "py": "Chéng Lóng shì nǎ guó rén?",
+     "vi": "Thành Long là người nước nào?",
+     "au": "3/s/2-9_06.mp3"
+    },
+    {
+     "zh": "中国人。",
+     "py": "Zhōngguó rén.",
+     "vi": "Người Trung Quốc.",
+     "au": "3/s/2-12_95.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "3/s/2-9_06.mp3",
+    "3/s/2-12_95.mp3"
+   ],
+   "s": {
+    "zh": "成龙是哪国人？",
+    "py": "Chéng Lóng shì nǎ guó rén?",
+    "vi": "Thành Long là người nước nào?",
+    "au": "3/s/2-9_06.mp3"
+   },
+   "opts": [
+    "3-coviet",
+    "3-cotrung",
+    "3-comy"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "shi4",
+    "guo",
+    "ren",
+    "zhongguoren",
+    "na3",
+    "shei",
+    "ta"
+   ],
+   "n": 4
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "他是谁？",
+      "py": "Tā shì shéi?",
+      "vi": "Bạn ấy là ai?",
+      "au": "3/s/2-2_84.mp3"
+     },
+     {
+      "zh": "他是明明。",
+      "py": "Tā shì Míngming.",
+      "vi": "Bạn ấy là Minh Minh.",
+      "au": "3/sk/9dea605e11.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你是哪国人？",
+      "py": "Nǐ shì nǎ guó rén?",
+      "vi": "Bạn là người nước nào?",
+      "au": "3/sk/97350a974f.mp3"
+     },
+     {
+      "zh": "我是越南人。",
+      "py": "Wǒ shì Yuènán rén.",
+      "vi": "Mình là người Việt Nam.",
+      "au": "3/sk/51152cfc66.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你叫什么？",
+      "py": "Nǐ jiào shénme?",
+      "vi": "Bạn tên là gì?",
+      "au": "3/sk/bb94b4ba96.mp3"
+     },
+     {
+      "zh": "我叫月月。",
+      "py": "Wǒ jiào Yuèyue.",
+      "vi": "Mình tên là Nguyệt Nguyệt.",
+      "au": "3/sk/8585bca212.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "她是谁？",
+    "Tā shì shéi?",
+    "Truyện nhỏ: Cô ấy là ai? (1)"
+   ],
+   "o": [
+    [
+     "3-tr1",
+     {
+      "zh": "妈妈，她是谁？\n她是章子怡。",
+      "py": "Māma, tā shì shéi?\nTā shì Zhāng Zǐyí.",
+      "vi": "Mẹ ơi, cô ấy là ai?\nCô ấy là Chương Tử Di.",
+      "au": "3/s/4-7_04.mp3"
+     }
+    ],
+    [
+     "3-tr2",
+     {
+      "zh": "他呢？\n他是姚明。他们都是中国人。",
+      "py": "Tā ne?\nTā shì Yáo Míng. Tāmen dōu shì Zhōngguó rén.",
+      "vi": "Thế còn chú ấy?\nChú ấy là Diêu Minh. Họ đều là người Trung Quốc.",
+      "au": "3/s/4-15_18.mp3"
+     }
+    ],
+    [
+     "3-tr3",
+     {
+      "zh": "我认识他，他是迈克尔·杰克逊。",
+      "py": "Wǒ rènshi tā, tā shì Màikè'ěr · Jiékèxùn.",
+      "vi": "Con biết chú ấy, chú ấy là Michael Jackson.",
+      "au": "3/s/4-26_84.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "她是谁？",
+    "Tā shì shéi?",
+    "Truyện nhỏ: Cô ấy là ai? (2)"
+   ],
+   "o": [
+    [
+     "3-tr4",
+     {
+      "zh": "她是谁？真漂亮！",
+      "py": "Tā shì shéi? Zhēn piàoliang!",
+      "vi": "Cô ấy là ai? Xinh quá!",
+      "au": "3/s/4-34_30.mp3"
+     }
+    ],
+    [
+     "3-tr5",
+     {
+      "zh": "你好，我是艾玛。\n你好！你好！",
+      "py": "Nǐ hǎo, wǒ shì Àimǎ.\nNǐ hǎo! Nǐ hǎo!",
+      "vi": "Chào cháu, cô là Emma.\nCháu chào cô! Chào cô!",
+      "au": "3/s/4-40_49.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "loi",
+   "t": [
+    "找朋友",
+    "zhǎo péngyou",
+    "Hát và tìm bạn"
+   ],
+   "au": "3/s/ve.mp3",
+   "o": [
+    [
+     "3-cogai",
+     "找呀找呀找朋友，",
+     "Zhǎo ya zhǎo ya zhǎo péngyou,",
+     "Tìm nào tìm nào tìm bạn bè,"
+    ],
+    [
+     "3-banbe",
+     "找到一个好朋友。",
+     "Zhǎodào yí ge hǎo péngyou.",
+     "tìm được một người bạn tốt."
+    ],
+    [
+     "3-cotrung",
+     "成龙，中国人，你是我的好朋友。",
+     "Chéng Lóng, Zhōngguó rén, nǐ shì wǒ de hǎo péngyou.",
+     "Thành Long, người Trung Quốc, bạn là bạn tốt của mình."
+    ],
+    [
+     "zaijian",
+     "再见！",
+     "Zàijiàn!",
+     "Tạm biệt!"
+    ]
+   ]
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "他",
+      "是",
+      "谁？"
+     ],
+     "s": {
+      "zh": "他是谁？",
+      "py": "Tā shì shéi?",
+      "vi": "Bạn ấy là ai?",
+      "au": "3/s/2-2_84.mp3"
+     }
+    },
+    {
+     "t": [
+      "你",
+      "是",
+      "哪",
+      "国",
+      "人？"
+     ],
+     "s": {
+      "zh": "你是哪国人？",
+      "py": "Nǐ shì nǎ guó rén?",
+      "vi": "Bạn là người nước nào?",
+      "au": "3/sk/97350a974f.mp3"
+     }
+    },
+    {
+     "t": [
+      "我",
+      "是",
+      "越南",
+      "人。"
+     ],
+     "s": {
+      "zh": "我是越南人。",
+      "py": "Wǒ shì Yuènán rén.",
+      "vi": "Mình là người Việt Nam.",
+      "au": "3/sk/51152cfc66.mp3"
+     }
+    },
+    {
+     "t": [
+      "她",
+      "是",
+      "我",
+      "老师。"
+     ],
+     "s": {
+      "zh": "她是我老师。",
+      "py": "Tā shì wǒ lǎoshī.",
+      "vi": "Cô ấy là cô giáo của mình.",
+      "au": "3/sk/1a1e1f7b4e.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "ta",
+    "shi4",
+    "shei",
+    "na3",
+    "guo",
+    "ren",
+    "zhongguoren"
+   ],
+   "n": 4,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "nghe",
+  "bong",
+  "nha",
+  "cau"
+ ],
+ "tv": [
+  "ta",
+  "shi4",
+  "shei",
+  "na3",
+  "guo",
+  "ren",
+  "zhongguoren",
+  "zhongguo",
+  "yuenan",
+  "renshi",
+  "gaoxing",
+  "shenme",
+  "jiao",
+  "laoshi",
+  "meiguo",
+  "riben",
+  "yingguo"
+ ],
+ "noun": [
+  "zhongguo",
+  "yuenan",
+  "meiguo",
+  "riben",
+  "yingguo",
+  "ta",
+  "ta1",
+  "laoshi",
+  "gaoxing",
+  "bugaoxing",
+  "zaijian",
+  "renshi",
+  "shi",
+  "liu"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "他",
+    "是",
+    "谁？"
+   ],
+   "s": {
+    "zh": "他是谁？",
+    "py": "Tā shì shéi?",
+    "vi": "Bạn ấy là ai?",
+    "au": "3/s/2-2_84.mp3"
+   }
+  },
+  {
+   "t": [
+    "你",
+    "是",
+    "哪",
+    "国",
+    "人？"
+   ],
+   "s": {
+    "zh": "你是哪国人？",
+    "py": "Nǐ shì nǎ guó rén?",
+    "vi": "Bạn là người nước nào?",
+    "au": "3/sk/97350a974f.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "是",
+    "越南",
+    "人。"
+   ],
+   "s": {
+    "zh": "我是越南人。",
+    "py": "Wǒ shì Yuènán rén.",
+    "vi": "Mình là người Việt Nam.",
+    "au": "3/sk/51152cfc66.mp3"
+   }
+  },
+  {
+   "t": [
+    "她",
+    "是",
+    "我",
+    "老师。"
+   ],
+   "s": {
+    "zh": "她是我老师。",
+    "py": "Tā shì wǒ lǎoshī.",
+    "vi": "Cô ấy là cô giáo của mình.",
+    "au": "3/sk/1a1e1f7b4e.mp3"
+   }
+  },
+  {
+   "t": [
+    "成龙",
+    "是",
+    "中国",
+    "人。"
+   ],
+   "s": {
+    "zh": "成龙是中国人。",
+    "py": "Chéng Lóng shì Zhōngguó rén.",
+    "vi": "Thành Long là người Trung Quốc.",
+    "au": "3/sk/6c455d1c30.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "认识",
+    "他。"
+   ],
+   "s": {
+    "zh": "我认识他。",
+    "py": "Wǒ rènshi tā.",
+    "vi": "Mình quen bạn ấy.",
+    "au": "3/sk/750be2e63c.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "zhongguo",
+    "yuenan",
+    "laoshi",
+    "meiguo"
+   ],
+   2
+  ],
+  [
+   [
+    "ta",
+    "ta1",
+    "wo",
+    "ba"
+   ],
+   3
+  ],
+  [
+   [
+    "shei",
+    "shenme",
+    "na3",
+    "zaijian"
+   ],
+   3
+  ],
+  [
+   [
+    "riben",
+    "si",
+    "yingguo",
+    "yuenan"
+   ],
+   1
+  ]
+ ],
+ "viet": [
+  "他",
+  "是",
+  "人"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "人",
+    "py": "rén",
+    "vi": "người",
+    "au": "w/ren.mp3"
+   },
+   "img": "3-nguoi",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "他",
+    "py": "tā",
+    "vi": "anh ấy, bạn ấy (nam)",
+    "au": "w/ta.mp3"
+   },
+   "img": "#6",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "哪国？",
+    "py": "Nǎ guó?",
+    "vi": "Nước nào?",
+    "au": "3/sk/9b183c7550.mp3"
+   },
+   "img": "3-nao",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我是英国人。",
+    "py": "Wǒ shì Yīngguó rén.",
+    "vi": "Mình là người Anh.",
+    "au": "3/sk/7249e625b9.mp3"
+   },
+   "img": "3-nguoitrung",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你是哪国人？\n我是越南人。",
+    "py": "Nǐ shì nǎ guó rén?\nWǒ shì Yuènán rén.",
+    "vi": "Bạn là người nước nào?\nMình là người Việt Nam.",
+    "au": "3/sk/7bab6395bf.mp3"
+   },
+   "opts": [
+    "3-cotrung",
+    "3-coviet",
+    "3-comy"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "她是谁？\n她是我老师。",
+    "py": "Tā shì shéi?\nTā shì wǒ lǎoshī.",
+    "vi": "Cô ấy là ai?\nLà cô giáo của mình.",
+    "au": "3/sk/09e9e598d3.mp3"
+   },
+   "opts": [
+    "3-cogiao",
+    "3-cogai",
+    "3-cautrai"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "他是中国人吗？\n不是，他是日本人。",
+    "py": "Tā shì Zhōngguó rén ma?\nBú shì, tā shì Rìběn rén.",
+    "vi": "Bạn ấy là người Trung Quốc à?\nKhông, là người Nhật Bản.",
+    "au": "3/sk/1865b17b20.mp3"
+   },
+   "opts": [
+    "3-cotrung",
+    "3-coanh",
+    "3-conhat"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你高兴吗？\n我很高兴！",
+    "py": "Nǐ gāoxìng ma?\nWǒ hěn gāoxìng!",
+    "vi": "Bạn có vui không?\nMình rất vui!",
+    "au": "3/sk/cfee72b717.mp3"
+   },
+   "opts": [
+    "3-buon",
+    "3-vui",
+    "3-ai"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "他是谁？",
+    "py": "Tā shì shéi?",
+    "vi": "Chú ấy là ai?",
+    "au": "3/s/2-2_84.mp3"
+   },
+   "img": "3-bk1"
+  },
+  {
+   "s": {
+    "zh": "他是成龙。",
+    "py": "Tā shì Chéng Lóng.",
+    "vi": "Chú ấy là Thành Long.",
+    "au": "3/s/2-4_36.mp3"
+   },
+   "img": "3-bk1"
+  },
+  {
+   "s": {
+    "zh": "成龙是哪国人？",
+    "py": "Chéng Lóng shì nǎ guó rén?",
+    "vi": "Thành Long là người nước nào?",
+    "au": "3/s/2-9_06.mp3"
+   },
+   "img": "3-nuoc"
+  },
+  {
+   "s": {
+    "zh": "中国人。",
+    "py": "Zhōngguó rén.",
+    "vi": "Người Trung Quốc.",
+    "au": "3/s/2-12_95.mp3"
+   },
+   "img": "3-cotrung"
+  },
+  {
+   "s": {
+    "zh": "我是越南人。",
+    "py": "Wǒ shì Yuènán rén.",
+    "vi": "Mình là người Việt Nam.",
+    "au": "3/sk/51152cfc66.mp3"
+   },
+   "img": "3-coviet"
+  },
+  {
+   "s": {
+    "zh": "她是老师。",
+    "py": "Tā shì lǎoshī.",
+    "vi": "Cô ấy là cô giáo.",
+    "au": "3/sk/f481527d31.mp3"
+   },
+   "img": "3-cogiao"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "你是哪国人？",
+    "py": "Nǐ shì nǎ guó rén?",
+    "vi": "Bạn là người nước nào?",
+    "au": "3/sk/79f58e7349.mp3"
+   },
+   "a": {
+    "zh": "我是越南人。",
+    "py": "Wǒ shì Yuènán rén.",
+    "vi": "Mình là người Việt Nam.",
+    "au": "3/sk/d5f1f150d2.mp3"
+   },
+   "keys": "越南|人",
+   "img": "3-nuoc"
+  },
+  {
+   "q": {
+    "zh": "她是谁？",
+    "py": "Tā shì shéi?",
+    "vi": "Bạn ấy là ai?",
+    "au": "3/sk/56eb27264f.mp3"
+   },
+   "a": {
+    "zh": "她是老师。",
+    "py": "Tā shì lǎoshī.",
+    "vi": "Cô ấy là cô giáo.",
+    "au": "3/sk/19b61b8219.mp3"
+   },
+   "keys": "老师",
+   "img": "3-cogiao"
+  },
+  {
+   "q": {
+    "zh": "成龙是哪国人？",
+    "py": "Chéng Lóng shì nǎ guó rén?",
+    "vi": "Thành Long là người nước nào?",
+    "au": "3/s/2-9_06.mp3"
+   },
+   "a": {
+    "zh": "中国人。",
+    "py": "Zhōngguó rén.",
+    "vi": "Người Trung Quốc.",
+    "au": "3/s/2-12_95.mp3"
+   },
+   "keys": "中国",
+   "img": "3-cotrung"
+  },
+  {
+   "q": {
+    "zh": "你叫什么？",
+    "py": "Nǐ jiào shénme?",
+    "vi": "Bạn tên là gì?",
+    "au": "3/sk/4674f45678.mp3"
+   },
+   "a": {
+    "zh": "我叫月月。",
+    "py": "Wǒ jiào Yuèyue.",
+    "vi": "Mình tên là Nguyệt Nguyệt.",
+    "au": "3/sk/b56619bd4d.mp3"
+   },
+   "keys": "我|叫",
+   "img": "2-ten"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "人",
+      "py": "Rén",
+      "vi": "người",
+      "au": "3/s/5-6_92.mp3"
+     },
+     "opts": [
+      "3-t1a",
+      "3-t1b",
+      "3-t1c"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "中国人",
+      "py": "Zhōngguó rén",
+      "vi": "người Trung Quốc",
+      "au": "3/s/5-12_78.mp3"
+     },
+     "opts": [
+      "3-t2a",
+      "3-t2b",
+      "3-t2c"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "他很高兴。",
+      "py": "Tā hěn gāoxìng.",
+      "vi": "Bạn ấy rất vui.",
+      "au": "3/s/5-20_61.mp3"
+     },
+     "opts": [
+      "3-t3a",
+      "3-t3b",
+      "3-t3c"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "他是美国人。",
+      "py": "Tā shì Měiguó rén.",
+      "vi": "Chú ấy là người Mỹ.",
+      "au": "3/sk/ddf33cb49f.mp3"
+     },
+     "opts": [
+      "3-comy",
+      "3-coanh",
+      "3-coviet"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "她是老师。",
+      "py": "Tā shì lǎoshī.",
+      "vi": "Cô ấy là cô giáo.",
+      "au": "3/sk/f481527d31.mp3"
+     },
+     "opts": [
+      "3-cautrai",
+      "3-cogai",
+      "3-cogiao"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你是英国人吗？\n是，我是英国人。",
+      "py": "Nǐ shì Yīngguó rén ma?\nShì, wǒ shì Yīngguó rén.",
+      "vi": "Bạn là người Anh à?\nĐúng, mình là người Anh.",
+      "au": "3/sk/12038f026f.mp3"
+     },
+     "opts": [
+      "3-conhat",
+      "3-coanh",
+      "3-comy"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "二",
+      "py": "Èr",
+      "vi": "hai"
+     },
+     "img": "3-r4",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "他",
+      "py": "Tā",
+      "vi": "bạn ấy (nam)"
+     },
+     "img": "3-r5",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "中国",
+      "py": "Zhōngguó",
+      "vi": "Trung Quốc"
+     },
+     "img": "3-r6",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn câu trả lời",
+   "vi": "choncau",
+   "items": [
+    {
+     "k": "fill",
+     "s": {
+      "zh": "他是谁？",
+      "py": "Tā shì shéi?",
+      "vi": "Bạn ấy là ai?"
+     },
+     "opts": [
+      [
+       "我是越南人。",
+       "Wǒ shì Yuènán rén."
+      ],
+      [
+       "他是明明。",
+       "Tā shì Míngming."
+      ],
+      [
+       "不认识。",
+       "Bú rènshi."
+      ]
+     ],
+     "ok": 1
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你是哪国人？",
+      "py": "Nǐ shì nǎ guó rén?",
+      "vi": "Bạn là người nước nào?"
+     },
+     "opts": [
+      [
+       "我是越南人。",
+       "Wǒ shì Yuènán rén."
+      ],
+      [
+       "他是明明。",
+       "Tā shì Míngming."
+      ],
+      [
+       "不认识。",
+       "Bú rènshi."
+      ]
+     ],
+     "ok": 0
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你认识她吗？",
+      "py": "Nǐ rènshi tā ma?",
+      "vi": "Bạn có quen bạn ấy không?"
+     },
+     "opts": [
+      [
+       "我是越南人。",
+       "Wǒ shì Yuènán rén."
+      ],
+      [
+       "他是明明。",
+       "Tā shì Míngming."
+      ],
+      [
+       "不认识。",
+       "Bú rènshi."
+      ]
+     ],
+     "ok": 2
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "lohinh",
+   "matthan"
+  ],
+  "hop": [
+   {
+    "k": "Nhìn cờ, trả lời",
+    "img": "3-conhat",
+    "q": "他是哪国人？",
+    "qp": "Tā shì nǎ guó rén?",
+    "a": "他是日本人。",
+    "ap": "Tā shì Rìběn rén."
+   },
+   {
+    "k": "Hỏi bạn một câu",
+    "q": "Dùng từ 谁",
+    "a": "他是谁？",
+    "ap": "Tā shì shéi?"
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "img": "3-coviet",
+    "q": "Mình là người Việt Nam.",
+    "a": "我是越南人。",
+    "ap": "Wǒ shì Yuènán rén."
+   },
+   {
+    "k": "Ôn Bài 2",
+    "img": "2-vui",
+    "q": "Rất vui được quen bạn!",
+    "a": "认识你很高兴！",
+    "ap": "Rènshi nǐ hěn gāoxìng!"
+   }
+  ],
+  "matthan": {
+   "w": [
+    "zhongguo",
+    "yuenan",
+    "meiguo",
+    "riben",
+    "yingguo"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 1 – Bài 3, giới thiệu tên và quốc tịch của con, quay video nộp lên Google Classroom.",
+ "houses": [
+  [
+   "国家",
+   "guójiā",
+   "Đất nước"
+  ],
+  [
+   "人",
+   "rén",
+   "Người"
+  ],
+  [
+   "数字",
+   "shùzì",
+   "Con số"
+  ],
+  [
+   "高兴吗？",
+   "gāoxìng ma?",
+   "Vui hay không?"
+  ]
+ ],
+ "sort": [
+  [
+   "zhongguo",
+   0
+  ],
+  [
+   "yuenan",
+   0
+  ],
+  [
+   "meiguo",
+   0
+  ],
+  [
+   "riben",
+   0
+  ],
+  [
+   "ta",
+   1
+  ],
+  [
+   "ta1",
+   1
+  ],
+  [
+   "laoshi",
+   1
+  ],
+  [
+   "wu",
+   2
+  ],
+  [
+   "ba",
+   2
+  ],
+  [
+   "gaoxing",
+   3
+  ],
+  [
+   "bugaoxing",
+   3
+  ]
+ ]
+}

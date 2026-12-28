@@ -1,0 +1,1537 @@
+{
+ "title": "今天星期几？",
+ "vi": "Bài 9 · Hôm nay thứ mấy?",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "今天星期几？",
+   "py": "Jīntiān xīngqī jǐ?",
+   "vi": "Hôm nay thứ mấy?",
+   "so": "第九课",
+   "img": "9-bk2"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "9-tuan",
+     "Nói các ngày trong tuần"
+    ],
+    [
+     "9-ngay",
+     "Nói ngày tháng, sinh nhật"
+    ],
+    [
+     "9-thich",
+     "Nói mình thích gì"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "8-odau",
+     "q": {
+      "zh": "你去哪儿？",
+      "py": "Nǐ qù nǎr?",
+      "vi": "Bạn đi đâu?",
+      "au": "9/sk/1fd66c3a4b.mp3"
+     },
+     "a": {
+      "zh": "我去学校。",
+      "py": "Wǒ qù xuéxiào.",
+      "vi": "Mình đi đến trường.",
+      "au": "9/sk/6658bfe271.mp3"
+     }
+    },
+    {
+     "img": "8-o",
+     "q": {
+      "zh": "你在哪儿？",
+      "py": "Nǐ zài nǎr?",
+      "vi": "Bạn ở đâu?",
+      "au": "9/sk/5af0f39ab4.mp3"
+     },
+     "a": {
+      "zh": "我在家。",
+      "py": "Wǒ zài jiā.",
+      "vi": "Mình ở nhà.",
+      "au": "9/sk/2bbb5b8d30.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7"
+   ],
+   "n": 4
+  },
+  {
+   "k": "tu",
+   "w": "shengri",
+   "vd": [
+    {
+     "zh": "你的生日",
+     "py": "Nǐ de shēngrì",
+     "vi": "sinh nhật của bạn",
+     "au": "9/sk/08cb33918d.mp3"
+    },
+    {
+     "zh": "生日快乐！",
+     "py": "Shēngrì kuàilè!",
+     "vi": "Chúc mừng sinh nhật!",
+     "au": "9/sk/f2ac58b866.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "yue",
+   "vd": [
+    {
+     "zh": "一月",
+     "py": "Yī yuè",
+     "vi": "tháng 1",
+     "au": "9/sk/783cbb5510.mp3"
+    },
+    {
+     "zh": "你的生日在几月？",
+     "py": "Nǐ de shēngrì zài jǐ yuè?",
+     "vi": "Sinh nhật bạn vào tháng mấy?",
+     "au": "9/sk/ccea59f28c.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "hao4",
+   "vd": [
+    {
+     "zh": "八月十六号",
+     "py": "Bā yuè shíliù hào",
+     "vi": "ngày 16 tháng 8",
+     "au": "9/sk/431c0d058b.mp3"
+    },
+    {
+     "zh": "你的生日是几月几号？",
+     "py": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+     "vi": "Sinh nhật bạn là ngày mấy tháng mấy?",
+     "au": "9/s/2-3_05.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "你的生日是几月几号？",
+    "",
+    "Bấm tờ lịch rồi trả lời"
+   ],
+   "q": {
+    "zh": "你的生日是几月几号？",
+    "py": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+    "vi": "Sinh nhật bạn là ngày mấy tháng mấy?",
+    "au": "9/s/2-3_05.mp3"
+   },
+   "o": [
+    {
+     "img": "%3/8",
+     "s": {
+      "zh": "我的生日是三月八号。",
+      "py": "Wǒ de shēngrì shì sān yuè bā hào.",
+      "vi": "Sinh nhật mình là ngày 8 tháng 3.",
+      "au": "9/sk/dc8b5f8c77.mp3"
+     }
+    },
+    {
+     "img": "%6/1",
+     "s": {
+      "zh": "我的生日是六月一号。",
+      "py": "Wǒ de shēngrì shì liù yuè yī hào.",
+      "vi": "Sinh nhật mình là ngày 1 tháng 6.",
+      "au": "9/sk/c4478d7a84.mp3"
+     }
+    },
+    {
+     "img": "%9/20",
+     "s": {
+      "zh": "我的生日是九月二十号。",
+      "py": "Wǒ de shēngrì shì jiǔ yuè èrshí hào.",
+      "vi": "Sinh nhật mình là ngày 20 tháng 9.",
+      "au": "9/sk/08fb71aeba.mp3"
+     }
+    },
+    {
+     "img": "%12/25",
+     "s": {
+      "zh": "我的生日是十二月二十五号。",
+      "py": "Wǒ de shēngrì shì shí'èr yuè èrshíwǔ hào.",
+      "vi": "Sinh nhật mình là ngày 25 tháng 12.",
+      "au": "9/sk/3dd30e28c3.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我的生日是＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "9-bk1",
+   "o": [
+    {
+     "zh": "你的生日是几月几号？",
+     "py": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+     "vi": "Sinh nhật bạn là ngày mấy tháng mấy?",
+     "au": "9/s/2-3_05.mp3"
+    },
+    {
+     "zh": "一月一号。",
+     "py": "Yī yuè yī hào.",
+     "vi": "Ngày 1 tháng 1.",
+     "au": "9/s/2-7_30.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "9/s/2-3_05.mp3",
+    "9/s/2-7_30.mp3"
+   ],
+   "s": {
+    "zh": "她的生日是几月几号？",
+    "py": "Tā de shēngrì shì jǐ yuè jǐ hào?",
+    "vi": "Sinh nhật bạn ấy là ngày mấy tháng mấy?",
+    "au": "9/sk/a0e3654bfb.mp3"
+   },
+   "opts": [
+    "%1/10",
+    "%10/1",
+    "%1/1"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "tu",
+   "w": "jintian",
+   "vd": [
+    {
+     "zh": "今天三月五号。",
+     "py": "Jīntiān sān yuè wǔ hào.",
+     "vi": "Hôm nay ngày 5 tháng 3.",
+     "au": "9/sk/9637535dda.mp3"
+    },
+    {
+     "zh": "今天是我的生日。",
+     "py": "Jīntiān shì wǒ de shēngrì.",
+     "vi": "Hôm nay là sinh nhật mình.",
+     "au": "9/sk/9cf3f7b8c7.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "mingtian",
+   "vd": [
+    {
+     "zh": "明天三月六号。",
+     "py": "Míngtiān sān yuè liù hào.",
+     "vi": "Ngày mai là ngày 6 tháng 3.",
+     "au": "9/sk/683b992c54.mp3"
+    },
+    {
+     "zh": "明天你去哪儿？",
+     "py": "Míngtiān nǐ qù nǎr?",
+     "vi": "Ngày mai bạn đi đâu?",
+     "au": "9/sk/e0be2e9a18.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "昨天 今天 明天",
+    "zuótiān jīntiān míngtiān",
+    "Hôm qua, hôm nay, ngày mai"
+   ],
+   "w": [
+    "zuotian",
+    "jintian",
+    "mingtian"
+   ],
+   "n": 3
+  },
+  {
+   "k": "tu",
+   "w": "xingqi",
+   "vd": [
+    {
+     "zh": "一个星期有几天？",
+     "py": "Yí ge xīngqī yǒu jǐ tiān?",
+     "vi": "Một tuần có mấy ngày?",
+     "au": "9/sk/da067b3682.mp3"
+    },
+    {
+     "zh": "今天星期几？",
+     "py": "Jīntiān xīngqī jǐ?",
+     "vi": "Hôm nay thứ mấy?",
+     "au": "9/s/2-11_92.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "星期一 到 星期天",
+    "",
+    "Bảy ngày trong tuần"
+   ],
+   "w": [
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7"
+   ],
+   "n": 4
+  },
+  {
+   "k": "thay",
+   "t": [
+    "今天星期几？",
+    "",
+    "Bấm tờ lịch rồi trả lời"
+   ],
+   "q": {
+    "zh": "今天星期几？",
+    "py": "Jīntiān xīngqī jǐ?",
+    "vi": "Hôm nay thứ mấy?",
+    "au": "9/s/2-11_92.mp3"
+   },
+   "o": [
+    {
+     "img": "x1",
+     "s": {
+      "zh": "今天星期一。",
+      "py": "Jīntiān Xīngqīyī.",
+      "vi": "Hôm nay thứ Hai.",
+      "au": "9/sk/383ac799e3.mp3"
+     }
+    },
+    {
+     "img": "x3",
+     "s": {
+      "zh": "今天星期三。",
+      "py": "Jīntiān Xīngqīsān.",
+      "vi": "Hôm nay thứ Tư.",
+      "au": "9/sk/9915d59fff.mp3"
+     }
+    },
+    {
+     "img": "x4",
+     "s": {
+      "zh": "今天星期四。",
+      "py": "Jīntiān Xīngqīsì.",
+      "vi": "Hôm nay thứ Năm.",
+      "au": "9/sk/28db400142.mp3"
+     }
+    },
+    {
+     "img": "x6",
+     "s": {
+      "zh": "今天星期六。",
+      "py": "Jīntiān Xīngqīliù.",
+      "vi": "Hôm nay thứ Bảy.",
+      "au": "9/sk/07181d3a76.mp3"
+     }
+    },
+    {
+     "img": "x7",
+     "s": {
+      "zh": "今天星期天。",
+      "py": "Jīntiān Xīngqītiān.",
+      "vi": "Hôm nay Chủ nhật.",
+      "au": "9/sk/40c881b583.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "今天＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "xihuan",
+   "vd": [
+    {
+     "zh": "我喜欢小狗。",
+     "py": "Wǒ xǐhuan xiǎo gǒu.",
+     "vi": "Mình thích chó con.",
+     "au": "9/sk/833d5ea7fd.mp3"
+    },
+    {
+     "zh": "我不喜欢星期一。",
+     "py": "Wǒ bù xǐhuan Xīngqīyī.",
+     "vi": "Mình không thích thứ Hai.",
+     "au": "9/sk/e5b41bc24c.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "我喜欢……",
+    "",
+    "Con thích gì nào?"
+   ],
+   "q": {
+    "zh": "你喜欢什么？",
+    "py": "Nǐ xǐhuan shénme?",
+    "vi": "Bạn thích gì?",
+    "au": "9/sk/bf949aac0b.mp3"
+   },
+   "o": [
+    {
+     "img": "mao",
+     "s": {
+      "zh": "我喜欢小猫。",
+      "py": "Wǒ xǐhuan xiǎo māo.",
+      "vi": "Mình thích mèo con.",
+      "au": "9/sk/dfb220e258.mp3"
+     }
+    },
+    {
+     "img": "x7",
+     "s": {
+      "zh": "我喜欢星期天。",
+      "py": "Wǒ xǐhuan Xīngqītiān.",
+      "vi": "Mình thích Chủ nhật.",
+      "au": "9/sk/8bf1a7a15f.mp3"
+     }
+    },
+    {
+     "img": "shengri",
+     "s": {
+      "zh": "我喜欢生日。",
+      "py": "Wǒ xǐhuan shēngrì.",
+      "vi": "Mình thích sinh nhật.",
+      "au": "9/sk/619b536cc7.mp3"
+     }
+    },
+    {
+     "img": "8-congvien",
+     "s": {
+      "zh": "我喜欢公园。",
+      "py": "Wǒ xǐhuan gōngyuán.",
+      "vi": "Mình thích công viên.",
+      "au": "9/sk/a64ea5041f.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我喜欢＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "9-bk2",
+   "o": [
+    {
+     "zh": "今天星期几？",
+     "py": "Jīntiān xīngqī jǐ?",
+     "vi": "Hôm nay thứ mấy?",
+     "au": "9/s/2-11_92.mp3"
+    },
+    {
+     "zh": "今天星期五。",
+     "py": "Jīntiān Xīngqīwǔ.",
+     "vi": "Hôm nay thứ Sáu.",
+     "au": "9/s/2-14_56.mp3"
+    },
+    {
+     "zh": "明天星期六，我喜欢星期六。",
+     "py": "Míngtiān Xīngqīliù, wǒ xǐhuan Xīngqīliù.",
+     "vi": "Mai là thứ Bảy, con thích thứ Bảy.",
+     "au": "9/s/2-17_97.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "9/s/2-11_92.mp3",
+    "9/s/2-14_56.mp3",
+    "9/s/2-17_97.mp3"
+   ],
+   "s": {
+    "zh": "他喜欢星期几？",
+    "py": "Tā xǐhuan xīngqī jǐ?",
+    "vi": "Bạn ấy thích thứ mấy?",
+    "au": "9/sk/13104f17cc.mp3"
+   },
+   "opts": [
+    "@五",
+    "@六",
+    "@一"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "jintian",
+    "mingtian",
+    "hao4",
+    "xingqi",
+    "shengri",
+    "xihuan",
+    "yue"
+   ],
+   "n": 4
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "今天星期几？",
+      "py": "Jīntiān xīngqī jǐ?",
+      "vi": "Hôm nay thứ mấy?",
+      "au": "9/s/2-11_92.mp3"
+     },
+     {
+      "zh": "今天星期五。",
+      "py": "Jīntiān Xīngqīwǔ.",
+      "vi": "Hôm nay thứ Sáu.",
+      "au": "9/s/2-14_56.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你的生日是几月几号？",
+      "py": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+      "vi": "Sinh nhật bạn là ngày mấy tháng mấy?",
+      "au": "9/s/2-3_05.mp3"
+     },
+     {
+      "zh": "六月一号。",
+      "py": "Liù yuè yī hào.",
+      "vi": "Ngày 1 tháng 6.",
+      "au": "9/sk/0ad27e2d1c.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你喜欢星期几？",
+      "py": "Nǐ xǐhuan xīngqī jǐ?",
+      "vi": "Bạn thích thứ mấy?",
+      "au": "9/sk/5a5aefd355.mp3"
+     },
+     {
+      "zh": "我喜欢星期天。",
+      "py": "Wǒ xǐhuan Xīngqītiān.",
+      "vi": "Mình thích Chủ nhật.",
+      "au": "9/sk/8bf1a7a15f.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "熊猫的一周",
+    "xióngmāo de yì zhōu",
+    "Truyện nhỏ: Một tuần của gấu trúc (1)"
+   ],
+   "o": [
+    [
+     "9-tr1",
+     {
+      "zh": "今天星期一，熊猫查身体。",
+      "py": "Jīntiān Xīngqīyī, xióngmāo chá shēntǐ.",
+      "vi": "Hôm nay thứ Hai, gấu trúc khám sức khỏe.",
+      "au": "9/s/4-10_90.mp3"
+     }
+    ],
+    [
+     "9-tr2",
+     {
+      "zh": "今天星期二，熊猫学画画儿。",
+      "py": "Jīntiān Xīngqī'èr, xióngmāo xué huà huàr.",
+      "vi": "Hôm nay thứ Ba, gấu trúc học vẽ.",
+      "au": "9/s/4-15_70.mp3"
+     }
+    ],
+    [
+     "9-tr3",
+     {
+      "zh": "今天星期三，熊猫吃大餐。",
+      "py": "Jīntiān Xīngqīsān, xióngmāo chī dàcān.",
+      "vi": "Hôm nay thứ Tư, gấu trúc ăn tiệc.",
+      "au": "9/s/4-20_50.mp3"
+     }
+    ],
+    [
+     "9-tr4",
+     {
+      "zh": "今天星期四，熊猫写汉字。",
+      "py": "Jīntiān Xīngqīsì, xióngmāo xiě hànzì.",
+      "vi": "Hôm nay thứ Năm, gấu trúc viết chữ Hán.",
+      "au": "9/s/4-25_30.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "truyen",
+   "t": [
+    "熊猫的一周",
+    "xióngmāo de yì zhōu",
+    "Truyện nhỏ: Một tuần của gấu trúc (2)"
+   ],
+   "o": [
+    [
+     "9-tr5",
+     {
+      "zh": "今天星期五，熊猫学跳舞。",
+      "py": "Jīntiān Xīngqīwǔ, xióngmāo xué tiàowǔ.",
+      "vi": "Hôm nay thứ Sáu, gấu trúc học múa.",
+      "au": "9/s/4-30_10.mp3"
+     }
+    ],
+    [
+     "9-tr6",
+     {
+      "zh": "今天星期六，熊猫看朋友。",
+      "py": "Jīntiān Xīngqīliù, xióngmāo kàn péngyou.",
+      "vi": "Hôm nay thứ Bảy, gấu trúc thăm bạn.",
+      "au": "9/s/4-34_90.mp3"
+     }
+    ],
+    [
+     "9-tr7",
+     {
+      "zh": "今天星期天，熊猫睡一天！",
+      "py": "Jīntiān Xīngqītiān, xióngmāo shuì yì tiān!",
+      "vi": "Hôm nay Chủ nhật, gấu trúc ngủ cả ngày!",
+      "au": "9/s/4-39_70.mp3"
+     }
+    ]
+   ],
+   "n": 0
+  },
+  {
+   "k": "loi",
+   "t": [
+    "星期歌",
+    "xīngqī gē",
+    "Đọc theo nhịp"
+   ],
+   "au": "9/s/ve.mp3",
+   "o": [
+    [
+     "@一",
+     "一、一、一，星期一，二、二、二，星期二，",
+     "Yī, yī, yī, Xīngqīyī, èr, èr, èr, Xīngqī'èr,",
+     "một một một, thứ Hai, hai hai hai, thứ Ba,"
+    ],
+    [
+     "@三",
+     "三、三、三，星期三，四、四、四，星期四，",
+     "Sān, sān, sān, Xīngqīsān, sì, sì, sì, Xīngqīsì,",
+     "ba ba ba, thứ Tư, bốn bốn bốn, thứ Năm,"
+    ],
+    [
+     "@五",
+     "五、五、五，星期五，六、六、六，星期六，",
+     "Wǔ, wǔ, wǔ, Xīngqīwǔ, liù, liù, liù, Xīngqīliù,",
+     "năm năm năm, thứ Sáu, sáu sáu sáu, thứ Bảy,"
+    ],
+    [
+     "@天",
+     "七、七、七，星期天。",
+     "Qī, qī, qī, Xīngqītiān.",
+     "bảy bảy bảy, Chủ nhật."
+    ]
+   ]
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "今天",
+      "星期",
+      "几？"
+     ],
+     "s": {
+      "zh": "今天星期几？",
+      "py": "Jīntiān xīngqī jǐ?",
+      "vi": "Hôm nay thứ mấy?",
+      "au": "9/s/2-11_92.mp3"
+     }
+    },
+    {
+     "t": [
+      "你的",
+      "生日",
+      "是",
+      "几月",
+      "几号？"
+     ],
+     "s": {
+      "zh": "你的生日是几月几号？",
+      "py": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+      "vi": "Sinh nhật bạn là ngày mấy tháng mấy?",
+      "au": "9/s/2-3_05.mp3"
+     }
+    },
+    {
+     "t": [
+      "我",
+      "喜欢",
+      "星期六。"
+     ],
+     "s": {
+      "zh": "我喜欢星期六。",
+      "py": "Wǒ xǐhuan Xīngqīliù.",
+      "vi": "Mình thích thứ Bảy.",
+      "au": "9/sk/ee83844a92.mp3"
+     }
+    },
+    {
+     "t": [
+      "今天",
+      "是",
+      "妈妈",
+      "的",
+      "生日。"
+     ],
+     "s": {
+      "zh": "今天是妈妈的生日。",
+      "py": "Jīntiān shì māma de shēngrì.",
+      "vi": "Hôm nay là sinh nhật mẹ.",
+      "au": "9/sk/49377f3d91.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "shengri",
+    "yue",
+    "hao4",
+    "jintian",
+    "mingtian",
+    "xingqi",
+    "xihuan"
+   ],
+   "n": 4,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "bong",
+  "the",
+  "nha",
+  "cau"
+ ],
+ "tv": [
+  "shengri",
+  "yue",
+  "hao4",
+  "jintian",
+  "mingtian",
+  "xingqi",
+  "xihuan",
+  "x1",
+  "x3",
+  "x5",
+  "x7",
+  "zuotian",
+  "nar3",
+  "qu",
+  "x2",
+  "x4",
+  "x6"
+ ],
+ "noun": [
+  "x1",
+  "x2",
+  "x3",
+  "x4",
+  "x5",
+  "x6",
+  "x7",
+  "shengri",
+  "xihuan",
+  "jintian",
+  "mingtian",
+  "zuotian",
+  "gongyuan",
+  "yiyuan",
+  "xuexiao"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "今天",
+    "星期",
+    "几？"
+   ],
+   "s": {
+    "zh": "今天星期几？",
+    "py": "Jīntiān xīngqī jǐ?",
+    "vi": "Hôm nay thứ mấy?",
+    "au": "9/s/2-11_92.mp3"
+   }
+  },
+  {
+   "t": [
+    "你的",
+    "生日",
+    "是",
+    "几月",
+    "几号？"
+   ],
+   "s": {
+    "zh": "你的生日是几月几号？",
+    "py": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+    "vi": "Sinh nhật bạn là ngày mấy tháng mấy?",
+    "au": "9/s/2-3_05.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "喜欢",
+    "星期六。"
+   ],
+   "s": {
+    "zh": "我喜欢星期六。",
+    "py": "Wǒ xǐhuan Xīngqīliù.",
+    "vi": "Mình thích thứ Bảy.",
+    "au": "9/sk/ee83844a92.mp3"
+   }
+  },
+  {
+   "t": [
+    "今天",
+    "是",
+    "妈妈",
+    "的",
+    "生日。"
+   ],
+   "s": {
+    "zh": "今天是妈妈的生日。",
+    "py": "Jīntiān shì māma de shēngrì.",
+    "vi": "Hôm nay là sinh nhật mẹ.",
+    "au": "9/sk/49377f3d91.mp3"
+   }
+  },
+  {
+   "t": [
+    "明天我们",
+    "去",
+    "商店。"
+   ],
+   "s": {
+    "zh": "明天我们去商店。",
+    "py": "Míngtiān wǒmen qù shāngdiàn.",
+    "vi": "Ngày mai chúng mình đi cửa hàng.",
+    "au": "9/sk/7a03447781.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "很",
+    "喜欢",
+    "小猫。"
+   ],
+   "s": {
+    "zh": "我很喜欢小猫。",
+    "py": "Wǒ hěn xǐhuan xiǎo māo.",
+    "vi": "Mình rất thích mèo con.",
+    "au": "9/sk/fe2e003e7d.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "x1",
+    "x6",
+    "xuexiao",
+    "x7"
+   ],
+   2
+  ],
+  [
+   [
+    "jintian",
+    "mingtian",
+    "zuotian",
+    "gou"
+   ],
+   3
+  ],
+  [
+   [
+    "yue",
+    "hao4",
+    "erduo",
+    "xingqi"
+   ],
+   2
+  ],
+  [
+   [
+    "shangdian",
+    "xihuan",
+    "yiyuan",
+    "jia"
+   ],
+   1
+  ]
+ ],
+ "viet": [
+  "月",
+  "生",
+  "天"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "号",
+    "py": "hào",
+    "vi": "ngày",
+    "au": "w/hao4.mp3"
+   },
+   "img": "9-ngay",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "月",
+    "py": "yuè",
+    "vi": "tháng",
+    "au": "w/yue.mp3"
+   },
+   "img": "8-congvien",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我的生日是九月二十号。",
+    "py": "Wǒ de shēngrì shì jiǔ yuè èrshí hào.",
+    "vi": "Sinh nhật mình là ngày 20 tháng 9.",
+    "au": "9/sk/08fb71aeba.mp3"
+   },
+   "img": "%9/20",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我喜欢生日。",
+    "py": "Wǒ xǐhuan shēngrì.",
+    "vi": "Mình thích sinh nhật.",
+    "au": "9/sk/619b536cc7.mp3"
+   },
+   "img": "%6/1",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "今天星期几？\n今天星期三。",
+    "py": "Jīntiān xīngqī jǐ?\nJīntiān Xīngqīsān.",
+    "vi": "Hôm nay thứ mấy?\nHôm nay thứ Tư.",
+    "au": "9/sk/385a2d244c.mp3"
+   },
+   "opts": [
+    "@二",
+    "@三",
+    "@四"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你的生日是几月几号？\n五月十八号。",
+    "py": "Nǐ de shēngrì shì jǐ yuè jǐ hào?\nWǔ yuè shíbā hào.",
+    "vi": "Sinh nhật bạn là ngày mấy tháng mấy?\nNgày 18 tháng 5.",
+    "au": "9/sk/b7e161183c.mp3"
+   },
+   "opts": [
+    "%5/18",
+    "%5/8",
+    "%8/5"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你喜欢星期几？\n我喜欢星期天。",
+    "py": "Nǐ xǐhuan xīngqī jǐ?\nWǒ xǐhuan Xīngqītiān.",
+    "vi": "Bạn thích thứ mấy?\nMình thích Chủ nhật.",
+    "au": "9/sk/9b43428e27.mp3"
+   },
+   "opts": [
+    "@一",
+    "@五",
+    "@天"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "明天是谁的生日？\n是我爸爸的生日。",
+    "py": "Míngtiān shì shéi de shēngrì?\nShì wǒ bàba de shēngrì.",
+    "vi": "Mai là sinh nhật ai?\nLà sinh nhật bố mình.",
+    "au": "9/sk/513e8694b6.mp3"
+   },
+   "opts": [
+    "mama",
+    "baba",
+    "5-ong"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "你的生日是几月几号？",
+    "py": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+    "vi": "Sinh nhật bạn là ngày mấy tháng mấy?",
+    "au": "9/s/2-3_05.mp3"
+   },
+   "img": "9-bk1"
+  },
+  {
+   "s": {
+    "zh": "一月一号。",
+    "py": "Yī yuè yī hào.",
+    "vi": "Ngày 1 tháng 1.",
+    "au": "9/s/2-7_30.mp3"
+   },
+   "img": "%1/1"
+  },
+  {
+   "s": {
+    "zh": "今天星期几？",
+    "py": "Jīntiān xīngqī jǐ?",
+    "vi": "Hôm nay thứ mấy?",
+    "au": "9/s/2-11_92.mp3"
+   },
+   "img": "9-tuan"
+  },
+  {
+   "s": {
+    "zh": "今天星期五。",
+    "py": "Jīntiān Xīngqīwǔ.",
+    "vi": "Hôm nay thứ Sáu.",
+    "au": "9/s/2-14_56.mp3"
+   },
+   "img": "@五"
+  },
+  {
+   "s": {
+    "zh": "明天星期六，我喜欢星期六。",
+    "py": "Míngtiān Xīngqīliù, wǒ xǐhuan Xīngqīliù.",
+    "vi": "Mai là thứ Bảy, con thích thứ Bảy.",
+    "au": "9/s/2-17_97.mp3"
+   },
+   "img": "9-thich"
+  },
+  {
+   "s": {
+    "zh": "今天星期天，熊猫睡一天！",
+    "py": "Jīntiān Xīngqītiān, xióngmāo shuì yì tiān!",
+    "vi": "Hôm nay Chủ nhật, gấu trúc ngủ cả ngày!",
+    "au": "9/s/4-39_70.mp3"
+   },
+   "img": "9-tr7"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "今天星期几？",
+    "py": "Jīntiān xīngqī jǐ?",
+    "vi": "Hôm nay thứ mấy?",
+    "au": "9/s/2-11_92.mp3"
+   },
+   "a": {
+    "zh": "今天星期五。",
+    "py": "Jīntiān Xīngqīwǔ.",
+    "vi": "Hôm nay thứ Sáu.",
+    "au": "9/s/2-14_56.mp3"
+   },
+   "keys": "星期",
+   "img": "9-tuan"
+  },
+  {
+   "q": {
+    "zh": "你的生日是几月几号？",
+    "py": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+    "vi": "Sinh nhật bạn là ngày mấy tháng mấy?",
+    "au": "9/s/2-3_05.mp3"
+   },
+   "a": {
+    "zh": "我的生日是六月一号。",
+    "py": "Wǒ de shēngrì shì liù yuè yī hào.",
+    "vi": "Sinh nhật mình là ngày 1 tháng 6.",
+    "au": "9/sk/c4478d7a84.mp3"
+   },
+   "keys": "月|号",
+   "img": "shengri"
+  },
+  {
+   "q": {
+    "zh": "你喜欢星期几？",
+    "py": "Nǐ xǐhuan xīngqī jǐ?",
+    "vi": "Bạn thích thứ mấy?",
+    "au": "9/sk/453322e082.mp3"
+   },
+   "a": {
+    "zh": "我喜欢星期天。",
+    "py": "Wǒ xǐhuan Xīngqītiān.",
+    "vi": "Mình thích Chủ nhật.",
+    "au": "9/sk/a0951bc5e1.mp3"
+   },
+   "keys": "星期",
+   "img": "9-thich"
+  },
+  {
+   "q": {
+    "zh": "今天几月几号？",
+    "py": "Jīntiān jǐ yuè jǐ hào?",
+    "vi": "Hôm nay ngày mấy tháng mấy?",
+    "au": "9/sk/864c223466.mp3"
+   },
+   "a": {
+    "zh": "今天三月五号。",
+    "py": "Jīntiān sān yuè wǔ hào.",
+    "vi": "Hôm nay ngày 5 tháng 3.",
+    "au": "9/sk/87acaaa31b.mp3"
+   },
+   "keys": "月|号",
+   "img": "9-homnay"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "今天星期几？\n今天星期一。",
+      "py": "Jīntiān xīngqī jǐ?\nJīntiān Xīngqīyī.",
+      "vi": "Hôm nay thứ mấy?\nHôm nay thứ Hai.",
+      "au": "9/s/5-6_77.mp3"
+     },
+     "opts": [
+      "9-t1a",
+      "9-t1b",
+      "9-t1c"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你不去学校吗？\n今天星期六。",
+      "py": "Nǐ bú qù xuéxiào ma?\nJīntiān Xīngqīliù.",
+      "vi": "Bạn không đi học à?\nHôm nay thứ Bảy.",
+      "au": "9/s/5-23_52.mp3"
+     },
+     "opts": [
+      "9-t2a",
+      "9-t2b",
+      "9-t2c"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "再见！\n再见，明天见！",
+      "py": "Zàijiàn!\nZàijiàn, míngtiān jiàn!",
+      "vi": "Tạm biệt!\nTạm biệt, mai gặp nhé!",
+      "au": "9/s/5-41_88.mp3"
+     },
+     "opts": [
+      "9-t3a",
+      "9-t3b",
+      "9-t3c"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "今天九月二十号。",
+      "py": "Jīntiān jiǔ yuè èrshí hào.",
+      "vi": "Hôm nay ngày 20 tháng 9.",
+      "au": "9/sk/2e683917ff.mp3"
+     },
+     "opts": [
+      "%9/20",
+      "%9/12",
+      "%2/9"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "明天星期四。",
+      "py": "Míngtiān Xīngqīsì.",
+      "vi": "Mai là thứ Năm.",
+      "au": "9/sk/eb38a1dc8c.mp3"
+     },
+     "opts": [
+      "@二",
+      "@六",
+      "@四"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你喜欢小狗吗？\n很喜欢！",
+      "py": "Nǐ xǐhuan xiǎo gǒu ma?\nHěn xǐhuan!",
+      "vi": "Bạn thích chó con không?\nRất thích!",
+      "au": "9/sk/4087f64c9b.mp3"
+     },
+     "opts": [
+      "9-khongthich",
+      "9-thich",
+      "8-khong"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "星期",
+      "py": "xīngqī",
+      "vi": "tuần, thứ"
+     },
+     "img": "9-tuan",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "今天",
+      "py": "jīntiān",
+      "vi": "hôm nay"
+     },
+     "img": "@五",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "我的生日是六月一号。",
+      "py": "Wǒ de shēngrì shì liù yuè yī hào.",
+      "vi": "Sinh nhật mình là ngày 1 tháng 6."
+     },
+     "img": "gou",
+     "ok": 0
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "我喜欢小狗。",
+      "py": "Wǒ xǐhuan xiǎo gǒu.",
+      "vi": "Mình thích chó con."
+     },
+     "img": "gou",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn tranh",
+   "vi": "doctranh",
+   "items": [
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "今天星期二。",
+      "py": "Jīntiān Xīngqī'èr.",
+      "vi": "Hôm nay thứ Ba."
+     },
+     "opts": [
+      "9-dA",
+      "9-dB",
+      "9-dC",
+      "9-dD"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "今天十月八号。",
+      "py": "Jīntiān shí yuè bā hào.",
+      "vi": "Hôm nay ngày 8 tháng 10."
+     },
+     "opts": [
+      "9-dA",
+      "9-dB",
+      "9-dC",
+      "9-dD"
+     ],
+     "ok": 1
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "妈妈明天去商店。",
+      "py": "Māma míngtiān qù shāngdiàn.",
+      "vi": "Ngày mai mẹ đi cửa hàng."
+     },
+     "opts": [
+      "9-dA",
+      "9-dB",
+      "9-dC",
+      "9-dD"
+     ],
+     "ok": 3
+    },
+    {
+     "k": "rpic",
+     "s": {
+      "zh": "我们哪天去学校？\n星期六。",
+      "py": "Wǒmen nǎ tiān qù xuéxiào?\nXīngqīliù.",
+      "vi": "Hôm nào chúng mình đến trường?\nThứ Bảy."
+     },
+     "opts": [
+      "9-dA",
+      "9-dB",
+      "9-dC",
+      "9-dD"
+     ],
+     "ok": 0
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "dapnhanh",
+   "matthan"
+  ],
+  "hop": [
+   {
+    "k": "Nhìn lịch, trả lời",
+    "img": "%10/10",
+    "q": "今天几月几号？",
+    "qp": "Jīntiān jǐ yuè jǐ hào?",
+    "a": "今天十月十号。",
+    "ap": "Jīntiān shí yuè shí hào."
+   },
+   {
+    "k": "Trả lời thật",
+    "q": "你喜欢什么？",
+    "qp": "Nǐ xǐhuan shénme?",
+    "a": "我喜欢小猫。",
+    "ap": "Wǒ xǐhuan xiǎo māo."
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "img": "@天",
+    "q": "Mai là Chủ nhật.",
+    "a": "明天星期天。",
+    "ap": "Míngtiān Xīngqītiān."
+   },
+   {
+    "k": "Ôn Bài 8",
+    "img": "8-congvien",
+    "q": "你们去哪儿？",
+    "qp": "Nǐmen qù nǎr?",
+    "a": "我们去公园。",
+    "ap": "Wǒmen qù gōngyuán."
+   }
+  ],
+  "matthan": {
+   "w": [
+    "shengri",
+    "mao",
+    "gou",
+    "niao",
+    "laoshi"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 1 – Bài 9, nói ngày sinh của mọi người trong nhà, quay video nộp lên Google Classroom.",
+ "houses": [
+  [
+   "星期",
+   "xīngqī",
+   "Ngày trong tuần"
+  ],
+  [
+   "去哪儿？",
+   "qù nǎr?",
+   "Nơi con đến"
+  ],
+  [
+   "动物",
+   "dòngwù",
+   "Con vật"
+  ],
+  [
+   "身体",
+   "shēntǐ",
+   "Cơ thể"
+  ]
+ ],
+ "sort": [
+  [
+   "x1",
+   0
+  ],
+  [
+   "x3",
+   0
+  ],
+  [
+   "x7",
+   0
+  ],
+  [
+   "xuexiao",
+   1
+  ],
+  [
+   "shangdian",
+   1
+  ],
+  [
+   "gongyuan",
+   1
+  ],
+  [
+   "hu3",
+   2
+  ],
+  [
+   "zhu",
+   2
+  ],
+  [
+   "yu",
+   2
+  ],
+  [
+   "shou",
+   3
+  ],
+  [
+   "yanjing",
+   3
+  ],
+  [
+   "erduo",
+   3
+  ]
+ ]
+}

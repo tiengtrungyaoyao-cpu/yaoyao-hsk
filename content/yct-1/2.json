@@ -1,0 +1,1300 @@
+{
+ "title": "你叫什么？",
+ "vi": "Bài 2 · Bạn tên là gì?",
+ "slides": [
+  {
+   "k": "bia",
+   "zh": "你叫什么？",
+   "py": "Nǐ jiào shénme?",
+   "vi": "Bạn tên là gì?",
+   "so": "第二课",
+   "img": "2-bk1"
+  },
+  {
+   "k": "muctieu",
+   "o": [
+    [
+     "2-ten",
+     "Hỏi tên và nói tên mình"
+    ],
+    [
+     "2-vui",
+     "Nói: rất vui được quen bạn"
+    ],
+    [
+     "2-hoi",
+     "Đặt câu hỏi với 吗"
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "t": [
+    "复习",
+    "fùxí",
+    "Ôn bài cũ"
+   ],
+   "o": [
+    {
+     "img": "1-bk2",
+     "q": {
+      "zh": "老师好！",
+      "py": "Lǎoshī hǎo!",
+      "vi": "Em chào cô ạ!",
+      "au": "2/sk/b7b4e0bd99.mp3"
+     },
+     "a": {
+      "zh": "你好！",
+      "py": "Nǐ hǎo!",
+      "vi": "Xin chào!",
+      "au": "2/sk/1105ef590d.mp3"
+     }
+    },
+    {
+     "img": "1-bk3",
+     "q": {
+      "zh": "再见！",
+      "py": "Zàijiàn!",
+      "vi": "Tạm biệt!",
+      "au": "2/sk/94ea0f7175.mp3"
+     },
+     "a": {
+      "zh": "再见！",
+      "py": "Zàijiàn!",
+      "vi": "Tạm biệt!",
+      "au": "2/sk/f826abbce6.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "热身",
+    "rèshēn",
+    "Bấm tranh xem là gì?"
+   ],
+   "w": [
+    "laoshi",
+    "zaijian",
+    "ni",
+    "hao"
+   ],
+   "n": 4
+  },
+  {
+   "k": "tu",
+   "w": "wo",
+   "vd": [
+    {
+     "zh": "我！",
+     "py": "Wǒ!",
+     "vi": "Mình!",
+     "au": "2/sk/7d1a3827ca.mp3"
+    },
+    {
+     "zh": "你好，我好！",
+     "py": "Nǐ hǎo, wǒ hǎo!",
+     "vi": "Bạn khỏe, mình cũng khỏe!",
+     "au": "2/sk/8e96f7eb1a.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "jiao",
+   "vd": [
+    {
+     "zh": "我叫月月。",
+     "py": "Wǒ jiào Yuèyue.",
+     "vi": "Mình tên là Nguyệt Nguyệt.",
+     "au": "2/s/2-9_71.mp3"
+    },
+    {
+     "zh": "我叫明明。",
+     "py": "Wǒ jiào Míngming.",
+     "vi": "Mình tên là Minh Minh.",
+     "au": "2/sk/386694e1ba.mp3"
+    }
+   ]
+  },
+  {
+   "k": "thay",
+   "t": [
+    "我叫……",
+    "",
+    "Con giới thiệu tên các bạn này"
+   ],
+   "q": {
+    "zh": "你好！",
+    "py": "Nǐ hǎo!",
+    "vi": "Xin chào!",
+    "au": "2/sk/29cb8ffc96.mp3"
+   },
+   "o": [
+    {
+     "img": "2-be",
+     "s": {
+      "zh": "我叫明明。",
+      "py": "Wǒ jiào Míngming.",
+      "vi": "Mình tên là Minh Minh.",
+      "au": "2/sk/386694e1ba.mp3"
+     }
+    },
+    {
+     "img": "2-cogai",
+     "s": {
+      "zh": "我叫月月。",
+      "py": "Wǒ jiào Yuèyue.",
+      "vi": "Mình tên là Nguyệt Nguyệt.",
+      "au": "2/s/2-9_71.mp3"
+     }
+    },
+    {
+     "img": "2-nguoi",
+     "s": {
+      "zh": "我叫星星。",
+      "py": "Wǒ jiào Xīngxing.",
+      "vi": "Mình tên là Tinh Tinh.",
+      "au": "2/sk/de8c1ba873.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "我叫＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "shenme",
+   "vd": [
+    {
+     "zh": "什么？",
+     "py": "Shénme?",
+     "vi": "Cái gì cơ?",
+     "au": "2/sk/3903d61aab.mp3"
+    },
+    {
+     "zh": "你叫什么？",
+     "py": "Nǐ jiào shénme?",
+     "vi": "Bạn tên là gì?",
+     "au": "2/s/2-6_70.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "renshi",
+   "vd": [
+    {
+     "zh": "我认识你。",
+     "py": "Wǒ rènshi nǐ.",
+     "vi": "Mình quen bạn.",
+     "au": "2/sk/fed5acf8bc.mp3"
+    },
+    {
+     "zh": "我认识老师。",
+     "py": "Wǒ rènshi lǎoshī.",
+     "vi": "Mình quen cô giáo.",
+     "au": "2/sk/4cb6611bc4.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "hen",
+   "vd": [
+    {
+     "zh": "我很好。",
+     "py": "Wǒ hěn hǎo.",
+     "vi": "Mình rất khỏe.",
+     "au": "2/sk/6630a1feab.mp3"
+    },
+    {
+     "zh": "老师很好。",
+     "py": "Lǎoshī hěn hǎo.",
+     "vi": "Cô giáo rất tốt.",
+     "au": "2/sk/f354c46ce6.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "gaoxing",
+   "vd": [
+    {
+     "zh": "我很高兴。",
+     "py": "Wǒ hěn gāoxìng.",
+     "vi": "Mình rất vui.",
+     "au": "2/sk/8d840ce699.mp3"
+    },
+    {
+     "zh": "认识你很高兴！",
+     "py": "Rènshi nǐ hěn gāoxìng!",
+     "vi": "Rất vui được quen bạn!",
+     "au": "2/s/2-13_49.mp3"
+    }
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文一",
+    "kèwén yī",
+    "Bài khóa 1"
+   ],
+   "img": "2-bk1",
+   "o": [
+    {
+     "zh": "你好！我叫星星。",
+     "py": "Nǐ hǎo! Wǒ jiào Xīngxing.",
+     "vi": "Xin chào! Mình tên là Tinh Tinh.",
+     "au": "2/s/2-2_69.mp3"
+    },
+    {
+     "zh": "你叫什么？",
+     "py": "Nǐ jiào shénme?",
+     "vi": "Bạn tên là gì?",
+     "au": "2/s/2-6_70.mp3"
+    },
+    {
+     "zh": "我叫月月。",
+     "py": "Wǒ jiào Yuèyue.",
+     "vi": "Mình tên là Nguyệt Nguyệt.",
+     "au": "2/s/2-9_71.mp3"
+    },
+    {
+     "zh": "认识你很高兴！",
+     "py": "Rènshi nǐ hěn gāoxìng!",
+     "vi": "Rất vui được quen bạn!",
+     "au": "2/s/2-13_49.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "2/s/2-2_69.mp3",
+    "2/s/2-6_70.mp3",
+    "2/s/2-9_71.mp3",
+    "2/s/2-13_49.mp3"
+   ],
+   "s": {
+    "zh": "月月认识星星，高兴吗？",
+    "py": "Yuèyue rènshi Xīngxing, gāoxìng ma?",
+    "vi": "Nguyệt Nguyệt quen Tinh Tinh, có vui không?",
+    "au": "2/sk/e405fd62d3.mp3"
+   },
+   "opts": [
+    "2-buon",
+    "2-khong",
+    "2-vui"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "tu",
+   "w": "ta1",
+   "vd": [
+    {
+     "zh": "她叫月月。",
+     "py": "Tā jiào Yuèyue.",
+     "vi": "Bạn ấy tên là Nguyệt Nguyệt.",
+     "au": "2/sk/3df0e0594c.mp3"
+    },
+    {
+     "zh": "我认识她。",
+     "py": "Wǒ rènshi tā.",
+     "vi": "Mình quen bạn ấy.",
+     "au": "2/sk/8a0e2410b1.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "ma",
+   "vd": [
+    {
+     "zh": "你好吗？",
+     "py": "Nǐ hǎo ma?",
+     "vi": "Bạn khỏe không?",
+     "au": "2/sk/d44e108034.mp3"
+    },
+    {
+     "zh": "你认识她吗？",
+     "py": "Nǐ rènshi tā ma?",
+     "vi": "Bạn có quen bạn ấy không?",
+     "au": "2/s/2-19_66.mp3"
+    }
+   ]
+  },
+  {
+   "k": "tu",
+   "w": "bu",
+   "vd": [
+    {
+     "zh": "不！",
+     "py": "Bù!",
+     "vi": "Không!",
+     "au": "2/sk/f2104847fe.mp3"
+    },
+    {
+     "zh": "我不认识她。",
+     "py": "Wǒ bú rènshi tā.",
+     "vi": "Mình không quen bạn ấy.",
+     "au": "2/s/3-18_71.mp3"
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "高兴 — 不高兴",
+    "gāoxìng — bù gāoxìng",
+    "Vui hay không vui?"
+   ],
+   "w": [
+    "gaoxing",
+    "bugaoxing"
+   ],
+   "n": 2
+  },
+  {
+   "k": "thay",
+   "t": [
+    "……吗？",
+    "",
+    "Bấm tranh, hỏi rồi trả lời"
+   ],
+   "q": {
+    "zh": "你认识她吗？",
+    "py": "Nǐ rènshi tā ma?",
+    "vi": "Bạn có quen bạn ấy không?",
+    "au": "2/s/2-19_66.mp3"
+   },
+   "o": [
+    {
+     "img": "2-quen",
+     "s": {
+      "zh": "我认识她。",
+      "py": "Wǒ rènshi tā.",
+      "vi": "Mình quen bạn ấy.",
+      "au": "2/sk/8a0e2410b1.mp3"
+     }
+    },
+    {
+     "img": "2-khong",
+     "s": {
+      "zh": "我不认识她。",
+      "py": "Wǒ bú rènshi tā.",
+      "vi": "Mình không quen bạn ấy.",
+      "au": "2/s/3-18_71.mp3"
+     }
+    }
+   ],
+   "mau": [
+    "＿＿。",
+    ""
+   ]
+  },
+  {
+   "k": "doan",
+   "t": [
+    "课文二",
+    "kèwén èr",
+    "Bài khóa 2"
+   ],
+   "img": "2-bk2",
+   "o": [
+    {
+     "zh": "你认识她吗？",
+     "py": "Nǐ rènshi tā ma?",
+     "vi": "Bạn có quen bạn ấy không?",
+     "au": "2/s/2-19_66.mp3"
+    },
+    {
+     "zh": "不认识。",
+     "py": "Bú rènshi.",
+     "vi": "Không quen.",
+     "au": "2/s/2-23_09.mp3"
+    }
+   ]
+  },
+  {
+   "k": "hoi",
+   "t": [
+    "听后回答",
+    "",
+    "Nghe bài khóa rồi trả lời"
+   ],
+   "nghe": [
+    "2/s/2-19_66.mp3",
+    "2/s/2-23_09.mp3"
+   ],
+   "s": {
+    "zh": "她认识她吗？",
+    "py": "Tā rènshi tā ma?",
+    "vi": "Bạn ấy có quen bạn kia không?",
+    "au": "2/sk/67c06e8c4b.mp3"
+   },
+   "opts": [
+    "2-quen",
+    "2-khong",
+    "2-vui"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "talk",
+   "t": [
+    "你叫什么？",
+    "Nǐ jiào shénme?",
+    "Đổi thẻ tên với bạn"
+   ],
+   "o": [
+    {
+     "img": "2-the",
+     "q": {
+      "zh": "你好！你叫什么？",
+      "py": "Nǐ hǎo! Nǐ jiào shénme?",
+      "vi": "Xin chào! Bạn tên là gì?",
+      "au": "2/sk/85614fe77c.mp3"
+     },
+     "a": {
+      "zh": "我叫小明，认识你很高兴！",
+      "py": "Wǒ jiào Xiǎo Míng, rènshi nǐ hěn gāoxìng!",
+      "vi": "Mình tên là Tiểu Minh, rất vui được quen bạn!",
+      "au": "2/sk/6e07b844ad.mp3"
+     }
+    },
+    {
+     "img": "2-cogai",
+     "q": {
+      "zh": "她叫什么？",
+      "py": "Tā jiào shénme?",
+      "vi": "Bạn ấy tên là gì?",
+      "au": "2/sk/1d8192975d.mp3"
+     },
+     "a": {
+      "zh": "她叫月月。",
+      "py": "Tā jiào Yuèyue.",
+      "vi": "Bạn ấy tên là Nguyệt Nguyệt.",
+      "au": "2/sk/3df0e0594c.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "生词",
+    "shēngcí",
+    "Nhìn tranh đọc từ"
+   ],
+   "w": [
+    "wo",
+    "jiao",
+    "bu",
+    "shenme",
+    "ma",
+    "gaoxing",
+    "hen",
+    "ta1",
+    "renshi"
+   ],
+   "n": 5
+  },
+  {
+   "k": "noi",
+   "t": [
+    "连一连",
+    "lián yi lián",
+    "Nối câu hỏi với câu trả lời"
+   ],
+   "o": [
+    [
+     {
+      "zh": "你叫什么？",
+      "py": "Nǐ jiào shénme?",
+      "vi": "Bạn tên là gì?",
+      "au": "2/s/2-6_70.mp3"
+     },
+     {
+      "zh": "我叫月月。",
+      "py": "Wǒ jiào Yuèyue.",
+      "vi": "Mình tên là Nguyệt Nguyệt.",
+      "au": "2/s/2-9_71.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你认识她吗？",
+      "py": "Nǐ rènshi tā ma?",
+      "vi": "Bạn có quen bạn ấy không?",
+      "au": "2/s/2-19_66.mp3"
+     },
+     {
+      "zh": "不认识。",
+      "py": "Bú rènshi.",
+      "vi": "Không quen.",
+      "au": "2/s/2-23_09.mp3"
+     }
+    ],
+    [
+     {
+      "zh": "你好！",
+      "py": "Nǐ hǎo!",
+      "vi": "Xin chào!",
+      "au": "2/sk/29cb8ffc96.mp3"
+     },
+     {
+      "zh": "你好！",
+      "py": "Nǐ hǎo!",
+      "vi": "Xin chào!",
+      "au": "2/sk/29cb8ffc96.mp3"
+     }
+    ]
+   ],
+   "tt": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "k": "xep",
+   "t": [
+    "连词成句",
+    "",
+    "Bấm chữ theo đúng thứ tự"
+   ],
+   "o": [
+    {
+     "t": [
+      "你",
+      "叫",
+      "什么？"
+     ],
+     "s": {
+      "zh": "你叫什么？",
+      "py": "Nǐ jiào shénme?",
+      "vi": "Bạn tên là gì?",
+      "au": "2/s/2-6_70.mp3"
+     }
+    },
+    {
+     "t": [
+      "我",
+      "叫",
+      "月月。"
+     ],
+     "s": {
+      "zh": "我叫月月。",
+      "py": "Wǒ jiào Yuèyue.",
+      "vi": "Mình tên là Nguyệt Nguyệt.",
+      "au": "2/s/2-9_71.mp3"
+     }
+    },
+    {
+     "t": [
+      "认识",
+      "你",
+      "很",
+      "高兴！"
+     ],
+     "s": {
+      "zh": "认识你很高兴！",
+      "py": "Rènshi nǐ hěn gāoxìng!",
+      "vi": "Rất vui được quen bạn!",
+      "au": "2/s/2-13_49.mp3"
+     }
+    },
+    {
+     "t": [
+      "你",
+      "认识她",
+      "吗？"
+     ],
+     "s": {
+      "zh": "你认识她吗？",
+      "py": "Nǐ rènshi tā ma?",
+      "vi": "Bạn có quen bạn ấy không?",
+      "au": "2/s/2-19_66.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "k": "cards",
+   "t": [
+    "总结",
+    "zǒngjié",
+    "Hôm nay con đã học"
+   ],
+   "w": [
+    "wo",
+    "jiao",
+    "shenme",
+    "renshi",
+    "hen",
+    "gaoxing",
+    "ta1",
+    "ma",
+    "bu"
+   ],
+   "n": 5,
+   "mo": 1
+  },
+  {
+   "k": "ket"
+  }
+ ],
+ "games": [
+  "chem",
+  "cau",
+  "the",
+  "khac"
+ ],
+ "tv": [
+  "wo",
+  "jiao",
+  "shenme",
+  "renshi",
+  "hen",
+  "gaoxing",
+  "ta1",
+  "ma",
+  "bu",
+  "ni",
+  "hao",
+  "laoshi",
+  "zaijian",
+  "bugaoxing"
+ ],
+ "noun": [
+  "wo",
+  "ta1",
+  "gaoxing",
+  "bugaoxing",
+  "renshi",
+  "jiao",
+  "laoshi",
+  "zaijian",
+  "ni",
+  "hao",
+  "yi",
+  "san",
+  "wu",
+  "ba"
+ ],
+ "cauqua": [
+  {
+   "t": [
+    "你",
+    "叫",
+    "什么？"
+   ],
+   "s": {
+    "zh": "你叫什么？",
+    "py": "Nǐ jiào shénme?",
+    "vi": "Bạn tên là gì?",
+    "au": "2/s/2-6_70.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "叫",
+    "月月。"
+   ],
+   "s": {
+    "zh": "我叫月月。",
+    "py": "Wǒ jiào Yuèyue.",
+    "vi": "Mình tên là Nguyệt Nguyệt.",
+    "au": "2/s/2-9_71.mp3"
+   }
+  },
+  {
+   "t": [
+    "认识",
+    "你",
+    "很",
+    "高兴！"
+   ],
+   "s": {
+    "zh": "认识你很高兴！",
+    "py": "Rènshi nǐ hěn gāoxìng!",
+    "vi": "Rất vui được quen bạn!",
+    "au": "2/s/2-13_49.mp3"
+   }
+  },
+  {
+   "t": [
+    "你",
+    "认识她",
+    "吗？"
+   ],
+   "s": {
+    "zh": "你认识她吗？",
+    "py": "Nǐ rènshi tā ma?",
+    "vi": "Bạn có quen bạn ấy không?",
+    "au": "2/s/2-19_66.mp3"
+   }
+  },
+  {
+   "t": [
+    "我",
+    "不",
+    "认识",
+    "她。"
+   ],
+   "s": {
+    "zh": "我不认识她。",
+    "py": "Wǒ bú rènshi tā.",
+    "vi": "Mình không quen bạn ấy.",
+    "au": "2/s/3-18_71.mp3"
+   }
+  },
+  {
+   "t": [
+    "老师",
+    "很",
+    "高兴。"
+   ],
+   "s": {
+    "zh": "老师很高兴。",
+    "py": "Lǎoshī hěn gāoxìng.",
+    "vi": "Cô giáo rất vui.",
+    "au": "2/sk/0de650728c.mp3"
+   }
+  }
+ ],
+ "khac": [
+  [
+   [
+    "wo",
+    "ni",
+    "ta1",
+    "liu"
+   ],
+   3
+  ],
+  [
+   [
+    "gaoxing",
+    "er",
+    "bugaoxing",
+    "hao"
+   ],
+   1
+  ],
+  [
+   [
+    "yi",
+    "qi",
+    "renshi",
+    "jiu"
+   ],
+   2
+  ],
+  [
+   [
+    "ni",
+    "laoshi",
+    "wo",
+    "shi"
+   ],
+   3
+  ]
+ ],
+ "viet": [
+  "我",
+  "不",
+  "叫"
+ ],
+ "nghe": [
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我",
+    "py": "wǒ",
+    "vi": "tôi, mình",
+    "au": "w/wo.mp3"
+   },
+   "img": "2-toi",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "什么",
+    "py": "shénme",
+    "vi": "cái gì",
+    "au": "w/shenme.mp3"
+   },
+   "img": "1-ban",
+   "ok": 0
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我认识你。",
+    "py": "Wǒ rènshi nǐ.",
+    "vi": "Mình quen bạn.",
+    "au": "2/sk/fed5acf8bc.mp3"
+   },
+   "img": "2-quen",
+   "ok": 1
+  },
+  {
+   "k": "tf",
+   "s": {
+    "zh": "我叫月月。",
+    "py": "Wǒ jiào Yuèyue.",
+    "vi": "Mình tên là Nguyệt Nguyệt.",
+    "au": "2/s/2-9_71.mp3"
+   },
+   "img": "2-hoi",
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你叫什么？\n我叫明明。",
+    "py": "Nǐ jiào shénme?\nWǒ jiào Míngming.",
+    "vi": "Bạn tên là gì?\nMình tên là Minh Minh.",
+    "au": "2/sk/0a1d1ba2dc.mp3"
+   },
+   "opts": [
+    "2-cogai",
+    "2-be",
+    "2-nguoi"
+   ],
+   "ok": 1
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你认识她吗？\n认识，她叫月月。",
+    "py": "Nǐ rènshi tā ma?\nRènshi, tā jiào Yuèyue.",
+    "vi": "Bạn quen bạn ấy không?\nCó, bạn ấy tên là Nguyệt Nguyệt.",
+    "au": "2/sk/b35df8e451.mp3"
+   },
+   "opts": [
+    "2-quen",
+    "2-khong",
+    "2-buon"
+   ],
+   "ok": 0
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "你高兴吗？\n我很高兴！",
+    "py": "Nǐ gāoxìng ma?\nWǒ hěn gāoxìng!",
+    "vi": "Bạn có vui không?\nMình rất vui!",
+    "au": "2/sk/cfee72b717.mp3"
+   },
+   "opts": [
+    "2-buon",
+    "2-khong",
+    "2-vui"
+   ],
+   "ok": 2
+  },
+  {
+   "k": "pic",
+   "s": {
+    "zh": "老师再见！",
+    "py": "Lǎoshī zàijiàn!",
+    "vi": "Em chào cô, em về ạ!",
+    "au": "2/sk/e0b70648ca.mp3"
+   },
+   "opts": [
+    "2-cogiao",
+    "zaijian",
+    "2-quen"
+   ],
+   "ok": 1
+  }
+ ],
+ "theo": [
+  {
+   "s": {
+    "zh": "你好！我叫星星。",
+    "py": "Nǐ hǎo! Wǒ jiào Xīngxing.",
+    "vi": "Xin chào! Mình tên là Tinh Tinh.",
+    "au": "2/s/2-2_69.mp3"
+   },
+   "img": "2-bk1"
+  },
+  {
+   "s": {
+    "zh": "你叫什么？",
+    "py": "Nǐ jiào shénme?",
+    "vi": "Bạn tên là gì?",
+    "au": "2/s/2-6_70.mp3"
+   },
+   "img": "2-ten"
+  },
+  {
+   "s": {
+    "zh": "我叫月月。",
+    "py": "Wǒ jiào Yuèyue.",
+    "vi": "Mình tên là Nguyệt Nguyệt.",
+    "au": "2/s/2-9_71.mp3"
+   },
+   "img": "2-cogai"
+  },
+  {
+   "s": {
+    "zh": "认识你很高兴！",
+    "py": "Rènshi nǐ hěn gāoxìng!",
+    "vi": "Rất vui được quen bạn!",
+    "au": "2/s/2-13_49.mp3"
+   },
+   "img": "2-vui"
+  },
+  {
+   "s": {
+    "zh": "你认识她吗？",
+    "py": "Nǐ rènshi tā ma?",
+    "vi": "Bạn có quen bạn ấy không?",
+    "au": "2/s/2-19_66.mp3"
+   },
+   "img": "2-bk2"
+  },
+  {
+   "s": {
+    "zh": "不认识。",
+    "py": "Bú rènshi.",
+    "vi": "Không quen.",
+    "au": "2/s/2-23_09.mp3"
+   },
+   "img": "2-khong"
+  }
+ ],
+ "khaungu": [
+  {
+   "q": {
+    "zh": "你叫什么？",
+    "py": "Nǐ jiào shénme?",
+    "vi": "Bạn tên là gì?",
+    "au": "2/s/2-6_70.mp3"
+   },
+   "a": {
+    "zh": "我叫月月。",
+    "py": "Wǒ jiào Yuèyue.",
+    "vi": "Mình tên là Nguyệt Nguyệt.",
+    "au": "2/s/2-9_71.mp3"
+   },
+   "keys": "我|叫",
+   "img": "2-ten"
+  },
+  {
+   "q": {
+    "zh": "你高兴吗？",
+    "py": "Nǐ gāoxìng ma?",
+    "vi": "Con có vui không?",
+    "au": "2/sk/6a2f1ab483.mp3"
+   },
+   "a": {
+    "zh": "我很高兴。",
+    "py": "Wǒ hěn gāoxìng.",
+    "vi": "Mình rất vui.",
+    "au": "2/sk/8d840ce699.mp3"
+   },
+   "keys": "高兴",
+   "img": "2-vui"
+  },
+  {
+   "q": {
+    "zh": "你认识老师吗？",
+    "py": "Nǐ rènshi lǎoshī ma?",
+    "vi": "Con có quen cô giáo không?",
+    "au": "2/sk/6b2060e6e0.mp3"
+   },
+   "a": {
+    "zh": "认识。",
+    "py": "Rènshi.",
+    "vi": "Có quen.",
+    "au": "2/sk/bf0d8b7b1a.mp3"
+   },
+   "keys": "认识",
+   "img": "2-cogiao"
+  },
+  {
+   "q": {
+    "zh": "你好吗？",
+    "py": "Nǐ hǎo ma?",
+    "vi": "Bạn khỏe không?",
+    "au": "2/sk/99bd01f122.mp3"
+   },
+   "a": {
+    "zh": "我很好。",
+    "py": "Wǒ hěn hǎo.",
+    "vi": "Mình rất khỏe.",
+    "au": "2/sk/6630a1feab.mp3"
+   },
+   "keys": "好",
+   "img": "2-hoi"
+  }
+ ],
+ "thi": [
+  {
+   "t": "Nghe · Đúng hay sai",
+   "vi": "dungsai",
+   "items": [
+    {
+     "k": "tf",
+     "s": {
+      "zh": "她不高兴。",
+      "py": "Tā bù gāoxìng.",
+      "vi": "Bạn ấy không vui.",
+      "au": "2/s/3-8_73.mp3"
+     },
+     "img": "2-t1",
+     "ok": 0
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "我不认识她。",
+      "py": "Wǒ bú rènshi tā.",
+      "vi": "Mình không quen bạn ấy.",
+      "au": "2/s/3-18_71.mp3"
+     },
+     "img": "2-t2",
+     "ok": 0
+    },
+    {
+     "k": "tf",
+     "s": {
+      "zh": "认识你很高兴！",
+      "py": "Rènshi nǐ hěn gāoxìng!",
+      "vi": "Rất vui được quen bạn!",
+      "au": "2/s/2-13_49.mp3"
+     },
+     "img": "2-t3",
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Nghe · Chọn tranh",
+   "vi": "chontranh",
+   "items": [
+    {
+     "k": "pic",
+     "s": {
+      "zh": "她很高兴。",
+      "py": "Tā hěn gāoxìng.",
+      "vi": "Bạn ấy rất vui.",
+      "au": "2/sk/f31209d666.mp3"
+     },
+     "opts": [
+      "2-vui",
+      "2-buon",
+      "2-khong"
+     ],
+     "ok": 0
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "我不认识她。",
+      "py": "Wǒ bú rènshi tā.",
+      "vi": "Mình không quen bạn ấy.",
+      "au": "2/s/3-18_71.mp3"
+     },
+     "opts": [
+      "2-quen",
+      "zaijian",
+      "2-khong"
+     ],
+     "ok": 2
+    },
+    {
+     "k": "pic",
+     "s": {
+      "zh": "你叫什么？\n我叫星星。",
+      "py": "Nǐ jiào shénme?\nWǒ jiào Xīngxing.",
+      "vi": "Bạn tên là gì?\nMình tên là Tinh Tinh.",
+      "au": "2/sk/3974001dd3.mp3"
+     },
+     "opts": [
+      "2-be",
+      "2-nguoi",
+      "2-cogai"
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Đúng hay sai",
+   "vi": "docdungsai",
+   "items": [
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "她",
+      "py": "Tā",
+      "vi": "bạn ấy (nữ)"
+     },
+     "img": "2-r4",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "很好",
+      "py": "Hěn hǎo",
+      "vi": "rất tốt"
+     },
+     "img": "2-r5",
+     "ok": 1
+    },
+    {
+     "k": "rtf",
+     "s": {
+      "zh": "高兴",
+      "py": "Gāoxìng",
+      "vi": "vui"
+     },
+     "img": "2-r6",
+     "ok": 0
+    }
+   ]
+  },
+  {
+   "t": "Đọc · Chọn câu trả lời",
+   "vi": "choncau",
+   "items": [
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你好！",
+      "py": "Nǐ hǎo!",
+      "vi": "Xin chào!"
+     },
+     "opts": [
+      [
+       "不认识。",
+       "Bú rènshi."
+      ],
+      [
+       "你好！",
+       "Nǐ hǎo!"
+      ],
+      [
+       "我叫月月。",
+       "Wǒ jiào Yuèyue."
+      ]
+     ],
+     "ok": 1
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你叫什么？",
+      "py": "Nǐ jiào shénme?",
+      "vi": "Bạn tên là gì?"
+     },
+     "opts": [
+      [
+       "不认识。",
+       "Bú rènshi."
+      ],
+      [
+       "你好！",
+       "Nǐ hǎo!"
+      ],
+      [
+       "我叫月月。",
+       "Wǒ jiào Yuèyue."
+      ]
+     ],
+     "ok": 2
+    },
+    {
+     "k": "fill",
+     "s": {
+      "zh": "你认识她吗？",
+      "py": "Nǐ rènshi tā ma?",
+      "vi": "Bạn có quen bạn ấy không?"
+     },
+     "opts": [
+      [
+       "不认识。",
+       "Bú rènshi."
+      ],
+      [
+       "你好！",
+       "Nǐ hǎo!"
+      ],
+      [
+       "我叫月月。",
+       "Wǒ jiào Yuèyue."
+      ]
+     ],
+     "ok": 0
+    }
+   ]
+  }
+ ],
+ "dai": {
+  "games": [
+   "hop",
+   "dapnhanh",
+   "lohinh"
+  ],
+  "hop": [
+   {
+    "k": "Trả lời thật",
+    "img": "2-ten",
+    "q": "你叫什么？",
+    "qp": "Nǐ jiào shénme?",
+    "a": "我叫月月。",
+    "ap": "Wǒ jiào Yuèyue."
+   },
+   {
+    "k": "Nói tiếng Trung",
+    "img": "2-vui",
+    "q": "Rất vui được quen bạn!",
+    "a": "认识你很高兴！",
+    "ap": "Rènshi nǐ hěn gāoxìng!"
+   },
+   {
+    "k": "Làm mặt",
+    "q": "我不高兴！",
+    "qp": "Wǒ bù gāoxìng!",
+    "a": "Làm mặt buồn",
+    "ap": "cả đội nói: 不高兴！"
+   },
+   {
+    "k": "Ôn Bài 1",
+    "img": "1-n9",
+    "q": "Tay này là số mấy?",
+    "a": "九",
+    "ap": "Jiǔ"
+   }
+  ],
+  "matthan": {
+   "w": [
+    "laoshi",
+    "gaoxing",
+    "bugaoxing",
+    "zaijian",
+    "ta1"
+   ]
+  }
+ },
+ "btvn": "làm Bài tập YCT 1 – Bài 2, làm thẻ tên tiếng Trung của con rồi giới thiệu, quay video nộp lên Google Classroom."
+}
