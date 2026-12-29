@@ -32,6 +32,7 @@
 .v-choi{max-width:640px}
 .v-tren{display:flex;align-items:center;gap:14px}.v-tren .link{min-height:44px;white-space:nowrap}.v-tren small{color:var(--soft);font-variant-numeric:tabular-nums}
 .v-tien{flex:1;height:8px;border-radius:99px;background:var(--seal);border:1px solid var(--line);overflow:hidden}.v-tien i{display:block;height:100%;background:var(--gold);transition:width .3s}
+.v-buoc{list-style:none;display:flex;justify-content:center;gap:8px;margin:12px 0 0;padding:0}.v-buoc li{font-size:15px;font-weight:600;color:var(--soft);padding:5px 14px;border:1px solid var(--line);border-radius:99px;white-space:nowrap}.v-buoc li[aria-current]{background:var(--gold);border-color:var(--gold);color:light-dark(#2b1c05,#1d1303)}
 .v-ten{text-align:center;color:var(--soft);font-weight:600;margin:12px 0 8px}
 .v-the{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,4vw,32px);display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
 .v-lon{font-size:clamp(54px,14vw,84px);line-height:1.2}.v-py{display:flex;align-items:center;gap:6px;font-size:22px;color:var(--red);font-weight:600}
