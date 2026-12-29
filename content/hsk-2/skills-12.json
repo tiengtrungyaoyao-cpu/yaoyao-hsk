@@ -183,8 +183,7 @@
        "tts": [
         {
          "s": "bj",
-         "t": "外面正下着雪呢！",
-         "au": "media/12/sk/3e34e8cd20.mp3"
+         "t": "外面正下着雪呢！"
         }
        ],
        "zh": "外面正下着雪呢！",
@@ -203,16 +202,14 @@
         }
        ],
        "ans": 2,
-       "ex": "正下着雪: tuyết đang rơi.",
-       "au": "media/12/sk/3e34e8cd20.mp3"
+       "ex": "正下着雪: tuyết đang rơi."
       },
       {
        "type": "lpic",
        "tts": [
         {
          "s": "lw",
-         "t": "我坐地铁去找你。",
-         "au": "media/12/sk/b79d9d1d99.mp3"
+         "t": "我坐地铁去找你。"
         }
        ],
        "zh": "我坐地铁去找你。",
@@ -231,16 +228,14 @@
         }
        ],
        "ans": 1,
-       "ex": "坐地铁: đi tàu điện ngầm.",
-       "au": "media/12/sk/b79d9d1d99.mp3"
+       "ex": "坐地铁: đi tàu điện ngầm."
       },
       {
        "type": "lpic",
        "tts": [
         {
          "s": "wx",
-         "t": "弟弟跑得比姐姐快。",
-         "au": "media/12/sk/8cc7aa4d9a.mp3"
+         "t": "弟弟跑得比姐姐快。"
         }
        ],
        "zh": "弟弟跑得比姐姐快。",
@@ -259,8 +254,7 @@
         }
        ],
        "ans": 1,
-       "ex": "跑得比姐姐快: chạy nhanh hơn chị.",
-       "au": "media/12/sk/8cc7aa4d9a.mp3"
+       "ex": "跑得比姐姐快: chạy nhanh hơn chị."
       }
      ]
     },
@@ -272,13 +266,11 @@
        "tts": [
         {
          "s": "wx",
-         "t": "你那里今天冷不冷？",
-         "au": "media/12/sk/e5dbc164f9.mp3"
+         "t": "你那里今天冷不冷？"
         },
         {
          "s": "bj",
-         "t": "冷，比昨天冷多了。",
-         "au": "media/12/sk/01cae7b5b5.mp3"
+         "t": "冷，比昨天冷多了。"
         }
        ],
        "opts": [
@@ -287,21 +279,18 @@
         "昨天比今天冷。"
        ],
        "ans": 0,
-       "ex": "比昨天冷多了.",
-       "au": "media/12/sk/db4248c2fc1.mp3"
+       "ex": "比昨天冷多了."
       },
       {
        "type": "ldq",
        "tts": [
         {
          "s": "lw",
-         "t": "家月，你怎么去学校？",
-         "au": "media/12/sk/0998e95291.mp3"
+         "t": "家月，你怎么去学校？"
         },
         {
          "s": "bj",
-         "t": "外面下雨，我坐地铁去。",
-         "au": "media/12/sk/5acb40fbae.mp3"
+         "t": "外面下雨，我坐地铁去。"
         }
        ],
        "opts": [
@@ -310,21 +299,18 @@
         "她坐地铁去学校。"
        ],
        "ans": 2,
-       "ex": "我坐地铁去.",
-       "au": "media/12/sk/d5bf30cbc76.mp3"
+       "ex": "我坐地铁去."
       },
       {
        "type": "ldq",
        "tts": [
         {
          "s": "bj",
-         "t": "你踢球踢得真好！",
-         "au": "media/12/sk/936836cbf6.mp3"
+         "t": "你踢球踢得真好！"
         },
         {
          "s": "lw",
-         "t": "我弟弟踢得比我好。",
-         "au": "media/12/sk/df712fb5e7.mp3"
+         "t": "我弟弟踢得比我好。"
         }
        ],
        "opts": [
@@ -333,21 +319,18 @@
         "他弟弟踢得更好。"
        ],
        "ans": 2,
-       "ex": "弟弟踢得比我好.",
-       "au": "media/12/sk/d78c834596b.mp3"
+       "ex": "弟弟踢得比我好."
       },
       {
        "type": "ldq",
        "tts": [
         {
          "s": "wf",
-         "t": "你在哪儿呢？我到了。",
-         "au": "media/12/sk/aeb6255e04.mp3"
+         "t": "你在哪儿呢？我到了。"
         },
         {
          "s": "wx",
-         "t": "我就在楼下，你看见我了吗？",
-         "au": "media/12/sk/35375e269d.mp3"
+         "t": "我就在楼下，你看见我了吗？"
         }
        ],
        "opts": [
@@ -356,8 +339,7 @@
         "王一雪在地铁上。"
        ],
        "ans": 1,
-       "ex": "我就在楼下.",
-       "au": "media/12/sk/d17ac14c069.mp3"
+       "ex": "我就在楼下."
       }
      ]
     },
@@ -378,32 +360,27 @@
         {
          "s": "wx",
          "t": "喂，你找我有什么事情吗？",
-         "gap": "事情",
-         "au": "media/12/sk/e1a1ad02f0.mp3"
+         "gap": "事情"
         },
         {
          "s": "wf",
          "t": "没什么事。北京今天是晴天吗？",
-         "gap": "晴",
-         "au": "media/12/sk/5bb81b44aa.mp3"
+         "gap": "晴"
         },
         {
          "s": "wx",
          "t": "不是，今天是阴天，你那里呢？",
-         "gap": "阴",
-         "au": "media/12/sk/62fc3dbfae.mp3"
+         "gap": "阴"
         },
         {
          "s": "wf",
          "t": "我这里正下着雪呢，比北京冷多了。",
-         "gap": "正",
-         "au": "media/12/sk/eed84620f9.mp3"
+         "gap": "正"
         },
         {
          "s": "wx",
          "t": "那你少去外面，在家休息吧。",
-         "gap": "外面",
-         "au": "media/12/sk/0bd95c2e4a.mp3"
+         "gap": "外面"
         }
        ],
        "ex": {
@@ -412,8 +389,7 @@
         "阴": "âm u, râm",
         "正": "đang (đúng lúc)",
         "外面": "bên ngoài"
-       },
-       "au": "media/12/sk/dccb3659055.mp3"
+       }
       }
      ]
     }
@@ -485,8 +461,7 @@
        "tts": [
         {
          "s": "yy",
-         "t": "今天外面天气怎么样？",
-         "au": "media/12/sk/92c7bc1dc6.mp3"
+         "t": "今天外面天气怎么样？"
         }
        ],
        "model": "今天是晴天，不冷也不热。",
@@ -504,8 +479,7 @@
         "今天",
         "晴天"
        ],
-       "ex": "今天是……天。",
-       "au": "media/12/sk/92c7bc1dc6.mp3"
+       "ex": "今天是……天。"
       },
       {
        "type": "chat",
@@ -513,8 +487,7 @@
        "tts": [
         {
          "s": "yy",
-         "t": "今天比昨天冷吗？",
-         "au": "media/12/sk/ad019d9dd6.mp3"
+         "t": "今天比昨天冷吗？"
         }
        ],
        "model": "今天比昨天冷多了。",
@@ -530,8 +503,7 @@
         "今天比",
         "今天没有"
        ],
-       "ex": "今天比昨天……。",
-       "au": "media/12/sk/ad019d9dd6.mp3"
+       "ex": "今天比昨天……。"
       },
       {
        "type": "chat",
@@ -539,8 +511,7 @@
        "tts": [
         {
          "s": "yy",
-         "t": "你从小就喜欢做什么？",
-         "au": "media/12/sk/5b43e4d48c.mp3"
+         "t": "你从小就喜欢做什么？"
         }
        ],
        "model": "我从小就喜欢唱歌。",
@@ -555,8 +526,7 @@
         "我从小就",
         "从小就"
        ],
-       "ex": "我从小就喜欢……。",
-       "au": "media/12/sk/5b43e4d48c.mp3"
+       "ex": "我从小就喜欢……。"
       },
       {
        "type": "chat",
@@ -564,8 +534,7 @@
        "tts": [
         {
          "s": "yy",
-         "t": "你家离地铁站远吗？",
-         "au": "media/12/sk/e453d54591.mp3"
+         "t": "你家离地铁站远吗？"
         }
        ],
        "model": "不远，走路十分钟就到了。",
@@ -581,8 +550,7 @@
         "不远",
         "很远"
        ],
-       "ex": "我家离地铁站……。",
-       "au": "media/12/sk/e453d54591.mp3"
+       "ex": "我家离地铁站……。"
       },
       {
        "type": "chat",
@@ -590,8 +558,7 @@
        "tts": [
         {
          "s": "yy",
-         "t": "你跑得快还是你的朋友跑得快？",
-         "au": "media/12/sk/cc87d9cc8c.mp3"
+         "t": "你跑得快还是你的朋友跑得快？"
         }
        ],
        "model": "我的朋友跑得比我快。",
@@ -608,8 +575,7 @@
         "我的朋友",
         "我跑得"
        ],
-       "ex": "……跑得比……快。",
-       "au": "media/12/sk/cc87d9cc8c.mp3"
+       "ex": "……跑得比……快。"
       }
      ]
     },
@@ -634,11 +600,9 @@
        "tts": [
         {
          "s": "yy",
-         "t": "外面正下着雪呢。",
-         "au": "media/12/sk/42edd0b268.mp3"
+         "t": "外面正下着雪呢。"
         }
-       ],
-       "au": "media/12/sk/42edd0b268.mp3"
+       ]
       },
       {
        "type": "picsay",
@@ -661,11 +625,9 @@
        "tts": [
         {
          "s": "yy",
-         "t": "弟弟跑得比姐姐快。",
-         "au": "media/12/sk/7c5759dd45.mp3"
+         "t": "弟弟跑得比姐姐快。"
         }
-       ],
-       "au": "media/12/sk/7c5759dd45.mp3"
+       ]
       }
      ]
     }
@@ -731,10 +693,10 @@
       {
        "type": "mcq",
        "opts": [
-        "qìng",
-        "qíng",
         "qīng",
-        "qǐng"
+        "qíng",
+        "qǐng",
+        "qìng"
        ],
        "ans": 1,
        "ex": "晴: qíng.",
@@ -745,8 +707,8 @@
       {
        "type": "mcq",
        "opts": [
-        "hāo",
         "háo",
+        "hāo",
         "hào",
         "hǎo"
        ],
@@ -759,10 +721,10 @@
       {
        "type": "mcq",
        "opts": [
+        "zhéng",
         "zhěng",
-        "zhēng",
         "zhèng",
-        "zhéng"
+        "zhēng"
        ],
        "ans": 2,
        "ex": "正: zhèng.",
@@ -783,41 +745,34 @@
         {
          "s": "lw",
          "t": "我爸爸从小就爱运动，现在他身体比我好多了。",
-         "vi": "Bố mình từ nhỏ đã thích vận động, bây giờ sức khỏe của bố còn tốt hơn mình nhiều.",
-         "au": "media/12/sk/76de96cdb9.mp3"
+         "vi": "Bố mình từ nhỏ đã thích vận động, bây giờ sức khỏe của bố còn tốt hơn mình nhiều."
         },
         {
          "s": "lw",
          "t": "他每天早上五点半起床，起得比我早。",
-         "vi": "Sáng nào bố cũng dậy lúc năm rưỡi, dậy sớm hơn mình.",
-         "au": "media/12/sk/231efe0ef1.mp3"
+         "vi": "Sáng nào bố cũng dậy lúc năm rưỡi, dậy sớm hơn mình."
         },
         {
          "s": "lw",
          "t": "我小时候，他经常让我跟他去外面跑步。",
-         "vi": "Hồi mình còn nhỏ, bố hay bảo mình cùng bố ra ngoài chạy bộ.",
-         "au": "media/12/sk/8c4b3bea1e.mp3"
+         "vi": "Hồi mình còn nhỏ, bố hay bảo mình cùng bố ra ngoài chạy bộ."
         },
         {
          "s": "lw",
          "t": "那时候我跑得很慢，他会等着我。",
-         "vi": "Khi đó mình chạy rất chậm, bố sẽ đợi mình.",
-         "au": "media/12/sk/56a913b2d2.mp3"
+         "vi": "Khi đó mình chạy rất chậm, bố sẽ đợi mình."
         },
         {
          "s": "lw",
          "t": "现在我跑得比他快，他也经常说：“你等等我！”",
-         "vi": "Bây giờ mình chạy nhanh hơn bố, bố cũng thường nói: “Con đợi bố với!”",
-         "au": "media/12/sk/afcb411161.mp3"
+         "vi": "Bây giờ mình chạy nhanh hơn bố, bố cũng thường nói: “Con đợi bố với!”"
         },
         {
          "s": "lw",
          "t": "爸爸的公司离家四站地铁，天晴的时候，他就走路去上班。",
-         "vi": "Công ty của bố cách nhà bốn trạm tàu điện ngầm, những hôm trời nắng bố đi bộ đi làm.",
-         "au": "media/12/sk/dc2d5dfdef.mp3"
+         "vi": "Công ty của bố cách nhà bốn trạm tàu điện ngầm, những hôm trời nắng bố đi bộ đi làm."
         }
-       ],
-       "au": "media/12/sk/d6408334ce3.mp3"
+       ]
       }
      ]
     },
@@ -1490,8 +1445,7 @@
        "tts": [
         {
          "s": "wf",
-         "t": "那个楼好高啊！",
-         "au": "media/12/sk/b2d9911ee7.mp3"
+         "t": "那个楼好高啊！"
         }
        ],
        "zh": "那个楼好高啊！",
@@ -1510,16 +1464,14 @@
         }
        ],
        "ans": 2,
-       "ex": "楼好高: tòa nhà cao quá.",
-       "au": "media/12/sk/b2d9911ee7.mp3"
+       "ex": "楼好高: tòa nhà cao quá."
       },
       {
        "type": "lpic",
        "tts": [
         {
          "s": "lw",
-         "t": "他正打电话呢。",
-         "au": "media/12/sk/4f683a14e3.mp3"
+         "t": "他正打电话呢。"
         }
        ],
        "zh": "他正打电话呢。",
@@ -1538,16 +1490,14 @@
         }
        ],
        "ans": 1,
-       "ex": "正打电话: đang gọi điện.",
-       "au": "media/12/sk/4f683a14e3.mp3"
+       "ex": "正打电话: đang gọi điện."
       },
       {
        "type": "lpic",
        "tts": [
         {
          "s": "bj",
-         "t": "跟李文一起跑步，我好高兴啊！",
-         "au": "media/12/sk/6dcfc40df9.mp3"
+         "t": "跟李文一起跑步，我好高兴啊！"
         }
        ],
        "zh": "跟李文一起跑步，我好高兴啊！",
@@ -1566,8 +1516,7 @@
         }
        ],
        "ans": 1,
-       "ex": "一起跑步: chạy bộ cùng nhau.",
-       "au": "media/12/sk/6dcfc40df9.mp3"
+       "ex": "一起跑步: chạy bộ cùng nhau."
       }
      ]
     },
@@ -1589,12 +1538,10 @@
        "tts": [
         {
          "s": "wx",
-         "t": "你有什么事情吗？",
-         "au": "media/12/sk/2516ea6762.mp3"
+         "t": "你有什么事情吗？"
         }
        ],
-       "al": "Nghe câu hỏi",
-       "au": "media/12/sk/2516ea6762.mp3"
+       "al": "Nghe câu hỏi"
       },
       {
        "type": "mcq",
@@ -1608,12 +1555,10 @@
        "tts": [
         {
          "s": "lw",
-         "t": "去你家要坐几站地铁？",
-         "au": "media/12/sk/6db74bdb74.mp3"
+         "t": "去你家要坐几站地铁？"
         }
        ],
-       "al": "Nghe câu hỏi",
-       "au": "media/12/sk/6db74bdb74.mp3"
+       "al": "Nghe câu hỏi"
       },
       {
        "type": "mcq",
@@ -1627,12 +1572,10 @@
        "tts": [
         {
          "s": "bj",
-         "t": "今天比昨天热吗？",
-         "au": "media/12/sk/084c970ef6.mp3"
+         "t": "今天比昨天热吗？"
         }
        ],
-       "al": "Nghe câu hỏi",
-       "au": "media/12/sk/084c970ef6.mp3"
+       "al": "Nghe câu hỏi"
       },
       {
        "type": "mcq",
@@ -1646,12 +1589,10 @@
        "tts": [
         {
          "s": "wf",
-         "t": "你什么时候开始学游泳的？",
-         "au": "media/12/sk/785c5bd501.mp3"
+         "t": "你什么时候开始学游泳的？"
         }
        ],
-       "al": "Nghe câu hỏi",
-       "au": "media/12/sk/785c5bd501.mp3"
+       "al": "Nghe câu hỏi"
       }
      ]
     },

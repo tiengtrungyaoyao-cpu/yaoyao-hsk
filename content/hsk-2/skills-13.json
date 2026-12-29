@@ -1,0 +1,1855 @@
+{
+ "lesson": "13",
+ "noPy": true,
+ "cast": {
+  "bj": {
+   "img": "content/hsk-2/media/13/av-baijiayue.webp",
+   "zh": "白家月",
+   "vi": "Bạch Gia Nguyệt",
+   "v": "F"
+  },
+  "tz": {
+   "img": "content/hsk-2/media/13/av-chentianzhong.webp",
+   "zh": "陈天中",
+   "vi": "Trần Thiên Trung",
+   "v": "M2"
+  },
+  "wf": {
+   "img": "content/hsk-2/media/13/av-wangyifei.webp",
+   "zh": "王一飞",
+   "vi": "Vương Nhất Phi",
+   "v": "F2"
+  },
+  "an": {
+   "img": "content/hsk-2/media/13/av-anni.webp",
+   "zh": "安妮",
+   "vi": "An Ni",
+   "v": "F2"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "vi": "YAOYAO",
+   "v": "F2"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "bj",
+    "tz",
+    "wf",
+    "an"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "希望",
+       "opts": [
+        "dạy",
+        "đang (đúng lúc)",
+        "như vậy, thế kia",
+        "hy vọng, mong muốn"
+       ],
+       "ans": 3,
+       "ex": "希望: hy vọng, mong muốn."
+      },
+      {
+       "type": "lw",
+       "w": "新年",
+       "opts": [
+        "động, cử động",
+        "năm mới",
+        "lên mạng",
+        "từ nhỏ"
+       ],
+       "ans": 1,
+       "ex": "新年: năm mới."
+      },
+      {
+       "type": "lw",
+       "w": "里面",
+       "opts": [
+        "khi, lúc",
+        "lúc nhỏ, hồi bé",
+        "bên ngoài",
+        "bên trong"
+       ],
+       "ans": 3,
+       "ex": "里面: bên trong."
+      },
+      {
+       "type": "lw",
+       "w": "可能",
+       "opts": [
+        "khi, lúc",
+        "tàu điện ngầm",
+        "có thể, có lẽ",
+        "hy vọng, mong muốn"
+       ],
+       "ans": 2,
+       "ex": "可能: có thể, có lẽ."
+      },
+      {
+       "type": "lw",
+       "w": "告诉",
+       "opts": [
+        "nói cho biết, kể",
+        "động, cử động",
+        "hy vọng, mong muốn",
+        "tòa nhà; tầng"
+       ],
+       "ans": 0,
+       "ex": "告诉: nói cho biết, kể."
+      },
+      {
+       "type": "lw",
+       "w": "上网",
+       "opts": [
+        "nét (chữ)",
+        "hy vọng, mong muốn",
+        "lên mạng",
+        "có thể, có lẽ"
+       ],
+       "ans": 2,
+       "ex": "上网: lên mạng."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "花",
+       "pic": {
+        "img": "media/13/h-hua.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "花: hoa."
+      },
+      {
+       "type": "ltf",
+       "w": "洗手间",
+       "pic": {
+        "img": "media/13/h-ban.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 洗手间 (nhà vệ sinh); ảnh là 班 (lớp)."
+      },
+      {
+       "type": "ltf",
+       "w": "教",
+       "pic": {
+        "img": "media/13/h-jiao.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "教: dạy."
+      },
+      {
+       "type": "ltf",
+       "w": "上网",
+       "pic": {
+        "img": "media/13/h-shangwang.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "上网: lên mạng."
+      },
+      {
+       "type": "ltf",
+       "w": "新年",
+       "pic": {
+        "img": "media/13/h-shangmian.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 新年 (năm mới); ảnh là 苹果."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "王老师在教我们写字。",
+         "au": "media/13/sk/aa2421f4d3.mp3"
+        }
+       ],
+       "zh": "王老师在教我们写字。",
+       "opts": [
+        {
+         "img": "media/13/h-jiao.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/13/h-ban.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/13/nhom-k2.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "教我们写字: dạy viết chữ.",
+       "au": "media/13/sk/aa2421f4d3.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "an",
+         "t": "桌子上面有很多苹果。",
+         "au": "media/13/sk/638b0303de.mp3"
+        }
+       ],
+       "zh": "桌子上面有很多苹果。",
+       "opts": [
+        {
+         "img": "media/13/h-hua.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/13/h-shangmian.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/13/h-limian.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "桌子上面: trên bàn.",
+       "au": "media/13/sk/638b0303de.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "tz",
+         "t": "我们一起高高兴兴地过新年。",
+         "au": "media/13/sk/bc88f28ae9.mp3"
+        }
+       ],
+       "zh": "我们一起高高兴兴地过新年。",
+       "opts": [
+        {
+         "img": "media/13/mt-2.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/13/mt-4.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/13/mt-1.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "过新年: đón năm mới.",
+       "au": "media/13/sk/bc88f28ae9.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "你哥哥比你大几岁？",
+         "au": "media/13/sk/122c3b748f.mp3"
+        },
+        {
+         "s": "tz",
+         "t": "大四岁，他今年二十四岁。",
+         "au": "media/13/sk/c797fc7791.mp3"
+        }
+       ],
+       "opts": [
+        "陈天中二十岁。",
+        "哥哥二十岁。",
+        "陈天中二十四岁。"
+       ],
+       "ans": 0,
+       "ex": "哥哥二十四岁, 大四岁 → 二十岁.",
+       "au": "media/13/sk/d8a5296ea57.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "an",
+         "t": "你这件衣服真好看，贵吗？",
+         "au": "media/13/sk/c576992693.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "不贵，是我上网买的。",
+         "au": "media/13/sk/3354449a3d.mp3"
+        }
+       ],
+       "opts": [
+        "衣服是朋友送的。",
+        "衣服很贵。",
+        "衣服是在网上买的。"
+       ],
+       "ans": 2,
+       "ex": "我上网买的.",
+       "au": "media/13/sk/d9f3cdf009c.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "tz",
+         "t": "安妮去哪儿了？",
+         "au": "media/13/sk/77864b03af.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "她可能去洗手间了，你等一下吧。",
+         "au": "media/13/sk/a399ae4c71.mp3"
+        }
+       ],
+       "opts": [
+        "安妮在教室里面。",
+        "安妮回家了。",
+        "安妮可能在洗手间。"
+       ],
+       "ans": 2,
+       "ex": "可能去洗手间了.",
+       "au": "media/13/sk/d5420e0c169.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "你们班现在有多少学生？",
+         "au": "media/13/sk/35776cd783.mp3"
+        },
+        {
+         "s": "an",
+         "t": "有十二个，比以前多了三个。",
+         "au": "media/13/sk/3ea3aca07f.mp3"
+        }
+       ],
+       "opts": [
+        "他们班有十五个学生。",
+        "他们班有十二个学生。",
+        "他们班有三个学生。"
+       ],
+       "ans": 1,
+       "ex": "有十二个.",
+       "au": "media/13/sk/d43d571263f.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "新年",
+        "教",
+        "可能",
+        "希望",
+        "里面"
+       ],
+       "tts": [
+        {
+         "s": "bj",
+         "t": "天中，新年就要到了，你想送给老师什么？",
+         "gap": "新年",
+         "au": "media/13/sk/93d018ac0a.mp3"
+        },
+        {
+         "s": "tz",
+         "t": "我想送花。老师教我们一年了，她很累。",
+         "gap": "教",
+         "au": "media/13/sk/1da94c9697.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "好啊，花店里面人多吗？",
+         "gap": "里面",
+         "au": "media/13/sk/3b93ad0a6c.mp3"
+        },
+        {
+         "s": "tz",
+         "t": "可能很多，我们早点儿去吧。",
+         "gap": "可能",
+         "au": "media/13/sk/fb1d529b64.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "好，希望还有漂亮的花。",
+         "gap": "希望",
+         "au": "media/13/sk/aa0796f2b4.mp3"
+        }
+       ],
+       "ex": {
+        "新年": "năm mới",
+        "教": "dạy",
+        "里面": "bên trong",
+        "可能": "có thể, có lẽ",
+        "希望": "hy vọng, mong muốn"
+       },
+       "au": "media/13/sk/d157ee11e21.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "bj",
+    "tz",
+    "wf",
+    "an"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "时间过得真快啊！新年就要到了。",
+       "vi": "Thời gian trôi nhanh thật đấy! Sắp đến năm mới rồi.",
+       "au": "media/13/k1-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "是啊，她教得很好。因为她，我们都非常爱上中文课。",
+       "vi": "Đúng vậy, cô dạy rất hay. Nhờ có cô mà chúng ta đều rất yêu giờ tiếng Trung.",
+       "au": "media/13/k1-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "王老师喜欢花，就送给她花吧。",
+       "vi": "Cô Vương thích hoa, cứ tặng hoa cho cô đi.",
+       "au": "media/13/k1-5.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "王老师，今天的词比昨天多了十个。",
+       "vi": "Cô Vương ơi, từ mới hôm nay nhiều hơn hôm qua mười từ ạ.",
+       "au": "media/13/k2-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "“日”比“口”多一笔，写“口”就是“问题”的“问”了。",
+       "vi": "Chữ “日” nhiều hơn chữ “口” một nét, viết “口” thì thành chữ “问” trong “问题” rồi ạ.",
+       "au": "media/13/k2-6.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "比我们一起买的那个本子贵一点儿。",
+       "vi": "Đắt hơn cuốn mà chúng ta cùng đi mua một chút.",
+       "au": "media/13/k3-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "好，那样我们就都有新年礼物了！",
+       "vi": "Được, như vậy là chúng mình đều có quà năm mới rồi!",
+       "au": "media/13/k3-8.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình.",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "谁教你们汉语？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "谁教你们汉语？",
+         "au": "media/13/sk/ac6d86f283.mp3"
+        }
+       ],
+       "model": "王老师教我们汉语。",
+       "prefix": [
+        "老师",
+        "教我们",
+        "老师教"
+       ],
+       "acc": [
+        "王老师教我们汉语",
+        "老师",
+        "教我们"
+       ],
+       "ex": "……老师教我们汉语。",
+       "au": "media/13/sk/ac6d86f283.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你们班有多少个学生？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你们班有多少个学生？",
+         "au": "media/13/sk/0836602f4f.mp3"
+        }
+       ],
+       "model": "我们班有十个学生。",
+       "prefix": [
+        "我们班有",
+        "有",
+        "班有"
+       ],
+       "acc": [
+        "我们班有十个学生",
+        "我们班有",
+        "有"
+       ],
+       "ex": "我们班有……个学生。",
+       "au": "media/13/sk/0836602f4f.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你比你的朋友大吗？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你比你的朋友大吗？",
+         "au": "media/13/sk/c5cffb17ee.mp3"
+        }
+       ],
+       "model": "我比他大一岁。",
+       "prefix": [
+        "我比",
+        "他比",
+        "她比",
+        "我们",
+        "朋友比",
+        "我没有"
+       ],
+       "acc": [
+        "我比他大一岁",
+        "我比",
+        "他比"
+       ],
+       "ex": "我比他大……岁。",
+       "au": "media/13/sk/c5cffb17ee.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你经常上网做什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你经常上网做什么？",
+         "au": "media/13/sk/72e22b4fdb.mp3"
+        }
+       ],
+       "model": "我经常上网看电影。",
+       "prefix": [
+        "我经常上网",
+        "上网",
+        "我上网",
+        "看电影",
+        "听歌",
+        "在网上"
+       ],
+       "acc": [
+        "我经常上网看电影",
+        "我经常上网",
+        "上网"
+       ],
+       "ex": "我上网……。",
+       "au": "media/13/sk/72e22b4fdb.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "新年你想送给妈妈什么礼物？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "新年你想送给妈妈什么礼物？",
+         "au": "media/13/sk/323c0460db.mp3"
+        }
+       ],
+       "model": "我想送给妈妈花。",
+       "prefix": [
+        "我想送给",
+        "送给妈妈",
+        "我想送",
+        "我送给"
+       ],
+       "acc": [
+        "我想送给妈妈花",
+        "我想送给",
+        "送给妈妈"
+       ],
+       "ex": "我想送给妈妈……。",
+       "au": "media/13/sk/323c0460db.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/13/mt-1.webp",
+        "alt": ""
+       },
+       "model": "老师教我们写汉字。",
+       "keys": [
+        [
+         "老师"
+        ],
+        [
+         "教",
+         "写"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "老师教我们写汉字。",
+         "au": "media/13/sk/11e475f672.mp3"
+        }
+       ],
+       "au": "media/13/sk/11e475f672.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/13/h-shangmian.webp",
+        "alt": ""
+       },
+       "model": "桌子上面有很多苹果。",
+       "keys": [
+        [
+         "苹果"
+        ],
+        [
+         "上"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "桌子上面有很多苹果。",
+         "au": "media/13/sk/638b0303de.mp3"
+        }
+       ],
+       "au": "media/13/sk/638b0303de.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "an"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "教",
+        "穿",
+        "万",
+        "票"
+       ],
+       "ans": 0,
+       "ex": "jiāo = 教.",
+       "q": "Chữ Hán của: jiāo"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "走",
+        "远",
+        "笔",
+        "但"
+       ],
+       "ans": 2,
+       "ex": "bǐ = 笔.",
+       "q": "Chữ Hán của: bǐ"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "上面",
+        "新年",
+        "回来",
+        "进去"
+       ],
+       "ans": 1,
+       "ex": "xīnnián = 新年.",
+       "q": "Chữ Hán của: xīnnián"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "别",
+        "更",
+        "让",
+        "班"
+       ],
+       "ans": 3,
+       "ex": "bān = 班.",
+       "q": "Chữ Hán của: bān"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "gǎosu",
+        "gàosu",
+        "gáosu",
+        "gāosu"
+       ],
+       "ans": 1,
+       "ex": "告诉: gàosu.",
+       "q": "Phiên âm của 告诉",
+       "zh": "告诉",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "kěněng",
+        "kēnèng",
+        "kéněng",
+        "kěnéng"
+       ],
+       "ans": 3,
+       "ex": "可能: kěnéng.",
+       "q": "Phiên âm của 可能",
+       "zh": "可能",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "límiǎn",
+        "límiān",
+        "lǐmiàn",
+        "lǐmiān"
+       ],
+       "ans": 2,
+       "ex": "里面: lǐmiàn.",
+       "q": "Phiên âm của 里面",
+       "zh": "里面",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Nghe mẫu rồi tự đọc từng câu; bật nghĩa khi cần.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "新年礼物",
+       "lines": [
+        {
+         "s": "an",
+         "t": "新年就要到了，我想送给朋友们新年礼物。",
+         "vi": "Sắp đến năm mới, mình muốn tặng quà cho các bạn.",
+         "au": "media/13/sk/b78247d23f.mp3"
+        },
+        {
+         "s": "an",
+         "t": "家月爱写字，我送给她一个漂亮的本子。",
+         "vi": "Gia Nguyệt thích viết chữ, mình tặng bạn ấy một cuốn vở đẹp.",
+         "au": "media/13/sk/2f10da51da.mp3"
+        },
+        {
+         "s": "an",
+         "t": "天中爱喝茶，我送给他一个杯子，比本子贵十块钱。",
+         "vi": "Thiên Trung thích uống trà, mình tặng cậu ấy một chiếc cốc, đắt hơn cuốn vở mười tệ.",
+         "au": "media/13/sk/4644df4351.mp3"
+        },
+        {
+         "s": "an",
+         "t": "这些礼物都是我上网买的，比商店便宜一些。",
+         "vi": "Những món quà này mình đều mua trên mạng, rẻ hơn ở cửa hàng một chút.",
+         "au": "media/13/sk/12e6ae9a20.mp3"
+        },
+        {
+         "s": "an",
+         "t": "昨天，家月告诉我，她也给我准备了一个礼物。",
+         "vi": "Hôm qua Gia Nguyệt nói với mình bạn ấy cũng chuẩn bị quà cho mình.",
+         "au": "media/13/sk/4ebab3fae3.mp3"
+        },
+        {
+         "s": "an",
+         "t": "是什么呢？我好想知道啊！",
+         "vi": "Là gì nhỉ? Mình muốn biết quá!",
+         "au": "media/13/sk/6866356fbc.mp3"
+        }
+       ],
+       "au": "media/13/sk/dfa10ed5488.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "安妮送给家月一个本子。",
+       "ans": true,
+       "ex": "我送给她一个漂亮的本子."
+      },
+      {
+       "type": "rtf",
+       "zh": "本子比杯子贵。",
+       "ans": false,
+       "ex": "杯子比本子贵十块钱."
+      },
+      {
+       "type": "rtf",
+       "zh": "礼物是在商店买的。",
+       "ans": false,
+       "ex": "都是我上网买的."
+      },
+      {
+       "type": "rtf",
+       "zh": "家月也给安妮准备了礼物。",
+       "ans": true,
+       "ex": "她也给我准备了一个礼物."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc đoạn văn, trả lời câu hỏi (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "天中喜欢喝什么？",
+       "model": "他喜欢喝茶。",
+       "keys": [
+        [
+         "茶"
+        ]
+       ],
+       "ex": "他喜欢喝茶。"
+      },
+      {
+       "type": "rq",
+       "zh": "杯子比本子贵多少？",
+       "model": "贵十块钱。",
+       "keys": [
+        [
+         "十",
+         "10"
+        ]
+       ],
+       "ex": "贵十块钱。"
+      },
+      {
+       "type": "rq",
+       "zh": "网上的东西贵还是商店的东西贵？",
+       "model": "商店的贵一些。",
+       "keys": [
+        [
+         "商店"
+        ]
+       ],
+       "ex": "商店的贵一些。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "洗手间在哪儿？",
+         "在教室旁边。"
+        ],
+        [
+         "你哥哥比你大几岁？",
+         "大两岁。"
+        ],
+        [
+         "谁教你开车的？",
+         "爸爸教我的。"
+        ],
+        [
+         "他怎么还没来？",
+         "可能在路上吧。"
+        ]
+       ],
+       "ex": "哪儿 → 旁边; 大几岁 → 两岁; 谁教 → 爸爸; 怎么没来 → 可能在路上."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "教",
+       "vi": "dạy"
+      },
+      {
+       "type": "stroke",
+       "ch": "花",
+       "vi": "hoa"
+      },
+      {
+       "type": "stroke",
+       "ch": "望",
+       "vi": "mong (希望)"
+      },
+      {
+       "type": "stroke",
+       "ch": "间",
+       "vi": "gian, phòng"
+      },
+      {
+       "type": "stroke",
+       "ch": "网",
+       "vi": "mạng"
+      },
+      {
+       "type": "stroke",
+       "ch": "班",
+       "vi": "lớp"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "花",
+        "我",
+        "一些",
+        "送给妈妈"
+       ],
+       "ans": "我送给妈妈一些花",
+       "ex": "Trật tự đúng: 我送给妈妈一些花。",
+       "as": "我送给妈妈一些花。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "这件衣服",
+        "一点儿",
+        "贵",
+        "比那件"
+       ],
+       "ans": "这件衣服比那件贵一点儿",
+       "ex": "Trật tự đúng: 这件衣服比那件贵一点儿。",
+       "as": "这件衣服比那件贵一点儿。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "三岁",
+        "哥哥",
+        "比我",
+        "大"
+       ],
+       "ans": "哥哥比我大三岁",
+       "ex": "Trật tự đúng: 哥哥比我大三岁。",
+       "as": "哥哥比我大三岁。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "去",
+        "可能",
+        "洗手间",
+        "他",
+        "了"
+       ],
+       "ans": "他可能去洗手间了",
+       "ex": "Trật tự đúng: 他可能去洗手间了。",
+       "as": "他可能去洗手间了。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "老师",
+        "没有课",
+        "告诉我们",
+        "明天"
+       ],
+       "ans": "老师告诉我们明天没有课",
+       "ex": "Trật tự đúng: 老师告诉我们明天没有课。",
+       "as": "老师告诉我们明天没有课。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Cô Vương dạy chúng tôi tiếng Trung.",
+       "model": "王老师教我们中文。",
+       "keys": [
+        [
+         "王老师"
+        ],
+        [
+         "教我们"
+        ],
+        [
+         "中文",
+         "汉语"
+        ]
+       ],
+       "ex": "Câu mẫu: 王老师教我们中文。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi tặng bạn ấy một cuốn sách.",
+       "model": "我送给他一本书。",
+       "keys": [
+        [
+         "送给"
+        ],
+        [
+         "一本书",
+         "一本"
+        ]
+       ],
+       "ex": "送给 + người + vật"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Chị lớn hơn tôi hai tuổi.",
+       "model": "姐姐比我大两岁。",
+       "keys": [
+        [
+         "姐姐比我"
+        ],
+        [
+         "大"
+        ],
+        [
+         "两岁",
+         "2岁"
+        ]
+       ],
+       "ex": "两岁, không nói 二岁",
+       "forbid": [
+        "二岁"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi hy vọng ngày mai là ngày nắng.",
+       "model": "我希望明天是晴天。",
+       "keys": [
+        [
+         "希望"
+        ],
+        [
+         "明天"
+        ],
+        [
+         "晴"
+        ]
+       ],
+       "ex": "Câu mẫu: 我希望明天是晴天。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn tranh, viết câu",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “里面” hoặc “洗手间”.",
+       "model": "洗手间里面没有人。",
+       "keys": [
+        [
+         "洗手间",
+         "里面"
+        ]
+       ],
+       "ex": "Câu mẫu: 洗手间里面没有人。",
+       "pic": {
+        "img": "media/13/h-xishoujian.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, so sánh anh và em.",
+       "model": "哥哥比弟弟高多了。",
+       "keys": [
+        [
+         "比"
+        ],
+        [
+         "高",
+         "大"
+        ]
+       ],
+       "ex": "Câu mẫu: 哥哥比弟弟高多了。",
+       "pic": {
+        "img": "media/13/mt-2.webp",
+        "alt": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
+  "on-co": {
+   "cast": [
+    "bj",
+    "tz",
+    "wf",
+    "an"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ôn Bài 11–12: nghe từ, chọn nghĩa",
+     "k": "Từ vựng Bài 11–12",
+     "go": "Cẩm Nang Bài 11–12",
+     "items": [
+      {
+       "type": "lw",
+       "w": "事情",
+       "opts": [
+        "sự việc, việc",
+        "chậm",
+        "tàu điện ngầm",
+        "rất, thật là"
+       ],
+       "ans": 0,
+       "ex": "事情: sự việc, việc.",
+       "au": "media/12/w-shiqing.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "外面",
+       "opts": [
+        "hoa",
+        "nắng, tạnh ráo",
+        "bên ngoài",
+        "thuốc"
+       ],
+       "ans": 2,
+       "ex": "外面: bên ngoài.",
+       "au": "media/12/w-waimian.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "小时候",
+       "opts": [
+        "lúc nhỏ, hồi bé",
+        "hoa",
+        "đầu",
+        "dạy"
+       ],
+       "ans": 0,
+       "ex": "小时候: lúc nhỏ, hồi bé.",
+       "au": "media/12/w-xiaoshihou.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "站",
+       "opts": [
+        "hy vọng, mong muốn",
+        "lớp",
+        "hoa",
+        "trạm, bến"
+       ],
+       "ans": 3,
+       "ex": "站: trạm, bến.",
+       "au": "media/12/w-zhan.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "地铁",
+       "opts": [
+        "thường xuyên",
+        "tàu điện ngầm",
+        "nhà vệ sinh",
+        "nắng, tạnh ráo"
+       ],
+       "ans": 1,
+       "ex": "地铁: tàu điện ngầm.",
+       "au": "media/12/w-ditie.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ôn ngữ pháp các bài trước",
+     "k": "Ngữ pháp bài cũ",
+     "go": "Cẩm Nang các bài trước",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "很热",
+        "热",
+        "最热"
+       ],
+       "ans": 1,
+       "ex": "Bài 12: A 比 B + Adj + 多了.",
+       "zh": "今天比昨天＿＿多了。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "着",
+        "得",
+        "过"
+       ],
+       "ans": 1,
+       "ex": "Bài 12: 比 + B + V + 得.",
+       "zh": "妈妈比我起＿＿早。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "正",
+        "最",
+        "好"
+       ],
+       "ans": 0,
+       "ex": "Bài 12: 正 + V + 着.",
+       "zh": "外面＿＿下着雨呢。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "过",
+        "得",
+        "着"
+       ],
+       "ans": 2,
+       "ex": "Bài 11: 没 + V + 着.",
+       "zh": "门没开＿＿，进来吧。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ôn Bài 13: ngữ pháp",
+     "k": "Ngữ pháp Bài 13",
+     "go": "Cẩm Nang Bài 13",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "有点儿",
+        "很",
+        "两岁"
+       ],
+       "ans": 2,
+       "ex": "Adj + số lượng.",
+       "zh": "我比弟弟大＿＿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "到",
+        "给",
+        "过"
+       ],
+       "ans": 1,
+       "ex": "送给 + người + vật.",
+       "zh": "他送＿＿我一个本子。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "这个比那个便宜一点儿。",
+        "这个比那个有点儿便宜。",
+        "这个比那个一点儿便宜。"
+       ],
+       "ans": 0,
+       "ex": "Adj + 一点儿.",
+       "q": "Câu nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "他告诉我一件事情。",
+        "他告诉给我一件事情。",
+        "他一件事情告诉我。"
+       ],
+       "ans": 0,
+       "ex": "告诉 + người + việc.",
+       "q": "Câu nào đúng?"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối bài cũ với bài mới",
+     "k": "Hỏi – đáp",
+     "go": "Giảng Đường Bài 13",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "外面好冷啊！",
+         "是啊，比昨天冷多了。"
+        ],
+        [
+         "你怎么来学校的？",
+         "坐地铁来的，坐了三站。"
+        ],
+        [
+         "你找我有什么事情？",
+         "我想告诉你，明天没有课。"
+        ],
+        [
+         "你从小就喜欢花吗？",
+         "对，妈妈有一家花店。"
+        ]
+       ],
+       "ex": "好冷 → 冷多了; 怎么来 → 坐地铁; 什么事情 → 告诉你; 喜欢花 → 花店."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "这里",
+        "多了",
+        "冷",
+        "比北京"
+       ],
+       "ans": "这里比北京冷多了",
+       "ex": "Trật tự đúng: 这里比北京冷多了。",
+       "as": "这里比北京冷多了。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "他",
+        "我们班",
+        "最快",
+        "跑得"
+       ],
+       "ans": "我们班他跑得最快",
+       "ex": "Trật tự đúng: 我们班他跑得最快。",
+       "as": "我们班他跑得最快。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "姐姐",
+        "买东西",
+        "上网",
+        "正在"
+       ],
+       "ans": "姐姐正在上网买东西",
+       "ex": "Trật tự đúng: 姐姐正在上网买东西。",
+       "as": "姐姐正在上网买东西。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "早起",
+        "比我",
+        "妈妈",
+        "半个小时"
+       ],
+       "ans": "妈妈比我早起半个小时",
+       "ex": "Trật tự đúng: 妈妈比我早起半个小时。",
+       "as": "妈妈比我早起半个小时。"
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "bj",
+    "tz",
+    "wf",
+    "an"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "花",
+       "pic": {
+        "img": "media/13/h-hua.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "花: hoa."
+      },
+      {
+       "type": "ltf",
+       "w": "上网",
+       "pic": {
+        "img": "media/13/h-gaosu.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 上网 (lên mạng); ảnh là 告诉 (nói cho biết, kể)."
+      },
+      {
+       "type": "ltf",
+       "w": "希望",
+       "pic": {
+        "img": "media/13/h-xiwang.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "希望: hy vọng, mong muốn."
+      },
+      {
+       "type": "ltf",
+       "w": "里面",
+       "pic": {
+        "img": "media/13/h-shangmian.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 里面 (bên trong); ảnh là 上面 (phía trên, bên trên)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "an",
+         "t": "我送给你一个漂亮的本子。",
+         "au": "media/13/sk/9dcd27a639.mp3"
+        }
+       ],
+       "zh": "我送给你一个漂亮的本子。",
+       "opts": [
+        {
+         "img": "media/13/nhom-k1.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/13/nhom-k4.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/13/nhom-k3.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "本子: quyển vở.",
+       "au": "media/13/sk/9dcd27a639.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "她经常上网跟朋友说话。",
+         "au": "media/13/sk/f3003aa915.mp3"
+        }
+       ],
+       "zh": "她经常上网跟朋友说话。",
+       "opts": [
+        {
+         "img": "media/13/h-xiwang.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/13/h-shangwang.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/13/h-gaosu.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "上网: lên mạng.",
+       "au": "media/13/sk/f3003aa915.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "tz",
+         "t": "妈妈教孩子做饭。",
+         "au": "media/13/sk/39533f35ef.mp3"
+        }
+       ],
+       "zh": "妈妈教孩子做饭。",
+       "opts": [
+        {
+         "img": "media/13/h-bi.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/13/h-jiao.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/13/h-limian.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "教孩子做饭: dạy con nấu ăn.",
+       "au": "media/13/sk/39533f35ef.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu hỏi, chọn câu trả lời",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "学会了。",
+        "在学校。",
+        "学汉语。"
+       ],
+       "ans": 0,
+       "ex": "学会了吗 → 学会了。",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "你们都学会了吗？",
+         "au": "media/13/sk/7e00a4db01.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/13/sk/7e00a4db01.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "三点。",
+        "三个。",
+        "三岁。"
+       ],
+       "ans": 2,
+       "ex": "几岁 → 三岁。",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "你比她大几岁？",
+         "au": "media/13/sk/066321a79f.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/13/sk/066321a79f.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "在花店买的。",
+        "很漂亮。",
+        "送给老师的。"
+       ],
+       "ans": 2,
+       "ex": "送给谁 → 老师。",
+       "tts": [
+        {
+         "s": "tz",
+         "t": "这些花是送给谁的？",
+         "au": "media/13/sk/b68754bc31.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/13/sk/b68754bc31.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "两个班。",
+        "二班。",
+        "上班。"
+       ],
+       "ans": 1,
+       "ex": "哪个班 → 二班。",
+       "tts": [
+        {
+         "s": "an",
+         "t": "你在哪个班？",
+         "au": "media/13/sk/a5c0ca9eb2.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/13/sk/a5c0ca9eb2.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "洗手间",
+        "新年",
+        "上面"
+       ],
+       "ans": 0,
+       "ex": "洗手间: nhà vệ sinh.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/13/h-xishoujian.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "教",
+        "花",
+        "笔"
+       ],
+       "ans": 0,
+       "ex": "教: dạy.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/13/h-jiao.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "告诉",
+        "上网",
+        "希望"
+       ],
+       "ans": 2,
+       "ex": "希望: hy vọng, mong muốn.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/13/h-xiwang.webp",
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "可能",
+        "里面",
+        "那样"
+       ],
+       "ans": 1,
+       "ex": "书包里面有两个本子。",
+       "zh": "书包＿＿有两个本子。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "教",
+        "希望",
+        "告诉"
+       ],
+       "ans": 1,
+       "ex": "我希望你能来我家过新年。",
+       "zh": "我＿＿你能来我家过新年。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "那样",
+        "那么",
+        "可能"
+       ],
+       "ans": 0,
+       "ex": "我也想要一个那样的杯子。",
+       "zh": "我也想要一个＿＿的杯子。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "笔",
+        "花",
+        "班"
+       ],
+       "ans": 2,
+       "ex": "他是我们班最高的学生。",
+       "zh": "他是我们＿＿最高的学生。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "新年快乐！这是送给你的。",
+         "谢谢！我可以打开看看吗？"
+        ],
+        [
+         "这两条裤子哪条便宜？",
+         "黑色的便宜一点儿。"
+        ],
+        [
+         "你上网做什么呢？",
+         "我在看一个中国电影。"
+        ],
+        [
+         "“日”和“口”哪个多一笔？",
+         "“日”多一笔。"
+        ]
+       ],
+       "ex": "送给你的 → 谢谢; 哪条便宜 → 黑色的; 上网 → 看电影; 多一笔 → 日."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "note": "Sắp xếp thẻ thành câu; gõ chữ Hán.",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "比我",
+        "小",
+        "弟弟",
+        "两岁"
+       ],
+       "ans": "弟弟比我小两岁",
+       "ex": "Trật tự đúng: 弟弟比我小两岁。",
+       "as": "弟弟比我小两岁。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "很多",
+        "我们",
+        "送给老师",
+        "花"
+       ],
+       "ans": "我们送给老师很多花",
+       "ex": "Trật tự đúng: 我们送给老师很多花。",
+       "as": "我们送给老师很多花。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Cái này đắt hơn cái kia một chút.",
+       "model": "这个比那个贵一点儿。",
+       "keys": [
+        [
+         "比"
+        ],
+        [
+         "贵"
+        ],
+        [
+         "一点",
+         "一些"
+        ]
+       ],
+       "ex": "Câu mẫu: 这个比那个贵一点儿。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Anh ấy có lẽ đang ngủ.",
+       "model": "他可能在睡觉。",
+       "keys": [
+        [
+         "可能"
+        ],
+        [
+         "睡觉"
+        ]
+       ],
+       "ex": "Câu mẫu: 他可能在睡觉。"
+      },
+      {
+       "type": "rq",
+       "zh": "新年你想送给谁礼物？送什么？",
+       "model": "我想送给妈妈花，因为她喜欢花。",
+       "keys": [
+        [
+         "送"
+        ]
+       ],
+       "ex": "Trả lời theo ý em: 我想送给……。"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

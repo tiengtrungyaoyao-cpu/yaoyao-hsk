@@ -423,9 +423,10 @@ def choice_slide(title, label, ins, items, grammar=False, opt_w=None, below=Fals
     s = base(title, 'sc', tabs=False)
     instr(s, label, ins)
     n = len(items); top = 28.5; step = min(11.5 if not below else 21.0, (93.0 - top) / n); sz = 32.0 if n <= 5 else 29.0
+    them = 0.0
     for k, (q, opts, ok, fill) in enumerate(items):
         fills = fill if isinstance(fill, list) else None
-        y = top + k * step
+        y = top + k * step + them
         s['els'].append(T(5.0, y, 5.0, 9.0, f'{k + 1}.', sz, GOLD, 'Calibri', n='Số'))
         ids = []
         parts = q.split('___')
@@ -442,9 +443,12 @@ def choice_slide(title, label, ins, items, grammar=False, opt_w=None, below=Fals
                 xa += bw
         ow = opt_w or max(X(tw(o, 26.0) + 30) for o in opts)
         ox = 95.5 - len(opts) * (ow + 1.5)
+        doc_ = below and len(opts) * (ow + 4.0) > 88   # lựa chọn dài: xếp dọc
         if below: ox = 10.0; y = y + 9.5
+        if doc_: them += 9.0 * (len(opts) - 1)
         for j, o in enumerate(opts):
             xo = ox + j * (ow + 1.5 if not below else ow + 4.0)
+            if doc_: xo = ox; y += 9.0 * (j > 0)
             s['els'] += [BOX(xo, y + 0.6, ow, 7.8, CREAM, GOLD, 0.5, n='Lựa chọn'), T(xo, y + 0.6, ow, 7.8, [[run(o, 26.0, INK, 'KaiTi')]], al='ctr', wrap=False)]
             if j == ok:
                 c = {'id': nid('c'), 'n': 'Khoanh đáp án', 'x': xo - 0.8, 'y': y - 0.6, 'w': ow + 1.6, 'h': 10.2, 'g': 'ellipse', 'ln': {'c': RED, 'w': 0.4, 'd': None}, 'hid': 1}
