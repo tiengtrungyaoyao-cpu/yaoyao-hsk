@@ -1,0 +1,1190 @@
+{
+ "lesson": "x4",
+ "title": "学习小结四 · Tổng kết 4 · Bài 10–12",
+ "giangDuong": {
+  "source": "tổng hợp Bài 10–12",
+  "slides": "slides-x4.json"
+ },
+ "vocab": [
+  {
+   "h": "开学",
+   "p": "kāi xué",
+   "m": "khai giảng",
+   "a": "media/10/w-kaixue.mp3"
+  },
+  {
+   "h": "门",
+   "p": "mén",
+   "m": "cửa",
+   "a": "media/10/w-men.mp3"
+  },
+  {
+   "h": "后面",
+   "p": "hòumiàn",
+   "m": "phía sau, đằng sau",
+   "a": "media/10/w-houmian.mp3"
+  },
+  {
+   "h": "笔",
+   "p": "bǐ",
+   "m": "bút, viết",
+   "a": "media/10/w-bi.mp3"
+  },
+  {
+   "h": "帮",
+   "p": "bāng",
+   "m": "giúp, giúp đỡ",
+   "a": "media/10/w-bang.mp3"
+  },
+  {
+   "h": "考试",
+   "p": "kǎoshì",
+   "m": "thi, kiểm tra; kỳ thi",
+   "a": "media/10/w-kaoshi.mp3"
+  },
+  {
+   "h": "词",
+   "p": "cí",
+   "m": "từ",
+   "a": "media/10/w-ci.mp3"
+  },
+  {
+   "h": "本子",
+   "p": "běnzi",
+   "m": "vở, tập ghi chép",
+   "a": "media/10/w-benzi.mp3"
+  },
+  {
+   "h": "错",
+   "p": "cuò",
+   "m": "sai, nhầm",
+   "a": "media/10/w-cuo.mp3"
+  },
+  {
+   "h": "题",
+   "p": "tí",
+   "m": "câu hỏi, đề bài",
+   "a": "media/10/w-ti.mp3"
+  },
+  {
+   "h": "还是",
+   "p": "háishi",
+   "m": "hay, hay là (câu hỏi)",
+   "a": "media/10/w-haishi.mp3"
+  },
+  {
+   "h": "考",
+   "p": "kǎo",
+   "m": "thi, kiểm tra",
+   "a": "media/10/w-kao.mp3"
+  },
+  {
+   "h": "快要",
+   "p": "kuàiyào",
+   "m": "sắp",
+   "a": "media/10/w-kuaiyao.mp3"
+  },
+  {
+   "h": "笑",
+   "p": "xiào",
+   "m": "cười",
+   "a": "media/10/w-xiao.mp3"
+  },
+  {
+   "h": "头",
+   "p": "tóu",
+   "m": "đầu",
+   "a": "media/11/w-tou.mp3"
+  },
+  {
+   "h": "疼",
+   "p": "téng",
+   "m": "đau, nhức",
+   "a": "media/11/w-teng.mp3"
+  },
+  {
+   "h": "经常",
+   "p": "jīngcháng",
+   "m": "thường xuyên",
+   "a": "media/11/w-jingchang.mp3"
+  },
+  {
+   "h": "动",
+   "p": "dòng",
+   "m": "động, cử động",
+   "a": "media/11/w-dong.mp3"
+  },
+  {
+   "h": "着",
+   "p": "zhe",
+   "m": "đang… (tiếp diễn)",
+   "a": "media/11/w-zhe.mp3"
+  },
+  {
+   "h": "路上",
+   "p": "lùshang",
+   "m": "trên đường",
+   "a": "media/11/w-lushang.mp3"
+  },
+  {
+   "h": "慢",
+   "p": "màn",
+   "m": "chậm",
+   "a": "media/11/w-man.mp3"
+  },
+  {
+   "h": "进",
+   "p": "jìn",
+   "m": "vào",
+   "a": "media/11/w-jin.mp3"
+  },
+  {
+   "h": "药",
+   "p": "yào",
+   "m": "thuốc",
+   "a": "media/11/w-yao.mp3"
+  },
+  {
+   "h": "身体",
+   "p": "shēntǐ",
+   "m": "cơ thể, sức khỏe",
+   "a": "media/11/w-shenti.mp3"
+  },
+  {
+   "h": "时",
+   "p": "shí",
+   "m": "khi, lúc",
+   "a": "media/11/w-shi.mp3"
+  },
+  {
+   "h": "最",
+   "p": "zuì",
+   "m": "nhất",
+   "a": "media/11/w-zui.mp3"
+  },
+  {
+   "h": "药店",
+   "p": "yàodiàn",
+   "m": "hiệu thuốc, nhà thuốc",
+   "a": "media/11/w-yaodian.mp3"
+  },
+  {
+   "h": "事情",
+   "p": "shìqing",
+   "m": "sự việc, việc",
+   "a": "media/12/w-shiqing.mp3"
+  },
+  {
+   "h": "晴",
+   "p": "qíng",
+   "m": "nắng, tạnh ráo",
+   "a": "media/12/w-qing.mp3"
+  },
+  {
+   "h": "正",
+   "p": "zhèng",
+   "m": "đang (đúng lúc)",
+   "a": "media/12/w-zheng.mp3"
+  },
+  {
+   "h": "外面",
+   "p": "wàimiàn",
+   "m": "bên ngoài",
+   "a": "media/12/w-waimian.mp3"
+  },
+  {
+   "h": "阴",
+   "p": "yīn",
+   "m": "âm u, râm",
+   "a": "media/12/w-yin.mp3"
+  },
+  {
+   "h": "从小",
+   "p": "cóngxiǎo",
+   "m": "từ nhỏ",
+   "a": "media/12/w-congxiao.mp3"
+  },
+  {
+   "h": "地铁",
+   "p": "dìtiě",
+   "m": "tàu điện ngầm",
+   "a": "media/12/w-ditie.mp3"
+  },
+  {
+   "h": "楼",
+   "p": "lóu",
+   "m": "tòa nhà; tầng",
+   "a": "media/12/w-lou.mp3"
+  },
+  {
+   "h": "站",
+   "p": "zhàn",
+   "m": "trạm, bến",
+   "a": "media/12/w-zhan.mp3"
+  },
+  {
+   "h": "小时候",
+   "p": "xiǎoshíhou",
+   "m": "lúc nhỏ, hồi bé",
+   "a": "media/12/w-xiaoshihou.mp3"
+  },
+  {
+   "h": "好",
+   "p": "hǎo",
+   "m": "rất, thật là",
+   "a": "media/12/w-hao.mp3"
+  }
+ ],
+ "camNang": {
+  "vocab": [
+   [
+    "开学",
+    "kāi xué",
+    "khai giảng",
+    "我们明天开学。"
+   ],
+   [
+    "门",
+    "mén",
+    "cửa",
+    "他在门口打电话。"
+   ],
+   [
+    "后面",
+    "hòumiàn",
+    "phía sau, đằng sau",
+    "上课的时候，他坐在我后面。"
+   ],
+   [
+    "笔",
+    "bǐ",
+    "bút, viết",
+    "这是谁的笔？"
+   ],
+   [
+    "帮",
+    "bāng",
+    "giúp, giúp đỡ",
+    "你能帮我拿一下书包吗？"
+   ],
+   [
+    "考试",
+    "kǎoshì",
+    "thi, kiểm tra; kỳ thi",
+    "同学们正在考试。"
+   ],
+   [
+    "词",
+    "cí",
+    "từ",
+    "我今天学了十个词。"
+   ],
+   [
+    "本子",
+    "běnzi",
+    "vở, tập ghi chép",
+    "我想买一个本子。"
+   ],
+   [
+    "错",
+    "cuò",
+    "sai, nhầm",
+    "这个字写错了。"
+   ],
+   [
+    "题",
+    "tí",
+    "câu hỏi, đề bài",
+    "这个题我做错了。"
+   ],
+   [
+    "还是",
+    "háishi",
+    "hay, hay là (câu hỏi)",
+    "你喝茶还是咖啡？"
+   ],
+   [
+    "考",
+    "kǎo",
+    "thi, kiểm tra",
+    "今天我们考中文。"
+   ],
+   [
+    "快要",
+    "kuàiyào",
+    "sắp",
+    "电影快要开始了。"
+   ],
+   [
+    "笑",
+    "xiào",
+    "cười",
+    "她笑了。"
+   ],
+   [
+    "头",
+    "tóu",
+    "đầu",
+    "我头不舒服。"
+   ],
+   [
+    "疼",
+    "téng",
+    "đau, nhức",
+    "我今天头疼。"
+   ],
+   [
+    "经常",
+    "jīngcháng",
+    "thường xuyên",
+    "我们经常一起跑步。"
+   ],
+   [
+    "动",
+    "dòng",
+    "động, cử động",
+    "你别动，我帮你拿。"
+   ],
+   [
+    "着",
+    "zhe",
+    "đang… (tiếp diễn)",
+    "门开着呢。"
+   ],
+   [
+    "路上",
+    "lùshang",
+    "trên đường",
+    "路上有很多车。"
+   ],
+   [
+    "慢",
+    "màn",
+    "chậm",
+    "他开车很慢。"
+   ],
+   [
+    "进",
+    "jìn",
+    "vào",
+    "快请进！"
+   ],
+   [
+    "药",
+    "yào",
+    "thuốc",
+    "你吃药了吗？"
+   ],
+   [
+    "身体",
+    "shēntǐ",
+    "cơ thể, sức khỏe",
+    "爷爷身体很好。"
+   ],
+   [
+    "时",
+    "shí",
+    "khi, lúc",
+    "我到家时，妈妈正在做饭。"
+   ],
+   [
+    "最",
+    "zuì",
+    "nhất",
+    "他在我们家最高。"
+   ],
+   [
+    "药店",
+    "yàodiàn",
+    "hiệu thuốc, nhà thuốc",
+    "我去药店买点儿药。"
+   ],
+   [
+    "事情",
+    "shìqing",
+    "sự việc, việc",
+    "你有什么事情吗？"
+   ],
+   [
+    "晴",
+    "qíng",
+    "nắng, tạnh ráo",
+    "天晴了，我们出去玩吧。"
+   ],
+   [
+    "正",
+    "zhèng",
+    "đang (đúng lúc)",
+    "我正给他打电话呢。"
+   ],
+   [
+    "外面",
+    "wàimiàn",
+    "bên ngoài",
+    "外面有个人找你。"
+   ],
+   [
+    "阴",
+    "yīn",
+    "âm u, râm",
+    "昨天是晴天，今天是阴天。"
+   ],
+   [
+    "从小",
+    "cóngxiǎo",
+    "từ nhỏ",
+    "我从小就喜欢唱歌。"
+   ],
+   [
+    "地铁",
+    "dìtiě",
+    "tàu điện ngầm",
+    "我每天坐地铁上班。"
+   ],
+   [
+    "楼",
+    "lóu",
+    "tòa nhà; tầng",
+    "北京有很多高楼。"
+   ],
+   [
+    "站",
+    "zhàn",
+    "trạm, bến",
+    "请在地铁站等我。"
+   ],
+   [
+    "小时候",
+    "xiǎoshíhou",
+    "lúc nhỏ, hồi bé",
+    "我小时候很喜欢画画。"
+   ],
+   [
+    "好",
+    "hǎo",
+    "rất, thật là",
+    "你的衣服好漂亮啊！"
+   ]
+  ],
+  "gram": [
+   {
+    "t": "Cụm chủ vị làm vị ngữ: S + (S₂ + V / Adj)",
+    "ex": [
+     [
+      "我的书包你看见了吗？",
+      "Cặp sách của tôi bạn có thấy không?"
+     ],
+     [
+      "弟弟手很小。",
+      "Em trai tay rất nhỏ."
+     ],
+     [
+      "这件事他知道。",
+      "Việc này anh ấy biết."
+     ]
+    ],
+    "q": "Nói “Bố công việc rất bận” thế nào?",
+    "a": "爸爸工作很忙。"
+   },
+   {
+    "t": "Câu hỏi lựa chọn: (是) A 还是 B？",
+    "ex": [
+     [
+      "你喝茶还是咖啡？",
+      "Bạn uống trà hay cà phê?"
+     ],
+     [
+      "是你去还是我去？",
+      "Bạn đi hay tôi đi?"
+     ]
+    ],
+    "q": "Hỏi “Hôm nay đi hay ngày mai đi?” thế nào?",
+    "a": "今天去还是明天去？"
+   },
+   {
+    "t": "要 / 快 / 快要 / 就要……了: sắp …",
+    "ex": [
+     [
+      "饭菜快要做好了。",
+      "Cơm sắp nấu xong rồi."
+     ],
+     [
+      "火车快开了。",
+      "Tàu sắp chạy rồi."
+     ],
+     [
+      "我们下星期就要考试了。",
+      "Tuần sau chúng tôi thi rồi."
+     ]
+    ],
+    "q": "Sửa câu: 我们明天快要考试了。",
+    "a": "我们明天就要考试了。 (có thời gian cụ thể → 就要)"
+   },
+   {
+    "t": "Trợ từ 着 (1): V + 着 — trạng thái tiếp diễn",
+    "ex": [
+     [
+      "那你在这儿坐着。",
+      "Vậy em cứ ngồi ở đây."
+     ],
+     [
+      "教室的门开着。",
+      "Cửa lớp đang mở."
+     ],
+     [
+      "教室的门没开着。",
+      "Cửa lớp không mở."
+     ]
+    ],
+    "q": "Hỏi “Cửa có đang mở không?” thế nào?",
+    "a": "门开着吗？/ 门开着没有？"
+   },
+   {
+    "t": "Trợ từ 着 (2): V + 着 + tân ngữ",
+    "ex": [
+     [
+      "外边下着雪。",
+      "Bên ngoài tuyết đang rơi."
+     ],
+     [
+      "她穿着白色的裤子。",
+      "Cô ấy mặc quần trắng."
+     ]
+    ],
+    "q": "Sửa câu: 她拿手机着。",
+    "a": "她拿着手机。"
+   },
+   {
+    "t": "Phó từ 最: nhất",
+    "ex": [
+     [
+      "你最喜欢吃中国菜。",
+      "Em thích ăn món Trung Quốc nhất."
+     ],
+     [
+      "在我们家，爸爸最高。",
+      "Trong nhà tôi, bố cao nhất."
+     ]
+    ],
+    "q": "Nói “Cậu ấy chạy nhanh nhất” thế nào?",
+    "a": "他跑得最快。"
+   },
+   {
+    "t": "So sánh hơn nhiều: A 比 B + tính từ + 多了 / 得多",
+    "ex": [
+     [
+      "我这里比北京冷多了。",
+      "Chỗ em lạnh hơn Bắc Kinh nhiều."
+     ],
+     [
+      "坐飞机比坐火车快得多。",
+      "Đi máy bay nhanh hơn đi tàu hỏa nhiều."
+     ]
+    ],
+    "q": "Sửa câu: 今天比昨天很冷。",
+    "a": "今天比昨天冷多了。"
+   },
+   {
+    "t": "So sánh với V + 得: 比 đứng trước hoặc sau động từ",
+    "ex": [
+     [
+      "昨天比今天下得大。",
+      "Hôm qua rơi to hơn hôm nay."
+     ],
+     [
+      "李文跑得比白家月快。",
+      "Lý Văn chạy nhanh hơn Bạch Gia Nguyệt."
+     ]
+    ],
+    "q": "Nói “Mẹ ngủ muộn hơn tôi” bằng hai cách.",
+    "a": "妈妈比我睡得晚。/ 妈妈睡得比我晚。"
+   },
+   {
+    "t": "So sánh khi động từ có tân ngữ: lặp động từ",
+    "ex": [
+     [
+      "你跑步跑得比我快。",
+      "Bạn chạy bộ nhanh hơn mình."
+     ],
+     [
+      "他踢足球比我踢得好。",
+      "Cậu ấy đá bóng giỏi hơn tôi."
+     ],
+     [
+      "白家月汉字写得比陈天中好。",
+      "Bạch Gia Nguyệt viết chữ Hán đẹp hơn Trần Thiên Trung."
+     ]
+    ],
+    "q": "Sửa câu: 他打篮球得比我好。",
+    "a": "他打篮球打得比我好。"
+   }
+  ],
+  "keys": [
+   "他学习很好",
+   "你喝咖啡还是茶？",
+   "我们就要考试了 · 火车快要开了",
+   "门开着",
+   "外边下着雪",
+   "我最喜欢吃中国菜",
+   "这里比北京冷多了",
+   "昨天比今天下得大",
+   "你跑步跑得比我快"
+  ]
+ },
+ "loiDai": {
+  "onTap": {
+   "hopqua": [
+    {
+     "k": "dich",
+     "q": "Bạn đi tàu điện ngầm hay đi xe buýt?",
+     "a": "你坐地铁还是坐公交车？",
+     "ap": "Nǐ zuò dìtiě háishi zuò gōngjiāochē? (Bài 10)"
+    },
+    {
+     "k": "sua",
+     "q": "她穿红色的衣服着。",
+     "a": "她穿着红色的衣服。",
+     "ap": "V + 着 + tân ngữ. (Bài 11)"
+    },
+    {
+     "k": "xep",
+     "q": "Xếp thành câu đúng:",
+     "tiles": [
+      "冷多了",
+      "比昨天",
+      "今天"
+     ],
+     "a": "今天比昨天冷多了。",
+     "ap": "Jīntiān bǐ zuótiān lěng duō le. (Bài 12)"
+    },
+    {
+     "k": "datcau",
+     "q": "就要……了",
+     "a": "我们就要考试了。",
+     "ap": "Đặt câu với 就要……了. (Bài 10)"
+    }
+   ]
+  },
+  "kantu": [
+   {
+    "opts": [
+     "题",
+     "笔",
+     "书",
+     "门"
+    ],
+    "ans": 1,
+    "fb": "笔  bǐ · bút, viết",
+    "img": "content/hsk-2/media/10/h-bi.webp"
+   },
+   {
+    "opts": [
+     "书包",
+     "词",
+     "桌子",
+     "本子"
+    ],
+    "ans": 3,
+    "fb": "本子  běnzi · vở, tập ghi chép",
+    "img": "content/hsk-2/media/10/h-benzi.webp"
+   },
+   {
+    "opts": [
+     "休息",
+     "考试",
+     "开学",
+     "看电影"
+    ],
+    "ans": 1,
+    "fb": "考试  kǎoshì · thi, kiểm tra; kỳ thi",
+    "img": "content/hsk-2/media/10/h-kaoshi.webp"
+   },
+   {
+    "opts": [
+     "茶",
+     "药",
+     "水",
+     "蛋糕"
+    ],
+    "ans": 1,
+    "fb": "药  yào · thuốc",
+    "img": "content/hsk-2/media/11/h-yao.webp"
+   },
+   {
+    "opts": [
+     "教室",
+     "饭馆",
+     "超市",
+     "药店"
+    ],
+    "ans": 3,
+    "fb": "药店  yàodiàn · hiệu thuốc, nhà thuốc",
+    "img": "content/hsk-2/media/11/h-yaodian.webp"
+   },
+   {
+    "opts": [
+     "快",
+     "慢",
+     "新",
+     "高"
+    ],
+    "ans": 1,
+    "fb": "慢  màn · chậm",
+    "img": "content/hsk-2/media/11/h-man.webp"
+   },
+   {
+    "opts": [
+     "冷",
+     "晴",
+     "阴",
+     "热"
+    ],
+    "ans": 1,
+    "fb": "晴  qíng · nắng, tạnh ráo",
+    "img": "content/hsk-2/media/12/h-qing.webp"
+   },
+   {
+    "opts": [
+     "晴",
+     "高",
+     "新",
+     "阴"
+    ],
+    "ans": 3,
+    "fb": "阴  yīn · âm u, râm",
+    "img": "content/hsk-2/media/12/h-yin.webp"
+   },
+   {
+    "opts": [
+     "火车",
+     "地铁",
+     "公交车",
+     "飞机"
+    ],
+    "ans": 1,
+    "fb": "地铁  dìtiě · tàu điện ngầm",
+    "img": "content/hsk-2/media/12/h-ditie.webp"
+   }
+  ],
+  "qieshuiguo": [
+   {
+    "prompt": "你喝茶＿＿咖啡？",
+    "fruits": [
+     {
+      "t": "但是",
+      "f": "tao"
+     },
+     {
+      "t": "虽然",
+      "f": "kiwi"
+     },
+     {
+      "t": "所以",
+      "f": "cam"
+     },
+     {
+      "t": "还是",
+      "f": "duahau"
+     }
+    ],
+    "ans": 3,
+    "fb": "你喝茶还是咖啡？"
+   },
+   {
+    "prompt": "我们明天＿＿考试了。",
+    "fruits": [
+     {
+      "t": "已经",
+      "f": "dao"
+     },
+     {
+      "t": "就要",
+      "f": "tao"
+     },
+     {
+      "t": "快要",
+      "f": "kiwi"
+     },
+     {
+      "t": "正在",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 1,
+    "fb": "我们明天就要考试了。"
+   },
+   {
+    "prompt": "电影快要开始＿＿。",
+    "fruits": [
+     {
+      "t": "吧",
+      "f": "dao"
+     },
+     {
+      "t": "过",
+      "f": "kiwi"
+     },
+     {
+      "t": "得",
+      "f": "chuoi"
+     },
+     {
+      "t": "了",
+      "f": "duahau"
+     }
+    ],
+    "ans": 3,
+    "fb": "电影快要开始了。"
+   },
+   {
+    "prompt": "外边下＿＿雨，别出去了。",
+    "fruits": [
+     {
+      "t": "过",
+      "f": "cam"
+     },
+     {
+      "t": "地",
+      "f": "chuoi"
+     },
+     {
+      "t": "得",
+      "f": "kiwi"
+     },
+     {
+      "t": "着",
+      "f": "duahau"
+     }
+    ],
+    "ans": 3,
+    "fb": "外边下着雨，别出去了。"
+   },
+   {
+    "prompt": "在我们家，妹妹＿＿小。",
+    "fruits": [
+     {
+      "t": "更",
+      "f": "chuoi"
+     },
+     {
+      "t": "最",
+      "f": "kiwi"
+     },
+     {
+      "t": "还",
+      "f": "tao"
+     },
+     {
+      "t": "比",
+      "f": "duahau"
+     }
+    ],
+    "ans": 1,
+    "fb": "在我们家，妹妹最小。"
+   },
+   {
+    "prompt": "我头＿＿，想休息一下。",
+    "fruits": [
+     {
+      "t": "动",
+      "f": "kiwi"
+     },
+     {
+      "t": "慢",
+      "f": "chuoi"
+     },
+     {
+      "t": "进",
+      "f": "dao"
+     },
+     {
+      "t": "疼",
+      "f": "duahau"
+     }
+    ],
+    "ans": 3,
+    "fb": "我头疼，想休息一下。"
+   },
+   {
+    "prompt": "今天＿＿昨天冷多了。",
+    "fruits": [
+     {
+      "t": "跟",
+      "f": "tao"
+     },
+     {
+      "t": "最",
+      "f": "kiwi"
+     },
+     {
+      "t": "离",
+      "f": "chuoi"
+     },
+     {
+      "t": "比",
+      "f": "duahau"
+     }
+    ],
+    "ans": 3,
+    "fb": "今天比昨天冷多了。"
+   },
+   {
+    "prompt": "坐飞机比坐火车快＿＿。",
+    "fruits": [
+     {
+      "t": "多少",
+      "f": "chuoi"
+     },
+     {
+      "t": "得多",
+      "f": "duahau"
+     },
+     {
+      "t": "太多",
+      "f": "cam"
+     },
+     {
+      "t": "真多",
+      "f": "dao"
+     }
+    ],
+    "ans": 1,
+    "fb": "坐飞机比坐火车快得多。"
+   }
+  ],
+  "guoqiao": [
+   {
+    "tiles": [
+     "我的",
+     "本子",
+     "你看见",
+     "了吗"
+    ],
+    "p": "Wǒ de běnzi nǐ kàn jiàn le ma?",
+    "vi": "Vở của mình bạn có thấy không?"
+   },
+   {
+    "tiles": [
+     "你喝",
+     "奶茶",
+     "还是",
+     "咖啡"
+    ],
+    "p": "Nǐ hē nǎichá háishi kāfēi?",
+    "vi": "Bạn uống trà sữa hay cà phê?"
+   },
+   {
+    "tiles": [
+     "她",
+     "穿着",
+     "红色的",
+     "衣服"
+    ],
+    "p": "Tā chuān zhe hóngsè de yīfu.",
+    "vi": "Cô ấy mặc áo màu đỏ."
+   },
+   {
+    "tiles": [
+     "我",
+     "最喜欢",
+     "吃",
+     "中国菜"
+    ],
+    "p": "Wǒ zuì xǐhuan chī Zhōngguó cài.",
+    "vi": "Tôi thích ăn món Trung Quốc nhất."
+   },
+   {
+    "tiles": [
+     "这里",
+     "比北京",
+     "冷",
+     "多了"
+    ],
+    "p": "Zhèlǐ bǐ Běijīng lěng duō le.",
+    "vi": "Ở đây lạnh hơn Bắc Kinh nhiều."
+   }
+  ]
+ },
+ "homework": {
+  "parts": [
+   {
+    "t": "1. Chọn đáp án đúng",
+    "items": [
+     {
+      "id": "q1",
+      "type": "mc",
+      "q": "你想喝茶___喝咖啡？",
+      "opts": [
+       "还是",
+       "所以",
+       "但是"
+      ],
+      "a": "还是",
+      "ex": "Câu hỏi lựa chọn: A 还是 B？"
+     },
+     {
+      "id": "q2",
+      "type": "mc",
+      "q": "我们下周___考试了。",
+      "opts": [
+       "就要",
+       "已经",
+       "快要"
+      ],
+      "a": "就要",
+      "ex": "Có thời gian cụ thể → 就要……了."
+     },
+     {
+      "id": "q3",
+      "type": "mc",
+      "q": "他个子___高，学习也很好。",
+      "opts": [
+       "比",
+       "很",
+       "着"
+      ],
+      "a": "很",
+      "ex": "他个子很高: câu có vị ngữ là cụm chủ vị."
+     },
+     {
+      "id": "q4",
+      "type": "mc",
+      "q": "教室的门开___呢。",
+      "opts": [
+       "着",
+       "过",
+       "得"
+      ],
+      "a": "着",
+      "ex": "V + 着: trạng thái kéo dài."
+     },
+     {
+      "id": "q5",
+      "type": "mc",
+      "q": "她手里拿___一本书。",
+      "opts": [
+       "着",
+       "得",
+       "了吗"
+      ],
+      "a": "着",
+      "ex": "V + 着 + tân ngữ."
+     },
+     {
+      "id": "q6",
+      "type": "mc",
+      "q": "在我们家，爸爸___高。",
+      "opts": [
+       "最",
+       "很多",
+       "比"
+      ],
+      "a": "最",
+      "ex": "最 + tính từ: nhất."
+     },
+     {
+      "id": "q7",
+      "type": "mc",
+      "q": "坐地铁比坐公交车快___。",
+      "opts": [
+       "得多",
+       "最",
+       "真"
+      ],
+      "a": "得多",
+      "ex": "A 比 B + Adj + 得多 / 多了."
+     },
+     {
+      "id": "q8",
+      "type": "mc",
+      "q": "昨天比今天下___大。",
+      "opts": [
+       "着",
+       "得",
+       "过"
+      ],
+      "a": "得",
+      "ex": "比 + B + V + 得 + Adj."
+     },
+     {
+      "id": "q9",
+      "type": "mc",
+      "q": "他打球___比我好。",
+      "opts": [
+       "打着",
+       "打了",
+       "打得"
+      ],
+      "a": "打得",
+      "ex": "V + O + V + 得 + 比 + B + Adj."
+     }
+    ]
+   },
+   {
+    "t": "2. Viết câu tiếng Trung (gõ chữ Hán)",
+    "note": "Mỗi câu dùng đúng điểm ngữ pháp trong ngoặc.",
+    "items": [
+     {
+      "id": "q10",
+      "type": "text",
+      "q": "Tàu hỏa sắp chạy rồi. (快要……了)",
+      "acc": [
+       "火车快要开了。",
+       "火车快要开了！",
+       "火车就要开了。"
+      ],
+      "a": "火车快要开了。",
+      "ex": "快要 + V + 了."
+     },
+     {
+      "id": "q11",
+      "type": "text",
+      "q": "Bên ngoài trời đang mưa. (V + 着)",
+      "acc": [
+       "外边下着雨。",
+       "外面下着雨。",
+       "外边下着雨呢。",
+       "外面下着雨呢。",
+       "外面正下着雨呢。",
+       "外边正下着雨呢。"
+      ],
+      "a": "外边下着雨。",
+      "ex": "V + 着 + O."
+     },
+     {
+      "id": "q12",
+      "type": "text",
+      "q": "Tôi thích ăn cá nhất. (最)",
+      "acc": [
+       "我最喜欢吃鱼。",
+       "我最爱吃鱼。"
+      ],
+      "a": "我最喜欢吃鱼。",
+      "ex": "最 + 喜欢."
+     },
+     {
+      "id": "q13",
+      "type": "text",
+      "q": "Hôm nay lạnh hơn hôm qua nhiều. (比)",
+      "acc": [
+       "今天比昨天冷多了。",
+       "今天比昨天冷得多。"
+      ],
+      "a": "今天比昨天冷多了。",
+      "ex": "A 比 B + Adj + 多了 / 得多."
+     }
+    ]
+   },
+   {
+    "t": "3. Tự đánh giá (学习小结 · sách tr.111)",
+    "items": [
+     {
+      "id": "x4-tdg",
+      "type": "photo",
+      "q": "Chép vào vở bảng tự đánh giá của sách: những từ em đã nhớ / chưa nhớ; 9 điểm ngữ pháp — đánh dấu “Đã hiểu”, “Đã biết dùng”; ghi những điểm em cần cố gắng. Nộp ảnh trên Google Classroom."
+     }
+    ]
+   }
+  ]
+ }
+}

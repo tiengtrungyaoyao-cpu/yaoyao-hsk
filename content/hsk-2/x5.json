@@ -1,0 +1,1162 @@
+{
+ "lesson": "x5",
+ "title": "学习小结五 · Tổng kết 5 · Bài 13–15",
+ "giangDuong": {
+  "source": "tổng hợp Bài 13–15",
+  "slides": "slides-x5.json"
+ },
+ "vocab": [
+  {
+   "h": "新年",
+   "p": "xīnnián",
+   "m": "năm mới",
+   "a": "media/13/w-xinnian.mp3"
+  },
+  {
+   "h": "教",
+   "p": "jiāo",
+   "m": "dạy",
+   "a": "media/13/w-jiao.mp3"
+  },
+  {
+   "h": "花",
+   "p": "huā",
+   "m": "hoa",
+   "a": "media/13/w-hua.mp3"
+  },
+  {
+   "h": "希望",
+   "p": "xīwàng",
+   "m": "hy vọng, mong muốn",
+   "a": "media/13/w-xiwang.mp3"
+  },
+  {
+   "h": "上面",
+   "p": "shàngmiàn",
+   "m": "phía trên, bên trên",
+   "a": "media/13/w-shangmian.mp3"
+  },
+  {
+   "h": "洗手间",
+   "p": "xǐshǒujiān",
+   "m": "nhà vệ sinh",
+   "a": "media/13/w-xishoujian.mp3"
+  },
+  {
+   "h": "里面",
+   "p": "lǐmiàn",
+   "m": "bên trong",
+   "a": "media/13/w-limian.mp3"
+  },
+  {
+   "h": "笔",
+   "p": "bǐ",
+   "m": "nét (chữ)",
+   "a": "media/13/w-bi.mp3"
+  },
+  {
+   "h": "可能",
+   "p": "kěnéng",
+   "m": "có thể, có lẽ",
+   "a": "media/13/w-keneng.mp3"
+  },
+  {
+   "h": "上网",
+   "p": "shàng wǎng",
+   "m": "lên mạng",
+   "a": "media/13/w-shangwang.mp3"
+  },
+  {
+   "h": "那样",
+   "p": "nàyàng",
+   "m": "như vậy, thế kia",
+   "a": "media/13/w-nayang.mp3"
+  },
+  {
+   "h": "告诉",
+   "p": "gàosu",
+   "m": "nói cho biết, kể",
+   "a": "media/13/w-gaosu.mp3"
+  },
+  {
+   "h": "班",
+   "p": "bān",
+   "m": "lớp",
+   "a": "media/13/w-ban.mp3"
+  },
+  {
+   "h": "站",
+   "p": "zhàn",
+   "m": "đứng",
+   "a": "media/14/w-zhan.mp3"
+  },
+  {
+   "h": "包",
+   "p": "bāo",
+   "m": "túi, cặp",
+   "a": "media/14/w-bao.mp3"
+  },
+  {
+   "h": "过年",
+   "p": "guò nián",
+   "m": "đón Tết, ăn Tết",
+   "a": "media/14/w-guonian.mp3"
+  },
+  {
+   "h": "没意思",
+   "p": "méi yìsi",
+   "m": "vô vị, chán",
+   "a": "media/14/w-meiyisi.mp3"
+  },
+  {
+   "h": "位",
+   "p": "wèi",
+   "m": "vị (người, lịch sự)",
+   "a": "media/14/w-wei.mp3"
+  },
+  {
+   "h": "前面",
+   "p": "qiánmiàn",
+   "m": "phía trước",
+   "a": "media/14/w-qianmian.mp3"
+  },
+  {
+   "h": "房子",
+   "p": "fángzi",
+   "m": "ngôi nhà, căn hộ",
+   "a": "media/14/w-fangzi.mp3"
+  },
+  {
+   "h": "小孩儿",
+   "p": "xiǎoháir",
+   "m": "trẻ con, đứa trẻ",
+   "a": "media/14/w-xiaohair.mp3"
+  },
+  {
+   "h": "女孩儿",
+   "p": "nǚháir",
+   "m": "bé gái, cô gái",
+   "a": "media/14/w-nvhair.mp3"
+  },
+  {
+   "h": "姓",
+   "p": "xìng",
+   "m": "họ",
+   "a": "media/14/w-xing.mp3"
+  },
+  {
+   "h": "眼睛",
+   "p": "yǎnjing",
+   "m": "mắt",
+   "a": "media/14/w-yanjing.mp3"
+  },
+  {
+   "h": "跳舞",
+   "p": "tiào wǔ",
+   "m": "nhảy múa, khiêu vũ",
+   "a": "media/14/w-tiaowu.mp3"
+  },
+  {
+   "h": "姓名",
+   "p": "xìngmíng",
+   "m": "họ và tên",
+   "a": "media/15/w-xingming.mp3"
+  },
+  {
+   "h": "出国",
+   "p": "chū guó",
+   "m": "ra nước ngoài",
+   "a": "media/15/w-chuguo.mp3"
+  },
+  {
+   "h": "门票",
+   "p": "ménpiào",
+   "m": "vé vào cửa",
+   "a": "media/15/w-menpiao.mp3"
+  },
+  {
+   "h": "高中",
+   "p": "gāozhōng",
+   "m": "cấp ba, THPT",
+   "a": "media/15/w-gaozhong.mp3"
+  },
+  {
+   "h": "出门",
+   "p": "chū mén",
+   "m": "ra ngoài, rời nhà",
+   "a": "media/15/w-chumen.mp3"
+  },
+  {
+   "h": "路",
+   "p": "lù",
+   "m": "con đường",
+   "a": "media/15/w-lu.mp3"
+  },
+  {
+   "h": "颐和园",
+   "p": "Yíhé Yuán",
+   "m": "Di Hòa Viên",
+   "a": "media/15/w-yiheyuan.mp3"
+  },
+  {
+   "h": "机场",
+   "p": "jīchǎng",
+   "m": "sân bay",
+   "a": "media/15/w-jichang.mp3"
+  },
+  {
+   "h": "机票",
+   "p": "jīpiào",
+   "m": "vé máy bay",
+   "a": "media/15/w-jipiao.mp3"
+  },
+  {
+   "h": "飞",
+   "p": "fēi",
+   "m": "bay",
+   "a": "media/15/w-fei.mp3"
+  },
+  {
+   "h": "好像",
+   "p": "hǎoxiàng",
+   "m": "hình như, giống như",
+   "a": "media/15/w-haoxiang.mp3"
+  },
+  {
+   "h": "鸟",
+   "p": "niǎo",
+   "m": "con chim",
+   "a": "media/15/w-niao.mp3"
+  }
+ ],
+ "camNang": {
+  "vocab": [
+   [
+    "新年",
+    "xīnnián",
+    "năm mới",
+    "新年快乐！"
+   ],
+   [
+    "教",
+    "jiāo",
+    "dạy",
+    "王老师教我们中文。"
+   ],
+   [
+    "花",
+    "huā",
+    "hoa",
+    "这些花真漂亮！"
+   ],
+   [
+    "希望",
+    "xīwàng",
+    "hy vọng, mong muốn",
+    "我希望明天是晴天。"
+   ],
+   [
+    "上面",
+    "shàngmiàn",
+    "phía trên, bên trên",
+    "桌子上面有一些苹果。"
+   ],
+   [
+    "洗手间",
+    "xǐshǒujiān",
+    "nhà vệ sinh",
+    "请问，洗手间在哪儿？"
+   ],
+   [
+    "里面",
+    "lǐmiàn",
+    "bên trong",
+    "书包里面有什么？"
+   ],
+   [
+    "笔",
+    "bǐ",
+    "nét (chữ)",
+    "“日”比“口”多一笔。"
+   ],
+   [
+    "可能",
+    "kěnéng",
+    "có thể, có lẽ",
+    "他可能在睡觉。"
+   ],
+   [
+    "上网",
+    "shàng wǎng",
+    "lên mạng",
+    "我经常上网看电影。"
+   ],
+   [
+    "那样",
+    "nàyàng",
+    "như vậy, thế kia",
+    "我也想要一个那样的本子。"
+   ],
+   [
+    "告诉",
+    "gàosu",
+    "nói cho biết, kể",
+    "你告诉他，我在门口等他。"
+   ],
+   [
+    "班",
+    "bān",
+    "lớp",
+    "我们班有二十个学生。"
+   ],
+   [
+    "站",
+    "zhàn",
+    "đứng",
+    "别站着了，快请坐。"
+   ],
+   [
+    "包",
+    "bāo",
+    "túi, cặp",
+    "我的包在桌子上。"
+   ],
+   [
+    "过年",
+    "guò nián",
+    "đón Tết, ăn Tết",
+    "过年的时候，我要回北京。"
+   ],
+   [
+    "没意思",
+    "méi yìsi",
+    "vô vị, chán",
+    "我觉得看电视没意思。"
+   ],
+   [
+    "位",
+    "wèi",
+    "vị (người, lịch sự)",
+    "这位是我的中文老师。"
+   ],
+   [
+    "前面",
+    "qiánmiàn",
+    "phía trước",
+    "小明坐在我前面。"
+   ],
+   [
+    "房子",
+    "fángzi",
+    "ngôi nhà, căn hộ",
+    "这是我画的房子。"
+   ],
+   [
+    "小孩儿",
+    "xiǎoháir",
+    "trẻ con, đứa trẻ",
+    "外面有很多小孩儿。"
+   ],
+   [
+    "女孩儿",
+    "nǚháir",
+    "bé gái, cô gái",
+    "那个女孩儿是我女儿。"
+   ],
+   [
+    "姓",
+    "xìng",
+    "họ",
+    "您姓什么？"
+   ],
+   [
+    "眼睛",
+    "yǎnjing",
+    "mắt",
+    "她的眼睛很漂亮。"
+   ],
+   [
+    "跳舞",
+    "tiào wǔ",
+    "nhảy múa, khiêu vũ",
+    "我很喜欢跳舞，但是跳得不好。"
+   ],
+   [
+    "姓名",
+    "xìngmíng",
+    "họ và tên",
+    "请写上您的姓名。"
+   ],
+   [
+    "出国",
+    "chū guó",
+    "ra nước ngoài",
+    "他明年要出国。"
+   ],
+   [
+    "门票",
+    "ménpiào",
+    "vé vào cửa",
+    "我买了两张门票。"
+   ],
+   [
+    "高中",
+    "gāozhōng",
+    "cấp ba, THPT",
+    "我的高中同学在医院工作。"
+   ],
+   [
+    "出门",
+    "chū mén",
+    "ra ngoài, rời nhà",
+    "你什么时候出门？"
+   ],
+   [
+    "路",
+    "lù",
+    "con đường",
+    "这条路很长。"
+   ],
+   [
+    "颐和园",
+    "Yíhé Yuán",
+    "Di Hòa Viên",
+    "颐和园很漂亮。"
+   ],
+   [
+    "机场",
+    "jīchǎng",
+    "sân bay",
+    "他在机场等了一个小时了。"
+   ],
+   [
+    "机票",
+    "jīpiào",
+    "vé máy bay",
+    "我买了一张去上海的机票。"
+   ],
+   [
+    "飞",
+    "fēi",
+    "bay",
+    "飞机飞得真高啊！"
+   ],
+   [
+    "好像",
+    "hǎoxiàng",
+    "hình như, giống như",
+    "她好像生病了。"
+   ],
+   [
+    "鸟",
+    "niǎo",
+    "con chim",
+    "你看，那儿有一只鸟！"
+   ]
+  ],
+  "gram": [
+   {
+    "t": "Câu có hai tân ngữ: V + 给 + người + vật",
+    "ex": [
+     [
+      "王老师喜欢花，就送给她花吧。",
+      "Cô Vương thích hoa, cứ tặng hoa cho cô đi."
+     ],
+     [
+      "她拿给我一杯水。",
+      "Cô ấy đưa cho tôi một cốc nước."
+     ],
+     [
+      "他卖给我一本中文书。",
+      "Anh ấy bán cho tôi một cuốn sách tiếng Trung."
+     ]
+    ],
+    "q": "Sửa câu: 我送给一个礼物他。",
+    "a": "我送给他一个礼物。"
+   },
+   {
+    "t": "So sánh cụ thể: A 比 B + tính từ + số lượng",
+    "ex": [
+     [
+      "今天的词比昨天多了十个。",
+      "Từ hôm nay nhiều hơn hôm qua mười từ."
+     ],
+     [
+      "姐姐比我大三岁。",
+      "Chị lớn hơn tôi ba tuổi."
+     ]
+    ],
+    "q": "Nói “Anh lớn hơn tôi hai tuổi” thế nào?",
+    "a": "哥哥比我大两岁。"
+   },
+   {
+    "t": "So sánh hơn một chút: A 比 B + tính từ + 一点儿 / 一些",
+    "ex": [
+     [
+      "姐姐比我高一点儿。",
+      "Chị cao hơn tôi một chút."
+     ],
+     [
+      "那间教室比这间大一些。",
+      "Lớp kia rộng hơn lớp này một chút."
+     ]
+    ],
+    "q": "Sửa câu: 姐姐比我有点儿高。",
+    "a": "姐姐比我高一点儿。"
+   },
+   {
+    "t": "Câu tồn hiện: Nơi chốn + V + 着 + người / vật",
+    "ex": [
+     [
+      "你家楼下站着一个人。",
+      "Dưới nhà cô có một người đang đứng."
+     ],
+     [
+      "爸爸手里拿着一杯咖啡。",
+      "Trên tay bố cầm một cốc cà phê."
+     ]
+    ],
+    "q": "Sửa câu: 在门口站着李文。",
+    "a": "门口站着一个人。"
+   },
+   {
+    "t": "Phó từ 多: câu cảm thán 多 + tính từ + 啊！",
+    "ex": [
+     [
+      "你一个人在这儿多没意思啊！",
+      "Em ở đây một mình thì chán lắm!"
+     ],
+     [
+      "我们一起去多好啊！",
+      "Chúng mình cùng đi thì hay biết mấy!"
+     ]
+    ],
+    "q": "Nói “Ngôi nhà này to biết bao!” thế nào?",
+    "a": "这个房子多大啊！"
+   },
+   {
+    "t": "Bổ ngữ xu hướng kép: V + 上/下/进/出/回/过/起 + 来/去",
+    "ex": [
+     [
+      "她经常跑上来找我玩。",
+      "Bé thường chạy lên chơi với em."
+     ],
+     [
+      "同学们都走出教室去了。",
+      "Các bạn đều đi ra khỏi lớp rồi."
+     ],
+     [
+      "妈妈让我买回一些菜来。",
+      "Mẹ bảo tôi mua ít thức ăn về."
+     ]
+    ],
+    "q": "Sửa câu: 他走上来楼了。",
+    "a": "他走上楼来了。"
+   },
+   {
+    "t": "Bổ ngữ động lượng (1): V + số + 次",
+    "ex": [
+     [
+      "安妮去过一次北京。",
+      "An Ni từng đi Bắc Kinh một lần."
+     ],
+     [
+      "李文见了杨同乐两次。",
+      "Lý Văn đã gặp Dương Đồng Lạc hai lần."
+     ]
+    ],
+    "q": "Nói “Tôi muốn đi thêm một lần nữa” thế nào?",
+    "a": "我想再去一次。"
+   },
+   {
+    "t": "Bổ ngữ động lượng (2): vị trí tân ngữ",
+    "ex": [
+     [
+      "我想再吃一次烤鸭。",
+      "Mình muốn ăn vịt quay lần nữa."
+     ],
+     [
+      "安妮来过这儿两次。",
+      "An Ni từng đến đây hai lần."
+     ]
+    ],
+    "q": "Sửa câu: 我见过三次他。",
+    "a": "我见过他三次。"
+   },
+   {
+    "t": "有 + số lượng: đạt tới",
+    "ex": [
+     [
+      "你女儿今年有十岁了吗？",
+      "Con gái chị năm nay được mười tuổi chưa?"
+     ],
+     [
+      "我有一个月没给家里打电话了。",
+      "Tôi có đến một tháng chưa gọi điện về nhà."
+     ]
+    ],
+    "q": "Nói “Tôi có đến nửa năm chưa về nhà” thế nào?",
+    "a": "我有半年没回家了。"
+   }
+  ],
+  "keys": [
+   "我送给他一本书",
+   "姐姐比我大三岁",
+   "姐姐比我高一点儿",
+   "楼下站着一个人",
+   "我们一起去多好啊！",
+   "她跑上来了 · 他走进教室来了",
+   "我去过一次北京",
+   "我见过他三次",
+   "我有一年没回国了"
+  ]
+ },
+ "loiDai": {
+  "onTap": {
+   "hopqua": [
+    {
+     "k": "dich",
+     "q": "Tôi tặng cô giáo một ít hoa.",
+     "a": "我送给老师一些花。",
+     "ap": "Wǒ sòng gěi lǎoshī yìxiē huā. (Bài 13)"
+    },
+    {
+     "k": "sua",
+     "q": "哥哥比我有点儿高。",
+     "a": "哥哥比我高一点儿。",
+     "ap": "Adj + 一点儿. (Bài 13)"
+    },
+    {
+     "k": "hinh",
+     "img": "content/hsk-2/media/14/mt-4.webp",
+     "q": "Nhìn hình, nói trước nhà có gì.",
+     "a": "房子前面站着几个人。",
+     "ap": "Fángzi qiánmiàn zhànzhe jǐ ge rén. (Bài 14)"
+    },
+    {
+     "k": "hoidap",
+     "q": "我去过两次上海。",
+     "p": "Wǒ qùguo liǎng cì Shànghǎi.",
+     "a": "你去过几次上海？",
+     "ap": "Đặt câu hỏi cho câu trả lời này. (Bài 15)"
+    }
+   ]
+  },
+  "kantu": [
+   {
+    "opts": [
+     "药",
+     "花",
+     "茶",
+     "水果"
+    ],
+    "ans": 1,
+    "fb": "花  huā · hoa",
+    "img": "content/hsk-2/media/13/h-hua.webp"
+   },
+   {
+    "opts": [
+     "天气",
+     "考试",
+     "生日",
+     "新年"
+    ],
+    "ans": 3,
+    "fb": "新年  xīnnián · năm mới",
+    "img": "content/hsk-2/media/13/h-xinnian.webp"
+   },
+   {
+    "opts": [
+     "笑",
+     "教",
+     "画",
+     "跑"
+    ],
+    "ans": 1,
+    "fb": "教  jiāo · dạy",
+    "img": "content/hsk-2/media/13/h-jiao.webp"
+   },
+   {
+    "opts": [
+     "笔",
+     "包",
+     "花",
+     "药"
+    ],
+    "ans": 1,
+    "fb": "包  bāo · túi, cặp",
+    "img": "content/hsk-2/media/14/h-bao.webp"
+   },
+   {
+    "opts": [
+     "头",
+     "手",
+     "身体",
+     "眼睛"
+    ],
+    "ans": 3,
+    "fb": "眼睛  yǎnjing · mắt",
+    "img": "content/hsk-2/media/14/h-yanjing.webp"
+   },
+   {
+    "opts": [
+     "跑步",
+     "跳舞",
+     "唱歌",
+     "上网"
+    ],
+    "ans": 1,
+    "fb": "跳舞  tiào wǔ · nhảy múa, khiêu vũ",
+    "img": "content/hsk-2/media/14/h-tiaowu.webp"
+   },
+   {
+    "opts": [
+     "商场",
+     "机场",
+     "学校",
+     "车站"
+    ],
+    "ans": 1,
+    "fb": "机场  jīchǎng · sân bay",
+    "img": "content/hsk-2/media/15/h-jichang.webp"
+   },
+   {
+    "opts": [
+     "门票",
+     "姓名",
+     "本子",
+     "机票"
+    ],
+    "ans": 3,
+    "fb": "机票  jīpiào · vé máy bay",
+    "img": "content/hsk-2/media/15/h-jipiao.webp"
+   },
+   {
+    "opts": [
+     "书包",
+     "门票",
+     "手机",
+     "机票"
+    ],
+    "ans": 1,
+    "fb": "门票  ménpiào · vé vào cửa",
+    "img": "content/hsk-2/media/15/h-menpiao.webp"
+   }
+  ],
+  "qieshuiguo": [
+   {
+    "prompt": "我送＿＿她一本书。",
+    "fruits": [
+     {
+      "t": "离",
+      "f": "chuoi"
+     },
+     {
+      "t": "跟",
+      "f": "kiwi"
+     },
+     {
+      "t": "对",
+      "f": "duahau"
+     },
+     {
+      "t": "给",
+      "f": "tao"
+     }
+    ],
+    "ans": 3,
+    "fb": "我送给她一本书。"
+   },
+   {
+    "prompt": "这件比那件贵＿＿。",
+    "fruits": [
+     {
+      "t": "很",
+      "f": "dao"
+     },
+     {
+      "t": "一点儿",
+      "f": "cam"
+     },
+     {
+      "t": "有点儿",
+      "f": "duahau"
+     },
+     {
+      "t": "真",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 1,
+    "fb": "这件比那件贵一点儿。"
+   },
+   {
+    "prompt": "姐姐比我＿＿三岁。",
+    "fruits": [
+     {
+      "t": "长",
+      "f": "tao"
+     },
+     {
+      "t": "高",
+      "f": "kiwi"
+     },
+     {
+      "t": "贵",
+      "f": "cam"
+     },
+     {
+      "t": "大",
+      "f": "dao"
+     }
+    ],
+    "ans": 3,
+    "fb": "姐姐比我大三岁。"
+   },
+   {
+    "prompt": "门口站＿＿一个人。",
+    "fruits": [
+     {
+      "t": "得",
+      "f": "chuoi"
+     },
+     {
+      "t": "给",
+      "f": "cam"
+     },
+     {
+      "t": "过",
+      "f": "duahau"
+     },
+     {
+      "t": "着",
+      "f": "dao"
+     }
+    ],
+    "ans": 3,
+    "fb": "门口站着一个人。"
+   },
+   {
+    "prompt": "你看，他跑得＿＿快啊！",
+    "fruits": [
+     {
+      "t": "比",
+      "f": "dao"
+     },
+     {
+      "t": "多",
+      "f": "kiwi"
+     },
+     {
+      "t": "很",
+      "f": "duahau"
+     },
+     {
+      "t": "最",
+      "f": "tao"
+     }
+    ],
+    "ans": 1,
+    "fb": "你看，他跑得多快啊！"
+   },
+   {
+    "prompt": "他从书包里拿＿＿一本书。",
+    "fruits": [
+     {
+      "t": "起来",
+      "f": "dao"
+     },
+     {
+      "t": "进去",
+      "f": "duahau"
+     },
+     {
+      "t": "上去",
+      "f": "cam"
+     },
+     {
+      "t": "出来",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 3,
+    "fb": "他从书包里拿出来一本书。"
+   },
+   {
+    "prompt": "我去过两＿＿北京。",
+    "fruits": [
+     {
+      "t": "张",
+      "f": "chuoi"
+     },
+     {
+      "t": "位",
+      "f": "cam"
+     },
+     {
+      "t": "条",
+      "f": "kiwi"
+     },
+     {
+      "t": "次",
+      "f": "dao"
+     }
+    ],
+    "ans": 3,
+    "fb": "我去过两次北京。"
+   },
+   {
+    "prompt": "我见过＿＿。",
+    "fruits": [
+     {
+      "t": "他次三",
+      "f": "chuoi"
+     },
+     {
+      "t": "他三次",
+      "f": "dao"
+     },
+     {
+      "t": "三次他",
+      "f": "tao"
+     },
+     {
+      "t": "三他次",
+      "f": "duahau"
+     }
+    ],
+    "ans": 1,
+    "fb": "我见过他三次。"
+   }
+  ],
+  "guoqiao": [
+   {
+    "tiles": [
+     "我们",
+     "送给老师",
+     "很多",
+     "花"
+    ],
+    "p": "Wǒmen sòng gěi lǎoshī hěn duō huā.",
+    "vi": "Chúng tôi tặng cô giáo nhiều hoa."
+   },
+   {
+    "tiles": [
+     "姐姐",
+     "比我",
+     "大",
+     "三岁"
+    ],
+    "p": "Jiějie bǐ wǒ dà sān suì.",
+    "vi": "Chị lớn hơn tôi ba tuổi."
+   },
+   {
+    "tiles": [
+     "楼下",
+     "站着",
+     "一个人"
+    ],
+    "p": "Lóu xià zhàn zhe yí ge rén.",
+    "vi": "Dưới nhà có một người đang đứng."
+   },
+   {
+    "tiles": [
+     "一起",
+     "过年",
+     "多好啊"
+    ],
+    "p": "Yìqǐ guò nián duō hǎo a!",
+    "vi": "Cùng nhau ăn Tết thì vui biết mấy!"
+   },
+   {
+    "tiles": [
+     "我",
+     "喝过",
+     "一次",
+     "奶茶"
+    ],
+    "p": "Wǒ hē guo yí cì nǎichá.",
+    "vi": "Tôi từng uống trà sữa một lần."
+   }
+  ]
+ },
+ "homework": {
+  "parts": [
+   {
+    "t": "1. Chọn đáp án đúng",
+    "items": [
+     {
+      "id": "q1",
+      "type": "mc",
+      "q": "他送___我一个本子。",
+      "opts": [
+       "着",
+       "到",
+       "给"
+      ],
+      "a": "给",
+      "ex": "送给 + người + vật."
+     },
+     {
+      "id": "q2",
+      "type": "mc",
+      "q": "哥哥比我大___。",
+      "opts": [
+       "很",
+       "有点儿",
+       "两岁"
+      ],
+      "a": "两岁",
+      "ex": "Adj + số lượng cụ thể."
+     },
+     {
+      "id": "q3",
+      "type": "mc",
+      "q": "这件衣服比那件贵___。",
+      "opts": [
+       "有点儿",
+       "真",
+       "一点儿"
+      ],
+      "a": "一点儿",
+      "ex": "Adj + 一点儿 / 一些."
+     },
+     {
+      "id": "q4",
+      "type": "mc",
+      "q": "门口站___一个小孩儿。",
+      "opts": [
+       "得",
+       "着",
+       "过"
+      ],
+      "a": "着",
+      "ex": "Nơi chốn + V + 着 + N."
+     },
+     {
+      "id": "q5",
+      "type": "mc",
+      "q": "你看，这个房子___漂亮啊！",
+      "opts": [
+       "比",
+       "最",
+       "多"
+      ],
+      "a": "多",
+      "ex": "多 + Adj + 啊！"
+     },
+     {
+      "id": "q6",
+      "type": "mc",
+      "q": "他从楼上走___了。",
+      "opts": [
+       "起来",
+       "下来",
+       "进来"
+      ],
+      "a": "下来",
+      "ex": "V + 下来: xuống (về phía người nói)."
+     },
+     {
+      "id": "q7",
+      "type": "mc",
+      "q": "我想再吃___烤鸭。",
+      "opts": [
+       "一次",
+       "一点",
+       "一个"
+      ],
+      "a": "一次",
+      "ex": "V + 一次 + O (đồ vật)."
+     },
+     {
+      "id": "q8",
+      "type": "mc",
+      "q": "我见过___。",
+      "opts": [
+       "两她次",
+       "她两次",
+       "两次她"
+      ],
+      "a": "她两次",
+      "ex": "O là đại từ đứng trước 次."
+     },
+     {
+      "id": "q9",
+      "type": "mc",
+      "q": "他___半年没回家了。",
+      "opts": [
+       "在",
+       "是",
+       "有"
+      ],
+      "a": "有",
+      "ex": "有 + thời gian + 没 + V + 了."
+     }
+    ]
+   },
+   {
+    "t": "2. Viết câu tiếng Trung (gõ chữ Hán)",
+    "note": "Mỗi câu dùng đúng điểm ngữ pháp trong ngoặc.",
+    "items": [
+     {
+      "id": "q10",
+      "type": "text",
+      "q": "Tôi lớn hơn em trai ba tuổi. (比)",
+      "acc": [
+       "我比弟弟大三岁。",
+       "我比我弟弟大三岁。"
+      ],
+      "a": "我比弟弟大三岁。",
+      "ex": "A 比 B + 大 + số tuổi."
+     },
+     {
+      "id": "q11",
+      "type": "text",
+      "q": "Dưới nhà có một người đang đứng. (V + 着)",
+      "acc": [
+       "楼下站着一个人。"
+      ],
+      "a": "楼下站着一个人。",
+      "ex": "Nơi chốn + V + 着 + N."
+     },
+     {
+      "id": "q12",
+      "type": "text",
+      "q": "Cùng nhau ăn Tết vui biết mấy! (多……啊)",
+      "acc": [
+       "一起过年多好啊！",
+       "一起过年多高兴啊！",
+       "一起过年多快乐啊！",
+       "我们一起过年多好啊！",
+       "我们一起过年多高兴啊！"
+      ],
+      "a": "一起过年多好啊！",
+      "ex": "多 + Adj + 啊！"
+     },
+     {
+      "id": "q13",
+      "type": "text",
+      "q": "Tôi từng đi Bắc Kinh hai lần. (次)",
+      "acc": [
+       "我去过两次北京。",
+       "我去过北京两次。"
+      ],
+      "a": "我去过两次北京。",
+      "ex": "V + 过 + số + 次."
+     }
+    ]
+   },
+   {
+    "t": "3. Tự đánh giá (学习小结 · sách tr.139)",
+    "items": [
+     {
+      "id": "x5-tdg",
+      "type": "photo",
+      "q": "Chép vào vở bảng tự đánh giá của sách: những từ em đã nhớ / chưa nhớ; 9 điểm ngữ pháp — đánh dấu “Đã hiểu”, “Đã biết dùng”; ghi những điểm em cần cố gắng. Nộp ảnh trên Google Classroom."
+     }
+    ]
+   }
+  ]
+ }
+}
