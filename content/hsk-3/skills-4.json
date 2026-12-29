@@ -1,0 +1,1846 @@
+{
+ "lesson": "4",
+ "noPy": true,
+ "cast": {
+  "wf": {
+   "img": "content/hsk-3/media/4/av-wangyifei.webp",
+   "zh": "王一飞",
+   "vi": "Vương Nhất Phi",
+   "v": "F2"
+  },
+  "tl": {
+   "img": "content/hsk-3/media/4/av-yangtongle.webp",
+   "zh": "杨同乐",
+   "vi": "Dương Đồng Lạc",
+   "v": "M"
+  },
+  "lw": {
+   "img": "content/hsk-3/media/4/av-liwen.webp",
+   "zh": "李文",
+   "vi": "Lý Văn",
+   "v": "M"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "vi": "YAOYAO",
+   "v": "F2"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "wf",
+    "tl",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "假期",
+       "opts": [
+        "biển",
+        "dùng; dùng (ăn, uống)",
+        "ngân hàng",
+        "kỳ nghỉ"
+       ],
+       "ans": 3,
+       "ex": "假期: kỳ nghỉ."
+      },
+      {
+       "type": "lw",
+       "w": "主意",
+       "opts": [
+        "thìa, muỗng",
+        "ý kiến, ý hay",
+        "phục vụ",
+        "thẻ tín dụng"
+       ],
+       "ans": 1,
+       "ex": "主意: ý kiến, ý hay."
+      },
+      {
+       "type": "lw",
+       "w": "宾馆",
+       "opts": [
+        "(cái, người…) khác",
+        "tắt, đóng",
+        "nếm thử",
+        "khách sạn"
+       ],
+       "ans": 3,
+       "ex": "宾馆: khách sạn."
+      },
+      {
+       "type": "lw",
+       "w": "满意",
+       "opts": [
+        "mì ăn liền",
+        "luôn, suốt; thẳng",
+        "hài lòng",
+        "nghe nói"
+       ],
+       "ans": 2,
+       "ex": "满意: hài lòng."
+      },
+      {
+       "type": "lw",
+       "w": "干净",
+       "opts": [
+        "sạch sẽ",
+        "trễ giờ (tàu, máy bay…)",
+        "cất cánh",
+        "chọn"
+       ],
+       "ans": 0,
+       "ex": "干净: sạch sẽ."
+      },
+      {
+       "type": "lw",
+       "w": "一直",
+       "opts": [
+        "đồ uống",
+        "nhất định, chắc chắn",
+        "luôn, suốt; thẳng",
+        "thảo nguyên"
+       ],
+       "ans": 2,
+       "ex": "一直: luôn, suốt; thẳng."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "草原",
+       "pic": {
+        "img": "media/4/h-caoyuan.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "草原: thảo nguyên."
+      },
+      {
+       "type": "ltf",
+       "w": "相机",
+       "pic": {
+        "img": "media/4/h-xiangji.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "相机: máy ảnh."
+      },
+      {
+       "type": "ltf",
+       "w": "马",
+       "pic": {
+        "img": "media/4/h-yang.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 马 (ngựa); ảnh là 羊 (dê, cừu)."
+      },
+      {
+       "type": "ltf",
+       "w": "月亮",
+       "pic": {
+        "img": "media/4/h-yueliang.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "月亮: mặt trăng."
+      },
+      {
+       "type": "ltf",
+       "w": "司机",
+       "pic": {
+        "img": "media/4/h-huanying.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 司机 (tài xế); ảnh là 欢迎 (hoan nghênh, chào mừng)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "草原上有很多牛。",
+         "au": "media/4/sk/9c39c2011c.mp3"
+        }
+       ],
+       "zh": "草原上有很多牛。",
+       "opts": [
+        {
+         "img": "media/4/h-ma.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/h-hai.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/h-niu.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "牛: bò.",
+       "au": "media/4/sk/9c39c2011c.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "tl",
+         "t": "飞机马上就要起飞了。",
+         "au": "media/4/sk/62a178418f.mp3"
+        }
+       ],
+       "zh": "飞机马上就要起飞了。",
+       "opts": [
+        {
+         "img": "media/4/h-siji.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/h-qifei.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/h-binguan.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "起飞: cất cánh.",
+       "au": "media/4/sk/62a178418f.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "我想去海边住几天。",
+         "au": "media/4/sk/2a3a31ce3f.mp3"
+        }
+       ],
+       "zh": "我想去海边住几天。",
+       "opts": [
+        {
+         "img": "media/4/h-yueliang.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/h-hai.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/h-caoyuan.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "海边: bờ biển.",
+       "au": "media/4/sk/2a3a31ce3f.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "那儿冷不冷？要不要多带几件衣服？",
+         "au": "media/4/sk/b925610a50.mp3"
+        },
+        {
+         "s": "tl",
+         "t": "一点儿也不冷，不用带。",
+         "au": "media/4/sk/2d8f32bd32.mp3"
+        }
+       ],
+       "opts": [
+        "那儿不冷。",
+        "那儿很冷。",
+        "要多带衣服。"
+       ],
+       "ans": 0,
+       "ex": "一点儿也不冷 = không lạnh chút nào.",
+       "au": "media/4/sk/d83023c6a30.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "除了你，你们家还有谁会骑马？",
+         "au": "media/4/sk/0d8fe3c736.mp3"
+        },
+        {
+         "s": "wf",
+         "t": "我爸爸也会，妈妈和妹妹不会。",
+         "au": "media/4/sk/5f947c6085.mp3"
+        }
+       ],
+       "opts": [
+        "她妈妈会骑马。",
+        "她家的人都会骑马。",
+        "她爸爸会骑马。"
+       ],
+       "ans": 2,
+       "ex": "我爸爸也会.",
+       "au": "media/4/sk/dec64caf252.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "tl",
+         "t": "你怎么现在才到？",
+         "au": "media/4/sk/6b449d89be.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "火车晚点了一个小时。",
+         "au": "media/4/sk/e3a1dd807c.mp3"
+        }
+       ],
+       "opts": [
+        "他起床晚了。",
+        "他打车来的。",
+        "火车晚点了。"
+       ],
+       "ans": 2,
+       "ex": "火车晚点了.",
+       "au": "media/4/sk/d6d480e0655.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "这个房间您满意吗？",
+         "au": "media/4/sk/c91f2d849b.mp3"
+        },
+        {
+         "s": "tl",
+         "t": "很满意，跟网上的照片一样漂亮。",
+         "au": "media/4/sk/36dc1dd03f.mp3"
+        }
+       ],
+       "opts": [
+        "房间跟照片不一样。",
+        "他很满意。",
+        "房间不漂亮。"
+       ],
+       "ans": 1,
+       "ex": "很满意，一样漂亮.",
+       "au": "media/4/sk/df0fe16b98b.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "假期",
+        "草原",
+        "主意",
+        "宾馆",
+        "相机"
+       ],
+       "tts": [
+        {
+         "s": "wf",
+         "t": "假期你想去哪儿玩？",
+         "gap": "假期",
+         "au": "media/4/sk/fd9e840f4f.mp3"
+        },
+        {
+         "s": "tl",
+         "t": "去草原骑马吧！",
+         "gap": "草原",
+         "au": "media/4/sk/68932193c8.mp3"
+        },
+        {
+         "s": "wf",
+         "t": "好主意！我去买机票。",
+         "gap": "主意",
+         "au": "media/4/sk/38294c04f4.mp3"
+        },
+        {
+         "s": "tl",
+         "t": "我来选宾馆。",
+         "gap": "宾馆",
+         "au": "media/4/sk/d1f386e4b5.mp3"
+        },
+        {
+         "s": "wf",
+         "t": "别忘了带相机。",
+         "gap": "相机",
+         "au": "media/4/sk/3ba70926c3.mp3"
+        }
+       ],
+       "ex": {
+        "假期": "kỳ nghỉ",
+        "草原": "thảo nguyên",
+        "主意": "ý kiến, ý hay",
+        "宾馆": "khách sạn",
+        "相机": "máy ảnh"
+       },
+       "au": "media/4/sk/df431377e56.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "wf",
+    "tl",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "那去草原吧？草原一点儿也不冷。",
+       "vi": "Thế đi thảo nguyên nhé? Thảo nguyên không lạnh chút nào.",
+       "au": "media/4/k1-5.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "这个主意好！我好久没骑马了。",
+       "vi": "Ý hay đấy! Lâu lắm rồi em không cưỡi ngựa.",
+       "au": "media/4/k1-6.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "买好了。星期六上午十点一刻起飞。",
+       "vi": "Mua rồi ạ. Mười giờ mười lăm sáng thứ Bảy cất cánh.",
+       "au": "media/4/k2-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "太好了！你看看要带什么东西？",
+       "vi": "Tuyệt quá! Em xem cần mang gì?",
+       "au": "media/4/k2-5.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "您好！不好意思，飞机晚点了，让您久等了。",
+       "vi": "Chào anh! Ngại quá, máy bay trễ giờ, để anh phải đợi lâu.",
+       "au": "media/4/k3-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "没关系。除了这个行李箱以外，还有别的东西吗？",
+       "vi": "Không sao. Ngoài chiếc vali này ra, còn đồ gì khác không ạ?",
+       "au": "media/4/k3-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "他特别热情，路上给我们介绍了很多东西，还准备了水果。",
+       "vi": "Anh ấy vô cùng nhiệt tình, trên đường giới thiệu cho chúng tôi rất nhiều thứ, còn chuẩn bị cả hoa quả.",
+       "au": "media/4/k4-3.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình.",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "下个假期你想做什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "下个假期你想做什么？",
+         "au": "media/4/sk/e9ba8160d3.mp3"
+        }
+       ],
+       "model": "下个假期我想去海边玩。",
+       "prefix": [
+        "下个假期",
+        "假期",
+        "我想",
+        "我要"
+       ],
+       "acc": [
+        "下个假期我想去海边玩",
+        "下个假期",
+        "假期"
+       ],
+       "ex": "下个假期我想……。",
+       "au": "media/4/sk/e9ba8160d3.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你喜欢海还是喜欢草原？为什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你喜欢海还是喜欢草原？为什么？",
+         "au": "media/4/sk/1a443b2212.mp3"
+        }
+       ],
+       "model": "我喜欢海，因为海边很漂亮。",
+       "prefix": [
+        "我喜欢",
+        "我更喜欢",
+        "我都喜欢",
+        "因为"
+       ],
+       "acc": [
+        "我喜欢海",
+        "我喜欢",
+        "我更喜欢"
+       ],
+       "ex": "我喜欢……，因为……。",
+       "au": "media/4/sk/1a443b2212.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "除了汉语，你还会说什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "除了汉语，你还会说什么？",
+         "au": "media/4/sk/775324ecca.mp3"
+        }
+       ],
+       "model": "除了汉语，我还会说越南语。",
+       "prefix": [
+        "除了",
+        "我还会",
+        "我还"
+       ],
+       "acc": [
+        "除了汉语",
+        "除了",
+        "我还会"
+       ],
+       "ex": "除了汉语，我还会说……。",
+       "au": "media/4/sk/775324ecca.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你跟你的好朋友一样高吗？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你跟你的好朋友一样高吗？",
+         "au": "media/4/sk/ddee65719f.mp3"
+        }
+       ],
+       "model": "我跟他不一样高，他比我高。",
+       "prefix": [
+        "我跟",
+        "一样",
+        "不一样",
+        "我们",
+        "他比我"
+       ],
+       "acc": [
+        "我跟他不一样高",
+        "我跟",
+        "一样"
+       ],
+       "ex": "我跟……一样高 / 不一样高。",
+       "au": "media/4/sk/ddee65719f.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你坐过飞机吗？飞机晚点了吗？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你坐过飞机吗？飞机晚点了吗？",
+         "au": "media/4/sk/5e43ebb58e.mp3"
+        }
+       ],
+       "model": "我坐过飞机，晚点了一个小时。",
+       "prefix": [
+        "我坐过",
+        "坐过",
+        "没坐过",
+        "我没",
+        "晚点"
+       ],
+       "acc": [
+        "我坐过飞机",
+        "我坐过",
+        "坐过"
+       ],
+       "ex": "我坐过 / 没坐过飞机，……。",
+       "au": "media/4/sk/5e43ebb58e.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/4/ws-qima.webp",
+        "alt": ""
+       },
+       "model": "她在骑马。",
+       "keys": [
+        [
+         "骑马"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "她在骑马。",
+         "au": "media/4/sk/f5600c9a84.mp3"
+        }
+       ],
+       "au": "media/4/sk/f5600c9a84.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/4/h-binguan.webp",
+        "alt": ""
+       },
+       "model": "这家宾馆的房间很干净。",
+       "keys": [
+        [
+         "宾馆",
+         "房间"
+        ],
+        [
+         "干净",
+         "大",
+         "漂亮"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "这家宾馆的房间很干净。",
+         "au": "media/4/sk/baac4871f6.mp3"
+        }
+       ],
+       "au": "media/4/sk/baac4871f6.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "tl"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "主意",
+        "别的",
+        "相机",
+        "一直"
+       ],
+       "ans": 0,
+       "ex": "zhǔyi = 主意.",
+       "q": "Chữ Hán của: zhǔyi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "饮料",
+        "号码",
+        "特别",
+        "晚点"
+       ],
+       "ans": 2,
+       "ex": "tèbié = 特别.",
+       "q": "Chữ Hán của: tèbié"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "草原",
+        "欢迎",
+        "满意",
+        "干净"
+       ],
+       "ans": 1,
+       "ex": "huānyíng = 欢迎.",
+       "q": "Chữ Hán của: huānyíng"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "记",
+        "关",
+        "渴",
+        "海"
+       ],
+       "ans": 3,
+       "ex": "hǎi = 海.",
+       "q": "Chữ Hán của: hǎi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "qǐ",
+        "qí",
+        "qì",
+        "qī"
+       ],
+       "ans": 1,
+       "ex": "骑: qí.",
+       "q": "Phiên âm của 骑",
+       "zh": "骑",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "bínguǎn",
+        "bìnguàn",
+        "bínguàn",
+        "bīnguǎn"
+       ],
+       "ans": 3,
+       "ex": "宾馆: bīnguǎn.",
+       "q": "Phiên âm của 宾馆",
+       "zh": "宾馆",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "jiāqì",
+        "jiǎqí",
+        "jiàqī",
+        "jiáqì"
+       ],
+       "ans": 2,
+       "ex": "假期: jiàqī.",
+       "q": "Phiên âm của 假期",
+       "zh": "假期",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Nghe mẫu rồi tự đọc từng câu; bật nghĩa khi cần.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "我们的旅游",
+       "lines": [
+        {
+         "s": "tl",
+         "t": "这个假期，我跟朋友们一起去草原玩了五天。",
+         "vi": "Kỳ nghỉ này, tôi cùng bạn bè đi thảo nguyên chơi năm ngày.",
+         "au": "media/4/sk/7bbb643c4e.mp3"
+        },
+        {
+         "s": "tl",
+         "t": "除了小李以外，我们都是第一次去草原。",
+         "vi": "Trừ Tiểu Lý ra, chúng tôi đều lần đầu đến thảo nguyên.",
+         "au": "media/4/sk/7a90509738.mp3"
+        },
+        {
+         "s": "tl",
+         "t": "那儿的天气特别好，一点儿也不热。",
+         "vi": "Thời tiết ở đó cực kỳ đẹp, không nóng chút nào.",
+         "au": "media/4/sk/a087d2dc9a.mp3"
+        },
+        {
+         "s": "tl",
+         "t": "白天我们骑马，看牛和羊；晚上吃羊肉，看月亮。",
+         "vi": "Ban ngày chúng tôi cưỡi ngựa, ngắm bò và dê; buổi tối ăn thịt dê, ngắm trăng.",
+         "au": "media/4/sk/3d7611737b.mp3"
+        },
+        {
+         "s": "tl",
+         "t": "我们住的宾馆跟别的不一样，房子是白色的，很漂亮，也很干净。",
+         "vi": "Khách sạn chúng tôi ở không giống nơi khác, nhà màu trắng, rất đẹp, cũng rất sạch.",
+         "au": "media/4/sk/8070662dfc.mp3"
+        },
+        {
+         "s": "tl",
+         "t": "大家都很满意，下次还想一起去。",
+         "vi": "Mọi người đều rất hài lòng, lần sau còn muốn đi cùng nhau.",
+         "au": "media/4/sk/4a1025d5bf.mp3"
+        }
+       ],
+       "au": "media/4/sk/d4e648cbe10.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "他们在草原玩了五天。",
+       "ans": true,
+       "ex": "玩了五天."
+      },
+      {
+       "type": "rtf",
+       "zh": "小李是第一次去草原。",
+       "ans": false,
+       "ex": "除了小李以外，都是第一次."
+      },
+      {
+       "type": "rtf",
+       "zh": "草原上很热。",
+       "ans": false,
+       "ex": "一点儿也不热."
+      },
+      {
+       "type": "rtf",
+       "zh": "大家都很满意。",
+       "ans": true,
+       "ex": "大家都很满意."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc đoạn văn, trả lời câu hỏi (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "他们白天做什么？",
+       "model": "骑马，看牛和羊。",
+       "keys": [
+        [
+         "骑马",
+         "牛",
+         "羊"
+        ]
+       ],
+       "ex": "骑马，看牛和羊。"
+      },
+      {
+       "type": "rq",
+       "zh": "晚上他们吃什么？",
+       "model": "吃羊肉。",
+       "keys": [
+        [
+         "羊肉"
+        ]
+       ],
+       "ex": "吃羊肉。"
+      },
+      {
+       "type": "rq",
+       "zh": "宾馆的房子是什么颜色的？",
+       "model": "白色的。",
+       "keys": [
+        [
+         "白"
+        ]
+       ],
+       "ex": "白色的。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "飞机几点起飞？",
+         "十点一刻。"
+        ],
+        [
+         "你怎么现在才到？",
+         "飞机晚点了。"
+        ],
+        [
+         "还要别的吗？",
+         "不要了，谢谢。"
+        ],
+        [
+         "这家宾馆怎么样？",
+         "又大又干净，我很满意。"
+        ]
+       ],
+       "ex": "几点起飞 → 十点一刻; 才到 → 晚点了; 别的 → 不要了; 宾馆 → 又大又干净."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "海",
+       "vi": "biển"
+      },
+      {
+       "type": "stroke",
+       "ch": "草",
+       "vi": "cỏ (草原)"
+      },
+      {
+       "type": "stroke",
+       "ch": "骑",
+       "vi": "cưỡi"
+      },
+      {
+       "type": "stroke",
+       "ch": "羊",
+       "vi": "dê, cừu"
+      },
+      {
+       "type": "stroke",
+       "ch": "先",
+       "vi": "trước"
+      },
+      {
+       "type": "stroke",
+       "ch": "满",
+       "vi": "đầy (满意)"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "一点儿",
+        "这个菜",
+        "不贵",
+        "也"
+       ],
+       "ans": "这个菜一点儿也不贵",
+       "ex": "Trật tự đúng: 这个菜一点儿也不贵。",
+       "as": "这个菜一点儿也不贵。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "一样",
+        "跟",
+        "高",
+        "妹妹",
+        "姐姐"
+       ],
+       "ans": "妹妹跟姐姐一样高",
+       "ex": "Trật tự đúng: 妹妹跟姐姐一样高。",
+       "as": "妹妹跟姐姐一样高。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "每天",
+        "除了星期天以外",
+        "都上班",
+        "他"
+       ],
+       "ans": "除了星期天以外他每天都上班",
+       "ex": "Trật tự đúng: 除了星期天以外，他每天都上班。",
+       "as": "除了星期天以外，他每天都上班。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "小时",
+        "晚点了",
+        "飞机",
+        "两个"
+       ],
+       "ans": "飞机晚点了两个小时",
+       "ex": "Trật tự đúng: 飞机晚点了两个小时。",
+       "as": "飞机晚点了两个小时。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "去宾馆",
+        "先",
+        "去吃饭",
+        "再",
+        "我们"
+       ],
+       "ans": "我们先去宾馆再去吃饭",
+       "ex": "Trật tự đúng: 我们先去宾馆，再去吃饭。",
+       "as": "我们先去宾馆，再去吃饭。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi không đói chút nào.",
+       "model": "我一点儿也不饿。",
+       "keys": [
+        [
+         "一点儿"
+        ],
+        [
+         "也",
+         "都"
+        ],
+        [
+         "不饿"
+        ]
+       ],
+       "ex": "一点儿也 / 都 + 不 + Adj."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Quyển sách này giống quyển của tôi.",
+       "model": "这本书跟我的一样。",
+       "keys": [
+        [
+         "跟",
+         "和"
+        ],
+        [
+         "一样"
+        ]
+       ],
+       "ex": "A 跟 B 一样."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Ngoài tiếng Trung, anh ấy còn biết nói tiếng Việt.",
+       "model": "除了汉语，他还会说越南语。",
+       "keys": [
+        [
+         "除了"
+        ],
+        [
+         "还",
+         "也"
+        ],
+        [
+         "越南"
+        ]
+       ],
+       "ex": "Câu mẫu: 除了汉语，他还会说越南语。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Máy bay sắp cất cánh rồi.",
+       "model": "飞机快要起飞了。",
+       "keys": [
+        [
+         "飞机"
+        ],
+        [
+         "起飞"
+        ],
+        [
+         "了"
+        ]
+       ],
+       "ex": "Câu mẫu: 飞机快要起飞了。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn tranh, viết câu",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “一点儿也不”.",
+       "model": "草原上一点儿也不热。",
+       "keys": [
+        [
+         "一点儿"
+        ],
+        [
+         "不"
+        ]
+       ],
+       "ex": "Câu mẫu: 草原上一点儿也不热。",
+       "pic": {
+        "img": "media/4/h-caoyuan.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “欢迎”.",
+       "model": "他们在欢迎新来的同学。",
+       "keys": [
+        [
+         "欢迎"
+        ]
+       ],
+       "ex": "Câu mẫu: 他们在欢迎新来的同学。",
+       "pic": {
+        "img": "media/4/h-huanying.webp",
+        "alt": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
+  "on-co": {
+   "cast": [
+    "wf",
+    "tl",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ôn Bài 2–3: nghe từ, chọn nghĩa",
+     "k": "Từ vựng Bài 2–3",
+     "go": "Cẩm Nang Bài 2–3",
+     "items": [
+      {
+       "type": "lw",
+       "w": "小区",
+       "opts": [
+        "khu nhà ở, khu dân cư",
+        "đũa",
+        "thuận tiện",
+        "đói"
+       ],
+       "ans": 0,
+       "ex": "小区: khu nhà ở, khu dân cư.",
+       "au": "media/3/w-xiaoqu.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "需要",
+       "opts": [
+        "chọn",
+        "bánh ga-tô",
+        "cần; nhu cầu",
+        "cưỡi, đi (xe đạp, xe máy)"
+       ],
+       "ans": 2,
+       "ex": "需要: cần; nhu cầu.",
+       "au": "media/3/w-xuyao.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "打扫",
+       "opts": [
+        "quét dọn",
+        "biển",
+        "ý kiến, ý hay",
+        "mặt trăng"
+       ],
+       "ans": 0,
+       "ex": "打扫: quét dọn.",
+       "au": "media/3/w-dasao.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "听说",
+       "opts": [
+        "chọn",
+        "bánh ga-tô",
+        "khu nhà ở, khu dân cư",
+        "nghe nói"
+       ],
+       "ans": 3,
+       "ex": "听说: nghe nói.",
+       "au": "media/3/w-tingshuo.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "银行",
+       "opts": [
+        "đói",
+        "ngân hàng",
+        "đồ uống",
+        "luôn, suốt; thẳng"
+       ],
+       "ans": 1,
+       "ex": "银行: ngân hàng.",
+       "au": "media/3/w-yinhang.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ôn ngữ pháp các bài trước",
+     "k": "Ngữ pháp bài cũ",
+     "go": "Cẩm Nang các bài trước",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "就",
+        "才",
+        "都"
+       ],
+       "ans": 1,
+       "ex": "Bài 3: muộn → 才.",
+       "zh": "他每天十二点＿＿睡觉。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "过",
+        "坏",
+        "到"
+       ],
+       "ans": 1,
+       "ex": "Bài 3: Adj + 坏了.",
+       "zh": "孩子们玩了一天，都累＿＿了。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "的",
+        "地",
+        "了吗"
+       ],
+       "ans": 0,
+       "ex": "Bài 3: 挺……的.",
+       "zh": "这个相机挺贵＿＿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "才",
+        "都",
+        "就"
+       ],
+       "ans": 2,
+       "ex": "Bài 2: ……就…….",
+       "zh": "你住哪儿，我＿＿住哪儿。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ôn Bài 4: ngữ pháp",
+     "k": "Ngữ pháp Bài 4",
+     "go": "Cẩm Nang Bài 4",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "就",
+        "才",
+        "也"
+       ],
+       "ans": 2,
+       "ex": "一 + lượng từ + N + 也 + 没.",
+       "zh": "他一句话＿＿没说。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "很高",
+        "高",
+        "高了吗"
+       ],
+       "ans": 1,
+       "ex": "一样 + Adj (không thêm 很).",
+       "zh": "我跟他一样＿＿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "除了我，他们都去。",
+        "他们都去除了我。",
+        "除了我，他们还去我。"
+       ],
+       "ans": 0,
+       "ex": "除了 A，……都…….",
+       "q": "Câu nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我一个人都不认识。",
+        "我一个人不认识都。",
+        "我都不认识一个人。"
+       ],
+       "ans": 0,
+       "ex": "一 + 个 + N + 都 + 不.",
+       "q": "Câu nào đúng?"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối bài cũ với bài mới",
+     "k": "Hỏi – đáp",
+     "go": "Giảng Đường Bài 4",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你的新家跟这个一样大吗？",
+         "不一样，我家小一点儿。"
+        ],
+        [
+         "除了空调，你还想买什么？",
+         "还想买一个洗衣机。"
+        ],
+        [
+         "昨天的电影怎么样？",
+         "一点儿意思也没有。"
+        ],
+        [
+         "你怎么这么早就起床了？",
+         "九点一刻的飞机。"
+        ]
+       ],
+       "ex": "一样大 → 小一点儿; 除了空调 → 洗衣机; 电影 → 一点儿意思也没有; 早起 → 飞机."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "那家宾馆",
+        "特别",
+        "干净",
+        "打扫得"
+       ],
+       "ans": "那家宾馆打扫得特别干净",
+       "ex": "Trật tự đúng: 那家宾馆打扫得特别干净。",
+       "as": "那家宾馆打扫得特别干净。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "我",
+        "一口水",
+        "都没喝",
+        "今天"
+       ],
+       "ans": "我今天一口水都没喝",
+       "ex": "Trật tự đúng: 我今天一口水都没喝。",
+       "as": "我今天一口水都没喝。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "才",
+        "到宾馆",
+        "他们",
+        "很晚"
+       ],
+       "ans": "他们很晚才到宾馆",
+       "ex": "Trật tự đúng: 他们很晚才到宾馆。",
+       "as": "他们很晚才到宾馆。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "还",
+        "我",
+        "除了相机",
+        "带了护照"
+       ],
+       "ans": "除了相机我还带了护照",
+       "ex": "Trật tự đúng: 除了相机，我还带了护照。",
+       "as": "除了相机，我还带了护照。"
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "wf",
+    "tl",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "海",
+       "pic": {
+        "img": "media/4/h-hai.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "海: biển."
+      },
+      {
+       "type": "ltf",
+       "w": "起飞",
+       "pic": {
+        "img": "media/4/h-qifei.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "起飞: cất cánh."
+      },
+      {
+       "type": "ltf",
+       "w": "牛",
+       "pic": {
+        "img": "media/4/h-ma.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 牛 (bò, trâu); ảnh là 马 (ngựa)."
+      },
+      {
+       "type": "ltf",
+       "w": "宾馆",
+       "pic": {
+        "img": "media/4/h-caoyuan.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 宾馆 (khách sạn); ảnh là 草原 (thảo nguyên)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "你看，今晚的月亮又大又漂亮。",
+         "au": "media/4/sk/e1ac39a2b9.mp3"
+        }
+       ],
+       "zh": "你看，今晚的月亮又大又漂亮。",
+       "opts": [
+        {
+         "img": "media/4/h-caoyuan.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/h-hai.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/h-yueliang.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "月亮: mặt trăng.",
+       "au": "media/4/sk/e1ac39a2b9.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "我每天骑车去上班。",
+         "au": "media/4/sk/98c39c68f4.mp3"
+        }
+       ],
+       "zh": "我每天骑车去上班。",
+       "opts": [
+        {
+         "img": "media/4/h-siji.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/h-qi.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/h-ma.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "骑车: đi xe đạp.",
+       "au": "media/4/sk/98c39c68f4.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "tl",
+         "t": "他在准备旅游的行李。",
+         "au": "media/4/sk/f451a182b0.mp3"
+        }
+       ],
+       "zh": "他在准备旅游的行李。",
+       "opts": [
+        {
+         "img": "media/4/h-manyi.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/nhom-k2.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/4/h-xiangji.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "准备行李: chuẩn bị hành lý.",
+       "au": "media/4/sk/f451a182b0.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu hỏi, chọn câu trả lời",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "先去宾馆吧。",
+        "坐车去。",
+        "先生，您好！"
+       ],
+       "ans": 0,
+       "ex": "先去哪儿 → 先去宾馆。",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "我们先去哪儿？",
+         "au": "media/4/sk/395ba55c79.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/4/sk/395ba55c79.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "她是我姐姐。",
+        "她一米六。",
+        "不一样，她比我高。"
+       ],
+       "ans": 2,
+       "ex": "一样高吗 → 不一样。",
+       "tts": [
+        {
+         "s": "tl",
+         "t": "你跟你姐姐一样高吗？",
+         "au": "media/4/sk/8d752300e3.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/4/sk/8d752300e3.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "你等很久吧。",
+        "我等你。",
+        "没关系，我也是才到的。"
+       ],
+       "ans": 2,
+       "ex": "久等了 → 没关系。",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "对不起，让你久等了！",
+         "au": "media/4/sk/4284fd10e9.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/4/sk/4284fd10e9.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "五十块。",
+        "不用了，谢谢！",
+        "别去了。"
+       ],
+       "ans": 1,
+       "ex": "别的 → 不用了。",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "还需要别的吗？",
+         "au": "media/4/sk/34e1e6b3bc.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/4/sk/34e1e6b3bc.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "草原",
+        "月亮",
+        "海"
+       ],
+       "ans": 0,
+       "ex": "草原: thảo nguyên.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/4/h-caoyuan.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "相机",
+        "宾馆",
+        "起飞"
+       ],
+       "ans": 0,
+       "ex": "相机: máy ảnh.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/4/h-xiangji.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "马",
+        "牛",
+        "羊"
+       ],
+       "ans": 2,
+       "ex": "羊: dê, cừu.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/4/h-yang.webp",
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "一点",
+        "一点儿",
+        "有点儿"
+       ],
+       "ans": 1,
+       "ex": "这件衣服一点儿也不贵。",
+       "zh": "这件衣服＿＿也不贵。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "一定",
+        "一直",
+        "一样"
+       ],
+       "ans": 1,
+       "ex": "昨天一直在下雨，我没出门。",
+       "zh": "昨天＿＿在下雨，我没出门。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "先",
+        "久",
+        "才"
+       ],
+       "ans": 0,
+       "ex": "你先走，我还有点儿事。",
+       "zh": "你＿＿走，我还有点儿事。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "主意",
+        "满意",
+        "欢迎"
+       ],
+       "ans": 2,
+       "ex": "欢迎你们来我家玩！",
+       "zh": "＿＿你们来我家玩！"
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "现在几点？",
+         "七点三刻。"
+        ],
+        [
+         "草原上冷不冷？",
+         "一点儿也不冷。"
+        ],
+        [
+         "你吃别的吗？",
+         "不吃了，我吃好了。"
+        ],
+        [
+         "你去多久？",
+         "五天就回来。"
+        ]
+       ],
+       "ex": "几点 → 七点三刻; 冷不冷 → 不冷; 别的 → 不吃了; 多久 → 五天."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "note": "Sắp xếp thẻ thành câu; gõ chữ Hán.",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "跟",
+        "那家",
+        "这家饭馆",
+        "好吃",
+        "一样"
+       ],
+       "ans": "这家饭馆跟那家一样好吃",
+       "ex": "Trật tự đúng: 这家饭馆跟那家一样好吃。",
+       "as": "这家饭馆跟那家一样好吃。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "除了他",
+        "都",
+        "来了",
+        "别的同学"
+       ],
+       "ans": "除了他别的同学都来了",
+       "ex": "Trật tự đúng: 除了他，别的同学都来了。",
+       "as": "除了他，别的同学都来了。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi không quen một người nào cả.",
+       "model": "我一个人都不认识。",
+       "keys": [
+        [
+         "一个人"
+        ],
+        [
+         "都",
+         "也"
+        ],
+        [
+         "不认识"
+        ]
+       ],
+       "ex": "Câu mẫu: 我一个人都不认识。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Phòng vừa to vừa sạch.",
+       "model": "房间又大又干净。",
+       "keys": [
+        [
+         "房间"
+        ],
+        [
+         "又大又干净",
+         "又干净又大"
+        ]
+       ],
+       "ex": "Câu mẫu: 房间又大又干净。"
+      },
+      {
+       "type": "rq",
+       "zh": "你最想去哪儿旅游？为什么？",
+       "model": "我最想去草原，因为我想骑马。",
+       "keys": [
+        [
+         "想去",
+         "喜欢"
+        ],
+        [
+         "因为"
+        ]
+       ],
+       "ex": "Trả lời theo ý em: 我最想去……，因为……。"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

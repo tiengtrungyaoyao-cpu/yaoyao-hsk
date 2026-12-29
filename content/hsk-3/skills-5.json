@@ -1,0 +1,1840 @@
+{
+ "lesson": "5",
+ "noPy": true,
+ "cast": {
+  "bj": {
+   "img": "content/hsk-3/media/5/av-baijiayue.webp",
+   "zh": "白家月",
+   "vi": "Bạch Gia Nguyệt",
+   "v": "F"
+  },
+  "lw": {
+   "img": "content/hsk-3/media/5/av-liwen.webp",
+   "zh": "李文",
+   "vi": "Lý Văn",
+   "v": "M"
+  },
+  "wx": {
+   "img": "content/hsk-3/media/5/av-wangyixue.webp",
+   "zh": "王一雪",
+   "vi": "Vương Nhất Tuyết",
+   "v": "F"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "vi": "YAOYAO",
+   "v": "F2"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "bj",
+    "lw",
+    "wx"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "锻炼",
+       "opts": [
+        "khu nhà ở, khu dân cư",
+        "ha ha (tiếng cười)",
+        "đặc biệt; vô cùng",
+        "rèn luyện, tập thể dục"
+       ],
+       "ans": 3,
+       "ex": "锻炼: rèn luyện, tập thể dục."
+      },
+      {
+       "type": "lw",
+       "w": "水平",
+       "opts": [
+        "có hứng thú, quan tâm",
+        "trình độ",
+        "leo, trèo",
+        "ha ha (tiếng cười)"
+       ],
+       "ans": 1,
+       "ex": "水平: trình độ."
+      },
+      {
+       "type": "lw",
+       "w": "难过",
+       "opts": [
+        "tầng, lớp",
+        "lâu",
+        "dê, cừu",
+        "buồn"
+       ],
+       "ans": 3,
+       "ex": "难过: buồn."
+      },
+      {
+       "type": "lw",
+       "w": "结束",
+       "opts": [
+        "áo khoác dài",
+        "thảo nguyên",
+        "kết thúc",
+        "thư điện tử, email"
+       ],
+       "ans": 2,
+       "ex": "结束: kết thúc."
+      },
+      {
+       "type": "lw",
+       "w": "终于",
+       "opts": [
+        "cuối cùng (cũng)",
+        "máy giặt",
+        "leo, trèo",
+        "làm (thủ tục, việc)"
+       ],
+       "ans": 0,
+       "ex": "终于: cuối cùng (cũng)."
+      },
+      {
+       "type": "lw",
+       "w": "比较",
+       "opts": [
+        "thư điện tử, email",
+        "quét dọn",
+        "so sánh; tương đối",
+        "luôn, suốt; thẳng"
+       ],
+       "ans": 2,
+       "ex": "比较: so sánh; tương đối."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "太阳",
+       "pic": {
+        "img": "media/5/h-taiyang.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "太阳: mặt trời."
+      },
+      {
+       "type": "ltf",
+       "w": "鞋",
+       "pic": {
+        "img": "media/5/h-xie.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "鞋: giày, dép."
+      },
+      {
+       "type": "ltf",
+       "w": "大衣",
+       "pic": {
+        "img": "media/5/h-xie.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 大衣 (áo khoác dài); ảnh là 鞋 (giày, dép)."
+      },
+      {
+       "type": "ltf",
+       "w": "音乐",
+       "pic": {
+        "img": "media/5/h-yinyue.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "音乐: âm nhạc."
+      },
+      {
+       "type": "ltf",
+       "w": "树",
+       "pic": {
+        "img": "media/5/h-shan.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 树 (cây); ảnh là 山 (núi)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "他们每天早上都去锻炼身体。",
+         "au": "media/5/sk/63a61e2aae.mp3"
+        }
+       ],
+       "zh": "他们每天早上都去锻炼身体。",
+       "opts": [
+        {
+         "img": "media/5/h-pa.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-hui.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-duanlian.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "锻炼身体: tập thể dục.",
+       "au": "media/5/sk/63a61e2aae.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "她收到了朋友送的礼物，高兴得很。",
+         "au": "media/5/sk/8c41841f92.mp3"
+        }
+       ],
+       "zh": "她收到了朋友送的礼物，高兴得很。",
+       "opts": [
+        {
+         "img": "media/5/h-nanguo.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-shoudao.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-feng.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "收到礼物: nhận quà.",
+       "au": "media/5/sk/8c41841f92.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "爷爷在给奶奶照相。",
+         "au": "media/5/sk/811d77694f.mp3"
+        }
+       ],
+       "zh": "爷爷在给奶奶照相。",
+       "opts": [
+        {
+         "img": "media/5/h-ganxingqu.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-zhaoxiang.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-haha.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "照相: chụp ảnh.",
+       "au": "media/5/sk/811d77694f.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "音乐会几点结束？",
+         "au": "media/5/sk/5fe98b3ec7.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "九点多，听完了我就去接你。",
+         "au": "media/5/sk/a1dd96f3a7.mp3"
+        }
+       ],
+       "opts": [
+        "音乐会九点多结束。",
+        "李文不去接她。",
+        "音乐会九点开始。"
+       ],
+       "ans": 0,
+       "ex": "九点多结束.",
+       "au": "media/5/sk/d5963a31c3e.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "你对画画感兴趣吗？",
+         "au": "media/5/sk/1e93e10b2d.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "我对画画不感兴趣，我喜欢音乐。",
+         "au": "media/5/sk/4e2e07bc54.mp3"
+        }
+       ],
+       "opts": [
+        "李文喜欢画画。",
+        "李文对音乐不感兴趣。",
+        "李文喜欢音乐。"
+       ],
+       "ans": 2,
+       "ex": "我喜欢音乐.",
+       "au": "media/5/sk/df9cf71b9fd.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "山上冷不冷？",
+         "au": "media/5/sk/47b9dc1bcc.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "冷得很，你穿上大衣吧。",
+         "au": "media/5/sk/e10e1a7de1.mp3"
+        }
+       ],
+       "opts": [
+        "不用穿大衣。",
+        "山上不冷。",
+        "山上很冷。"
+       ],
+       "ans": 2,
+       "ex": "冷得很 = 非常冷.",
+       "au": "media/5/sk/d605d83d521.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "你怎么没给我打电话？",
+         "au": "media/5/sk/150e521166.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "对不起，手机没电了。",
+         "au": "media/5/sk/7e24cebe32.mp3"
+        }
+       ],
+       "opts": [
+        "她忘了打电话。",
+        "她的手机没电了。",
+        "她的手机丢了。"
+       ],
+       "ans": 1,
+       "ex": "手机没电了.",
+       "au": "media/5/sk/d22aab5c5c1.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "拍照",
+        "水平",
+        "终于",
+        "锻炼",
+        "鞋"
+       ],
+       "tts": [
+        {
+         "s": "lw",
+         "t": "天终于晴了，我们去爬山吧！",
+         "gap": "终于",
+         "au": "media/5/sk/c7e44e9711.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "好啊，还能锻炼身体。",
+         "gap": "锻炼",
+         "au": "media/5/sk/fe2006387b.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "你穿这双鞋不舒服，换一双吧。",
+         "gap": "鞋",
+         "au": "media/5/sk/486ec48078.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "我带上相机，我们去拍照。",
+         "gap": "拍照",
+         "au": "media/5/sk/709d119655.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "太好了，你拍照的水平很高。",
+         "gap": "水平",
+         "au": "media/5/sk/cca54a656e.mp3"
+        }
+       ],
+       "ex": {
+        "终于": "cuối cùng (cũng)",
+        "锻炼": "rèn luyện, tập thể dục",
+        "鞋": "giày, dép",
+        "拍照": "chụp ảnh",
+        "水平": "trình độ"
+       },
+       "au": "media/5/sk/dc89f3c2d20.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "bj",
+    "lw",
+    "wx"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "这个星期总是阴天，今天终于晴了。",
+       "vi": "Tuần này trời cứ âm u mãi, hôm nay cuối cùng cũng nắng.",
+       "au": "media/5/k1-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "现在天气好得很！我们去爬山怎么样？",
+       "vi": "Bây giờ thời tiết đẹp lắm! Chúng mình đi leo núi nhé?",
+       "au": "media/5/k1-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "这些照片是谁给您照的？张张都非常好看。",
+       "vi": "Mấy tấm ảnh này ai chụp cho chị thế? Tấm nào cũng rất đẹp.",
+       "au": "media/5/k2-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "一飞。她对拍照一直很感兴趣，经常给我照相。",
+       "vi": "Nhất Phi đấy. Em ấy luôn rất thích chụp ảnh, hay chụp cho chị.",
+       "au": "media/5/k2-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "挺好的。等一下，后边走过去两个人。",
+       "vi": "Đẹp ạ. Đợi chút, phía sau có hai người đi qua.",
+       "au": "media/5/k3-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "树上飞来了几只鸟，我就看它们吧。",
+       "vi": "Trên cây có mấy con chim bay đến, chị nhìn chúng vậy.",
+       "au": "media/5/k3-7.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "家月，我收到了你的那封邮件，也看到了你给我照的照片，张张都很漂亮。",
+       "vi": "Gia Nguyệt, chị nhận được email của em rồi, cũng xem ảnh em chụp cho chị rồi, tấm nào cũng rất đẹp.",
+       "au": "media/5/k4-1.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình.",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "你对什么感兴趣？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你对什么感兴趣？",
+         "au": "media/5/sk/86c91847fa.mp3"
+        }
+       ],
+       "model": "我对音乐感兴趣。",
+       "prefix": [
+        "我对",
+        "感兴趣",
+        "我喜欢",
+        "兴趣"
+       ],
+       "acc": [
+        "我对音乐感兴趣",
+        "我对",
+        "感兴趣"
+       ],
+       "ex": "我对……感兴趣。",
+       "au": "media/5/sk/86c91847fa.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你天天锻炼身体吗？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你天天锻炼身体吗？",
+         "au": "media/5/sk/5b9d2372c3.mp3"
+        }
+       ],
+       "model": "我不是天天锻炼，一个星期锻炼三次。",
+       "prefix": [
+        "我天天",
+        "我不",
+        "我每天",
+        "锻炼",
+        "一个星期"
+       ],
+       "acc": [
+        "我不是天天锻炼",
+        "我天天",
+        "我不"
+       ],
+       "ex": "我天天 / 不是天天锻炼。",
+       "au": "media/5/sk/5b9d2372c3.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你下了课就做什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你下了课就做什么？",
+         "au": "media/5/sk/4bb2c38586.mp3"
+        }
+       ],
+       "model": "我下了课就回家做饭。",
+       "prefix": [
+        "我下了课就",
+        "下了课",
+        "我就",
+        "回家"
+       ],
+       "acc": [
+        "我下了课就回家做饭",
+        "我下了课就",
+        "下了课"
+       ],
+       "ex": "我下了课就……。",
+       "au": "media/5/sk/4bb2c38586.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你拍照的水平怎么样？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你拍照的水平怎么样？",
+         "au": "media/5/sk/51bf50b5df.mp3"
+        }
+       ],
+       "model": "我拍照的水平不高。",
+       "prefix": [
+        "我拍照",
+        "水平",
+        "很高",
+        "不高",
+        "还可以"
+       ],
+       "acc": [
+        "我拍照的水平不高",
+        "我拍照",
+        "水平"
+       ],
+       "ex": "我拍照的水平……。",
+       "au": "media/5/sk/51bf50b5df.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "今天天气怎么样？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "今天天气怎么样？",
+         "au": "media/5/sk/f0acf6c21c.mp3"
+        }
+       ],
+       "model": "今天天气好得很。",
+       "prefix": [
+        "今天",
+        "天气",
+        "得很",
+        "很好",
+        "很热",
+        "很冷"
+       ],
+       "acc": [
+        "今天天气好得很",
+        "今天",
+        "天气"
+       ],
+       "ex": "今天天气……得很。",
+       "au": "media/5/sk/f0acf6c21c.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/5/ws-pashan.webp",
+        "alt": ""
+       },
+       "model": "他们在爬山。",
+       "keys": [
+        [
+         "爬山",
+         "山"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "他们在爬山。",
+         "au": "media/5/sk/62fc9292b1.mp3"
+        }
+       ],
+       "au": "media/5/sk/62fc9292b1.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/5/h-nanguo.webp",
+        "alt": ""
+       },
+       "model": "她看起来很难过。",
+       "keys": [
+        [
+         "难过"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "她看起来很难过。",
+         "au": "media/5/sk/f47009f1c0.mp3"
+        }
+       ],
+       "au": "media/5/sk/f47009f1c0.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "bj"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "感兴趣",
+        "洗衣机",
+        "卫生间",
+        "方便面"
+       ],
+       "ans": 0,
+       "ex": "gǎn xìngqù = 感兴趣.",
+       "q": "Chữ Hán của: gǎn xìngqù"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "哈哈",
+        "音乐",
+        "邮件",
+        "服务"
+       ],
+       "ans": 2,
+       "ex": "yóujiàn = 邮件.",
+       "q": "Chữ Hán của: yóujiàn"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "照片",
+        "音乐",
+        "总是",
+        "太阳"
+       ],
+       "ans": 1,
+       "ex": "yīnyuè = 音乐.",
+       "q": "Chữ Hán của: yīnyuè"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "护照",
+        "照片",
+        "重要",
+        "照相"
+       ],
+       "ans": 3,
+       "ex": "zhào xiàng = 照相.",
+       "q": "Chữ Hán của: zhào xiàng"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "bījiāo",
+        "bǐjiào",
+        "bíjiáo",
+        "bījiǎo"
+       ],
+       "ans": 1,
+       "ex": "比较: bǐjiào.",
+       "q": "Phiên âm của 比较",
+       "zh": "比较",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "hǎhā",
+        "háhā",
+        "hǎhá",
+        "hāhā"
+       ],
+       "ans": 3,
+       "ex": "哈哈: hāhā.",
+       "q": "Phiên âm của 哈哈",
+       "zh": "哈哈",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "duànliǎn",
+        "duánliàn",
+        "duànliàn",
+        "duànliān"
+       ],
+       "ans": 2,
+       "ex": "锻炼: duànliàn.",
+       "q": "Phiên âm của 锻炼",
+       "zh": "锻炼",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Nghe mẫu rồi tự đọc từng câu; bật nghĩa khi cần.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "星期天的音乐会",
+       "lines": [
+        {
+         "s": "bj",
+         "t": "这个星期总是下雨，我天天都在家看书。",
+         "vi": "Tuần này cứ mưa suốt, ngày nào tôi cũng ở nhà đọc sách.",
+         "au": "media/5/sk/e33d67209d.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "星期天，天终于晴了，太阳出来了。",
+         "vi": "Chủ nhật, cuối cùng trời cũng nắng, mặt trời ló ra.",
+         "au": "media/5/sk/14e41bc90a.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "我收到李文的邮件，他说有两张音乐会的票。",
+         "vi": "Tôi nhận được email của Lý Văn, cậu ấy nói có hai vé hòa nhạc.",
+         "au": "media/5/sk/48454efe11.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "我对中国音乐很感兴趣，吃了午饭就去找他了。",
+         "vi": "Tôi rất thích nhạc Trung Quốc, ăn trưa xong là đi tìm cậu ấy.",
+         "au": "media/5/sk/6180158740.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "音乐会好听得很，来听的人也多得很。",
+         "vi": "Buổi hòa nhạc hay lắm, người đến nghe cũng đông lắm.",
+         "au": "media/5/sk/36edc56653.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "结束的时候，我们在门口照了几张相，张张都很好看。",
+         "vi": "Lúc kết thúc, chúng tôi chụp mấy tấm ảnh ở cửa, tấm nào cũng đẹp.",
+         "au": "media/5/sk/e0be43e834.mp3"
+        }
+       ],
+       "au": "media/5/sk/d818b4bdb3e.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "这个星期天气一直很好。",
+       "ans": false,
+       "ex": "总是下雨."
+      },
+      {
+       "type": "rtf",
+       "zh": "票是李文的。",
+       "ans": true,
+       "ex": "他说有两张音乐会的票."
+      },
+      {
+       "type": "rtf",
+       "zh": "她吃了晚饭才去找李文。",
+       "ans": false,
+       "ex": "吃了午饭就去."
+      },
+      {
+       "type": "rtf",
+       "zh": "照片都很好看。",
+       "ans": true,
+       "ex": "张张都很好看."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc đoạn văn, trả lời câu hỏi (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "下雨的时候，她在家做什么？",
+       "model": "她在家看书。",
+       "keys": [
+        [
+         "看书"
+        ]
+       ],
+       "ex": "她在家看书。"
+      },
+      {
+       "type": "rq",
+       "zh": "她对什么感兴趣？",
+       "model": "她对中国音乐感兴趣。",
+       "keys": [
+        [
+         "音乐"
+        ]
+       ],
+       "ex": "她对中国音乐感兴趣。"
+      },
+      {
+       "type": "rq",
+       "zh": "他们在哪儿照相了？",
+       "model": "在门口。",
+       "keys": [
+        [
+         "门口"
+        ]
+       ],
+       "ex": "在门口。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你在干什么？",
+         "我在写邮件呢。"
+        ],
+        [
+         "电影结束了吗？",
+         "还没有，还有十分钟。"
+        ],
+        [
+         "这双鞋怎么样？",
+         "挺舒服的，就是贵得很。"
+        ],
+        [
+         "他怎么了？",
+         "没考好，很难过。"
+        ]
+       ],
+       "ex": "干什么 → 写邮件; 结束了吗 → 还有十分钟; 鞋 → 舒服; 怎么了 → 难过."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "山",
+       "vi": "núi"
+      },
+      {
+       "type": "stroke",
+       "ch": "树",
+       "vi": "cây"
+      },
+      {
+       "type": "stroke",
+       "ch": "鞋",
+       "vi": "giày"
+      },
+      {
+       "type": "stroke",
+       "ch": "电",
+       "vi": "điện"
+      },
+      {
+       "type": "stroke",
+       "ch": "爬",
+       "vi": "leo"
+      },
+      {
+       "type": "stroke",
+       "ch": "照",
+       "vi": "chụp"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "好吃",
+        "都",
+        "这些水果",
+        "个个"
+       ],
+       "ans": "这些水果个个都好吃",
+       "ex": "Trật tự đúng: 这些水果个个都好吃。",
+       "as": "这些水果个个都好吃。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "前面",
+        "一位",
+        "女老师",
+        "走过来"
+       ],
+       "ans": "前面走过来一位女老师",
+       "ex": "Trật tự đúng: 前面走过来一位女老师。",
+       "as": "前面走过来一位女老师。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "吃了药",
+        "就",
+        "我",
+        "睡觉了"
+       ],
+       "ans": "我吃了药就睡觉了",
+       "ex": "Trật tự đúng: 我吃了药就睡觉了。",
+       "as": "我吃了药就睡觉了。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "他",
+        "不感兴趣",
+        "对",
+        "锻炼身体"
+       ],
+       "ans": "他对锻炼身体不感兴趣",
+       "ex": "Trật tự đúng: 他对锻炼身体不感兴趣。",
+       "as": "他对锻炼身体不感兴趣。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "冷",
+        "得",
+        "很",
+        "山上"
+       ],
+       "ans": "山上冷得很",
+       "ex": "Trật tự đúng: 山上冷得很。",
+       "as": "山上冷得很。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Thời tiết hôm nay đẹp lắm.",
+       "model": "今天天气好得很。",
+       "keys": [
+        [
+         "天气"
+        ],
+        [
+         "好得很",
+         "非常好",
+         "很好"
+        ]
+       ],
+       "ex": "Adj + 得很.",
+       "forbid": [
+        "很好得很"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi rất hứng thú với âm nhạc.",
+       "model": "我对音乐很感兴趣。",
+       "keys": [
+        [
+         "对音乐"
+        ],
+        [
+         "感兴趣",
+         "有兴趣"
+        ]
+       ],
+       "ex": "对 + N + 感兴趣."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tan học là tôi về nhà.",
+       "model": "我下了课就回家。",
+       "keys": [
+        [
+         "下了课"
+        ],
+        [
+         "就回家"
+        ]
+       ],
+       "ex": "……了……就……."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Cuối cùng tôi cũng nhận được email rồi.",
+       "model": "我终于收到邮件了。",
+       "keys": [
+        [
+         "终于"
+        ],
+        [
+         "收到"
+        ],
+        [
+         "邮件"
+        ]
+       ],
+       "ex": "Câu mẫu: 我终于收到邮件了。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn tranh, viết câu",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết câu: 树上飞来了……",
+       "model": "树上飞来了两只小鸟。",
+       "keys": [
+        [
+         "树上"
+        ],
+        [
+         "飞来"
+        ],
+        [
+         "鸟"
+        ]
+       ],
+       "ex": "Câu mẫu: 树上飞来了两只小鸟。",
+       "pic": {
+        "img": "media/5/h-shu.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “照” hoặc “拍照”.",
+       "model": "他们在外面拍照。",
+       "keys": [
+        [
+         "照"
+        ]
+       ],
+       "ex": "Câu mẫu: 他们在外面拍照。",
+       "pic": {
+        "img": "media/5/h-zhao.webp",
+        "alt": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
+  "on-co": {
+   "cast": [
+    "bj",
+    "lw",
+    "wx"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ôn Bài 3–4: nghe từ, chọn nghĩa",
+     "k": "Từ vựng Bài 3–4",
+     "go": "Cẩm Nang Bài 3–4",
+     "items": [
+      {
+       "type": "lw",
+       "w": "宾馆",
+       "opts": [
+        "khách sạn",
+        "buổi (họp, nhạc…), cuộc họp",
+        "âm nhạc",
+        "tủ lạnh"
+       ],
+       "ans": 0,
+       "ex": "宾馆: khách sạn.",
+       "au": "media/4/w-binguan.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "一直",
+       "opts": [
+        "đặc biệt; vô cùng",
+        "leo, trèo",
+        "luôn, suốt; thẳng",
+        "chụp (ảnh); soi, chiếu"
+       ],
+       "ans": 2,
+       "ex": "一直: luôn, suốt; thẳng.",
+       "au": "media/4/w-yizhi.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "满意",
+       "opts": [
+        "hài lòng",
+        "đèn",
+        "mặt trời",
+        "khá, rất"
+       ],
+       "ans": 0,
+       "ex": "满意: hài lòng.",
+       "au": "media/4/w-manyi.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "特别",
+       "opts": [
+        "biển",
+        "khắc (15 phút)",
+        "hoan nghênh, chào mừng",
+        "đặc biệt; vô cùng"
+       ],
+       "ans": 3,
+       "ex": "特别: đặc biệt; vô cùng.",
+       "au": "media/4/w-tebie.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "晚点",
+       "opts": [
+        "thư điện tử, email",
+        "trễ giờ (tàu, máy bay…)",
+        "giày, dép",
+        "nhất định, chắc chắn"
+       ],
+       "ans": 1,
+       "ex": "晚点: trễ giờ (tàu, máy bay…).",
+       "au": "media/4/w-wandian.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ôn ngữ pháp các bài trước",
+     "k": "Ngữ pháp bài cũ",
+     "go": "Cẩm Nang các bài trước",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "才",
+        "也",
+        "就"
+       ],
+       "ans": 1,
+       "ex": "Bài 4: 一……也没…….",
+       "zh": "我一口水＿＿没喝。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "对",
+        "跟",
+        "比"
+       ],
+       "ans": 1,
+       "ex": "Bài 4: A 跟 B 一样.",
+       "zh": "我的大衣＿＿你的一样。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "还",
+        "才",
+        "都"
+       ],
+       "ans": 0,
+       "ex": "Bài 4: 除了……还…….",
+       "zh": "除了爬山，我＿＿喜欢游泳。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "再",
+        "才",
+        "就"
+       ],
+       "ans": 2,
+       "ex": "Bài 3: nhanh → 就.",
+       "zh": "他五分钟＿＿吃完了。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ôn Bài 5: ngữ pháp",
+     "k": "Ngữ pháp Bài 5",
+     "go": "Cẩm Nang Bài 5",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "地",
+        "的",
+        "得"
+       ],
+       "ans": 2,
+       "ex": "Adj + 得很.",
+       "zh": "这儿的菜便宜＿＿很。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "一件",
+        "件件",
+        "每件件"
+       ],
+       "ans": 1,
+       "ex": "Lặp lượng từ.",
+       "zh": "她的衣服＿＿都很贵。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "那边走过来两个人。",
+        "两个人那边走过来了。",
+        "走过来那边两个人。"
+       ],
+       "ans": 0,
+       "ex": "Nơi chốn + V + 过来 + N.",
+       "q": "Câu nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我到了家就给你打电话。",
+        "我就到了家给你打电话。",
+        "我到家就给了你打电话。"
+       ],
+       "ans": 0,
+       "ex": "V₁ + 了 + O + 就 + V₂.",
+       "q": "Câu nào đúng?"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối bài cũ với bài mới",
+     "k": "Hỏi – đáp",
+     "go": "Giảng Đường Bài 5",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你怎么这么高兴？",
+         "我终于收到他的邮件了！"
+        ],
+        [
+         "除了拍照，你还对什么感兴趣？",
+         "还对音乐感兴趣。"
+        ],
+        [
+         "那家宾馆的服务怎么样？",
+         "好得很，一点儿问题也没有。"
+        ],
+        [
+         "飞机几点起飞？",
+         "我们吃了饭就走，不晚。"
+        ]
+       ],
+       "ex": "高兴 → 收到邮件; 还对什么 → 音乐; 服务 → 好得很; 起飞 → 吃了饭就走."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "跟",
+        "这里的",
+        "山上的房子",
+        "不一样"
+       ],
+       "ans": "山上的房子跟这里的不一样",
+       "ex": "Trật tự đúng: 山上的房子跟这里的不一样。",
+       "as": "山上的房子跟这里的不一样。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "都去",
+        "天天",
+        "他",
+        "锻炼"
+       ],
+       "ans": "他天天都去锻炼",
+       "ex": "Trật tự đúng: 他天天都去锻炼。",
+       "as": "他天天都去锻炼。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "没照",
+        "一张照片",
+        "也",
+        "我"
+       ],
+       "ans": "我一张照片也没照",
+       "ex": "Trật tự đúng: 我一张照片也没照。",
+       "as": "我一张照片也没照。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "我们就",
+        "音乐会",
+        "听完了",
+        "回宾馆"
+       ],
+       "ans": "听完了音乐会我们就回宾馆",
+       "ex": "Trật tự đúng: 听完了音乐会我们就回宾馆。",
+       "as": "听完了音乐会我们就回宾馆。"
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "bj",
+    "lw",
+    "wx"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "邮件",
+       "pic": {
+        "img": "media/5/h-youjian.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "邮件: thư điện tử, email."
+      },
+      {
+       "type": "ltf",
+       "w": "山",
+       "pic": {
+        "img": "media/5/h-shan.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "山: núi."
+      },
+      {
+       "type": "ltf",
+       "w": "难过",
+       "pic": {
+        "img": "media/5/h-haha.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 难过 (buồn); ảnh là 哈哈 (ha ha (tiếng cười))."
+      },
+      {
+       "type": "ltf",
+       "w": "锻炼",
+       "pic": {
+        "img": "media/5/h-paizhao.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 锻炼 (rèn luyện, tập thể dục); ảnh là 拍照 (chụp ảnh)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "今天的太阳真大！",
+         "au": "media/5/sk/665beb4851.mp3"
+        }
+       ],
+       "zh": "今天的太阳真大！",
+       "opts": [
+        {
+         "img": "media/5/h-shu.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-dian.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-taiyang.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "太阳: mặt trời.",
+       "au": "media/5/sk/665beb4851.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "这件大衣多少钱？",
+         "au": "media/5/sk/4b45057654.mp3"
+        }
+       ],
+       "zh": "这件大衣多少钱？",
+       "opts": [
+        {
+         "img": "media/5/h-xie.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-dayi.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-feng.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "大衣: áo khoác dài.",
+       "au": "media/5/sk/4b45057654.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "爸爸在公司有个会。",
+         "au": "media/5/sk/7e1c91df78.mp3"
+        }
+       ],
+       "zh": "爸爸在公司有个会。",
+       "opts": [
+        {
+         "img": "media/5/h-zhao.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-hui.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/5/h-duanlian.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "会: cuộc họp.",
+       "au": "media/5/sk/7e1c91df78.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu hỏi, chọn câu trả lời",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "收到了，谢谢！",
+        "邮件很长。",
+        "我写邮件呢。"
+       ],
+       "ans": 0,
+       "ex": "收到了吗 → 收到了。",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "你收到我的邮件了吗？",
+         "au": "media/5/sk/f28335919f.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/5/sk/f28335919f.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "两张都是我照的。",
+        "有两张。",
+        "我比较喜欢这张。"
+       ],
+       "ans": 2,
+       "ex": "哪张 → 比较喜欢这张。",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "这两张照片，你喜欢哪张？",
+         "au": "media/5/sk/6b7a5ccf6d.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/5/sk/6b7a5ccf6d.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "你家真漂亮。",
+        "我来过你家。",
+        "我下了班就去。"
+       ],
+       "ans": 2,
+       "ex": "什么时候 → 下了班就去。",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "你什么时候来我家？",
+         "au": "media/5/sk/fb90a8de6e.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/5/sk/fb90a8de6e.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "山很高。",
+        "多得很。",
+        "我爬过山。"
+       ],
+       "ans": 1,
+       "ex": "人多吗 → 多得很。",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "山上人多吗？",
+         "au": "media/5/sk/d899f1a51a.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/5/sk/d899f1a51a.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "太阳",
+        "山",
+        "树"
+       ],
+       "ans": 0,
+       "ex": "太阳: mặt trời.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/5/h-taiyang.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "鞋",
+        "大衣",
+        "电"
+       ],
+       "ans": 0,
+       "ex": "鞋: giày, dép.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/5/h-xie.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "难过",
+        "拍照",
+        "锻炼"
+       ],
+       "ans": 2,
+       "ex": "锻炼: rèn luyện, tập thể dục.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/5/h-duanlian.webp",
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "比较",
+        "终于",
+        "总是"
+       ],
+       "ans": 1,
+       "ex": "等了三天，天终于晴了。",
+       "zh": "等了三天，天＿＿晴了。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "终于",
+        "总是",
+        "一定"
+       ],
+       "ans": 1,
+       "ex": "他总是忘了关灯。",
+       "zh": "他＿＿忘了关灯。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "比较",
+        "结束",
+        "锻炼"
+       ],
+       "ans": 0,
+       "ex": "你比较一下，哪个好看？",
+       "zh": "你＿＿一下，哪个好看？"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "兴趣",
+        "邮件",
+        "水平"
+       ],
+       "ans": 2,
+       "ex": "我的中文水平还不高。",
+       "zh": "我的中文＿＿还不高。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你想听什么？",
+         "听音乐吧，我对电影不感兴趣。"
+        ],
+        [
+         "树下站着的人是谁？",
+         "是我弟弟，他在拍照。"
+        ],
+        [
+         "会什么时候结束？",
+         "快了，还有五分钟。"
+        ],
+        [
+         "这张照片是谁照的？真难看！",
+         "哈哈，是我照的。"
+        ]
+       ],
+       "ex": "听什么 → 音乐; 是谁 → 弟弟; 什么时候结束 → 五分钟; 谁照的 → 我照的."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "note": "Sắp xếp thẻ thành câu; gõ chữ Hán.",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "都",
+        "个个",
+        "高兴得很",
+        "孩子们"
+       ],
+       "ans": "孩子们个个都高兴得很",
+       "ex": "Trật tự đúng: 孩子们个个都高兴得很。",
+       "as": "孩子们个个都高兴得很。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "就",
+        "我",
+        "睡觉了",
+        "到了宾馆"
+       ],
+       "ans": "我到了宾馆就睡觉了",
+       "ex": "Trật tự đúng: 我到了宾馆就睡觉了。",
+       "as": "我到了宾馆就睡觉了。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Ngày nào anh ấy cũng đi leo núi.",
+       "model": "他天天去爬山。",
+       "keys": [
+        [
+         "天天",
+         "每天"
+        ],
+        [
+         "爬山"
+        ]
+       ],
+       "ex": "Câu mẫu: 他天天去爬山。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Buổi hòa nhạc mấy giờ kết thúc?",
+       "model": "音乐会几点结束？",
+       "keys": [
+        [
+         "音乐会"
+        ],
+        [
+         "几点",
+         "什么时候"
+        ],
+        [
+         "结束"
+        ]
+       ],
+       "ex": "Câu mẫu: 音乐会几点结束？"
+      },
+      {
+       "type": "rq",
+       "zh": "你对什么感兴趣？为什么？",
+       "model": "我对拍照感兴趣，因为我喜欢漂亮的照片。",
+       "keys": [
+        [
+         "感兴趣",
+         "兴趣",
+         "喜欢"
+        ],
+        [
+         "因为"
+        ]
+       ],
+       "ex": "Trả lời theo ý em: 我对……感兴趣，因为……。"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -169,6 +169,14 @@
   "3": {
    "title": "这个小区挺好的 · Khu nhà này khá tốt",
    "file": "3.json"
+  },
+  "4": {
+   "title": "这家宾馆跟别的都不一样 · Khách sạn này không giống những nơi khác",
+   "file": "4.json"
+  },
+  "5": {
+   "title": "这样的照片才好看 · Ảnh thế này mới đẹp",
+   "file": "5.json"
   }
  }
 }

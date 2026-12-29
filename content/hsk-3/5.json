@@ -1,0 +1,810 @@
+{
+ "lesson": "5",
+ "title": "这样的照片才好看 · Ảnh thế này mới đẹp",
+ "giangDuong": {
+  "source": "《新HSK教程3》第5课.pptx",
+  "slides": "slides-5.json"
+ },
+ "vocab": [
+  {
+   "h": "总是",
+   "p": "zǒngshì",
+   "m": "luôn luôn, lúc nào cũng",
+   "a": "media/5/w-zongshi.mp3"
+  },
+  {
+   "h": "终于",
+   "p": "zhōngyú",
+   "m": "cuối cùng (cũng)",
+   "a": "media/5/w-zhongyu.mp3"
+  },
+  {
+   "h": "爬",
+   "p": "pá",
+   "m": "leo, trèo",
+   "a": "media/5/w-pa.mp3"
+  },
+  {
+   "h": "山",
+   "p": "shān",
+   "m": "núi",
+   "a": "media/5/w-shan.mp3"
+  },
+  {
+   "h": "锻炼",
+   "p": "duànliàn",
+   "m": "rèn luyện, tập thể dục",
+   "a": "media/5/w-duanlian.mp3"
+  },
+  {
+   "h": "照",
+   "p": "zhào",
+   "m": "chụp (ảnh); soi, chiếu",
+   "a": "media/5/w-zhao.mp3"
+  },
+  {
+   "h": "鞋",
+   "p": "xié",
+   "m": "giày, dép",
+   "a": "media/5/w-xie.mp3"
+  },
+  {
+   "h": "大衣",
+   "p": "dàyī",
+   "m": "áo khoác dài",
+   "a": "media/5/w-dayi.mp3"
+  },
+  {
+   "h": "拍照",
+   "p": "pāi zhào",
+   "m": "chụp ảnh",
+   "a": "media/5/w-paizhao.mp3"
+  },
+  {
+   "h": "感兴趣",
+   "p": "gǎn xìngqù",
+   "m": "có hứng thú, quan tâm",
+   "a": "media/5/w-ganxingqu.mp3"
+  },
+  {
+   "h": "照相",
+   "p": "zhào xiàng",
+   "m": "chụp ảnh",
+   "a": "media/5/w-zhaoxiang.mp3"
+  },
+  {
+   "h": "难看",
+   "p": "nánkàn",
+   "m": "xấu, khó coi",
+   "a": "media/5/w-nankan.mp3"
+  },
+  {
+   "h": "比较",
+   "p": "bǐjiào",
+   "m": "so sánh; tương đối",
+   "a": "media/5/w-bijiao.mp3"
+  },
+  {
+   "h": "水平",
+   "p": "shuǐpíng",
+   "m": "trình độ",
+   "a": "media/5/w-shuiping.mp3"
+  },
+  {
+   "h": "太阳",
+   "p": "tàiyáng",
+   "m": "mặt trời",
+   "a": "media/5/w-taiyang.mp3"
+  },
+  {
+   "h": "树",
+   "p": "shù",
+   "m": "cây",
+   "a": "media/5/w-shu.mp3"
+  },
+  {
+   "h": "干",
+   "p": "gàn",
+   "m": "làm",
+   "a": "media/5/w-gan.mp3"
+  },
+  {
+   "h": "电",
+   "p": "diàn",
+   "m": "điện, pin",
+   "a": "media/5/w-dian.mp3"
+  },
+  {
+   "h": "收到",
+   "p": "shōudào",
+   "m": "nhận được",
+   "a": "media/5/w-shoudao.mp3"
+  },
+  {
+   "h": "封",
+   "p": "fēng",
+   "m": "bức, phong (thư)",
+   "a": "media/5/w-feng.mp3"
+  },
+  {
+   "h": "邮件",
+   "p": "yóujiàn",
+   "m": "thư điện tử, email",
+   "a": "media/5/w-youjian.mp3"
+  },
+  {
+   "h": "难过",
+   "p": "nánguò",
+   "m": "buồn",
+   "a": "media/5/w-nanguo.mp3"
+  },
+  {
+   "h": "哈哈",
+   "p": "hāhā",
+   "m": "ha ha (tiếng cười)",
+   "a": "media/5/w-haha.mp3"
+  },
+  {
+   "h": "音乐",
+   "p": "yīnyuè",
+   "m": "âm nhạc",
+   "a": "media/5/w-yinyue.mp3"
+  },
+  {
+   "h": "兴趣",
+   "p": "xìngqù",
+   "m": "hứng thú, sở thích",
+   "a": "media/5/w-xingqu.mp3"
+  },
+  {
+   "h": "会",
+   "p": "huì",
+   "m": "buổi (họp, nhạc…), cuộc họp",
+   "a": "media/5/w-hui.mp3"
+  },
+  {
+   "h": "结束",
+   "p": "jiéshù",
+   "m": "kết thúc",
+   "a": "media/5/w-jieshu.mp3"
+  }
+ ],
+ "camNang": {
+  "vocab": [
+   [
+    "总是",
+    "zǒngshì",
+    "luôn luôn, lúc nào cũng",
+    "他总是很早就来上课。"
+   ],
+   [
+    "终于",
+    "zhōngyú",
+    "cuối cùng (cũng)",
+    "走了这么久，终于到车站了。"
+   ],
+   [
+    "爬",
+    "pá",
+    "leo, trèo",
+    "星期天，我们一起去爬长城吧。"
+   ],
+   [
+    "山",
+    "shān",
+    "núi",
+    "我经常跟爸爸去爬山。"
+   ],
+   [
+    "锻炼",
+    "duànliàn",
+    "rèn luyện, tập thể dục",
+    "我每天锻炼半个小时。"
+   ],
+   [
+    "照",
+    "zhào",
+    "chụp (ảnh); soi, chiếu",
+    "请帮我们照一张。"
+   ],
+   [
+    "鞋",
+    "xié",
+    "giày, dép",
+    "这双鞋很舒服。"
+   ],
+   [
+    "大衣",
+    "dàyī",
+    "áo khoác dài",
+    "今天很冷，穿上大衣吧。"
+   ],
+   [
+    "拍照",
+    "pāi zhào",
+    "chụp ảnh",
+    "我喜欢用手机拍照。"
+   ],
+   [
+    "感兴趣",
+    "gǎn xìngqù",
+    "có hứng thú, quan tâm",
+    "他对足球很感兴趣。"
+   ],
+   [
+    "照相",
+    "zhào xiàng",
+    "chụp ảnh",
+    "请帮我们照个相。"
+   ],
+   [
+    "难看",
+    "nánkàn",
+    "xấu, khó coi",
+    "这个颜色有点儿难看。"
+   ],
+   [
+    "比较",
+    "bǐjiào",
+    "so sánh; tương đối",
+    "你比较一下这两件大衣。"
+   ],
+   [
+    "水平",
+    "shuǐpíng",
+    "trình độ",
+    "他的中文水平很高。"
+   ],
+   [
+    "太阳",
+    "tàiyáng",
+    "mặt trời",
+    "不下雨了，太阳出来了。"
+   ],
+   [
+    "树",
+    "shù",
+    "cây",
+    "树上有几只小鸟。"
+   ],
+   [
+    "干",
+    "gàn",
+    "làm",
+    "你在干什么？"
+   ],
+   [
+    "电",
+    "diàn",
+    "điện, pin",
+    "我的手机没电了。"
+   ],
+   [
+    "收到",
+    "shōudào",
+    "nhận được",
+    "昨天我收到了一个礼物。"
+   ],
+   [
+    "封",
+    "fēng",
+    "bức, phong (thư)",
+    "我写了一封很长的信。"
+   ],
+   [
+    "邮件",
+    "yóujiàn",
+    "thư điện tử, email",
+    "我收到了一封邮件。"
+   ],
+   [
+    "难过",
+    "nánguò",
+    "buồn",
+    "听了这件事，我很难过。"
+   ],
+   [
+    "哈哈",
+    "hāhā",
+    "ha ha (tiếng cười)",
+    "哈哈，太有意思了！"
+   ],
+   [
+    "音乐",
+    "yīnyuè",
+    "âm nhạc",
+    "我喜欢听中国音乐。"
+   ],
+   [
+    "兴趣",
+    "xìngqù",
+    "hứng thú, sở thích",
+    "他对画画很有兴趣。"
+   ],
+   [
+    "会",
+    "huì",
+    "buổi (họp, nhạc…), cuộc họp",
+    "明天的音乐会你去吗？"
+   ],
+   [
+    "结束",
+    "jiéshù",
+    "kết thúc",
+    "音乐会九点结束。"
+   ]
+  ],
+  "gram": [
+   {
+    "t": "Bổ ngữ mức độ: tính từ + 得很",
+    "ex": [
+     [
+      "现在天气好得很。",
+      "Bây giờ thời tiết đẹp lắm."
+     ],
+     [
+      "房间里面热得很。",
+      "Trong phòng nóng lắm."
+     ]
+    ],
+    "q": "Sửa câu: 这双鞋很贵得很。",
+    "a": "这双鞋贵得很。"
+   },
+   {
+    "t": "Lặp lại lượng từ: cái nào cũng…",
+    "ex": [
+     [
+      "这些照片张张都非常好看。",
+      "Tấm ảnh nào cũng rất đẹp."
+     ],
+     [
+      "他天天锻炼。",
+      "Ngày nào anh ấy cũng tập luyện."
+     ]
+    ],
+    "q": "Nói “Bộ quần áo nào cũng đẹp” thế nào?",
+    "a": "件件都很漂亮。/ 每件衣服都很漂亮。"
+   },
+   {
+    "t": "Câu tồn hiện: nơi chốn + V + 来 / 过去… + người, vật",
+    "ex": [
+     [
+      "后边走过去两个人。",
+      "Phía sau có hai người đi qua."
+     ],
+     [
+      "树上飞来了几只鸟。",
+      "Trên cây có mấy con chim bay đến."
+     ]
+    ],
+    "q": "Sửa câu: 一个人楼下来了。",
+    "a": "楼下来了一个人。"
+   },
+   {
+    "t": "……了……就……: làm xong việc này là làm việc kia",
+    "ex": [
+     [
+      "你听完了音乐会就来我家吃饭。",
+      "Em nghe xong nhạc thì đến nhà chị ăn cơm."
+     ],
+     [
+      "昨天我们下了课就回家了。",
+      "Hôm qua tan học là chúng tôi về nhà ngay."
+     ]
+    ],
+    "q": "Sửa câu: 我吃饭了就去学校。",
+    "a": "我吃了饭就去学校。 (了 đứng ngay sau động từ 1)"
+   }
+  ],
+  "keys": [
+   "Adj + 得很: 好得很, 贵得很 (không thêm 很 phía trước).",
+   "张张都 / 个个都 / 天天 = 每 + lượng từ.",
+   "Nơi chốn + V + 来 / 过来 / 过去 + 几个 / 一个 + N.",
+   "吃了饭就去: 了 đứng ngay sau V₁.",
+   "对 + N / V + 感兴趣.",
+   "照相 = 拍照 · 给你照相 (✗ 照相你)."
+  ]
+ },
+ "loiDai": {
+  "onTap": {
+   "hopqua": [
+    {
+     "k": "dich",
+     "q": "Tôi không mệt chút nào.",
+     "a": "我一点儿也不累。",
+     "ap": "Wǒ yìdiǎnr yě bú lèi. (Bài 4)"
+    },
+    {
+     "k": "sua",
+     "q": "我跟姐姐高一样。",
+     "a": "我跟姐姐一样高。",
+     "ap": "Wǒ gēn jiějie yíyàng gāo. (Bài 4)"
+    },
+    {
+     "k": "hinh",
+     "img": "content/hsk-3/media/4/h-caoyuan.webp",
+     "q": "Nhìn hình, nói ở đây có gì và có thể làm gì.",
+     "a": "草原上有很多牛和羊，可以骑马。",
+     "ap": "Cǎoyuán shang yǒu hěn duō niú hé yáng, kěyǐ qí mǎ. (Bài 4)"
+    },
+    {
+     "k": "hoidap",
+     "q": "我家住在八层。",
+     "p": "Wǒ jiā zhù zài bā céng.",
+     "a": "你家住在几层？",
+     "ap": "Đặt câu hỏi cho câu trả lời này. (Bài 3)"
+    }
+   ]
+  },
+  "kantu": [
+   {
+    "opts": [
+     "月亮",
+     "太阳",
+     "灯",
+     "海"
+    ],
+    "ans": 1,
+    "fb": "太阳  tàiyáng · mặt trời",
+    "img": "content/hsk-3/media/5/h-taiyang.webp"
+   },
+   {
+    "opts": [
+     "草原",
+     "树",
+     "海",
+     "山"
+    ],
+    "ans": 3,
+    "fb": "山  shān · núi",
+    "img": "content/hsk-3/media/5/h-shan.webp"
+   },
+   {
+    "opts": [
+     "草原",
+     "树",
+     "花",
+     "山"
+    ],
+    "ans": 1,
+    "fb": "树  shù · cây",
+    "img": "content/hsk-3/media/5/h-shu.webp"
+   },
+   {
+    "opts": [
+     "大衣",
+     "裤子",
+     "书包",
+     "鞋"
+    ],
+    "ans": 3,
+    "fb": "鞋  xié · giày, dép",
+    "img": "content/hsk-3/media/5/h-xie.webp"
+   },
+   {
+    "opts": [
+     "鞋",
+     "书包",
+     "大衣",
+     "裤子"
+    ],
+    "ans": 2,
+    "fb": "大衣  dàyī · áo khoác dài",
+    "img": "content/hsk-3/media/5/h-dayi.webp"
+   },
+   {
+    "opts": [
+     "拍照",
+     "画画",
+     "爬山",
+     "锻炼"
+    ],
+    "ans": 0,
+    "fb": "拍照  pāi zhào · chụp ảnh",
+    "img": "content/hsk-3/media/5/h-paizhao.webp"
+   },
+   {
+    "opts": [
+     "搬家",
+     "打扫",
+     "锻炼",
+     "休息"
+    ],
+    "ans": 2,
+    "fb": "锻炼  duànliàn · rèn luyện, tập thể dục",
+    "img": "content/hsk-3/media/5/h-duanlian.webp"
+   },
+   {
+    "opts": [
+     "音乐",
+     "水平",
+     "电影",
+     "邮件"
+    ],
+    "ans": 0,
+    "fb": "音乐  yīnyuè · âm nhạc",
+    "img": "content/hsk-3/media/5/h-yinyue.webp"
+   },
+   {
+    "opts": [
+     "菜单",
+     "照片",
+     "护照",
+     "邮件"
+    ],
+    "ans": 3,
+    "fb": "邮件  yóujiàn · thư điện tử, email",
+    "img": "content/hsk-3/media/5/h-youjian.webp"
+   },
+   {
+    "opts": [
+     "高兴",
+     "难过",
+     "客气",
+     "满意"
+    ],
+    "ans": 1,
+    "fb": "难过  nánguò · buồn",
+    "img": "content/hsk-3/media/5/h-nanguo.webp"
+   },
+   {
+    "opts": [
+     "马上",
+     "一直",
+     "总是",
+     "终于"
+    ],
+    "ans": 3,
+    "fb": "终于  zhōngyú · cuối cùng (cũng)",
+    "m": "cuối cùng (cũng)"
+   },
+   {
+    "opts": [
+     "比较",
+     "结束",
+     "收到",
+     "开始"
+    ],
+    "ans": 1,
+    "fb": "结束  jiéshù · kết thúc",
+    "m": "kết thúc"
+   }
+  ],
+  "qieshuiguo": [
+   {
+    "prompt": "今天的天气好＿＿很。",
+    "fruits": [
+     {
+      "t": "的",
+      "f": "dao"
+     },
+     {
+      "t": "地",
+      "f": "kiwi"
+     },
+     {
+      "t": "了",
+      "f": "cam"
+     },
+     {
+      "t": "得",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 3,
+    "fb": "今天的天气好得很。"
+   },
+   {
+    "prompt": "这些照片张张＿＿好看。",
+    "fruits": [
+     {
+      "t": "还",
+      "f": "kiwi"
+     },
+     {
+      "t": "都",
+      "f": "cam"
+     },
+     {
+      "t": "就",
+      "f": "tao"
+     },
+     {
+      "t": "才",
+      "f": "duahau"
+     }
+    ],
+    "ans": 1,
+    "fb": "这些照片张张都好看。"
+   },
+   {
+    "prompt": "我吃＿＿饭就去找你。",
+    "fruits": [
+     {
+      "t": "着",
+      "f": "kiwi"
+     },
+     {
+      "t": "的",
+      "f": "cam"
+     },
+     {
+      "t": "得",
+      "f": "tao"
+     },
+     {
+      "t": "了",
+      "f": "dao"
+     }
+    ],
+    "ans": 3,
+    "fb": "我吃了饭就去找你。"
+   },
+   {
+    "prompt": "他＿＿画画很感兴趣。",
+    "fruits": [
+     {
+      "t": "从",
+      "f": "duahau"
+     },
+     {
+      "t": "给",
+      "f": "tao"
+     },
+     {
+      "t": "对",
+      "f": "chuoi"
+     },
+     {
+      "t": "跟",
+      "f": "kiwi"
+     }
+    ],
+    "ans": 2,
+    "fb": "他对画画很感兴趣。"
+   },
+   {
+    "prompt": "走了两个小时，我们＿＿到了。",
+    "fruits": [
+     {
+      "t": "终于",
+      "f": "kiwi"
+     },
+     {
+      "t": "比较",
+      "f": "chuoi"
+     },
+     {
+      "t": "一直",
+      "f": "cam"
+     },
+     {
+      "t": "总是",
+      "f": "tao"
+     }
+    ],
+    "ans": 0,
+    "fb": "走了两个小时，我们终于到了。"
+   },
+   {
+    "prompt": "手机没＿＿了，不能照相。",
+    "fruits": [
+     {
+      "t": "树",
+      "f": "chuoi"
+     },
+     {
+      "t": "干",
+      "f": "tao"
+     },
+     {
+      "t": "电",
+      "f": "duahau"
+     },
+     {
+      "t": "会",
+      "f": "kiwi"
+     }
+    ],
+    "ans": 2,
+    "fb": "手机没电了，不能照相。"
+   },
+   {
+    "prompt": "这个颜色跟那个＿＿。",
+    "fruits": [
+     {
+      "t": "一样",
+      "f": "tao"
+     },
+     {
+      "t": "一起",
+      "f": "cam"
+     },
+     {
+      "t": "一直",
+      "f": "kiwi"
+     },
+     {
+      "t": "一定",
+      "f": "duahau"
+     }
+    ],
+    "ans": 0,
+    "fb": "这个颜色跟那个一样。(Bài 4)"
+   },
+   {
+    "prompt": "除了他，别的人＿＿来了。",
+    "fruits": [
+     {
+      "t": "也",
+      "f": "chuoi"
+     },
+     {
+      "t": "还",
+      "f": "cam"
+     },
+     {
+      "t": "才",
+      "f": "duahau"
+     },
+     {
+      "t": "都",
+      "f": "kiwi"
+     }
+    ],
+    "ans": 3,
+    "fb": "除了他，别的人都来了。(Bài 4)"
+   }
+  ],
+  "guoqiao": [
+   {
+    "tiles": [
+     "现在",
+     "天气",
+     "好",
+     "得很"
+    ],
+    "p": "Xiànzài tiānqì hǎo de hěn.",
+    "vi": "Bây giờ thời tiết đẹp lắm."
+   },
+   {
+    "tiles": [
+     "树上",
+     "飞来了",
+     "几只鸟"
+    ],
+    "p": "Shù shang fēi lái le jǐ zhī niǎo.",
+    "vi": "Trên cây có mấy con chim bay đến."
+   },
+   {
+    "tiles": [
+     "我下了课",
+     "就",
+     "去爬山"
+    ],
+    "p": "Wǒ xià le kè jiù qù pá shān.",
+    "vi": "Tan học là tôi đi leo núi."
+   },
+   {
+    "tiles": [
+     "我对",
+     "拍照",
+     "很",
+     "感兴趣"
+    ],
+    "p": "Wǒ duì pāi zhào hěn gǎn xìngqù.",
+    "vi": "Tôi rất thích chụp ảnh."
+   },
+   {
+    "tiles": [
+     "我",
+     "一个人",
+     "也",
+     "不认识"
+    ],
+    "p": "Wǒ yí ge rén yě bú rènshi.",
+    "vi": "Tôi không quen một ai cả. (Bài 4)"
+   }
+  ]
+ }
+}

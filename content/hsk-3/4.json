@@ -1,0 +1,800 @@
+{
+ "lesson": "4",
+ "title": "这家宾馆跟别的都不一样 · Khách sạn này không giống những nơi khác",
+ "giangDuong": {
+  "source": "《新HSK教程3》第4课.pptx",
+  "slides": "slides-4.json"
+ },
+ "vocab": [
+  {
+   "h": "假期",
+   "p": "jiàqī",
+   "m": "kỳ nghỉ",
+   "a": "media/4/w-jiaqi.mp3"
+  },
+  {
+   "h": "海",
+   "p": "hǎi",
+   "m": "biển",
+   "a": "media/4/w-hai.mp3"
+  },
+  {
+   "h": "草原",
+   "p": "cǎoyuán",
+   "m": "thảo nguyên",
+   "a": "media/4/w-caoyuan.mp3"
+  },
+  {
+   "h": "主意",
+   "p": "zhǔyi",
+   "m": "ý kiến, ý hay",
+   "a": "media/4/w-zhuyi.mp3"
+  },
+  {
+   "h": "骑",
+   "p": "qí",
+   "m": "cưỡi, đi (xe đạp, xe máy)",
+   "a": "media/4/w-qi.mp3"
+  },
+  {
+   "h": "马",
+   "p": "mǎ",
+   "m": "ngựa",
+   "a": "media/4/w-ma.mp3"
+  },
+  {
+   "h": "羊",
+   "p": "yáng",
+   "m": "dê, cừu",
+   "a": "media/4/w-yang.mp3"
+  },
+  {
+   "h": "月亮",
+   "p": "yuèliang",
+   "m": "mặt trăng",
+   "a": "media/4/w-yueliang.mp3"
+  },
+  {
+   "h": "一定",
+   "p": "yídìng",
+   "m": "nhất định, chắc chắn",
+   "a": "media/4/w-yiding.mp3"
+  },
+  {
+   "h": "刻",
+   "p": "kè",
+   "m": "khắc (15 phút)",
+   "a": "media/4/w-ke.mp3"
+  },
+  {
+   "h": "起飞",
+   "p": "qǐfēi",
+   "m": "cất cánh",
+   "a": "media/4/w-qifei.mp3"
+  },
+  {
+   "h": "宾馆",
+   "p": "bīnguǎn",
+   "m": "khách sạn",
+   "a": "media/4/w-binguan.mp3"
+  },
+  {
+   "h": "特别",
+   "p": "tèbié",
+   "m": "đặc biệt; vô cùng",
+   "a": "media/4/w-tebie.mp3"
+  },
+  {
+   "h": "别的",
+   "p": "biéde",
+   "m": "(cái, người…) khác",
+   "a": "media/4/w-biede.mp3"
+  },
+  {
+   "h": "一样",
+   "p": "yíyàng",
+   "m": "giống nhau, như nhau",
+   "a": "media/4/w-yiyang.mp3"
+  },
+  {
+   "h": "牛",
+   "p": "niú",
+   "m": "bò, trâu",
+   "a": "media/4/w-niu.mp3"
+  },
+  {
+   "h": "相机",
+   "p": "xiàngjī",
+   "m": "máy ảnh",
+   "a": "media/4/w-xiangji.mp3"
+  },
+  {
+   "h": "欢迎",
+   "p": "huānyíng",
+   "m": "hoan nghênh, chào mừng",
+   "a": "media/4/w-huanying.mp3"
+  },
+  {
+   "h": "司机",
+   "p": "sījī",
+   "m": "tài xế",
+   "a": "media/4/w-siji.mp3"
+  },
+  {
+   "h": "晚点",
+   "p": "wǎndiǎn",
+   "m": "trễ giờ (tàu, máy bay…)",
+   "a": "media/4/w-wandian.mp3"
+  },
+  {
+   "h": "久",
+   "p": "jiǔ",
+   "m": "lâu",
+   "a": "media/4/w-jiu.mp3"
+  },
+  {
+   "h": "除了",
+   "p": "chúle",
+   "m": "ngoài… ra; trừ…",
+   "a": "media/4/w-chule.mp3"
+  },
+  {
+   "h": "以外",
+   "p": "yǐwài",
+   "m": "ngoài (… ra)",
+   "a": "media/4/w-yiwai.mp3"
+  },
+  {
+   "h": "先",
+   "p": "xiān",
+   "m": "trước, … trước đã",
+   "a": "media/4/w-xian.mp3"
+  },
+  {
+   "h": "一直",
+   "p": "yìzhí",
+   "m": "luôn, suốt; thẳng",
+   "a": "media/4/w-yizhi.mp3"
+  },
+  {
+   "h": "干净",
+   "p": "gānjìng",
+   "m": "sạch sẽ",
+   "a": "media/4/w-ganjing.mp3"
+  },
+  {
+   "h": "满意",
+   "p": "mǎnyì",
+   "m": "hài lòng",
+   "a": "media/4/w-manyi.mp3"
+  }
+ ],
+ "camNang": {
+  "vocab": [
+   [
+    "假期",
+    "jiàqī",
+    "kỳ nghỉ",
+    "这个假期我想去旅游。"
+   ],
+   [
+    "海",
+    "hǎi",
+    "biển",
+    "我喜欢去海边玩。"
+   ],
+   [
+    "草原",
+    "cǎoyuán",
+    "thảo nguyên",
+    "我想去草原上看看。"
+   ],
+   [
+    "主意",
+    "zhǔyi",
+    "ý kiến, ý hay",
+    "这个主意真不错！"
+   ],
+   [
+    "骑",
+    "qí",
+    "cưỡi, đi (xe đạp, xe máy)",
+    "他每天骑车上班。"
+   ],
+   [
+    "马",
+    "mǎ",
+    "ngựa",
+    "我想学骑马。"
+   ],
+   [
+    "羊",
+    "yáng",
+    "dê, cừu",
+    "草原上有很多羊。"
+   ],
+   [
+    "月亮",
+    "yuèliang",
+    "mặt trăng",
+    "今晚的月亮真漂亮！"
+   ],
+   [
+    "一定",
+    "yídìng",
+    "nhất định, chắc chắn",
+    "明天我一定来帮你搬家。"
+   ],
+   [
+    "刻",
+    "kè",
+    "khắc (15 phút)",
+    "电影三点一刻开始。"
+   ],
+   [
+    "起飞",
+    "qǐfēi",
+    "cất cánh",
+    "飞机马上就要起飞了。"
+   ],
+   [
+    "宾馆",
+    "bīnguǎn",
+    "khách sạn",
+    "这家宾馆离海边很近。"
+   ],
+   [
+    "特别",
+    "tèbié",
+    "đặc biệt; vô cùng",
+    "这家宾馆很特别。"
+   ],
+   [
+    "别的",
+    "biéde",
+    "(cái, người…) khác",
+    "还有别的颜色吗？"
+   ],
+   [
+    "一样",
+    "yíyàng",
+    "giống nhau, như nhau",
+    "我们的手机一样。"
+   ],
+   [
+    "牛",
+    "niú",
+    "bò, trâu",
+    "我喜欢吃牛肉面。"
+   ],
+   [
+    "相机",
+    "xiàngjī",
+    "máy ảnh",
+    "这是我新买的相机。"
+   ],
+   [
+    "欢迎",
+    "huānyíng",
+    "hoan nghênh, chào mừng",
+    "欢迎你来我家玩！"
+   ],
+   [
+    "司机",
+    "sījī",
+    "tài xế",
+    "他爸爸是公交车司机。"
+   ],
+   [
+    "晚点",
+    "wǎndiǎn",
+    "trễ giờ (tàu, máy bay…)",
+    "我的飞机晚点了。"
+   ],
+   [
+    "久",
+    "jiǔ",
+    "lâu",
+    "我们认识很久了。"
+   ],
+   [
+    "除了",
+    "chúle",
+    "ngoài… ra; trừ…",
+    "除了他，别的人都来了。"
+   ],
+   [
+    "以外",
+    "yǐwài",
+    "ngoài (… ra)",
+    "除了星期天以外，我都上班。"
+   ],
+   [
+    "先",
+    "xiān",
+    "trước, … trước đã",
+    "我先走了，明天见！"
+   ],
+   [
+    "一直",
+    "yìzhí",
+    "luôn, suốt; thẳng",
+    "妈妈一直在门口等我。"
+   ],
+   [
+    "干净",
+    "gānjìng",
+    "sạch sẽ",
+    "这个房间又大又干净。"
+   ],
+   [
+    "满意",
+    "mǎnyì",
+    "hài lòng",
+    "这个房间您满意吗？"
+   ]
+  ],
+  "gram": [
+   {
+    "t": "一……也 / 都 + 不 / 没: phủ định hoàn toàn",
+    "ex": [
+     [
+      "草原一点儿也不冷。",
+      "Thảo nguyên không lạnh chút nào."
+     ],
+     [
+      "我一个中国电影也没看过。",
+      "Tôi chưa xem bộ phim Trung Quốc nào."
+     ]
+    ],
+    "q": "Nói “Tôi không mệt chút nào” thế nào?",
+    "a": "我一点儿也不累。/ 我一点儿都不累。"
+   },
+   {
+    "t": "So sánh: A 跟 B 一样 (+ tính từ)",
+    "ex": [
+     [
+      "这家宾馆跟别的都不一样。",
+      "Khách sạn này không giống những nơi khác."
+     ],
+     [
+      "这个房间跟那个房间一样大。",
+      "Phòng này rộng bằng phòng kia."
+     ]
+    ],
+    "q": "Sửa câu: 我跟哥哥高一样。",
+    "a": "我跟哥哥一样高。"
+   },
+   {
+    "t": "除了……(以外)，……都 / 还 / 也……",
+    "ex": [
+     [
+      "除了我以外，大家都在玩手机。",
+      "Trừ tôi ra, mọi người đều đang chơi điện thoại."
+     ],
+     [
+      "除了唱歌以外，他也喜欢跳舞。",
+      "Ngoài hát ra, anh ấy còn thích nhảy."
+     ]
+    ],
+    "q": "都 và 还 / 也 khác nhau thế nào?",
+    "a": "都: loại trừ A (A không như vậy). 还 / 也: A có, thêm cái khác nữa."
+   }
+  ],
+  "keys": [
+   "一 + lượng từ + N + 也 / 都 + 不 / 没 + V: 一个人都不认识.",
+   "一点儿也不 + Adj: 一点儿也不贵.",
+   "A 跟 B 一样高 · A 跟 B 不一样.",
+   "除了 A 以外，……都…… (trừ A) · ……还 / 也…… (thêm nữa).",
+   "先 + V₁，再 + V₂.",
+   "一刻 = 15 phút, 三刻 = 45 phút."
+  ]
+ },
+ "loiDai": {
+  "onTap": {
+   "hopqua": [
+    {
+     "k": "sua",
+     "q": "他昨天十一点才回家了。",
+     "a": "他昨天十一点才回家。",
+     "ap": "Câu có 才 không dùng 了. (Bài 3)"
+    },
+    {
+     "k": "dich",
+     "q": "Mấy hôm nay chuyển nhà, tôi mệt lử.",
+     "a": "这几天搬家，我累坏了。",
+     "ap": "Zhè jǐ tiān bānjiā, wǒ lèi huài le. (Bài 3)"
+    },
+    {
+     "k": "hinh",
+     "img": "content/hsk-3/media/3/h-xiaoqu.webp",
+     "q": "Nhìn hình, nhận xét khu nhà này (dùng 挺……的).",
+     "a": "这个小区的环境挺好的。",
+     "ap": "Zhège xiǎoqū de huánjìng tǐng hǎo de. (Bài 3)"
+    },
+    {
+     "k": "xep",
+     "tiles": [
+      "你想",
+      "点什么",
+      "我们就",
+      "点什么"
+     ],
+     "a": "你想点什么，我们就点什么。",
+     "ap": "Nǐ xiǎng diǎn shénme, wǒmen jiù diǎn shénme. (Bài 2)"
+    }
+   ]
+  },
+  "kantu": [
+   {
+    "opts": [
+     "花园",
+     "草原",
+     "海",
+     "小区"
+    ],
+    "ans": 1,
+    "fb": "草原  cǎoyuán · thảo nguyên",
+    "img": "content/hsk-3/media/4/h-caoyuan.webp"
+   },
+   {
+    "opts": [
+     "花园",
+     "草原",
+     "月亮",
+     "海"
+    ],
+    "ans": 3,
+    "fb": "海  hǎi · biển",
+    "img": "content/hsk-3/media/4/h-hai.webp"
+   },
+   {
+    "opts": [
+     "海",
+     "月亮",
+     "灯",
+     "天气"
+    ],
+    "ans": 1,
+    "fb": "月亮  yuèliang · mặt trăng",
+    "img": "content/hsk-3/media/4/h-yueliang.webp"
+   },
+   {
+    "opts": [
+     "羊",
+     "狗",
+     "牛",
+     "马"
+    ],
+    "ans": 3,
+    "fb": "马  mǎ · ngựa",
+    "img": "content/hsk-3/media/4/h-ma.webp"
+   },
+   {
+    "opts": [
+     "猫",
+     "马",
+     "羊",
+     "牛"
+    ],
+    "ans": 2,
+    "fb": "羊  yáng · dê, cừu",
+    "img": "content/hsk-3/media/4/h-yang.webp"
+   },
+   {
+    "opts": [
+     "牛",
+     "马",
+     "羊",
+     "鸡"
+    ],
+    "ans": 0,
+    "fb": "牛  niú · bò, trâu",
+    "img": "content/hsk-3/media/4/h-niu.webp"
+   },
+   {
+    "opts": [
+     "空调",
+     "手机",
+     "相机",
+     "电脑"
+    ],
+    "ans": 2,
+    "fb": "相机  xiàngjī · máy ảnh",
+    "img": "content/hsk-3/media/4/h-xiangji.webp"
+   },
+   {
+    "opts": [
+     "宾馆",
+     "银行",
+     "医院",
+     "饭馆"
+    ],
+    "ans": 0,
+    "fb": "宾馆  bīnguǎn · khách sạn",
+    "img": "content/hsk-3/media/4/h-binguan.webp"
+   },
+   {
+    "opts": [
+     "医生",
+     "服务员",
+     "老师",
+     "司机"
+    ],
+    "ans": 3,
+    "fb": "司机  sījī · tài xế",
+    "img": "content/hsk-3/media/4/h-siji.webp"
+   },
+   {
+    "opts": [
+     "晚点",
+     "起飞",
+     "搬家",
+     "上车"
+    ],
+    "ans": 1,
+    "fb": "起飞  qǐfēi · cất cánh",
+    "img": "content/hsk-3/media/4/h-qifei.webp"
+   },
+   {
+    "opts": [
+     "一样",
+     "客气",
+     "着急",
+     "满意"
+    ],
+    "ans": 3,
+    "fb": "满意  mǎnyì · hài lòng",
+    "m": "hài lòng"
+   },
+   {
+    "opts": [
+     "一样",
+     "一直",
+     "马上",
+     "一定"
+    ],
+    "ans": 1,
+    "fb": "一直  yìzhí · luôn, suốt; thẳng",
+    "m": "luôn, suốt; thẳng"
+   }
+  ],
+  "qieshuiguo": [
+   {
+    "prompt": "我一点儿＿＿不累。",
+    "fruits": [
+     {
+      "t": "才",
+      "f": "tao"
+     },
+     {
+      "t": "就",
+      "f": "dao"
+     },
+     {
+      "t": "还",
+      "f": "cam"
+     },
+     {
+      "t": "也",
+      "f": "kiwi"
+     }
+    ],
+    "ans": 3,
+    "fb": "我一点儿也不累。"
+   },
+   {
+    "prompt": "我的手机跟你的＿＿。",
+    "fruits": [
+     {
+      "t": "一起",
+      "f": "tao"
+     },
+     {
+      "t": "一样",
+      "f": "duahau"
+     },
+     {
+      "t": "一直",
+      "f": "cam"
+     },
+     {
+      "t": "一定",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 1,
+    "fb": "我的手机跟你的一样。"
+   },
+   {
+    "prompt": "除了他以外，大家＿＿到了。",
+    "fruits": [
+     {
+      "t": "也",
+      "f": "tao"
+     },
+     {
+      "t": "才",
+      "f": "chuoi"
+     },
+     {
+      "t": "还",
+      "f": "kiwi"
+     },
+     {
+      "t": "都",
+      "f": "cam"
+     }
+    ],
+    "ans": 3,
+    "fb": "除了他以外，大家都到了。"
+   },
+   {
+    "prompt": "除了喝茶，我＿＿喜欢喝咖啡。",
+    "fruits": [
+     {
+      "t": "才",
+      "f": "cam"
+     },
+     {
+      "t": "就",
+      "f": "dao"
+     },
+     {
+      "t": "还",
+      "f": "kiwi"
+     },
+     {
+      "t": "都",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 2,
+    "fb": "除了喝茶，我还喜欢喝咖啡。"
+   },
+   {
+    "prompt": "我们＿＿休息一下，再去吃饭。",
+    "fruits": [
+     {
+      "t": "先",
+      "f": "cam"
+     },
+     {
+      "t": "都",
+      "f": "kiwi"
+     },
+     {
+      "t": "又",
+      "f": "tao"
+     },
+     {
+      "t": "才",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 0,
+    "fb": "我们先休息一下，再去吃饭。"
+   },
+   {
+    "prompt": "飞机＿＿了，我们等了三个小时。",
+    "fruits": [
+     {
+      "t": "欢迎",
+      "f": "tao"
+     },
+     {
+      "t": "起飞",
+      "f": "dao"
+     },
+     {
+      "t": "晚点",
+      "f": "chuoi"
+     },
+     {
+      "t": "搬家",
+      "f": "duahau"
+     }
+    ],
+    "ans": 2,
+    "fb": "飞机晚点了，我们等了三个小时。"
+   },
+   {
+    "prompt": "这个小区＿＿漂亮的。",
+    "fruits": [
+     {
+      "t": "挺",
+      "f": "duahau"
+     },
+     {
+      "t": "很",
+      "f": "chuoi"
+     },
+     {
+      "t": "太",
+      "f": "kiwi"
+     },
+     {
+      "t": "真",
+      "f": "cam"
+     }
+    ],
+    "ans": 0,
+    "fb": "这个小区挺漂亮的。(Bài 3)"
+   },
+   {
+    "prompt": "他六点＿＿起床了。",
+    "fruits": [
+     {
+      "t": "才",
+      "f": "cam"
+     },
+     {
+      "t": "还",
+      "f": "kiwi"
+     },
+     {
+      "t": "又",
+      "f": "chuoi"
+     },
+     {
+      "t": "就",
+      "f": "dao"
+     }
+    ],
+    "ans": 3,
+    "fb": "他六点就起床了。(Bài 3)"
+   }
+  ],
+  "guoqiao": [
+   {
+    "tiles": [
+     "草原上",
+     "一点儿",
+     "也不冷"
+    ],
+    "p": "Cǎoyuán shang yìdiǎnr yě bù lěng.",
+    "vi": "Trên thảo nguyên không lạnh chút nào."
+   },
+   {
+    "tiles": [
+     "他的",
+     "手机",
+     "跟我的",
+     "一样"
+    ],
+    "p": "Tā de shǒujī gēn wǒ de yíyàng.",
+    "vi": "Điện thoại anh ấy giống của tôi."
+   },
+   {
+    "tiles": [
+     "司机",
+     "一直",
+     "在机场",
+     "等我"
+    ],
+    "p": "Sījī yìzhí zài jīchǎng děng wǒ.",
+    "vi": "Tài xế vẫn luôn đợi tôi ở sân bay."
+   },
+   {
+    "tiles": [
+     "先",
+     "休息",
+     "再",
+     "吃饭"
+    ],
+    "p": "Xiān xiūxi zài chī fàn.",
+    "vi": "Nghỉ ngơi trước rồi ăn cơm."
+   },
+   {
+    "tiles": [
+     "我",
+     "很晚",
+     "才能",
+     "回来"
+    ],
+    "p": "Wǒ hěn wǎn cái néng huílai.",
+    "vi": "Tôi muộn lắm mới về được. (Bài 3)"
+   }
+  ]
+ }
+}
