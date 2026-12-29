@@ -1,0 +1,1876 @@
+{
+ "lesson": "12",
+ "noPy": true,
+ "cast": {
+  "wx": {
+   "img": "content/hsk-2/media/12/av-wangyixue.webp",
+   "zh": "王一雪",
+   "vi": "Vương Nhất Tuyết",
+   "v": "F"
+  },
+  "bj": {
+   "img": "content/hsk-2/media/12/av-baijiayue.webp",
+   "zh": "白家月",
+   "vi": "Bạch Gia Nguyệt",
+   "v": "F"
+  },
+  "wf": {
+   "img": "content/hsk-2/media/12/av-wangyifei.webp",
+   "zh": "王一飞",
+   "vi": "Vương Nhất Phi",
+   "v": "F2"
+  },
+  "lw": {
+   "img": "content/hsk-2/media/12/av-liwen.webp",
+   "zh": "李文",
+   "vi": "Lý Văn",
+   "v": "M"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "vi": "YAOYAO",
+   "v": "F2"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "wx",
+    "bj",
+    "wf",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "事情",
+       "opts": [
+        "thi, kiểm tra; kỳ thi",
+        "đầu",
+        "lúc nhỏ, hồi bé",
+        "sự việc, việc"
+       ],
+       "ans": 3,
+       "ex": "事情: sự việc, việc."
+      },
+      {
+       "type": "lw",
+       "w": "外面",
+       "opts": [
+        "sai, nhầm",
+        "bên ngoài",
+        "tàu điện ngầm",
+        "khai giảng"
+       ],
+       "ans": 1,
+       "ex": "外面: bên ngoài."
+      },
+      {
+       "type": "lw",
+       "w": "从小",
+       "opts": [
+        "giúp, giúp đỡ",
+        "khi, lúc",
+        "tàu điện ngầm",
+        "từ nhỏ"
+       ],
+       "ans": 3,
+       "ex": "从小: từ nhỏ."
+      },
+      {
+       "type": "lw",
+       "w": "地铁",
+       "opts": [
+        "câu hỏi, đề bài",
+        "từ",
+        "tàu điện ngầm",
+        "rất, thật là"
+       ],
+       "ans": 2,
+       "ex": "地铁: tàu điện ngầm."
+      },
+      {
+       "type": "lw",
+       "w": "小时候",
+       "opts": [
+        "lúc nhỏ, hồi bé",
+        "từ",
+        "hiệu thuốc, nhà thuốc",
+        "cười"
+       ],
+       "ans": 0,
+       "ex": "小时候: lúc nhỏ, hồi bé."
+      },
+      {
+       "type": "lw",
+       "w": "站",
+       "opts": [
+        "động, cử động",
+        "bên ngoài",
+        "trạm, bến",
+        "đang… (tiếp diễn)"
+       ],
+       "ans": 2,
+       "ex": "站: trạm, bến."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "地铁",
+       "pic": {
+        "img": "media/12/h-ditie.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "地铁: tàu điện ngầm."
+      },
+      {
+       "type": "ltf",
+       "w": "晴",
+       "pic": {
+        "img": "media/12/h-yin.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 晴 (nắng, tạnh ráo); ảnh là 阴 (âm u, râm)."
+      },
+      {
+       "type": "ltf",
+       "w": "楼",
+       "pic": {
+        "img": "media/12/h-lou.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "楼: tòa nhà; tầng."
+      },
+      {
+       "type": "ltf",
+       "w": "外面",
+       "pic": {
+        "img": "media/12/h-waimian.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "外面: bên ngoài."
+      },
+      {
+       "type": "ltf",
+       "w": "站",
+       "pic": {
+        "img": "media/12/h-xue.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 站 (trạm, bến); ảnh là 下雪."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "外面正下着雪呢！",
+         "au": "media/12/sk/3e34e8cd20.mp3"
+        }
+       ],
+       "zh": "外面正下着雪呢！",
+       "opts": [
+        {
+         "img": "media/12/h-qing.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/12/h-yin.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/12/h-xue.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "正下着雪: tuyết đang rơi.",
+       "au": "media/12/sk/3e34e8cd20.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "我坐地铁去找你。",
+         "au": "media/12/sk/b79d9d1d99.mp3"
+        }
+       ],
+       "zh": "我坐地铁去找你。",
+       "opts": [
+        {
+         "img": "media/12/h-zhan.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/12/h-ditie.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/12/h-lou.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "坐地铁: đi tàu điện ngầm.",
+       "au": "media/12/sk/b79d9d1d99.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "弟弟跑得比姐姐快。",
+         "au": "media/12/sk/8cc7aa4d9a.mp3"
+        }
+       ],
+       "zh": "弟弟跑得比姐姐快。",
+       "opts": [
+        {
+         "img": "media/12/mt-4.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/12/mt-3.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/12/mt-1.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "跑得比姐姐快: chạy nhanh hơn chị.",
+       "au": "media/12/sk/8cc7aa4d9a.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "你那里今天冷不冷？",
+         "au": "media/12/sk/e5dbc164f9.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "冷，比昨天冷多了。",
+         "au": "media/12/sk/01cae7b5b5.mp3"
+        }
+       ],
+       "opts": [
+        "今天比昨天冷。",
+        "今天是晴天。",
+        "昨天比今天冷。"
+       ],
+       "ans": 0,
+       "ex": "比昨天冷多了.",
+       "au": "media/12/sk/db4248c2fc1.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "家月，你怎么去学校？",
+         "au": "media/12/sk/0998e95291.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "外面下雨，我坐地铁去。",
+         "au": "media/12/sk/5acb40fbae.mp3"
+        }
+       ],
+       "opts": [
+        "她不去学校了。",
+        "她走路去学校。",
+        "她坐地铁去学校。"
+       ],
+       "ans": 2,
+       "ex": "我坐地铁去.",
+       "au": "media/12/sk/d5bf30cbc76.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "你踢球踢得真好！",
+         "au": "media/12/sk/936836cbf6.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "我弟弟踢得比我好。",
+         "au": "media/12/sk/df712fb5e7.mp3"
+        }
+       ],
+       "opts": [
+        "他弟弟不会踢球。",
+        "他踢得更好。",
+        "他弟弟踢得更好。"
+       ],
+       "ans": 2,
+       "ex": "弟弟踢得比我好.",
+       "au": "media/12/sk/d78c834596b.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "你在哪儿呢？我到了。",
+         "au": "media/12/sk/aeb6255e04.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "我就在楼下，你看见我了吗？",
+         "au": "media/12/sk/35375e269d.mp3"
+        }
+       ],
+       "opts": [
+        "王一雪在家里。",
+        "王一雪在楼下。",
+        "王一雪在地铁上。"
+       ],
+       "ans": 1,
+       "ex": "我就在楼下.",
+       "au": "media/12/sk/d17ac14c069.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "外面",
+        "阴",
+        "晴",
+        "正",
+        "事情"
+       ],
+       "tts": [
+        {
+         "s": "wx",
+         "t": "喂，你找我有什么事情吗？",
+         "gap": "事情",
+         "au": "media/12/sk/e1a1ad02f0.mp3"
+        },
+        {
+         "s": "wf",
+         "t": "没什么事。北京今天是晴天吗？",
+         "gap": "晴",
+         "au": "media/12/sk/5bb81b44aa.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "不是，今天是阴天，你那里呢？",
+         "gap": "阴",
+         "au": "media/12/sk/62fc3dbfae.mp3"
+        },
+        {
+         "s": "wf",
+         "t": "我这里正下着雪呢，比北京冷多了。",
+         "gap": "正",
+         "au": "media/12/sk/eed84620f9.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "那你少去外面，在家休息吧。",
+         "gap": "外面",
+         "au": "media/12/sk/0bd95c2e4a.mp3"
+        }
+       ],
+       "ex": {
+        "事情": "sự việc, việc",
+        "晴": "nắng, tạnh ráo",
+        "阴": "âm u, râm",
+        "正": "đang (đúng lúc)",
+        "外面": "bên ngoài"
+       },
+       "au": "media/12/sk/dccb3659055.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "wx",
+    "bj",
+    "wf",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "北京这几天虽然是晴天，但是有点儿冷。",
+       "vi": "Mấy ngày nay Bắc Kinh tuy nắng nhưng hơi lạnh.",
+       "au": "media/12/k1-5.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我这里比北京冷多了，外边还正下着雪呢！",
+       "vi": "Chỗ em lạnh hơn Bắc Kinh nhiều, bên ngoài tuyết vẫn đang rơi đấy!",
+       "au": "media/12/k1-6.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "今天不大，昨天比今天下得大。",
+       "vi": "Hôm nay không to, hôm qua rơi to hơn hôm nay.",
+       "au": "media/12/k2-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "一次多买点儿，阴天下雪什么的就少出去吧。",
+       "vi": "Mỗi lần mua nhiều một chút, trời âm u, có tuyết thì ít ra ngoài thôi.",
+       "au": "media/12/k2-7.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "你跑步跑得比我快，我们能一起跑吗？",
+       "vi": "Bạn chạy nhanh hơn mình, chúng mình chạy cùng nhau được không?",
+       "au": "media/12/k3-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我从小就经常跟爸爸跑步，跑步能让人快乐！",
+       "vi": "Từ nhỏ mình đã thường xuyên chạy bộ cùng bố, chạy bộ khiến người ta vui vẻ!",
+       "au": "media/12/k3-5.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我现在坐地铁去找你，一会儿楼下见。",
+       "vi": "Bây giờ mình đi tàu điện ngầm đến tìm bạn, lát nữa gặp nhau dưới nhà nhé.",
+       "au": "media/12/k3-7.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình.",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "今天外面天气怎么样？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "今天外面天气怎么样？",
+         "au": "media/12/sk/92c7bc1dc6.mp3"
+        }
+       ],
+       "model": "今天是晴天，不冷也不热。",
+       "prefix": [
+        "今天",
+        "晴天",
+        "阴天",
+        "下雨",
+        "天气",
+        "很热",
+        "很冷"
+       ],
+       "acc": [
+        "今天是晴天",
+        "今天",
+        "晴天"
+       ],
+       "ex": "今天是……天。",
+       "au": "media/12/sk/92c7bc1dc6.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "今天比昨天冷吗？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "今天比昨天冷吗？",
+         "au": "media/12/sk/ad019d9dd6.mp3"
+        }
+       ],
+       "model": "今天比昨天冷多了。",
+       "prefix": [
+        "今天比",
+        "今天没有",
+        "比昨天",
+        "没有昨天",
+        "不冷"
+       ],
+       "acc": [
+        "今天比昨天冷多了",
+        "今天比",
+        "今天没有"
+       ],
+       "ex": "今天比昨天……。",
+       "au": "media/12/sk/ad019d9dd6.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你从小就喜欢做什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你从小就喜欢做什么？",
+         "au": "media/12/sk/5b43e4d48c.mp3"
+        }
+       ],
+       "model": "我从小就喜欢唱歌。",
+       "prefix": [
+        "我从小就",
+        "从小就",
+        "我喜欢",
+        "我从小"
+       ],
+       "acc": [
+        "我从小就喜欢唱歌",
+        "我从小就",
+        "从小就"
+       ],
+       "ex": "我从小就喜欢……。",
+       "au": "media/12/sk/5b43e4d48c.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你家离地铁站远吗？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你家离地铁站远吗？",
+         "au": "media/12/sk/e453d54591.mp3"
+        }
+       ],
+       "model": "不远，走路十分钟就到了。",
+       "prefix": [
+        "不远",
+        "很远",
+        "我家",
+        "有点儿远",
+        "没有地铁"
+       ],
+       "acc": [
+        "不远",
+        "不远",
+        "很远"
+       ],
+       "ex": "我家离地铁站……。",
+       "au": "media/12/sk/e453d54591.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你跑得快还是你的朋友跑得快？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你跑得快还是你的朋友跑得快？",
+         "au": "media/12/sk/cc87d9cc8c.mp3"
+        }
+       ],
+       "model": "我的朋友跑得比我快。",
+       "prefix": [
+        "我的朋友",
+        "我跑得",
+        "朋友跑得",
+        "我朋友",
+        "他跑得",
+        "她跑得"
+       ],
+       "acc": [
+        "我的朋友跑得比我快",
+        "我的朋友",
+        "我跑得"
+       ],
+       "ex": "……跑得比……快。",
+       "au": "media/12/sk/cc87d9cc8c.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/12/h-xue.webp",
+        "alt": ""
+       },
+       "model": "外面正下着雪呢。",
+       "keys": [
+        [
+         "雪"
+        ],
+        [
+         "下"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "外面正下着雪呢。",
+         "au": "media/12/sk/42edd0b268.mp3"
+        }
+       ],
+       "au": "media/12/sk/42edd0b268.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/12/mt-3.webp",
+        "alt": ""
+       },
+       "model": "弟弟跑得比姐姐快。",
+       "keys": [
+        [
+         "跑"
+        ],
+        [
+         "比"
+        ],
+        [
+         "快"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "弟弟跑得比姐姐快。",
+         "au": "media/12/sk/7c5759dd45.mp3"
+        }
+       ],
+       "au": "media/12/sk/7c5759dd45.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "外面",
+        "过来",
+        "下面",
+        "车站"
+       ],
+       "ans": 0,
+       "ex": "wàimiàn = 外面.",
+       "q": "Chữ Hán của: wàimiàn"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "爱情片",
+        "一会儿",
+        "小时候",
+        "有意思"
+       ],
+       "ans": 2,
+       "ex": "xiǎoshíhou = 小时候.",
+       "q": "Chữ Hán của: xiǎoshíhou"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "楼",
+        "阴",
+        "手",
+        "那"
+       ],
+       "ans": 1,
+       "ex": "yīn = 阴.",
+       "q": "Chữ Hán của: yīn"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "车站",
+        "上来",
+        "打车",
+        "从小"
+       ],
+       "ans": 3,
+       "ex": "cóngxiǎo = 从小.",
+       "q": "Chữ Hán của: cóngxiǎo"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "qìng",
+        "qíng",
+        "qīng",
+        "qǐng"
+       ],
+       "ans": 1,
+       "ex": "晴: qíng.",
+       "q": "Phiên âm của 晴",
+       "zh": "晴",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "hāo",
+        "háo",
+        "hào",
+        "hǎo"
+       ],
+       "ans": 3,
+       "ex": "好: hǎo.",
+       "q": "Phiên âm của 好",
+       "zh": "好",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "zhěng",
+        "zhēng",
+        "zhèng",
+        "zhéng"
+       ],
+       "ans": 2,
+       "ex": "正: zhèng.",
+       "q": "Phiên âm của 正",
+       "zh": "正",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Nghe mẫu rồi tự đọc từng câu; bật nghĩa khi cần.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "我的爸爸",
+       "lines": [
+        {
+         "s": "lw",
+         "t": "我爸爸从小就爱运动，现在他身体比我好多了。",
+         "vi": "Bố mình từ nhỏ đã thích vận động, bây giờ sức khỏe của bố còn tốt hơn mình nhiều.",
+         "au": "media/12/sk/76de96cdb9.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "他每天早上五点半起床，起得比我早。",
+         "vi": "Sáng nào bố cũng dậy lúc năm rưỡi, dậy sớm hơn mình.",
+         "au": "media/12/sk/231efe0ef1.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "我小时候，他经常让我跟他去外面跑步。",
+         "vi": "Hồi mình còn nhỏ, bố hay bảo mình cùng bố ra ngoài chạy bộ.",
+         "au": "media/12/sk/8c4b3bea1e.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "那时候我跑得很慢，他会等着我。",
+         "vi": "Khi đó mình chạy rất chậm, bố sẽ đợi mình.",
+         "au": "media/12/sk/56a913b2d2.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "现在我跑得比他快，他也经常说：“你等等我！”",
+         "vi": "Bây giờ mình chạy nhanh hơn bố, bố cũng thường nói: “Con đợi bố với!”",
+         "au": "media/12/sk/afcb411161.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "爸爸的公司离家四站地铁，天晴的时候，他就走路去上班。",
+         "vi": "Công ty của bố cách nhà bốn trạm tàu điện ngầm, những hôm trời nắng bố đi bộ đi làm.",
+         "au": "media/12/sk/dc2d5dfdef.mp3"
+        }
+       ],
+       "au": "media/12/sk/d6408334ce3.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "李文起得比爸爸早。",
+       "ans": false,
+       "ex": "爸爸起得比我早."
+      },
+      {
+       "type": "rtf",
+       "zh": "小时候，李文跟爸爸一起跑步。",
+       "ans": true,
+       "ex": "他经常让我跟他去外面跑步."
+      },
+      {
+       "type": "rtf",
+       "zh": "现在爸爸跑得比李文快。",
+       "ans": false,
+       "ex": "现在我跑得比他快."
+      },
+      {
+       "type": "rtf",
+       "zh": "天晴时，爸爸走路上班。",
+       "ans": true,
+       "ex": "天晴的时候，他就走路去上班."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc đoạn văn, trả lời câu hỏi (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "爸爸每天几点起床？",
+       "model": "他五点半起床。",
+       "keys": [
+        [
+         "五点半",
+         "5点半",
+         "5:30"
+        ]
+       ],
+       "ex": "他五点半起床。"
+      },
+      {
+       "type": "rq",
+       "zh": "小时候，李文跑得怎么样？",
+       "model": "他跑得很慢。",
+       "keys": [
+        [
+         "慢"
+        ]
+       ],
+       "ex": "他跑得很慢。"
+      },
+      {
+       "type": "rq",
+       "zh": "爸爸的公司离家几站地铁？",
+       "model": "四站地铁。",
+       "keys": [
+        [
+         "四",
+         "4"
+        ],
+        [
+         "站"
+        ]
+       ],
+       "ex": "四站地铁。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你有什么事情吗？",
+         "没事，就想跟你说说话。"
+        ],
+        [
+         "外面下雨了吗？",
+         "没下，是个大晴天。"
+        ],
+        [
+         "我们在哪儿见？",
+         "在地铁站见吧。"
+        ],
+        [
+         "谁起得最早？",
+         "妈妈起得比我们都早。"
+        ]
+       ],
+       "ex": "什么事情 → 没事; 下雨了吗 → 大晴天; 哪儿见 → 地铁站; 谁起得最早 → 妈妈."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "晴",
+       "vi": "nắng"
+      },
+      {
+       "type": "stroke",
+       "ch": "阴",
+       "vi": "râm"
+      },
+      {
+       "type": "stroke",
+       "ch": "正",
+       "vi": "đang"
+      },
+      {
+       "type": "stroke",
+       "ch": "楼",
+       "vi": "tòa nhà"
+      },
+      {
+       "type": "stroke",
+       "ch": "站",
+       "vi": "trạm"
+      },
+      {
+       "type": "stroke",
+       "ch": "铁",
+       "vi": "sắt (地铁)"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "今天",
+        "热",
+        "多了",
+        "比昨天"
+       ],
+       "ans": "今天比昨天热多了",
+       "ex": "Trật tự đúng: 今天比昨天热多了。",
+       "as": "今天比昨天热多了。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "踢得",
+        "踢球",
+        "比我好",
+        "他"
+       ],
+       "ans": "他踢球踢得比我好",
+       "ex": "Trật tự đúng: 他踢球踢得比我好。",
+       "as": "他踢球踢得比我好。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "妈妈",
+        "睡得",
+        "比我",
+        "晚"
+       ],
+       "ans": "妈妈比我睡得晚",
+       "ex": "Trật tự đúng: 妈妈比我睡得晚。",
+       "as": "妈妈比我睡得晚。",
+       "alt": [
+        "妈妈|睡得|比我|晚"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "下着",
+        "大雨",
+        "外面",
+        "呢",
+        "正"
+       ],
+       "ans": "外面正下着大雨呢",
+       "ex": "Trật tự đúng: 外面正下着大雨呢。",
+       "as": "外面正下着大雨呢。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "我",
+        "就",
+        "从小",
+        "喜欢画画"
+       ],
+       "ans": "我从小就喜欢画画",
+       "ex": "Trật tự đúng: 我从小就喜欢画画。",
+       "as": "我从小就喜欢画画。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Chỗ tôi lạnh hơn Bắc Kinh nhiều.",
+       "model": "我这里比北京冷多了。",
+       "keys": [
+        [
+         "比"
+        ],
+        [
+         "北京"
+        ],
+        [
+         "冷"
+        ],
+        [
+         "多"
+        ]
+       ],
+       "ex": "比 + … + Adj + 多了 / 得多",
+       "forbid": [
+        "很冷"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Anh ấy chạy nhanh hơn tôi.",
+       "model": "他跑得比我快。",
+       "keys": [
+        [
+         "跑"
+        ],
+        [
+         "得"
+        ],
+        [
+         "比我"
+        ],
+        [
+         "快"
+        ]
+       ],
+       "ex": "Câu mẫu: 他跑得比我快。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Hôm nay trời nắng.",
+       "model": "今天是晴天。",
+       "keys": [
+        [
+         "今天"
+        ],
+        [
+         "晴"
+        ]
+       ],
+       "ex": "Câu mẫu: 今天是晴天。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi đi tàu điện ngầm đi làm.",
+       "model": "我坐地铁上班。",
+       "keys": [
+        [
+         "坐地铁"
+        ],
+        [
+         "上班"
+        ]
+       ],
+       "ex": "Câu mẫu: 我坐地铁上班。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn tranh, viết câu",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, so sánh thời tiết ngày mai với hôm nay.",
+       "model": "明天的天气比今天好多了。",
+       "keys": [
+        [
+         "比"
+        ],
+        [
+         "好",
+         "热"
+        ]
+       ],
+       "ex": "Câu mẫu: 明天的天气比今天好多了。",
+       "pic": {
+        "img": "media/12/mt-2.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “正”.",
+       "model": "他正打电话呢。",
+       "keys": [
+        [
+         "正"
+        ],
+        [
+         "电话"
+        ]
+       ],
+       "ex": "Câu mẫu: 他正打电话呢。",
+       "pic": {
+        "img": "media/12/h-zheng.webp",
+        "alt": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
+  "on-co": {
+   "cast": [
+    "wx",
+    "bj",
+    "wf",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ôn Bài 10–11: nghe từ, chọn nghĩa",
+     "k": "Từ vựng Bài 10–11",
+     "go": "Cẩm Nang Bài 10–11",
+     "items": [
+      {
+       "type": "lw",
+       "w": "身体",
+       "opts": [
+        "cơ thể, sức khỏe",
+        "đang (đúng lúc)",
+        "hay, hay là (câu hỏi)",
+        "nhất"
+       ],
+       "ans": 0,
+       "ex": "身体: cơ thể, sức khỏe.",
+       "au": "media/11/w-shenti.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "经常",
+       "opts": [
+        "khai giảng",
+        "đầu",
+        "thường xuyên",
+        "sắp"
+       ],
+       "ans": 2,
+       "ex": "经常: thường xuyên.",
+       "au": "media/11/w-jingchang.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "路上",
+       "opts": [
+        "trên đường",
+        "nắng, tạnh ráo",
+        "hiệu thuốc, nhà thuốc",
+        "bên ngoài"
+       ],
+       "ans": 0,
+       "ex": "路上: trên đường.",
+       "au": "media/11/w-lushang.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "最",
+       "opts": [
+        "đau, nhức",
+        "động, cử động",
+        "câu hỏi, đề bài",
+        "nhất"
+       ],
+       "ans": 3,
+       "ex": "最: nhất.",
+       "au": "media/11/w-zui.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "药店",
+       "opts": [
+        "sắp",
+        "hiệu thuốc, nhà thuốc",
+        "sự việc, việc",
+        "vở, tập ghi chép"
+       ],
+       "ans": 1,
+       "ex": "药店: hiệu thuốc, nhà thuốc.",
+       "au": "media/11/w-yaodian.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ôn ngữ pháp các bài trước",
+     "k": "Ngữ pháp bài cũ",
+     "go": "Cẩm Nang các bài trước",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "得",
+        "着",
+        "过"
+       ],
+       "ans": 1,
+       "ex": "Bài 11: V + 着 + O.",
+       "zh": "她穿＿＿红色的衣服。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "着",
+        "最",
+        "比"
+       ],
+       "ans": 1,
+       "ex": "Bài 11: 最 + 喜欢.",
+       "zh": "你＿＿喜欢什么颜色？"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "还是",
+        "所以",
+        "但是"
+       ],
+       "ans": 0,
+       "ex": "Bài 10: A 还是 B？",
+       "zh": "你坐地铁＿＿坐公交车？"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "最",
+        "更",
+        "那么"
+       ],
+       "ans": 2,
+       "ex": "Bài 9: A 没有 B 那么 + Adj.",
+       "zh": "我没有哥哥＿＿高。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ôn Bài 12: ngữ pháp",
+     "k": "Ngữ pháp Bài 12",
+     "go": "Cẩm Nang Bài 12",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "最",
+        "真",
+        "得多"
+       ],
+       "ans": 2,
+       "ex": "Adj + 得多.",
+       "zh": "红茶比绿茶贵＿＿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "写着",
+        "写得",
+        "写了"
+       ],
+       "ans": 1,
+       "ex": "Lặp lại động từ: 写汉字写得比我好.",
+       "zh": "他写汉字＿＿比我好。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "今天比昨天冷多了。",
+        "今天冷多了比昨天。",
+        "今天比昨天很冷。"
+       ],
+       "ans": 0,
+       "ex": "A 比 B + Adj + 多了.",
+       "q": "Câu nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "姐姐睡得比我晚。",
+        "姐姐睡得晚比我。",
+        "姐姐比我晚睡得。"
+       ],
+       "ans": 0,
+       "ex": "V + 得 + 比 + B + Adj.",
+       "q": "Câu nào đúng?"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối bài cũ với bài mới",
+     "k": "Hỏi – đáp",
+     "go": "Giảng Đường Bài 12",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你怎么开得这么慢？",
+         "外面正下着大雨呢。"
+        ],
+        [
+         "你头还疼吗？",
+         "吃了药，比昨天好多了。"
+        ],
+        [
+         "地铁站离这儿远吗？",
+         "不远，走五分钟就到了。"
+        ],
+        [
+         "你最喜欢什么运动？",
+         "跑步，我从小就喜欢。"
+        ]
+       ],
+       "ex": "开得慢 → 下着大雨; 头疼 → 好多了; 地铁站 → 不远; 运动 → 跑步."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "多了",
+        "药店",
+        "比超市",
+        "远"
+       ],
+       "ans": "药店比超市远多了",
+       "ex": "Trật tự đúng: 药店比超市远多了。",
+       "as": "药店比超市远多了。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "坐着",
+        "爷爷",
+        "在楼下",
+        "呢"
+       ],
+       "ans": "爷爷在楼下坐着呢",
+       "ex": "Trật tự đúng: 爷爷在楼下坐着呢。",
+       "as": "爷爷在楼下坐着呢。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "他",
+        "坐地铁",
+        "经常",
+        "最近"
+       ],
+       "ans": "他最近经常坐地铁",
+       "ex": "Trật tự đúng: 他最近经常坐地铁。",
+       "as": "他最近经常坐地铁。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "我们家",
+        "姐姐",
+        "最晚",
+        "睡得"
+       ],
+       "ans": "我们家姐姐睡得最晚",
+       "ex": "Trật tự đúng: 我们家姐姐睡得最晚。",
+       "as": "我们家姐姐睡得最晚。"
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "wx",
+    "bj",
+    "wf",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "晴",
+       "pic": {
+        "img": "media/12/h-qing.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "晴: nắng, tạnh ráo."
+      },
+      {
+       "type": "ltf",
+       "w": "阴",
+       "pic": {
+        "img": "media/12/h-qing.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 阴 (âm u, râm); ảnh là 晴 (nắng, tạnh ráo)."
+      },
+      {
+       "type": "ltf",
+       "w": "小时候",
+       "pic": {
+        "img": "media/12/h-xiaoshihou.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "小时候: lúc nhỏ, hồi bé."
+      },
+      {
+       "type": "ltf",
+       "w": "地铁",
+       "pic": {
+        "img": "media/12/h-zhan.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 地铁 (tàu điện ngầm); ảnh là 站 (trạm, bến)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "那个楼好高啊！",
+         "au": "media/12/sk/b2d9911ee7.mp3"
+        }
+       ],
+       "zh": "那个楼好高啊！",
+       "opts": [
+        {
+         "img": "media/12/h-ditie.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/12/h-zhan.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/12/h-lou.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "楼好高: tòa nhà cao quá.",
+       "au": "media/12/sk/b2d9911ee7.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "他正打电话呢。",
+         "au": "media/12/sk/4f683a14e3.mp3"
+        }
+       ],
+       "zh": "他正打电话呢。",
+       "opts": [
+        {
+         "img": "media/12/h-hao.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/12/h-zheng.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/12/h-congxiao.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "正打电话: đang gọi điện.",
+       "au": "media/12/sk/4f683a14e3.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "跟李文一起跑步，我好高兴啊！",
+         "au": "media/12/sk/6dcfc40df9.mp3"
+        }
+       ],
+       "zh": "跟李文一起跑步，我好高兴啊！",
+       "opts": [
+        {
+         "img": "media/12/nhom-k2.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/12/nhom-k3.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/12/nhom-k1.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "一起跑步: chạy bộ cùng nhau.",
+       "au": "media/12/sk/6dcfc40df9.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu hỏi, chọn câu trả lời",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "没什么事。",
+        "两站地铁。",
+        "在外面。"
+       ],
+       "ans": 0,
+       "ex": "什么事情 → 没什么事。",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "你有什么事情吗？",
+         "au": "media/12/sk/2516ea6762.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/12/sk/2516ea6762.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "三点。",
+        "三楼。",
+        "三站。"
+       ],
+       "ans": 2,
+       "ex": "几站 → 三站。",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "去你家要坐几站地铁？",
+         "au": "media/12/sk/6db74bdb74.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/12/sk/6db74bdb74.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "在外面。",
+        "是昨天。",
+        "热多了。"
+       ],
+       "ans": 2,
+       "ex": "比昨天热吗 → 热多了。",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "今天比昨天热吗？",
+         "au": "media/12/sk/084c970ef6.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/12/sk/084c970ef6.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我游得很快。",
+        "我小时候就学了。",
+        "在学校学的。"
+       ],
+       "ans": 1,
+       "ex": "什么时候 → 小时候。",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "你什么时候开始学游泳的？",
+         "au": "media/12/sk/785c5bd501.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/12/sk/785c5bd501.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "地铁",
+        "公交车",
+        "出租车"
+       ],
+       "ans": 0,
+       "ex": "地铁: tàu điện ngầm.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/12/h-ditie.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "晴",
+        "冷",
+        "阴"
+       ],
+       "ans": 0,
+       "ex": "晴: nắng, tạnh ráo.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/12/h-qing.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "门",
+        "站",
+        "楼"
+       ],
+       "ans": 2,
+       "ex": "楼: tòa nhà; tầng.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/12/h-lou.webp",
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "好",
+        "从小",
+        "正"
+       ],
+       "ans": 1,
+       "ex": "我从小就住在北京。",
+       "zh": "我＿＿就住在北京。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "外面",
+        "事情",
+        "站"
+       ],
+       "ans": 1,
+       "ex": "公司这周事情太多了。",
+       "zh": "公司这周＿＿太多了。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "阴",
+        "晴",
+        "慢"
+       ],
+       "ans": 0,
+       "ex": "天阴了，要下雨了。",
+       "zh": "天＿＿了，要下雨了。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "从小",
+        "最",
+        "正"
+       ],
+       "ans": 2,
+       "ex": "你们正吃饭呢？那我一会儿再来。",
+       "zh": "你们＿＿吃饭呢？那我一会儿再来。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "坐出租车还是坐地铁？",
+         "坐地铁吧，地铁快得多。"
+        ],
+        [
+         "你汉字写得真好看！",
+         "老师写得比我好多了。"
+        ],
+        [
+         "外面冷不冷？",
+         "好冷啊，多穿点儿衣服。"
+        ],
+        [
+         "喂，你到了吗？",
+         "到了，在你家楼下呢。"
+        ]
+       ],
+       "ex": "出租车还是地铁 → 地铁; 汉字 → 老师写得更好; 冷不冷 → 好冷; 到了吗 → 楼下."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "note": "Sắp xếp thẻ thành câu; gõ chữ Hán.",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "坐地铁",
+        "快",
+        "得多",
+        "比坐公交车"
+       ],
+       "ans": "坐地铁比坐公交车快得多",
+       "ex": "Trật tự đúng: 坐地铁比坐公交车快得多。",
+       "as": "坐地铁比坐公交车快得多。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "唱得",
+        "他",
+        "比我好",
+        "唱歌"
+       ],
+       "ans": "他唱歌唱得比我好",
+       "ex": "Trật tự đúng: 他唱歌唱得比我好。",
+       "as": "他唱歌唱得比我好。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Bên ngoài trời đang mưa to.",
+       "model": "外面正下着大雨呢。",
+       "keys": [
+        [
+         "外"
+        ],
+        [
+         "下着"
+        ],
+        [
+         "雨"
+        ]
+       ],
+       "ex": "Câu mẫu: 外面正下着大雨呢。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi từ nhỏ đã thích đọc sách.",
+       "model": "我从小就喜欢看书。",
+       "keys": [
+        [
+         "从小"
+        ],
+        [
+         "喜欢",
+         "爱"
+        ],
+        [
+         "书"
+        ]
+       ],
+       "ex": "Câu mẫu: 我从小就喜欢看书。"
+      },
+      {
+       "type": "rq",
+       "zh": "今天的天气和昨天比，怎么样？",
+       "model": "今天比昨天冷多了，外面正下着雨。",
+       "keys": [
+        [
+         "比",
+         "没有"
+        ]
+       ],
+       "ex": "Trả lời theo ý em: 今天比昨天……。"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

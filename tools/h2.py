@@ -98,6 +98,8 @@ def anh():
     for name, s in D['ANH'].items():
         if isinstance(s, tuple) and s[0] == 'GHEP':   # hai ảnh cạnh nhau
             a, b = (ImageOps.fit(mo(x).convert('RGB'), (560, 640), Image.LANCZOS) for x in s[1:3]); im = Image.new('RGB', (1150, 640), 'white'); im.paste(a, (0, 0)); im.paste(b, (590, 0))
+        elif isinstance(s, tuple) and s[0] == 'E':   # biểu tượng ('E', 'rainbow' | 'a+b')
+            import anh_emoji as ae; im = ae.ve(s[1], ae.NEN[len(name) * 3 % 8] if len(s) < 3 else s[2])
         elif isinstance(s, tuple):   # (nguồn, x0, y0, x1, y1) theo tỉ lệ
             im = mo(s[0]); w, h = im.size; im = im.crop((int(s[1] * w), int(s[2] * h), int(s[3] * w), int(s[4] * h)))
         else: im = mo(s)
@@ -148,6 +150,14 @@ def slide():
         if len(a) > 56 or len(b) > 62: print('!! luyện nói dài:', a, '|', b)
         return ps0(t, k, a, b, zh, vi)
     g['pair_slide'] = ps
+    bx0 = g['boxes']
+    def bx(t, sub, bs, *a, **k):
+        for b in bs:
+            if len(b['h']) > 15: print('!! ô ngữ pháp dài:', b['h'])
+        return bx0(t, sub, bs, *a, **k)
+    g['boxes'] = bx
+    for bk in D['BK']:
+        if len(bk['mota']) > 74: print('!! mô tả dài:', bk['mota'])
     Dg = nap(g); g.update({k: v for k, v in Dg.items() if k.isupper()}); g['V'] = V
     for h in V: g['V_MEAN'][h] = V[h][2]
     P = f'Bài {BAI - 2}–{BAI - 1}' if BAI > 2 else D.get('ON_TEN', 'HSK 2')
