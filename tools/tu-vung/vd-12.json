@@ -1,0 +1,246 @@
+{
+"病": [
+"医生，我病了。",
+"Bác sĩ ơi, tôi ốm rồi."
+],
+"病人": [
+"医院里有很多病人。",
+"Trong bệnh viện có rất nhiều bệnh nhân."
+],
+"看病": [
+"他去医院看病了。",
+"Anh ấy đi bệnh viện khám bệnh rồi."
+],
+"冷": [
+"你觉得冷吗？",
+"Bạn thấy lạnh không?"
+],
+"热": [
+"今天太热了！",
+"Hôm nay nóng quá!"
+],
+"生病": [
+"你生病了吗？",
+"Bạn ốm à?"
+],
+"天气": [
+"今天天气怎么样？",
+"Thời tiết hôm nay thế nào?"
+],
+"下雨": [
+"外边在下雨呢。",
+"Bên ngoài đang mưa đấy."
+],
+"雪": [
+"外边下雪了。",
+"Bên ngoài tuyết rơi rồi."
+],
+"药": [
+"你吃药了吗？",
+"Bạn uống thuốc chưa?"
+],
+"医": [
+"我哥哥学医。",
+"Anh trai tôi học y."
+],
+"雨": [
+"外边的雨很大。",
+"Mưa bên ngoài rất to."
+],
+"晴": [
+"今天天气很晴。",
+"Hôm nay trời rất nắng."
+],
+"阴": [
+"今天是阴天。",
+"Hôm nay trời âm u."
+],
+"身体": [
+"你爷爷身体好吗？",
+"Sức khỏe ông nội bạn tốt không?"
+],
+"疼": [
+"你哪儿疼？",
+"Bạn đau ở đâu?"
+],
+"累": [
+"工作太多了，我很累。",
+"Công việc nhiều quá, tôi rất mệt."
+],
+"舒服": [
+"这张床很舒服。",
+"Cái giường này rất dễ chịu."
+],
+"药店": [
+"我去药店买药。",
+"Tôi đến hiệu thuốc mua thuốc."
+],
+"春天": [
+"春天天气很好。",
+"Mùa xuân thời tiết rất đẹp."
+],
+"夏天": [
+"夏天太热了！",
+"Mùa hè nóng quá!"
+],
+"秋天": [
+"我最喜欢秋天。",
+"Tôi thích mùa thu nhất."
+],
+"冬天": [
+"北京的冬天很冷。",
+"Mùa đông Bắc Kinh rất lạnh."
+],
+"刮风": [
+"外边在刮风。",
+"Bên ngoài đang có gió."
+],
+"下雪": [
+"昨天下雪了。",
+"Hôm qua có tuyết rơi."
+],
+"感冒": [
+"我感冒了，想休息。",
+"Tôi bị cảm rồi, muốn nghỉ ngơi."
+],
+"发烧": [
+"孩子发烧了，去医院吧。",
+"Con sốt rồi, đi bệnh viện đi."
+],
+"检查": [
+"医生给他检查身体。",
+"Bác sĩ kiểm tra sức khỏe cho anh ấy."
+],
+"手": [
+"吃饭前要洗手。",
+"Trước khi ăn phải rửa tay."
+],
+"头": [
+"我头疼，想睡觉。",
+"Tôi đau đầu, muốn ngủ."
+],
+"眼睛": [
+"她的眼睛很大。",
+"Mắt cô ấy rất to."
+],
+"鼻子": [
+"他的鼻子很高。",
+"Mũi anh ấy rất cao."
+],
+"打针": [
+"他不喜欢打针。",
+"Cậu bé không thích tiêm."
+],
+"肚子": [
+"我肚子疼。",
+"Tôi đau bụng."
+],
+"耳朵": [
+"小狗的耳朵很长。",
+"Tai chú chó con rất dài."
+],
+"健康": [
+"祝您身体健康！",
+"Chúc ông/bà mạnh khỏe!"
+],
+"脚": [
+"我的脚很疼。",
+"Chân tôi rất đau."
+],
+"咳嗽": [
+"他感冒了，常常咳嗽。",
+"Anh ấy bị cảm, hay ho."
+],
+"脸": [
+"你的脸怎么这么红？",
+"Sao mặt bạn đỏ thế?"
+],
+"头发": [
+"她的头发很长。",
+"Tóc cô ấy rất dài."
+],
+"腿": [
+"他的腿很长。",
+"Chân anh ấy rất dài."
+],
+"住院": [
+"奶奶生病住院了。",
+"Bà nội ốm phải nằm viện rồi."
+],
+"嘴": [
+"请打开嘴，让我看看。",
+"Mời há miệng ra cho tôi xem."
+],
+"出院": [
+"他明天就可以出院了。",
+"Ngày mai anh ấy có thể xuất viện rồi."
+],
+"刮": [
+"昨天刮了一天的风。",
+"Hôm qua gió thổi cả ngày."
+],
+"开": [
+"医生给我开了一些药。",
+"Bác sĩ kê cho tôi ít thuốc."
+],
+"凉快": [
+"秋天很凉快。",
+"Mùa thu rất mát mẻ."
+],
+"抽烟": [
+"医院里不能抽烟。",
+"Trong bệnh viện không được hút thuốc."
+],
+"大夫": [
+"大夫，我什么时候能出院？",
+"Bác sĩ ơi, khi nào tôi được xuất viện?"
+],
+"胳膊": [
+"他的胳膊很疼。",
+"Cánh tay anh ấy rất đau."
+],
+"减肥": [
+"他在减肥，每天都跑步。",
+"Anh ấy đang giảm cân, ngày nào cũng chạy bộ."
+],
+"暖和": [
+"今天比昨天暖和。",
+"Hôm nay ấm hơn hôm qua."
+],
+"皮肤": [
+"她的皮肤很白。",
+"Da cô ấy rất trắng."
+],
+"气温": [
+"今天的气温是三十度。",
+"Nhiệt độ hôm nay là ba mươi độ."
+],
+"闪电": [
+"我看见闪电了。",
+"Tôi nhìn thấy chớp rồi."
+],
+"湿": [
+"我的衣服都湿了。",
+"Quần áo tôi ướt hết rồi."
+],
+"天空": [
+"今天的天空很蓝。",
+"Bầu trời hôm nay rất xanh."
+],
+"血": [
+"你的手流血了！",
+"Tay bạn chảy máu rồi!"
+],
+"牙": [
+"我牙疼，吃不了饭。",
+"Tôi đau răng, không ăn cơm được."
+],
+"牙刷": [
+"我要买一把新牙刷。",
+"Tôi muốn mua một cái bàn chải mới."
+],
+"阳光": [
+"今天的阳光真好！",
+"Nắng hôm nay đẹp thật!"
+]
+}

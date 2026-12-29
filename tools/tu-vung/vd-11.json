@@ -1,0 +1,458 @@
+{
+"唱": [
+"你会唱吗？",
+"Bạn biết hát không?"
+],
+"电视": [
+"妈妈在家看电视。",
+"Mẹ xem tivi ở nhà."
+],
+"电影": [
+"我很喜欢看中国电影。",
+"Tôi rất thích xem phim Trung Quốc."
+],
+"歌": [
+"我会唱中文歌。",
+"Tôi biết hát bài hát tiếng Trung."
+],
+"看": [
+"我想看电影。",
+"Tôi muốn xem phim."
+],
+"看见": [
+"你看见我的手机吗？",
+"Bạn có thấy điện thoại của tôi không?"
+],
+"起床": [
+"你几点起床？",
+"Bạn dậy lúc mấy giờ?"
+],
+"睡": [
+"他还在睡吗？",
+"Anh ấy vẫn đang ngủ à?"
+],
+"睡觉": [
+"我晚上十点睡觉。",
+"Mười giờ tối tôi đi ngủ."
+],
+"说": [
+"你说什么？",
+"Bạn nói gì cơ?"
+],
+"说话": [
+"上课不要说话。",
+"Trong giờ học đừng nói chuyện."
+],
+"听": [
+"我喜欢听歌。",
+"Tôi thích nghe nhạc."
+],
+"听见": [
+"对不起，我没听见。",
+"Xin lỗi, tôi không nghe thấy."
+],
+"玩": [
+"孩子们在外边玩。",
+"Bọn trẻ chơi ở bên ngoài."
+],
+"休息": [
+"今天我休息。",
+"Hôm nay tôi nghỉ."
+],
+"住": [
+"你住哪儿？",
+"Bạn sống ở đâu?"
+],
+"做饭": [
+"星期天妈妈做饭。",
+"Chủ nhật mẹ nấu cơm."
+],
+"爱好": [
+"我的爱好是旅游。",
+"Sở thích của tôi là du lịch."
+],
+"跑步": [
+"我每天早上都在学校跑步。",
+"Sáng nào tôi cũng chạy bộ ở trường."
+],
+"游泳": [
+"今天很热，我想去游泳。",
+"Hôm nay rất nóng, tôi muốn đi bơi."
+],
+"跳舞": [
+"她喜欢跳舞。",
+"Cô ấy thích nhảy múa."
+],
+"篮球": [
+"我们一起去打篮球吧！",
+"Chúng ta cùng đi chơi bóng rổ nào!"
+],
+"足球": [
+"弟弟每个星期天都踢足球。",
+"Chủ nhật nào em trai cũng đá bóng."
+],
+"上网": [
+"他晚上在家上网。",
+"Buổi tối anh ấy lên mạng ở nhà."
+],
+"运动": [
+"你喜欢什么运动？",
+"Bạn thích môn thể thao nào?"
+],
+"洗": [
+"妈妈在洗衣服。",
+"Mẹ đang giặt quần áo."
+],
+"画": [
+"我喜欢画画。",
+"Tôi thích vẽ tranh."
+],
+"洗澡": [
+"他在洗澡呢。",
+"Anh ấy đang tắm."
+],
+"刷牙": [
+"我早上七点刷牙。",
+"Bảy giờ sáng tôi đánh răng."
+],
+"唱歌": [
+"我们一起唱歌吧。",
+"Chúng ta cùng hát nhé."
+],
+"聊天": [
+"我喜欢和朋友聊天。",
+"Tôi thích nói chuyện với bạn bè."
+],
+"弹钢琴": [
+"你会弹钢琴吗？",
+"Bạn biết chơi piano không?"
+],
+"爱情片": [
+"我喜欢看爱情片。",
+"Tôi thích xem phim tình cảm."
+],
+"打": [
+"我很喜欢打篮球。",
+"Tôi rất thích chơi bóng rổ."
+],
+"打开": [
+"打开看看，你喜欢这个礼物吗？",
+"Mở ra xem đi, bạn có thích món quà này không?"
+],
+"动": [
+"你别动，我给你拍照。",
+"Bạn đừng cử động, tôi chụp ảnh cho bạn."
+],
+"拿": [
+"就在桌子上，你自己拿。",
+"Ở ngay trên bàn đấy, bạn tự lấy đi."
+],
+"跑": [
+"孩子们高兴地往外跑。",
+"Bọn trẻ vui vẻ chạy ra ngoài."
+],
+"球": [
+"这个球是谁的？",
+"Quả bóng này là của ai?"
+],
+"踢": [
+"我还喜欢踢足球。",
+"Tôi còn thích đá bóng."
+],
+"网上": [
+"妈妈喜欢在网上买东西。",
+"Mẹ thích mua đồ trên mạng."
+],
+"游": [
+"小鱼在水里游。",
+"Cá con bơi trong nước."
+],
+"动画片": [
+"孩子们都爱看动画片。",
+"Bọn trẻ đều thích xem phim hoạt hình."
+],
+"逛街": [
+"姐姐喜欢和朋友逛街。",
+"Chị gái thích đi dạo phố với bạn."
+],
+"节目": [
+"这个节目很有意思。",
+"Chương trình này rất thú vị."
+],
+"爬山": [
+"我们周末去爬山吧。",
+"Cuối tuần chúng ta đi leo núi nhé."
+],
+"排球": [
+"她排球打得很好。",
+"Cô ấy chơi bóng chuyền rất giỏi."
+],
+"拍照": [
+"我喜欢在海边拍照。",
+"Tôi thích chụp ảnh ở bờ biển."
+],
+"乒乓球": [
+"爸爸每天打乒乓球。",
+"Ngày nào bố cũng chơi bóng bàn."
+],
+"散步": [
+"吃完饭我们去散步。",
+"Ăn cơm xong chúng tôi đi dạo."
+],
+"网球": [
+"你会打网球吗？",
+"Bạn biết chơi quần vợt không?"
+],
+"新闻": [
+"爷爷每天晚上看新闻。",
+"Tối nào ông nội cũng xem thời sự."
+],
+"音乐": [
+"我一边听音乐一边跑步。",
+"Tôi vừa nghe nhạc vừa chạy bộ."
+],
+"游戏": [
+"弟弟在玩游戏。",
+"Em trai đang chơi trò chơi."
+],
+"羽毛球": [
+"我们一起去打羽毛球吧。",
+"Chúng ta cùng đi chơi cầu lông nhé."
+],
+"照片": [
+"这是我们家人的照片。",
+"Đây là ảnh người nhà tôi."
+],
+"站": [
+"他站在门口等朋友。",
+"Anh ấy đứng ở cửa đợi bạn."
+],
+"报纸": [
+"爷爷喜欢看报纸。",
+"Ông nội thích đọc báo."
+],
+"比赛": [
+"昨天的篮球比赛很好看。",
+"Trận bóng rổ hôm qua rất hay."
+],
+"表演": [
+"他们的表演很有意思。",
+"Màn biểu diễn của họ rất thú vị."
+],
+"不见": [
+"护照怎么不见了？",
+"Sao không thấy hộ chiếu đâu nữa?"
+],
+"参加": [
+"你想参加这个比赛吗？",
+"Bạn muốn tham gia cuộc thi này không?"
+],
+"查": [
+"我在网上查一下。",
+"Tôi tra trên mạng một chút."
+],
+"得到": [
+"我得到了很多帮助。",
+"Tôi đã nhận được rất nhiều sự giúp đỡ."
+],
+"得分": [
+"这场比赛他得分最多。",
+"Trận này anh ấy ghi nhiều điểm nhất."
+],
+"锻炼": [
+"我每天锻炼一个小时。",
+"Mỗi ngày tôi tập thể dục một tiếng."
+],
+"发": [
+"我给你发照片。",
+"Tôi gửi ảnh cho bạn."
+],
+"发生": [
+"这里发生了什么事？",
+"Ở đây xảy ra chuyện gì vậy?"
+],
+"分开": [
+"这两个字要分开写。",
+"Hai chữ này phải viết tách ra."
+],
+"干": [
+"你在干什么？",
+"Bạn đang làm gì thế?"
+],
+"感兴趣": [
+"我对中国文化很感兴趣。",
+"Tôi rất hứng thú với văn hóa Trung Quốc."
+],
+"关注": [
+"很多人关注这场比赛。",
+"Nhiều người quan tâm trận đấu này."
+],
+"加": [
+"咖啡里不要加糖。",
+"Đừng thêm đường vào cà phê."
+],
+"联欢": [
+"晚上我们班有联欢活动。",
+"Buổi tối lớp tôi có buổi liên hoan."
+],
+"聊": [
+"你们在聊什么？",
+"Các bạn đang nói chuyện gì thế?"
+],
+"聊天儿": [
+"她们一边喝茶一边聊天儿。",
+"Họ vừa uống trà vừa trò chuyện."
+],
+"爬": [
+"小猫爬到树上了。",
+"Mèo con trèo lên cây rồi."
+],
+"声": [
+"他大叫了一声。",
+"Anh ấy kêu to một tiếng."
+],
+"生活": [
+"他在中国的生活很有意思。",
+"Cuộc sống của anh ấy ở Trung Quốc rất thú vị."
+],
+"声音": [
+"你的声音真好听！",
+"Giọng bạn hay thật!"
+],
+"视频": [
+"这个视频是谁拍的？",
+"Video này ai quay vậy?"
+],
+"收": [
+"这个礼物我不能收。",
+"Món quà này tôi không thể nhận."
+],
+"受到": [
+"他受到了大家的欢迎。",
+"Anh ấy được mọi người chào đón."
+],
+"收到": [
+"我收到了朋友的礼物。",
+"Tôi đã nhận được quà của bạn."
+],
+"体育": [
+"他喜欢看体育节目。",
+"Anh ấy thích xem chương trình thể thao."
+],
+"跳": [
+"他跳得很高。",
+"Anh ấy nhảy rất cao."
+],
+"听说": [
+"听说他要结婚了。",
+"Nghe nói anh ấy sắp kết hôn."
+],
+"晚会": [
+"今天的晚会很有意思。",
+"Dạ hội hôm nay rất thú vị."
+],
+"网站": [
+"这个网站可以学汉语。",
+"Trang web này có thể học tiếng Hán."
+],
+"文化": [
+"我想了解中国文化。",
+"Tôi muốn tìm hiểu văn hóa Trung Quốc."
+],
+"相机": [
+"他的相机很贵。",
+"Máy ảnh của anh ấy rất đắt."
+],
+"兴趣": [
+"我对画画很有兴趣。",
+"Tôi rất có hứng thú với vẽ tranh."
+],
+"遇到": [
+"学习中遇到问题可以问老师。",
+"Gặp vấn đề khi học thì có thể hỏi thầy cô."
+],
+"遇见": [
+"我在路上遇见了老同学。",
+"Tôi gặp bạn học cũ trên đường."
+],
+"运动会": [
+"学校下个月开运动会。",
+"Tháng sau trường tổ chức đại hội thể thao."
+],
+"运动员": [
+"他是一名足球运动员。",
+"Anh ấy là một vận động viên bóng đá."
+],
+"张": [
+"请张开嘴。",
+"Hãy há miệng ra."
+],
+"照": [
+"我照了很多照片。",
+"Tôi đã chụp rất nhiều ảnh."
+],
+"照相": [
+"我们一起照相吧。",
+"Chúng ta cùng chụp ảnh nhé."
+],
+"奥运会": [
+"他参加过奥运会。",
+"Anh ấy đã từng tham gia Thế vận hội."
+],
+"钢琴": [
+"女儿学了三年钢琴。",
+"Con gái đã học piano ba năm."
+],
+"滑冰": [
+"冬天我们常去滑冰。",
+"Mùa đông chúng tôi hay đi trượt băng."
+],
+"滑雪": [
+"我从来没滑雪过，想试试。",
+"Tôi chưa từng trượt tuyết, muốn thử xem."
+],
+"京剧": [
+"外公爱听京剧。",
+"Ông ngoại thích nghe kinh kịch."
+],
+"理发": [
+"爸爸去理发了。",
+"Bố đi cắt tóc rồi."
+],
+"扫": [
+"我扫地，你洗碗。",
+"Tôi quét nhà, bạn rửa bát."
+],
+"受": [
+"这首歌很受欢迎。",
+"Bài hát này rất được yêu thích."
+],
+"输": [
+"昨天的比赛我们输了。",
+"Trận hôm qua chúng tôi thua."
+],
+"小说": [
+"这本小说很有名。",
+"Quyển tiểu thuyết này rất nổi tiếng."
+],
+"演出": [
+"演出晚上八点开始。",
+"Buổi diễn bắt đầu lúc tám giờ tối."
+],
+"艺术": [
+"她对艺术很感兴趣。",
+"Cô ấy rất hứng thú với nghệ thuật."
+],
+"赢": [
+"我们队赢了！",
+"Đội chúng tôi thắng rồi!"
+],
+"阅读": [
+"阅读可以提高汉语水平。",
+"Đọc sách có thể nâng cao trình độ tiếng Hán."
+],
+"杂志": [
+"这本杂志是新的。",
+"Quyển tạp chí này là mới."
+]
+}

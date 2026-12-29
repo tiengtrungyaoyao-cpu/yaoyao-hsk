@@ -18,7 +18,8 @@ def nap(files):
         json.dump(out, open(f'{N}/hsk{k}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0); print(k, len(out))
 CD = [('01','Chào hỏi & giao tiếp','问候与礼貌'),('02','Đại từ & thông tin cá nhân','人称与个人信息'),('03','Gia đình & con người','家庭与人物'),('04','Số đếm & lượng từ','数字与量词'),('05','Thời gian & ngày tháng','时间与日期'),('06','Trường học & học tập','学校与学习'),('07','Công việc & nghề nghiệp','工作与职业'),('08','Ăn uống','饮食'),('09','Mua sắm & tiền bạc','购物与钱'),('10','Địa điểm & phương hướng','地点与方位'),('11','Hoạt động & sở thích','日常活动与爱好'),('12','Thời tiết & sức khỏe','天气与健康'),('13','Đi lại & phương tiện','交通与出行'),('14','Tính từ miêu tả','描写词'),('15','Từ để hỏi & từ chức năng','常用虚词与疑问词'),('16','Nhà cửa & đồ dùng','家居与用品'),('17','Thiên nhiên & động vật','自然与动物'),('18','Cảm xúc & suy nghĩ','情感与想法')]
 MK = {'\u0304':1,'\u0301':2,'\u030c':3,'\u0300':4}
-def tach(p):                     # phiên âm → [âm tiết có số thanh]
+def tach(p, h=None):            # phiên âm → [âm tiết có số thanh]; có chữ h thì chọn cách tách khớp âm từng chữ (xiàngǎng = xian+gang, hénèi = he+nei)
+    if '/' in p: p = p.split('/')[0 if h == '谁' else -1]      # hai cách đọc: lấy cách đọc đủ thanh
     s = unicodedata.normalize('NFD', p.lower().replace('ü', 'v')).replace('u\u0308', 'v'); s = re.sub(r"\([^)]*\)", '', s)
     from pypinyin.constants import PINYIN_DICT
     from pypinyin.contrib.tone_convert import to_normal
@@ -41,6 +42,24 @@ def tach(p):                     # phiên âm → [âm tiết có số thanh]
         r = di(0)
         if r is None: return None
         out += r
+    zh = re.findall(r'[\u4e00-\u9fff]', h or '')
+    if zh:
+        from pypinyin import pinyin, Style
+        A = [set(pinyin(z, style=Style.NORMAL, heteronym=True, v_to_u=False)[0]) | ({'r'} if z == '儿' else set()) for z in zh]
+        cs = []
+        for c in re.sub(r"[\s'’·,…\-]+", '', s):
+            if c in MK: cs[-1][1] = MK[c]
+            elif c.isalpha(): cs.append([c, 0])
+        def g(i, k):
+            if k == len(zh): return [] if i == len(cs) else None
+            for y in A[k]:
+                y = y.replace('ü', 'v'); q = cs[i:i + len(y)]
+                if ''.join(c[0] for c in q) == y:
+                    r = g(i + len(y), k + 1)
+                    if r is not None: return [y + str(max(c[1] for c in q) or 5)] + r
+        r = g(0, 0)
+        if r: return r
+        print('  tách theo từ điển:', h, p, out)
     return out
 def am_sach():
     au = {}
@@ -48,17 +67,31 @@ def am_sach():
         for f in sorted(glob.glob(f'{R}/content/{b}/*.json')):
             if re.fullmatch(r'\d+\.json', os.path.basename(f)):
                 for x in rd(f).get('vocab', []):
-                    if x.get('a') and os.path.exists(f'{R}/content/{b}/{x["a"]}'): au.setdefault((x['h'], ''.join(tach(x['p']) or [])), f'{b}/{x["a"]}')
+                    if x.get('a') and os.path.exists(f'{R}/content/{b}/{x["a"]}'): au.setdefault((x['h'], ''.join(tach(x['p'], x['h']) or [])), f'{b}/{x["a"]}')
     return au
 def may(t):
     """đọc máy + kiểm bằng nhận dạng; trả về đường dẫn"""
     import skills_audio as sa
     rel = 'tu-vung/a/' + hashlib.sha1(t.encode()).hexdigest()[:10] + '.mp3'; p = R + '/content/' + rel
     if not os.path.exists(p):
-        if len(re.sub(r'[^\u4e00-\u9fff]', '', t)) > 4: sa.synth(t, 'F', p)
+        if len(re.sub(r'[^\u4e00-\u9fff]', '', t)) > 4 or t[-1] in '。？！' and len(t) > 3: cau(t, p, sa)
         else: tu_ngan(re.sub(r'[^\u4e00-\u9fff]', '', t), p, sa)
         MOI.append((t, p))
     return rel
+AM = lambda t: __import__('pypinyin').lazy_pinyin(re.sub(r'[^\u4e00-\u9fff]', '', t).replace('儿', ''))
+def cau(t, p, sa):
+    """câu: đọc tối đa 5 lần tới khi nhận dạng ra đúng âm (không xét thanh); vẫn lệch thì giữ bản gần nhất và báo"""
+    import difflib
+    best = None
+    for i in range(5):
+        q = p[:-4] + f'_{i}.mp3'; sa.synth(t if i < 3 else t.replace('，', '。'), 'F' if i != 4 else 'F2', q); x = nghe(q); r = difflib.SequenceMatcher(None, AM(x), AM(t)).ratio()
+        if best is None or r > best[0]:
+            if best: os.remove(best[1])
+            best = (r, q, x)
+        else: os.remove(q)
+        if r == 1: break
+    os.replace(best[1], p)
+    if best[0] < 1: print('  ? câu', t, '→', best[2])
 def tu_ngan(h, p, sa):
     """từ ngắn máy hay đọc hụt: thử nhiều cách đọc, lấy bản nhận dạng ra đúng âm + thanh"""
     import subprocess; from pypinyin import lazy_pinyin, Style
@@ -80,20 +113,25 @@ def main():
     W = collections.OrderedDict(); dem = {}
     for k in (1, 2, 3):
         for r in rd(f'{N}/hsk{k}.json'):
-            key = (r['h'], r['cd'])
+            key = (r['h'] + ('.dei' if r['h'] == '得' and r['p'] == 'děi' else ''), r['cd'])     # 得 děi tách khỏi 得 de
             if key not in W:
-                dem[r['h']] = dem.get(r['h'], 0) + 1
-                W[key] = dict(id=r['h'] if dem[r['h']] == 1 else r['h'] + '.' + r['cd'], cd=r['cd'], h=r['h'], p=r['p'], tl=re.sub(r'[\u4e00-\u9fff]+ – ', '', r['tl']).replace(';', ','), m=r['m'], v={})
+                dem[key[0]] = dem.get(key[0], 0) + 1
+                W[key] = dict(id=key[0] if dem[key[0]] == 1 else r['h'] + '.' + r['cd'], cd=r['cd'], h=r['h'], p=r['p'], tl=re.sub(r'[\u4e00-\u9fff]+ – ', '', r['tl']).replace(';', ','), m=r['m'], v={})
             W[key]['v'][str(k)] = r['bai']
     au = am_sach(); ph = {}; out = []; coi = [c for c, *_ in CD if os.path.exists(f'{N}/vd-{c}.json')]
+    ph_ = os.environ.get('YY_AM')
+    if ph_:
+        k, n = map(int, ph_.split('/')); L = sorted({t for c in coi for h, (e, _) in rd(f'{N}/vd-{c}.json').items() for t in [e]} | {(h if len(h) > 1 else h + '！') for (h_, cd), w in W.items() if cd in coi for h in [w['h']] if not au.get((h, ''.join(tach(w['p'], w['h']) or [])))})
+        for t in L[k::n]: may(t)
+        print('xong phần', k); return
     for c in coi:
         V = rd(f'{N}/vd-{c}.json')
         for (h, cd), w in W.items():
             if cd != c: continue
             if h not in V: raise SystemExit(f'thiếu câu ví dụ: {h} (chủ đề {c})')
             w['e'], w['ev'] = V[h]
-            assert h.replace('儿', '') in w['e'].replace('儿', '') or h == '点', (h, w['e'])
-            t = tach(w['p']); assert t, w['p']
+            h = w['h']; assert h.replace('儿', '') in w['e'].replace('儿', ''), (h, w['e'])
+            t = tach(w['p'], h); assert t, w['p']
             w['a'] = au.get((h, ''.join(t))) or may(h if len(h) > 1 else h + '！'); w['ea'] = may(w['e'])
             zh = re.findall(r'[\u4e00-\u9fff]', h)
             if len(t) == len(zh): ph[h] = [[z, y if not (y[-1] == '3' and i + 1 < len(t) and t[i+1][-1] == '3') else y + '2'] for i, (z, y) in enumerate(zip(zh, t))]
@@ -106,7 +144,7 @@ def main():
     for f in glob.glob(D + '/a/*'):
         if 'tu-vung/a/' + os.path.basename(f) not in dung: os.remove(f)
     if MOI:
-        for t, p in MOI: print('  ', t, '→', nghe(p))
+        json.dump([t for t, p in MOI], open('/tmp/am_moi.json', 'w'), ensure_ascii=False)
 def nghe(p):
     import subprocess, numpy as np, sherpa_onnx
     global RE

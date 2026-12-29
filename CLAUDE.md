@@ -279,10 +279,12 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - `YAOYAO_HSK1|2|3_Tu_vung_theo_chu_de.xlsx` ở máy cô (`HSK 3.0/HSK1|HSK2|HSK3`): HSK 1 522 từ (cô tự có), HSK 2 426 từ, HSK 3 760 từ; mỗi dòng: chủ đề, chữ Hán, pinyin, từ loại, nghĩa, nguồn (Sách / Sách – tên riêng / Mở rộng), bài, cấp HSK 3.0. HSK 1, 2: 15 chủ đề; HSK 3 thêm 3 chủ đề (16 Nhà cửa & đồ dùng, 17 Thiên nhiên & động vật, 18 Cảm xúc & suy nghĩ).
 - `tools/tu_hsk3.py` đã đối chiếu lại từng trang bảng từ: bổ sung 18 từ ở trang 182 bị sót (终于 周末 自行车 最近 作业…), sửa bài của 节, 了解, 聊天儿.
 
-## 万词阁 · Vạn Từ Các (cô duyệt thiết kế 29/12/2026) — ĐANG LÀM MẪU chủ đề 08 Ăn uống
+## 万词阁 · Vạn Từ Các (cô duyệt thiết kế 29/12/2026) — ĐỦ 18 chủ đề, 1417 từ, đã mở cho học viên 29/12/2026
 - Cô chốt: tên 万词阁; KHÔNG tính vào 3 gian mở bài; cả ba cấp dùng chung 18 chủ đề; làm mẫu Ăn uống (HSK 1–3) cho cô thử rồi mới làm hết.
-- `tuvung.js` + `tuvung.css` (YaoTuVung), chỉ có ở web HSK. Địa chỉ `#van-tu-cac`, `#van-tu-cac-cd-08`, `#van-tu-cac-bai-1-5`, `#van-tu-cac-lop` (bảng theo dõi lớp, giáo viên). Lối vào: trang chủ + Cẩm Nang. **Hiện chỉ tài khoản giáo viên thấy** (`TVMO` trong page.html); cô duyệt mẫu xong thì bỏ điều kiện `OPENALL()` để mở cho học viên.
+- `tuvung.js` + `tuvung.css` (YaoTuVung), chỉ có ở web HSK. Địa chỉ `#van-tu-cac`, `#van-tu-cac-cd-08`, `#van-tu-cac-bai-1-5`, `#van-tu-cac-lop` (bảng theo dõi lớp, giáo viên). Lối vào: trang chủ + Cẩm Nang. Mọi học viên đăng nhập đều thấy (`TVMO` trong page.html); học viên chỉ chọn được cấp ≤ cuốn cao nhất được cấp (`cap`), bảng lớp chỉ giáo viên thấy.
 - Một lượt 10 từ: thẻ từ mới → chọn nghĩa → nghe chọn chữ → gõ hoặc nói. Sai thì hỏi lại trong lượt và mai ôn lại; đúng thì hẹn 1, 3, 7, 14, 30 ngày; đúng 3 lần đúng hẹn = Đã thuộc. Nói chưa khớp thì KHÔNG tính sai. Học viên đặt câu, cô xem ở bảng lớp.
 - Tiến độ: `progress_book` với `book='tu-vung'` (không cần chạy SQL mới).
 - Dữ liệu: `tools/tu-vung/hsk1|2|3.json` (chép từ 3 file Excel của cô), câu ví dụ `tools/tu-vung/vd-NN.json` (`{"từ":["câu","nghĩa"]}`, đủ mọi từ của chủ đề) → `python3 tools/tu_vung.py` ghi `content/tu-vung/tu.json`, âm, `phat-am.json`. Chủ đề có tệp vd-NN thì tự mở trên web.
-- Khi làm hết: phải xếp lại từ HSK 1, 2 thuộc chủ đề 16, 17, 18 (sửa `cd` trong hsk1.json, hsk2.json; sửa luôn 2 file Excel của cô nếu cô muốn).
+- Chủ đề đã xếp lại cho khớp cả ba cấp bằng `tools/tu-vung/xep_chu_de.py` (chạy lại sau mỗi lần `tu_vung.py nap`). 2 file Excel HSK 1, 2 của cô VẪN 15 chủ đề (chưa sửa, chờ cô bảo).
+- Âm: âm sách HSK → âm sách Boya (chép sẵn 330 từ vào `content/tu-vung/a`) → giọng máy có tự kiểm. Khoảng 20 từ ngắn cắt tay từ cụm từ (矮 段 北 扫 窄…): ĐỪNG xóa thư mục `a`. Chạy song song: `YY_AM=0/2 python3 tools/tu_vung.py`. 得 (děi) có mã riêng `得.dei`.
+- **Cloudflare Pages miễn phí giới hạn 20.000 tệp/lần đưa lên; `dist/` hiện 12.066 tệp** (âm thanh là chính). Gần 18.000 thì phải gộp âm hoặc chuyển âm sang chỗ khác.

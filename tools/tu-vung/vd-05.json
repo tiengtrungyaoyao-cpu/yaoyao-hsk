@@ -1,0 +1,370 @@
+{
+"白天": [
+"爸爸白天不在家。",
+"Ban ngày bố không ở nhà."
+],
+"点": [
+"现在八点。",
+"Bây giờ là tám giờ."
+],
+"分": [
+"现在八点十分。",
+"Bây giờ là tám giờ mười phút."
+],
+"分钟": [
+"我们休息十分钟。",
+"Chúng ta nghỉ mười phút."
+],
+"号": [
+"今天几号？",
+"Hôm nay là ngày bao nhiêu?"
+],
+"后": [
+"我十分钟后去。",
+"Mười phút nữa tôi đi."
+],
+"今年": [
+"我今年二十岁。",
+"Năm nay tôi hai mươi tuổi."
+],
+"今天": [
+"今天我很忙。",
+"Hôm nay tôi rất bận."
+],
+"明年": [
+"我明年要去中国。",
+"Sang năm tôi sẽ đi Trung Quốc."
+],
+"明天": [
+"明天我休息。",
+"Ngày mai tôi nghỉ."
+],
+"年": [
+"我学了一年汉语。",
+"Tôi đã học tiếng Trung một năm."
+],
+"去年": [
+"我去年去了中国。",
+"Năm ngoái tôi đã đi Trung Quốc."
+],
+"日": [
+"今天九月八日。",
+"Hôm nay là ngày 8 tháng 9."
+],
+"上午": [
+"我上午十点十分有课。",
+"10 giờ 10 sáng tôi có tiết học."
+],
+"时候": [
+"你什么时候去学校？",
+"Khi nào bạn đến trường?"
+],
+"时间": [
+"你今天有时间吗？",
+"Hôm nay bạn có thời gian không?"
+],
+"天": [
+"我休息了三天。",
+"Tôi đã nghỉ ba ngày."
+],
+"晚": [
+"现在太晚了，睡觉吧。",
+"Bây giờ muộn quá rồi, đi ngủ thôi."
+],
+"晚上": [
+"我晚上六点半下班。",
+"6 giờ rưỡi tối tôi tan làm."
+],
+"下午": [
+"我们下午两点见吧。",
+"Hai giờ chiều chúng ta gặp nhau nhé."
+],
+"现在": [
+"现在几点？",
+"Bây giờ mấy giờ rồi?"
+],
+"小时": [
+"坐飞机要两个小时。",
+"Đi máy bay mất hai tiếng."
+],
+"星期": [
+"今天星期几？",
+"Hôm nay là thứ mấy?"
+],
+"星期日": [
+"今天星期日。",
+"Hôm nay là Chủ nhật."
+],
+"星期天": [
+"星期天我不忙。",
+"Chủ nhật tôi không bận."
+],
+"月": [
+"今天几月几号？",
+"Hôm nay là ngày mấy tháng mấy?"
+],
+"早": [
+"早上五点，太早了！",
+"Năm giờ sáng, sớm quá!"
+],
+"早上": [
+"早上八点四十。",
+"Tám giờ bốn mươi sáng."
+],
+"中午": [
+"你中午吃什么？",
+"Buổi trưa bạn ăn gì?"
+],
+"昨天": [
+"昨天我没去学校。",
+"Hôm qua tôi không đến trường."
+],
+"生日": [
+"爸爸给小雪买了个生日礼物。",
+"Bố đã mua cho Tiểu Tuyết một món quà sinh nhật."
+],
+"周": [
+"我下周去北京。",
+"Tuần sau tôi đi Bắc Kinh."
+],
+"小时候": [
+"我小时候住在北京。",
+"Hồi nhỏ tôi sống ở Bắc Kinh."
+],
+"一会儿": [
+"你等一会儿吧。",
+"Bạn đợi một lát nhé."
+],
+"已经": [
+"我已经到北京了。",
+"Tôi đã đến Bắc Kinh rồi."
+],
+"开始": [
+"从今天开始，我要学游泳。",
+"Bắt đầu từ hôm nay, tôi sẽ học bơi."
+],
+"周末": [
+"周末我在家休息。",
+"Cuối tuần tôi nghỉ ở nhà."
+],
+"春节": [
+"春节我们都回家。",
+"Tết Nguyên đán chúng tôi đều về nhà."
+],
+"每天": [
+"我每天八点上班。",
+"Mỗi ngày tôi đi làm lúc tám giờ."
+],
+"刚才": [
+"刚才谁来了？",
+"Vừa nãy ai đến vậy?"
+],
+"以后": [
+"下课以后我去看电影。",
+"Sau khi tan học tôi đi xem phim."
+],
+"以前": [
+"我以前是老师。",
+"Trước đây tôi là giáo viên."
+],
+"从小": [
+"他从小喜欢画画。",
+"Anh ấy thích vẽ từ nhỏ."
+],
+"过": [
+"今天我们给妈妈过生日。",
+"Hôm nay chúng tôi tổ chức sinh nhật cho mẹ."
+],
+"过年": [
+"我们都回家过年。",
+"Chúng tôi đều về nhà ăn Tết."
+],
+"快要": [
+"快要下雨了。",
+"Sắp mưa rồi."
+],
+"时": [
+"上课时不要说话。",
+"Khi học không nói chuyện."
+],
+"新年": [
+"祝你新年快乐！",
+"Chúc bạn năm mới vui vẻ!"
+],
+"有时": [
+"我有时开车上班。",
+"Có lúc tôi lái xe đi làm."
+],
+"半夜": [
+"他半夜才睡觉。",
+"Nửa đêm anh ấy mới đi ngủ."
+],
+"后来": [
+"后来我们是好朋友了。",
+"Về sau chúng tôi là bạn tốt."
+],
+"后天": [
+"后天是我的生日。",
+"Ngày kia là sinh nhật tôi."
+],
+"将来": [
+"你将来想做什么工作？",
+"Tương lai bạn muốn làm công việc gì?"
+],
+"节日": [
+"春节是很重要的节日。",
+"Tết Nguyên đán là ngày lễ rất quan trọng."
+],
+"马上": [
+"我马上就到。",
+"Tôi đến ngay đây."
+],
+"平时": [
+"你平时几点起床？",
+"Bình thường bạn dậy lúc mấy giờ?"
+],
+"前天": [
+"我是前天回来的。",
+"Tôi về từ hôm kia."
+],
+"圣诞节": [
+"圣诞节快乐！",
+"Giáng sinh vui vẻ!"
+],
+"突然": [
+"突然下雨了。",
+"Đột nhiên trời mưa."
+],
+"元旦": [
+"元旦我们不上班。",
+"Tết Dương lịch chúng tôi không đi làm."
+],
+"中秋节": [
+"中秋节我们一起看月亮。",
+"Tết Trung thu chúng tôi cùng ngắm trăng."
+],
+"最近": [
+"你最近忙吗？",
+"Dạo này bạn có bận không?"
+],
+"刚": [
+"他刚下班。",
+"Anh ấy vừa tan làm."
+],
+"先": [
+"你先吃，我等一会儿。",
+"Bạn ăn trước đi, tôi đợi một lát."
+],
+"半天": [
+"我等了他半天。",
+"Tôi đã đợi anh ấy cả buổi."
+],
+"不久": [
+"不久以后，他就回国了。",
+"Không lâu sau, anh ấy về nước."
+],
+"刚刚": [
+"他刚刚出去。",
+"Anh ấy vừa mới ra ngoài."
+],
+"工作日": [
+"工作日我很忙。",
+"Ngày làm việc tôi rất bận."
+],
+"过节": [
+"过节的时候，我们都回家。",
+"Dịp lễ Tết, chúng tôi đều về nhà."
+],
+"过去": [
+"过去这里没有高楼。",
+"Trước đây ở đây không có nhà cao tầng."
+],
+"好久": [
+"我好久没看见他了。",
+"Lâu lắm rồi tôi không gặp anh ấy."
+],
+"后年": [
+"他后年大学毕业。",
+"Năm sau nữa anh ấy tốt nghiệp đại học."
+],
+"季节": [
+"你最喜欢哪个季节？",
+"Bạn thích mùa nào nhất?"
+],
+"假期": [
+"假期你打算去哪儿？",
+"Kỳ nghỉ bạn định đi đâu?"
+],
+"节": [
+"我们一起过节。",
+"Chúng tôi cùng nhau đón lễ."
+],
+"久": [
+"你来中国多久了？",
+"Bạn đến Trung Quốc bao lâu rồi?"
+],
+"刻": [
+"现在三点一刻。",
+"Bây giờ là ba giờ mười lăm."
+],
+"四季": [
+"这里四季都不冷。",
+"Ở đây bốn mùa đều không lạnh."
+],
+"直到": [
+"他直到十点才起床。",
+"Mãi đến mười giờ anh ấy mới dậy."
+],
+"终于": [
+"我终于找到手机了！",
+"Cuối cùng tôi đã tìm thấy điện thoại!"
+],
+"最后": [
+"他是最后一个到的。",
+"Anh ấy là người đến cuối cùng."
+],
+"按时": [
+"请按时吃药。",
+"Hãy uống thuốc đúng giờ."
+],
+"从来": [
+"他从来不喝酒。",
+"Anh ấy từ trước đến nay không uống rượu."
+],
+"当时": [
+"当时我不在家。",
+"Lúc đó tôi không ở nhà."
+],
+"寒假": [
+"寒假我想去滑雪。",
+"Nghỉ đông tôi muốn đi trượt tuyết."
+],
+"季": [
+"春季的天气很舒服。",
+"Thời tiết mùa xuân rất dễ chịu."
+],
+"及时": [
+"医生来得很及时。",
+"Bác sĩ đến rất kịp thời."
+],
+"前年": [
+"我前年去过上海。",
+"Năm kia tôi đã đi Thượng Hải."
+],
+"世纪": [
+"现在是二十一世纪。",
+"Bây giờ là thế kỷ 21."
+],
+"暑假": [
+"暑假有两个月。",
+"Nghỉ hè có hai tháng."
+],
+"同时": [
+"我们同时到了学校。",
+"Chúng tôi đến trường cùng lúc."
+],
+"暂时": [
+"我暂时住在朋友家。",
+"Tôi tạm thời ở nhà bạn."
+]
+}

@@ -1,0 +1,394 @@
+{
+"边": [
+"书店在那边。",
+"Hiệu sách ở bên kia."
+],
+"电影院": [
+"下午我想去电影院看电影。",
+"Buổi chiều tôi muốn đến rạp xem phim."
+],
+"饭店": [
+"那家饭店的菜很好吃。",
+"Món ăn của nhà hàng kia rất ngon."
+],
+"房间": [
+"这是我的房间。",
+"Đây là phòng của tôi."
+],
+"里": [
+"超市里有很多东西。",
+"Trong siêu thị có rất nhiều đồ."
+],
+"哪里": [
+"你在哪里？",
+"Bạn ở đâu?"
+],
+"哪儿": [
+"你去哪儿？",
+"Bạn đi đâu?"
+],
+"那边": [
+"那边的包子非常好吃。",
+"Bánh bao ở bên kia vô cùng ngon."
+],
+"那里": [
+"你的书在那里。",
+"Sách của bạn ở kia."
+],
+"那儿": [
+"男孩子的衣服在那儿。",
+"Quần áo bé trai ở đằng kia."
+],
+"前": [
+"我们在书店前见。",
+"Chúng ta gặp nhau trước hiệu sách."
+],
+"前边": [
+"学校前边有一家电影院。",
+"Trước trường có một rạp chiếu phim."
+],
+"上": [
+"书在桌子上。",
+"Sách ở trên bàn."
+],
+"书店": [
+"学校里有一个书店。",
+"Trong trường có một hiệu sách."
+],
+"外": [
+"房间外有一只小猫。",
+"Ngoài phòng có một chú mèo con."
+],
+"外边": [
+"外边有很多人。",
+"Bên ngoài có rất nhiều người."
+],
+"下": [
+"小猫在椅子下。",
+"Mèo con ở dưới ghế."
+],
+"医院": [
+"我八点去医院上班。",
+"Tám giờ tôi đến bệnh viện làm việc."
+],
+"在": [
+"我在家，你在哪儿？",
+"Tôi ở nhà, bạn ở đâu?"
+],
+"这边": [
+"杯子在这边。",
+"Cốc ở bên này."
+],
+"这里": [
+"这里的天气真好。",
+"Thời tiết ở đây đẹp thật."
+],
+"这儿": [
+"这儿有很多人。",
+"Ở đây có rất nhiều người."
+],
+"北京": [
+"王老师是北京人。",
+"Thầy Vương là người Bắc Kinh."
+],
+"西安": [
+"我想坐火车去西安。",
+"Tôi muốn đi tàu hỏa đến Tây An."
+],
+"西安饭店": [
+"我还想去西安饭店。",
+"Tôi còn muốn đến khách sạn Tây An."
+],
+"左边": [
+"书店在银行左边。",
+"Hiệu sách ở bên trái ngân hàng."
+],
+"右边": [
+"坐在我右边的是我姐姐。",
+"Người ngồi bên phải tôi là chị gái tôi."
+],
+"旁边": [
+"我家旁边有一个超市。",
+"Bên cạnh nhà tôi có một siêu thị."
+],
+"上面": [
+"桌子上面有两本书。",
+"Trên bàn có hai quyển sách."
+],
+"下面": [
+"桌子下面有一只猫。",
+"Dưới bàn có một con mèo."
+],
+"里面": [
+"书包里面有什么？",
+"Trong cặp có gì?"
+],
+"外面": [
+"外面在下雨。",
+"Bên ngoài đang mưa."
+],
+"前面": [
+"学校在前面。",
+"Trường học ở phía trước."
+],
+"后面": [
+"商店后面有一家饭店。",
+"Phía sau cửa hàng có một nhà hàng."
+],
+"门口": [
+"他在学校门口。",
+"Anh ấy ở cổng trường."
+],
+"楼": [
+"我们在这个楼里上课。",
+"Chúng tôi học trong tòa nhà này."
+],
+"洗手间": [
+"请问，洗手间在哪儿？",
+"Xin hỏi, nhà vệ sinh ở đâu?"
+],
+"离": [
+"我家离学校很近。",
+"Nhà tôi cách trường rất gần."
+],
+"远": [
+"你家远不远？",
+"Nhà bạn có xa không?"
+],
+"近": [
+"医院很近，我们走路去吧。",
+"Bệnh viện rất gần, chúng ta đi bộ đi."
+],
+"公园": [
+"孩子们在公园里玩。",
+"Bọn trẻ chơi trong công viên."
+],
+"银行": [
+"我去银行，你去吗？",
+"Tôi đến ngân hàng, bạn đi không?"
+],
+"邮局": [
+"邮局在商店旁边。",
+"Bưu điện ở cạnh cửa hàng."
+],
+"东边": [
+"学校在我家东边。",
+"Trường học ở phía đông nhà tôi."
+],
+"西边": [
+"超市在公园西边。",
+"Siêu thị ở phía tây công viên."
+],
+"南边": [
+"他家在北京南边。",
+"Nhà anh ấy ở phía nam Bắc Kinh."
+],
+"北边": [
+"火车站在北边。",
+"Ga tàu hỏa ở phía bắc."
+],
+"面": [
+"书在桌子上面。",
+"Sách ở trên mặt bàn."
+],
+"往": [
+"往前走，学校就在前边。",
+"Đi thẳng về phía trước, trường học ngay đằng trước."
+],
+"右": [
+"往右走就是车站。",
+"Đi sang phải là bến xe."
+],
+"左": [
+"你左手里有什么？",
+"Trong tay trái bạn có gì?"
+],
+"颐和园": [
+"我们周末去颐和园玩。",
+"Cuối tuần chúng tôi đi chơi Di Hòa Viên."
+],
+"宾馆": [
+"他住在学校旁边的宾馆。",
+"Anh ấy ở khách sạn cạnh trường."
+],
+"对面": [
+"银行对面有一家咖啡店。",
+"Đối diện ngân hàng có một quán cà phê."
+],
+"附近": [
+"这附近有地铁站吗？",
+"Gần đây có ga tàu điện ngầm không?"
+],
+"广场": [
+"晚上很多人在广场跳舞。",
+"Buổi tối nhiều người nhảy ở quảng trường."
+],
+"楼上": [
+"我的房间在楼上。",
+"Phòng của tôi ở tầng trên."
+],
+"楼下": [
+"楼下有一个小商店。",
+"Dưới lầu có một cửa hàng nhỏ."
+],
+"中间": [
+"中间的那个人是我哥哥。",
+"Người ở giữa là anh trai tôi."
+],
+"北方": [
+"北方的冬天很冷。",
+"Mùa đông miền bắc rất lạnh."
+],
+"城市": [
+"你喜欢哪个城市？",
+"Bạn thích thành phố nào?"
+],
+"到处": [
+"公园里到处都是花。",
+"Trong công viên đâu đâu cũng là hoa."
+],
+"地点": [
+"考试的地点在哪儿？",
+"Địa điểm thi ở đâu?"
+],
+"地方": [
+"这个地方真漂亮！",
+"Chỗ này đẹp thật!"
+],
+"东方": [
+"早上的太阳在东方。",
+"Mặt trời buổi sáng ở phía đông."
+],
+"动物园": [
+"周末我们去动物园吧。",
+"Cuối tuần chúng ta đi vườn bách thú nhé."
+],
+"方向": [
+"你走错方向了。",
+"Bạn đi nhầm hướng rồi."
+],
+"街": [
+"这条街有很多饭馆。",
+"Phố này có nhiều quán ăn."
+],
+"路口": [
+"到前面的路口往左走。",
+"Đến ngã rẽ phía trước thì đi sang trái."
+],
+"马路": [
+"过马路的时候要小心。",
+"Khi qua đường phải cẩn thận."
+],
+"面前": [
+"他站在我面前。",
+"Anh ấy đứng trước mặt tôi."
+],
+"南方": [
+"南方常常下雨。",
+"Miền nam hay mưa."
+],
+"球场": [
+"他们在球场打篮球。",
+"Họ chơi bóng rổ ở sân bóng."
+],
+"身边": [
+"我身边有很多好朋友。",
+"Bên cạnh tôi có nhiều bạn tốt."
+],
+"世界": [
+"世界上有很多国家。",
+"Trên thế giới có rất nhiều nước."
+],
+"体育馆": [
+"我们去体育馆打羽毛球。",
+"Chúng tôi đến nhà thi đấu chơi cầu lông."
+],
+"外地": [
+"他在外地工作。",
+"Anh ấy làm việc ở tỉnh khác."
+],
+"西北": [
+"西安在中国的西北。",
+"Tây An ở phía tây bắc Trung Quốc."
+],
+"以外": [
+"除了汉语以外，他还会说英语。",
+"Ngoài tiếng Hán ra, anh ấy còn biết nói tiếng Anh."
+],
+"南京": [
+"我坐高铁去南京。",
+"Tôi đi tàu cao tốc đến Nam Kinh."
+],
+"北": [
+"从这儿往北走。",
+"Từ đây đi về phía bắc."
+],
+"博物馆": [
+"我们明天去看博物馆。",
+"Ngày mai chúng tôi đi xem viện bảo tàng."
+],
+"出口": [
+"出口在哪儿？",
+"Lối ra ở đâu?"
+],
+"底": [
+"杯子底有一个字。",
+"Dưới đáy cốc có một chữ."
+],
+"东": [
+"他往东走了。",
+"Anh ấy đi về phía đông rồi."
+],
+"东北": [
+"东北的冬天很冷。",
+"Mùa đông vùng Đông Bắc rất lạnh."
+],
+"东南": [
+"我家在城市的东南。",
+"Nhà tôi ở phía đông nam thành phố."
+],
+"机构": [
+"他在一家教育机构工作。",
+"Anh ấy làm việc ở một cơ sở giáo dục."
+],
+"郊区": [
+"他家住在郊区。",
+"Nhà anh ấy ở ngoại ô."
+],
+"路边": [
+"路边有很多小花。",
+"Ven đường có nhiều bông hoa nhỏ."
+],
+"南": [
+"一直往南走就到了。",
+"Đi thẳng về phía nam là đến."
+],
+"入口": [
+"公园的入口在左边。",
+"Lối vào công viên ở bên trái."
+],
+"市": [
+"他是河内市人。",
+"Anh ấy là người thành phố Hà Nội."
+],
+"西": [
+"往西走五分钟就是银行。",
+"Đi về phía tây năm phút là ngân hàng."
+],
+"西方": [
+"圣诞节是西方的节日。",
+"Giáng sinh là ngày lễ của phương Tây."
+],
+"西南": [
+"云南在中国的西南。",
+"Vân Nam ở phía tây nam Trung Quốc."
+],
+"园": [
+"这个动物园非常大。",
+"Vườn thú này vô cùng rộng."
+],
+"中": [
+"他是我们中最高的。",
+"Anh ấy cao nhất trong số chúng tôi."
+]
+}

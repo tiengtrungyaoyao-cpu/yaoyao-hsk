@@ -1,0 +1,366 @@
+{
+"旅游": [
+"我们是来旅游的。",
+"Chúng tôi đến để du lịch."
+],
+"车": [
+"我坐车去学校。",
+"Tôi đi xe đến trường."
+],
+"出租车": [
+"她坐出租车去超市。",
+"Cô ấy đi taxi đến siêu thị."
+],
+"到": [
+"我三点能到。",
+"Ba giờ tôi có thể đến."
+],
+"飞机": [
+"我们坐飞机去北京。",
+"Chúng tôi đi máy bay đến Bắc Kinh."
+],
+"回": [
+"你几点回家？",
+"Bạn về nhà lúc mấy giờ?"
+],
+"火车": [
+"我坐火车去西安。",
+"Tôi đi tàu hỏa đến Tây An."
+],
+"机场": [
+"请问，机场在哪儿？",
+"Xin hỏi, sân bay ở đâu?"
+],
+"接": [
+"你可以来接我吗？",
+"Bạn có thể đến đón tôi không?"
+],
+"开": [
+"火车几点开？",
+"Tàu chạy lúc mấy giờ?"
+],
+"开车": [
+"爸爸会开车。",
+"Bố biết lái xe."
+],
+"来": [
+"他明天来我家。",
+"Ngày mai anh ấy đến nhà tôi."
+],
+"去": [
+"明天你去哪儿？",
+"Ngày mai bạn đi đâu?"
+],
+"坐": [
+"女士，请坐！",
+"Mời cô ngồi!"
+],
+"大兴机场": [
+"我们在大兴机场见。",
+"Chúng ta gặp nhau ở sân bay Đại Hưng."
+],
+"地铁": [
+"我坐地铁上班。",
+"Tôi đi làm bằng tàu điện ngầm."
+],
+"公交车": [
+"这儿有到北京大学的公交车吗？",
+"Ở đây có xe buýt đến Đại học Bắc Kinh không?"
+],
+"打车": [
+"这儿好打车吗？",
+"Ở đây dễ bắt taxi không?"
+],
+"车站": [
+"我在车站接你。",
+"Tôi đón bạn ở bến xe."
+],
+"机票": [
+"我想买两张机票。",
+"Tôi muốn mua hai vé máy bay."
+],
+"路": [
+"这条路很长。",
+"Con đường này rất dài."
+],
+"走路": [
+"我走路去学校。",
+"Tôi đi bộ đến trường."
+],
+"走": [
+"我们是走回酒店的。",
+"Chúng tôi đi bộ về khách sạn."
+],
+"自行车": [
+"我的自行车是新的。",
+"Xe đạp của tôi là xe mới."
+],
+"摩托车": [
+"这是哥哥的摩托车。",
+"Đây là xe máy của anh trai."
+],
+"船": [
+"我们坐船去。",
+"Chúng tôi đi bằng thuyền."
+],
+"高铁": [
+"坐高铁去北京很快。",
+"Đi tàu cao tốc đến Bắc Kinh rất nhanh."
+],
+"堵车": [
+"今天路上堵车了。",
+"Hôm nay trên đường tắc xe."
+],
+"出国": [
+"他明年要出国学习。",
+"Sang năm anh ấy ra nước ngoài học."
+],
+"出门": [
+"我每天七点出门。",
+"Mỗi ngày tôi ra khỏi nhà lúc bảy giờ."
+],
+"出去": [
+"天气很好，我们出去玩吧。",
+"Thời tiết rất đẹp, chúng ta ra ngoài chơi đi."
+],
+"从": [
+"他昨天从北京回来了。",
+"Hôm qua anh ấy từ Bắc Kinh về rồi."
+],
+"等": [
+"我就在下面等你。",
+"Tôi đợi bạn ngay ở dưới."
+],
+"飞": [
+"小鸟飞走了。",
+"Chim nhỏ bay đi rồi."
+],
+"过来": [
+"你过来一下。",
+"Bạn qua đây một chút."
+],
+"过去": [
+"那边卖书包，我们过去看看吧。",
+"Bên kia bán cặp sách, chúng ta qua xem đi."
+],
+"回来": [
+"你什么时候回来？",
+"Khi nào bạn về?"
+],
+"回去": [
+"太晚了，我们回去吧。",
+"Muộn quá rồi, chúng ta về thôi."
+],
+"进": [
+"外边冷，快进房间吧。",
+"Bên ngoài lạnh, mau vào phòng đi."
+],
+"进来": [
+"外边很冷，你进来吧。",
+"Bên ngoài rất lạnh, bạn vào đây đi."
+],
+"进去": [
+"我们进去看看吧。",
+"Chúng ta vào xem đi."
+],
+"酒店": [
+"我们打车去酒店吧。",
+"Chúng ta bắt taxi đến khách sạn đi."
+],
+"路上": [
+"路上车很多，慢点儿开。",
+"Trên đường nhiều xe, lái chậm thôi."
+],
+"门票": [
+"颐和园的门票多少钱？",
+"Vé vào Di Hòa Viên bao nhiêu tiền?"
+],
+"票": [
+"他们卖的电影票很便宜。",
+"Vé xem phim họ bán rất rẻ."
+],
+"上来": [
+"还有时间，你上来吧。",
+"Vẫn còn thời gian, bạn lên đây đi."
+],
+"上去": [
+"我不上去了。",
+"Tôi không lên nữa."
+],
+"下来": [
+"家月，快下来吧！",
+"Gia Nguyệt, mau xuống đây!"
+],
+"下去": [
+"那我一会儿就下去。",
+"Vậy lát nữa tôi xuống."
+],
+"站": [
+"下一站是北京大学。",
+"Trạm tiếp theo là Đại học Bắc Kinh."
+],
+"迟到": [
+"对不起，我迟到了。",
+"Xin lỗi, tôi đến muộn."
+],
+"出": [
+"他刚走出教室。",
+"Anh ấy vừa đi ra khỏi lớp học."
+],
+"出发": [
+"我们几点出发？",
+"Mấy giờ chúng ta xuất phát?"
+],
+"出来": [
+"你快出来，我们走吧。",
+"Bạn mau ra đây, chúng ta đi thôi."
+],
+"地铁站": [
+"地铁站就在前面。",
+"Ga tàu điện ngầm ngay phía trước."
+],
+"地图": [
+"我们看一下地图吧。",
+"Chúng ta xem bản đồ một chút đi."
+],
+"风景": [
+"这儿的风景真好！",
+"Phong cảnh ở đây đẹp thật!"
+],
+"海边": [
+"我们去海边玩吧。",
+"Chúng ta đi biển chơi nhé."
+],
+"红绿灯": [
+"前面有一个红绿灯。",
+"Phía trước có một cột đèn giao thông."
+],
+"火车站": [
+"火车站离这儿远吗？",
+"Ga tàu hỏa cách đây xa không?"
+],
+"骑": [
+"我每天骑自行车上学。",
+"Mỗi ngày tôi đi học bằng xe đạp."
+],
+"起飞": [
+"飞机十点起飞。",
+"Máy bay cất cánh lúc mười giờ."
+],
+"起来": [
+"快起来，要迟到了！",
+"Mau dậy đi, sắp muộn rồi!"
+],
+"签证": [
+"我的签证还没办好。",
+"Visa của tôi vẫn chưa làm xong."
+],
+"停车": [
+"这里不能停车。",
+"Ở đây không được đỗ xe."
+],
+"行李箱": [
+"这个行李箱是谁的？",
+"Chiếc va li này là của ai?"
+],
+"带": [
+"你带护照了吗？",
+"Bạn mang hộ chiếu chưa?"
+],
+"丢": [
+"他的手机丢了。",
+"Điện thoại của anh ấy mất rồi."
+],
+"检票": [
+"现在开始检票。",
+"Bây giờ bắt đầu soát vé."
+],
+"景点": [
+"北京有很多有名的景点。",
+"Bắc Kinh có nhiều điểm tham quan nổi tiếng."
+],
+"经过": [
+"我每天经过这家书店。",
+"Ngày nào tôi cũng đi qua hiệu sách này."
+],
+"来自": [
+"他们来自不同的国家。",
+"Họ đến từ các nước khác nhau."
+],
+"离开": [
+"他已经离开北京了。",
+"Anh ấy đã rời Bắc Kinh rồi."
+],
+"晚点": [
+"我们的飞机晚点了。",
+"Máy bay của chúng tôi bị trễ."
+],
+"箱子": [
+"这个箱子里有什么？",
+"Trong va li này có gì?"
+],
+"行李": [
+"你的行李真多！",
+"Hành lý của bạn nhiều thật!"
+],
+"游客": [
+"夏天这里有很多游客。",
+"Mùa hè ở đây có nhiều du khách."
+],
+"北京南站": [
+"请问，北京南站怎么走？",
+"Xin hỏi, đến ga Bắc Kinh Nam đi thế nào?"
+],
+"长城": [
+"我爬过长城。",
+"Tôi đã từng leo Trường Thành."
+],
+"乘坐": [
+"我们乘坐高铁去上海。",
+"Chúng tôi đi tàu cao tốc đến Thượng Hải."
+],
+"到达": [
+"火车下午三点到达上海。",
+"Tàu đến Thượng Hải lúc ba giờ chiều."
+],
+"登机牌": [
+"请给我看一下您的登机牌。",
+"Cho tôi xem thẻ lên máy bay của ông/bà."
+],
+"高速公路": [
+"这条高速公路是新的。",
+"Đường cao tốc này là đường mới."
+],
+"航班": [
+"去河内的航班几点起飞？",
+"Chuyến bay đi Hà Nội mấy giờ cất cánh?"
+],
+"加油站": [
+"前面有一个加油站。",
+"Phía trước có một trạm xăng."
+],
+"降落": [
+"飞机马上就要降落了。",
+"Máy bay sắp hạ cánh."
+],
+"距离": [
+"两个城市的距离不远。",
+"Khoảng cách hai thành phố không xa."
+],
+"汽车": [
+"路上有很多汽车。",
+"Trên đường có nhiều ô tô."
+],
+"桥": [
+"河上有一座桥。",
+"Trên sông có một cây cầu."
+],
+"速度": [
+"高铁的速度非常快。",
+"Tốc độ của tàu cao tốc rất nhanh."
+],
+"座位": [
+"请问，这个座位有人吗？",
+"Xin hỏi, chỗ này có ai ngồi chưa?"
+]
+}

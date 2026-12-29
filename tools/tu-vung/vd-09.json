@@ -1,0 +1,278 @@
+{
+"超市": [
+"明天你去超市吗？",
+"Ngày mai bạn có đi siêu thị không?"
+],
+"穿": [
+"小明穿了一件新衣服。",
+"Tiểu Minh mặc một bộ quần áo mới."
+],
+"店": [
+"你去店里买些菜吧。",
+"Bạn vào cửa hàng mua ít rau đi."
+],
+"东西": [
+"我想去超市买东西。",
+"Tôi muốn đi siêu thị mua đồ."
+],
+"贵": [
+"这件衣服不贵。",
+"Bộ quần áo này không đắt."
+],
+"件": [
+"我想买一件衣服。",
+"Tôi muốn mua một cái áo."
+],
+"斤": [
+"苹果三块五一斤。",
+"Táo ba tệ rưỡi một cân."
+],
+"块": [
+"这个杯子十块钱。",
+"Cái cốc này mười tệ."
+],
+"买": [
+"你想买什么？",
+"Bạn muốn mua gì?"
+],
+"卖": [
+"这家店卖水果。",
+"Cửa hàng này bán hoa quả."
+],
+"便宜": [
+"那个杯子不便宜。",
+"Cái cốc kia không rẻ."
+],
+"钱": [
+"多少钱一个？",
+"Bao nhiêu tiền một cái?"
+],
+"商店": [
+"这家商店很大。",
+"Cửa hàng này rất to."
+],
+"衣服": [
+"你的新衣服很好看。",
+"Quần áo mới của bạn rất đẹp."
+],
+"元": [
+"这件衣服一百元。",
+"Bộ quần áo này một trăm tệ."
+],
+"找": [
+"我正在找我的书。",
+"Tôi đang tìm sách của tôi."
+],
+"商场": [
+"这家商场是新开的。",
+"Trung tâm thương mại này mới mở."
+],
+"裤子": [
+"这条裤子很好看。",
+"Cái quần này rất đẹp."
+],
+"手表": [
+"妈妈送了我一块手表。",
+"Mẹ tặng tôi một chiếc đồng hồ đeo tay."
+],
+"颜色": [
+"你喜欢什么颜色？",
+"Bạn thích màu gì?"
+],
+"红色": [
+"红色的好看吗？",
+"Cái màu đỏ có đẹp không?"
+],
+"白色": [
+"我喜欢白色。",
+"Tôi thích màu trắng."
+],
+"黑色": [
+"我不喜欢黑色。",
+"Tôi không thích màu đen."
+],
+"绿色": [
+"她有一个绿色的书包。",
+"Cô ấy có một chiếc cặp màu xanh lá."
+],
+"衬衫": [
+"这件白衬衫多少钱？",
+"Chiếc áo sơ mi trắng này bao nhiêu tiền?"
+],
+"裙子": [
+"你的裙子真漂亮！",
+"Váy của bạn đẹp thật!"
+],
+"鞋": [
+"这双鞋有点儿小。",
+"Đôi giày này hơi nhỏ."
+],
+"帽子": [
+"我想买一个红色的帽子。",
+"Tôi muốn mua một cái mũ màu đỏ."
+],
+"打折": [
+"今天这家店的衣服打折。",
+"Hôm nay quần áo ở cửa hàng này giảm giá."
+],
+"付钱": [
+"在哪儿付钱？",
+"Trả tiền ở đâu?"
+],
+"包": [
+"这个包很贵。",
+"Cái túi này rất đắt."
+],
+"花": [
+"妈妈买了很多东西，花了不少钱。",
+"Mẹ mua rất nhiều đồ, tiêu không ít tiền."
+],
+"礼物": [
+"这是送你们的礼物。",
+"Đây là quà tặng các bạn."
+],
+"试": [
+"你试试这条裤子吧。",
+"Bạn thử cái quần này xem."
+],
+"送": [
+"爸爸开车送我去学校。",
+"Bố lái xe đưa tôi đến trường."
+],
+"打包": [
+"这个菜我想打包。",
+"Món này tôi muốn gói mang về."
+],
+"大衣": [
+"这件大衣又长又贵。",
+"Chiếc áo khoác này vừa dài vừa đắt."
+],
+"合适": [
+"这双鞋很合适。",
+"Đôi giày này rất vừa."
+],
+"黄色": [
+"她穿了一条黄色的裙子。",
+"Cô ấy mặc một chiếc váy màu vàng."
+],
+"价格": [
+"这台电脑的价格不高。",
+"Giá chiếc máy tính này không cao."
+],
+"快递": [
+"我的快递到了吗？",
+"Hàng chuyển phát của tôi đến chưa?"
+],
+"蓝色": [
+"我最喜欢蓝色。",
+"Tôi thích nhất màu xanh lam."
+],
+"手套": [
+"天冷了，买一双手套吧。",
+"Trời lạnh rồi, mua một đôi găng tay đi."
+],
+"袜子": [
+"我的袜子在哪儿？",
+"Tất của tôi ở đâu?"
+],
+"围巾": [
+"这条围巾是妈妈送我的。",
+"Chiếc khăn quàng này là mẹ tặng tôi."
+],
+"现金": [
+"对不起，我没有现金。",
+"Xin lỗi, tôi không có tiền mặt."
+],
+"信用卡": [
+"可以用信用卡吗？",
+"Có dùng được thẻ tín dụng không?"
+],
+"眼镜": [
+"他的新眼镜很好看。",
+"Kính mới của anh ấy rất đẹp."
+],
+"大小": [
+"这件衣服大小合适。",
+"Bộ quần áo này kích cỡ vừa vặn."
+],
+"短裤": [
+"夏天我常常穿短裤。",
+"Mùa hè tôi thường mặc quần soóc."
+],
+"还": [
+"我去图书馆还书。",
+"Tôi đến thư viện trả sách."
+],
+"换": [
+"我想换一件大一点儿的。",
+"Tôi muốn đổi cái to hơn một chút."
+],
+"借": [
+"我想借一本书。",
+"Tôi muốn mượn một quyển sách."
+],
+"卡": [
+"您刷卡还是付现金？",
+"Ông/bà quẹt thẻ hay trả tiền mặt?"
+],
+"蓝": [
+"今天的天真蓝！",
+"Hôm nay trời xanh thật!"
+],
+"毛": [
+"这个本子三块五毛钱。",
+"Quyển vở này ba tệ năm hào."
+],
+"选": [
+"你选哪一个？",
+"Bạn chọn cái nào?"
+],
+"选择": [
+"这是我自己的选择。",
+"Đây là lựa chọn của chính tôi."
+],
+"雨衣": [
+"下雨了，穿上雨衣吧。",
+"Mưa rồi, mặc áo mưa vào đi."
+],
+"购物": [
+"她喜欢在网上购物。",
+"Cô ấy thích mua sắm trên mạng."
+],
+"顾客": [
+"店里有很多顾客。",
+"Trong cửa hàng có nhiều khách."
+],
+"戒指": [
+"他送女朋友一个戒指。",
+"Anh ấy tặng bạn gái một chiếc nhẫn."
+],
+"零钱": [
+"你有零钱吗？",
+"Bạn có tiền lẻ không?"
+],
+"免费": [
+"这里的水是免费的。",
+"Nước ở đây miễn phí."
+],
+"排队": [
+"买票的人在排队。",
+"Người mua vé đang xếp hàng."
+],
+"上衣": [
+"这件上衣很适合你。",
+"Chiếc áo này rất hợp với bạn."
+],
+"外套": [
+"外面很冷，穿上外套吧。",
+"Bên ngoài rất lạnh, mặc áo khoác vào đi."
+],
+"银行卡": [
+"我的银行卡丢了。",
+"Thẻ ngân hàng của tôi mất rồi."
+],
+"质量": [
+"这双鞋的质量很好。",
+"Chất lượng đôi giày này rất tốt."
+]
+}

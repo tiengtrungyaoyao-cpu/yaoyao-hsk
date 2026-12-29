@@ -1,0 +1,270 @@
+{
+"大家": [
+"大家好！",
+"Chào mọi người!"
+],
+"国": [
+"你女朋友是哪国人？",
+"Bạn gái bạn là người nước nào?"
+],
+"叫": [
+"我叫李文。",
+"Tôi tên là Lý Văn."
+],
+"们": [
+"同学们好！",
+"Chào các bạn!"
+],
+"名字": [
+"老师叫什么名字？",
+"Thầy/cô tên là gì ạ?"
+],
+"你": [
+"你好，安妮！",
+"Chào bạn, An Ni!"
+],
+"你们": [
+"你们好！",
+"Chào các bạn!"
+],
+"您": [
+"王老师，您好！",
+"Em chào thầy Vương ạ!"
+],
+"人": [
+"我是中国人。",
+"Tôi là người Trung Quốc."
+],
+"是": [
+"我是白家月。",
+"Tôi là Bạch Gia Nguyệt."
+],
+"他": [
+"他是我同学。",
+"Cậu ấy là bạn học của tôi."
+],
+"他们": [
+"他们都是我的朋友。",
+"Họ đều là bạn của tôi."
+],
+"它": [
+"我也很喜欢它。",
+"Tôi cũng rất thích nó."
+],
+"它们": [
+"我非常喜欢它们。",
+"Tôi vô cùng thích chúng."
+],
+"她": [
+"她也是泰国人。",
+"Cô ấy cũng là người Thái Lan."
+],
+"她们": [
+"她们都是服务员。",
+"Các cô ấy đều là nhân viên phục vụ."
+],
+"我": [
+"我叫陈天中。",
+"Tôi tên là Trần Thiên Trung."
+],
+"我们": [
+"我们很想你。",
+"Chúng tôi rất nhớ bạn."
+],
+"法国": [
+"白家月是法国人。",
+"Bạch Gia Nguyệt là người Pháp."
+],
+"泰国": [
+"陈天中是泰国人。",
+"Trần Thiên Trung là người Thái Lan."
+],
+"中国": [
+"李文是中国人。",
+"Lý Văn là người Trung Quốc."
+],
+"姓": [
+"你姓什么？",
+"Bạn họ gì?"
+],
+"姓名": [
+"请写你的姓名。",
+"Mời viết họ tên của bạn."
+],
+"自己": [
+"这件衣服是我自己买的。",
+"Cái áo này là tự tôi mua."
+],
+"外国": [
+"学校里有很多外国学生。",
+"Trong trường có rất nhiều học sinh nước ngoài."
+],
+"越南": [
+"我爱越南。",
+"Tôi yêu Việt Nam."
+],
+"越南人": [
+"我们都是越南人。",
+"Chúng tôi đều là người Việt Nam."
+],
+"越南语": [
+"他会说越南语。",
+"Anh ấy biết nói tiếng Việt."
+],
+"河内": [
+"我家在河内。",
+"Nhà tôi ở Hà Nội."
+],
+"胡志明市": [
+"胡志明市很热。",
+"Thành phố Hồ Chí Minh rất nóng."
+],
+"美国": [
+"他是美国人。",
+"Anh ấy là người Mỹ."
+],
+"日本": [
+"我朋友在日本工作。",
+"Bạn tôi làm việc ở Nhật Bản."
+],
+"韩国": [
+"我妹妹喜欢看韩国电影。",
+"Em gái tôi thích xem phim Hàn Quốc."
+],
+"英国": [
+"他们去英国了。",
+"Họ đi Anh rồi."
+],
+"出生": [
+"我是在河内出生的。",
+"Tôi sinh ra ở Hà Nội."
+],
+"德国": [
+"这辆车是在德国买的。",
+"Chiếc xe này mua ở Đức."
+],
+"地址": [
+"请告诉我你家的地址。",
+"Hãy cho tôi biết địa chỉ nhà bạn."
+],
+"俄罗斯": [
+"俄罗斯的冬天很冷。",
+"Mùa đông ở Nga rất lạnh."
+],
+"广州": [
+"我坐高铁去广州。",
+"Tôi đi tàu cao tốc đến Quảng Châu."
+],
+"国籍": [
+"他的国籍是中国。",
+"Quốc tịch của anh ấy là Trung Quốc."
+],
+"护照": [
+"我的护照在箱子里。",
+"Hộ chiếu của tôi ở trong va li."
+],
+"年龄": [
+"他的年龄比我大。",
+"Tuổi của anh ấy lớn hơn tôi."
+],
+"上海": [
+"上海有很多高楼。",
+"Thượng Hải có nhiều tòa nhà cao."
+],
+"下龙湾": [
+"下龙湾非常漂亮。",
+"Vịnh Hạ Long vô cùng đẹp."
+],
+"岘港": [
+"我们坐飞机去岘港。",
+"Chúng tôi đi máy bay đến Đà Nẵng."
+],
+"新加坡": [
+"她在新加坡上大学。",
+"Cô ấy học đại học ở Singapore."
+],
+"职业": [
+"你爸爸的职业是什么？",
+"Nghề nghiệp của bố bạn là gì?"
+],
+"别人": [
+"别人的东西不要拿。",
+"Đừng lấy đồ của người khác."
+],
+"国家": [
+"你去过哪些国家？",
+"Bạn đã từng đi những nước nào?"
+],
+"名人": [
+"他是一位名人。",
+"Ông ấy là một người nổi tiếng."
+],
+"男生": [
+"我们班有十个男生。",
+"Lớp tôi có mười bạn nam."
+],
+"女生": [
+"那个女生是我妹妹。",
+"Bạn nữ kia là em gái tôi."
+],
+"身高": [
+"你的身高是多少？",
+"Chiều cao của bạn là bao nhiêu?"
+],
+"咱们": [
+"咱们一起去吧。",
+"Chúng mình cùng đi nhé."
+],
+"长": [
+"你长得很像你爸爸。",
+"Bạn trông rất giống bố bạn."
+],
+"老张": [
+"老张，你去哪儿？",
+"Anh Trương, anh đi đâu đấy?"
+],
+"刘长春": [
+"刘长春是中国的运动员。",
+"Lưu Trường Xuân là vận động viên của Trung Quốc."
+],
+"澳大利亚": [
+"澳大利亚离越南很远。",
+"Nước Úc cách Việt Nam rất xa."
+],
+"老家": [
+"我老家在南方。",
+"Quê tôi ở miền Nam."
+],
+"民族": [
+"越南有五十四个民族。",
+"Việt Nam có 54 dân tộc."
+],
+"男人": [
+"那个男人是谁？",
+"Người đàn ông kia là ai?"
+],
+"女人": [
+"那个女人很漂亮。",
+"Người phụ nữ kia rất xinh."
+],
+"签名": [
+"请在这里签名。",
+"Mời ký tên ở đây."
+],
+"身份证": [
+"请带好您的身份证。",
+"Xin mang theo căn cước của ông/bà."
+],
+"首都": [
+"北京是中国的首都。",
+"Bắc Kinh là thủ đô của Trung Quốc."
+],
+"性别": [
+"请写上姓名和性别。",
+"Hãy viết họ tên và giới tính."
+],
+"意大利": [
+"意大利的面条儿很有名。",
+"Mì của Ý rất nổi tiếng."
+]
+}
