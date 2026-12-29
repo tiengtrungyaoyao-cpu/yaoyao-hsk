@@ -304,3 +304,7 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - Mở rộng dự kiến: 7 水果, 8 看病, 9 比赛. Trang sách (in): 10:86, 11:95, 12:104, 13:115, 14:124, 15:133, 16:144, 17:154, 18:163; PDF = in + 12. Trang tự đánh giá: x3 tr.084–085.
 - Kịch bản phụ lưu ở `tools/dung_h3/` (vốn chạy ở `/tmp` và `/home/claude/h3`, chép ra lại nếu mất): `lay.sh N đầu cuối` lấy ảnh PPT + trang sách; `tron.sh N` dựng trọn + kiểm; `clean.py`, `emo.py` kiểm tệp nội dung. PPT cam lấy lại từ máy cô.
 - `build.py` tự gộp tệp trùng nhau trong một cuốn; `CAT_TAY` trong tệp nội dung = mốc cắt âm bằng tay khi máy cắt sai.
+
+## Tiến độ lớp (cô duyệt 29/12/2026, cả hai web giống nhau)
+- Trang giáo viên, ngay trên “Học viên”: `tienDoHTML` (mỗi em: đang ở bài/gian nào, buổi đạt đủ 3 gian, buổi xong trọn, học gần nhất; ≥7 ngày tô đỏ), bấm tên mở `tdChiTiet` (từng buổi × từng gian, điểm cao nhất). Lấy từ tiến độ đã lưu (`done`, `last`, `sk`, `updated_at`) và bài nộp, KHÔNG cần SQL mới. Điểm Du Nghệ và Luyện tổng hợp không lưu lên máy chủ nên Du Nghệ chỉ có ✓.
+- **Cô bỏ khung đặt “Hạn nộp BTVN” ở trang giáo viên (29/12/2026)**: không hiện lại. Bảng `deadlines` và hạn đã đặt trước đó vẫn còn.
