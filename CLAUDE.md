@@ -25,7 +25,7 @@ Mẫu xem ở Bài 5 web 瑶瑶书院. Hàm dựng sẵn ở `tools/hsk2_khung.p
 - Có thể thêm slide trò nói theo chủ đề mở rộng như 猜一猜 (nhìn hình, miêu tả và đoán — mẫu HSK 3 Bài 1).
 
 ## Cô chốt 28/12/2026 (góp ý HSK 2 Bài 8) — áp dụng mọi bài HSK
-- **Slide KHÔNG ghi lời chỉ dẫn thao tác** “(bấm để xem đáp án)”, “bấm thẻ để lật nghĩa”…: `tools/bo_ghi_chu_bam.py` (finish() tự gọi; đã dọn mọi bài web HSK, CHƯA dọn web Boya). Chữ trong bảng (`table_slide`) để to.
+- **Slide KHÔNG ghi lời chỉ dẫn thao tác** “(bấm để xem đáp án)”, “bấm thẻ để lật nghĩa”…: `tools/bo_ghi_chu_bam.py` (finish() tự gọi; đã dọn mọi bài web HSK, web Boya dọn xong 29/12/2026). Chữ trong bảng (`table_slide`) để to.
 - **NGỮ PHÁP ĐẶT NGAY SAU TỪ MỚI CỦA NÓ** (比 → câu so sánh; 但是 → 虽然……但是……), không dồn xuống cuối phần từ mới.
 - Trước quy tắc có chỗ học viên hay sai → thêm slide một câu to để hỏi (`dung_khong`, vd. 他比我很高。), không ghi đáp án.
 - Từ vựng mở rộng LUÔN có ảnh minh họa (`ext_cards`); slide văn hóa trang trí kiểu Trung Quốc (`con_so`). `phuong_huong` = bảng tổng kết vị trí, phương hướng.
@@ -266,6 +266,7 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 
 ## Còn thiếu trên web (rà 28/12/2026)
 - HSK 1: ĐỦ 28 buổi (p1–p4, Bài 1–15, x1–x5, r1–r3, kt) + test 1–3.
+- **Làm tiếp từ HSK 2 Bài 9** (29/12/2026: chờ cô bấm Add folder thư mục `HSK 3.0/HSK2`, chế độ tự động không cho Claude tự xin).
 - HSK 2: Bài 9–15, x3–x5, r1, r2, kt, test 2–3. Đã có Bài 1–8, x1, x2, r3, test 1. r3 phần Bài 8–15 cần đối chiếu lại với sách.
 - HSK 3: Bài 2–18, x1–x6, r1, r2, kt; Bài 1 còn thiếu BTVN (chờ SBT).
 - YCT 1, YCT 2: đủ. YCT 3–4: chưa làm.

@@ -11,6 +11,12 @@ DOI = {'Bấm thẻ để lật nghĩa · bấm loa để nghe': '', 'Nghe bài 
        'Bấm nghe rồi đọc theo.': 'Nghe và đọc theo.', 'Bấm nghe, đọc theo, rồi chào bạn bên cạnh.': 'Nghe, đọc theo, rồi chào bạn bên cạnh.'}
 
 
+DOI.update({'Bấm thẻ để lật nghĩa': '', 'Động từ kết hợp được với những danh từ nào? Bấm hiện từng đáp án.': 'Động từ kết hợp được với những danh từ nào?',
+       'Bấm từng từ theo đúng thứ tự để xếp câu. Bấm sai, từ sẽ lắc!': 'Sắp xếp các từ thành câu đúng.', 'Bấm câu hỏi để hiện câu trả lời.': 'Trả lời câu hỏi.',
+       'Đọc to; bấm để xem cách nói thứ hai với 周.': 'Đọc to, rồi nói cách thứ hai với 周.', 'Điền vào bảng theo mẫu: bấm để xem từng hàng (月 yuè: tháng).': 'Điền vào bảng theo mẫu (月 yuè: tháng).',
+       'Bấm từng thẻ để hiện câu mẫu · Hỏi bạn: 你几点起床？你几点睡觉？': 'Hỏi bạn: 你几点起床？你几点睡觉？'})
+# đuôi câu kiểu “…, rồi bấm để xem đáp án.” / “… – bấm ô để hiện đáp án.”
+DUOI = re.compile(r'(?:\s*[,:·–]\s*|\s+)(?:đoán trước, )?(?:rồi )?bấm (?:ô )?(?:để |xem |hiện )[^.]*\.?$')
 def _t(e): return ''.join(r['t'] for p in (e.get('tx') or {}).get('p', []) for r in p['runs'])
 def sach(slides):
     n = 0
@@ -20,7 +26,9 @@ def sach(slides):
             t = _t(e)
             if 'ấm' not in t: continue
             m = DOI.get(t.strip())
-            if m is None: m = re.sub(r'\s*\((B|b)ấm[^)]*\)\.?', '', t).replace(' .', '.'); m = m.strip() + ('.' if m != t.strip() and m.strip() and m.strip()[-1] not in '.?!:' else '')
+            if m is None: m = re.sub(r'\s*\((B|b)ấm[^)]*\)\.?', '', t).replace(' .', '.'); m = m.strip() + ('.' if m != t.strip() and m.strip() and m.strip()[-1] not in '.?!:？。！…' else '')
+            if m and DUOI.search(m):
+                m = DUOI.sub('', m).rstrip(); m += '' if m[-1] in '.?!:？' or ' · ' in m or m.startswith('Ôn tổng hợp') else '.'
             if m == t.strip(): continue
             n += 1
             if not m: bo.add(e['id']); continue
