@@ -293,16 +293,10 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - `YAOYAO_HSK1|2|3_Tu_vung_theo_chu_de.xlsx` ở máy cô (`HSK 3.0/HSK1|HSK2|HSK3`): HSK 1 522 từ (cô tự có), HSK 2 426 từ, HSK 3 760 từ; mỗi dòng: chủ đề, chữ Hán, pinyin, từ loại, nghĩa, nguồn (Sách / Sách – tên riêng / Mở rộng), bài, cấp HSK 3.0. HSK 1, 2: 15 chủ đề; HSK 3 thêm 3 chủ đề (16 Nhà cửa & đồ dùng, 17 Thiên nhiên & động vật, 18 Cảm xúc & suy nghĩ).
 - `tools/tu_hsk3.py` đã đối chiếu lại từng trang bảng từ: bổ sung 18 từ ở trang 182 bị sót (终于 周末 自行车 最近 作业…), sửa bài của 节, 了解, 聊天儿.
 
-## 万词阁 · Vạn Từ Các (cô duyệt thiết kế 29/12/2026) — ĐỦ 18 chủ đề, 1417 từ, đã mở cho học viên 29/12/2026
-- Cô chốt: tên 万词阁; KHÔNG tính vào 3 gian mở bài; cả ba cấp dùng chung 18 chủ đề; làm mẫu Ăn uống (HSK 1–3) cho cô thử rồi mới làm hết.
-- `tuvung.js` + `tuvung.css` (YaoTuVung), chỉ có ở web HSK. Địa chỉ `#van-tu-cac`, `#van-tu-cac-cd-08`, `#van-tu-cac-bai-1-5`, `#van-tu-cac-lop` (bảng theo dõi lớp, giáo viên). Lối vào: trang chủ + Cẩm Nang. Mọi học viên đăng nhập đều thấy (`TVMO` trong page.html); học viên chỉ chọn được cấp ≤ cuốn cao nhất được cấp (`cap`), bảng lớp chỉ giáo viên thấy.
-- Một lượt 10 từ: chọn nghĩa (từ chưa ôn lần nào) → nghe chọn chữ → gõ hoặc nói; đầu trang hiện các bước. **Cô chốt 29/12/2026 tối: BỎ thẻ xem từ đầu lượt, vào là luyện luôn** (gian này để ôn luyện); trả lời sai thì hiện đáp án kèm câu ví dụ. Sai thì hỏi lại trong lượt và mai ôn lại; đúng thì hẹn 1, 3, 7, 14, 30 ngày; đúng 3 lần đúng hẹn = Đã thuộc. Nói chưa khớp thì KHÔNG tính sai. Học viên đặt câu, cô xem ở bảng lớp.
-- **Đặt câu: AI chấm ngay (cô yêu cầu 29/12/2026)**, nút “Kiểm tra” thay “Lưu”: `functions/api/cham-cau.js` (Cloudflare Workers AI, miễn phí 10.000 neuron/ngày, hết thì báo thử lại sau; bật bằng `wrangler.toml`, tên project PHẢI là `yaoyao-xianmen`), cần đăng nhập, 60 câu/em/ngày. Kết quả lưu `data.k`, hiện ở bảng lớp. CHƯA thử chất lượng chấm bằng câu thật → nghe cô phản hồi rồi chỉnh lời dặn `HE` hoặc đổi model `MAY`.
-- Tiến độ: `progress_book` với `book='tu-vung'` (không cần chạy SQL mới).
-- Dữ liệu: `tools/tu-vung/hsk1|2|3.json` (chép từ 3 file Excel của cô), câu ví dụ `tools/tu-vung/vd-NN.json` (`{"từ":["câu","nghĩa"]}`, đủ mọi từ của chủ đề) → `python3 tools/tu_vung.py` ghi `content/tu-vung/tu.json`, âm, `phat-am.json`. Chủ đề có tệp vd-NN thì tự mở trên web.
-- Chủ đề đã xếp lại cho khớp cả ba cấp bằng `tools/tu-vung/xep_chu_de.py` (chạy lại sau mỗi lần `tu_vung.py nap`). 2 file Excel HSK 1, 2 của cô VẪN 15 chủ đề (chưa sửa, chờ cô bảo).
-- Âm: âm sách HSK → âm sách Boya (chép sẵn 330 từ vào `content/tu-vung/a`) → giọng máy có tự kiểm. Khoảng 20 từ ngắn cắt tay từ cụm từ (矮 段 北 扫 窄…): ĐỪNG xóa thư mục `a`. Chạy song song: `YY_AM=0/2 python3 tools/tu_vung.py`. 得 (děi) có mã riêng `得.dei`.
-- **Cloudflare Pages miễn phí giới hạn 20.000 tệp/lần đưa lên; `dist/` hiện 12.066 tệp** (âm thanh là chính). Gần 18.000 thì phải gộp âm hoặc chuyển âm sang chỗ khác.
+## Luyện trộn từ trong Cẩm Nang (cô chốt 29/12/2026 tối)
+- **Cô đã BỎ HẲN gian 万词阁 Vạn Từ Các** (cả đặt câu và AI chấm câu): không làm lại. Bản cũ xem ở commit `ef8b1d6` (tuvung.js, functions/, content/tu-vung).
+- Thay bằng khung “Luyện tổng hợp” ở Cẩm Nang → Tổng hợp từ vựng (`#tui-tong-hop`): `luyentu.js` + `luyentu.css` (YaoLuyenTu), lượt luyện ở `#tui-luyen-tu`. Chọn từ bài … đến bài … của cuốn đang học, 10/20/30 từ; mỗi từ một câu, trộn ba dạng (chọn nghĩa, nghe chọn chữ, gõ chữ Hán); sai thì hỏi lại; lượt sau không lặp từ cho tới khi hết. Dữ liệu là `vocab` các bài, bài mới tự có.
+- `tools/tu-vung/` (từ vựng theo chủ đề chép từ Excel của cô) giữ để dùng sau, không lên web; `tools/tu_vung.py` cần khôi phục `content/tu-vung` từ commit trên mới chạy được.
 
 ## HSK 3 · đang làm dở (cô cho nghỉ chiều 29/12/2026, mai làm tiếp)
 - Bài 2–6 xong, dựng bằng `tools/h2.py hsk-3 N` + `tools/noi_dung/hsk-3-N.py`. Từ mở rộng CHỜ CÔ DUYỆT: 2 在饭馆, 3 家里, 4 动物, 5 爱好, 6 出行.

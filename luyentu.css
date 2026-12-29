@@ -1,0 +1,25 @@
+/* Luyện trộn từ trong Cẩm Nang · Tổng hợp từ vựng (luyentu.js) */
+.v-th{background:var(--paper);border:2px solid var(--gold);border-radius:12px;padding:16px 18px;margin-bottom:22px}.v-th h2{margin:0}.v-th p{margin:4px 0 12px}.v-th small{color:var(--soft);display:inline-block;margin:6px 0 0 8px}
+.v-thc{display:flex;flex-wrap:wrap;gap:10px 14px;margin-bottom:14px}.v-thc label{display:flex;flex-direction:column;gap:3px;font-size:15px;color:var(--soft)}
+.v-thc select{font:inherit;font-size:17px;min-height:46px;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.v-go input{min-height:46px;padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-width:0;flex:1 1 220px;max-width:560px}
+.v-kq .btn{scroll-margin:90px 0 100px}
+.v-choi{max-width:640px}
+.v-tren{display:flex;align-items:center;gap:14px}.v-tren .link{min-height:44px;white-space:nowrap}.v-tren small{color:var(--soft);font-variant-numeric:tabular-nums}
+.v-tien{flex:1;height:8px;border-radius:99px;background:var(--seal);border:1px solid var(--line);overflow:hidden}.v-tien i{display:block;height:100%;background:var(--gold);transition:width .3s}
+.v-ten{text-align:center;color:var(--soft);font-weight:600;margin:12px 0 8px}
+.v-the{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,4vw,32px);display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.v-lon{font-size:clamp(54px,14vw,84px);line-height:1.2}.v-py{display:flex;align-items:center;gap:6px;font-size:22px;color:var(--red);font-weight:600}
+.v-m{font-size:20px}.v-m.lon{font-size:26px;font-family:"Noto Serif",serif;font-weight:700;line-height:1.35}.v-tl{color:var(--soft);font-size:15px}
+.v-loa{width:96px!important;height:96px!important;border-radius:50%!important;background:var(--jade)!important;color:#fff!important;display:grid;place-items:center;margin:6px 0 10px}.v-loa svg{width:42px;height:42px}
+.v-pa{display:grid;gap:10px;width:100%}.v-pa.chu{grid-template-columns:1fr 1fr}
+.v-pa button{min-height:54px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:18px;line-height:1.35}
+.v-pa.chu button{font-size:30px;min-height:78px}.v-pa button:not(:disabled):hover{border-color:var(--gold)}
+.v-pa button.dung{border:2px solid var(--jade);background:var(--jade-bg)}.v-pa button.sai{border:2px solid var(--red)}
+.v-go{display:flex;flex-wrap:wrap;gap:8px;width:100%;justify-content:center}.v-go input{font-size:26px;text-align:center}
+.v-goi{min-height:32px;font-size:20px;color:var(--red)}.v-goi .link{font-size:16px;min-height:32px}
+.v-kq{min-height:20px}.v-kq p{margin:4px 0 10px;font-size:18px}.v-kq .ok{color:var(--jade);font-weight:700}.v-kq .no .zh{font-size:30px}.v-kq .no b{color:var(--red)}.v-kq .nh{color:var(--soft)}
+.v-ket{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}.v-ket>img{height:150px;width:auto}.v-ket>div{flex:1 1 280px}
+.v-sai{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.v-sai button{border:1px solid var(--line);border-radius:8px;background:var(--paper);padding:6px 14px;font-size:26px;line-height:1.3}.v-sai small{display:block;font:14px "Be Vietnam Pro",sans-serif;color:var(--soft)}
+@media(prefers-reduced-motion:reduce){.v-tien i{transition:none}}
+.v-kq .btn{scroll-margin:90px 0 100px}

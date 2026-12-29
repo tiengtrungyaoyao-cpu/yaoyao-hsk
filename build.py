@@ -32,11 +32,11 @@ stamp=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7)))
 build=stamp.strftime('%d/%m %H:%M')+' · '+ref
 p=os.path.join(dist,'index.html');html=open(p,encoding='utf-8').read().replace('__BUILD__',build)
 # chống trình duyệt giữ bản cũ: gắn mã phiên bản vào tệp js/css
-for f in ['presenter.js','games.js','phatam.js','skills.js','games.css','skills.css','play.js','play.css','kiemtra.js','kiemtra.css','tuvung.js','tuvung.css']:
+for f in ['presenter.js','games.js','phatam.js','skills.js','games.css','skills.css','play.js','play.css','kiemtra.js','kiemtra.css','luyentu.js','luyentu.css']:
     html=html.replace('"'+f+'"','"'+f+'?v='+(ref or 'x')+stamp.strftime('%m%d%H%M')+'"')
 open(p,'w',encoding='utf-8').write(html)
 for d in ['img','h','m','icons','content','fonts','g','lib']: shutil.copytree(os.path.join(root,d),os.path.join(dist,d))
-for f in ['supabase.js','manifest.webmanifest','phatam.js','presenter.js','games.js','games.css','skills.js','skills.css','play.js','play.css','kiemtra.js','kiemtra.css','tuvung.js','tuvung.css']: shutil.copy(os.path.join(root,f),dist)
+for f in ['supabase.js','manifest.webmanifest','phatam.js','presenter.js','games.js','games.css','skills.js','skills.css','play.js','play.css','kiemtra.js','kiemtra.css','luyentu.js','luyentu.css']: shutil.copy(os.path.join(root,f),dist)
 # gộp ảnh, chữ chạy, âm TRÙNG NHAU trong cùng một cuốn (Cloudflare giới hạn 20.000 tệp): giữ một bản, sửa đường dẫn trong các tệp json
 import hashlib, glob
 def gop(b):
