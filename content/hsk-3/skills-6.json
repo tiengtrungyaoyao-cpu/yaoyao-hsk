@@ -1,0 +1,1842 @@
+{
+ "lesson": "6",
+ "noPy": true,
+ "cast": {
+  "lw": {
+   "img": "content/hsk-3/media/6/av-liwen.webp",
+   "zh": "李文",
+   "vi": "Lý Văn",
+   "v": "M"
+  },
+  "bj": {
+   "img": "content/hsk-3/media/6/av-baijiayue.webp",
+   "zh": "白家月",
+   "vi": "Bạch Gia Nguyệt",
+   "v": "F"
+  },
+  "lm": {
+   "img": "content/hsk-3/media/6/av-liuming.webp",
+   "zh": "刘明",
+   "vi": "Lưu Minh",
+   "v": "M2"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "vi": "YAOYAO",
+   "v": "F2"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "lw",
+    "bj",
+    "lm"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "打算",
+       "opts": [
+        "leo, trèo",
+        "khách sạn",
+        "trễ giờ (tàu, máy bay…)",
+        "dự định"
+       ],
+       "ans": 3,
+       "ex": "打算: dự định."
+      },
+      {
+       "type": "lw",
+       "w": "小心",
+       "opts": [
+        "ngoài… ra; trừ…",
+        "cẩn thận, coi chừng",
+        "kết thúc",
+        "bức, phong (thư)"
+       ],
+       "ans": 1,
+       "ex": "小心: cẩn thận, coi chừng."
+      },
+      {
+       "type": "lw",
+       "w": "检查",
+       "opts": [
+        "có hứng thú, quan tâm",
+        "đến muộn",
+        "lựa chọn",
+        "kiểm tra"
+       ],
+       "ans": 3,
+       "ex": "检查: kiểm tra."
+      },
+      {
+       "type": "lw",
+       "w": "安静",
+       "opts": [
+        "đèn giao thông",
+        "trước đây; trước (khi)",
+        "yên tĩnh",
+        "biển"
+       ],
+       "ans": 2,
+       "ex": "安静: yên tĩnh."
+      },
+      {
+       "type": "lw",
+       "w": "必须",
+       "opts": [
+        "bắt buộc, phải",
+        "giao lộ, ngã ba ngã tư",
+        "mặt trăng",
+        "trước, … trước đã"
+       ],
+       "ans": 0,
+       "ex": "必须: bắt buộc, phải."
+      },
+      {
+       "type": "lw",
+       "w": "后来",
+       "opts": [
+        "chụp (ảnh); soi, chiếu",
+        "cẩn thận, coi chừng",
+        "sau đó, về sau",
+        "ngựa"
+       ],
+       "ans": 2,
+       "ex": "后来: sau đó, về sau."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "耳机",
+       "pic": {
+        "img": "media/6/h-erji.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "耳机: tai nghe."
+      },
+      {
+       "type": "ltf",
+       "w": "沙发",
+       "pic": {
+        "img": "media/6/h-shafa.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "沙发: ghế sô pha."
+      },
+      {
+       "type": "ltf",
+       "w": "电梯",
+       "pic": {
+        "img": "media/6/h-chongdianbao.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 电梯 (thang máy, thang cuốn); ảnh là 充电宝 (sạc dự phòng)."
+      },
+      {
+       "type": "ltf",
+       "w": "红绿灯",
+       "pic": {
+        "img": "media/6/h-honglvdeng.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "红绿灯: đèn giao thông."
+      },
+      {
+       "type": "ltf",
+       "w": "高铁",
+       "pic": {
+        "img": "media/6/h-lukou.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 高铁 (tàu cao tốc); ảnh là 路口 (giao lộ, ngã ba ngã tư)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "请大家安静，电影要开始了。",
+         "au": "media/6/sk/84cb7d1b94.mp3"
+        }
+       ],
+       "zh": "请大家安静，电影要开始了。",
+       "opts": [
+        {
+         "img": "media/6/h-fenkai.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-chidao.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-anjing.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "安静: yên lặng.",
+       "au": "media/6/sk/84cb7d1b94.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "检票的时候，刷护照就可以。",
+         "au": "media/6/sk/7dbc2c0319.mp3"
+        }
+       ],
+       "zh": "检票的时候，刷护照就可以。",
+       "opts": [
+        {
+         "img": "media/6/h-dianti.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-jianpiao.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-shafa.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "检票: soát vé.",
+       "au": "media/6/sk/7dbc2c0319.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "前面的路口没有红绿灯，小心点儿。",
+         "au": "media/6/sk/3384730f53.mp3"
+        }
+       ],
+       "zh": "前面的路口没有红绿灯，小心点儿。",
+       "opts": [
+        {
+         "img": "media/6/h-shua.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-lukou.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-gaotie.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "路口: giao lộ.",
+       "au": "media/6/sk/3384730f53.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "都九点了，你该出门了。",
+         "au": "media/6/sk/9930fa93eb.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "别急，今天十点才上班。",
+         "au": "media/6/sk/293a3cdfb8.mp3"
+        }
+       ],
+       "opts": [
+        "她今天十点上班。",
+        "她已经迟到了。",
+        "她今天九点上班。"
+       ],
+       "ans": 0,
+       "ex": "今天十点才上班.",
+       "au": "media/6/sk/df75b6ccdeb.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "如果没有高铁票，怎么去？",
+         "au": "media/6/sk/a01ccba527.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "那我就开车送你们去。",
+         "au": "media/6/sk/bca2f1cb8c.mp3"
+        }
+       ],
+       "opts": [
+        "他们不去了。",
+        "刘明要买高铁票。",
+        "刘明可以开车送他们。"
+       ],
+       "ans": 2,
+       "ex": "我就开车送你们去.",
+       "au": "media/6/sk/dff1e24f2b1.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "你的中文说得越来越好了！",
+         "au": "media/6/sk/c0bd81e921.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "谢谢，我天天都跟中国朋友说话。",
+         "au": "media/6/sk/74a6c14b17.mp3"
+        }
+       ],
+       "opts": [
+        "她没有中国朋友。",
+        "她不喜欢说中文。",
+        "她的中文比以前好了。"
+       ],
+       "ans": 2,
+       "ex": "越来越好 = 比以前好.",
+       "au": "media/6/sk/d15fdcf68ff.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "电梯怎么还不来？",
+         "au": "media/6/sk/233ad44284.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "电梯坏了，我们爬楼吧，就三层。",
+         "au": "media/6/sk/7fedeba16c.mp3"
+        }
+       ],
+       "opts": [
+        "他们坐电梯。",
+        "他们要爬楼。",
+        "他们要去十三层。"
+       ],
+       "ans": 1,
+       "ex": "电梯坏了，爬楼吧.",
+       "au": "media/6/sk/d50dd70e59d.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "必须",
+        "打算",
+        "高铁",
+        "放假",
+        "如果"
+       ],
+       "tts": [
+        {
+         "s": "lw",
+         "t": "这个假期你有什么打算？",
+         "gap": "打算",
+         "au": "media/6/sk/83646cd4b6.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "我想坐高铁去上海。",
+         "gap": "高铁",
+         "au": "media/6/sk/c4a7acf39f.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "那你必须早点儿买票。",
+         "gap": "必须",
+         "au": "media/6/sk/90bba874a6.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "对，放假的时候人越来越多。",
+         "gap": "放假",
+         "au": "media/6/sk/559acb9b11.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "如果你需要，我可以帮你买。",
+         "gap": "如果",
+         "au": "media/6/sk/3d837e0a0d.mp3"
+        }
+       ],
+       "ex": {
+        "打算": "dự định",
+        "高铁": "tàu cao tốc",
+        "必须": "bắt buộc, phải",
+        "放假": "được nghỉ (lễ, hè…)",
+        "如果": "nếu"
+       },
+       "au": "media/6/sk/d851c6350b1.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "lw",
+    "bj",
+    "lm"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "家月，咱们该买去上海的票了。你打算怎么去上海？",
+       "vi": "Gia Nguyệt, mình phải mua vé đi Thượng Hải rồi. Bạn định đi bằng gì?",
+       "au": "media/6/k1-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "早就听说过高铁，终于可以坐上了。",
+       "vi": "Nghe nói về tàu cao tốc từ lâu, cuối cùng cũng được đi rồi.",
+       "au": "media/6/k1-6.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我看见了。马上就到了，这条路车很多，您小心点儿。",
+       "vi": "Em thấy rồi. Sắp đến rồi, đường này nhiều xe, anh cẩn thận nhé.",
+       "au": "media/6/k2-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我一急就走错了。如果没走错，二十分钟以前就到了。",
+       "vi": "Anh vội quá nên đi nhầm. Nếu không nhầm thì hai mươi phút trước đã đến rồi.",
+       "au": "media/6/k2-7.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "前面的人越来越多。",
+       "vi": "Người phía trước càng lúc càng đông.",
+       "au": "media/6/k3-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "不用拿票，刷护照就能检票进站。",
+       "vi": "Không cần cầm vé, quét hộ chiếu là soát vé vào ga được.",
+       "au": "media/6/k3-6.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "现在喜欢坐高铁的人越来越多。我爸妈来中国旅游的时候，必须带他们也坐一次高铁。",
+       "vi": "Bây giờ người thích đi tàu cao tốc càng ngày càng nhiều. Khi bố mẹ mình sang Trung Quốc du lịch, nhất định phải đưa họ đi tàu cao tốc một lần.",
+       "au": "media/6/k4-4.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình.",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "放假了，你打算做什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "放假了，你打算做什么？",
+         "au": "media/6/sk/f363262a04.mp3"
+        }
+       ],
+       "model": "我打算跟朋友去旅游。",
+       "prefix": [
+        "我打算",
+        "放假",
+        "我想",
+        "我要"
+       ],
+       "acc": [
+        "我打算跟朋友去旅游",
+        "我打算",
+        "放假"
+       ],
+       "ex": "我打算……。",
+       "au": "media/6/sk/f363262a04.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "如果明天下雨，你就做什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "如果明天下雨，你就做什么？",
+         "au": "media/6/sk/ef73266962.mp3"
+        }
+       ],
+       "model": "如果明天下雨，我就在家看书。",
+       "prefix": [
+        "如果",
+        "我就",
+        "在家"
+       ],
+       "acc": [
+        "如果明天下雨",
+        "如果",
+        "我就"
+       ],
+       "ex": "如果明天下雨，我就……。",
+       "au": "media/6/sk/ef73266962.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你坐过高铁吗？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你坐过高铁吗？",
+         "au": "media/6/sk/622ebb9d62.mp3"
+        }
+       ],
+       "model": "我还没坐过高铁。",
+       "prefix": [
+        "我坐过",
+        "我没",
+        "我还没",
+        "坐过",
+        "没坐过"
+       ],
+       "acc": [
+        "我还没坐过高铁",
+        "我坐过",
+        "我没"
+       ],
+       "ex": "我坐过 / 没坐过高铁。",
+       "au": "media/6/sk/622ebb9d62.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你迟到过吗？为什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你迟到过吗？为什么？",
+         "au": "media/6/sk/0e9293b670.mp3"
+        }
+       ],
+       "model": "我迟到过，因为路上的车太多了。",
+       "prefix": [
+        "我迟到过",
+        "我没迟到",
+        "迟到",
+        "因为"
+       ],
+       "acc": [
+        "我迟到过",
+        "我迟到过",
+        "我没迟到"
+       ],
+       "ex": "我迟到过，因为……。",
+       "au": "media/6/sk/0e9293b670.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你的中文现在怎么样？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你的中文现在怎么样？",
+         "au": "media/6/sk/f1e634bc21.mp3"
+        }
+       ],
+       "model": "我的中文越来越好了。",
+       "prefix": [
+        "我的中文",
+        "越来越",
+        "还可以",
+        "不太好"
+       ],
+       "acc": [
+        "我的中文越来越好了",
+        "我的中文",
+        "越来越"
+       ],
+       "ex": "我的中文越来越……了。",
+       "au": "media/6/sk/f1e634bc21.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/6/h-chidao.webp",
+        "alt": ""
+       },
+       "model": "他迟到了。",
+       "keys": [
+        [
+         "迟到",
+         "晚"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "他迟到了。",
+         "au": "media/6/sk/b97a8625e6.mp3"
+        }
+       ],
+       "au": "media/6/sk/b97a8625e6.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/6/nhom-k4.webp",
+        "alt": ""
+       },
+       "model": "高铁上又干净又安静。",
+       "keys": [
+        [
+         "高铁"
+        ],
+        [
+         "干净",
+         "安静",
+         "舒服"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "高铁上又干净又安静。",
+         "au": "media/6/sk/e3f08d69a5.mp3"
+        }
+       ],
+       "au": "media/6/sk/e3f08d69a5.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "bj"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "后来",
+        "帮助",
+        "中间",
+        "分开"
+       ],
+       "ans": 0,
+       "ex": "hòulái = 后来.",
+       "q": "Chữ Hán của: hòulái"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "选择",
+        "耳机",
+        "放假",
+        "如果"
+       ],
+       "ans": 2,
+       "ex": "fàng jià = 放假.",
+       "q": "Chữ Hán của: fàng jià"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "急",
+        "越",
+        "瘦",
+        "层"
+       ],
+       "ans": 1,
+       "ex": "yuè = 越.",
+       "q": "Chữ Hán của: yuè"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "小心",
+        "安静",
+        "迟到",
+        "检查"
+       ],
+       "ans": 3,
+       "ex": "jiǎnchá = 检查.",
+       "q": "Chữ Hán của: jiǎnchá"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "lùkóu",
+        "lùkǒu",
+        "lùkòu",
+        "lūkǒu"
+       ],
+       "ans": 1,
+       "ex": "路口: lùkǒu.",
+       "q": "Phiên âm của 路口",
+       "zh": "路口",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "ánjīng",
+        "ānjíng",
+        "ánjǐng",
+        "ānjìng"
+       ],
+       "ans": 3,
+       "ex": "安静: ānjìng.",
+       "q": "Phiên âm của 安静",
+       "zh": "安静",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "diāntī",
+        "diàntì",
+        "diàntī",
+        "diántī"
+       ],
+       "ans": 2,
+       "ex": "电梯: diàntī.",
+       "q": "Phiên âm của 电梯",
+       "zh": "电梯",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Nghe mẫu rồi tự đọc từng câu; bật nghĩa khi cần.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "去高铁站的路上",
+       "lines": [
+        {
+         "s": "bj",
+         "t": "昨天我和朋友坐高铁去上海，票是上午十点的。",
+         "vi": "Hôm qua tôi cùng bạn đi tàu cao tốc đến Thượng Hải, vé mười giờ sáng.",
+         "au": "media/6/sk/5c3065ad34.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "我们八点半就出门了，打算坐出租车去车站。",
+         "vi": "Tám rưỡi chúng tôi đã ra khỏi nhà, định đi taxi ra ga.",
+         "au": "media/6/sk/29687fb877.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "没想到路上的车越来越多，走了半个小时还没过第二个路口。",
+         "vi": "Không ngờ xe trên đường càng lúc càng đông, đi nửa tiếng vẫn chưa qua giao lộ thứ hai.",
+         "au": "media/6/sk/adf813aa0b.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "朋友急得很，说：“如果坐地铁，我们早就到了！”",
+         "vi": "Bạn tôi sốt ruột lắm, nói: “Nếu đi tàu điện ngầm thì mình đến từ lâu rồi!”",
+         "au": "media/6/sk/c0a3685985.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "后来我们下车去坐地铁，九点五十分才到。",
+         "vi": "Sau đó chúng tôi xuống xe đi tàu điện ngầm, chín giờ năm mươi mới đến.",
+         "au": "media/6/sk/53efeb89e1.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "我们跑着去检票，终于坐上了高铁。",
+         "vi": "Chúng tôi chạy đi soát vé, cuối cùng cũng lên được tàu.",
+         "au": "media/6/sk/64242e3994.mp3"
+        }
+       ],
+       "au": "media/6/sk/d440c840361.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "他们的票是下午的。",
+       "ans": false,
+       "ex": "票是上午十点的."
+      },
+      {
+       "type": "rtf",
+       "zh": "路上的车很多。",
+       "ans": true,
+       "ex": "车越来越多."
+      },
+      {
+       "type": "rtf",
+       "zh": "他们后来坐地铁去车站。",
+       "ans": true,
+       "ex": "后来下车去坐地铁."
+      },
+      {
+       "type": "rtf",
+       "zh": "他们没坐上高铁。",
+       "ans": false,
+       "ex": "终于坐上了高铁."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc đoạn văn, trả lời câu hỏi (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "他们几点出门的？",
+       "model": "八点半。",
+       "keys": [
+        [
+         "八点半"
+        ]
+       ],
+       "ex": "八点半。"
+      },
+      {
+       "type": "rq",
+       "zh": "朋友为什么很急？",
+       "model": "因为路上的车太多了。",
+       "keys": [
+        [
+         "车"
+        ]
+       ],
+       "ex": "因为路上的车太多了。"
+      },
+      {
+       "type": "rq",
+       "zh": "他们什么时候到车站？",
+       "model": "九点五十分。",
+       "keys": [
+        [
+         "五十",
+         "50"
+        ]
+       ],
+       "ex": "九点五十分。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你怎么又迟到了？",
+         "对不起，路上车太多了。"
+        ],
+        [
+         "检票口在哪儿？",
+         "在二层，坐电梯上去。"
+        ],
+        [
+         "你打算什么时候去？",
+         "下个月放假的时候。"
+        ],
+        [
+         "可以刷信用卡吗？",
+         "行，没问题。"
+        ]
+       ],
+       "ex": "迟到 → 车太多; 检票口 → 二层; 什么时候 → 放假; 刷信用卡 → 行."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "该",
+       "vi": "nên, phải"
+      },
+      {
+       "type": "stroke",
+       "ch": "急",
+       "vi": "gấp"
+      },
+      {
+       "type": "stroke",
+       "ch": "越",
+       "vi": "càng"
+      },
+      {
+       "type": "stroke",
+       "ch": "刷",
+       "vi": "quẹt"
+      },
+      {
+       "type": "stroke",
+       "ch": "选",
+       "vi": "chọn"
+      },
+      {
+       "type": "stroke",
+       "ch": "迟",
+       "vi": "muộn (迟到)"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "该",
+        "回家了",
+        "我们",
+        "天黑了"
+       ],
+       "ans": "天黑了我们该回家了",
+       "ex": "Trật tự đúng: 天黑了，我们该回家了。",
+       "as": "天黑了，我们该回家了。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "就",
+        "你有问题",
+        "给我打电话",
+        "如果"
+       ],
+       "ans": "如果你有问题就给我打电话",
+       "ex": "Trật tự đúng: 如果你有问题，就给我打电话。",
+       "as": "如果你有问题，就给我打电话。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "身体",
+        "好了",
+        "他的",
+        "越来越"
+       ],
+       "ans": "他的身体越来越好了",
+       "ex": "Trật tự đúng: 他的身体越来越好了。",
+       "as": "他的身体越来越好了。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "明年",
+        "我",
+        "去中国学中文",
+        "打算"
+       ],
+       "ans": "我打算明年去中国学中文",
+       "ex": "Trật tự đúng: 我打算明年去中国学中文。",
+       "as": "我打算明年去中国学中文。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "到机场",
+        "你",
+        "两点以前",
+        "必须"
+       ],
+       "ans": "你必须两点以前到机场",
+       "ex": "Trật tự đúng: 你必须两点以前到机场。",
+       "as": "你必须两点以前到机场。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Mười hai giờ rồi, phải ăn cơm rồi.",
+       "model": "十二点了，该吃饭了。",
+       "keys": [
+        [
+         "十二点",
+         "12点"
+        ],
+        [
+         "该"
+        ],
+        [
+         "吃"
+        ]
+       ],
+       "ex": "该 + V + 了."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Nếu bạn mệt thì nghỉ một lát.",
+       "model": "如果你累了，就休息一会儿。",
+       "keys": [
+        [
+         "如果"
+        ],
+        [
+         "累"
+        ],
+        [
+         "就"
+        ],
+        [
+         "休息"
+        ]
+       ],
+       "ex": "如果……，就……."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Thời tiết càng ngày càng lạnh.",
+       "model": "天气越来越冷了。",
+       "keys": [
+        [
+         "天气"
+        ],
+        [
+         "越来越冷"
+        ]
+       ],
+       "ex": "越来越 + Adj.",
+       "forbid": [
+        "很冷"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi định đi Thượng Hải bằng tàu cao tốc.",
+       "model": "我打算坐高铁去上海。",
+       "keys": [
+        [
+         "打算"
+        ],
+        [
+         "高铁"
+        ],
+        [
+         "上海"
+        ]
+       ],
+       "ex": "Câu mẫu: 我打算坐高铁去上海。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn tranh, viết câu",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “沙发”.",
+       "model": "这个沙发又大又舒服。",
+       "keys": [
+        [
+         "沙发"
+        ]
+       ],
+       "ex": "Câu mẫu: 这个沙发又大又舒服。",
+       "pic": {
+        "img": "media/6/h-shafa.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “检查”.",
+       "model": "出门前，你再检查一下行李。",
+       "keys": [
+        [
+         "检查"
+        ]
+       ],
+       "ex": "Câu mẫu: 出门前，你再检查一下行李。",
+       "pic": {
+        "img": "media/6/h-jiancha.webp",
+        "alt": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
+  "on-co": {
+   "cast": [
+    "lw",
+    "bj",
+    "lm"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ôn Bài 4–5: nghe từ, chọn nghĩa",
+     "k": "Từ vựng Bài 4–5",
+     "go": "Cẩm Nang Bài 4–5",
+     "items": [
+      {
+       "type": "lw",
+       "w": "锻炼",
+       "opts": [
+        "rèn luyện, tập thể dục",
+        "mặt trời",
+        "thảo nguyên",
+        "xấu, khó coi"
+       ],
+       "ans": 0,
+       "ex": "锻炼: rèn luyện, tập thể dục.",
+       "au": "media/5/w-duanlian.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "兴趣",
+       "opts": [
+        "quẹt (thẻ), quét; chải",
+        "thường dùng",
+        "hứng thú, sở thích",
+        "nên, phải, đến lúc"
+       ],
+       "ans": 2,
+       "ex": "兴趣: hứng thú, sở thích.",
+       "au": "media/5/w-xingqu.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "难过",
+       "opts": [
+        "buồn",
+        "ngoài… ra; trừ…",
+        "quẹt (thẻ), quét; chải",
+        "đến muộn"
+       ],
+       "ans": 0,
+       "ex": "难过: buồn.",
+       "au": "media/5/w-nanguo.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "终于",
+       "opts": [
+        "giày, dép",
+        "cẩn thận, coi chừng",
+        "dự định",
+        "cuối cùng (cũng)"
+       ],
+       "ans": 3,
+       "ex": "终于: cuối cùng (cũng).",
+       "au": "media/5/w-zhongyu.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "满意",
+       "opts": [
+        "so sánh; tương đối",
+        "hài lòng",
+        "trước đây; trước (khi)",
+        "ghế sô pha"
+       ],
+       "ans": 1,
+       "ex": "满意: hài lòng.",
+       "au": "media/4/w-manyi.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ôn ngữ pháp các bài trước",
+     "k": "Ngữ pháp bài cũ",
+     "go": "Cẩm Nang các bài trước",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "的",
+        "得",
+        "地"
+       ],
+       "ans": 1,
+       "ex": "Bài 5: Adj + 得很.",
+       "zh": "今天冷＿＿很，多穿点儿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "跟",
+        "对",
+        "给"
+       ],
+       "ans": 1,
+       "ex": "Bài 5: 对……感兴趣.",
+       "zh": "他＿＿画画很感兴趣。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "了",
+        "着",
+        "过"
+       ],
+       "ans": 0,
+       "ex": "Bài 5: V₁ + 了……就…….",
+       "zh": "我下＿＿课就去找你。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "还",
+        "就",
+        "也"
+       ],
+       "ans": 2,
+       "ex": "Bài 4: 一点儿也不…….",
+       "zh": "这个问题一点儿＿＿不简单。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ôn Bài 6: ngữ pháp",
+     "k": "Ngữ pháp Bài 6",
+     "go": "Cẩm Nang Bài 6",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "吧了",
+        "的",
+        "了"
+       ],
+       "ans": 2,
+       "ex": "该……了.",
+       "zh": "该你点菜＿＿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "越",
+        "越来越",
+        "越来"
+       ],
+       "ans": 1,
+       "ex": "越来越 + Adj.",
+       "zh": "雨下得＿＿大。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "如果他不来，我们就走。",
+        "他如果不来就我们走。",
+        "如果他不来，就我们走。"
+       ],
+       "ans": 0,
+       "ex": "S₂ đứng trước 就.",
+       "q": "Câu nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "她越来越漂亮了。",
+        "她很越来越漂亮了。",
+        "她越来越很漂亮了。"
+       ],
+       "ans": 0,
+       "ex": "Không thêm 很.",
+       "q": "Câu nào đúng?"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối bài cũ với bài mới",
+     "k": "Hỏi – đáp",
+     "go": "Giảng Đường Bài 6",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "音乐会快要开始了！",
+         "我们该进去了。"
+        ],
+        [
+         "你怎么天天锻炼？",
+         "锻炼了，身体越来越好。"
+        ],
+        [
+         "你的手机跟我的一样吗？",
+         "不一样，我的旧。"
+        ],
+        [
+         "你收到我的票了吗？",
+         "收到了，谢谢你。"
+        ]
+       ],
+       "ex": "开始 → 该进去了; 锻炼 → 越来越好; 一样吗 → 不一样; 收到 → 收到了."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "带了",
+        "充电宝",
+        "除了耳机",
+        "我还"
+       ],
+       "ans": "除了耳机我还带了充电宝",
+       "ex": "Trật tự đúng: 除了耳机，我还带了充电宝。",
+       "as": "除了耳机，我还带了充电宝。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "我",
+        "感兴趣",
+        "对高铁",
+        "特别"
+       ],
+       "ans": "我对高铁特别感兴趣",
+       "ex": "Trật tự đúng: 我对高铁特别感兴趣。",
+       "as": "我对高铁特别感兴趣。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "该睡觉了",
+        "就",
+        "听完了音乐",
+        "你"
+       ],
+       "ans": "你听完了音乐就该睡觉了",
+       "ex": "Trật tự đúng: 你听完了音乐就该睡觉了。",
+       "as": "你听完了音乐就该睡觉了。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "很多",
+        "前面",
+        "开过来",
+        "车"
+       ],
+       "ans": "前面开过来很多车",
+       "ex": "Trật tự đúng: 前面开过来很多车。",
+       "as": "前面开过来很多车。"
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "lw",
+    "bj",
+    "lm"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "红绿灯",
+       "pic": {
+        "img": "media/6/h-honglvdeng.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "红绿灯: đèn giao thông."
+      },
+      {
+       "type": "ltf",
+       "w": "高铁",
+       "pic": {
+        "img": "media/6/h-gaotie.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "高铁: tàu cao tốc."
+      },
+      {
+       "type": "ltf",
+       "w": "充电宝",
+       "pic": {
+        "img": "media/6/h-erji.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 充电宝 (sạc dự phòng); ảnh là 耳机 (tai nghe)."
+      },
+      {
+       "type": "ltf",
+       "w": "电梯",
+       "pic": {
+        "img": "media/6/h-shafa.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 电梯 (thang máy, thang cuốn); ảnh là 沙发 (ghế sô pha)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "我坐在高铁上，舒服得很。",
+         "au": "media/6/sk/4a73a436fb.mp3"
+        }
+       ],
+       "zh": "我坐在高铁上，舒服得很。",
+       "opts": [
+        {
+         "img": "media/6/h-lukou.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-shafa.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/nhom-k4.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "高铁上: trên tàu cao tốc.",
+       "au": "media/6/sk/4a73a436fb.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "他不知道应该选择哪条路。",
+         "au": "media/6/sk/7ac58818fb.mp3"
+        }
+       ],
+       "zh": "他不知道应该选择哪条路。",
+       "opts": [
+        {
+         "img": "media/6/h-shua.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-xuanze.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-fenkai.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "选择: lựa chọn.",
+       "au": "media/6/sk/7ac58818fb.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "这儿可以刷信用卡吗？",
+         "au": "media/6/sk/acfe3ce087.mp3"
+        }
+       ],
+       "zh": "这儿可以刷信用卡吗？",
+       "opts": [
+        {
+         "img": "media/6/h-erji.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-shua.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/6/h-jiancha.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "刷卡: quẹt thẻ.",
+       "au": "media/6/sk/acfe3ce087.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu hỏi, chọn câu trả lời",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "行，走吧。",
+        "电梯在哪儿买的？",
+        "我住三层。"
+       ],
+       "ans": 0,
+       "ex": "行吗 → 行。",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "我们坐电梯上去，行吗？",
+         "au": "media/6/sk/145a8741f0.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/6/sk/145a8741f0.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "后来不来了。",
+        "我以前很忙。",
+        "没有，这是第一次。"
+       ],
+       "ans": 2,
+       "ex": "以前来过吗 → 没有，第一次。",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "你以前来过这儿吗？",
+         "au": "media/6/sk/3dc94cd63a.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/6/sk/3dc94cd63a.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "他没迟到过。",
+        "他迟到了。",
+        "那我们就先走。"
+       ],
+       "ans": 2,
+       "ex": "如果 → 就先走。",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "如果他迟到了，我们做什么？",
+         "au": "media/6/sk/b8c3855be1.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/6/sk/b8c3855be1.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "该起床了。",
+        "马上，看完了就睡。",
+        "我睡得很好。"
+       ],
+       "ans": 1,
+       "ex": "还不睡觉 → 看完了就睡。",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "你怎么还不睡觉？",
+         "au": "media/6/sk/3751b303e4.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/6/sk/3751b303e4.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "沙发",
+        "电梯",
+        "耳机"
+       ],
+       "ans": 0,
+       "ex": "沙发: ghế sô pha.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/6/h-shafa.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "红绿灯",
+        "高铁",
+        "路口"
+       ],
+       "ans": 0,
+       "ex": "红绿灯: đèn giao thông.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/6/h-honglvdeng.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "急",
+        "小心",
+        "安静"
+       ],
+       "ans": 2,
+       "ex": "安静: yên tĩnh.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/6/h-anjing.webp",
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "以前",
+        "小心",
+        "安静"
+       ],
+       "ans": 1,
+       "ex": "路上车多，你小心点儿。",
+       "zh": "路上车多，你＿＿点儿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "如果",
+        "后来",
+        "以前"
+       ],
+       "ans": 1,
+       "ex": "开始我不喜欢这儿，后来越来越喜欢了。",
+       "zh": "开始我不喜欢这儿，＿＿越来越喜欢了。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "充电宝",
+        "电梯",
+        "沙发"
+       ],
+       "ans": 0,
+       "ex": "手机没电了，我用一下你的充电宝。",
+       "zh": "手机没电了，我用一下你的＿＿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "迟到",
+        "打算",
+        "检查"
+       ],
+       "ans": 2,
+       "ex": "出门前，请检查一下行李。",
+       "zh": "出门前，请＿＿一下行李。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你们什么时候放假？",
+         "下个星期就放假了。"
+        ],
+        [
+         "高铁上能买吃的吗？",
+         "能，还可以点外卖。"
+        ],
+        [
+         "我们在哪儿分开？",
+         "前面那个路口吧。"
+        ],
+        [
+         "你急什么？还早呢。",
+         "我不想迟到。"
+        ]
+       ],
+       "ex": "放假 → 下个星期; 吃的 → 点外卖; 分开 → 路口; 急 → 不想迟到."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "note": "Sắp xếp thẻ thành câu; gõ chữ Hán.",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "就去爬山",
+        "如果",
+        "不下雨",
+        "我们"
+       ],
+       "ans": "如果不下雨我们就去爬山",
+       "ex": "Trật tự đúng: 如果不下雨，我们就去爬山。",
+       "as": "如果不下雨，我们就去爬山。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "多",
+        "越来越",
+        "坐高铁的人",
+        "喜欢"
+       ],
+       "ans": "喜欢坐高铁的人越来越多",
+       "ex": "Trật tự đúng: 喜欢坐高铁的人越来越多。",
+       "as": "喜欢坐高铁的人越来越多。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Muộn rồi, tôi phải đi rồi.",
+       "model": "很晚了，我该走了。",
+       "keys": [
+        [
+         "晚了"
+        ],
+        [
+         "该走了"
+        ]
+       ],
+       "ex": "Câu mẫu: 很晚了，我该走了。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Bạn phải đến trước tám giờ.",
+       "model": "你必须八点以前到。",
+       "keys": [
+        [
+         "必须",
+         "要"
+        ],
+        [
+         "八点以前",
+         "8点以前"
+        ]
+       ],
+       "ex": "Câu mẫu: 你必须八点以前到。"
+      },
+      {
+       "type": "rq",
+       "zh": "如果有一个月的假期，你就去哪儿？为什么？",
+       "model": "如果有一个月的假期，我就去中国，因为我想坐高铁。",
+       "keys": [
+        [
+         "如果",
+         "我就",
+         "去"
+        ],
+        [
+         "因为",
+         "想",
+         "喜欢"
+        ]
+       ],
+       "ex": "Trả lời theo ý em: 如果……，我就去……，因为……。"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

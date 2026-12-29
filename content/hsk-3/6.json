@@ -1,0 +1,794 @@
+{
+ "lesson": "6",
+ "title": "高铁上还可以点外卖 · Trên tàu cao tốc còn gọi được đồ ăn",
+ "giangDuong": {
+  "source": "《新HSK教程3》第6课.pptx",
+  "slides": "slides-6.json"
+ },
+ "vocab": [
+  {
+   "h": "该",
+   "p": "gāi",
+   "m": "nên, phải, đến lúc",
+   "a": "media/6/w-gai.mp3"
+  },
+  {
+   "h": "打算",
+   "p": "dǎsuàn",
+   "m": "dự định",
+   "a": "media/6/w-dasuan.mp3"
+  },
+  {
+   "h": "高铁",
+   "p": "gāotiě",
+   "m": "tàu cao tốc",
+   "a": "media/6/w-gaotie.mp3"
+  },
+  {
+   "h": "行",
+   "p": "xíng",
+   "m": "được, ổn",
+   "a": "media/6/w-xing.mp3"
+  },
+  {
+   "h": "路口",
+   "p": "lùkǒu",
+   "m": "giao lộ, ngã ba ngã tư",
+   "a": "media/6/w-lukou.mp3"
+  },
+  {
+   "h": "小心",
+   "p": "xiǎoxīn",
+   "m": "cẩn thận, coi chừng",
+   "a": "media/6/w-xiaoxin.mp3"
+  },
+  {
+   "h": "迟到",
+   "p": "chídào",
+   "m": "đến muộn",
+   "a": "media/6/w-chidao.mp3"
+  },
+  {
+   "h": "红绿灯",
+   "p": "hónglǜdēng",
+   "m": "đèn giao thông",
+   "a": "media/6/w-honglvdeng.mp3"
+  },
+  {
+   "h": "后来",
+   "p": "hòulái",
+   "m": "sau đó, về sau",
+   "a": "media/6/w-houlai.mp3"
+  },
+  {
+   "h": "急",
+   "p": "jí",
+   "m": "gấp, vội, sốt ruột",
+   "a": "media/6/w-ji.mp3"
+  },
+  {
+   "h": "如果",
+   "p": "rúguǒ",
+   "m": "nếu",
+   "a": "media/6/w-ruguo.mp3"
+  },
+  {
+   "h": "以前",
+   "p": "yǐqián",
+   "m": "trước đây; trước (khi)",
+   "a": "media/6/w-yiqian.mp3"
+  },
+  {
+   "h": "耳机",
+   "p": "ěrjī",
+   "m": "tai nghe",
+   "a": "media/6/w-erji.mp3"
+  },
+  {
+   "h": "充电宝",
+   "p": "chōngdiànbǎo",
+   "m": "sạc dự phòng",
+   "a": "media/6/w-chongdianbao.mp3"
+  },
+  {
+   "h": "常用",
+   "p": "cháng yòng",
+   "m": "thường dùng",
+   "a": "media/6/w-changyong.mp3"
+  },
+  {
+   "h": "越",
+   "p": "yuè",
+   "m": "càng",
+   "a": "media/6/w-yue.mp3"
+  },
+  {
+   "h": "分开",
+   "p": "fēnkāi",
+   "m": "tách ra, chia tay",
+   "a": "media/6/w-fenkai.mp3"
+  },
+  {
+   "h": "检查",
+   "p": "jiǎnchá",
+   "m": "kiểm tra",
+   "a": "media/6/w-jiancha.mp3"
+  },
+  {
+   "h": "刷",
+   "p": "shuā",
+   "m": "quẹt (thẻ), quét; chải",
+   "a": "media/6/w-shua.mp3"
+  },
+  {
+   "h": "检票",
+   "p": "jiǎn piào",
+   "m": "soát vé",
+   "a": "media/6/w-jianpiao.mp3"
+  },
+  {
+   "h": "电梯",
+   "p": "diàntī",
+   "m": "thang máy, thang cuốn",
+   "a": "media/6/w-dianti.mp3"
+  },
+  {
+   "h": "放假",
+   "p": "fàng jià",
+   "m": "được nghỉ (lễ, hè…)",
+   "a": "media/6/w-fangjia.mp3"
+  },
+  {
+   "h": "沙发",
+   "p": "shāfā",
+   "m": "ghế sô pha",
+   "a": "media/6/w-shafa.mp3"
+  },
+  {
+   "h": "安静",
+   "p": "ānjìng",
+   "m": "yên tĩnh",
+   "a": "media/6/w-anjing.mp3"
+  },
+  {
+   "h": "选择",
+   "p": "xuǎnzé",
+   "m": "lựa chọn",
+   "a": "media/6/w-xuanze.mp3"
+  },
+  {
+   "h": "必须",
+   "p": "bìxū",
+   "m": "bắt buộc, phải",
+   "a": "media/6/w-bixu.mp3"
+  },
+  {
+   "h": "北京南站",
+   "p": "Běijīng Nán Zhàn",
+   "m": "Ga Nam Bắc Kinh",
+   "a": "media/6/w-beijingnanzhan.mp3"
+  }
+ ],
+ "camNang": {
+  "vocab": [
+   [
+    "该",
+    "gāi",
+    "nên, phải, đến lúc",
+    "八点了，我该走了。"
+   ],
+   [
+    "打算",
+    "dǎsuàn",
+    "dự định",
+    "这个假期你打算做什么？"
+   ],
+   [
+    "高铁",
+    "gāotiě",
+    "tàu cao tốc",
+    "我们明天坐高铁去上海。"
+   ],
+   [
+    "行",
+    "xíng",
+    "được, ổn",
+    "行，没问题！"
+   ],
+   [
+    "路口",
+    "lùkǒu",
+    "giao lộ, ngã ba ngã tư",
+    "我家就在那个路口旁边。"
+   ],
+   [
+    "小心",
+    "xiǎoxīn",
+    "cẩn thận, coi chừng",
+    "路上车很多，小心点儿！"
+   ],
+   [
+    "迟到",
+    "chídào",
+    "đến muộn",
+    "对不起，我迟到了。"
+   ],
+   [
+    "红绿灯",
+    "hónglǜdēng",
+    "đèn giao thông",
+    "前面的路口有红绿灯。"
+   ],
+   [
+    "后来",
+    "hòulái",
+    "sau đó, về sau",
+    "他说要来，后来没来。"
+   ],
+   [
+    "急",
+    "jí",
+    "gấp, vội, sốt ruột",
+    "我有急事，先走了。"
+   ],
+   [
+    "如果",
+    "rúguǒ",
+    "nếu",
+    "如果你有时间，就来玩吧。"
+   ],
+   [
+    "以前",
+    "yǐqián",
+    "trước đây; trước (khi)",
+    "以前这里没有地铁。"
+   ],
+   [
+    "耳机",
+    "ěrjī",
+    "tai nghe",
+    "我的耳机丢了。"
+   ],
+   [
+    "充电宝",
+    "chōngdiànbǎo",
+    "sạc dự phòng",
+    "手机没电了，你有充电宝吗？"
+   ],
+   [
+    "常用",
+    "cháng yòng",
+    "thường dùng",
+    "手机是我常用的东西。"
+   ],
+   [
+    "越",
+    "yuè",
+    "càng",
+    "天气越来越冷了。"
+   ],
+   [
+    "分开",
+    "fēnkāi",
+    "tách ra, chia tay",
+    "我们在路口分开了。"
+   ],
+   [
+    "检查",
+    "jiǎnchá",
+    "kiểm tra",
+    "出门前，你再检查一下行李。"
+   ],
+   [
+    "刷",
+    "shuā",
+    "quẹt (thẻ), quét; chải",
+    "这儿可以刷信用卡吗？"
+   ],
+   [
+    "检票",
+    "jiǎn piào",
+    "soát vé",
+    "要检票了，咱们快点儿。"
+   ],
+   [
+    "电梯",
+    "diàntī",
+    "thang máy, thang cuốn",
+    "我们坐电梯上去吧。"
+   ],
+   [
+    "放假",
+    "fàng jià",
+    "được nghỉ (lễ, hè…)",
+    "你们什么时候放假？"
+   ],
+   [
+    "沙发",
+    "shāfā",
+    "ghế sô pha",
+    "这个沙发真舒服。"
+   ],
+   [
+    "安静",
+    "ānjìng",
+    "yên tĩnh",
+    "教室里很安静。"
+   ],
+   [
+    "选择",
+    "xuǎnzé",
+    "lựa chọn",
+    "你为什么选择学中文？"
+   ],
+   [
+    "必须",
+    "bìxū",
+    "bắt buộc, phải",
+    "你必须在八点以前到。"
+   ],
+   [
+    "北京南站",
+    "Běijīng Nán Zhàn",
+    "Ga Nam Bắc Kinh",
+    "我们从北京南站坐高铁。"
+   ]
+  ],
+  "gram": [
+   {
+    "t": "该……了: đến lúc phải làm gì",
+    "ex": [
+     [
+      "咱们该买去上海的票了。",
+      "Mình phải mua vé đi Thượng Hải rồi."
+     ],
+     [
+      "八点了，该上课了。",
+      "Tám giờ rồi, đến giờ học rồi."
+     ]
+    ],
+    "q": "Nói “Muộn rồi, tôi phải về nhà rồi” thế nào?",
+    "a": "很晚了，我该回家了。"
+   },
+   {
+    "t": "如果……，就……: nếu… thì…",
+    "ex": [
+     [
+      "如果你需要帮忙，就给我打电话。",
+      "Nếu bạn cần giúp thì gọi cho tôi."
+     ],
+     [
+      "如果有时间，我就去上海玩几天。",
+      "Nếu có thời gian, tôi sẽ đi Thượng Hải chơi mấy hôm."
+     ]
+    ],
+    "q": "Sửa câu: 如果下雨，就我不去了。",
+    "a": "如果下雨，我就不去了。"
+   },
+   {
+    "t": "越来越……: càng ngày càng…",
+    "ex": [
+     [
+      "前面的人越来越多。",
+      "Người phía trước càng lúc càng đông."
+     ],
+     [
+      "我越来越喜欢这个小区了。",
+      "Tôi càng ngày càng thích khu này."
+     ]
+    ],
+    "q": "Sửa câu: 天气越来越很冷。",
+    "a": "天气越来越冷。"
+   }
+  ],
+  "keys": [
+   "S + 该 + V + 了: 我该走了.",
+   "如果……，S₂ + 就……: S₂ đứng trước 就.",
+   "越来越 + Adj (không thêm 很).",
+   "后来: chỉ dùng cho việc đã xảy ra.",
+   "人迟到 · 飞机 / 火车晚点.",
+   "Thời gian + 以前: 两点以前."
+  ]
+ },
+ "loiDai": {
+  "onTap": {
+   "hopqua": [
+    {
+     "k": "dich",
+     "q": "Tôi rất hứng thú với âm nhạc Trung Quốc.",
+     "a": "我对中国音乐很感兴趣。",
+     "ap": "Wǒ duì Zhōngguó yīnyuè hěn gǎn xìngqù. (Bài 5)"
+    },
+    {
+     "k": "sua",
+     "q": "两个人楼下来了。",
+     "a": "楼下来了两个人。",
+     "ap": "Lóuxià lái le liǎng ge rén. (Bài 5)"
+    },
+    {
+     "k": "hinh",
+     "img": "content/hsk-3/media/5/ws-pashan.webp",
+     "q": "Nhìn hình, nói một câu có “……得很”.",
+     "a": "爬山累得很，但是山上漂亮得很。",
+     "ap": "Pá shān lèi de hěn. (Bài 5)"
+    },
+    {
+     "k": "datcau",
+     "q": "除了……以外",
+     "a": "除了爬山以外，我还喜欢游泳。",
+     "ap": "Tự đặt một câu với mẫu này. (Bài 4)"
+    }
+   ]
+  },
+  "kantu": [
+   {
+    "opts": [
+     "地铁",
+     "高铁",
+     "公交车",
+     "飞机"
+    ],
+    "ans": 1,
+    "fb": "高铁  gāotiě · tàu cao tốc",
+    "img": "content/hsk-3/media/6/h-gaotie.webp"
+   },
+   {
+    "opts": [
+     "路口",
+     "灯",
+     "太阳",
+     "红绿灯"
+    ],
+    "ans": 3,
+    "fb": "红绿灯  hónglǜdēng · đèn giao thông",
+    "img": "content/hsk-3/media/6/h-honglvdeng.webp"
+   },
+   {
+    "opts": [
+     "电梯",
+     "路口",
+     "检票",
+     "小区"
+    ],
+    "ans": 1,
+    "fb": "路口  lùkǒu · giao lộ, ngã ba ngã tư",
+    "img": "content/hsk-3/media/6/h-lukou.webp"
+   },
+   {
+    "opts": [
+     "手机",
+     "充电宝",
+     "相机",
+     "耳机"
+    ],
+    "ans": 3,
+    "fb": "耳机  ěrjī · tai nghe",
+    "img": "content/hsk-3/media/6/h-erji.webp"
+   },
+   {
+    "opts": [
+     "信用卡",
+     "电脑",
+     "充电宝",
+     "耳机"
+    ],
+    "ans": 2,
+    "fb": "充电宝  chōngdiànbǎo · sạc dự phòng",
+    "img": "content/hsk-3/media/6/h-chongdianbao.webp"
+   },
+   {
+    "opts": [
+     "电梯",
+     "洗衣机",
+     "冰箱",
+     "沙发"
+    ],
+    "ans": 0,
+    "fb": "电梯  diàntī · thang máy, thang cuốn",
+    "img": "content/hsk-3/media/6/h-dianti.webp"
+   },
+   {
+    "opts": [
+     "桌子",
+     "床",
+     "沙发",
+     "椅子"
+    ],
+    "ans": 2,
+    "fb": "沙发  shāfā · ghế sô pha",
+    "img": "content/hsk-3/media/6/h-shafa.webp"
+   },
+   {
+    "opts": [
+     "安静",
+     "难过",
+     "着急",
+     "小心"
+    ],
+    "ans": 0,
+    "fb": "安静  ānjìng · yên tĩnh",
+    "img": "content/hsk-3/media/6/h-anjing.webp"
+   },
+   {
+    "opts": [
+     "检查",
+     "买票",
+     "刷卡",
+     "检票"
+    ],
+    "ans": 3,
+    "fb": "检票  jiǎn piào · soát vé",
+    "img": "content/hsk-3/media/6/h-jianpiao.webp"
+   },
+   {
+    "opts": [
+     "后来",
+     "如果",
+     "以前",
+     "因为"
+    ],
+    "ans": 1,
+    "fb": "如果  rúguǒ · nếu",
+    "m": "nếu"
+   },
+   {
+    "opts": [
+     "应该",
+     "打算",
+     "选择",
+     "必须"
+    ],
+    "ans": 3,
+    "fb": "必须  bìxū · bắt buộc, phải",
+    "m": "bắt buộc, phải"
+   },
+   {
+    "opts": [
+     "分开",
+     "迟到",
+     "放假",
+     "收到"
+    ],
+    "ans": 1,
+    "fb": "迟到  chídào · đến muộn",
+    "m": "đến muộn"
+   }
+  ],
+  "qieshuiguo": [
+   {
+    "prompt": "十一点了，我＿＿睡觉了。",
+    "fruits": [
+     {
+      "t": "就",
+      "f": "dao"
+     },
+     {
+      "t": "越",
+      "f": "duahau"
+     },
+     {
+      "t": "才",
+      "f": "kiwi"
+     },
+     {
+      "t": "该",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 3,
+    "fb": "十一点了，我该睡觉了。"
+   },
+   {
+    "prompt": "如果你累了，＿＿休息一下。",
+    "fruits": [
+     {
+      "t": "还",
+      "f": "cam"
+     },
+     {
+      "t": "就",
+      "f": "dao"
+     },
+     {
+      "t": "都",
+      "f": "tao"
+     },
+     {
+      "t": "才",
+      "f": "duahau"
+     }
+    ],
+    "ans": 1,
+    "fb": "如果你累了，就休息一下。"
+   },
+   {
+    "prompt": "天气越＿＿越热了。",
+    "fruits": [
+     {
+      "t": "上",
+      "f": "dao"
+     },
+     {
+      "t": "下",
+      "f": "tao"
+     },
+     {
+      "t": "去",
+      "f": "duahau"
+     },
+     {
+      "t": "来",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 3,
+    "fb": "天气越来越热了。"
+   },
+   {
+    "prompt": "你＿＿八点以前到。",
+    "fruits": [
+     {
+      "t": "后来",
+      "f": "duahau"
+     },
+     {
+      "t": "以前",
+      "f": "cam"
+     },
+     {
+      "t": "必须",
+      "f": "kiwi"
+     },
+     {
+      "t": "越来",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 2,
+    "fb": "你必须八点以前到。"
+   },
+   {
+    "prompt": "我＿＿护照就能进站。",
+    "fruits": [
+     {
+      "t": "刷",
+      "f": "tao"
+     },
+     {
+      "t": "办",
+      "f": "duahau"
+     },
+     {
+      "t": "换",
+      "f": "kiwi"
+     },
+     {
+      "t": "搬",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 0,
+    "fb": "我刷护照就能进站。"
+   },
+   {
+    "prompt": "＿＿这儿没有高铁，现在有了。",
+    "fruits": [
+     {
+      "t": "以外",
+      "f": "kiwi"
+     },
+     {
+      "t": "如果",
+      "f": "duahau"
+     },
+     {
+      "t": "以前",
+      "f": "chuoi"
+     },
+     {
+      "t": "后来",
+      "f": "dao"
+     }
+    ],
+    "ans": 2,
+    "fb": "以前这儿没有高铁，现在有了。"
+   },
+   {
+    "prompt": "我吃＿＿饭就去锻炼。",
+    "fruits": [
+     {
+      "t": "了",
+      "f": "tao"
+     },
+     {
+      "t": "着",
+      "f": "cam"
+     },
+     {
+      "t": "的",
+      "f": "duahau"
+     },
+     {
+      "t": "得",
+      "f": "dao"
+     }
+    ],
+    "ans": 0,
+    "fb": "我吃了饭就去锻炼。(Bài 5)"
+   },
+   {
+    "prompt": "这些照片张张＿＿漂亮。",
+    "fruits": [
+     {
+      "t": "就",
+      "f": "tao"
+     },
+     {
+      "t": "才",
+      "f": "cam"
+     },
+     {
+      "t": "还",
+      "f": "kiwi"
+     },
+     {
+      "t": "都",
+      "f": "dao"
+     }
+    ],
+    "ans": 3,
+    "fb": "这些照片张张都漂亮。(Bài 5)"
+   }
+  ],
+  "guoqiao": [
+   {
+    "tiles": [
+     "八点了",
+     "你",
+     "该",
+     "起床了"
+    ],
+    "p": "Bā diǎn le nǐ gāi qǐ chuáng le.",
+    "vi": "Tám giờ rồi, con phải dậy rồi."
+   },
+   {
+    "tiles": [
+     "如果",
+     "下雨",
+     "我就",
+     "不去"
+    ],
+    "p": "Rúguǒ xià yǔ wǒ jiù bú qù.",
+    "vi": "Nếu mưa thì tôi không đi."
+   },
+   {
+    "tiles": [
+     "路上",
+     "的车",
+     "越来越",
+     "多"
+    ],
+    "p": "Lùshang de chē yuè lái yuè duō.",
+    "vi": "Xe trên đường càng lúc càng đông."
+   },
+   {
+    "tiles": [
+     "你打算",
+     "怎么",
+     "去上海"
+    ],
+    "p": "Nǐ dǎsuàn zěnme qù Shànghǎi?",
+    "vi": "Bạn định đi Thượng Hải bằng gì?"
+   },
+   {
+    "tiles": [
+     "树上",
+     "飞来了",
+     "几只鸟"
+    ],
+    "p": "Shù shang fēi lái le jǐ zhī niǎo.",
+    "vi": "Trên cây có mấy con chim bay đến. (Bài 5)"
+   }
+  ]
+ }
+}
