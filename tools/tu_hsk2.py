@@ -23,6 +23,7 @@ HSK1_OK = ['正在', '飞机', '包子', '高兴', '一点儿', '点儿', '时�
 
 def kiem(text, bai, truoc=()):
     """Trả về các từ trong text thuộc bài HSK 2 sau `bai` (hoặc từ của bài `bai` không nằm trong `truoc`)."""
+    text = text.replace('一飞', '')   # tên 王一飞
     bad = []
     t = text
     SKIP = {'好', '点'}  # 好 (bài 12: 好多…), 点 (bài 8) đứng riêng thường là nghĩa HSK 1

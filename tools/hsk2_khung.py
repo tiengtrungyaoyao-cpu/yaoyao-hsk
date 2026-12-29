@@ -1071,7 +1071,7 @@ def tam_biet(next_txt):
 def table_slide(title, label, ins, head, rows, tab='sc'):
     """bảng (vd 热身 2: điều tra), cột cuối ẩn, bấm hiện từng dòng"""
     s = base(title, tab, tabs=False); instr(s, label, ins)
-    n = len(head); ws = ([10.0, 36.0, 44.0] if not head[0] else [24.0, 28.0, 38.0])[:n]; x0 = (100 - sum(ws)) / 2; y = 27.5; rh = min(12.0, 54.0 / len(rows)); zs = 36.0 if max(tw(c, 1) for r in rows for c in r) < 5 and rh > 9 else 24.0  # cô dặn 28/12/2026: chữ trong bảng to
+    n = len(head); ws = ([10.0, 36.0, 44.0] if not head[0] else [24.0, 28.0, 38.0])[:n]; x0 = (100 - sum(ws)) / 2; y = 27.5; rh = min(12.0, 54.0 / len(rows)); zs = 36.0 if max(tw(c, 1) for r in rows for c in r) < 5 and rh > 9 else (32.0 if max(len(c) for r in rows for c in r) < 4 and rh > 7 else 24.0)  # cô dặn 28/12/2026: chữ trong bảng to
     for j, h in enumerate(head):
         s['els'].append(BOX(x0 + sum(ws[:j]), y, ws[j], 8.0, LGOLD, '#d9c08a', 0.0, lw=0.1))
         s['els'].append(T(x0 + sum(ws[:j]) + 0.6, y, ws[j] - 1.2, 8.0, [[run(h, 22.0, BROWN2, 'Calibri', b=1)]], al='ctr', wrap=False))
