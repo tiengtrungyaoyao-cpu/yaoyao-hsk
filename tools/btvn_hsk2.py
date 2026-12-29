@@ -107,7 +107,9 @@ def cat_am(key, mp3, firsts, prefix='sbt', parts=None, verbose=True):
         while j < len(segs) and (sim(segs[j][2], t) < 0.5 or (prev and sim(segs[j][2], prev) > sim(segs[j][2], t))): j += 1
         prev = t
         if j >= len(segs): raise SystemExit(f'!! không thấy câu nghe: {t}')
-        idx.append(j); j += 1
+        i0 = j
+        while i0 > (idx[-1] + 1 if idx else 0) and segs[i0][0] - segs[i0 - 1][1] < 0.8: i0 -= 1   # đầu câu bị máy nghe sai → lùi về đầu câu
+        idx.append(i0); j += 1
     heads = [k for k, s in enumerate(segs) if '部分' in s[2] or '现在开始' in s[2] or '例如' in s[2]]
     out = []
     d = C + f'media/{key}/bt/'; os.makedirs(d, exist_ok=True)

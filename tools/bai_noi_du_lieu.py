@@ -187,3 +187,11 @@ NOI['hsk-2', 'x3'] = ('我的爱好 · Sở thích của em', 'Kể về sở th
   'Buổi tối, bố mẹ mời hai anh em đi nhà hàng ăn, gọi rất nhiều món. Mình tặng anh trai một chiếc đồng hồ, hết ba trăm tệ. Tuy hơi đắt nhưng anh rất thích. Các bạn có sở thích gì? Các bạn thích môn thể thao nào? Cảm ơn mọi người!')])
 CAU_HOI['hsk-2', 'x3'] = [('他一下课就做什么？', '他一下课就去打球。'), ('哥哥篮球打得怎么样？', '哥哥打得很好。'), ('篮球场离他家远吗？', '不远，走十分钟就到了。'), ('他们打了多长时间球？', '他们打了两个小时。'), ('他送给哥哥什么礼物？', '他送给哥哥一块手表。')]
 NHOM['hsk-2', 'x3'] = [[0], [1], [2], [3]]
+
+
+# bài làm bằng tools/h2.py: lời bài nói mẫu nằm trong tools/noi_dung/<cuốn>-<bài>.py (NOI_)
+import glob as _g, os as _o, re as _r
+for _f in _g.glob(_o.path.dirname(_o.path.abspath(__file__)) + '/noi_dung/hsk-*.py'):
+    _m = _r.search(r'(hsk-\d)-(\w+)\.py$', _f); _d = {}
+    exec(open(_f).read(), _d); _n = _d.get('NOI_')
+    if _n: NOI[_m[1], _m[2]] = (_n['tieu'], _n['de'], SN, _n['doan']); CAU_HOI[_m[1], _m[2]] = _n['hoi']; NHOM[_m[1], _m[2]] = [[i] for i in range(len(_n['doan']))]; CHU_DE[_m[1], _m[2]] = _n['chu']
