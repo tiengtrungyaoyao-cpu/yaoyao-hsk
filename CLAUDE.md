@@ -274,3 +274,8 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 
 ## Luyện nói tự do (28/12/2026)
 - Trò chuyện / nhìn tranh nói: máy viết ra câu em vừa nói rồi chấm theo chính câu đó (`ngheTuDo` trong phatam.js), không ép theo câu mẫu. Chi tiết ở CLAUDE.md web Boya. Lối vào mở bài test có thêm ở đầu danh sách bài và trong ô 测 (chỉ giáo viên thấy).
+
+## File từ vựng theo chủ đề (29/12/2026, cô yêu cầu)
+- `YAOYAO_HSK1|2|3_Tu_vung_theo_chu_de.xlsx` ở máy cô (`HSK 3.0/HSK1|HSK2|HSK3`): HSK 1 522 từ (cô tự có), HSK 2 426 từ, HSK 3 760 từ; mỗi dòng: chủ đề, chữ Hán, pinyin, từ loại, nghĩa, nguồn (Sách / Sách – tên riêng / Mở rộng), bài, cấp HSK 3.0. HSK 1, 2: 15 chủ đề; HSK 3 thêm 3 chủ đề (16 Nhà cửa & đồ dùng, 17 Thiên nhiên & động vật, 18 Cảm xúc & suy nghĩ).
+- `tools/tu_hsk3.py` đã đối chiếu lại từng trang bảng từ: bổ sung 18 từ ở trang 182 bị sót (终于 周末 自行车 最近 作业…), sửa bài của 节, 了解, 聊天儿.
+- Cô muốn đưa kho từ này lên web để học viên ôn: đã gửi đề xuất thiết kế, CHỜ CÔ DUYỆT trước khi dựng.
