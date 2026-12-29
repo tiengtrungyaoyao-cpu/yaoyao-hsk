@@ -73,14 +73,17 @@ def am():
     for i, t in enumerate(TM):
         if t: c.tu(D.get('TM_AM', {}).get(i + 1, f(2 * i + 2)), f'tm{i + 1}', [(h, khoa(h)) for h in t])
     for a, b in D.get('AM_THEM', {}).items(): shutil.copy(C + b, O + f'w-{a}.mp3')
+    doc_may()
 
 def doc_may():
     """từ mở rộng chưa có âm sách: đọc máy (AM_MAY = {khoá: chữ})"""
-    import skills_audio as sa
+    tu = {x['h']: x['a'] for x in json.load(open(ROOT + 'content/tu-vung/tu.json'))['tu']}
     for a, z in D.get('AM_MAY', {}).items():
-        if not os.path.exists(O + f'w-{a}.mp3'):
-            t = json.load(open(ROOT + 'content/tu-vung/tu.json')) if os.path.exists(ROOT + 'content/tu-vung/tu.json') else {}
-            print('  cần âm máy', a, z)
+        p = O + f'w-{a}.mp3'
+        if os.path.exists(p): continue
+        if z in tu: shutil.copy(ROOT + 'content/' + tu[z], p)
+        else:
+            import tu_vung as tv; r = tv.may(z); shutil.copy(ROOT + 'content/' + r, p)
 
 # ================= ẢNH =================
 def anh():
@@ -139,7 +142,12 @@ def slide():
     def tn(*its, ct):   # trái nghĩa: (chữ, nghĩa, ảnh, khoá âm, ví dụ, nghĩa ví dụ)
         for x in its: MR.append(x[4])
         return g['trai_nghia']('Mở rộng · Từ trái nghĩa', [(h, py(h, cap=False), vi, a, k, vd, vv) for h, vi, a, k, vd, vv in its], ct)
-    g.update(mr=mr, tn=tn, V=V, GP=lambda ten, rows: g['np_'](ten, rows), DS=lambda c: g['dung_khong'](c), pyc=py)
+    g.update(mr=mr, tn=tn, V=V, GP=lambda ten, rows: (print('!! tiêu đề dài:', ten) if len(ten) > 24 else 0, g['np_'](ten, rows))[1], DS=lambda c: g['dung_khong'](c), pyc=py)
+    ps0 = g['pair_slide']
+    def ps(t, k, a, b, zh, vi):
+        if len(a) > 56 or len(b) > 62: print('!! luyện nói dài:', a, '|', b)
+        return ps0(t, k, a, b, zh, vi)
+    g['pair_slide'] = ps
     Dg = nap(g); g.update({k: v for k, v in Dg.items() if k.isupper()}); g['V'] = V
     for h in V: g['V_MEAN'][h] = V[h][2]
     P = f'Bài {BAI - 2}–{BAI - 1}' if BAI > 2 else D.get('ON_TEN', 'HSK 2')
@@ -203,10 +211,9 @@ def slide():
         out += dl(('Đọc to' if doan else 'Đọc phân vai') + f' · Bài khóa {i}')
     # luyện tập
     bank, cau = D['DIEN']; opt = 'Chọn từ thích hợp điền vào chỗ trống.'; tt = 'Bài tập tổng hợp · 综合练习'
-    dong = lambda c: 1 + c.count('|'); p = [[]]
-    for c in cau:
-        if sum(map(dong, p[-1])) + dong(c) > 6: p.append([])
-        p[-1].append(c)
+    dong = lambda c: 1 + c.count('|'); tong = sum(map(dong, cau)); p = [cau]
+    if tong > 6:   # tách hai slide cho cân
+        i = min(range(1, len(cau)), key=lambda i: abs(sum(map(dong, cau[:i])) - tong / 2)); p = [cau[:i], cau[i:]]
     n = 1
     for c in p: out.append(g['fill_multi'](tt, '选词填空', opt, bank, c, bd=n)); n += len(c)
     for f in Dg['LT1']: out += (lambda r: r if isinstance(r, list) else [r])(f())
@@ -226,6 +233,8 @@ def slide():
     out.append(g['tam_biet'](f'Tan học! Hẹn gặp lại cả lớp ở Bài {BAI + 1}' if BAI < (18 if H3 else 15) else 'Chúc mừng cả lớp học xong trọn cuốn!'))
     for z in MR:
         if wbai(z): print('!! mở rộng vượt từ:', z, wbai(z))
+    import chuan_bi_hsk2 as cb
+    cb.C = C; cb.gifs(K, {chr(int(x, 16)) for x in re.findall(r'bt-([0-9a-f]{4})\.gif', json.dumps(out)) if not os.path.exists(O + f'bt-{x}.gif')})
     g['finish'](out)
 
 # ================= json bài =================

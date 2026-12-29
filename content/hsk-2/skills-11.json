@@ -1,0 +1,1851 @@
+{
+ "lesson": "11",
+ "noPy": true,
+ "cast": {
+  "wf": {
+   "img": "content/hsk-2/media/11/av-wangyifei.webp",
+   "zh": "王一飞",
+   "vi": "Vương Nhất Phi",
+   "v": "F2"
+  },
+  "bj": {
+   "img": "content/hsk-2/media/11/av-baijiayue.webp",
+   "zh": "白家月",
+   "vi": "Bạch Gia Nguyệt",
+   "v": "F"
+  },
+  "lw": {
+   "img": "content/hsk-2/media/11/av-liwen.webp",
+   "zh": "李文",
+   "vi": "Lý Văn",
+   "v": "M"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "vi": "YAOYAO",
+   "v": "F2"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "wf",
+    "bj",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "身体",
+       "opts": [
+        "khi, lúc",
+        "khai giảng",
+        "hỏng; xấu",
+        "cơ thể, sức khỏe"
+       ],
+       "ans": 3,
+       "ex": "身体: cơ thể, sức khỏe."
+      },
+      {
+       "type": "lw",
+       "w": "经常",
+       "opts": [
+        "khi, lúc",
+        "thường xuyên",
+        "như thế, đến thế",
+        "trên đường"
+       ],
+       "ans": 1,
+       "ex": "经常: thường xuyên."
+      },
+      {
+       "type": "lw",
+       "w": "药店",
+       "opts": [
+        "thi, kiểm tra; kỳ thi",
+        "thường xuyên",
+        "con trai, cậu bé",
+        "hiệu thuốc, nhà thuốc"
+       ],
+       "ans": 3,
+       "ex": "药店: hiệu thuốc, nhà thuốc."
+      },
+      {
+       "type": "lw",
+       "w": "慢",
+       "opts": [
+        "sắp",
+        "vào",
+        "chậm",
+        "nhất"
+       ],
+       "ans": 2,
+       "ex": "慢: chậm."
+      },
+      {
+       "type": "lw",
+       "w": "路上",
+       "opts": [
+        "trên đường",
+        "vóc dáng, chiều cao",
+        "sắp",
+        "cười"
+       ],
+       "ans": 0,
+       "ex": "路上: trên đường."
+      },
+      {
+       "type": "lw",
+       "w": "疼",
+       "opts": [
+        "cửa ra vào, cổng",
+        "thi, kiểm tra; kỳ thi",
+        "đau, nhức",
+        "con trai, cậu bé"
+       ],
+       "ans": 2,
+       "ex": "疼: đau, nhức."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "药",
+       "pic": {
+        "img": "media/11/h-yao.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "药: thuốc."
+      },
+      {
+       "type": "ltf",
+       "w": "慢",
+       "pic": {
+        "img": "media/11/h-shenti.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 慢 (chậm); ảnh là 快 (mau, nhanh)."
+      },
+      {
+       "type": "ltf",
+       "w": "药店",
+       "pic": {
+        "img": "media/11/h-yaodian.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "药店: hiệu thuốc, nhà thuốc."
+      },
+      {
+       "type": "ltf",
+       "w": "进",
+       "pic": {
+        "img": "media/11/h-jin.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "进: vào."
+      },
+      {
+       "type": "ltf",
+       "w": "头",
+       "pic": {
+        "img": "media/11/ws2-2.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 头 (đầu); ảnh là 听音乐."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "外边下着雪呢。",
+         "au": "media/11/sk/ff026c4c68.mp3"
+        }
+       ],
+       "zh": "外边下着雪呢。",
+       "opts": [
+        {
+         "img": "media/11/h-lushang.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/11/h-yaodian.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/11/h-xue.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "下着雪: tuyết đang rơi.",
+       "au": "media/11/sk/ff026c4c68.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "她头疼，不能动。",
+         "au": "media/11/sk/62bee33d0d.mp3"
+        }
+       ],
+       "zh": "她头疼，不能动。",
+       "opts": [
+        {
+         "img": "media/11/h-jin.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/11/nhom-k1.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/11/nhom-k2.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "头疼: đau đầu.",
+       "au": "media/11/sk/62bee33d0d.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "她还在那儿坐着。",
+         "au": "media/11/sk/2403b21d0a.mp3"
+        }
+       ],
+       "zh": "她还在那儿坐着。",
+       "opts": [
+        {
+         "img": "media/11/mt-2.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/11/mt-4.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/11/mt-1.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "坐着: đang ngồi.",
+       "au": "media/11/sk/2403b21d0a.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "你今天怎么没来上课？",
+         "au": "media/11/sk/b9ffe61375.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "老师，我身体不舒服，去医院了。",
+         "au": "media/11/sk/0abaaaf44b.mp3"
+        }
+       ],
+       "opts": [
+        "白家月去医院了。",
+        "白家月在上课。",
+        "白家月去旅游了。"
+       ],
+       "ans": 0,
+       "ex": "身体不舒服，去医院了.",
+       "au": "media/11/sk/d014e628d32.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "你最喜欢什么运动？",
+         "au": "media/11/sk/49a1c6d669.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "我最喜欢游泳，也喜欢跑步。",
+         "au": "media/11/sk/ef0836a356.mp3"
+        }
+       ],
+       "opts": [
+        "她最喜欢跑步。",
+        "她不喜欢运动。",
+        "她最喜欢游泳。"
+       ],
+       "ans": 2,
+       "ex": "我最喜欢游泳.",
+       "au": "media/11/sk/dc237f787e9.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "你看，门口坐着的那个人是谁？",
+         "au": "media/11/sk/3360bde747.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "穿白色衣服的吗？是我弟弟。",
+         "au": "media/11/sk/628f4b280f.mp3"
+        }
+       ],
+       "opts": [
+        "他弟弟在家。",
+        "他弟弟穿着黑色的衣服。",
+        "他弟弟穿着白色的衣服。"
+       ],
+       "ans": 2,
+       "ex": "穿白色衣服的 → 是我弟弟.",
+       "au": "media/11/sk/da0de01112f.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "路上车太多了，我开慢点儿。",
+         "au": "media/11/sk/b8f974f9ad.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "没问题，我们还有时间。",
+         "au": "media/11/sk/ff3847fad7.mp3"
+        }
+       ],
+       "opts": [
+        "他们没有时间了。",
+        "路上有很多车。",
+        "她开得很快。"
+       ],
+       "ans": 1,
+       "ex": "路上车太多了.",
+       "au": "media/11/sk/d3f631ee85f.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "药",
+        "着",
+        "最",
+        "药店",
+        "疼"
+       ],
+       "tts": [
+        {
+         "s": "lw",
+         "t": "家月，你的头还疼吗？",
+         "gap": "疼",
+         "au": "media/11/sk/115b3eecc7.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "不那么疼了，我吃了药。",
+         "gap": "药",
+         "au": "media/11/sk/46f2d28747.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "你是在哪儿买的？",
+         "au": "media/11/sk/6987b173b2.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "在学校旁边的药店买的。",
+         "gap": "药店",
+         "au": "media/11/sk/6f53b3ecdf.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "你别出去了，外边下着雨呢。",
+         "gap": "着",
+         "au": "media/11/sk/e4fa9fe3cd.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "好，我在家休息。你最喜欢喝茶，我去给你拿一杯。",
+         "gap": "最",
+         "au": "media/11/sk/1824014ddf.mp3"
+        }
+       ],
+       "ex": {
+        "疼": "đau, nhức",
+        "药": "thuốc",
+        "药店": "hiệu thuốc, nhà thuốc",
+        "着": "đang… (tiếp diễn)",
+        "最": "nhất"
+       },
+       "au": "media/11/sk/d94138384ce.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "wf",
+    "bj",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "我头疼，不太舒服。",
+       "vi": "Em đau đầu, không được khỏe lắm.",
+       "au": "media/11/k1-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我想休息一下，现在不能动，一动就疼。",
+       "vi": "Em muốn nghỉ một lát, bây giờ không cử động được, cứ cử động là đau.",
+       "au": "media/11/k1-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "那你在这儿坐着，我去开车，一会儿送你去医院。",
+       "vi": "Vậy em cứ ngồi đây, cô đi lấy xe, lát nữa đưa em đến bệnh viện.",
+       "au": "media/11/k1-5.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "现在路上车多，还下着雪，我开慢一点儿。",
+       "vi": "Giờ trên đường nhiều xe, tuyết còn đang rơi, cô lái chậm một chút.",
+       "au": "media/11/k2-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "喂，李文，王老师开着车呢，你找她有事吗？",
+       "vi": "A lô, Lý Văn, cô Vương đang lái xe, bạn tìm cô có việc gì không?",
+       "au": "media/11/k2-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "吃点儿吧，身体不舒服时更要好好吃饭。",
+       "vi": "Ăn chút đi, lúc không khỏe càng phải ăn uống đầy đủ.",
+       "au": "media/11/k3-6.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "你最喜欢吃中国菜，我做几个中国菜吧。",
+       "vi": "Em thích ăn món Trung Quốc nhất, cô nấu mấy món Trung Quốc nhé.",
+       "au": "media/11/k3-8.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình.",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "你最喜欢吃什么菜？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你最喜欢吃什么菜？",
+         "au": "media/11/sk/e84da32fe0.mp3"
+        }
+       ],
+       "model": "我最喜欢吃中国菜。",
+       "prefix": [
+        "我最喜欢",
+        "最喜欢",
+        "喜欢吃"
+       ],
+       "acc": [
+        "我最喜欢吃中国菜",
+        "我最喜欢",
+        "最喜欢"
+       ],
+       "ex": "我最喜欢吃……。",
+       "au": "media/11/sk/e84da32fe0.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你今天穿着什么颜色的衣服？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你今天穿着什么颜色的衣服？",
+         "au": "media/11/sk/5c3b339056.mp3"
+        }
+       ],
+       "model": "我今天穿着白色的衣服。",
+       "prefix": [
+        "我今天穿着",
+        "我穿着",
+        "穿着",
+        "白色",
+        "黑色",
+        "红色"
+       ],
+       "acc": [
+        "我今天穿着白色的衣服",
+        "我今天穿着",
+        "我穿着"
+       ],
+       "ex": "我穿着……色的衣服。",
+       "au": "media/11/sk/5c3b339056.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你经常运动吗？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你经常运动吗？",
+         "au": "media/11/sk/91ae579bb2.mp3"
+        }
+       ],
+       "model": "我经常运动，每天跑步。",
+       "prefix": [
+        "我经常",
+        "经常",
+        "不经常",
+        "我不",
+        "有时"
+       ],
+       "acc": [
+        "我经常运动",
+        "我经常",
+        "经常"
+       ],
+       "ex": "经常 / 不经常……。",
+       "au": "media/11/sk/91ae579bb2.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你头疼时做什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你头疼时做什么？",
+         "au": "media/11/sk/26764388d1.mp3"
+        }
+       ],
+       "model": "我头疼时就在家休息。",
+       "prefix": [
+        "我头疼时",
+        "吃药",
+        "休息",
+        "睡觉",
+        "去医院",
+        "我"
+       ],
+       "acc": [
+        "我头疼时就在家休息",
+        "我头疼时",
+        "吃药"
+       ],
+       "ex": "我头疼时就……。",
+       "au": "media/11/sk/26764388d1.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "在你们家，谁最高？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "在你们家，谁最高？",
+         "au": "media/11/sk/1a50d624a9.mp3"
+        }
+       ],
+       "model": "在我们家，爸爸最高。",
+       "prefix": [
+        "在我们家",
+        "爸爸",
+        "哥哥",
+        "我最高",
+        "弟弟",
+        "妈妈"
+       ],
+       "acc": [
+        "在我们家",
+        "在我们家",
+        "爸爸"
+       ],
+       "ex": "在我们家，……最高。",
+       "au": "media/11/sk/1a50d624a9.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/11/nhom-k1.webp",
+        "alt": ""
+       },
+       "model": "她头很疼。",
+       "keys": [
+        [
+         "头",
+         "不舒服"
+        ],
+        [
+         "疼",
+         "不舒服"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "她头很疼。",
+         "au": "media/11/sk/e7add71b1a.mp3"
+        }
+       ],
+       "au": "media/11/sk/e7add71b1a.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/11/ws2-3.webp",
+        "alt": ""
+       },
+       "model": "门开着呢。",
+       "keys": [
+        [
+         "门"
+        ],
+        [
+         "开"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "门开着呢。",
+         "au": "media/11/sk/091ad8109d.mp3"
+        }
+       ],
+       "au": "media/11/sk/091ad8109d.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "bj"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "着",
+        "累",
+        "那",
+        "远"
+       ],
+       "ans": 0,
+       "ex": "zhe = 着.",
+       "q": "Chữ Hán của: zhe"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "快",
+        "万",
+        "动",
+        "就"
+       ],
+       "ans": 2,
+       "ex": "dòng = 动.",
+       "q": "Chữ Hán của: dòng"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "网上",
+        "经常",
+        "过去",
+        "商场"
+       ],
+       "ans": 1,
+       "ex": "jīngcháng = 经常.",
+       "q": "Chữ Hán của: jīngcháng"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "送",
+        "洗",
+        "别",
+        "时"
+       ],
+       "ans": 3,
+       "ex": "shí = 时.",
+       "q": "Chữ Hán của: shí"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "lǔshang",
+        "lùshang",
+        "lúshang",
+        "lūshang"
+       ],
+       "ans": 1,
+       "ex": "路上: lùshang.",
+       "q": "Phiên âm của 路上",
+       "zh": "路上",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "yàodiān",
+        "yáodián",
+        "yàodián",
+        "yàodiàn"
+       ],
+       "ans": 3,
+       "ex": "药店: yàodiàn.",
+       "q": "Phiên âm của 药店",
+       "zh": "药店",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "jín",
+        "jǐn",
+        "jìn",
+        "jīn"
+       ],
+       "ans": 2,
+       "ex": "进: jìn.",
+       "q": "Phiên âm của 进",
+       "zh": "进",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Nghe mẫu rồi tự đọc từng câu; bật nghĩa khi cần.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "我生病了",
+       "lines": [
+        {
+         "s": "bj",
+         "t": "这周我身体不太好，经常头疼。",
+         "vi": "Tuần này mình không được khỏe, hay đau đầu.",
+         "au": "media/11/sk/34174c2c60.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "昨天上课时，我的头一动就疼。",
+         "vi": "Hôm qua lúc học, đầu mình cứ cử động là đau.",
+         "au": "media/11/sk/a317cefaab.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "下课后，我去药店买了一些药。",
+         "vi": "Tan học, mình đến hiệu thuốc mua ít thuốc.",
+         "au": "media/11/sk/2933ee5644.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "药店里有很多人，我等了二十分钟。",
+         "vi": "Hiệu thuốc rất đông người, mình đợi hai mươi phút.",
+         "au": "media/11/sk/25e2316a6e.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "回家的路上下着大雨，车都开得很慢。",
+         "vi": "Trên đường về trời mưa to, xe đều chạy rất chậm.",
+         "au": "media/11/sk/da5a2b26df.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "到家时，朋友在门口坐着，手里拿着我最喜欢吃的蛋糕！",
+         "vi": "Lúc về đến nhà, bạn mình đang ngồi ở cửa, tay cầm chiếc bánh kem mình thích nhất!",
+         "au": "media/11/sk/75ae3718b4.mp3"
+        }
+       ],
+       "au": "media/11/sk/d870d4a62bb.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "她昨天没去上课。",
+       "ans": false,
+       "ex": "昨天上课时，我的头一动就疼."
+      },
+      {
+       "type": "rtf",
+       "zh": "药店里人很多。",
+       "ans": true,
+       "ex": "药店里有很多人."
+      },
+      {
+       "type": "rtf",
+       "zh": "昨天下雨了。",
+       "ans": true,
+       "ex": "回家的路上下着大雨."
+      },
+      {
+       "type": "rtf",
+       "zh": "朋友给她买了药。",
+       "ans": false,
+       "ex": "她自己去药店买药; 朋友拿着蛋糕."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc đoạn văn, trả lời câu hỏi (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "她在药店等了多长时间？",
+       "model": "她等了二十分钟。",
+       "keys": [
+        [
+         "二十分钟",
+         "20分钟"
+        ]
+       ],
+       "ex": "她等了二十分钟。"
+      },
+      {
+       "type": "rq",
+       "zh": "路上的车开得怎么样？",
+       "model": "车都开得很慢。",
+       "keys": [
+        [
+         "慢"
+        ]
+       ],
+       "ex": "车都开得很慢。"
+      },
+      {
+       "type": "rq",
+       "zh": "朋友手里拿着什么？",
+       "model": "朋友手里拿着蛋糕。",
+       "keys": [
+        [
+         "蛋糕"
+        ]
+       ],
+       "ex": "朋友手里拿着蛋糕。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你哪儿不舒服？",
+         "我头疼。"
+        ],
+        [
+         "谁跑得最快？",
+         "我哥哥跑得最快。"
+        ],
+        [
+         "你怎么还不来？",
+         "我在路上呢，车太多了。"
+        ],
+        [
+         "外边天气怎么样？",
+         "下着雨呢，别出去了。"
+        ]
+       ],
+       "ex": "哪儿不舒服 → 头疼; 谁最快 → 哥哥; 怎么还不来 → 在路上; 天气 → 下着雨."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "头",
+       "vi": "đầu"
+      },
+      {
+       "type": "stroke",
+       "ch": "疼",
+       "vi": "đau"
+      },
+      {
+       "type": "stroke",
+       "ch": "着",
+       "vi": "đang"
+      },
+      {
+       "type": "stroke",
+       "ch": "慢",
+       "vi": "chậm"
+      },
+      {
+       "type": "stroke",
+       "ch": "药",
+       "vi": "thuốc"
+      },
+      {
+       "type": "stroke",
+       "ch": "最",
+       "vi": "nhất"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "大雪",
+        "下着",
+        "外边"
+       ],
+       "ans": "外边下着大雪",
+       "ex": "Trật tự đúng: 外边下着大雪。",
+       "as": "外边下着大雪。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "她",
+        "穿着",
+        "裤子",
+        "白色的"
+       ],
+       "ans": "她穿着白色的裤子",
+       "ex": "Trật tự đúng: 她穿着白色的裤子。",
+       "as": "她穿着白色的裤子。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "在我们家",
+        "最高",
+        "爸爸"
+       ],
+       "ans": "在我们家爸爸最高",
+       "ex": "Trật tự đúng: 在我们家爸爸最高。",
+       "as": "在我们家爸爸最高。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "开",
+        "你",
+        "一点儿",
+        "慢"
+       ],
+       "ans": "你慢一点儿开",
+       "ex": "Trật tự đúng: 你慢一点儿开。",
+       "as": "你慢一点儿开。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "这几天",
+        "他",
+        "头疼",
+        "经常"
+       ],
+       "ans": "他这几天经常头疼",
+       "ex": "Trật tự đúng: 他这几天经常头疼。",
+       "as": "他这几天经常头疼。",
+       "alt": [
+        "这几天|他|经常|头疼"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Bên ngoài trời đang mưa.",
+       "model": "外边下着雨。",
+       "keys": [
+        [
+         "外"
+        ],
+        [
+         "下着"
+        ],
+        [
+         "雨"
+        ]
+       ],
+       "ex": "Câu mẫu: 外边下着雨。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi thích ăn cá nhất.",
+       "model": "我最喜欢吃鱼。",
+       "keys": [
+        [
+         "最"
+        ],
+        [
+         "喜欢",
+         "爱"
+        ],
+        [
+         "鱼"
+        ]
+       ],
+       "ex": "最 + 喜欢 (không thêm 很)",
+       "forbid": [
+        "很"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi đau đầu, muốn nghỉ một lát.",
+       "model": "我头疼，想休息一下。",
+       "keys": [
+        [
+         "头"
+        ],
+        [
+         "疼"
+        ],
+        [
+         "休息"
+        ]
+       ],
+       "ex": "Câu mẫu: 我头疼，想休息一下。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Cô ấy cầm một cốc cà phê.",
+       "model": "她拿着一杯咖啡。",
+       "keys": [
+        [
+         "拿着"
+        ],
+        [
+         "咖啡"
+        ]
+       ],
+       "ex": "Câu mẫu: 她拿着一杯咖啡。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn tranh, viết câu",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “着”.",
+       "model": "门开着。",
+       "keys": [
+        [
+         "开着"
+        ]
+       ],
+       "ex": "Câu mẫu: 门开着。",
+       "pic": {
+        "img": "media/11/ws2-3.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “最”.",
+       "model": "他的个子最高。",
+       "keys": [
+        [
+         "最"
+        ],
+        [
+         "高"
+        ]
+       ],
+       "ex": "Câu mẫu: 他的个子最高。",
+       "pic": {
+        "img": "media/11/h-zui.webp",
+        "alt": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
+  "on-co": {
+   "cast": [
+    "wf",
+    "bj",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ôn Bài 9–10: nghe từ, chọn nghĩa",
+     "k": "Từ vựng Bài 9–10",
+     "go": "Cẩm Nang Bài 9–10",
+     "items": [
+      {
+       "type": "lw",
+       "w": "考试",
+       "opts": [
+        "thi, kiểm tra; kỳ thi",
+        "từ",
+        "cơ thể, sức khỏe",
+        "đi bộ"
+       ],
+       "ans": 0,
+       "ex": "考试: thi, kiểm tra; kỳ thi.",
+       "au": "media/10/w-kaoshi.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "笑",
+       "opts": [
+        "giúp, giúp đỡ",
+        "thuốc",
+        "cười",
+        "vóc dáng, chiều cao"
+       ],
+       "ans": 2,
+       "ex": "笑: cười.",
+       "au": "media/10/w-xiao.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "后面",
+       "opts": [
+        "phía sau, đằng sau",
+        "cách, cách xa",
+        "cửa",
+        "vào"
+       ],
+       "ans": 0,
+       "ex": "后面: phía sau, đằng sau.",
+       "au": "media/10/w-houmian.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "个子",
+       "opts": [
+        "chậm",
+        "bên cạnh",
+        "cà phê",
+        "vóc dáng, chiều cao"
+       ],
+       "ans": 3,
+       "ex": "个子: vóc dáng, chiều cao.",
+       "au": "media/9/w-gezi.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "错",
+       "opts": [
+        "vở, tập ghi chép",
+        "sai, nhầm",
+        "hiệu thuốc, nhà thuốc",
+        "khi, lúc"
+       ],
+       "ans": 1,
+       "ex": "错: sai, nhầm.",
+       "au": "media/10/w-cuo.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ôn ngữ pháp các bài trước",
+     "k": "Ngữ pháp bài cũ",
+     "go": "Cẩm Nang các bài trước",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "但是",
+        "还是",
+        "虽然"
+       ],
+       "ans": 1,
+       "ex": "Bài 10: A 还是 B？",
+       "zh": "你今天去＿＿明天去？"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "经常",
+        "就要",
+        "快要"
+       ],
+       "ans": 1,
+       "ex": "Bài 10: thời gian + 就要……了.",
+       "zh": "他明天＿＿回国了。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "离",
+        "从",
+        "比"
+       ],
+       "ans": 0,
+       "ex": "Bài 9: A 离 B 很近.",
+       "zh": "我家＿＿学校很近。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "得",
+        "着",
+        "了"
+       ],
+       "ans": 2,
+       "ex": "Bài 9: V + 了 + thời lượng.",
+       "zh": "他跑步跑＿＿两个小时。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ôn Bài 11: ngữ pháp",
+     "k": "Ngữ pháp Bài 11",
+     "go": "Cẩm Nang Bài 11",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "过",
+        "得",
+        "着"
+       ],
+       "ans": 2,
+       "ex": "没 + V + 着.",
+       "zh": "门没开＿＿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "很",
+        "最",
+        "更"
+       ],
+       "ans": 1,
+       "ex": "最好的朋友: bạn thân nhất.",
+       "zh": "他是我＿＿好的朋友。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "她拿着手机。",
+        "她拿手机着。",
+        "她着拿手机。"
+       ],
+       "ans": 0,
+       "ex": "V + 着 + tân ngữ.",
+       "q": "Câu nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "他跑得最快。",
+        "他最跑得快。",
+        "他跑得最很快。"
+       ],
+       "ans": 0,
+       "ex": "V + 得 + 最 + tính từ.",
+       "q": "Câu nào đúng?"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối bài cũ với bài mới",
+     "k": "Hỏi – đáp",
+     "go": "Giảng Đường Bài 11",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你怎么没去考试？",
+         "我头疼，去医院了。"
+        ],
+        [
+         "你坐车还是走路去？",
+         "走路去，药店离这儿不远。"
+        ],
+        [
+         "那个穿着红衣服的人是谁？",
+         "是我姐姐。"
+        ],
+        [
+         "电影快要开始了，你到哪儿了？",
+         "我在路上呢。"
+        ]
+       ],
+       "ex": "没去考试 → 头疼; 坐车还是走路 → 走路; 穿着红衣服 → 姐姐; 到哪儿了 → 在路上."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "他",
+        "没",
+        "昨天",
+        "考试"
+       ],
+       "ans": "他昨天没考试",
+       "ex": "Trật tự đúng: 他昨天没考试。",
+       "as": "他昨天没考试。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "我家",
+        "离",
+        "药店",
+        "不远"
+       ],
+       "ans": "药店离我家不远",
+       "ex": "Trật tự đúng: 药店离我家不远。",
+       "as": "药店离我家不远。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "还是咖啡",
+        "最喜欢",
+        "喝茶",
+        "你"
+       ],
+       "ans": "你最喜欢喝茶还是咖啡",
+       "ex": "Trật tự đúng: 你最喜欢喝茶还是咖啡？",
+       "as": "你最喜欢喝茶还是咖啡？"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "就要",
+        "了",
+        "外边",
+        "下雪"
+       ],
+       "ans": "外边就要下雪了",
+       "ex": "Trật tự đúng: 外边就要下雪了。",
+       "as": "外边就要下雪了。"
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "wf",
+    "bj",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "疼",
+       "pic": {
+        "img": "media/11/h-teng.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "疼: đau, nhức."
+      },
+      {
+       "type": "ltf",
+       "w": "路上",
+       "pic": {
+        "img": "media/11/h-yaodian.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 路上 (trên đường); ảnh là 药店 (hiệu thuốc, nhà thuốc)."
+      },
+      {
+       "type": "ltf",
+       "w": "慢",
+       "pic": {
+        "img": "media/11/h-man.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "慢: chậm."
+      },
+      {
+       "type": "ltf",
+       "w": "药",
+       "pic": {
+        "img": "media/11/h-shi.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 药 (thuốc); ảnh là 手表 (đồng hồ đeo tay)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "他进来了。",
+         "au": "media/11/sk/8844a66294.mp3"
+        }
+       ],
+       "zh": "他进来了。",
+       "opts": [
+        {
+         "img": "media/11/h-tou.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/11/h-yao.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/11/h-jin.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "进来: đi vào.",
+       "au": "media/11/sk/8844a66294.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "药店里的药真多啊！",
+         "au": "media/11/sk/be59107f83.mp3"
+        }
+       ],
+       "zh": "药店里的药真多啊！",
+       "opts": [
+        {
+         "img": "media/11/h-man.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/11/h-yaodian.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/11/h-dong.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "药店: hiệu thuốc.",
+       "au": "media/11/sk/be59107f83.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "两个朋友坐着说话呢。",
+         "au": "media/11/sk/53744451db.mp3"
+        }
+       ],
+       "zh": "两个朋友坐着说话呢。",
+       "opts": [
+        {
+         "img": "media/11/nhom-k4.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/11/nhom-k3.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/11/nhom-k2.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "坐着说话: ngồi nói chuyện.",
+       "au": "media/11/sk/53744451db.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu hỏi, chọn câu trả lời",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "不那么疼了。",
+        "我没有药。",
+        "他很高。"
+       ],
+       "ans": 0,
+       "ex": "还疼吗 → 不那么疼了。",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "你头还疼吗？",
+         "au": "media/11/sk/bd8255a0f6.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/11/sk/bd8255a0f6.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "裤子。",
+        "两件。",
+        "红色。"
+       ],
+       "ans": 2,
+       "ex": "什么颜色 → 红色。",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "你最喜欢什么颜色？",
+         "au": "media/11/sk/cc0724c84b.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/11/sk/cc0724c84b.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "他进去了。",
+        "在教室。",
+        "开着呢。"
+       ],
+       "ans": 2,
+       "ex": "开着没有 → 开着呢。",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "教室的门开着没有？",
+         "au": "media/11/sk/e181a23a69.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/11/sk/e181a23a69.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "在药店买的。",
+        "一天吃三次。",
+        "很便宜。"
+       ],
+       "ans": 1,
+       "ex": "怎么吃 → 一天吃三次。",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "这个药怎么吃？",
+         "au": "media/11/sk/0b3f2ea0e0.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/11/sk/0b3f2ea0e0.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "药",
+        "词",
+        "水果"
+       ],
+       "ans": 0,
+       "ex": "药: thuốc.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/11/h-yao.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "慢",
+        "高",
+        "快"
+       ],
+       "ans": 0,
+       "ex": "慢: chậm.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/11/h-man.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "酒店",
+        "书店",
+        "药店"
+       ],
+       "ans": 2,
+       "ex": "药店: hiệu thuốc, nhà thuốc.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/11/h-yaodian.webp",
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "时间",
+        "身体",
+        "路上"
+       ],
+       "ans": 1,
+       "ex": "他身体很好，每天都运动。",
+       "zh": "他＿＿很好，每天都运动。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "最",
+        "时",
+        "着"
+       ],
+       "ans": 1,
+       "ex": "吃饭时别看电视。",
+       "zh": "吃饭＿＿别看电视。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "经常",
+        "最",
+        "就要"
+       ],
+       "ans": 0,
+       "ex": "我经常去那儿买水果。",
+       "zh": "我＿＿去那儿买水果。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "疼",
+        "动",
+        "进"
+       ],
+       "ans": 2,
+       "ex": "你快进来吧，外边太冷了。",
+       "zh": "你快＿＿来吧，外边太冷了。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "快请进！",
+         "谢谢，你身体怎么样了？"
+        ],
+        [
+         "医生，我手疼。",
+         "你动一动，我看看。"
+        ],
+        [
+         "这家饭馆什么菜最好吃？",
+         "烤鸭最好吃。"
+        ],
+        [
+         "爸爸在做什么？",
+         "开着车呢，你别给他打电话。"
+        ]
+       ],
+       "ex": "请进 → 谢谢; 手疼 → 动一动; 什么菜最好吃 → 烤鸭; 爸爸 → 开着车呢."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "note": "Sắp xếp thẻ thành câu; gõ chữ Hán.",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "一本书",
+        "拿着",
+        "他",
+        "手里"
+       ],
+       "ans": "他手里拿着一本书",
+       "ex": "Trật tự đúng: 他手里拿着一本书。",
+       "as": "他手里拿着一本书。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "说得",
+        "汉语",
+        "谁",
+        "最好"
+       ],
+       "ans": "谁汉语说得最好",
+       "ex": "Trật tự đúng: 谁汉语说得最好？",
+       "as": "谁汉语说得最好？"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Trên đường nhiều xe, bạn lái chậm một chút.",
+       "model": "路上车多，你开慢一点儿。",
+       "keys": [
+        [
+         "路上"
+        ],
+        [
+         "车"
+        ],
+        [
+         "慢"
+        ]
+       ],
+       "ex": "Câu mẫu: 路上车多，你开慢一点儿。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Cửa đang mở.",
+       "model": "门开着。",
+       "keys": [
+        [
+         "门"
+        ],
+        [
+         "开着"
+        ]
+       ],
+       "ex": "Câu mẫu: 门开着。"
+      },
+      {
+       "type": "rq",
+       "zh": "你最喜欢做什么运动？为什么？",
+       "model": "我最喜欢跑步，因为跑步对身体好。",
+       "keys": [
+        [
+         "最喜欢",
+         "喜欢"
+        ]
+       ],
+       "ex": "Trả lời theo ý em: 我最喜欢……，因为……。"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
