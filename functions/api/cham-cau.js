@@ -26,6 +26,6 @@ export async function onRequestPost({request,env,waitUntil}){
  let b;try{b=await request.json()}catch(e){return tra({loi:'du-lieu'},400)}
  const tu=String(b.tu||'').slice(0,20),nghia=String(b.nghia||'').slice(0,80),cau=String(b.cau||'').trim();
  if(!han(tu)||han(cau).length<2||cau.length>60)return tra({loi:'du-lieu'},400);
- const kho=caches.default,k=new Request(`https://dem.local/${id}/${new Date().toISOString().slice(0,10)}`),c=await kho.match(k),n=c?+(await c.text()):0;if(n>=MOI_NGAY)return tra({loi:'het-luot'},429);
- waitUntil(kho.put(k,new Response(String(n+1),{headers:{'cache-control':'max-age=86400'}})));
+ const kho=caches.default,k=new Request(`https://dem.local/${id}/${new Date().toISOString().slice(0,10)}`),c=await kho.match(k).catch(()=>null),n=c?+(await c.text()):0;if(n>=MOI_NGAY)return tra({loi:'het-luot'},429);
+ waitUntil(kho.put(k,new Response(String(n+1),{headers:{'cache-control':'max-age=86400'}})).catch(()=>{}));
  const o=await cham(env,{tu,nghia,cau});return o?tra(o):tra({loi:'ban'},502)}
