@@ -73,6 +73,7 @@ def am():
     for i, bk in enumerate(D['BK']): c.thoai(f(2 * i + 1), f'k{i + 1}', [x[1] if len(x) == 3 else x[0] for x in (l for l in bk['loi'])]) if bk.get('am', True) else None
     for i, t in enumerate(TM):
         if t: c.tu(D.get('TM_AM', {}).get(i + 1, f(2 * i + 2)), f'tm{i + 1}', [(h, khoa(h)) for h in t])
+    for a, (ng, t0, t1) in D.get('CAT_TAY', {}).items(): cb.cut(K, f'{c.src}/{ng}.mp3', t0, t1, a, 0.1)   # cắt tay câu máy tách nhầm
     for a, b in D.get('AM_THEM', {}).items(): shutil.copy(C + b, O + f'w-{a}.mp3')
     doc_may()
 
@@ -181,7 +182,9 @@ def slide():
     for h in on: g['V_MEAN'][h] = cu[h][1]; g['LEX'][h] = cu[h][0]
     def tron(xs): r = list(xs); rnd.shuffle(r); return r if r != list(xs) else r[::-1]
     out.append(g['noi_tu'](f'Ôn tập · 复习 {P} · Nối từ', [(cu[h][0], h) for h in on], tron([cu[h][1] for h in on]), tab='sc'))
-    for i, (q, a) in enumerate(D['HOIDAP']): out.append(g['review_qa'](q, a, (('hong', 'mac')[i % 2], 'yaoyao')))
+    for i, (q, a) in enumerate(D['HOIDAP']):
+        if len(q) > 15: print('!! câu hỏi ôn tập dài:', q)
+        out.append(g['review_qa'](q, a, (('hong', 'mac')[i % 2], 'yaoyao')))
     ws = D['GUESS']   # [(chữ, ảnh)] theo thứ tự hình
     ds = tron([w for w, _ in ws]); out.append(g['guess']([(w, py(w, cap=False)) for w in ds], [(ds.index(w), M + a) for w, a in ws]))
     if D.get('KD2'): out += Dg['KD2']()

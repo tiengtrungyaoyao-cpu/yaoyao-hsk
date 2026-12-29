@@ -1,0 +1,782 @@
+{
+ "lesson": "3",
+ "title": "这个小区挺好的 · Khu nhà này khá tốt",
+ "giangDuong": {
+  "source": "《新HSK教程3》第3课.pptx",
+  "slides": "slides-3.json"
+ },
+ "vocab": [
+  {
+   "h": "初中",
+   "p": "chūzhōng",
+   "m": "trung học cơ sở (cấp 2)",
+   "a": "media/3/w-chuzhong.mp3"
+  },
+  {
+   "h": "咱们",
+   "p": "zánmen",
+   "m": "chúng ta, chúng mình",
+   "a": "media/3/w-zanmen.mp3"
+  },
+  {
+   "h": "换",
+   "p": "huàn",
+   "m": "đổi, thay",
+   "a": "media/3/w-huan.mp3"
+  },
+  {
+   "h": "房子",
+   "p": "fángzi",
+   "m": "nhà, căn hộ",
+   "a": "media/3/w-fangzi.mp3"
+  },
+  {
+   "h": "小区",
+   "p": "xiǎoqū",
+   "m": "khu nhà ở, khu dân cư",
+   "a": "media/3/w-xiaoqu.mp3"
+  },
+  {
+   "h": "环境",
+   "p": "huánjìng",
+   "m": "môi trường, cảnh quan",
+   "a": "media/3/w-huanjing.mp3"
+  },
+  {
+   "h": "挺",
+   "p": "tǐng",
+   "m": "khá, rất",
+   "a": "media/3/w-ting.mp3"
+  },
+  {
+   "h": "空调",
+   "p": "kōngtiáo",
+   "m": "điều hòa",
+   "a": "media/3/w-kongtiao.mp3"
+  },
+  {
+   "h": "洗衣机",
+   "p": "xǐyījī",
+   "m": "máy giặt",
+   "a": "media/3/w-xiyiji.mp3"
+  },
+  {
+   "h": "层",
+   "p": "céng",
+   "m": "tầng, lớp",
+   "a": "media/3/w-ceng.mp3"
+  },
+  {
+   "h": "花园",
+   "p": "huāyuán",
+   "m": "vườn hoa",
+   "a": "media/3/w-huayuan.mp3"
+  },
+  {
+   "h": "灯",
+   "p": "dēng",
+   "m": "đèn",
+   "a": "media/3/w-deng.mp3"
+  },
+  {
+   "h": "关",
+   "p": "guān",
+   "m": "tắt, đóng",
+   "a": "media/3/w-guan.mp3"
+  },
+  {
+   "h": "冰箱",
+   "p": "bīngxiāng",
+   "m": "tủ lạnh",
+   "a": "media/3/w-bingxiang.mp3"
+  },
+  {
+   "h": "卫生间",
+   "p": "wèishēngjiān",
+   "m": "nhà vệ sinh, phòng tắm",
+   "a": "media/3/w-weishengjian.mp3"
+  },
+  {
+   "h": "打扫",
+   "p": "dǎsǎo",
+   "m": "quét dọn",
+   "a": "media/3/w-dasao.mp3"
+  },
+  {
+   "h": "搬家",
+   "p": "bān jiā",
+   "m": "chuyển nhà",
+   "a": "media/3/w-banjia.mp3"
+  },
+  {
+   "h": "办",
+   "p": "bàn",
+   "m": "làm (thủ tục, việc)",
+   "a": "media/3/w-ban.mp3"
+  },
+  {
+   "h": "信用卡",
+   "p": "xìnyòngkǎ",
+   "m": "thẻ tín dụng",
+   "a": "media/3/w-xinyongka.mp3"
+  },
+  {
+   "h": "还",
+   "p": "huán",
+   "m": "trả lại",
+   "a": "media/3/w-huan2.mp3"
+  },
+  {
+   "h": "听说",
+   "p": "tīngshuō",
+   "m": "nghe nói",
+   "a": "media/3/w-tingshuo.mp3"
+  },
+  {
+   "h": "银行",
+   "p": "yínháng",
+   "m": "ngân hàng",
+   "a": "media/3/w-yinhang.mp3"
+  },
+  {
+   "h": "才",
+   "p": "cái",
+   "m": "mới (muộn, chậm)",
+   "a": "media/3/w-cai.mp3"
+  },
+  {
+   "h": "纸",
+   "p": "zhǐ",
+   "m": "giấy",
+   "a": "media/3/w-zhi.mp3"
+  },
+  {
+   "h": "搬",
+   "p": "bān",
+   "m": "bê, chuyển",
+   "a": "media/3/w-ban1.mp3"
+  },
+  {
+   "h": "需要",
+   "p": "xūyào",
+   "m": "cần; nhu cầu",
+   "a": "media/3/w-xuyao.mp3"
+  }
+ ],
+ "camNang": {
+  "vocab": [
+   [
+    "初中",
+    "chūzhōng",
+    "trung học cơ sở (cấp 2)",
+    "我哥哥在上初中。"
+   ],
+   [
+    "咱们",
+    "zánmen",
+    "chúng ta, chúng mình",
+    "咱们一起去学校吧！"
+   ],
+   [
+    "换",
+    "huàn",
+    "đổi, thay",
+    "这个书包太小了，我想换一个。"
+   ],
+   [
+    "房子",
+    "fángzi",
+    "nhà, căn hộ",
+    "我想换一个大房子。"
+   ],
+   [
+    "小区",
+    "xiǎoqū",
+    "khu nhà ở, khu dân cư",
+    "我住在这个小区里。"
+   ],
+   [
+    "环境",
+    "huánjìng",
+    "môi trường, cảnh quan",
+    "这个酒店的环境不错。"
+   ],
+   [
+    "挺",
+    "tǐng",
+    "khá, rất",
+    "这个房子挺大的，我很喜欢。"
+   ],
+   [
+    "空调",
+    "kōngtiáo",
+    "điều hòa",
+    "今天这么冷，别开空调了。"
+   ],
+   [
+    "洗衣机",
+    "xǐyījī",
+    "máy giặt",
+    "我家买了一个新的洗衣机。"
+   ],
+   [
+    "层",
+    "céng",
+    "tầng, lớp",
+    "你家住在几层？"
+   ],
+   [
+    "花园",
+    "huāyuán",
+    "vườn hoa",
+    "小区里有一个漂亮的花园。"
+   ],
+   [
+    "灯",
+    "dēng",
+    "đèn",
+    "教室里的灯还开着。"
+   ],
+   [
+    "关",
+    "guān",
+    "tắt, đóng",
+    "下雪了，快关上门。"
+   ],
+   [
+    "冰箱",
+    "bīngxiāng",
+    "tủ lạnh",
+    "冰箱里有很多吃的。"
+   ],
+   [
+    "卫生间",
+    "wèishēngjiān",
+    "nhà vệ sinh, phòng tắm",
+    "请问，卫生间在哪里？"
+   ],
+   [
+    "打扫",
+    "dǎsǎo",
+    "quét dọn",
+    "你去打扫一下教室吧。"
+   ],
+   [
+    "搬家",
+    "bān jiā",
+    "chuyển nhà",
+    "我下个月要搬家，你能帮我吗？"
+   ],
+   [
+    "办",
+    "bàn",
+    "làm (thủ tục, việc)",
+    "这件事我已经办好了。"
+   ],
+   [
+    "信用卡",
+    "xìnyòngkǎ",
+    "thẻ tín dụng",
+    "我昨天办了一张信用卡。"
+   ],
+   [
+    "还",
+    "huán",
+    "trả lại",
+    "你什么时候还我钱？"
+   ],
+   [
+    "听说",
+    "tīngshuō",
+    "nghe nói",
+    "我听说他搬家了。"
+   ],
+   [
+    "银行",
+    "yínháng",
+    "ngân hàng",
+    "请问，中国银行在哪儿？"
+   ],
+   [
+    "才",
+    "cái",
+    "mới (muộn, chậm)",
+    "他昨天晚上十二点才睡觉。"
+   ],
+   [
+    "纸",
+    "zhǐ",
+    "giấy",
+    "请给我一张白纸。"
+   ],
+   [
+    "搬",
+    "bān",
+    "bê, chuyển",
+    "这个箱子太大了，我帮你搬。"
+   ],
+   [
+    "需要",
+    "xūyào",
+    "cần; nhu cầu",
+    "我需要你的帮助。"
+   ]
+  ],
+  "gram": [
+   {
+    "t": "Phó từ 挺: 挺 + tính từ / 喜欢… + 的",
+    "ex": [
+     [
+      "这个小区环境挺好的。",
+      "Khu này cảnh quan khá đẹp."
+     ],
+     [
+      "我挺喜欢这个颜色的。",
+      "Mình khá thích màu này."
+     ]
+    ],
+    "q": "Sửa câu: 今天挺很热的。",
+    "a": "今天挺热的。"
+   },
+   {
+    "t": "Bổ ngữ mức độ: tính từ + 坏了",
+    "ex": [
+     [
+      "我这几天忙坏了。",
+      "Mấy hôm nay tôi bận quá sức."
+     ],
+     [
+      "大家都累坏了。",
+      "Mọi người đều mệt lử."
+     ]
+    ],
+    "q": "Nói “Tôi đói lắm rồi!” thế nào?",
+    "a": "我饿坏了！"
+   },
+   {
+    "t": "就 (sớm, nhanh) và 才 (muộn, chậm)",
+    "ex": [
+     [
+      "走路几分钟就能到。",
+      "Đi bộ mấy phút là đến."
+     ],
+     [
+      "我很晚才能回来。",
+      "Tôi muộn lắm mới về được."
+     ]
+    ],
+    "q": "Sửa câu: 他昨天十二点才睡觉了。",
+    "a": "他昨天十二点才睡觉。 (câu có 才 không dùng 了)"
+   }
+  ],
+  "keys": [
+   "挺 + Adj + 的: 挺大的 (không thêm 很).",
+   "Adj + 坏了: 累坏了, 饿坏了, 忙坏了.",
+   "就: sớm, nhanh, có thể có 了 · 才: muộn, chậm, KHÔNG có 了.",
+   "还 đọc hái (vẫn, còn) và huán (trả lại).",
+   "咱们 gồm cả người nghe.",
+   "开 ↔ 关 + 灯 / 门 / 空调"
+  ]
+ },
+ "loiDai": {
+  "onTap": {
+   "hopqua": [
+    {
+     "k": "sua",
+     "q": "你想去哪儿，就我去哪儿。",
+     "a": "你想去哪儿，我就去哪儿。",
+     "ap": "Nǐ xiǎng qù nǎr, wǒ jiù qù nǎr. (Bài 2)"
+    },
+    {
+     "k": "dich",
+     "q": "Món ăn quán này vừa rẻ vừa ngon.",
+     "a": "这家饭馆的菜又便宜又好吃。",
+     "ap": "Zhè jiā fànguǎn de cài yòu piányi yòu hǎochī. (Bài 2)"
+    },
+    {
+     "k": "hinh",
+     "img": "content/hsk-3/media/2/h-kuaizi.webp",
+     "q": "Nhìn hình, xin phục vụ một đôi.",
+     "a": "服务员，请给我一双筷子。",
+     "ap": "Fúwùyuán, qǐng gěi wǒ yì shuāng kuàizi. (Bài 2)"
+    },
+    {
+     "k": "hoidap",
+     "q": "他身高一米八。",
+     "p": "Tā shēngāo yì mǐ bā.",
+     "a": "他身高多少？",
+     "ap": "Đặt câu hỏi cho câu trả lời này. (Bài 1)"
+    }
+   ]
+  },
+  "kantu": [
+   {
+    "opts": [
+     "空调",
+     "冰箱",
+     "灯",
+     "洗衣机"
+    ],
+    "ans": 1,
+    "fb": "冰箱  bīngxiāng · tủ lạnh",
+    "img": "content/hsk-3/media/3/h-bingxiang.webp"
+   },
+   {
+    "opts": [
+     "冰箱",
+     "洗衣机",
+     "手机",
+     "空调"
+    ],
+    "ans": 3,
+    "fb": "空调  kōngtiáo · điều hòa",
+    "img": "content/hsk-3/media/3/h-kongtiao.webp"
+   },
+   {
+    "opts": [
+     "电脑",
+     "洗衣机",
+     "冰箱",
+     "空调"
+    ],
+    "ans": 1,
+    "fb": "洗衣机  xǐyījī · máy giặt",
+    "img": "content/hsk-3/media/3/h-xiyiji.webp"
+   },
+   {
+    "opts": [
+     "小区",
+     "房子",
+     "银行",
+     "花园"
+    ],
+    "ans": 3,
+    "fb": "花园  huāyuán · vườn hoa",
+    "img": "content/hsk-3/media/3/h-huayuan.webp"
+   },
+   {
+    "opts": [
+     "纸",
+     "碗",
+     "灯",
+     "床"
+    ],
+    "ans": 2,
+    "fb": "灯  dēng · đèn",
+    "img": "content/hsk-3/media/3/h-deng.webp"
+   },
+   {
+    "opts": [
+     "卫生间",
+     "教室",
+     "银行",
+     "花园"
+    ],
+    "ans": 0,
+    "fb": "卫生间  wèishēngjiān · nhà vệ sinh, phòng tắm",
+    "img": "content/hsk-3/media/3/h-weishengjian.webp"
+   },
+   {
+    "opts": [
+     "医院",
+     "超市",
+     "银行",
+     "学校"
+    ],
+    "ans": 2,
+    "fb": "银行  yínháng · ngân hàng",
+    "img": "content/hsk-3/media/3/h-yinhang.webp"
+   },
+   {
+    "opts": [
+     "信用卡",
+     "菜单",
+     "护照",
+     "照片"
+    ],
+    "ans": 0,
+    "fb": "信用卡  xìnyòngkǎ · thẻ tín dụng",
+    "img": "content/hsk-3/media/3/h-xinyongka.webp"
+   },
+   {
+    "opts": [
+     "唱歌",
+     "搬家",
+     "做饭",
+     "打扫"
+    ],
+    "ans": 3,
+    "fb": "打扫  dǎsǎo · quét dọn",
+    "img": "content/hsk-3/media/3/h-dasao.webp"
+   },
+   {
+    "opts": [
+     "听说",
+     "需要",
+     "发现",
+     "帮助"
+    ],
+    "ans": 1,
+    "fb": "需要  xūyào · cần; nhu cầu",
+    "m": "cần; nhu cầu"
+   },
+   {
+    "opts": [
+     "小区",
+     "服务",
+     "行李",
+     "环境"
+    ],
+    "ans": 3,
+    "fb": "环境  huánjìng · môi trường, cảnh quan",
+    "m": "môi trường, cảnh quan"
+   },
+   {
+    "opts": [
+     "勺子",
+     "筷子",
+     "笔",
+     "碗"
+    ],
+    "ans": 1,
+    "fb": "筷子  kuàizi · đũa",
+    "img": "content/hsk-3/media/2/h-kuaizi.webp"
+   }
+  ],
+  "qieshuiguo": [
+   {
+    "prompt": "这个房子＿＿大的。",
+    "fruits": [
+     {
+      "t": "很",
+      "f": "tao"
+     },
+     {
+      "t": "真",
+      "f": "cam"
+     },
+     {
+      "t": "太",
+      "f": "chuoi"
+     },
+     {
+      "t": "挺",
+      "f": "dao"
+     }
+    ],
+    "ans": 3,
+    "fb": "这个房子挺大的。"
+   },
+   {
+    "prompt": "他每天早上五点＿＿起床了。",
+    "fruits": [
+     {
+      "t": "又",
+      "f": "tao"
+     },
+     {
+      "t": "就",
+      "f": "kiwi"
+     },
+     {
+      "t": "才",
+      "f": "dao"
+     },
+     {
+      "t": "再",
+      "f": "cam"
+     }
+    ],
+    "ans": 1,
+    "fb": "他每天早上五点就起床了。"
+   },
+   {
+    "prompt": "你怎么十点＿＿来？我等了一个小时。",
+    "fruits": [
+     {
+      "t": "又",
+      "f": "duahau"
+     },
+     {
+      "t": "都",
+      "f": "kiwi"
+     },
+     {
+      "t": "就",
+      "f": "cam"
+     },
+     {
+      "t": "才",
+      "f": "dao"
+     }
+    ],
+    "ans": 3,
+    "fb": "你怎么十点才来？"
+   },
+   {
+    "prompt": "今天搬家，我们都累＿＿了。",
+    "fruits": [
+     {
+      "t": "到",
+      "f": "duahau"
+     },
+     {
+      "t": "好",
+      "f": "kiwi"
+     },
+     {
+      "t": "坏",
+      "f": "dao"
+     },
+     {
+      "t": "完",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 2,
+    "fb": "今天搬家，我们都累坏了。"
+   },
+   {
+    "prompt": "你走的时候要＿＿灯。",
+    "fruits": [
+     {
+      "t": "关",
+      "f": "dao"
+     },
+     {
+      "t": "办",
+      "f": "kiwi"
+     },
+     {
+      "t": "搬",
+      "f": "chuoi"
+     },
+     {
+      "t": "换",
+      "f": "duahau"
+     }
+    ],
+    "ans": 0,
+    "fb": "你走的时候要关灯。"
+   },
+   {
+    "prompt": "我去银行＿＿信用卡。",
+    "fruits": [
+     {
+      "t": "搬",
+      "f": "cam"
+     },
+     {
+      "t": "关",
+      "f": "tao"
+     },
+     {
+      "t": "办",
+      "f": "chuoi"
+     },
+     {
+      "t": "记",
+      "f": "duahau"
+     }
+    ],
+    "ans": 2,
+    "fb": "我去银行办信用卡。"
+   },
+   {
+    "prompt": "我又饿＿＿渴。",
+    "fruits": [
+     {
+      "t": "又",
+      "f": "dao"
+     },
+     {
+      "t": "也",
+      "f": "duahau"
+     },
+     {
+      "t": "都",
+      "f": "cam"
+     },
+     {
+      "t": "还",
+      "f": "kiwi"
+     }
+    ],
+    "ans": 0,
+    "fb": "我又饿又渴。(Bài 2)"
+   },
+   {
+    "prompt": "你想吃什么＿＿点什么。",
+    "fruits": [
+     {
+      "t": "都",
+      "f": "cam"
+     },
+     {
+      "t": "才",
+      "f": "kiwi"
+     },
+     {
+      "t": "又",
+      "f": "dao"
+     },
+     {
+      "t": "就",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 3,
+    "fb": "你想吃什么就点什么。(Bài 2)"
+   }
+  ],
+  "guoqiao": [
+   {
+    "tiles": [
+     "这个小区",
+     "环境",
+     "挺",
+     "好的"
+    ],
+    "p": "Zhège xiǎoqū huánjìng tǐng hǎo de.",
+    "vi": "Khu này cảnh quan khá đẹp."
+   },
+   {
+    "tiles": [
+     "他十二点",
+     "才",
+     "睡觉"
+    ],
+    "p": "Tā shí'èr diǎn cái shuì jiào.",
+    "vi": "Mười hai giờ anh ấy mới ngủ."
+   },
+   {
+    "tiles": [
+     "走路",
+     "五分钟",
+     "就",
+     "能到"
+    ],
+    "p": "Zǒu lù wǔ fēnzhōng jiù néng dào.",
+    "vi": "Đi bộ năm phút là đến."
+   },
+   {
+    "tiles": [
+     "我这几天",
+     "忙",
+     "坏了"
+    ],
+    "p": "Wǒ zhè jǐ tiān máng huài le.",
+    "vi": "Mấy hôm nay tôi bận muốn chết."
+   },
+   {
+    "tiles": [
+     "你去哪儿",
+     "我就",
+     "去哪儿"
+    ],
+    "p": "Nǐ qù nǎr wǒ jiù qù nǎr.",
+    "vi": "Bạn đi đâu tôi đi đó. (Bài 2)"
+   }
+  ]
+ }
+}

@@ -461,6 +461,7 @@ def order_slide(title, items, grammar=True):
     """Sắp xếp thành câu (cô chốt 22/12/2026): bấm các mảnh theo đúng thứ tự → nhảy xuống dòng câu; bấm sai → mảnh lắc.
     Không ghi nghĩa tiếng Việt, không ghi hướng dẫn chữ lắc. items = [([các mảnh], câu đúng[, nghĩa])]."""
     import itertools
+    items = [([re.sub('[，。？！]', '', p) for p in x[0]],) + tuple(x[1:]) for x in items]
     s = base(title, 'sc', tabs=False)
     instr(s, '连词成句', 'Bấm vào các từ theo đúng thứ tự để tạo thành câu.')
     s['steps'] = []; n = len(items); H = 66.0 / ((n + 1) // 2)

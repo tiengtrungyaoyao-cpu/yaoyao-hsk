@@ -1,0 +1,1834 @@
+{
+ "lesson": "3",
+ "noPy": true,
+ "cast": {
+  "wx": {
+   "img": "content/hsk-3/media/3/av-wangyixue.webp",
+   "zh": "王一雪",
+   "vi": "Vương Nhất Tuyết",
+   "v": "F"
+  },
+  "lm": {
+   "img": "content/hsk-3/media/3/av-liuming.webp",
+   "zh": "刘明",
+   "vi": "Lưu Minh",
+   "v": "M2"
+  },
+  "lw": {
+   "img": "content/hsk-3/media/3/av-liwen.webp",
+   "zh": "李文",
+   "vi": "Lý Văn",
+   "v": "M"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "vi": "YAOYAO",
+   "v": "F2"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "wx",
+    "lm",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "环境",
+       "opts": [
+        "chúng ta, chúng mình",
+        "tờ, tấm, cái (bàn, giấy…)",
+        "ngay lập tức",
+        "môi trường, cảnh quan"
+       ],
+       "ans": 3,
+       "ex": "环境: môi trường, cảnh quan."
+      },
+      {
+       "type": "lw",
+       "w": "打扫",
+       "opts": [
+        "ngay lập tức",
+        "quét dọn",
+        "bê, chuyển",
+        "tắt, đóng"
+       ],
+       "ans": 1,
+       "ex": "打扫: quét dọn."
+      },
+      {
+       "type": "lw",
+       "w": "需要",
+       "opts": [
+        "tủ lạnh",
+        "hình như",
+        "trung học cơ sở (cấp 2)",
+        "cần; nhu cầu"
+       ],
+       "ans": 3,
+       "ex": "需要: cần; nhu cầu."
+      },
+      {
+       "type": "lw",
+       "w": "听说",
+       "opts": [
+        "nhân viên, người làm…",
+        "không cần",
+        "nghe nói",
+        "phục vụ"
+       ],
+       "ans": 2,
+       "ex": "听说: nghe nói."
+      },
+      {
+       "type": "lw",
+       "w": "搬家",
+       "opts": [
+        "chuyển nhà",
+        "tóc",
+        "trung học cơ sở (cấp 2)",
+        "hộ chiếu"
+       ],
+       "ans": 0,
+       "ex": "搬家: chuyển nhà."
+      },
+      {
+       "type": "lw",
+       "w": "小区",
+       "opts": [
+        "mới (muộn, chậm)",
+        "phát hiện, nhận ra",
+        "khu nhà ở, khu dân cư",
+        "vừa… vừa…; lại"
+       ],
+       "ans": 2,
+       "ex": "小区: khu nhà ở, khu dân cư."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "空调",
+       "pic": {
+        "img": "media/3/h-kongtiao.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "空调: điều hòa."
+      },
+      {
+       "type": "ltf",
+       "w": "花园",
+       "pic": {
+        "img": "media/3/h-huayuan.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "花园: vườn hoa."
+      },
+      {
+       "type": "ltf",
+       "w": "洗衣机",
+       "pic": {
+        "img": "media/3/h-bingxiang.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 洗衣机 (máy giặt); ảnh là 冰箱 (tủ lạnh)."
+      },
+      {
+       "type": "ltf",
+       "w": "银行",
+       "pic": {
+        "img": "media/3/h-yinhang.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "银行: ngân hàng."
+      },
+      {
+       "type": "ltf",
+       "w": "打扫",
+       "pic": {
+        "img": "media/3/h-banjia.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 打扫 (quét dọn); ảnh là 搬家 (chuyển nhà)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "房间里太热了，快开空调吧。",
+         "au": "media/3/sk/7a2694eb2c.mp3"
+        }
+       ],
+       "zh": "房间里太热了，快开空调吧。",
+       "opts": [
+        {
+         "img": "media/3/h-deng.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-bingxiang.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-kongtiao.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "空调: điều hòa.",
+       "au": "media/3/sk/7a2694eb2c.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "搬家公司的人正在帮我们搬东西。",
+         "au": "media/3/sk/c3e813366a.mp3"
+        }
+       ],
+       "zh": "搬家公司的人正在帮我们搬东西。",
+       "opts": [
+        {
+         "img": "media/3/h-chuzhong.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-banjia.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-dasao.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "搬家: chuyển nhà.",
+       "au": "media/3/sk/c3e813366a.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "小区里有一个漂亮的花园。",
+         "au": "media/3/sk/0dc4f4166a.mp3"
+        }
+       ],
+       "zh": "小区里有一个漂亮的花园。",
+       "opts": [
+        {
+         "img": "media/3/h-weishengjian.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-huayuan.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-yinhang.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "花园: vườn hoa.",
+       "au": "media/3/sk/0dc4f4166a.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "你怎么现在才来？电影都开始了。",
+         "au": "media/3/sk/fd2388329d.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "对不起，公交车太慢了。",
+         "au": "media/3/sk/86206772c3.mp3"
+        }
+       ],
+       "opts": [
+        "刘明来晚了。",
+        "刘明来得很早。",
+        "电影还没开始。"
+       ],
+       "ans": 0,
+       "ex": "现在才来: giờ mới đến → muộn.",
+       "au": "media/3/sk/df206c8aec1.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "你的新家怎么样？",
+         "au": "media/3/sk/4c74b80fdf.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "挺好的，走路几分钟就到地铁站。",
+         "au": "media/3/sk/eafa562450.mp3"
+        }
+       ],
+       "opts": [
+        "她不喜欢新家。",
+        "新家离地铁站很远。",
+        "新家离地铁站很近。"
+       ],
+       "ans": 2,
+       "ex": "几分钟就到 → rất gần.",
+       "au": "media/3/sk/d4d1e946d5b.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "今天搬家累坏了吧？",
+         "au": "media/3/sk/079e888fc6.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "是啊，搬了一天，晚饭还没吃呢。",
+         "au": "media/3/sk/53321b6aef.mp3"
+        }
+       ],
+       "opts": [
+        "李文吃过晚饭了。",
+        "李文今天没搬家。",
+        "李文今天很累。"
+       ],
+       "ans": 2,
+       "ex": "累坏了: mệt lử.",
+       "au": "media/3/sk/d742fb3cdfc.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "听说你办信用卡了？",
+         "au": "media/3/sk/ae6b55fe71.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "还没有，我明天才去银行。",
+         "au": "media/3/sk/3ca7a1b0a0.mp3"
+        }
+       ],
+       "opts": [
+        "刘明已经办好信用卡了。",
+        "刘明还没办信用卡。",
+        "刘明今天去银行。"
+       ],
+       "ans": 1,
+       "ex": "明天才去银行.",
+       "au": "media/3/sk/d3343263220.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "需要",
+        "冰箱",
+        "环境",
+        "搬家",
+        "空调"
+       ],
+       "tts": [
+        {
+         "s": "wx",
+         "t": "我听说你要搬家了？",
+         "gap": "搬家",
+         "au": "media/3/sk/3af18427ac.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "是啊，新小区的环境挺好的。",
+         "gap": "环境",
+         "au": "media/3/sk/8129fa124c.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "房子里有空调吗？",
+         "gap": "空调",
+         "au": "media/3/sk/e458762413.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "有，冰箱和洗衣机也都是新的。",
+         "gap": "冰箱",
+         "au": "media/3/sk/a1577cb598.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "真不错！需要我帮忙吗？",
+         "gap": "需要",
+         "au": "media/3/sk/56683cf107.mp3"
+        }
+       ],
+       "ex": {
+        "搬家": "chuyển nhà",
+        "环境": "môi trường, cảnh quan",
+        "空调": "điều hòa",
+        "冰箱": "tủ lạnh",
+        "需要": "cần; nhu cầu"
+       },
+       "au": "media/3/sk/d8ddfec76ca.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "wx",
+    "lm",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "小雪的初中离家有点儿远，咱们换一个近点儿的房子吧。",
+       "vi": "Trường cấp 2 của Tiểu Tuyết hơi xa nhà, chúng mình đổi một căn nhà gần hơn đi.",
+       "au": "media/3/k1-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "环境挺好的，离地铁站还不远。",
+       "vi": "Cảnh quan khá đẹp, lại không xa ga tàu điện.",
+       "au": "media/3/k1-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "是不错，但是我不喜欢住一层。",
+       "vi": "Ổn thì ổn, nhưng em không thích ở tầng một.",
+       "au": "media/3/k1-5.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我这几天忙坏了，可能走的时候忘关了。",
+       "vi": "Mấy hôm nay anh bận quá, có lẽ lúc đi quên tắt.",
+       "au": "media/3/k2-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "没坏，但是卫生间没打扫好，还不能洗衣服。",
+       "vi": "Không hỏng, nhưng nhà tắm chưa dọn xong, chưa giặt quần áo được.",
+       "au": "media/3/k2-6.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "是的，我们买了很多搬家时要用的东西。",
+       "vi": "Ừ, mình mua nhiều đồ cần dùng lúc chuyển nhà mà.",
+       "au": "media/3/k3-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我下午要去医院，很晚才能回来。",
+       "vi": "Chiều anh phải đến bệnh viện, muộn lắm mới về được.",
+       "au": "media/3/k3-6.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình.",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "你家住在几层？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你家住在几层？",
+         "au": "media/3/sk/418e5c6510.mp3"
+        }
+       ],
+       "model": "我家住在八层。",
+       "prefix": [
+        "我家住",
+        "我家在",
+        "我住",
+        "层",
+        "楼"
+       ],
+       "acc": [
+        "我家住在八层",
+        "我家住",
+        "我家在"
+       ],
+       "ex": "我家住在……层。",
+       "au": "media/3/sk/418e5c6510.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你觉得你们小区的环境怎么样？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你觉得你们小区的环境怎么样？",
+         "au": "media/3/sk/43109955b6.mp3"
+        }
+       ],
+       "model": "我们小区的环境挺好的。",
+       "prefix": [
+        "我们小区",
+        "环境",
+        "挺",
+        "我觉得",
+        "很"
+       ],
+       "acc": [
+        "我们小区的环境挺好的",
+        "我们小区",
+        "环境"
+       ],
+       "ex": "我们小区的环境挺……的。",
+       "au": "media/3/sk/43109955b6.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你早上几点起床？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你早上几点起床？",
+         "au": "media/3/sk/fb32f3fec6.mp3"
+        }
+       ],
+       "model": "我早上六点就起床了。",
+       "prefix": [
+        "我早上",
+        "我每天",
+        "点就",
+        "点才",
+        "起床"
+       ],
+       "acc": [
+        "我早上六点就起床了",
+        "我早上",
+        "我每天"
+       ],
+       "ex": "我早上……点就 / 才起床。",
+       "au": "media/3/sk/fb32f3fec6.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "谁打扫你的房间？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "谁打扫你的房间？",
+         "au": "media/3/sk/efc7f90692.mp3"
+        }
+       ],
+       "model": "我自己打扫。",
+       "prefix": [
+        "我自己",
+        "妈妈",
+        "打扫",
+        "我打扫"
+       ],
+       "acc": [
+        "我自己打扫",
+        "我自己",
+        "妈妈"
+       ],
+       "ex": "我自己打扫。",
+       "au": "media/3/sk/efc7f90692.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你这几天累不累？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你这几天累不累？",
+         "au": "media/3/sk/21dc6dce62.mp3"
+        }
+       ],
+       "model": "我这几天累坏了。",
+       "prefix": [
+        "我这几天",
+        "累坏了",
+        "我不",
+        "不累",
+        "很累",
+        "忙"
+       ],
+       "acc": [
+        "我这几天累坏了",
+        "我这几天",
+        "累坏了"
+       ],
+       "ex": "我这几天……坏了。",
+       "au": "media/3/sk/21dc6dce62.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/3/h-dasao.webp",
+        "alt": ""
+       },
+       "model": "她在打扫房间。",
+       "keys": [
+        [
+         "打扫"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "她在打扫房间。",
+         "au": "media/3/sk/2ebc456cd8.mp3"
+        }
+       ],
+       "au": "media/3/sk/2ebc456cd8.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/3/h-bingxiang.webp",
+        "alt": ""
+       },
+       "model": "冰箱里有很多吃的。",
+       "keys": [
+        [
+         "冰箱"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "冰箱里有很多吃的。",
+         "au": "media/3/sk/a6ab8dc487.mp3"
+        }
+       ],
+       "au": "media/3/sk/a6ab8dc487.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "洗衣机",
+        "方便面",
+        "信用卡",
+        "卫生间"
+       ],
+       "ans": 0,
+       "ex": "xǐyījī = 洗衣机.",
+       "q": "Chữ Hán của: xǐyījī"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "菜单",
+        "环境",
+        "花园",
+        "需要"
+       ],
+       "ans": 2,
+       "ex": "huāyuán = 花园.",
+       "q": "Chữ Hán của: huāyuán"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "方便面",
+        "卫生间",
+        "服务台",
+        "洗衣机"
+       ],
+       "ans": 1,
+       "ex": "wèishēngjiān = 卫生间.",
+       "q": "Chữ Hán của: wèishēngjiān"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "照片",
+        "咱们",
+        "不用",
+        "环境"
+       ],
+       "ans": 3,
+       "ex": "huánjìng = 环境.",
+       "q": "Chữ Hán của: huánjìng"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "huān",
+        "huán",
+        "huǎn",
+        "huàn"
+       ],
+       "ans": 1,
+       "ex": "还: huán.",
+       "q": "Phiên âm của 还",
+       "zh": "还",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "dǎsāo",
+        "dásǎo",
+        "dāsāo",
+        "dǎsǎo"
+       ],
+       "ans": 3,
+       "ex": "打扫: dǎsǎo.",
+       "q": "Phiên âm của 打扫",
+       "zh": "打扫",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "guǎn",
+        "guán",
+        "guān",
+        "guàn"
+       ],
+       "ans": 2,
+       "ex": "关: guān.",
+       "q": "Phiên âm của 关",
+       "zh": "关",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Nghe mẫu rồi tự đọc từng câu; bật nghĩa khi cần.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "我想换房子",
+       "lines": [
+        {
+         "s": "lw",
+         "t": "我现在住的房子挺小的，离公司还很远。",
+         "vi": "Căn nhà tôi đang ở khá nhỏ, lại xa công ty.",
+         "au": "media/3/sk/2aff0f4a31.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "每天早上六点我就要出门，晚上八点才能到家。",
+         "vi": "Sáng nào mới sáu giờ tôi đã phải ra khỏi nhà, tám giờ tối mới về đến nhà.",
+         "au": "media/3/sk/202999d6fb.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "所以我想换一个近一点儿的房子。",
+         "vi": "Vì vậy tôi muốn đổi một căn nhà gần hơn.",
+         "au": "media/3/sk/c9942f42a5.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "昨天我去看了一个新小区，那儿的环境真不错，还有一个小花园。",
+         "vi": "Hôm qua tôi đi xem một khu mới, cảnh quan ở đó đẹp thật, còn có một vườn hoa nhỏ.",
+         "au": "media/3/sk/e1d891543d.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "房子在五层，空调和洗衣机都有，但是没有冰箱。",
+         "vi": "Căn nhà ở tầng năm, có điều hòa và máy giặt, nhưng không có tủ lạnh.",
+         "au": "media/3/sk/80dd09b50d.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "没关系，我可以自己买一个。下个月我就搬家！",
+         "vi": "Không sao, tôi có thể tự mua một cái. Tháng sau tôi chuyển nhà!",
+         "au": "media/3/sk/1483c18e2f.mp3"
+        }
+       ],
+       "au": "media/3/sk/de79601ea09.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "他现在的房子离公司很近。",
+       "ans": false,
+       "ex": "离公司还很远."
+      },
+      {
+       "type": "rtf",
+       "zh": "他晚上八点才能到家。",
+       "ans": true,
+       "ex": "晚上八点才能到家."
+      },
+      {
+       "type": "rtf",
+       "zh": "新房子里没有冰箱。",
+       "ans": true,
+       "ex": "没有冰箱."
+      },
+      {
+       "type": "rtf",
+       "zh": "他不想搬家。",
+       "ans": false,
+       "ex": "下个月我就搬家."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc đoạn văn, trả lời câu hỏi (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "他为什么想换房子？",
+       "model": "因为房子小，离公司还很远。",
+       "keys": [
+        [
+         "远",
+         "小"
+        ]
+       ],
+       "ex": "因为房子小，离公司还很远。"
+      },
+      {
+       "type": "rq",
+       "zh": "新房子在几层？",
+       "model": "在五层。",
+       "keys": [
+        [
+         "五",
+         "5"
+        ]
+       ],
+       "ex": "在五层。"
+      },
+      {
+       "type": "rq",
+       "zh": "他什么时候搬家？",
+       "model": "下个月。",
+       "keys": [
+        [
+         "下个月"
+        ]
+       ],
+       "ex": "下个月。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你们家几个房间？",
+         "三个房间，两个卫生间。"
+        ],
+        [
+         "灯怎么还开着？",
+         "我忘了关。"
+        ],
+        [
+         "你什么时候还我书？",
+         "明天就还给你。"
+        ],
+        [
+         "这儿离银行远吗？",
+         "不远，走几分钟就到。"
+        ]
+       ],
+       "ex": "几个房间 → 三个; 灯开着 → 忘了关; 还书 → 还给你; 离银行 → 几分钟就到."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "换",
+       "vi": "đổi"
+      },
+      {
+       "type": "stroke",
+       "ch": "挺",
+       "vi": "khá"
+      },
+      {
+       "type": "stroke",
+       "ch": "灯",
+       "vi": "đèn"
+      },
+      {
+       "type": "stroke",
+       "ch": "关",
+       "vi": "tắt, đóng"
+      },
+      {
+       "type": "stroke",
+       "ch": "办",
+       "vi": "làm (thủ tục)"
+      },
+      {
+       "type": "stroke",
+       "ch": "纸",
+       "vi": "giấy"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "热情",
+        "这家饭馆的服务",
+        "挺",
+        "的"
+       ],
+       "ans": "这家饭馆的服务挺热情的",
+       "ex": "Trật tự đúng: 这家饭馆的服务挺热情的。",
+       "as": "这家饭馆的服务挺热情的。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "他",
+        "才下班",
+        "昨天",
+        "十一点"
+       ],
+       "ans": "他昨天十一点才下班",
+       "ex": "Trật tự đúng: 他昨天十一点才下班。",
+       "as": "他昨天十一点才下班。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "都",
+        "孩子们",
+        "累坏了",
+        "玩了一天"
+       ],
+       "ans": "孩子们玩了一天都累坏了",
+       "ex": "Trật tự đúng: 孩子们玩了一天，都累坏了。",
+       "as": "孩子们玩了一天，都累坏了。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "一个",
+        "咱们",
+        "大点儿的房子吧",
+        "换"
+       ],
+       "ans": "咱们换一个大点儿的房子吧",
+       "ex": "Trật tự đúng: 咱们换一个大点儿的房子吧。",
+       "as": "咱们换一个大点儿的房子吧。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "很多东西",
+        "搬家",
+        "需要",
+        "准备"
+       ],
+       "ans": "搬家需要准备很多东西",
+       "ex": "Trật tự đúng: 搬家需要准备很多东西。",
+       "as": "搬家需要准备很多东西。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Khu này khá đẹp.",
+       "model": "这个小区挺漂亮的。",
+       "keys": [
+        [
+         "小区"
+        ],
+        [
+         "挺"
+        ],
+        [
+         "的"
+        ]
+       ],
+       "ex": "挺 + Adj + 的.",
+       "forbid": [
+        "挺很"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Hôm qua mười hai giờ tôi mới ngủ.",
+       "model": "我昨天十二点才睡觉。",
+       "keys": [
+        [
+         "十二点",
+         "12点"
+        ],
+        [
+         "才睡"
+        ]
+       ],
+       "ex": "Câu có 才 không dùng 了.",
+       "forbid": [
+        "睡觉了"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Mấy hôm nay tôi bận quá sức.",
+       "model": "我这几天忙坏了。",
+       "keys": [
+        [
+         "忙坏了"
+        ]
+       ],
+       "ex": "Câu mẫu: 我这几天忙坏了。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Lúc đi bạn nhớ tắt đèn.",
+       "model": "你走的时候记得关灯。",
+       "keys": [
+        [
+         "走"
+        ],
+        [
+         "关灯"
+        ]
+       ],
+       "ex": "Câu mẫu: 你走的时候记得关灯。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn tranh, viết câu",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “搬家”.",
+       "model": "他们今天搬家。",
+       "keys": [
+        [
+         "搬家"
+        ]
+       ],
+       "ex": "Câu mẫu: 他们今天搬家。",
+       "pic": {
+        "img": "media/3/h-banjia.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “挺……的”.",
+       "model": "这个小区的环境挺好的。",
+       "keys": [
+        [
+         "挺"
+        ],
+        [
+         "的"
+        ]
+       ],
+       "ex": "Câu mẫu: 这个小区的环境挺好的。",
+       "pic": {
+        "img": "media/3/h-xiaoqu.webp",
+        "alt": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
+  "on-co": {
+   "cast": [
+    "wx",
+    "lm",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ôn Bài 1–2: nghe từ, chọn nghĩa",
+     "k": "Từ vựng Bài 1–2",
+     "go": "Cẩm Nang Bài 1–2",
+     "items": [
+      {
+       "type": "lw",
+       "w": "菜单",
+       "opts": [
+        "thực đơn",
+        "bê, chuyển",
+        "thẻ tín dụng",
+        "làm (thủ tục, việc)"
+       ],
+       "ans": 0,
+       "ex": "菜单: thực đơn.",
+       "au": "media/2/w-caidan.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "饮料",
+       "opts": [
+        "phục vụ",
+        "nhớ, ghi",
+        "đồ uống",
+        "chúng ta, chúng mình"
+       ],
+       "ans": 2,
+       "ex": "饮料: đồ uống.",
+       "au": "media/2/w-yinliao.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "热情",
+       "opts": [
+        "nhiệt tình",
+        "chuyển nhà",
+        "nhà, căn hộ",
+        "nếm thử"
+       ],
+       "ans": 0,
+       "ex": "热情: nhiệt tình.",
+       "au": "media/2/w-reqing.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "简单",
+       "opts": [
+        "mì ăn liền",
+        "cần; nhu cầu",
+        "giấy",
+        "đơn giản"
+       ],
+       "ans": 3,
+       "ex": "简单: đơn giản.",
+       "au": "media/2/w-jiandan.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "发现",
+       "opts": [
+        "bánh ga-tô",
+        "phát hiện, nhận ra",
+        "giấy",
+        "khu nhà ở, khu dân cư"
+       ],
+       "ans": 1,
+       "ex": "发现: phát hiện, nhận ra.",
+       "au": "media/1/w-faxian.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ôn ngữ pháp các bài trước",
+     "k": "Ngữ pháp bài cũ",
+     "go": "Cẩm Nang các bài trước",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "还",
+        "又",
+        "也很"
+       ],
+       "ans": 1,
+       "ex": "Bài 2: 又……又…….",
+       "zh": "他的头发又长＿＿黑。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "哪个",
+        "谁",
+        "什么"
+       ],
+       "ans": 1,
+       "ex": "Bài 2: 谁都: ai cũng.",
+       "zh": "＿＿都喜欢吃妈妈做的饭。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "就",
+        "都",
+        "才"
+       ],
+       "ans": 0,
+       "ex": "Bài 2: ……就…….",
+       "zh": "你想什么时候来＿＿什么时候来。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "出来",
+        "过来",
+        "起来"
+       ],
+       "ans": 2,
+       "ex": "Bài 1: 看起来.",
+       "zh": "她看＿＿很高兴。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ôn Bài 3: ngữ pháp",
+     "k": "Ngữ pháp Bài 3",
+     "go": "Cẩm Nang Bài 3",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "太",
+        "很是",
+        "挺"
+       ],
+       "ans": 2,
+       "ex": "挺 + Adj + 的.",
+       "zh": "这个菜＿＿好吃的。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "再",
+        "就",
+        "才"
+       ],
+       "ans": 1,
+       "ex": "Sớm: 就.",
+       "zh": "才七点，他＿＿到学校了。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "他昨天很晚才回家。",
+        "他昨天很晚就才回家。",
+        "他昨天很晚才回家了。"
+       ],
+       "ans": 0,
+       "ex": "才 không đi với 了.",
+       "q": "Câu nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我今天饿坏了。",
+        "我今天坏饿了。",
+        "我今天很饿坏了。"
+       ],
+       "ans": 0,
+       "ex": "Adj + 坏了.",
+       "q": "Câu nào đúng?"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối bài cũ với bài mới",
+     "k": "Hỏi – đáp",
+     "go": "Giảng Đường Bài 3",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你想住哪个小区？",
+         "哪个都可以。"
+        ],
+        [
+         "你用信用卡点外卖吗？",
+         "对，又快又方便。"
+        ],
+        [
+         "新来的服务员怎么样？",
+         "挺热情的。"
+        ],
+        [
+         "你怎么才吃饭？",
+         "太忙了，我都饿坏了。"
+        ]
+       ],
+       "ex": "哪个小区 → 哪个都可以; 信用卡 → 又快又方便; 怎么样 → 挺热情的; 才吃饭 → 饿坏了."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "又大",
+        "便宜",
+        "又",
+        "这个冰箱"
+       ],
+       "ans": "这个冰箱又大又便宜",
+       "ex": "Trật tự đúng: 这个冰箱又大又便宜。",
+       "as": "这个冰箱又大又便宜。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "新手机的",
+        "我",
+        "挺想",
+        "换个"
+       ],
+       "ans": "我挺想换个新手机的",
+       "ex": "Trật tự đúng: 我挺想换个新手机的。",
+       "as": "我挺想换个新手机的。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "你",
+        "选哪个颜色",
+        "买哪个颜色",
+        "我就"
+       ],
+       "ans": "你选哪个颜色我就买哪个颜色",
+       "ex": "Trật tự đúng: 你选哪个颜色，我就买哪个颜色。",
+       "as": "你选哪个颜色，我就买哪个颜色。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "听说",
+        "才回国",
+        "他",
+        "下个月"
+       ],
+       "ans": "听说他下个月才回国",
+       "ex": "Trật tự đúng: 听说他下个月才回国。",
+       "as": "听说他下个月才回国。"
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "wx",
+    "lm",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "灯",
+       "pic": {
+        "img": "media/3/h-deng.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "灯: đèn."
+      },
+      {
+       "type": "ltf",
+       "w": "冰箱",
+       "pic": {
+        "img": "media/3/h-bingxiang.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "冰箱: tủ lạnh."
+      },
+      {
+       "type": "ltf",
+       "w": "初中",
+       "pic": {
+        "img": "media/3/h-chuzhong.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "初中: trung học cơ sở (cấp 2)."
+      },
+      {
+       "type": "ltf",
+       "w": "信用卡",
+       "pic": {
+        "img": "media/3/h-zhi.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 信用卡 (thẻ tín dụng); ảnh là 纸 (giấy)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "卫生间已经打扫好了。",
+         "au": "media/3/sk/9a65fc1415.mp3"
+        }
+       ],
+       "zh": "卫生间已经打扫好了。",
+       "opts": [
+        {
+         "img": "media/3/h-ceng.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-huayuan.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-weishengjian.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "卫生间: nhà tắm.",
+       "au": "media/3/sk/9a65fc1415.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "我用信用卡买东西，很方便。",
+         "au": "media/3/sk/d771c17405.mp3"
+        }
+       ],
+       "zh": "我用信用卡买东西，很方便。",
+       "opts": [
+        {
+         "img": "media/3/h-guan.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-xinyongka.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-zhi.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "信用卡: thẻ tín dụng.",
+       "au": "media/3/sk/d771c17405.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "她在告诉同学一件事情。",
+         "au": "media/3/sk/1de0b382f1.mp3"
+        }
+       ],
+       "zh": "她在告诉同学一件事情。",
+       "opts": [
+        {
+         "img": "media/3/h-dasao.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-tingshuo.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/3/h-huan2.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "告诉 / 听说: kể cho nhau nghe.",
+       "au": "media/3/sk/1de0b382f1.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu hỏi, chọn câu trả lời",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "昨天睡得太晚了。",
+        "我六点就起床。",
+        "我就起床了。"
+       ],
+       "ans": 0,
+       "ex": "怎么才 → 睡得太晚了。",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "你怎么才起床？",
+         "au": "media/3/sk/cdbe4c8109.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/3/sk/cdbe4c8109.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "在八层。",
+        "我住三楼。",
+        "挺好的，就是有点儿远。"
+       ],
+       "ans": 2,
+       "ex": "怎么样 → 挺好的。",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "那个小区怎么样？",
+         "au": "media/3/sk/8f3344276f.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/3/sk/8f3344276f.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "不客气。",
+        "我搬家了。",
+        "好啊，谢谢你！"
+       ],
+       "ans": 2,
+       "ex": "帮你搬 → 谢谢你。",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "要不要我帮你搬？",
+         "au": "media/3/sk/360bd79cba.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/3/sk/360bd79cba.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "花了不少钱。",
+        "中国银行。",
+        "昨天办的。"
+       ],
+       "ans": 1,
+       "ex": "在哪儿办 → 中国银行。",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "这张信用卡是在哪儿办的？",
+         "au": "media/3/sk/964e34b99f.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/3/sk/964e34b99f.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "洗衣机",
+        "冰箱",
+        "空调"
+       ],
+       "ans": 0,
+       "ex": "洗衣机: máy giặt.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/3/h-xiyiji.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "银行",
+        "花园",
+        "初中"
+       ],
+       "ans": 0,
+       "ex": "银行: ngân hàng.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/3/h-yinhang.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "听说",
+        "打扫",
+        "搬家"
+       ],
+       "ans": 2,
+       "ex": "搬家: chuyển nhà.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/3/h-banjia.webp",
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "就",
+        "才",
+        "挺"
+       ],
+       "ans": 1,
+       "ex": "你怎么这么晚才回家？",
+       "zh": "你怎么这么晚＿＿回家？"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "了",
+        "的",
+        "地"
+       ],
+       "ans": 1,
+       "ex": "这个问题挺简单的。",
+       "zh": "这个问题挺简单＿＿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "换",
+        "关",
+        "还"
+       ],
+       "ans": 0,
+       "ex": "我想换一个大一点儿的房子。",
+       "zh": "我想＿＿一个大一点儿的房子。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "需要",
+        "打扫",
+        "听说"
+       ],
+       "ans": 2,
+       "ex": "我听说那家银行服务很好。",
+       "zh": "我＿＿那家银行服务很好。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你们什么时候搬家？",
+         "最少要下个月才能搬。"
+        ],
+        [
+         "需要我帮你关灯吗？",
+         "不用，我还要看书呢。"
+        ],
+        [
+         "这儿的环境怎么样？",
+         "挺好的，还有花园。"
+        ],
+        [
+         "热坏了吧？",
+         "是啊，快开空调吧。"
+        ]
+       ],
+       "ex": "什么时候 → 下个月才能搬; 关灯 → 还要看书; 环境 → 挺好的; 热坏了 → 开空调."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "note": "Sắp xếp thẻ thành câu; gõ chữ Hán.",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "离银行",
+        "挺",
+        "我家",
+        "近的"
+       ],
+       "ans": "我家离银行挺近的",
+       "ex": "Trật tự đúng: 我家离银行挺近的。",
+       "as": "我家离银行挺近的。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "就",
+        "他",
+        "吃完了",
+        "五分钟"
+       ],
+       "ans": "他五分钟就吃完了",
+       "ex": "Trật tự đúng: 他五分钟就吃完了。",
+       "as": "他五分钟就吃完了。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi khá thích căn nhà này.",
+       "model": "我挺喜欢这个房子的。",
+       "keys": [
+        [
+         "挺喜欢"
+        ],
+        [
+         "房子"
+        ]
+       ],
+       "ex": "Câu mẫu: 我挺喜欢这个房子的。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tàu hỏa năm tiếng mới đến.",
+       "model": "火车五个小时才到。",
+       "keys": [
+        [
+         "五个小时",
+         "5个小时"
+        ],
+        [
+         "才"
+        ]
+       ],
+       "ex": "Câu mẫu: 火车五个小时才到。"
+      },
+      {
+       "type": "rq",
+       "zh": "你想住什么样的房子？为什么？",
+       "model": "我想住带花园的房子，因为环境挺好的。",
+       "keys": [
+        [
+         "想",
+         "喜欢"
+        ],
+        [
+         "房子",
+         "花园",
+         "小区"
+        ]
+       ],
+       "ex": "Trả lời theo ý em: 我想住……的房子，因为……。"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -29,7 +29,7 @@ BAI = {k: v.split() for k, v in BAI.items()}
 THEM = ('点儿 高高兴兴 烤鸭 了 着 过 地 得 的 吧 啊 就 还是 再 又 但是 虽然 所以 因为 最 比 跟 给 让 叫 自己 一起 有人 里面 上面 前面 后面 旁边 个子 高个子 看上去 看起来 行李箱 '
         '机票 名字 电话 手机 大包 包 样 什么样 怎么样 这样 那样 出来 出去 进来 回来 过来 过去 走出 站到 找到 看到 看见 拿错 走错 十几 几个 一些 不少 有点儿 姐 一雪姐 '
         '男孩儿 女孩儿 小文 年轻人 快 慢 日记 岁 高 长 新来 中国菜 黑 白 红 绿 天 晚上 下个 上个 件 条 问 门口 等 家月他们 女人 男人 见 时 路 句 边 家 间 位 飞 到 回 开').split()
-THEM += '谢 李 步 跑步 时候 起 起床 早起 只有 只要 只是'.split()
+THEM += '谢 李 步 跑步 时候 起 今 今晚 起床 早起 纸箱 没关系 只有 只要 只是'.split()
 BO = {'又', '句'}
 THEM = [w for w in THEM if w not in BO]
 
@@ -44,7 +44,7 @@ def kiem(cau, bai, da_day=None):
     if da_day is not None and bai == 1 and '长' not in da_day: ok.add('长')  # 长 cháng (HSK 2)
     sau = {w: b for w, b in sau.items() if w not in ok}
     bad = []
-    CHO = {'只有', '只要', '只是', '运动员'}
+    CHO = {'关系', '只有', '只要', '只是', '运动员'}
     for part in re.split(r'[^一-鿿]+', cau):
         n = len(part)
         for w, b in sau.items():   # từ ghép của bài sau xuất hiện trong câu
