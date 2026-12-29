@@ -37,6 +37,30 @@ for f in ['presenter.js','games.js','phatam.js','skills.js','games.css','skills.
 open(p,'w',encoding='utf-8').write(html)
 for d in ['img','h','m','icons','content','fonts','g','lib']: shutil.copytree(os.path.join(root,d),os.path.join(dist,d))
 for f in ['supabase.js','manifest.webmanifest','phatam.js','presenter.js','games.js','games.css','skills.js','skills.css','play.js','play.css','kiemtra.js','kiemtra.css','tuvung.js','tuvung.css']: shutil.copy(os.path.join(root,f),dist)
+# gộp ảnh, chữ chạy, âm TRÙNG NHAU trong cùng một cuốn (Cloudflare giới hạn 20.000 tệp): giữ một bản, sửa đường dẫn trong các tệp json
+import hashlib, glob
+def gop(b):
+    co,doi={},{}
+    for f in sorted(glob.glob(b+'/media/*/**/*',recursive=True)):
+        if not os.path.isfile(f) or f.endswith('.json'): continue
+        k=hashlib.md5(open(f,'rb').read()).hexdigest()+f[-5:]; r=os.path.relpath(f,b)
+        if k in co: doi[r]=co[k]; os.remove(f)
+        else: co[k]=r
+    return doi
+DOI={b:gop(os.path.join(dist,'content',b)) for b in sorted(os.listdir(os.path.join(dist,'content'))) if b.startswith('hsk-')}
+def thay(o,b):
+    if isinstance(o,dict): return {k:thay(v,b) for k,v in o.items()}
+    if isinstance(o,list): return [thay(v,b) for v in o]
+    if isinstance(o,str) and 'media/' in o:
+        if o in DOI.get(b,{}): return DOI[b][o]
+        m=re.match(r'(?:content/)?(hsk-\d)/(media/.*)$',o)
+        if m and m[2] in DOI.get(m[1],{}): return o[:-len(m[2])]+DOI[m[1]][m[2]]
+    return o
+import json
+for f in glob.glob(dist+'/content/*/*.json'):
+    b=os.path.basename(os.path.dirname(f)); t=open(f,encoding='utf-8').read()
+    if 'media/' in t: open(f,'w',encoding='utf-8').write(json.dumps(thay(json.loads(t),b),ensure_ascii=False,separators=(',',':')))
+print('gộp',sum(len(x) for x in DOI.values()),'tệp trùng')
 # khu YCT Thiếu nhi (trang riêng yct.html)
 for f in ['yct.css','yct.js']: shutil.copy(os.path.join(root,f),dist)
 y=open(os.path.join(root,'yct.html'),encoding='utf-8').read().replace('__BUILD__',build)

@@ -12,7 +12,8 @@ if H3: from tu_hsk3 import kiem
 else: from tu_hsk2 import kiem
 SRC = os.environ.get('YY_SRC', '/home/claude/h2/')   # img/<bài>/sNNN-k.png tách từ PPT bản cam
 UP = '/mnt/user-data/uploads/HSK 3.0/HSK2/'
-SACHNET = UP + 'PPT NEW HSK2/新HSK2教程.pdf'
+SACHNET = UP + 'PPT NEW HSK2/新HSK2教程.pdf'; LECH = 16
+if H3: SRC = os.environ.get('YY_SRC', '/home/claude/h3/'); SACHNET = SRC + 'sach.pdf'; LECH = 12   # tư liệu HSK 3: img, sach.pdf, mp/MP3 GIÁO TRÌNH NEW HSK3 3.0/N-k.mp3
 G = {}
 def nap(them=None):
     g = dict(them or {}); exec(compile(open(HERE + f'/noi_dung/{SACH}-{K}.py').read(), f'{SACH}-{K}.py', 'exec'), g); return g
@@ -68,7 +69,7 @@ def am():
     import chuan_bi_hsk2 as cb
     cb.C = C
     from cat_am_hsk1 import CatAm
-    c = CatAm(K, D.get('AM_DIR', UP + 'MP3 GIÁO TRÌNH NEW HSK2 3.0')); f = (lambda i: f'{BAI:02d}-{i}') if H3 else (lambda i: f'{K}-{i}')
+    c = CatAm(K, D.get('AM_DIR', SRC + 'mp/MP3 GIÁO TRÌNH NEW HSK3 3.0' if H3 else UP + 'MP3 GIÁO TRÌNH NEW HSK2 3.0')); f = lambda i: f'{K}-{i}'
     for i, bk in enumerate(D['BK']): c.thoai(f(2 * i + 1), f'k{i + 1}', [x[1] if len(x) == 3 else x[0] for x in (l for l in bk['loi'])]) if bk.get('am', True) else None
     for i, t in enumerate(TM):
         if t: c.tu(D.get('TM_AM', {}).get(i + 1, f(2 * i + 2)), f'tm{i + 1}', [(h, khoa(h)) for h in t])
@@ -110,7 +111,7 @@ def anh():
         im.save(O + name + '.webp', quality=86)
     if D.get('MT'):
         tr, boxes = D['MT']; t = f'/tmp/mt-{SACH}-{K}'
-        for tp in {b[4] if len(b) > 4 else tr for b in boxes}: subprocess.run(['pdftoppm', '-r', '240', '-png', '-singlefile', '-f', str(tp + D.get('LECH', 16)), '-l', str(tp + D.get('LECH', 16)), D.get('SACHNET', SACHNET), f'{t}-{tp}'], check=True)
+        for tp in {b[4] if len(b) > 4 else tr for b in boxes}: subprocess.run(['pdftoppm', '-r', '240', '-png', '-singlefile', '-f', str(tp + D.get('LECH', LECH)), '-l', str(tp + D.get('LECH', LECH)), D.get('SACHNET', SACHNET), f'{t}-{tp}'], check=True)
         for i, b in enumerate(boxes, 1):
             im = Image.open(f'{t}-{b[4] if len(b) > 4 else tr}.png').convert('RGB'); w, h = im.size
             im = im.crop((int(b[0] * w), int(b[1] * h), int(b[2] * w), int(b[3] * h))); im.thumbnail((1100, 1100)); im.save(O + f'mt-{i}.webp', quality=88)
@@ -171,6 +172,10 @@ def slide():
     out.append((g['cover_hsk3'] if H3 else g['cover_hsk2'])(f'第{so}课', T[0], f'Bài {K} · ' + T[1]))
     tpy = py(T[0]); 
     out.append(g['banner'](g['B1'], BAI, T[0], tpy, T[1], M + 'nhom-bia.webp')); g['fit_titles'](out[0], out[1])
+    for e in out[1]['els']:
+        if g['text_of'](e) == tpy:
+            r = e['tx']['p'][0]['runs'][0]
+            while r['sz'] > 14 and g['X'](g['tw'](tpy, r['sz'])) > 45.0: r['sz'] -= 0.5
     out.append(g['objectives'](T[0], T[1], tpy, D['MUCTIEU']))
     cu = TUCU(); on = D['ON']   # [(chữ)] 5 từ bài trước
     for h in on: g['V_MEAN'][h] = cu[h][1]; g['LEX'][h] = cu[h][0]
@@ -239,7 +244,7 @@ def slide():
     h2 = (len(TM[0]) + 1) if len(TM[0]) >= 5 else len(TM[0]) + len(TM[1])
     half = (len(ALLW) + 1) // 2; out.append(g['tong_ket'](ALLW[:half], ALLW[half:], D['TONGKET'], 'Phần 1', 'Phần 2', ' '))
     for j in range(0, len(ALLW), 16): out.append(g['vocab_table']('生词表 · Tổng hợp từ vựng' + (f' ({j // 16 + 1})' if len(ALLW) > 16 else ''), ALLW[j:j + 16], j + 1))
-    out.append(g['btvn_slide'](['★ Bài tập bắt buộc', '1.  Làm bài ở gian Thanh Đăng (BTVN) trên web', f'2.  Quay video đọc phân vai một bài khóa của bài {K}', '3.  Chép mỗi chữ mới một dòng, nộp ảnh trên Google Classroom', '☆ Bài tập khuyến khích', '1.  ' + D['BTVN_THEM'], '2.  Chơi các trò ở gian Du Nghệ Uyển']))
+    out.append(g['btvn_slide'](['★ Bài tập bắt buộc', ('1.  Làm bài ở gian Thanh Đăng (BTVN) trên web' if 'SBT' in D else '1.  Làm bài ở gian Hàn Mặc và Khoa Cử trên web'), f'2.  Quay video đọc phân vai một bài khóa của bài {K}', '3.  Chép mỗi chữ mới một dòng, nộp ảnh trên Google Classroom', '☆ Bài tập khuyến khích', '1.  ' + D['BTVN_THEM'], '2.  Chơi các trò ở gian Du Nghệ Uyển']))
     out.append(g['tam_biet'](f'Tan học! Hẹn gặp lại cả lớp ở Bài {BAI + 1}' if BAI < (18 if H3 else 15) else 'Chúc mừng cả lớp học xong trọn cuốn!'))
     for z in MR:
         if wbai(z): print('!! mở rộng vượt từ:', z, wbai(z))
@@ -406,6 +411,7 @@ def kynang():
 
 # ================= BTVN = SBT y nguyên =================
 def btvn():
+    if 'SBT' not in D: return print('chưa có SBT → chưa có BTVN')
     import btvn_hsk2 as bt
     bt.C = C; bt.reset(); B = D['SBT']; n = BAI; p0 = (n - 1) * 10
     s = re.sub(r'\n\s*\n+', '\n', open(SRC + 'ln.txt').read().replace('\x0c', '\n')); s = re.sub(r'[ \t]+', ' ', s)

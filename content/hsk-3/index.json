@@ -161,6 +161,10 @@
   "1": {
    "title": "我们去机场接你们 · Chúng tôi ra sân bay đón các bạn",
    "file": "1.json"
+  },
+  "2": {
+   "title": "你们想吃什么就点什么 · Các em muốn ăn gì thì gọi nấy",
+   "file": "2.json"
   }
  }
 }

@@ -1,0 +1,809 @@
+{
+ "lesson": "2",
+ "title": "你们想吃什么就点什么 · Các em muốn ăn gì thì gọi nấy",
+ "giangDuong": {
+  "source": "《新HSK教程3》第2课.pptx",
+  "slides": "slides-2.json"
+ },
+ "vocab": [
+  {
+   "h": "菜单",
+   "p": "càidān",
+   "m": "thực đơn",
+   "a": "media/2/w-caidan.mp3"
+  },
+  {
+   "h": "又",
+   "p": "yòu",
+   "m": "vừa… vừa…; lại",
+   "a": "media/2/w-you.mp3"
+  },
+  {
+   "h": "饿",
+   "p": "è",
+   "m": "đói",
+   "a": "media/2/w-e.mp3"
+  },
+  {
+   "h": "渴",
+   "p": "kě",
+   "m": "khát",
+   "a": "media/2/w-ke.mp3"
+  },
+  {
+   "h": "客气",
+   "p": "kèqi",
+   "m": "khách sáo, lịch sự",
+   "a": "media/2/w-keqi.mp3"
+  },
+  {
+   "h": "饮料",
+   "p": "yǐnliào",
+   "m": "đồ uống",
+   "a": "media/2/w-yinliao.mp3"
+  },
+  {
+   "h": "好久",
+   "p": "hǎojiǔ",
+   "m": "rất lâu",
+   "a": "media/2/w-haojiu.mp3"
+  },
+  {
+   "h": "服务",
+   "p": "fúwù",
+   "m": "phục vụ",
+   "a": "media/2/w-fuwu.mp3"
+  },
+  {
+   "h": "员",
+   "p": "yuán",
+   "m": "nhân viên, người làm…",
+   "a": "media/2/w-yuan.mp3"
+  },
+  {
+   "h": "双",
+   "p": "shuāng",
+   "m": "đôi",
+   "a": "media/2/w-shuang.mp3"
+  },
+  {
+   "h": "筷子",
+   "p": "kuàizi",
+   "m": "đũa",
+   "a": "media/2/w-kuaizi.mp3"
+  },
+  {
+   "h": "勺子",
+   "p": "sháozi",
+   "m": "thìa, muỗng",
+   "a": "media/2/w-shaozi.mp3"
+  },
+  {
+   "h": "碗",
+   "p": "wǎn",
+   "m": "bát",
+   "a": "media/2/w-wan.mp3"
+  },
+  {
+   "h": "马上",
+   "p": "mǎshàng",
+   "m": "ngay lập tức",
+   "a": "media/2/w-mashang.mp3"
+  },
+  {
+   "h": "热情",
+   "p": "rèqíng",
+   "m": "nhiệt tình",
+   "a": "media/2/w-reqing.mp3"
+  },
+  {
+   "h": "尝",
+   "p": "cháng",
+   "m": "nếm thử",
+   "a": "media/2/w-chang.mp3"
+  },
+  {
+   "h": "记",
+   "p": "jì",
+   "m": "nhớ, ghi",
+   "a": "media/2/w-ji.mp3"
+  },
+  {
+   "h": "用",
+   "p": "yòng",
+   "m": "dùng; dùng (ăn, uống)",
+   "a": "media/2/w-yong.mp3"
+  },
+  {
+   "h": "鸡",
+   "p": "jī",
+   "m": "gà",
+   "a": "media/2/w-ji1.mp3"
+  },
+  {
+   "h": "张",
+   "p": "zhāng",
+   "m": "tờ, tấm, cái (bàn, giấy…)",
+   "a": "media/2/w-zhang.mp3"
+  },
+  {
+   "h": "不用",
+   "p": "búyòng",
+   "m": "không cần",
+   "a": "media/2/w-buyong.mp3"
+  },
+  {
+   "h": "选",
+   "p": "xuǎn",
+   "m": "chọn",
+   "a": "media/2/w-xuan.mp3"
+  },
+  {
+   "h": "外卖",
+   "p": "wàimài",
+   "m": "đồ ăn giao tận nơi",
+   "a": "media/2/w-waimai.mp3"
+  },
+  {
+   "h": "方便",
+   "p": "fāngbiàn",
+   "m": "thuận tiện",
+   "a": "media/2/w-fangbian.mp3"
+  },
+  {
+   "h": "蛋糕",
+   "p": "dàngāo",
+   "m": "bánh ga-tô",
+   "a": "media/2/w-dangao.mp3"
+  },
+  {
+   "h": "只",
+   "p": "zhǐ",
+   "m": "chỉ",
+   "a": "media/2/w-zhi.mp3"
+  },
+  {
+   "h": "方便面",
+   "p": "fāngbiànmiàn",
+   "m": "mì ăn liền",
+   "a": "media/2/w-fangbianmian.mp3"
+  },
+  {
+   "h": "简单",
+   "p": "jiǎndān",
+   "m": "đơn giản",
+   "a": "media/2/w-jiandan.mp3"
+  }
+ ],
+ "camNang": {
+  "vocab": [
+   [
+    "菜单",
+    "càidān",
+    "thực đơn",
+    "这是菜单，您看看想吃什么。"
+   ],
+   [
+    "又",
+    "yòu",
+    "vừa… vừa…; lại",
+    "今天又下雨了。"
+   ],
+   [
+    "饿",
+    "è",
+    "đói",
+    "我饿了，我们去吃饭吧。"
+   ],
+   [
+    "渴",
+    "kě",
+    "khát",
+    "跑完步，我很渴。"
+   ],
+   [
+    "客气",
+    "kèqi",
+    "khách sáo, lịch sự",
+    "别客气，快请坐。"
+   ],
+   [
+    "饮料",
+    "yǐnliào",
+    "đồ uống",
+    "你想喝什么饮料？"
+   ],
+   [
+    "好久",
+    "hǎojiǔ",
+    "rất lâu",
+    "好久不见，你好吗？"
+   ],
+   [
+    "服务",
+    "fúwù",
+    "phục vụ",
+    "这家酒店的服务很好。"
+   ],
+   [
+    "员",
+    "yuán",
+    "nhân viên, người làm…",
+    "她是饭馆的服务员。"
+   ],
+   [
+    "双",
+    "shuāng",
+    "đôi",
+    "她有一双大眼睛。"
+   ],
+   [
+    "筷子",
+    "kuàizi",
+    "đũa",
+    "请给我一双筷子。"
+   ],
+   [
+    "勺子",
+    "sháozi",
+    "thìa, muỗng",
+    "服务员，请给我一个勺子。"
+   ],
+   [
+    "碗",
+    "wǎn",
+    "bát",
+    "桌子上有四个碗。"
+   ],
+   [
+    "马上",
+    "mǎshàng",
+    "ngay lập tức",
+    "电影马上开始了。"
+   ],
+   [
+    "热情",
+    "rèqíng",
+    "nhiệt tình",
+    "这儿的服务员真热情。"
+   ],
+   [
+    "尝",
+    "cháng",
+    "nếm thử",
+    "你尝尝我做的饺子。"
+   ],
+   [
+    "记",
+    "jì",
+    "nhớ, ghi",
+    "我记住他的电话号码了。"
+   ],
+   [
+    "用",
+    "yòng",
+    "dùng; dùng (ăn, uống)",
+    "我会用筷子。"
+   ],
+   [
+    "鸡",
+    "jī",
+    "gà",
+    "我喜欢吃鸡肉。"
+   ],
+   [
+    "张",
+    "zhāng",
+    "tờ, tấm, cái (bàn, giấy…)",
+    "我买了三张电影票。"
+   ],
+   [
+    "不用",
+    "búyòng",
+    "không cần",
+    "不用客气！"
+   ],
+   [
+    "选",
+    "xuǎn",
+    "chọn",
+    "你选好了吗？"
+   ],
+   [
+    "外卖",
+    "wàimài",
+    "đồ ăn giao tận nơi",
+    "今天太累了，我们点外卖吧。"
+   ],
+   [
+    "方便",
+    "fāngbiàn",
+    "thuận tiện",
+    "坐地铁很方便。"
+   ],
+   [
+    "蛋糕",
+    "dàngāo",
+    "bánh ga-tô",
+    "生日那天，我吃了蛋糕。"
+   ],
+   [
+    "只",
+    "zhǐ",
+    "chỉ",
+    "我只喝水，不喝饮料。"
+   ],
+   [
+    "方便面",
+    "fāngbiànmiàn",
+    "mì ăn liền",
+    "我晚上只吃了一碗方便面。"
+   ],
+   [
+    "简单",
+    "jiǎndān",
+    "đơn giản",
+    "这个题很简单。"
+   ]
+  ],
+  "gram": [
+   {
+    "t": "又……又……: vừa… vừa…",
+    "ex": [
+     [
+      "我现在还真是又饿又渴。",
+      "Bây giờ tôi đúng là vừa đói vừa khát."
+     ],
+     [
+      "这里的饭菜又便宜又好吃。",
+      "Đồ ăn ở đây vừa rẻ vừa ngon."
+     ]
+    ],
+    "q": "Sửa câu: 她又很高又很漂亮。",
+    "a": "她又高又漂亮。 (sau 又 không thêm 很)"
+   },
+   {
+    "t": "Từ để hỏi (2): từ để hỏi + 都 = bất kỳ",
+    "ex": [
+     [
+      "哪个菜都好吃。",
+      "Món nào cũng ngon."
+     ],
+     [
+      "家里什么吃的都没有。",
+      "Trong nhà chẳng có gì ăn."
+     ]
+    ],
+    "q": "Nói “Tôi đi đâu cũng được” thế nào?",
+    "a": "我去哪儿都可以。"
+   },
+   {
+    "t": "Từ để hỏi (3): ……什么就……什么",
+    "ex": [
+     [
+      "你们想吃什么就点什么。",
+      "Các em muốn ăn gì thì gọi nấy."
+     ],
+     [
+      "你想去哪儿，我们就去哪儿。",
+      "Bạn muốn đi đâu, chúng ta đi đó."
+     ]
+    ],
+    "q": "Sửa câu: 你想去哪儿，就我去哪儿。",
+    "a": "你想去哪儿，我就去哪儿。"
+   }
+  ],
+  "keys": [
+   "又 + Adj + 又 + Adj: 又饿又渴 (không thêm 很).",
+   "谁 / 什么 / 哪儿 / 哪个 + 都 + V: ai / gì / đâu / cái nào cũng….",
+   "想吃什么就点什么: hai từ để hỏi giống nhau.",
+   "好久没 + V + 了: lâu rồi không…: 好久没吃饺子了.",
+   "用 + đồ vật + V: 用筷子吃饭.",
+   "一双筷子 · 一张菜单 · 一碗米饭 · 一个勺子"
+  ]
+ },
+ "loiDai": {
+  "onTap": {
+   "hopqua": [
+    {
+     "k": "dich",
+     "q": "Tôi tưởng cô ấy là người Trung Quốc.",
+     "a": "我以为她是中国人。",
+     "ap": "Wǒ yǐwéi tā shì Zhōngguórén. (Bài 1)"
+    },
+    {
+     "k": "sua",
+     "q": "他看上去是很年轻的。",
+     "a": "他看上去很年轻。",
+     "ap": "Tā kàn shàngqù hěn niánqīng. (Bài 1)"
+    },
+    {
+     "k": "datcau",
+     "q": "着急",
+     "a": "别着急，我帮你找。",
+     "ap": "Bié zháojí, wǒ bāng nǐ zhǎo. (Bài 1)"
+    },
+    {
+     "k": "xep",
+     "tiles": [
+      "站在中间的",
+      "那个人",
+      "是",
+      "我哥哥"
+     ],
+     "a": "站在中间的那个人是我哥哥。",
+     "ap": "Zhàn zài zhōngjiān de nàge rén shì wǒ gēge. (Bài 1)"
+    }
+   ]
+  },
+  "kantu": [
+   {
+    "opts": [
+     "照片",
+     "菜单",
+     "外卖",
+     "筷子"
+    ],
+    "ans": 1,
+    "fb": "菜单  càidān · thực đơn",
+    "img": "content/hsk-3/media/2/h-caidan.webp"
+   },
+   {
+    "opts": [
+     "面条儿",
+     "水果",
+     "蛋糕",
+     "饮料"
+    ],
+    "ans": 3,
+    "fb": "饮料  yǐnliào · đồ uống",
+    "img": "content/hsk-3/media/2/h-yinliao.webp"
+   },
+   {
+    "opts": [
+     "勺子",
+     "筷子",
+     "笔",
+     "碗"
+    ],
+    "ans": 1,
+    "fb": "筷子  kuàizi · đũa",
+    "img": "content/hsk-3/media/2/h-kuaizi.webp"
+   },
+   {
+    "opts": [
+     "筷子",
+     "碗",
+     "杯子",
+     "勺子"
+    ],
+    "ans": 3,
+    "fb": "勺子  sháozi · thìa, muỗng",
+    "img": "content/hsk-3/media/2/h-shaozi.webp"
+   },
+   {
+    "opts": [
+     "杯子",
+     "桌子",
+     "碗",
+     "勺子"
+    ],
+    "ans": 2,
+    "fb": "碗  wǎn · bát",
+    "img": "content/hsk-3/media/2/h-wan.webp"
+   },
+   {
+    "opts": [
+     "蛋糕",
+     "鸡蛋",
+     "面包",
+     "饺子"
+    ],
+    "ans": 0,
+    "fb": "蛋糕  dàngāo · bánh ga-tô",
+    "img": "content/hsk-3/media/2/h-dangao.webp"
+   },
+   {
+    "opts": [
+     "行李",
+     "服务",
+     "外卖",
+     "菜单"
+    ],
+    "ans": 2,
+    "fb": "外卖  wàimài · đồ ăn giao tận nơi",
+    "img": "content/hsk-3/media/2/h-waimai.webp"
+   },
+   {
+    "opts": [
+     "方便面",
+     "包子",
+     "饺子",
+     "米饭"
+    ],
+    "ans": 0,
+    "fb": "方便面  fāngbiànmiàn · mì ăn liền",
+    "img": "content/hsk-3/media/2/h-fangbianmian.webp"
+   },
+   {
+    "opts": [
+     "鸟",
+     "狗",
+     "猫",
+     "鸡"
+    ],
+    "ans": 3,
+    "fb": "鸡  jī · gà",
+    "img": "content/hsk-3/media/2/h-ji1.webp"
+   },
+   {
+    "opts": [
+     "客气",
+     "热情",
+     "着急",
+     "方便"
+    ],
+    "ans": 1,
+    "fb": "热情  rèqíng · nhiệt tình",
+    "m": "nhiệt tình"
+   },
+   {
+    "opts": [
+     "已经",
+     "经常",
+     "好久",
+     "马上"
+    ],
+    "ans": 3,
+    "fb": "马上  mǎshàng · ngay lập tức",
+    "m": "ngay lập tức"
+   },
+   {
+    "opts": [
+     "年轻",
+     "简单",
+     "方便",
+     "重要"
+    ],
+    "ans": 1,
+    "fb": "简单  jiǎndān · đơn giản",
+    "m": "đơn giản"
+   }
+  ],
+  "qieshuiguo": [
+   {
+    "prompt": "这个菜又便宜＿＿好吃。",
+    "fruits": [
+     {
+      "t": "也",
+      "f": "tao"
+     },
+     {
+      "t": "都",
+      "f": "duahau"
+     },
+     {
+      "t": "还",
+      "f": "cam"
+     },
+     {
+      "t": "又",
+      "f": "dao"
+     }
+    ],
+    "ans": 3,
+    "fb": "这个菜又便宜又好吃。"
+   },
+   {
+    "prompt": "哪个颜色我＿＿喜欢。",
+    "fruits": [
+     {
+      "t": "又",
+      "f": "duahau"
+     },
+     {
+      "t": "都",
+      "f": "cam"
+     },
+     {
+      "t": "就",
+      "f": "chuoi"
+     },
+     {
+      "t": "只",
+      "f": "kiwi"
+     }
+    ],
+    "ans": 1,
+    "fb": "哪个颜色我都喜欢。"
+   },
+   {
+    "prompt": "你想喝什么＿＿喝什么。",
+    "fruits": [
+     {
+      "t": "还",
+      "f": "kiwi"
+     },
+     {
+      "t": "都",
+      "f": "cam"
+     },
+     {
+      "t": "又",
+      "f": "tao"
+     },
+     {
+      "t": "就",
+      "f": "dao"
+     }
+    ],
+    "ans": 3,
+    "fb": "你想喝什么就喝什么。"
+   },
+   {
+    "prompt": "请给我一＿＿筷子。",
+    "fruits": [
+     {
+      "t": "张",
+      "f": "kiwi"
+     },
+     {
+      "t": "个",
+      "f": "duahau"
+     },
+     {
+      "t": "双",
+      "f": "tao"
+     },
+     {
+      "t": "条",
+      "f": "cam"
+     }
+    ],
+    "ans": 2,
+    "fb": "请给我一双筷子。"
+   },
+   {
+    "prompt": "我＿＿没吃饺子了。",
+    "fruits": [
+     {
+      "t": "好久",
+      "f": "dao"
+     },
+     {
+      "t": "不用",
+      "f": "cam"
+     },
+     {
+      "t": "已经",
+      "f": "chuoi"
+     },
+     {
+      "t": "马上",
+      "f": "duahau"
+     }
+    ],
+    "ans": 0,
+    "fb": "我好久没吃饺子了。"
+   },
+   {
+    "prompt": "我买了两＿＿电影票。",
+    "fruits": [
+     {
+      "t": "双",
+      "f": "chuoi"
+     },
+     {
+      "t": "件",
+      "f": "duahau"
+     },
+     {
+      "t": "张",
+      "f": "dao"
+     },
+     {
+      "t": "条",
+      "f": "tao"
+     }
+    ],
+    "ans": 2,
+    "fb": "我买了两张电影票。"
+   },
+   {
+    "prompt": "他＿＿起来很年轻。",
+    "fruits": [
+     {
+      "t": "看",
+      "f": "cam"
+     },
+     {
+      "t": "听",
+      "f": "duahau"
+     },
+     {
+      "t": "说",
+      "f": "chuoi"
+     },
+     {
+      "t": "写",
+      "f": "dao"
+     }
+    ],
+    "ans": 0,
+    "fb": "他看起来很年轻。(Bài 1)"
+   },
+   {
+    "prompt": "我＿＿他是老师，但他是医生。",
+    "fruits": [
+     {
+      "t": "应该",
+      "f": "tao"
+     },
+     {
+      "t": "帮助",
+      "f": "chuoi"
+     },
+     {
+      "t": "发现",
+      "f": "kiwi"
+     },
+     {
+      "t": "以为",
+      "f": "duahau"
+     }
+    ],
+    "ans": 3,
+    "fb": "我以为他是老师，但他是医生。(Bài 1)"
+   }
+  ],
+  "guoqiao": [
+   {
+    "tiles": [
+     "我现在",
+     "又饿",
+     "又渴"
+    ],
+    "p": "Wǒ xiànzài yòu è yòu kě.",
+    "vi": "Tôi bây giờ vừa đói vừa khát."
+   },
+   {
+    "tiles": [
+     "想吃",
+     "什么",
+     "就点",
+     "什么"
+    ],
+    "p": "Xiǎng chī shénme jiù diǎn shénme.",
+    "vi": "Muốn ăn gì thì gọi nấy."
+   },
+   {
+    "tiles": [
+     "哪个菜",
+     "都",
+     "好吃"
+    ],
+    "p": "Nǎge cài dōu hǎochī.",
+    "vi": "Món nào cũng ngon."
+   },
+   {
+    "tiles": [
+     "我马上",
+     "给您",
+     "拿筷子"
+    ],
+    "p": "Wǒ mǎshàng gěi nín ná kuàizi.",
+    "vi": "Tôi lấy đũa cho quý khách ngay."
+   },
+   {
+    "tiles": [
+     "他的",
+     "头发",
+     "看上去",
+     "很长"
+    ],
+    "p": "Tā de tóufa kàn shàngqu hěn cháng.",
+    "vi": "Tóc anh ấy trông rất dài. (Bài 1)"
+   }
+  ]
+ }
+}

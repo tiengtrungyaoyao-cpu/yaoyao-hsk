@@ -1,0 +1,1836 @@
+{
+ "lesson": "2",
+ "noPy": true,
+ "cast": {
+  "wx": {
+   "img": "content/hsk-3/media/2/av-wangyixue.webp",
+   "zh": "王一雪",
+   "vi": "Vương Nhất Tuyết",
+   "v": "F"
+  },
+  "lw": {
+   "img": "content/hsk-3/media/2/av-liwen.webp",
+   "zh": "李文",
+   "vi": "Lý Văn",
+   "v": "M"
+  },
+  "bj": {
+   "img": "content/hsk-3/media/2/av-baijiayue.webp",
+   "zh": "白家月",
+   "vi": "Bạch Gia Nguyệt",
+   "v": "F"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "vi": "YAOYAO",
+   "v": "F2"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "wx",
+    "lw",
+    "bj"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "菜单",
+       "opts": [
+        "bát",
+        "mì ăn liền",
+        "giúp đỡ; sự giúp đỡ",
+        "thực đơn"
+       ],
+       "ans": 3,
+       "ex": "菜单: thực đơn."
+      },
+      {
+       "type": "lw",
+       "w": "饮料",
+       "opts": [
+        "nhiệt tình",
+        "đồ uống",
+        "đũa",
+        "chiều cao (người)"
+       ],
+       "ans": 1,
+       "ex": "饮料: đồ uống."
+      },
+      {
+       "type": "lw",
+       "w": "马上",
+       "opts": [
+        "nên; chắc là",
+        "vừa… vừa…; lại",
+        "mét",
+        "ngay lập tức"
+       ],
+       "ans": 3,
+       "ex": "马上: ngay lập tức."
+      },
+      {
+       "type": "lw",
+       "w": "热情",
+       "opts": [
+        "đồ uống",
+        "vali, thùng, hòm",
+        "nhiệt tình",
+        "quan trọng"
+       ],
+       "ans": 2,
+       "ex": "热情: nhiệt tình."
+      },
+      {
+       "type": "lw",
+       "w": "方便",
+       "opts": [
+        "thuận tiện",
+        "tờ, tấm, cái (bàn, giấy…)",
+        "tóc",
+        "giúp đỡ; sự giúp đỡ"
+       ],
+       "ans": 0,
+       "ex": "方便: thuận tiện."
+      },
+      {
+       "type": "lw",
+       "w": "简单",
+       "opts": [
+        "ảnh",
+        "sốt ruột, lo lắng",
+        "đơn giản",
+        "thuận tiện"
+       ],
+       "ans": 2,
+       "ex": "简单: đơn giản."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "筷子",
+       "pic": {
+        "img": "media/2/h-kuaizi.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "筷子: đũa."
+      },
+      {
+       "type": "ltf",
+       "w": "蛋糕",
+       "pic": {
+        "img": "media/2/h-dangao.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "蛋糕: bánh ga-tô."
+      },
+      {
+       "type": "ltf",
+       "w": "勺子",
+       "pic": {
+        "img": "media/2/h-wan.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 勺子 (thìa, muỗng); ảnh là 碗 (bát)."
+      },
+      {
+       "type": "ltf",
+       "w": "外卖",
+       "pic": {
+        "img": "media/2/h-waimai.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "外卖: đồ ăn giao tận nơi."
+      },
+      {
+       "type": "ltf",
+       "w": "方便面",
+       "pic": {
+        "img": "media/2/h-chang.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 方便面 (mì ăn liền); ảnh là 尝 (nếm thử)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "我又饿又渴，快给我拿点儿水。",
+         "au": "media/2/sk/dcd1bc9960.mp3"
+        }
+       ],
+       "zh": "我又饿又渴，快给我拿点儿水。",
+       "opts": [
+        {
+         "img": "media/2/h-keqi.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-dangao.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-ke.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "渴: khát.",
+       "au": "media/2/sk/dcd1bc9960.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "外卖已经在路上了，马上就到。",
+         "au": "media/2/sk/5866c73a15.mp3"
+        }
+       ],
+       "zh": "外卖已经在路上了，马上就到。",
+       "opts": [
+        {
+         "img": "media/2/h-caidan.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-waimai.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-fuwu.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "外卖: đồ ăn giao tận nơi.",
+       "au": "media/2/sk/5866c73a15.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "他不会用筷子，就用勺子吃。",
+         "au": "media/2/sk/6d6bfc314a.mp3"
+        }
+       ],
+       "zh": "他不会用筷子，就用勺子吃。",
+       "opts": [
+        {
+         "img": "media/2/h-wan.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-shaozi.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-kuaizi.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "用勺子: dùng thìa.",
+       "au": "media/2/sk/6d6bfc314a.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "你想吃饺子还是面条儿？",
+         "au": "media/2/sk/8955bf80ca.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "我吃什么都可以，你点吧。",
+         "au": "media/2/sk/dd18eef403.mp3"
+        }
+       ],
+       "opts": [
+        "李文吃什么都可以。",
+        "李文只想吃饺子。",
+        "李文不想吃饭。"
+       ],
+       "ans": 0,
+       "ex": "我吃什么都可以.",
+       "au": "media/2/sk/dae4e044399.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "这家饭馆的菜真好吃，也不贵。",
+         "au": "media/2/sk/0f95697a0a.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "是啊，服务也很热情，下次再来吧。",
+         "au": "media/2/sk/f9863f5752.mp3"
+        }
+       ],
+       "opts": [
+        "他们下次不来了。",
+        "这家饭馆的菜很贵。",
+        "这家饭馆的菜又便宜又好吃。"
+       ],
+       "ans": 2,
+       "ex": "真好吃，也不贵 = 又便宜又好吃.",
+       "au": "media/2/sk/d1c354220c6.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "你中午吃什么了？",
+         "au": "media/2/sk/091112af50.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "太忙了，只吃了一碗方便面。",
+         "au": "media/2/sk/f1aee1d80e.mp3"
+        }
+       ],
+       "opts": [
+        "白家月吃了外卖。",
+        "白家月没吃饭。",
+        "白家月吃了方便面。"
+       ],
+       "ans": 2,
+       "ex": "只吃了一碗方便面.",
+       "au": "media/2/sk/d8f25faa5e0.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "用不用我给你拿个勺子？",
+         "au": "media/2/sk/7d99454118.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "不用，我会用筷子。",
+         "au": "media/2/sk/6c7cc34a78.mp3"
+        }
+       ],
+       "opts": [
+        "白家月不会用筷子。",
+        "白家月不要勺子。",
+        "白家月要一个碗。"
+       ],
+       "ans": 1,
+       "ex": "不用 = không cần.",
+       "au": "media/2/sk/da0f38e5ea2.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "饮料",
+        "尝",
+        "好久",
+        "菜单",
+        "热情"
+       ],
+       "tts": [
+        {
+         "s": "wx",
+         "t": "服务员，请给我们一张菜单。",
+         "gap": "菜单",
+         "au": "media/2/sk/406e2e0715.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "你想喝什么饮料？",
+         "gap": "饮料",
+         "au": "media/2/sk/40f2c2e0ac.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "绿茶吧，我好久没喝了。",
+         "gap": "好久",
+         "au": "media/2/sk/8d55d5ca1e.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "那我们点两杯。你尝尝这个鸡肉饭。",
+         "gap": "尝",
+         "au": "media/2/sk/2060db03eb.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "这家的服务真热情，菜也好吃！",
+         "gap": "热情",
+         "au": "media/2/sk/4ff37436e3.mp3"
+        }
+       ],
+       "ex": {
+        "菜单": "thực đơn",
+        "饮料": "đồ uống",
+        "好久": "rất lâu",
+        "尝": "nếm thử",
+        "热情": "nhiệt tình"
+       },
+       "au": "media/2/sk/de787a65eac.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "wx",
+    "lw",
+    "bj"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "飞了这么远，现在还真是又饿又渴。",
+       "vi": "Bay xa thế này, giờ đúng là vừa đói vừa khát.",
+       "au": "media/2/k1-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "那多点点儿，别客气。你们喝什么饮料？",
+       "vi": "Vậy gọi nhiều một chút, đừng khách sáo. Các em uống gì?",
+       "au": "media/2/k1-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "好的，请等一下，我马上去拿。",
+       "vi": "Vâng, xin đợi một chút, tôi đi lấy ngay.",
+       "au": "media/2/k2-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "哪个菜都好吃。您点的这些菜真不错。",
+       "vi": "Món nào cũng ngon. Mấy món chị gọi tuyệt thật.",
+       "au": "media/2/k2-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "不用拿菜单，在手机上就能看到，也可以选好了让他们给你送。",
+       "vi": "Không cần lấy thực đơn, xem được trên điện thoại, cũng có thể chọn xong rồi bảo họ giao cho em.",
+       "au": "media/2/k3-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "对，现在很多饭馆都能送外卖，想吃什么就点什么。",
+       "vi": "Ừ, bây giờ rất nhiều quán giao tận nơi, muốn ăn gì thì gọi nấy.",
+       "au": "media/2/k3-5.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "现在回到中国了，每天能吃到妈妈做的饭，我真是太高兴了！",
+       "vi": "Bây giờ về Trung Quốc rồi, ngày nào cũng được ăn cơm mẹ nấu, tôi vui lắm!",
+       "au": "media/2/k4-4.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình.",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "你现在饿不饿？渴不渴？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你现在饿不饿？渴不渴？",
+         "au": "media/2/sk/18c91fee86.mp3"
+        }
+       ],
+       "model": "我又饿又渴。",
+       "prefix": [
+        "我又",
+        "我不",
+        "我很",
+        "有点儿",
+        "我饿",
+        "我渴"
+       ],
+       "acc": [
+        "我又饿又渴",
+        "我又",
+        "我不"
+       ],
+       "ex": "我又……又…… / 我不饿，……。",
+       "au": "media/2/sk/18c91fee86.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你经常点外卖吗？为什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你经常点外卖吗？为什么？",
+         "au": "media/2/sk/46cf42a0e1.mp3"
+        }
+       ],
+       "model": "我经常点外卖，因为很方便。",
+       "prefix": [
+        "我经常",
+        "我不",
+        "我很少",
+        "点外卖",
+        "因为",
+        "有时候"
+       ],
+       "acc": [
+        "我经常点外卖",
+        "我经常",
+        "我不"
+       ],
+       "ex": "我经常 / 很少点外卖，因为……。",
+       "au": "media/2/sk/46cf42a0e1.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你会用筷子吗？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你会用筷子吗？",
+         "au": "media/2/sk/44bc231adc.mp3"
+        }
+       ],
+       "model": "我会用筷子。",
+       "prefix": [
+        "我会",
+        "会",
+        "我不会",
+        "不会",
+        "筷子"
+       ],
+       "acc": [
+        "我会用筷子",
+        "我会",
+        "会"
+       ],
+       "ex": "我会 / 不会用筷子。",
+       "au": "media/2/sk/44bc231adc.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你好久没做什么了？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你好久没做什么了？",
+         "au": "media/2/sk/938e93949c.mp3"
+        }
+       ],
+       "model": "我好久没回家了。",
+       "prefix": [
+        "我好久",
+        "好久没"
+       ],
+       "acc": [
+        "我好久没回家了",
+        "我好久",
+        "好久没"
+       ],
+       "ex": "我好久没……了。",
+       "au": "media/2/sk/938e93949c.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你最喜欢哪家饭馆？那儿怎么样？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你最喜欢哪家饭馆？那儿怎么样？",
+         "au": "media/2/sk/3da31df905.mp3"
+        }
+       ],
+       "model": "我最喜欢学校旁边的饭馆，菜又便宜又好吃。",
+       "prefix": [
+        "我最喜欢",
+        "我喜欢",
+        "饭馆",
+        "又便宜",
+        "好吃",
+        "那儿"
+       ],
+       "acc": [
+        "我最喜欢学校旁边的饭馆",
+        "我最喜欢",
+        "我喜欢"
+       ],
+       "ex": "我最喜欢……，那儿的菜又……又……。",
+       "au": "media/2/sk/3da31df905.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/2/h-chang.webp",
+        "alt": ""
+       },
+       "model": "他在尝菜。",
+       "keys": [
+        [
+         "尝",
+         "吃"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "他在尝菜。",
+         "au": "media/2/sk/b244d630e4.mp3"
+        }
+       ],
+       "au": "media/2/sk/b244d630e4.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/2/h-reqing.webp",
+        "alt": ""
+       },
+       "model": "这位服务员很热情。",
+       "keys": [
+        [
+         "服务员"
+        ],
+        [
+         "热情",
+         "漂亮",
+         "好"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "这位服务员很热情。",
+         "au": "media/2/sk/fd41c938db.mp3"
+        }
+       ],
+       "au": "media/2/sk/fd41c938db.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "bj"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "蛋糕",
+        "照片",
+        "发现",
+        "好像"
+       ],
+       "ans": 0,
+       "ex": "dàngāo = 蛋糕.",
+       "q": "Chữ Hán của: dàngāo"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "员",
+        "长",
+        "饿",
+        "张"
+       ],
+       "ans": 2,
+       "ex": "è = 饿.",
+       "q": "Chữ Hán của: è"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "饿",
+        "选",
+        "接",
+        "瘦"
+       ],
+       "ans": 1,
+       "ex": "xuǎn = 选.",
+       "q": "Chữ Hán của: xuǎn"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "护照",
+        "年轻",
+        "头发",
+        "筷子"
+       ],
+       "ans": 3,
+       "ex": "kuàizi = 筷子.",
+       "q": "Chữ Hán của: kuàizi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "zhí",
+        "zhǐ",
+        "zhī",
+        "zhì"
+       ],
+       "ans": 1,
+       "ex": "只: zhǐ.",
+       "q": "Phiên âm của 只",
+       "zh": "只",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "yǒu",
+        "yóu",
+        "yōu",
+        "yòu"
+       ],
+       "ans": 3,
+       "ex": "又: yòu.",
+       "q": "Phiên âm của 又",
+       "zh": "又",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "kéqi",
+        "kēqi",
+        "kèqi",
+        "kěqi"
+       ],
+       "ans": 2,
+       "ex": "客气: kèqi.",
+       "q": "Phiên âm của 客气",
+       "zh": "客气",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Nghe mẫu rồi tự đọc từng câu; bật nghĩa khi cần.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "今天的晚饭",
+       "lines": [
+        {
+         "s": "bj",
+         "t": "今天我又忙又累，下班的时候已经八点了。",
+         "vi": "Hôm nay tôi vừa bận vừa mệt, lúc tan làm đã tám giờ rồi.",
+         "au": "media/2/sk/6ebc41f8ce.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "回到家，我发现家里什么吃的都没有。",
+         "vi": "Về đến nhà, tôi phát hiện trong nhà chẳng có gì ăn.",
+         "au": "media/2/sk/cf75586e06.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "我不想做饭，就在手机上点了外卖。",
+         "vi": "Tôi không muốn nấu cơm nên đặt đồ ăn trên điện thoại.",
+         "au": "media/2/sk/7bc8e7d89d.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "我选了一碗面条儿和一杯绿茶，只要二十五块钱。",
+         "vi": "Tôi chọn một bát mì và một cốc trà xanh, chỉ hết hai mươi lăm tệ.",
+         "au": "media/2/sk/76b4231784.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "外卖很快就到了，外卖员还客气地说：“请慢用！”",
+         "vi": "Đồ ăn đến rất nhanh, anh giao hàng còn lịch sự nói: “Mời chị dùng!”",
+         "au": "media/2/sk/78ad16cc35.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "点外卖又快又方便，但是我还是最喜欢吃妈妈做的饭。",
+         "vi": "Đặt đồ ăn vừa nhanh vừa tiện, nhưng tôi vẫn thích cơm mẹ nấu nhất.",
+         "au": "media/2/sk/68177d1c54.mp3"
+        }
+       ],
+       "au": "media/2/sk/dfbad6343d8.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "她下班的时候很累。",
+       "ans": true,
+       "ex": "又忙又累."
+      },
+      {
+       "type": "rtf",
+       "zh": "家里有很多吃的。",
+       "ans": false,
+       "ex": "什么吃的都没有."
+      },
+      {
+       "type": "rtf",
+       "zh": "她点了面条儿和绿茶。",
+       "ans": true,
+       "ex": "一碗面条儿和一杯绿茶."
+      },
+      {
+       "type": "rtf",
+       "zh": "外卖员说话不客气。",
+       "ans": false,
+       "ex": "客气地说：“请慢用！”"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc đoạn văn, trả lời câu hỏi (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "她为什么点外卖？",
+       "model": "因为她又忙又累，不想做饭。",
+       "keys": [
+        [
+         "累",
+         "忙",
+         "不想做饭",
+         "没有"
+        ]
+       ],
+       "ex": "因为她又忙又累，不想做饭。"
+      },
+      {
+       "type": "rq",
+       "zh": "外卖多少钱？",
+       "model": "二十五块钱。",
+       "keys": [
+        [
+         "二十五",
+         "25"
+        ]
+       ],
+       "ex": "二十五块钱。"
+      },
+      {
+       "type": "rq",
+       "zh": "她最喜欢吃什么？",
+       "model": "她最喜欢吃妈妈做的饭。",
+       "keys": [
+        [
+         "妈妈"
+        ]
+       ],
+       "ex": "她最喜欢吃妈妈做的饭。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你们几位？喝什么饮料？",
+         "两位，来两杯绿茶。"
+        ],
+        [
+         "你想去哪儿吃饭？",
+         "去哪儿都可以。"
+        ],
+        [
+         "我能用一下你的手机吗？",
+         "没问题，你用吧。"
+        ],
+        [
+         "这个菜怎么样？",
+         "又好看又好吃。"
+        ]
+       ],
+       "ex": "喝什么 → 绿茶; 去哪儿 → 去哪儿都可以; 用手机 → 你用吧; 怎么样 → 又好看又好吃."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "饿",
+       "vi": "đói"
+      },
+      {
+       "type": "stroke",
+       "ch": "渴",
+       "vi": "khát"
+      },
+      {
+       "type": "stroke",
+       "ch": "碗",
+       "vi": "bát"
+      },
+      {
+       "type": "stroke",
+       "ch": "选",
+       "vi": "chọn"
+      },
+      {
+       "type": "stroke",
+       "ch": "简",
+       "vi": "đơn giản (简单)"
+      },
+      {
+       "type": "stroke",
+       "ch": "糕",
+       "vi": "bánh (蛋糕)"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "又大",
+        "又漂亮",
+        "这个房子"
+       ],
+       "ans": "这个房子又大又漂亮",
+       "ex": "Trật tự đúng: 这个房子又大又漂亮。",
+       "as": "这个房子又大又漂亮。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "我",
+        "都不",
+        "什么饮料",
+        "想喝"
+       ],
+       "ans": "我什么饮料都不想喝",
+       "ex": "Trật tự đúng: 我什么饮料都不想喝。",
+       "as": "我什么饮料都不想喝。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "就去",
+        "哪儿",
+        "我们",
+        "你想去哪儿"
+       ],
+       "ans": "你想去哪儿我们就去哪儿",
+       "ex": "Trật tự đúng: 你想去哪儿，我们就去哪儿。",
+       "as": "你想去哪儿，我们就去哪儿。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "点外卖了",
+        "没",
+        "她",
+        "好久"
+       ],
+       "ans": "她好久没点外卖了",
+       "ex": "Trật tự đúng: 她好久没点外卖了。",
+       "as": "她好久没点外卖了。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "就",
+        "外卖员",
+        "马上",
+        "到了"
+       ],
+       "ans": "外卖员马上就到了",
+       "ex": "Trật tự đúng: 外卖员马上就到了。",
+       "as": "外卖员马上就到了。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi vừa đói vừa khát.",
+       "model": "我又饿又渴。",
+       "keys": [
+        [
+         "又饿"
+        ],
+        [
+         "又渴"
+        ]
+       ],
+       "ex": "又 + Adj + 又 + Adj.",
+       "forbid": [
+        "又很"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Món nào cũng ngon.",
+       "model": "哪个菜都好吃。",
+       "keys": [
+        [
+         "哪个菜",
+         "什么菜"
+        ],
+        [
+         "都好吃"
+        ]
+       ],
+       "ex": "哪个 + N + 都."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Bạn muốn ăn gì thì gọi nấy.",
+       "model": "你想吃什么就点什么。",
+       "keys": [
+        [
+         "想吃什么"
+        ],
+        [
+         "点什么"
+        ]
+       ],
+       "ex": "……什么就……什么."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Lâu rồi tôi không ăn sủi cảo.",
+       "model": "我好久没吃饺子了。",
+       "keys": [
+        [
+         "好久没"
+        ],
+        [
+         "饺子"
+        ]
+       ],
+       "ex": "Câu mẫu: 我好久没吃饺子了。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn tranh, viết câu",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “只”.",
+       "model": "我中午只吃了一碗方便面。",
+       "keys": [
+        [
+         "只"
+        ],
+        [
+         "方便面",
+         "面"
+        ]
+       ],
+       "ex": "Câu mẫu: 我中午只吃了一碗方便面。",
+       "pic": {
+        "img": "media/2/h-fangbianmian.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu nói về quán ăn này.",
+       "model": "这家饭馆的服务员很热情。",
+       "keys": [
+        [
+         "饭馆",
+         "服务员",
+         "他们"
+        ]
+       ],
+       "ex": "Câu mẫu: 这家饭馆的服务员很热情。",
+       "pic": {
+        "img": "media/2/nhom-k2.webp",
+        "alt": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
+  "on-co": {
+   "cast": [
+    "wx",
+    "lw",
+    "bj"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ôn các bài trước: nghe từ, chọn nghĩa",
+     "k": "Từ vựng các bài trước",
+     "go": "Cẩm Nang các bài trước",
+     "items": [
+      {
+       "type": "lw",
+       "w": "以为",
+       "opts": [
+        "tưởng là",
+        "giúp đỡ; sự giúp đỡ",
+        "nhiệt tình",
+        "thìa, muỗng"
+       ],
+       "ans": 0,
+       "ex": "以为: tưởng là.",
+       "au": "media/1/w-yiwei.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "身高",
+       "opts": [
+        "đón",
+        "mang theo; dẫn, đưa",
+        "chiều cao (người)",
+        "đôi"
+       ],
+       "ans": 2,
+       "ex": "身高: chiều cao (người).",
+       "au": "media/1/w-shengao.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "着急",
+       "opts": [
+        "sốt ruột, lo lắng",
+        "chiều cao (người)",
+        "tưởng là",
+        "mất, làm mất"
+       ],
+       "ans": 0,
+       "ex": "着急: sốt ruột, lo lắng.",
+       "au": "media/1/w-zhaoji.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "发现",
+       "opts": [
+        "sốt ruột, lo lắng",
+        "dùng; dùng (ăn, uống)",
+        "chiều cao (người)",
+        "phát hiện, nhận ra"
+       ],
+       "ans": 3,
+       "ex": "发现: phát hiện, nhận ra.",
+       "au": "media/1/w-faxian.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "年轻",
+       "opts": [
+        "tờ, tấm, cái (bàn, giấy…)",
+        "trẻ",
+        "khách sáo, lịch sự",
+        "hình như"
+       ],
+       "ans": 1,
+       "ex": "年轻: trẻ.",
+       "au": "media/1/w-nianqing.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ôn ngữ pháp các bài trước",
+     "k": "Ngữ pháp bài cũ",
+     "go": "Cẩm Nang các bài trước",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "下去",
+        "上去",
+        "过去"
+       ],
+       "ans": 1,
+       "ex": "Bài 1: 看上去 + Adj.",
+       "zh": "他看＿＿很年轻。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "长头发很",
+        "头发长长",
+        "头发很长"
+       ],
+       "ans": 1,
+       "ex": "Bài 1: định ngữ nhiều lớp.",
+       "zh": "那个＿＿的女孩儿是我妹妹。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "哪儿",
+        "怎么",
+        "那儿吗"
+       ],
+       "ans": 0,
+       "ex": "Bài 1: từ để hỏi chỉ nơi không xác định.",
+       "zh": "我好像在＿＿见过他。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "帮助",
+        "应该",
+        "以为"
+       ],
+       "ans": 2,
+       "ex": "Bài 1: 以为: tưởng là.",
+       "zh": "我＿＿今天星期天，忘了上课。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ôn Bài 2: ngữ pháp",
+     "k": "Ngữ pháp Bài 2",
+     "go": "Cẩm Nang Bài 2",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "和",
+        "也很",
+        "又"
+       ],
+       "ans": 2,
+       "ex": "又……又…….",
+       "zh": "他又高＿＿瘦。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "他们谁都",
+        "谁",
+        "什么人是"
+       ],
+       "ans": 1,
+       "ex": "谁都: ai cũng.",
+       "zh": "＿＿都认识他。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "你去哪儿，我就去哪儿。",
+        "你去哪儿，就我去哪儿。",
+        "你去哪儿就我去那儿。"
+       ],
+       "ans": 0,
+       "ex": "S₂ đứng trước 就.",
+       "q": "Câu nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我哪儿都不想去。",
+        "我不想都去哪儿。",
+        "我都不想去哪儿。"
+       ],
+       "ans": 0,
+       "ex": "Từ để hỏi + 都 + 不.",
+       "q": "Câu nào đúng?"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối bài cũ với bài mới",
+     "k": "Hỏi – đáp",
+     "go": "Giảng Đường Bài 2",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你怎么这么着急？",
+         "我的手机丢了。"
+        ],
+        [
+         "你想吃什么蛋糕？",
+         "你买什么，我就吃什么。"
+        ],
+        [
+         "站在门口的服务员是谁？",
+         "是新来的小李。"
+        ],
+        [
+         "这个照片上的人真像你！",
+         "那是我姐姐。"
+        ]
+       ],
+       "ex": "着急 → 手机丢了; 什么蛋糕 → 买什么就吃什么; 站在门口的 → 小李; 像你 → 姐姐."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "很热情",
+        "那个",
+        "服务员",
+        "高个子的"
+       ],
+       "ans": "那个高个子的服务员很热情",
+       "ex": "Trật tự đúng: 那个高个子的服务员很热情。",
+       "as": "那个高个子的服务员很热情。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "用筷子",
+        "她",
+        "用得",
+        "不太好"
+       ],
+       "ans": "她用筷子用得不太好",
+       "ex": "Trật tự đúng: 她用筷子用得不太好。",
+       "as": "她用筷子用得不太好。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "看上去",
+        "你",
+        "又累",
+        "又忙"
+       ],
+       "ans": "你看上去又忙又累",
+       "ex": "Trật tự đúng: 你看上去又忙又累。",
+       "as": "你看上去又忙又累。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "一张",
+        "请",
+        "菜单",
+        "给我"
+       ],
+       "ans": "请给我一张菜单",
+       "ex": "Trật tự đúng: 请给我一张菜单。",
+       "as": "请给我一张菜单。"
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "wx",
+    "lw",
+    "bj"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "碗",
+       "pic": {
+        "img": "media/2/h-wan.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "碗: bát."
+      },
+      {
+       "type": "ltf",
+       "w": "饮料",
+       "pic": {
+        "img": "media/2/h-yinliao.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "饮料: đồ uống."
+      },
+      {
+       "type": "ltf",
+       "w": "菜单",
+       "pic": {
+        "img": "media/2/h-waimai.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 菜单 (thực đơn); ảnh là 外卖 (đồ ăn giao tận nơi)."
+      },
+      {
+       "type": "ltf",
+       "w": "蛋糕",
+       "pic": {
+        "img": "media/2/h-fangbianmian.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 蛋糕 (bánh ga-tô); ảnh là 方便面 (mì ăn liền)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "生日快乐！这是我们给你买的蛋糕。",
+         "au": "media/2/sk/8dc9846fdd.mp3"
+        }
+       ],
+       "zh": "生日快乐！这是我们给你买的蛋糕。",
+       "opts": [
+        {
+         "img": "media/2/h-fangbianmian.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-yinliao.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-dangao.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "蛋糕: bánh ga-tô.",
+       "au": "media/2/sk/8dc9846fdd.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "服务员，请再拿一双筷子。",
+         "au": "media/2/sk/6127990c1b.mp3"
+        }
+       ],
+       "zh": "服务员，请再拿一双筷子。",
+       "opts": [
+        {
+         "img": "media/2/h-wan.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-kuaizi.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-shaozi.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "一双筷子: một đôi đũa.",
+       "au": "media/2/sk/6127990c1b.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "四个人在饭馆吃饭，高高兴兴的。",
+         "au": "media/2/sk/52c82d5dbc.mp3"
+        }
+       ],
+       "zh": "四个人在饭馆吃饭，高高兴兴的。",
+       "opts": [
+        {
+         "img": "media/2/h-waimai.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/nhom-k1.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/2/h-chang.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "在饭馆吃饭.",
+       "au": "media/2/sk/52c82d5dbc.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu hỏi, chọn câu trả lời",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "绿茶吧。",
+        "我不饿。",
+        "在饭馆喝。"
+       ],
+       "ans": 0,
+       "ex": "喝什么 → 绿茶吧。",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "您想喝点儿什么？",
+         "au": "media/2/sk/be853785f6.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/2/sk/be853785f6.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "用筷子吃。",
+        "我选好了。",
+        "我不太饿。"
+       ],
+       "ans": 2,
+       "ex": "只吃一点儿 → 不太饿。",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "你怎么只吃这么一点儿？",
+         "au": "media/2/sk/961d07c8b6.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/2/sk/961d07c8b6.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "去哪儿都可以。",
+        "坐地铁去。",
+        "你什么时候有时间就什么时候去。"
+       ],
+       "ans": 2,
+       "ex": "什么时候 → 什么时候……。",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "我们什么时候去？",
+         "au": "media/2/sk/96c11de377.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/2/sk/96c11de377.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "不谢。",
+        "不用，谢谢。",
+        "用筷子。"
+       ],
+       "ans": 1,
+       "ex": "用不用 → 不用，谢谢。",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "用不用我帮你？",
+         "au": "media/2/sk/a6aa49eb34.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/2/sk/a6aa49eb34.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "饮料",
+        "蛋糕",
+        "外卖"
+       ],
+       "ans": 0,
+       "ex": "饮料: đồ uống.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/2/h-yinliao.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "筷子",
+        "勺子",
+        "菜单"
+       ],
+       "ans": 0,
+       "ex": "筷子: đũa.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/2/h-kuaizi.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "鸡",
+        "碗",
+        "方便面"
+       ],
+       "ans": 2,
+       "ex": "方便面: mì ăn liền.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/2/h-fangbianmian.webp",
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "客气",
+        "简单",
+        "热情"
+       ],
+       "ans": 1,
+       "ex": "这个题很简单，我马上就做完了。",
+       "zh": "这个题很＿＿，我马上就做完了。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "好久",
+        "方便",
+        "简单"
+       ],
+       "ans": 1,
+       "ex": "我家旁边有地铁站，很方便。",
+       "zh": "我家旁边有地铁站，很＿＿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "选",
+        "用",
+        "尝"
+       ],
+       "ans": 0,
+       "ex": "这些书你选一本吧，我送你。",
+       "zh": "这些书你＿＿一本吧，我送你。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "写着",
+        "尝",
+        "记"
+       ],
+       "ans": 2,
+       "ex": "他的电话号码我记住了。",
+       "zh": "他的电话号码我＿＿住了。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "点外卖还是出去吃？",
+         "点外卖吧，外面下雨呢。"
+        ],
+        [
+         "你怎么又买饮料了？",
+         "太热了，我渴了。"
+        ],
+        [
+         "这儿的服务怎么样？",
+         "非常热情。"
+        ],
+        [
+         "请再给我一个勺子。",
+         "好的，我马上去拿。"
+        ]
+       ],
+       "ex": "还是 → 点外卖吧; 饮料 → 渴了; 服务 → 热情; 勺子 → 马上去拿."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "note": "Sắp xếp thẻ thành câu; gõ chữ Hán.",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "我",
+        "简单的菜",
+        "只会",
+        "做"
+       ],
+       "ans": "我只会做简单的菜",
+       "ex": "Trật tự đúng: 我只会做简单的菜。",
+       "as": "我只会做简单的菜。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "喜欢",
+        "吃蛋糕",
+        "谁",
+        "都"
+       ],
+       "ans": "谁都喜欢吃蛋糕",
+       "ex": "Trật tự đúng: 谁都喜欢吃蛋糕。",
+       "as": "谁都喜欢吃蛋糕。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Đi tàu điện vừa nhanh vừa tiện.",
+       "model": "坐地铁又快又方便。",
+       "keys": [
+        [
+         "地铁"
+        ],
+        [
+         "又快又方便",
+         "又方便又快"
+        ]
+       ],
+       "ex": "Câu mẫu: 坐地铁又快又方便。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Bạn không cần đợi tôi.",
+       "model": "你不用等我。",
+       "keys": [
+        [
+         "不用"
+        ],
+        [
+         "等我"
+        ]
+       ],
+       "ex": "Câu mẫu: 你不用等我。"
+      },
+      {
+       "type": "rq",
+       "zh": "你喜欢自己做饭还是点外卖？为什么？",
+       "model": "我喜欢点外卖，因为又快又方便。",
+       "keys": [
+        [
+         "做饭",
+         "外卖"
+        ]
+       ],
+       "ex": "Trả lời theo ý em: 我喜欢……，因为又……又……。"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

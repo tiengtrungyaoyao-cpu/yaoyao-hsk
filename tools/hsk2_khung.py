@@ -478,17 +478,19 @@ def order_slide(title, items, grammar=True):
     if grammar: corner_label(s)
     return s
 
-def rewrite_slide(title, items):
+def rewrite_slide(title, items, ins='Viết lại câu với “多……啊”.'):
     s = base(title, 'sc', tabs=False)
-    instr(s, '改写句子', 'Viết lại câu với “多……啊”: bấm để xem đáp án.')
+    instr(s, '改写句子', ins)
     n = len(items); top = 29.0; step = (92.0 - top) / n
+    dai = any(tw(a, 31.0) > 38.0 * 9.6 or tw(b, 31.0) > 40.0 * 9.6 for a, b in items)   # câu dài: đề ở trên, đáp án ở dưới
     for k, (a, b) in enumerate(items):
         y = top + k * step
         s['els'].append(T(5.0, y, 5.0, 8.5, f'{k + 1}.', 31.0, GOLD, 'Calibri'))
-        s['els'].append(T(10.0, y, 38.0, 8.5, [[run(a, 31.0, INK, 'KaiTi')]], wrap=False))
-        s['els'].append(T(47.5, y, 5.0, 8.5, '→', 30.0, GOLD, 'Calibri', 'ctr'))
-        bl = BOX(53.0, y + 0.3, 42.5, 8.0, CREAM, GOLD, 0.3, n='Ô đáp án')
-        e = T(54.0, y + 0.3, 41.0, 8.0, [[run(b, 31.0, RED, 'KaiTi')]], hid=True, wrap=False, n='Đáp án')
+        s['els'].append(T(10.0, y, 86.0 if dai else 38.0, 8.5, [[run(a, 31.0, INK, 'KaiTi')]], wrap=False))
+        xx, yy = (10.0, y + 9.0) if dai else (47.5, y); W = 80.0 if dai else 42.5
+        s['els'].append(T(xx, yy, 5.0, 8.5, '→', 30.0, GOLD, 'Calibri', 'ctr'))
+        bl = BOX(xx + 5.5, yy + 0.3, W, 8.0, CREAM, GOLD, 0.3, n='Ô đáp án')
+        e = T(xx + 6.5, yy + 0.3, W - 1.5, 8.0, [[run(b, 31.0, RED, 'KaiTi')]], hid=True, wrap=False, n='Đáp án')
         s['els'] += [bl, e]; s['steps'].append(show(e['id']))
     corner_label(s)
     return s

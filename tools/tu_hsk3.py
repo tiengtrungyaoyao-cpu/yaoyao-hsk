@@ -29,6 +29,7 @@ BAI = {k: v.split() for k, v in BAI.items()}
 THEM = ('点儿 高高兴兴 烤鸭 了 着 过 地 得 的 吧 啊 就 还是 再 又 但是 虽然 所以 因为 最 比 跟 给 让 叫 自己 一起 有人 里面 上面 前面 后面 旁边 个子 高个子 看上去 看起来 行李箱 '
         '机票 名字 电话 手机 大包 包 样 什么样 怎么样 这样 那样 出来 出去 进来 回来 过来 过去 走出 站到 找到 看到 看见 拿错 走错 十几 几个 一些 不少 有点儿 姐 一雪姐 '
         '男孩儿 女孩儿 小文 年轻人 快 慢 日记 岁 高 长 新来 中国菜 黑 白 红 绿 天 晚上 下个 上个 件 条 问 门口 等 家月他们 女人 男人 见 时 路 句 边 家 间 位 飞 到 回 开').split()
+THEM += '谢 李 步 跑步 时候 起 起床 早起 只有 只要 只是'.split()
 BO = {'又', '句'}
 THEM = [w for w in THEM if w not in BO]
 
@@ -43,12 +44,20 @@ def kiem(cau, bai, da_day=None):
     if da_day is not None and bai == 1 and '长' not in da_day: ok.add('长')  # 长 cháng (HSK 2)
     sau = {w: b for w, b in sau.items() if w not in ok}
     bad = []
+    CHO = {'只有', '只要', '只是', '运动员'}
     for part in re.split(r'[^一-鿿]+', cau):
-        i = 0
-        while i < len(part):
-            for L in range(min(6, len(part) - i), 0, -1):
-                w = part[i:i + L]
-                if w in sau: bad.append(f'{w}(Bài {sau[w]})'); i += L; break
-                if w in ok: i += L; break
-            else: bad.append(part[i] + '(chưa học)'); i += 1
+        n = len(part)
+        for w, b in sau.items():   # từ ghép của bài sau xuất hiện trong câu
+            if len(w) > 1 and w in part and w not in CHO: bad.append(f'{w}(Bài {b})')
+        co = [True] + [False] * n; tu = [None] * (n + 1)   # tách từ: có cách tách nào chỉ gồm từ đã học?
+        for i in range(n):
+            if not co[i]: co[i + 1] = co[i + 1] or False
+            for L in range(1, 7):
+                if co[i] and i + L <= n and part[i:i + L] in ok: co[i + L] = True
+        if not co[n]:
+            i = 0
+            while i < n:
+                for L in range(min(6, n - i), 0, -1):
+                    if part[i:i + L] in ok: i += L; break
+                else: bad.append(part[i] + (f'(Bài {sau[part[i]]})' if part[i] in sau else '(chưa học)')); i += 1
     return bad

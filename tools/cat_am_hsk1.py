@@ -67,8 +67,9 @@ class CatAm:
         def ng(a, b):
             if (a, b) not in cache: cache[(a, b)] = self.nghe(x[int(a * 16000):int(b * 16000)])
             return cache[(a, b)]
-        for gap in (0.45, 0.35, 0.28, 0.22, 0.16, 0.12):
-            S = self.doan(x, 0.012, gap); m = len(S)
+        for ng_, gap in [(0.012, g) for g in (0.45, 0.35, 0.28, 0.22, 0.16, 0.12)] + [(t, g) for t in (0.03, 0.06, 0.1) for g in (0.28, 0.16, 0.08)]:
+            if ng_ > 0.012 and best: break   # ngưỡng cao chỉ dùng khi hai lần đọc dính nhau
+            S = self.doan(x, ng_, gap); m = len(S)
             if not 2 * n <= m <= 5 * n: continue
             D = [[-1e9] * (m + 1) for _ in range(2 * n + 1)]; B = [[None] * (m + 1) for _ in range(2 * n + 1)]
             for b in range(m + 1): D[0][b] = -0.3 * b
@@ -88,7 +89,14 @@ class CatAm:
                     t, a = B[j][b]
                     if t == 'lay': R.append((S[a][0], S[b - 1][1])); j -= 1
                     b = a
-                best = (D[2 * n][m], R[::-1])
+                R = R[::-1]
+                if ng_ > 0.012:   # nới về biên thật của đoạn (đoạn chỉ chứa một lần đọc)
+                    TH = self.doan(x, 0.012, 0.12); R2 = []
+                    for a0, b0 in R:
+                        t = [q for q in TH if q[0] <= a0 + .05 and q[1] >= b0 - .05]
+                        R2.append(tuple(t[0][:2]) if t and sum(1 for p in R if t[0][0] - .05 <= p[0] and p[1] <= t[0][1] + .05) == 1 else (a0, b0))
+                    R = R2
+                best = (D[2 * n][m], R)
         if not best: print(f'!! {f}: không ghép được'); return
         for j, (w, key) in enumerate(words):
             c = []
