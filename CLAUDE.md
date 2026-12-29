@@ -283,7 +283,7 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - skills.js: đề thi có câu nối thì số câu nhảy theo số cặp; đoạn đọc nhận xuống dòng `\n`.
 
 ## Còn thiếu trên web (29/12/2026)
-- HSK 1, HSK 2: ĐỦ. HSK 3: làm tiếp từ Bài 2 (còn Bài 2–18, x1–x6, r1, r2, kt; BTVN chờ PDF SBT HSK 3).
+- HSK 1, HSK 2: ĐỦ. HSK 3: Bài 1–6 đã lên web (29/12/2026). Còn Bài 7–18, x1–x6, r1, r2, kt; BTVN chờ PDF SBT HSK 3.
 - YCT 1, YCT 2: đủ. YCT 3–4: chưa làm. Boya Sơ cấp 1: đủ.
 
 ## Luyện nói tự do (28/12/2026)
@@ -302,3 +302,10 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - Chủ đề đã xếp lại cho khớp cả ba cấp bằng `tools/tu-vung/xep_chu_de.py` (chạy lại sau mỗi lần `tu_vung.py nap`). 2 file Excel HSK 1, 2 của cô VẪN 15 chủ đề (chưa sửa, chờ cô bảo).
 - Âm: âm sách HSK → âm sách Boya (chép sẵn 330 từ vào `content/tu-vung/a`) → giọng máy có tự kiểm. Khoảng 20 từ ngắn cắt tay từ cụm từ (矮 段 北 扫 窄…): ĐỪNG xóa thư mục `a`. Chạy song song: `YY_AM=0/2 python3 tools/tu_vung.py`. 得 (děi) có mã riêng `得.dei`.
 - **Cloudflare Pages miễn phí giới hạn 20.000 tệp/lần đưa lên; `dist/` hiện 12.066 tệp** (âm thanh là chính). Gần 18.000 thì phải gộp âm hoặc chuyển âm sang chỗ khác.
+
+## HSK 3 · đang làm dở (cô cho nghỉ chiều 29/12/2026, mai làm tiếp)
+- Bài 2–6 xong, dựng bằng `tools/h2.py hsk-3 N` + `tools/noi_dung/hsk-3-N.py`. Từ mở rộng CHỜ CÔ DUYỆT: 2 在饭馆, 3 家里, 4 动物, 5 爱好, 6 出行.
+- Bài 7, 8, 9: MỚI viết nội dung (`tools/noi_dung/hsk-3-7|8|9.py`), CHƯA lên web. Bài 7 dựng lần đầu bị lỗi: thiếu `skills-7.json` (bước soan/kynang chưa ra tệp) → chạy lại `h2.py hsk-3 7` xem lỗi. Bài 8, 9 chưa dựng trọn, chưa xem slide. Bài 9: `emo.py` báo thiếu biểu tượng `direct-hit` (ảnh 为了) → đổi tên khác.
+- Mở rộng dự kiến: 7 水果, 8 看病, 9 比赛. Trang sách (in): 10:86, 11:95, 12:104, 13:115, 14:124, 15:133, 16:144, 17:154, 18:163; PDF = in + 12. Trang tự đánh giá: x3 tr.084–085.
+- Kịch bản phụ lưu ở `tools/dung_h3/` (vốn chạy ở `/tmp` và `/home/claude/h3`, chép ra lại nếu mất): `lay.sh N đầu cuối` lấy ảnh PPT + trang sách; `tron.sh N` dựng trọn + kiểm; `clean.py`, `emo.py` kiểm tệp nội dung. PPT cam lấy lại từ máy cô.
+- `build.py` tự gộp tệp trùng nhau trong một cuốn; `CAT_TAY` trong tệp nội dung = mốc cắt âm bằng tay khi máy cắt sai.
