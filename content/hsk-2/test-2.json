@@ -1,0 +1,309 @@
+{
+ "book": "hsk-2",
+ "test": 2,
+ "title": "Bài test 2 · Bài 6–10",
+ "tu": 6,
+ "den": 10,
+ "minutes": 25,
+ "mc": [
+  {
+   "k": "nghe",
+   "q": "Quán cà phê ở đâu?",
+   "opts": [
+    "Ngay cạnh trung tâm thương mại",
+    "Trong trung tâm thương mại",
+    "Cạnh trường học",
+    "Cách đây năm cây số"
+   ],
+   "ex": "就在商场旁边: ngay bên cạnh trung tâm thương mại.",
+   "au": "media/test/dec38b3bdc2.mp3",
+   "loi": [
+    [
+     "Nữ",
+     "咖啡店离这儿远吗？"
+    ],
+    [
+     "Nam",
+     "不远，就在商场旁边，走五分钟就到了。"
+    ]
+   ],
+   "id": "m1",
+   "ans": 0
+  },
+  {
+   "k": "nghe",
+   "q": "Bạn nam chơi bóng rổ thế nào?",
+   "opts": [
+    "Không giỏi lắm nhưng rất thích",
+    "Rất giỏi",
+    "Không biết chơi",
+    "Giỏi nhưng không thích"
+   ],
+   "ex": "打得不太好，但是很喜欢.",
+   "au": "media/test/d3599f1d8d3.mp3",
+   "loi": [
+    [
+     "Nữ",
+     "你篮球打得怎么样？"
+    ],
+    [
+     "Nam",
+     "打得不太好，但是我很喜欢打。"
+    ]
+   ],
+   "id": "m2",
+   "ans": 0
+  },
+  {
+   "k": "hinh",
+   "q": "Nhìn hình, chọn từ đúng.",
+   "img": "media/7/h-youyong.webp",
+   "opts": [
+    "游泳",
+    "跑步",
+    "篮球",
+    "足球"
+   ],
+   "ex": "游泳 yóuyǒng: bơi",
+   "id": "m3",
+   "ans": 0
+  },
+  {
+   "k": "hinh",
+   "q": "Nhìn hình, chọn từ đúng.",
+   "img": "media/6/h-dangao.webp",
+   "opts": [
+    "蛋糕",
+    "面包",
+    "鱼",
+    "肉"
+   ],
+   "ex": "蛋糕 dàngāo: bánh ga-tô",
+   "id": "m4",
+   "ans": 0
+  },
+  {
+   "k": "py",
+   "q": "Chọn phiên âm đúng.",
+   "zh": "舒服",
+   "opts": [
+    "shūfu",
+    "shūfǔ",
+    "xūfu",
+    "shùfu"
+   ],
+   "ex": "舒服 shūfu: dễ chịu",
+   "id": "m5",
+   "ans": 0
+  },
+  {
+   "k": "dien",
+   "q": "Chọn từ điền vào chỗ trống.",
+   "zh": "弟弟跑___很快。",
+   "opts": [
+    "得",
+    "地",
+    "的",
+    "过"
+   ],
+   "ex": "V + 得 + tính từ",
+   "id": "m6",
+   "ans": 0
+  },
+  {
+   "k": "dien",
+   "q": "Chọn từ điền vào chỗ trống.",
+   "zh": "今天比昨天___冷。",
+   "opts": [
+    "更",
+    "很",
+    "太",
+    "真"
+   ],
+   "ex": "Sau 比 dùng 更 / 还, không dùng 很.",
+   "id": "m7",
+   "ans": 0
+  },
+  {
+   "k": "vitri",
+   "q": "Đặt “就” vào chỗ nào thì đúng?",
+   "zh": "我一A下课B去C打球D。",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 1,
+   "giu": 1,
+   "ex": "一……就……: 我一下课就去打球。",
+   "id": "m8"
+  },
+  {
+   "k": "dap",
+   "q": "Chọn câu đáp phù hợp.",
+   "zh": "你喝茶还是喝咖啡？",
+   "opts": [
+    "咖啡吧。",
+    "是的，我喝。",
+    "我不去。",
+    "茶在桌子上。"
+   ],
+   "ex": "Câu hỏi A 还是 B: chọn một trong hai.",
+   "id": "m9",
+   "ans": 0
+  },
+  {
+   "k": "doc",
+   "q": "Đọc đoạn văn, chọn câu đúng với nội dung.",
+   "zh": "明天是妈妈的生日。她工作很忙，常常忘了自己的生日。我和爸爸给她买了一条红色的裤子，还准备了一个大大的蛋糕。",
+   "opts": [
+    "妈妈常常忘了自己的生日。",
+    "今天是妈妈的生日。",
+    "他们给妈妈买了一个书包。",
+    "妈妈自己买了蛋糕。"
+   ],
+   "ex": "常常忘了自己的生日.",
+   "id": "m10",
+   "ans": 0
+  }
+ ],
+ "tl": [
+  {
+   "k": "nghe",
+   "q": "Nghe rồi gõ lại câu bằng chữ Hán.",
+   "acc": [
+    "我们快要考试了。"
+   ],
+   "au": "media/test/68455d0c56.mp3",
+   "loi": [
+    [
+     "",
+     "我们快要考试了。"
+    ]
+   ],
+   "id": "t1"
+  },
+  {
+   "k": "nghe",
+   "q": "Nghe rồi gõ lại câu bằng chữ Hán.",
+   "acc": [
+    "他高兴地打开了礼物。"
+   ],
+   "au": "media/test/597ea5c1d0.mp3",
+   "loi": [
+    [
+     "",
+     "他高兴地打开了礼物。"
+    ]
+   ],
+   "id": "t2"
+  },
+  {
+   "k": "py",
+   "q": "Đọc phiên âm, gõ câu bằng chữ Hán.",
+   "zh": "Wǒ jiā lí xuéxiào hěn jìn.",
+   "acc": [
+    "我家离学校很近。"
+   ],
+   "id": "t3"
+  },
+  {
+   "k": "py",
+   "q": "Đọc phiên âm, gõ câu bằng chữ Hán.",
+   "zh": "Shēngrì kuàilè!",
+   "acc": [
+    "生日快乐！"
+   ],
+   "id": "t4"
+  },
+  {
+   "k": "xep",
+   "q": "Sắp xếp các từ thành câu đúng rồi gõ lại cả câu.",
+   "zh": "没有 / 我的 / 高 / 哥哥 / 个子 / 那么",
+   "acc": [
+    "我的个子没有哥哥那么高。"
+   ],
+   "id": "t5"
+  },
+  {
+   "k": "sua",
+   "q": "Câu này sai. Em gõ lại câu đúng.",
+   "zh": "他踢足球得很好。",
+   "acc": [
+    "他踢足球踢得很好。",
+    "他足球踢得很好。"
+   ],
+   "ex": "V + O + V + 得 + Adj.",
+   "id": "t6"
+  },
+  {
+   "k": "dich",
+   "q": "Dịch sang tiếng Trung.",
+   "vi": "Mặc dù trời mưa, nhưng anh ấy vẫn đi chạy bộ.",
+   "acc": [
+    "虽然下雨，但是他还是去跑步了。",
+    "虽然下雨了，但是他还是去跑步了。",
+    "虽然下雨，但是他还去跑步。",
+    "虽然下雨，但是他还是去跑步。",
+    "虽然下雨，但他还是去跑步了。"
+   ],
+   "id": "t7"
+  },
+  {
+   "k": "dich",
+   "q": "Dịch sang tiếng Trung.",
+   "vi": "Tôi đợi anh ấy một tiếng rồi.",
+   "acc": [
+    "我等他一个小时了。",
+    "我等了他一个小时了。",
+    "我等他等了一个小时了。",
+    "我等了他一个小时。"
+   ],
+   "id": "t8"
+  },
+  {
+   "k": "tl",
+   "q": "Trả lời câu hỏi bằng một câu đầy đủ.",
+   "zh": "你有什么爱好？",
+   "acc": [
+    "我的爱好是游泳，我每个星期都去游泳。"
+   ],
+   "keys": [
+    [
+     "爱好",
+     "喜欢",
+     "爱"
+    ]
+   ],
+   "mo": 1,
+   "id": "t9"
+  },
+  {
+   "k": "doan",
+   "q": "Viết 4 câu về một người bạn của em: vóc dáng, sở thích, làm giỏi việc gì, so với em thế nào.",
+   "acc": [
+    "我朋友个子很高。他的爱好是打篮球。他篮球打得非常好。他比我跑得快。"
+   ],
+   "keys": [
+    [
+     "朋友",
+     "同学"
+    ],
+    [
+     "爱好",
+     "喜欢"
+    ],
+    [
+     "得"
+    ],
+    [
+     "比",
+     "没有"
+    ]
+   ],
+   "mo": 1,
+   "id": "t10"
+  }
+ ]
+}

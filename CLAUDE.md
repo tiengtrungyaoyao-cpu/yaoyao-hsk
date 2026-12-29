@@ -255,7 +255,7 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - `#tui-tong-hop` = Tổng hợp từ vựng: mỗi từ kèm câu ví dụ của `camNang.vocab` (cột 4) + ô gõ lại câu, so chữ ngay, lưu `S.go[từ]`; có nút Ẩn câu mẫu. Bài mới chỉ cần `camNang.vocab` đủ câu ví dụ là tự có.
 - `#tui-ngu-phap` = tra ngữ pháp cả cuốn, tự gom từ `camNang.gram`.
 - Buổi `r3` 语法总结 (HSK 1, HSK 2; `NP_HALLS` = Giảng Đường, Lôi Đài, Du Nghệ) = Tổng hợp ngữ pháp dạng bài giảng như r4 web Boya.
-- r3 dựng bằng `python3 tools/dung_slides_r3.py hsk-1|hsk-2` (hàm chép từ `dung_slides_r4.py` Boya; nội dung + dữ liệu Lôi Đài ở `tools/ngu_phap_hsk1.py`, `ngu_phap_hsk2.py`; ghi slides-r3.json, r3.json, index.json). HSK 1: 52 slide, HSK 2: 45 slide, không phiên âm, ví dụ chỉ chữ Hán. **HSK 2 Bài 8–15 soạn theo TÊN điểm ở mục lục, CHƯA đối chiếu sách**: câu so sánh ghi nhãn chung "Bài 8–13", chưa có “有”字句(2) Bài 15 → khi có sách thì sửa.
+- r3 dựng bằng `python3 tools/dung_slides_r3.py hsk-1|hsk-2` (hàm chép từ `dung_slides_r4.py` Boya; nội dung + dữ liệu Lôi Đài ở `tools/ngu_phap_hsk1.py`, `ngu_phap_hsk2.py`; ghi slides-r3.json, r3.json, index.json). HSK 1: 52 slide, HSK 2: 45 slide, không phiên âm, ví dụ chỉ chữ Hán. HSK 2 Bài 8–15 đã đối chiếu sách 29/12/2026.
 - Máy cô: chế độ tự động đã chặn xin quyền thư mục `HSK 3.0` (28/12/2026) → cần cô tự bấm Add folder.
 
 ## HSK 2 Bài 8 và trọn bộ HSK 1 (28/12/2026)
@@ -271,13 +271,20 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 
 - **Tổng kết 3 (x3, Bài 7–9)** (29/12/2026): `soan_hsk2_x3.py` + `dung_slides_hsk2_x3.py` + `bai_noi.py hsk-2 x3` (31 slide; BTVN 14 câu). x4 chép từ x3; hộp quà 4 câu.
 
-## Còn thiếu trên web (rà 28/12/2026)
-- HSK 1: ĐỦ 28 buổi (p1–p4, Bài 1–15, x1–x5, r1–r3, kt) + test 1–3.
-- **Làm tiếp từ HSK 2 Bài 10** (就要考试了). Thư mục `HSK 3.0` đã kết nối, lấy được tệp trên máy cô.
-- HSK 2: Bài 10–15, x4, x5, r1, r2, kt, test 2–3. Đã có Bài 1–9, x1–x3, r3, test 1. r3 phần Bài 8–15 cần đối chiếu lại với sách.
-- HSK 3: Bài 2–18, x1–x6, r1, r2, kt; Bài 1 còn thiếu BTVN (chờ SBT).
-- YCT 1, YCT 2: đủ. YCT 3–4: chưa làm.
-- Boya Sơ cấp 1: ĐỦ trọn cuốn (p1–p4, Bài 1–30, r1–r4, kt, test 1–6) 28/12/2026.
+## Công cụ dựng bài gọn (29/12/2026) — DÙNG CHO MỌI BÀI HSK TỪ HSK 2 BÀI 10
+- Mỗi bài MỘT tệp nội dung `tools/noi_dung/<cuốn>-<bài>.py` (mẫu: hsk-2-13…15) → `python3 tools/h2.py <cuốn> N [am anh slide noi soan kynang btvn]` → `skills_audio.py`, `kiem_am.py N`, `hz_data.py`, `phat_am.py`, `build.py`. Chạy lại `kynang` xong PHẢI chạy lại `skills_audio.py` (không thì mất âm).
+- Tổng kết x: `tools/tong_ket.py <cuốn> x<k>` (mẫu hsk-2-x5). Ôn tập r1, r2, thi cuối khóa kt: `tools/on_tap.py <cuốn> r1|r2|kt [PDF 学练手册]` (mẫu hsk-2-r1/r2/kt, điểm ngữ pháp ở `<cuốn>-gp.py`). KHÔNG chạy `kiem_am.py` cho các buổi ôn.
+- Ảnh từ mới thiếu thì vẽ biểu tượng Fluent (MIT) bằng `tools/anh_emoji.py`: `('E','icon'|'a+b')`.
+- `skills_audio.doc_chu`: 教 đọc jiāo (trừ 教室, 教学…), V + 得 đọc de.
+
+## HSK 2 đủ trọn cuốn (29/12/2026)
+- Bài 10–15, x4, x5, r1, r2, kt, test 2–3; r3 đã đối chiếu Bài 8–15 với sách. Khoa Cử kt = đề 60 câu cuối 学练手册 y nguyên, phần nghe ĐỌC MÁY (máy cô không có băng đề này).
+- Từ vựng mở rộng CHỜ CÔ DUYỆT: Bài 9 đồ uống, 10 đồ dùng học tập · môn học, 11 thân thể, 12 thời tiết, 13 quà tặng, 14 ngày Tết, 15 đi du lịch.
+- skills.js: đề thi có câu nối thì số câu nhảy theo số cặp; đoạn đọc nhận xuống dòng `\n`.
+
+## Còn thiếu trên web (29/12/2026)
+- HSK 1, HSK 2: ĐỦ. HSK 3: làm tiếp từ Bài 2 (còn Bài 2–18, x1–x6, r1, r2, kt; BTVN chờ PDF SBT HSK 3).
+- YCT 1, YCT 2: đủ. YCT 3–4: chưa làm. Boya Sơ cấp 1: đủ.
 
 ## Luyện nói tự do (28/12/2026)
 - Trò chuyện / nhìn tranh nói: máy viết ra câu em vừa nói rồi chấm theo chính câu đó (`ngheTuDo` trong phatam.js), không ép theo câu mẫu. Chi tiết ở CLAUDE.md web Boya. Lối vào mở bài test có thêm ở đầu danh sách bài và trong ô 测 (chỉ giáo viên thấy).

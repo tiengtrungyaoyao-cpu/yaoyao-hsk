@@ -232,7 +232,7 @@ function testBody(n,k,H){const s=st(n,k),U=hallUnits(n,k),mins=H.minutes||20;
  if(!s.sub&&left){clearInterval(TICK);TICK=setInterval(()=>{const el=document.getElementById('sk-clock');if(!el){clearInterval(TICK);return}const l=Math.max(0,end-Date.now());el.textContent=fmt(l);if(!l){clearInterval(TICK);submitTest(n,k,true)}},1000)}
  const answered=U.filter(u=>{const b=u.split('-').slice(0,2).join('-');const it=find(n,k,b);if(!it)return false;return TXT.includes(it.type)?((s.draft||{})[b]||'').trim():s.a[u]}).length;
  let num=0;HIDE=!s.sub;
- const parts=H.parts.map((p,pi)=>`<div class="part"><h3>${esc(p.t)}</h3>${p.hsk?`<span class="sk-hsk">${esc(p.hsk)}</span>`:''}${p.note?`<p class="sk-note">${esc(p.note)}</p>`:''}${p.items.map((it,ii)=>{if(it.type!=='card')num++;return item(n,k,it,pi+'-'+ii,num)}).join('')}</div>`).join('');
+ const parts=H.parts.map((p,pi)=>`<div class="part"><h3>${esc(p.t)}</h3>${p.hsk?`<span class="sk-hsk">${esc(p.hsk)}</span>`:''}${p.note?`<p class="sk-note">${esc(p.note)}</p>`:''}${p.items.map((it,ii)=>{if(it.type!=='card')num++;const nn=num;if(it.type==='match')num+=it.pairs.length-1;return item(n,k,it,pi+'-'+ii,nn)}).join('')}</div>`).join('');
  HIDE=false;
  const r=scoreOf(n,k);
  return head+(s.sub?doneBox(n,k,r):`<div class="sk-clockbar">⏳ Còn <b id="sk-clock">${fmt(left)}</b> · Đã làm ${answered}/${U.length} câu</div>`)+parts+

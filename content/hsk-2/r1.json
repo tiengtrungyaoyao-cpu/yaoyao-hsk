@@ -1,0 +1,3042 @@
+{
+ "lesson": "r1",
+ "title": "复习一 · Ôn tập 1 · Bài 1–10",
+ "giangDuong": {
+  "source": "tổng hợp Bài 1–10",
+  "slides": "slides-r1.json"
+ },
+ "vocab": [
+  {
+   "h": "就",
+   "p": "jiù",
+   "m": "chính là (nhấn mạnh)",
+   "a": "media/1/w-jiu.mp3"
+  },
+  {
+   "h": "给",
+   "p": "gěi",
+   "m": "cho, tới (ai)",
+   "a": "media/1/w-gei.mp3"
+  },
+  {
+   "h": "让",
+   "p": "ràng",
+   "m": "bảo, để, nhờ",
+   "a": "media/1/w-rang.mp3"
+  },
+  {
+   "h": "接",
+   "p": "jiē",
+   "m": "đón",
+   "a": "media/1/w-jie.mp3"
+  },
+  {
+   "h": "次",
+   "p": "cì",
+   "m": "lần",
+   "a": "media/1/w-ci.mp3"
+  },
+  {
+   "h": "旅游",
+   "p": "lǚyóu",
+   "m": "du lịch",
+   "a": "media/1/w-lvyou.mp3"
+  },
+  {
+   "h": "帮忙",
+   "p": "bāngmáng",
+   "m": "giúp đỡ",
+   "a": "media/1/w-bangmang.mp3"
+  },
+  {
+   "h": "不好意思",
+   "p": "bù hǎoyìsi",
+   "m": "xin lỗi, ngại quá",
+   "a": "media/1/w-buhaoyisi.mp3"
+  },
+  {
+   "h": "已经",
+   "p": "yǐjīng",
+   "m": "đã",
+   "a": "media/1/w-yijing.mp3"
+  },
+  {
+   "h": "那",
+   "p": "nà",
+   "m": "vậy thì, thế thì",
+   "a": "media/1/w-na.mp3"
+  },
+  {
+   "h": "介绍",
+   "p": "jièshào",
+   "m": "giới thiệu",
+   "a": "media/1/w-jieshao.mp3"
+  },
+  {
+   "h": "有时",
+   "p": "yǒushí",
+   "m": "có lúc, đôi khi",
+   "a": "media/1/w-youshi.mp3"
+  },
+  {
+   "h": "懂",
+   "p": "dǒng",
+   "m": "hiểu",
+   "a": "media/1/w-dong.mp3"
+  },
+  {
+   "h": "意思",
+   "p": "yìsi",
+   "m": "ý, ý nghĩa",
+   "a": "media/1/w-yisi.mp3"
+  },
+  {
+   "h": "北京烤鸭",
+   "p": "Běijīng Kǎoyā",
+   "m": "vịt quay Bắc Kinh",
+   "a": "media/1/w-kaoya.mp3"
+  },
+  {
+   "h": "公交车",
+   "p": "gōngjiāochē",
+   "m": "xe buýt",
+   "a": "media/2/w-gongjiaoche.mp3"
+  },
+  {
+   "h": "但",
+   "p": "dàn",
+   "m": "nhưng",
+   "a": "media/2/w-dan.mp3"
+  },
+  {
+   "h": "车站",
+   "p": "chēzhàn",
+   "m": "trạm xe, bến xe",
+   "a": "media/2/w-chezhan.mp3"
+  },
+  {
+   "h": "远",
+   "p": "yuǎn",
+   "m": "xa",
+   "a": "media/2/w-yuan.mp3"
+  },
+  {
+   "h": "打车",
+   "p": "dǎchē",
+   "m": "gọi taxi, bắt taxi",
+   "a": "media/2/w-dache.mp3"
+  },
+  {
+   "h": "还是",
+   "p": "háishi",
+   "m": "tốt hơn là, thôi thì",
+   "a": "media/2/w-haishi.mp3"
+  },
+  {
+   "h": "北京大学",
+   "p": "Běijīng Dàxué",
+   "m": "Đại học Bắc Kinh (北大)",
+   "a": "media/2/w-beida.mp3"
+  },
+  {
+   "h": "啊",
+   "p": "a",
+   "m": "quá, thật (cảm thán)",
+   "a": "media/2/w-a.mp3"
+  },
+  {
+   "h": "万",
+   "p": "wàn",
+   "m": "vạn, mười nghìn",
+   "a": "media/2/w-wan.mp3"
+  },
+  {
+   "h": "名",
+   "p": "míng",
+   "m": "(lượng từ chỉ người)",
+   "a": "media/2/w-ming.mp3"
+  },
+  {
+   "h": "网上",
+   "p": "wǎngshang",
+   "m": "trên mạng",
+   "a": "media/2/w-wangshang.mp3"
+  },
+  {
+   "h": "外国",
+   "p": "wàiguó",
+   "m": "nước ngoài",
+   "a": "media/2/w-waiguo.mp3"
+  },
+  {
+   "h": "间",
+   "p": "jiān",
+   "m": "gian, phòng (lượng từ)",
+   "a": "media/2/w-jian.mp3"
+  },
+  {
+   "h": "教室",
+   "p": "jiàoshì",
+   "m": "phòng học",
+   "a": "media/2/w-jiaoshi.mp3"
+  },
+  {
+   "h": "票",
+   "p": "piào",
+   "m": "vé",
+   "a": "media/2/w-piao.mp3"
+  },
+  {
+   "h": "别",
+   "p": "bié",
+   "m": "đừng",
+   "a": "media/2/w-bie.mp3"
+  },
+  {
+   "h": "过来",
+   "p": "guòlai",
+   "m": "qua đây, lại đây",
+   "a": "media/2/w-guolai.mp3"
+  },
+  {
+   "h": "回来",
+   "p": "huílai",
+   "m": "quay về, quay lại",
+   "a": "media/3/w-huilai.mp3"
+  },
+  {
+   "h": "这么",
+   "p": "zhème",
+   "m": "như vậy, thế này",
+   "a": "media/3/w-zheme.mp3"
+  },
+  {
+   "h": "完",
+   "p": "wán",
+   "m": "xong, hết",
+   "a": "media/3/w-wan.mp3"
+  },
+  {
+   "h": "一起",
+   "p": "yìqǐ",
+   "m": "cùng, cùng nhau",
+   "a": "media/3/w-yiqi.mp3"
+  },
+  {
+   "h": "出去",
+   "p": "chūqu",
+   "m": "đi ra, ra ngoài",
+   "a": "media/3/w-chuqu.mp3"
+  },
+  {
+   "h": "洗",
+   "p": "xǐ",
+   "m": "rửa, giặt",
+   "a": "media/3/w-xi.mp3"
+  },
+  {
+   "h": "自己",
+   "p": "zìjǐ",
+   "m": "tự, tự mình, bản thân",
+   "a": "media/3/w-ziji.mp3"
+  },
+  {
+   "h": "拿",
+   "p": "ná",
+   "m": "cầm, lấy",
+   "a": "media/3/w-na.mp3"
+  },
+  {
+   "h": "手",
+   "p": "shǒu",
+   "m": "tay",
+   "a": "media/3/w-shou.mp3"
+  },
+  {
+   "h": "为什么",
+   "p": "wèi shénme",
+   "m": "tại sao",
+   "a": "media/3/w-weishenme.mp3"
+  },
+  {
+   "h": "不错",
+   "p": "búcuò",
+   "m": "không tồi, hay",
+   "a": "media/3/w-bucuo.mp3"
+  },
+  {
+   "h": "送",
+   "p": "sòng",
+   "m": "đưa, tiễn, tặng",
+   "a": "media/3/w-song.mp3"
+  },
+  {
+   "h": "回去",
+   "p": "huíqu",
+   "m": "quay về, về",
+   "a": "media/3/w-huiqu.mp3"
+  },
+  {
+   "h": "每",
+   "p": "měi",
+   "m": "mỗi, hằng (ngày…)",
+   "a": "media/3/w-mei.mp3"
+  },
+  {
+   "h": "累",
+   "p": "lèi",
+   "m": "mệt",
+   "a": "media/3/w-lei.mp3"
+  },
+  {
+   "h": "西安",
+   "p": "Xī'ān",
+   "m": "Tây An (cố đô Trung Quốc)",
+   "a": "media/3/w-xian.mp3"
+  },
+  {
+   "h": "过",
+   "p": "guo",
+   "m": "đã từng (trợ từ)",
+   "a": "media/4/w-guo.mp3"
+  },
+  {
+   "h": "商场",
+   "p": "shāngchǎng",
+   "m": "trung tâm thương mại",
+   "a": "media/4/w-shangchang.mp3"
+  },
+  {
+   "h": "进去",
+   "p": "jìnqu",
+   "m": "đi vào",
+   "a": "media/4/w-jinqu.mp3"
+  },
+  {
+   "h": "条",
+   "p": "tiáo",
+   "m": "cái, chiếc (lượng từ: quần, đường…)",
+   "a": "media/4/w-tiao.mp3"
+  },
+  {
+   "h": "裤子",
+   "p": "kùzi",
+   "m": "quần",
+   "a": "media/4/w-kuzi.mp3"
+  },
+  {
+   "h": "白色",
+   "p": "báisè",
+   "m": "màu trắng",
+   "a": "media/4/w-baise.mp3"
+  },
+  {
+   "h": "因为",
+   "p": "yīnwèi",
+   "m": "bởi vì, vì",
+   "a": "media/4/w-yinwei.mp3"
+  },
+  {
+   "h": "试",
+   "p": "shì",
+   "m": "thử",
+   "a": "media/4/w-shi.mp3"
+  },
+  {
+   "h": "红色",
+   "p": "hóngsè",
+   "m": "màu đỏ",
+   "a": "media/4/w-hongse.mp3"
+  },
+  {
+   "h": "所以",
+   "p": "suǒyǐ",
+   "m": "cho nên, nên",
+   "a": "media/4/w-suoyi.mp3"
+  },
+  {
+   "h": "书包",
+   "p": "shūbāo",
+   "m": "cặp sách",
+   "a": "media/4/w-shubao.mp3"
+  },
+  {
+   "h": "过去",
+   "p": "guòqu",
+   "m": "sang, đi sang (bên kia)",
+   "a": "media/4/w-guoqu.mp3"
+  },
+  {
+   "h": "绿色",
+   "p": "lǜsè",
+   "m": "màu xanh lá cây",
+   "a": "media/4/w-lvse.mp3"
+  },
+  {
+   "h": "黑色",
+   "p": "hēisè",
+   "m": "màu đen",
+   "a": "media/4/w-heise.mp3"
+  },
+  {
+   "h": "更",
+   "p": "gèng",
+   "m": "càng, hơn",
+   "a": "media/4/w-geng.mp3"
+  },
+  {
+   "h": "颜色",
+   "p": "yánsè",
+   "m": "màu sắc",
+   "a": "media/4/w-yanse.mp3"
+  },
+  {
+   "h": "穿",
+   "p": "chuān",
+   "m": "mặc, mang (từ mở rộng)",
+   "a": "media/4/w-chuan.mp3"
+  },
+  {
+   "h": "快",
+   "p": "kuài",
+   "m": "mau, nhanh",
+   "a": "media/5/w-kuai.mp3"
+  },
+  {
+   "h": "下来",
+   "p": "xiàlai",
+   "m": "xuống, xuống dưới (đây)",
+   "a": "media/5/w-xialai.mp3"
+  },
+  {
+   "h": "上来",
+   "p": "shànglai",
+   "m": "lên, lên trên (đây)",
+   "a": "media/5/w-shanglai.mp3"
+  },
+  {
+   "h": "上去",
+   "p": "shàngqu",
+   "m": "lên, lên trên (đó)",
+   "a": "media/5/w-shangqu.mp3"
+  },
+  {
+   "h": "下面",
+   "p": "xiàmiàn",
+   "m": "dưới, phía dưới",
+   "a": "media/5/w-xiamian.mp3"
+  },
+  {
+   "h": "面",
+   "p": "miàn",
+   "m": "phía, mặt (hậu tố)",
+   "a": "media/5/w-mian.mp3"
+  },
+  {
+   "h": "等",
+   "p": "děng",
+   "m": "đợi, chờ",
+   "a": "media/5/w-deng.mp3"
+  },
+  {
+   "h": "一会儿",
+   "p": "yíhuìr",
+   "m": "một lát",
+   "a": "media/5/w-yihuir.mp3"
+  },
+  {
+   "h": "下去",
+   "p": "xiàqu",
+   "m": "xuống, xuống (đó)",
+   "a": "media/5/w-xiaqu.mp3"
+  },
+  {
+   "h": "进来",
+   "p": "jìnlai",
+   "m": "vào, đi vào (đây)",
+   "a": "media/5/w-jinlai.mp3"
+  },
+  {
+   "h": "爷爷",
+   "p": "yéye",
+   "m": "ông nội",
+   "a": "media/5/w-yeye.mp3"
+  },
+  {
+   "h": "奶奶",
+   "p": "nǎinai",
+   "m": "bà nội",
+   "a": "media/5/w-nainai.mp3"
+  },
+  {
+   "h": "礼物",
+   "p": "lǐwù",
+   "m": "quà, quà tặng",
+   "a": "media/5/w-liwu.mp3"
+  },
+  {
+   "h": "准备",
+   "p": "zhǔnbèi",
+   "m": "chuẩn bị",
+   "a": "media/5/w-zhunbei.mp3"
+  },
+  {
+   "h": "奶茶",
+   "p": "nǎichá",
+   "m": "trà sữa",
+   "a": "media/5/w-naicha.mp3"
+  },
+  {
+   "h": "跟",
+   "p": "gēn",
+   "m": "với, và",
+   "a": "media/5/w-gen.mp3"
+  },
+  {
+   "h": "走",
+   "p": "zǒu",
+   "m": "đi bộ, đi",
+   "a": "media/5/w-zou.mp3"
+  },
+  {
+   "h": "酒店",
+   "p": "jiǔdiàn",
+   "m": "khách sạn",
+   "a": "media/5/w-jiudian.mp3"
+  },
+  {
+   "h": "生日",
+   "p": "shēngrì",
+   "m": "sinh nhật",
+   "a": "media/6/w-shengri.mp3"
+  },
+  {
+   "h": "忘",
+   "p": "wàng",
+   "m": "quên",
+   "a": "media/6/w-wang.mp3"
+  },
+  {
+   "h": "画",
+   "p": "huà",
+   "m": "vẽ; tranh",
+   "a": "media/6/w-hua.mp3"
+  },
+  {
+   "h": "画笔",
+   "p": "huàbǐ",
+   "m": "bút màu, bút vẽ",
+   "a": "media/6/w-huabi.mp3"
+  },
+  {
+   "h": "蛋糕",
+   "p": "dàngāo",
+   "m": "bánh kem",
+   "a": "media/6/w-dangao.mp3"
+  },
+  {
+   "h": "快乐",
+   "p": "kuàilè",
+   "m": "vui vẻ",
+   "a": "media/6/w-kuaile.mp3"
+  },
+  {
+   "h": "打开",
+   "p": "dǎkāi",
+   "m": "mở ra, bóc ra",
+   "a": "media/6/w-dakai.mp3"
+  },
+  {
+   "h": "长",
+   "p": "cháng",
+   "m": "dài",
+   "a": "media/6/w-chang.mp3"
+  },
+  {
+   "h": "鱼",
+   "p": "yú",
+   "m": "cá",
+   "a": "media/6/w-yu.mp3"
+  },
+  {
+   "h": "肉",
+   "p": "ròu",
+   "m": "thịt",
+   "a": "media/6/w-rou.mp3"
+  },
+  {
+   "h": "地",
+   "p": "de",
+   "m": "trợ từ kết cấu (tính từ + 地 + động từ)",
+   "a": "media/6/w-de.mp3"
+  },
+  {
+   "h": "床",
+   "p": "chuáng",
+   "m": "giường",
+   "a": "media/6/w-chuang.mp3"
+  },
+  {
+   "h": "舒服",
+   "p": "shūfu",
+   "m": "thoải mái, dễ chịu",
+   "a": "media/6/w-shufu.mp3"
+  },
+  {
+   "h": "从",
+   "p": "cóng",
+   "m": "từ",
+   "a": "media/7/w-cong.mp3"
+  },
+  {
+   "h": "往",
+   "p": "wǎng",
+   "m": "hướng tới, về phía",
+   "a": "media/7/w-wang.mp3"
+  },
+  {
+   "h": "跑",
+   "p": "pǎo",
+   "m": "chạy",
+   "a": "media/7/w-pao.mp3"
+  },
+  {
+   "h": "打",
+   "p": "dǎ",
+   "m": "đánh, chơi (thể thao)",
+   "a": "media/7/w-da.mp3"
+  },
+  {
+   "h": "篮球",
+   "p": "lánqiú",
+   "m": "bóng rổ",
+   "a": "media/7/w-lanqiu.mp3"
+  },
+  {
+   "h": "运动",
+   "p": "yùndòng",
+   "m": "thể thao, vận động",
+   "a": "media/7/w-yundong.mp3"
+  },
+  {
+   "h": "踢",
+   "p": "tī",
+   "m": "đá",
+   "a": "media/7/w-ti.mp3"
+  },
+  {
+   "h": "足球",
+   "p": "zúqiú",
+   "m": "bóng đá",
+   "a": "media/7/w-zuqiu.mp3"
+  },
+  {
+   "h": "球",
+   "p": "qiú",
+   "m": "quả bóng",
+   "a": "media/7/w-qiu.mp3"
+  },
+  {
+   "h": "得",
+   "p": "de",
+   "m": "trợ từ nối động từ với bổ ngữ",
+   "a": "media/7/w-de.mp3"
+  },
+  {
+   "h": "跑步",
+   "p": "pǎo bù",
+   "m": "chạy bộ",
+   "a": "media/7/w-paobu.mp3"
+  },
+  {
+   "h": "游泳",
+   "p": "yóu yǒng",
+   "m": "bơi, bơi lội",
+   "a": "media/7/w-youyong.mp3"
+  },
+  {
+   "h": "游",
+   "p": "yóu",
+   "m": "bơi",
+   "a": "media/7/w-you.mp3"
+  },
+  {
+   "h": "爱好",
+   "p": "àihào",
+   "m": "sở thích",
+   "a": "media/7/w-aihao.mp3"
+  },
+  {
+   "h": "开始",
+   "p": "kāishǐ",
+   "m": "bắt đầu",
+   "a": "media/7/w-kaishi.mp3"
+  },
+  {
+   "h": "手表",
+   "p": "shǒubiǎo",
+   "m": "đồng hồ đeo tay",
+   "a": "media/8/w-shoubiao.mp3"
+  },
+  {
+   "h": "左边",
+   "p": "zuǒbian",
+   "m": "bên trái",
+   "a": "media/8/w-zuobian.mp3"
+  },
+  {
+   "h": "左",
+   "p": "zuǒ",
+   "m": "trái",
+   "a": "media/8/w-zuo.mp3"
+  },
+  {
+   "h": "比",
+   "p": "bǐ",
+   "m": "so với, hơn",
+   "a": "media/8/w-bi.mp3"
+  },
+  {
+   "h": "右边",
+   "p": "yòubian",
+   "m": "bên phải",
+   "a": "media/8/w-youbian.mp3"
+  },
+  {
+   "h": "右",
+   "p": "yòu",
+   "m": "phải",
+   "a": "media/8/w-you.mp3"
+  },
+  {
+   "h": "记得",
+   "p": "jìde",
+   "m": "nhớ, nhớ là",
+   "a": "media/8/w-jide.mp3"
+  },
+  {
+   "h": "爱情片",
+   "p": "àiqíngpiàn",
+   "m": "phim tình cảm",
+   "a": "media/8/w-aiqingpian.mp3"
+  },
+  {
+   "h": "有意思",
+   "p": "yǒu yìsi",
+   "m": "hay, thú vị",
+   "a": "media/8/w-youyisi.mp3"
+  },
+  {
+   "h": "点",
+   "p": "diǎn",
+   "m": "gọi, chọn (món)",
+   "a": "media/8/w-dian.mp3"
+  },
+  {
+   "h": "虽然",
+   "p": "suīrán",
+   "m": "mặc dù, tuy",
+   "a": "media/8/w-suiran.mp3"
+  },
+  {
+   "h": "但是",
+   "p": "dànshì",
+   "m": "nhưng",
+   "a": "media/8/w-danshi.mp3"
+  },
+  {
+   "h": "花",
+   "p": "huā",
+   "m": "tiêu, chi tiêu",
+   "a": "media/8/w-hua.mp3"
+  },
+  {
+   "h": "妻子",
+   "p": "qīzi",
+   "m": "vợ",
+   "a": "media/8/w-qizi.mp3"
+  },
+  {
+   "h": "丈夫",
+   "p": "zhàngfu",
+   "m": "chồng",
+   "a": "media/8/w-zhangfu.mp3"
+  },
+  {
+   "h": "饭馆",
+   "p": "fànguǎn",
+   "m": "nhà hàng, quán ăn",
+   "a": "media/8/w-fanguan.mp3"
+  },
+  {
+   "h": "坏",
+   "p": "huài",
+   "m": "hỏng; xấu",
+   "a": "media/9/w-huai.mp3"
+  },
+  {
+   "h": "旁边",
+   "p": "pángbiān",
+   "m": "bên cạnh",
+   "a": "media/9/w-pangbian.mp3"
+  },
+  {
+   "h": "男孩儿",
+   "p": "nánháir",
+   "m": "con trai, cậu bé",
+   "a": "media/9/w-nanhair.mp3"
+  },
+  {
+   "h": "这样",
+   "p": "zhèyàng",
+   "m": "như thế này",
+   "a": "media/9/w-zheyang.mp3"
+  },
+  {
+   "h": "个子",
+   "p": "gèzi",
+   "m": "vóc dáng, chiều cao",
+   "a": "media/9/w-gezi.mp3"
+  },
+  {
+   "h": "那么",
+   "p": "nàme",
+   "m": "như thế, đến thế",
+   "a": "media/9/w-name.mp3"
+  },
+  {
+   "h": "高",
+   "p": "gāo",
+   "m": "cao",
+   "a": "media/9/w-gao.mp3"
+  },
+  {
+   "h": "门口",
+   "p": "ménkǒu",
+   "m": "cửa ra vào, cổng",
+   "a": "media/9/w-menkou.mp3"
+  },
+  {
+   "h": "咖啡",
+   "p": "kāfēi",
+   "m": "cà phê",
+   "a": "media/9/w-kafei.mp3"
+  },
+  {
+   "h": "离",
+   "p": "lí",
+   "m": "cách, cách xa",
+   "a": "media/9/w-li.mp3"
+  },
+  {
+   "h": "近",
+   "p": "jìn",
+   "m": "gần",
+   "a": "media/9/w-jin.mp3"
+  },
+  {
+   "h": "走路",
+   "p": "zǒu lù",
+   "m": "đi bộ",
+   "a": "media/9/w-zoulu.mp3"
+  },
+  {
+   "h": "周",
+   "p": "zhōu",
+   "m": "tuần",
+   "a": "media/9/w-zhou.mp3"
+  },
+  {
+   "h": "开学",
+   "p": "kāi xué",
+   "m": "khai giảng",
+   "a": "media/10/w-kaixue.mp3"
+  },
+  {
+   "h": "门",
+   "p": "mén",
+   "m": "cửa",
+   "a": "media/10/w-men.mp3"
+  },
+  {
+   "h": "后面",
+   "p": "hòumiàn",
+   "m": "phía sau, đằng sau",
+   "a": "media/10/w-houmian.mp3"
+  },
+  {
+   "h": "笔",
+   "p": "bǐ",
+   "m": "bút, viết",
+   "a": "media/10/w-bi.mp3"
+  },
+  {
+   "h": "帮",
+   "p": "bāng",
+   "m": "giúp, giúp đỡ",
+   "a": "media/10/w-bang.mp3"
+  },
+  {
+   "h": "考试",
+   "p": "kǎoshì",
+   "m": "thi, kiểm tra; kỳ thi",
+   "a": "media/10/w-kaoshi.mp3"
+  },
+  {
+   "h": "词",
+   "p": "cí",
+   "m": "từ",
+   "a": "media/10/w-ci.mp3"
+  },
+  {
+   "h": "本子",
+   "p": "běnzi",
+   "m": "vở, tập ghi chép",
+   "a": "media/10/w-benzi.mp3"
+  },
+  {
+   "h": "错",
+   "p": "cuò",
+   "m": "sai, nhầm",
+   "a": "media/10/w-cuo.mp3"
+  },
+  {
+   "h": "题",
+   "p": "tí",
+   "m": "câu hỏi, đề bài",
+   "a": "media/10/w-ti.mp3"
+  },
+  {
+   "h": "考",
+   "p": "kǎo",
+   "m": "thi, kiểm tra",
+   "a": "media/10/w-kao.mp3"
+  },
+  {
+   "h": "快要",
+   "p": "kuàiyào",
+   "m": "sắp",
+   "a": "media/10/w-kuaiyao.mp3"
+  },
+  {
+   "h": "笑",
+   "p": "xiào",
+   "m": "cười",
+   "a": "media/10/w-xiao.mp3"
+  }
+ ],
+ "camNang": {
+  "vocab": [
+   [
+    "就",
+    "jiù",
+    "chính là (nhấn mạnh)",
+    "你们就是她的学生吧？"
+   ],
+   [
+    "给",
+    "gěi",
+    "cho, tới (ai)",
+    "一飞给我打电话了。"
+   ],
+   [
+    "让",
+    "ràng",
+    "bảo, để, nhờ",
+    "王老师让我们说中文。"
+   ],
+   [
+    "接",
+    "jiē",
+    "đón",
+    "一飞让我来接你们。"
+   ],
+   [
+    "次",
+    "cì",
+    "lần",
+    "你们是第一次来北京吗？"
+   ],
+   [
+    "旅游",
+    "lǚyóu",
+    "du lịch",
+    "我们是来旅游的。"
+   ],
+   [
+    "帮忙",
+    "bāngmáng",
+    "giúp đỡ",
+    "我想请你帮个忙。"
+   ],
+   [
+    "不好意思",
+    "bù hǎoyìsi",
+    "xin lỗi, ngại quá",
+    "不好意思，我来晚了。"
+   ],
+   [
+    "已经",
+    "yǐjīng",
+    "đã",
+    "我已经到北京了。"
+   ],
+   [
+    "那",
+    "nà",
+    "vậy thì, thế thì",
+    "那我给他打个电话。"
+   ],
+   [
+    "介绍",
+    "jièshào",
+    "giới thiệu",
+    "我给你介绍一下。"
+   ],
+   [
+    "有时",
+    "yǒushí",
+    "có lúc, đôi khi",
+    "我有时开车上班。"
+   ],
+   [
+    "懂",
+    "dǒng",
+    "hiểu",
+    "他听不懂中文。"
+   ],
+   [
+    "意思",
+    "yìsi",
+    "ý, ý nghĩa",
+    "这个字是什么意思？"
+   ],
+   [
+    "北京烤鸭",
+    "Běijīng Kǎoyā",
+    "vịt quay Bắc Kinh",
+    "她请我们吃了北京烤鸭。"
+   ],
+   [
+    "公交车",
+    "gōngjiāochē",
+    "xe buýt",
+    "这儿有到北京大学的公交车吗？"
+   ],
+   [
+    "但",
+    "dàn",
+    "nhưng",
+    "有，但车站有点儿远。"
+   ],
+   [
+    "车站",
+    "chēzhàn",
+    "trạm xe, bến xe",
+    "我在车站接你。"
+   ],
+   [
+    "远",
+    "yuǎn",
+    "xa",
+    "你家远不远？"
+   ],
+   [
+    "打车",
+    "dǎchē",
+    "gọi taxi, bắt taxi",
+    "这儿好打车吗？"
+   ],
+   [
+    "还是",
+    "háishi",
+    "tốt hơn là, thôi thì",
+    "我们还是打车去吧。"
+   ],
+   [
+    "北京大学",
+    "Běijīng Dàxué",
+    "Đại học Bắc Kinh (北大)",
+    "北京大学有四万多名学生。"
+   ],
+   [
+    "啊",
+    "a",
+    "quá, thật (cảm thán)",
+    "学校里人真多啊！"
+   ],
+   [
+    "万",
+    "wàn",
+    "vạn, mười nghìn",
+    "这个电脑一万多块钱。"
+   ],
+   [
+    "名",
+    "míng",
+    "(lượng từ chỉ người)",
+    "我们学校有二十名老师。"
+   ],
+   [
+    "网上",
+    "wǎngshang",
+    "trên mạng",
+    "妈妈喜欢在网上买东西。"
+   ],
+   [
+    "外国",
+    "wàiguó",
+    "nước ngoài",
+    "学校里有很多外国学生。"
+   ],
+   [
+    "间",
+    "jiān",
+    "gian, phòng (lượng từ)",
+    "那边就有一间教室。"
+   ],
+   [
+    "教室",
+    "jiàoshì",
+    "phòng học",
+    "老师在教室里。"
+   ],
+   [
+    "票",
+    "piào",
+    "vé",
+    "他们卖的电影票很便宜。"
+   ],
+   [
+    "别",
+    "bié",
+    "đừng",
+    "还是别看电影了。"
+   ],
+   [
+    "过来",
+    "guòlai",
+    "qua đây, lại đây",
+    "你过来一下。"
+   ],
+   [
+    "回来",
+    "huílai",
+    "quay về, quay lại",
+    "你什么时候回来？"
+   ],
+   [
+    "这么",
+    "zhème",
+    "như vậy, thế này",
+    "今天这么冷啊！"
+   ],
+   [
+    "完",
+    "wán",
+    "xong, hết",
+    "我吃完饭了。"
+   ],
+   [
+    "一起",
+    "yìqǐ",
+    "cùng, cùng nhau",
+    "我们一起去吃饭吧。"
+   ],
+   [
+    "出去",
+    "chūqu",
+    "đi ra, ra ngoài",
+    "天气很好，我们出去玩吧。"
+   ],
+   [
+    "洗",
+    "xǐ",
+    "rửa, giặt",
+    "妈妈在洗衣服。"
+   ],
+   [
+    "自己",
+    "zìjǐ",
+    "tự, tự mình, bản thân",
+    "这件衣服是我自己买的。"
+   ],
+   [
+    "拿",
+    "ná",
+    "cầm, lấy",
+    "就在桌子上，你自己拿。"
+   ],
+   [
+    "手",
+    "shǒu",
+    "tay",
+    "吃饭前要洗手。"
+   ],
+   [
+    "为什么",
+    "wèi shénme",
+    "tại sao",
+    "你为什么想去西安？"
+   ],
+   [
+    "不错",
+    "búcuò",
+    "không tồi, hay",
+    "这家饭店的菜很不错。"
+   ],
+   [
+    "送",
+    "sòng",
+    "đưa, tiễn, tặng",
+    "爸爸开车送我去学校。"
+   ],
+   [
+    "回去",
+    "huíqu",
+    "quay về, về",
+    "太晚了，我们回去吧。"
+   ],
+   [
+    "每",
+    "měi",
+    "mỗi, hằng (ngày…)",
+    "我每天早上七点起床。"
+   ],
+   [
+    "累",
+    "lèi",
+    "mệt",
+    "工作太多了，我很累。"
+   ],
+   [
+    "西安",
+    "Xī'ān",
+    "Tây An (cố đô Trung Quốc)",
+    "我想去西安旅游。"
+   ],
+   [
+    "过",
+    "guo",
+    "đã từng (trợ từ)",
+    "我去过中国。"
+   ],
+   [
+    "商场",
+    "shāngchǎng",
+    "trung tâm thương mại",
+    "这家商场是新开的。"
+   ],
+   [
+    "进去",
+    "jìnqu",
+    "đi vào",
+    "我们进去看看吧。"
+   ],
+   [
+    "条",
+    "tiáo",
+    "cái, chiếc (lượng từ: quần, đường…)",
+    "我想买条裤子。"
+   ],
+   [
+    "裤子",
+    "kùzi",
+    "quần",
+    "这条裤子很好看。"
+   ],
+   [
+    "白色",
+    "báisè",
+    "màu trắng",
+    "我喜欢白色。"
+   ],
+   [
+    "因为",
+    "yīnwèi",
+    "bởi vì, vì",
+    "因为下雨，我们没出去。"
+   ],
+   [
+    "试",
+    "shì",
+    "thử",
+    "你试试这条裤子吧。"
+   ],
+   [
+    "红色",
+    "hóngsè",
+    "màu đỏ",
+    "红色的好看吗？"
+   ],
+   [
+    "所以",
+    "suǒyǐ",
+    "cho nên, nên",
+    "今天很冷，所以我没出去。"
+   ],
+   [
+    "书包",
+    "shūbāo",
+    "cặp sách",
+    "妈妈，我想买个新书包。"
+   ],
+   [
+    "过去",
+    "guòqu",
+    "sang, đi sang (bên kia)",
+    "那边卖书包，我们过去看看吧。"
+   ],
+   [
+    "绿色",
+    "lǜsè",
+    "màu xanh lá cây",
+    "她有一个绿色的书包。"
+   ],
+   [
+    "黑色",
+    "hēisè",
+    "màu đen",
+    "我不喜欢黑色。"
+   ],
+   [
+    "更",
+    "gèng",
+    "càng, hơn",
+    "我也觉得绿色的更好看。"
+   ],
+   [
+    "颜色",
+    "yánsè",
+    "màu sắc",
+    "你喜欢什么颜色？"
+   ],
+   [
+    "穿",
+    "chuān",
+    "mặc, mang (từ mở rộng)",
+    "你穿红色的很好看。"
+   ],
+   [
+    "快",
+    "kuài",
+    "mau, nhanh",
+    "你快点儿吧。"
+   ],
+   [
+    "下来",
+    "xiàlai",
+    "xuống, xuống dưới (đây)",
+    "家月，快下来吧！"
+   ],
+   [
+    "上来",
+    "shànglai",
+    "lên, lên trên (đây)",
+    "还有时间，你上来吧。"
+   ],
+   [
+    "上去",
+    "shàngqu",
+    "lên, lên trên (đó)",
+    "我不上去了。"
+   ],
+   [
+    "下面",
+    "xiàmiàn",
+    "dưới, phía dưới",
+    "桌子下面有一只猫。"
+   ],
+   [
+    "面",
+    "miàn",
+    "phía, mặt (hậu tố)",
+    "书包在桌子下面。"
+   ],
+   [
+    "等",
+    "děng",
+    "đợi, chờ",
+    "我就在下面等你。"
+   ],
+   [
+    "一会儿",
+    "yíhuìr",
+    "một lát",
+    "你等一会儿吧。"
+   ],
+   [
+    "下去",
+    "xiàqu",
+    "xuống, xuống (đó)",
+    "那我一会儿就下去。"
+   ],
+   [
+    "进来",
+    "jìnlai",
+    "vào, đi vào (đây)",
+    "外边很冷，你进来吧。"
+   ],
+   [
+    "爷爷",
+    "yéye",
+    "ông nội",
+    "这是孩子们的爷爷。"
+   ],
+   [
+    "奶奶",
+    "nǎinai",
+    "bà nội",
+    "奶奶喜欢红色的衣服。"
+   ],
+   [
+    "礼物",
+    "lǐwù",
+    "quà, quà tặng",
+    "这是送你们的礼物。"
+   ],
+   [
+    "准备",
+    "zhǔnbèi",
+    "chuẩn bị",
+    "这是给孩子们准备的礼物。"
+   ],
+   [
+    "奶茶",
+    "nǎichá",
+    "trà sữa",
+    "奶茶也很好喝。"
+   ],
+   [
+    "跟",
+    "gēn",
+    "với, và",
+    "我跟妈妈一起去商场。"
+   ],
+   [
+    "走",
+    "zǒu",
+    "đi bộ, đi",
+    "我们是走回酒店的。"
+   ],
+   [
+    "酒店",
+    "jiǔdiàn",
+    "khách sạn",
+    "我们打车去酒店吧。"
+   ],
+   [
+    "生日",
+    "shēngrì",
+    "sinh nhật",
+    "爸爸给小雪买了个生日礼物。"
+   ],
+   [
+    "忘",
+    "wàng",
+    "quên",
+    "小明的生日是什么时候？我忘了。"
+   ],
+   [
+    "画",
+    "huà",
+    "vẽ; tranh",
+    "我喜欢画画。"
+   ],
+   [
+    "画笔",
+    "huàbǐ",
+    "bút màu, bút vẽ",
+    "谢谢你送我画笔。"
+   ],
+   [
+    "蛋糕",
+    "dàngāo",
+    "bánh kem",
+    "我喜欢吃蛋糕。"
+   ],
+   [
+    "快乐",
+    "kuàilè",
+    "vui vẻ",
+    "生日快乐！"
+   ],
+   [
+    "打开",
+    "dǎkāi",
+    "mở ra, bóc ra",
+    "打开看看，你喜欢这个礼物吗？"
+   ],
+   [
+    "长",
+    "cháng",
+    "dài",
+    "这条裤子太长了，他不能穿。"
+   ],
+   [
+    "鱼",
+    "yú",
+    "cá",
+    "哥哥非常喜欢吃鱼。"
+   ],
+   [
+    "肉",
+    "ròu",
+    "thịt",
+    "我喜欢吃肉。"
+   ],
+   [
+    "过",
+    "guò",
+    "trải qua, đón (sinh nhật)",
+    "我很喜欢过生日。"
+   ],
+   [
+    "地",
+    "de",
+    "trợ từ kết cấu (tính từ + 地 + động từ)",
+    "孩子们高兴地说：“谢谢！”"
+   ],
+   [
+    "床",
+    "chuáng",
+    "giường",
+    "我家的床很大。"
+   ],
+   [
+    "舒服",
+    "shūfu",
+    "thoải mái, dễ chịu",
+    "这张床很舒服。"
+   ],
+   [
+    "从",
+    "cóng",
+    "từ",
+    "他昨天从北京回来了。"
+   ],
+   [
+    "往",
+    "wǎng",
+    "hướng tới, về phía",
+    "往前走，学校就在前边。"
+   ],
+   [
+    "跑",
+    "pǎo",
+    "chạy",
+    "孩子们高兴地往外跑。"
+   ],
+   [
+    "打",
+    "dǎ",
+    "đánh, chơi (thể thao)",
+    "我很喜欢打篮球。"
+   ],
+   [
+    "篮球",
+    "lánqiú",
+    "bóng rổ",
+    "我们一起去打篮球吧！"
+   ],
+   [
+    "运动",
+    "yùndòng",
+    "thể thao, vận động",
+    "你喜欢什么运动？"
+   ],
+   [
+    "踢",
+    "tī",
+    "đá",
+    "我还喜欢踢足球。"
+   ],
+   [
+    "足球",
+    "zúqiú",
+    "bóng đá",
+    "弟弟每个星期天都踢足球。"
+   ],
+   [
+    "球",
+    "qiú",
+    "quả bóng",
+    "这个球是谁的？"
+   ],
+   [
+    "得",
+    "de",
+    "trợ từ nối động từ với bổ ngữ",
+    "哥哥跑得很快。"
+   ],
+   [
+    "跑步",
+    "pǎo bù",
+    "chạy bộ",
+    "我每天早上都在学校跑步。"
+   ],
+   [
+    "游泳",
+    "yóu yǒng",
+    "bơi, bơi lội",
+    "今天很热，我想去游泳。"
+   ],
+   [
+    "游",
+    "yóu",
+    "bơi",
+    "小鱼在水里游。"
+   ],
+   [
+    "爱好",
+    "àihào",
+    "sở thích",
+    "我的爱好是旅游。"
+   ],
+   [
+    "开始",
+    "kāishǐ",
+    "bắt đầu",
+    "从今天开始，我要学游泳。"
+   ],
+   [
+    "手表",
+    "shǒubiǎo",
+    "đồng hồ đeo tay",
+    "妈妈送了我一块手表。"
+   ],
+   [
+    "左边",
+    "zuǒbian",
+    "bên trái",
+    "我觉得左边的手表更好看。"
+   ],
+   [
+    "左",
+    "zuǒ",
+    "trái",
+    "你左手里有什么？"
+   ],
+   [
+    "比",
+    "bǐ",
+    "so với, hơn",
+    "今天比昨天冷。"
+   ],
+   [
+    "右边",
+    "yòubian",
+    "bên phải",
+    "坐在右边的是我姐姐。"
+   ],
+   [
+    "右",
+    "yòu",
+    "phải",
+    "往右走就是车站。"
+   ],
+   [
+    "记得",
+    "jìde",
+    "nhớ, nhớ là",
+    "我记得你的名字。"
+   ],
+   [
+    "爱情片",
+    "àiqíngpiàn",
+    "phim tình cảm",
+    "我喜欢看爱情片。"
+   ],
+   [
+    "有意思",
+    "yǒu yìsi",
+    "hay, thú vị",
+    "这本书很有意思。"
+   ],
+   [
+    "点",
+    "diǎn",
+    "gọi, chọn (món)",
+    "您好，现在点菜吗？"
+   ],
+   [
+    "虽然",
+    "suīrán",
+    "mặc dù, tuy",
+    "虽然很贵，但是很好看。"
+   ],
+   [
+    "但是",
+    "dànshì",
+    "nhưng",
+    "外边下雪了，但是不太冷。"
+   ],
+   [
+    "花",
+    "huā",
+    "tiêu, chi tiêu",
+    "妈妈买了很多东西，花了不少钱。"
+   ],
+   [
+    "妻子",
+    "qīzi",
+    "vợ",
+    "这块手表是送给我妻子的。"
+   ],
+   [
+    "丈夫",
+    "zhàngfu",
+    "chồng",
+    "星期天，我和丈夫去看电影。"
+   ],
+   [
+    "饭馆",
+    "fànguǎn",
+    "nhà hàng, quán ăn",
+    "明天我们要去饭馆吃饭。"
+   ],
+   [
+    "坏",
+    "huài",
+    "hỏng; xấu",
+    "我的手机坏了。"
+   ],
+   [
+    "旁边",
+    "pángbiān",
+    "bên cạnh",
+    "医院旁边有一家超市。"
+   ],
+   [
+    "男孩儿",
+    "nánháir",
+    "con trai, cậu bé",
+    "那个男孩儿是谁？"
+   ],
+   [
+    "这样",
+    "zhèyàng",
+    "như thế này",
+    "我喜欢这样的裤子。"
+   ],
+   [
+    "个子",
+    "gèzi",
+    "vóc dáng, chiều cao",
+    "爸爸的个子很高。"
+   ],
+   [
+    "那么",
+    "nàme",
+    "như thế, đến thế",
+    "昨天没有今天那么热。"
+   ],
+   [
+    "高",
+    "gāo",
+    "cao",
+    "哥哥比我高。"
+   ],
+   [
+    "门口",
+    "ménkǒu",
+    "cửa ra vào, cổng",
+    "我在电影院门口等你。"
+   ],
+   [
+    "咖啡",
+    "kāfēi",
+    "cà phê",
+    "他每天早上喝一杯咖啡。"
+   ],
+   [
+    "离",
+    "lí",
+    "cách, cách xa",
+    "学校离这儿远吗？"
+   ],
+   [
+    "近",
+    "jìn",
+    "gần",
+    "公司离我家很近。"
+   ],
+   [
+    "走路",
+    "zǒu lù",
+    "đi bộ",
+    "我每天走路去学校。"
+   ],
+   [
+    "周",
+    "zhōu",
+    "tuần",
+    "他每周都去游泳。"
+   ],
+   [
+    "开学",
+    "kāi xué",
+    "khai giảng",
+    "我们明天开学。"
+   ],
+   [
+    "门",
+    "mén",
+    "cửa",
+    "他在门口打电话。"
+   ],
+   [
+    "后面",
+    "hòumiàn",
+    "phía sau, đằng sau",
+    "上课的时候，他坐在我后面。"
+   ],
+   [
+    "笔",
+    "bǐ",
+    "bút, viết",
+    "这是谁的笔？"
+   ],
+   [
+    "帮",
+    "bāng",
+    "giúp, giúp đỡ",
+    "你能帮我拿一下书包吗？"
+   ],
+   [
+    "考试",
+    "kǎoshì",
+    "thi, kiểm tra; kỳ thi",
+    "同学们正在考试。"
+   ],
+   [
+    "词",
+    "cí",
+    "từ",
+    "我今天学了十个词。"
+   ],
+   [
+    "本子",
+    "běnzi",
+    "vở, tập ghi chép",
+    "我想买一个本子。"
+   ],
+   [
+    "错",
+    "cuò",
+    "sai, nhầm",
+    "这个字写错了。"
+   ],
+   [
+    "题",
+    "tí",
+    "câu hỏi, đề bài",
+    "这个题我做错了。"
+   ],
+   [
+    "还是",
+    "háishi",
+    "hay, hay là (câu hỏi)",
+    "你喝茶还是咖啡？"
+   ],
+   [
+    "考",
+    "kǎo",
+    "thi, kiểm tra",
+    "今天我们考中文。"
+   ],
+   [
+    "快要",
+    "kuàiyào",
+    "sắp",
+    "电影快要开始了。"
+   ],
+   [
+    "笑",
+    "xiào",
+    "cười",
+    "她笑了。"
+   ]
+  ],
+  "gram": [
+   {
+    "t": "Trợ từ “吧” (2): câu hỏi phỏng đoán",
+    "ex": [
+     [
+      "你们就是她的学生吧？",
+      "Các em chắc là học sinh của cô ấy nhỉ?"
+     ],
+     [
+      "北京现在很冷吧？",
+      "Bắc Kinh bây giờ chắc lạnh lắm nhỉ?"
+     ]
+    ],
+    "q": "吗 và 吧 ở cuối câu hỏi khác nhau thế nào?",
+    "a": "吗: hỏi thật, chưa biết. 吧: đã đoán trước, hỏi để xác nhận."
+   },
+   {
+    "t": "Câu “是……的”: nhấn mạnh thời gian, nơi chốn, cách thức, mục đích",
+    "ex": [
+     [
+      "我是今天早上到的。",
+      "Mình đến vào sáng nay."
+     ],
+     [
+      "我们不是坐出租车去的。",
+      "Chúng tôi không đi bằng taxi."
+     ]
+    ],
+    "q": "Câu phủ định của “是……的” có lược “是” được không?",
+    "a": "Không. Phủ định phải là 不是……的: 我们不是坐出租车去的。"
+   },
+   {
+    "t": "Câu kiêm ngữ: S + 请 / 让 / 叫 + O + V",
+    "ex": [
+     [
+      "我想请你帮个忙。",
+      "Mình muốn nhờ cậu giúp một việc."
+     ],
+     [
+      "妈妈叫孩子们回家。",
+      "Mẹ gọi bọn trẻ về nhà."
+     ]
+    ],
+    "q": "“Cô giáo bảo chúng tôi nói tiếng Trung” nói thế nào?",
+    "a": "老师让我们说中文。"
+   },
+   {
+    "t": "Mẫu “还是……吧”: chọn cách tốt hơn",
+    "ex": [
+     [
+      "车站有点儿远，我们还是打车去吧。",
+      "Trạm xe hơi xa, mình bắt taxi đi thôi."
+     ],
+     [
+      "明天有雨，我们还是今天去吧。",
+      "Mai có mưa, mình đi hôm nay thôi."
+     ]
+    ],
+    "q": "Phủ định của “还是……吧” nói thế nào?",
+    "a": "还是别……了: 还是别看电影了。"
+   },
+   {
+    "t": "Số ước lượng “多” (hơn…)",
+    "ex": [
+     [
+      "北京大学有四万多名学生。",
+      "Bắc Đại có hơn 40.000 sinh viên."
+     ],
+     [
+      "这两个苹果五块多钱。",
+      "Hai quả táo này hơn 5 tệ."
+     ]
+    ],
+    "q": "“Hơn 20 học sinh” nói thế nào?",
+    "a": "二十多个学生 (số tròn chục + 多 + lượng từ). Không nói 二十个多学生."
+   },
+   {
+    "t": "Định ngữ: cụm động từ / chủ vị + 的 + danh từ",
+    "ex": [
+     [
+      "他们卖的电影票很便宜。",
+      "Vé xem phim họ bán rất rẻ."
+     ],
+     [
+      "妈妈做的菜很好吃。",
+      "Món mẹ nấu rất ngon."
+     ]
+    ],
+    "q": "“Cái cốc bạn tặng tôi” nói thế nào?",
+    "a": "朋友给我的杯子 (định ngữ đứng trước danh từ)."
+   },
+   {
+    "t": "Bổ ngữ kết quả: V + 完 / 好 / 懂 / 对 / 晚",
+    "ex": [
+     [
+      "菜都做好了。",
+      "Cơm nấu xong rồi."
+     ],
+     [
+      "这几个字都写对了。",
+      "Mấy chữ này đều viết đúng."
+     ]
+    ],
+    "q": "Phủ định “Tôi chưa ăn xong” nói thế nào?",
+    "a": "我没吃完饭。 (没 + V + bổ ngữ, bỏ 了)"
+   },
+   {
+    "t": "Động từ lặp lại (1): A(一)A · ABAB · AAB",
+    "ex": [
+     [
+      "那你再想一想。",
+      "Vậy em nghĩ thêm chút nữa."
+     ],
+     [
+      "我想休息休息。",
+      "Tôi muốn nghỉ ngơi một chút."
+     ]
+    ],
+    "q": "帮忙 lặp lại thế nào?",
+    "a": "帮帮忙 (từ li hợp: AAB)."
+   },
+   {
+    "t": "Động từ lặp lại (2): việc đã xảy ra A了A · AB了一下",
+    "ex": [
+     [
+      "我看了看网上的介绍。",
+      "Em đã xem qua giới thiệu trên mạng."
+     ],
+     [
+      "我休息了一下。",
+      "Tôi đã nghỉ một lát."
+     ]
+    ],
+    "q": "“看看了” đúng hay sai?",
+    "a": "Sai. 了 đứng giữa: 看了看."
+   },
+   {
+    "t": "Trợ từ động thái “过”: S + V + 过 + O (đã từng)",
+    "ex": [
+     [
+      "她去过中国。",
+      "Cô ấy đã từng đến Trung Quốc."
+     ],
+     [
+      "我没吃过饺子。",
+      "Tôi chưa từng ăn sủi cảo."
+     ]
+    ],
+    "q": "Phủ định của “我去过北京” nói thế nào?",
+    "a": "我没去过北京。 (没 + V + 过, không dùng 不)"
+   },
+   {
+    "t": "因为……，所以……: nguyên nhân – kết quả",
+    "ex": [
+     [
+      "因为下雨，所以我们没去。",
+      "Vì trời mưa nên chúng tôi không đi."
+     ],
+     [
+      "因为我喜欢白色啊！",
+      "Vì con thích màu trắng mà!"
+     ]
+    ],
+    "q": "Trả lời câu hỏi 为什么 bằng từ nào?",
+    "a": "因为…… (Vì…)"
+   },
+   {
+    "t": "Cụm chữ “的”: thay cho danh từ đã biết",
+    "ex": [
+     [
+      "红色的、绿色的，你想买哪个？",
+      "Màu đỏ, màu xanh, bạn muốn mua cái nào?"
+     ],
+     [
+      "这个面包是爸爸买的，妈妈买的在那儿。",
+      "Bánh này bố mua, cái mẹ mua ở kia."
+     ]
+    ],
+    "q": "“Cái này là của tôi” nói thế nào?",
+    "a": "这个是我的。"
+   },
+   {
+    "t": "Bổ ngữ xu hướng đơn: V + 来 / 去",
+    "ex": [
+     [
+      "还有时间，你上来吧。",
+      "Vẫn còn thời gian, bạn lên đây đi."
+     ],
+     [
+      "我不上去了，就在下面等你。",
+      "Mình không lên nữa, đợi bạn ở dưới."
+     ]
+    ],
+    "q": "Người nói ở dưới nhà, gọi bạn ở trên xuống: dùng 下来 hay 下去?",
+    "a": "下来 (động tác hướng về phía người nói) → 你快下来吧！"
+   },
+   {
+    "t": "Bổ ngữ xu hướng + tân ngữ",
+    "ex": [
+     [
+      "上课了，你们快进教室来吧。",
+      "Vào học rồi, các em mau vào lớp đi."
+     ],
+     [
+      "你们太客气了，还拿这么多礼物来！",
+      "Các cháu khách sáo quá, còn mang nhiều quà thế!"
+     ]
+    ],
+    "q": "“进来教室” hay “进教室来”?",
+    "a": "进教室来 (tân ngữ chỉ nơi chốn đặt trước 来/去)"
+   },
+   {
+    "t": "Cấu trúc “都……了”: đã… rồi",
+    "ex": [
+     [
+      "都12点了，我们吃饭吧。",
+      "Đã 12 giờ rồi, chúng ta ăn cơm thôi."
+     ],
+     [
+      "我都去过北京了，不想再去了。",
+      "Tôi đi Bắc Kinh rồi, không muốn đi nữa."
+     ]
+    ],
+    "q": "“Đã 8 giờ rồi, dậy thôi!” nói thế nào?",
+    "a": "都八点了，起床吧！"
+   },
+   {
+    "t": "Tính từ lặp lại: A → AA, AB → AABB",
+    "ex": [
+     [
+      "我再给她买个大大的生日蛋糕。",
+      "Anh mua thêm cho con chiếc bánh sinh nhật thật to."
+     ],
+     [
+      "他每天都高高兴兴的。",
+      "Ngày nào anh ấy cũng vui vẻ."
+     ]
+    ],
+    "q": "Lặp lại tính từ 舒服 thế nào?",
+    "a": "舒舒服服 (AB → AABB), ví dụ: 舒舒服服地睡一觉。"
+   },
+   {
+    "t": "Cụm từ cố định “……什么的” (… vân vân)",
+    "ex": [
+     [
+      "还有鱼啊肉啊什么的。",
+      "Còn có cá, thịt…"
+     ],
+     [
+      "桌子上有电脑、杯子、书什么的。",
+      "Trên bàn có máy tính, cốc, sách…"
+     ]
+    ],
+    "q": "“什么的” đặt ở đâu trong câu?",
+    "a": "Đặt sau chuỗi liệt kê: A、B、C + 什么的."
+   },
+   {
+    "t": "Trợ từ kết cấu “地”: tính từ + 地 + động từ",
+    "ex": [
+     [
+      "过生日要高高兴兴地玩。",
+      "Sinh nhật phải vui vẻ đi chơi."
+     ],
+     [
+      "孩子们早早地就上床了。",
+      "Bọn trẻ lên giường từ sớm."
+     ]
+    ],
+    "q": "“Anh ấy vui vẻ nói” nói thế nào?",
+    "a": "他高兴地说。 (高兴 + 地 + 说)"
+   },
+   {
+    "t": "Câu rút gọn “一……就……”: vừa… đã… / hễ… là…",
+    "ex": [
+     [
+      "你怎么一下课就往外跑？",
+      "Sao vừa tan học bạn đã chạy ra ngoài vậy?"
+     ],
+     [
+      "我一到家，妈妈就打来电话了。",
+      "Tôi vừa về đến nhà thì mẹ gọi điện đến."
+     ]
+    ],
+    "q": "“Hễ có thời gian là tôi đi chơi bóng rổ.” nói thế nào?",
+    "a": "我一有时间就去打篮球。"
+   },
+   {
+    "t": "Bổ ngữ trạng thái (1): V + 得 + (很 / 不) + tính từ",
+    "ex": [
+     [
+      "我踢得还可以。",
+      "Mình đá cũng tàm tạm."
+     ],
+     [
+      "白家月跑得不快。",
+      "Bạch Gia Nguyệt chạy không nhanh."
+     ]
+    ],
+    "q": "Phủ định của 他跑得很快 là gì?",
+    "a": "他跑得不快。 (不 đứng trước tính từ, không nói 他不跑得快)"
+   },
+   {
+    "t": "Bổ ngữ trạng thái (2): động từ có tân ngữ",
+    "ex": [
+     [
+      "我游泳游得不快。",
+      "Mình bơi không nhanh."
+     ],
+     [
+      "你篮球打得怎么样？",
+      "Bạn chơi bóng rổ thế nào?"
+     ]
+    ],
+    "q": "Sửa câu: 他打篮球得很好。",
+    "a": "他打篮球打得很好。/ 他篮球打得很好。 (得 đứng ngay sau động từ)"
+   },
+   {
+    "t": "Câu so sánh (1): A + 比 + B + tính từ",
+    "ex": [
+     [
+      "左边的比右边的好看。",
+      "Cái bên trái đẹp hơn cái bên phải."
+     ],
+     [
+      "他觉得踢足球比打篮球有意思。",
+      "Anh ấy thấy đá bóng thú vị hơn chơi bóng rổ."
+     ]
+    ],
+    "q": "“Mua trên mạng rẻ hơn mua ở đây.” nói thế nào?",
+    "a": "网上买比在这里买便宜。"
+   },
+   {
+    "t": "So sánh kém: A + 没有 + B + tính từ",
+    "ex": [
+     [
+      "昨天没有今天冷。",
+      "Hôm qua không lạnh bằng hôm nay."
+     ],
+     [
+      "那个没有这个贵。",
+      "Cái kia không đắt bằng cái này."
+     ]
+    ],
+    "q": "Đổi sang câu dùng 没有: 左边的比右边的好看。",
+    "a": "右边的没有左边的好看。"
+   },
+   {
+    "t": "Câu so sánh (2): A + 比 + B + 更 / 还 + tính từ",
+    "ex": [
+     [
+      "今天比昨天更热。",
+      "Hôm nay còn nóng hơn hôm qua. (hôm qua đã rất nóng)"
+     ],
+     [
+      "奶茶比牛奶还好喝。",
+      "Trà sữa còn ngon hơn sữa."
+     ]
+    ],
+    "q": "Sửa câu: 这个比那个很贵。",
+    "a": "这个比那个更贵。 (sau 比 không dùng 很, 非常, 真, 太)"
+   },
+   {
+    "t": "虽然……，但是……: mặc dù… nhưng…",
+    "ex": [
+     [
+      "虽然你忘了，但是我记得。",
+      "Mặc dù em quên, nhưng anh vẫn nhớ."
+     ],
+     [
+      "外边下雪了，但是不太冷。",
+      "Bên ngoài tuyết rơi rồi, nhưng không lạnh lắm."
+     ]
+    ],
+    "q": "Hoàn thành câu: 虽然有点儿贵，＿＿＿。",
+    "a": "虽然有点儿贵，但是很好看。 (có thể chỉ dùng 虽然 hoặc chỉ dùng 但是)"
+   },
+   {
+    "t": "Câu so sánh (3): A + 没有 + B + (那么 / 这么) + tính từ",
+    "ex": [
+     [
+      "儿子的个子没有他那么高。",
+      "Con trai không cao bằng cậu ấy."
+     ],
+     [
+      "昨天没有今天这么冷。",
+      "Hôm qua không lạnh bằng hôm nay."
+     ],
+     [
+      "妹妹有姐姐高吗？",
+      "Em gái có cao bằng chị không?"
+     ]
+    ],
+    "q": "Nói “Trà sữa không đắt bằng cà phê” thế nào?",
+    "a": "奶茶没有咖啡(那么)贵。"
+   },
+   {
+    "t": "Động từ 离: A + 离 + B + 远 / 近 · A + 离 + B + 还有 + bao lâu",
+    "ex": [
+     [
+      "咖啡店离这儿有点儿远。",
+      "Quán cà phê cách đây hơi xa."
+     ],
+     [
+      "现在离我的生日还有三天。",
+      "Bây giờ cách sinh nhật tôi còn ba ngày."
+     ]
+    ],
+    "q": "Hỏi “Nhà bạn có xa trường không?” thế nào?",
+    "a": "你家离学校远吗？"
+   },
+   {
+    "t": "Bổ ngữ thời lượng (1): S + V + (了) + thời lượng + (O)",
+    "ex": [
+     [
+      "我们休息十分钟。",
+      "Chúng ta nghỉ mười phút."
+     ],
+     [
+      "我看了一个晚上电视。",
+      "Tôi xem tivi cả buổi tối."
+     ],
+     [
+      "陈天中跑步跑了两个小时。",
+      "Trần Thiên Trung chạy bộ hai tiếng."
+     ]
+    ],
+    "q": "Nói “Tôi đợi cô ấy một tiếng” thế nào?",
+    "a": "我等了她一个小时。/ 我等她等了一个小时。"
+   },
+   {
+    "t": "Cụm chủ vị làm vị ngữ: S + (S₂ + V / Adj)",
+    "ex": [
+     [
+      "我的书包你看见了吗？",
+      "Cặp sách của tôi bạn có thấy không?"
+     ],
+     [
+      "弟弟手很小。",
+      "Em trai tay rất nhỏ."
+     ],
+     [
+      "这件事他知道。",
+      "Việc này anh ấy biết."
+     ]
+    ],
+    "q": "Nói “Bố công việc rất bận” thế nào?",
+    "a": "爸爸工作很忙。"
+   },
+   {
+    "t": "Câu hỏi lựa chọn: (是) A 还是 B？",
+    "ex": [
+     [
+      "你喝茶还是咖啡？",
+      "Bạn uống trà hay cà phê?"
+     ],
+     [
+      "是你去还是我去？",
+      "Bạn đi hay tôi đi?"
+     ]
+    ],
+    "q": "Hỏi “Hôm nay đi hay ngày mai đi?” thế nào?",
+    "a": "今天去还是明天去？"
+   },
+   {
+    "t": "要 / 快 / 快要 / 就要……了: sắp …",
+    "ex": [
+     [
+      "饭菜快要做好了。",
+      "Cơm sắp nấu xong rồi."
+     ],
+     [
+      "火车快开了。",
+      "Tàu sắp chạy rồi."
+     ],
+     [
+      "我们下星期就要考试了。",
+      "Tuần sau chúng tôi thi rồi."
+     ]
+    ],
+    "q": "Sửa câu: 我们明天快要考试了。",
+    "a": "我们明天就要考试了。 (có thời gian cụ thể → 就要)"
+   }
+  ],
+  "keys": [
+   "我是坐飞机来的 · 妈妈让我……",
+   "还是打车去吧",
+   "做完 · 听懂 · 写对",
+   "去过 · 因为……所以……",
+   "上来 · 进教室去 · 都……了",
+   "高高兴兴地",
+   "跑得很快 · 踢球踢得很好",
+   "A 比 B 更…… · A 没有 B 那么……",
+   "离学校很近 · 休息十分钟",
+   "明天就要考试了 · A 还是 B？"
+  ]
+ },
+ "loiDai": {
+  "onTap": {
+   "hopqua": [
+    {
+     "k": "xep",
+     "q": "Xếp thành câu đúng",
+     "tiles": [
+      "妈妈",
+      "让我",
+      "去超市",
+      "买东西"
+     ],
+     "a": "妈妈让我去超市买东西。",
+     "ap": "Māma ràng wǒ qù chāoshì mǎi dōngxi. (Bài 1)"
+    },
+    {
+     "k": "sua",
+     "q": "他打篮球得很好。",
+     "a": "他打篮球打得很好。",
+     "ap": "V + O + V + 得 + Adj. (Bài 7)"
+    },
+    {
+     "k": "dich",
+     "q": "Nhà tôi cách trường rất gần, đi bộ mười phút là đến.",
+     "a": "我家离学校很近，走路十分钟就到了。",
+     "ap": "Wǒ jiā lí xuéxiào hěn jìn, zǒu lù shí fēnzhōng jiù dào le. (Bài 9)"
+    },
+    {
+     "k": "datcau",
+     "q": "虽然……，但是……",
+     "a": "虽然今天很冷，但是我很高兴。",
+     "ap": "Tự đặt một câu với mẫu này. (Bài 8)"
+    }
+   ]
+  },
+  "kantu": [
+   {
+    "img": "content/hsk-2/media/1/h-bangmang.webp",
+    "opts": [
+     "帮忙",
+     "已经",
+     "懂",
+     "让"
+    ],
+    "ans": 0,
+    "fb": "帮忙  bāngmáng · giúp đỡ"
+   },
+   {
+    "img": "content/hsk-2/media/2/h-dache.webp",
+    "opts": [
+     "车站",
+     "打车",
+     "过来",
+     "别"
+    ],
+    "ans": 1,
+    "fb": "打车  dǎchē · bắt taxi"
+   },
+   {
+    "img": "content/hsk-2/media/3/h-lei.webp",
+    "opts": [
+     "不错",
+     "累",
+     "回来",
+     "手"
+    ],
+    "ans": 1,
+    "fb": "累  lèi · mệt"
+   },
+   {
+    "img": "content/hsk-2/media/4/h-shangchang.webp",
+    "opts": [
+     "超市",
+     "学校",
+     "商场",
+     "饭店"
+    ],
+    "ans": 2,
+    "fb": "商场  shāngchǎng · trung tâm thương mại"
+   },
+   {
+    "img": "content/hsk-2/media/5/h-jiudian.webp",
+    "opts": [
+     "商场",
+     "学校",
+     "酒店",
+     "饭店"
+    ],
+    "ans": 2,
+    "fb": "酒店  jiǔdiàn · khách sạn"
+   },
+   {
+    "img": "content/hsk-2/media/6/h-huabi.webp",
+    "opts": [
+     "画",
+     "画笔",
+     "床",
+     "礼物"
+    ],
+    "ans": 1,
+    "fb": "画笔  huàbǐ · bút vẽ"
+   },
+   {
+    "img": "content/hsk-2/media/7/h-youyong.webp",
+    "opts": [
+     "跑步",
+     "踢球",
+     "游泳",
+     "打车"
+    ],
+    "ans": 2,
+    "fb": "游泳  yóuyǒng · bơi"
+   },
+   {
+    "img": "content/hsk-2/media/8/h-zuobian.webp",
+    "opts": [
+     "右边",
+     "上边",
+     "左边",
+     "里边"
+    ],
+    "ans": 2,
+    "fb": "左边  zuǒbian · bên trái"
+   },
+   {
+    "img": "content/hsk-2/media/9/h-huai.webp",
+    "opts": [
+     "新",
+     "贵",
+     "坏",
+     "多"
+    ],
+    "ans": 2,
+    "fb": "坏  huài · hỏng"
+   },
+   {
+    "opts": [
+     "书包",
+     "词",
+     "桌子",
+     "本子"
+    ],
+    "ans": 3,
+    "fb": "本子  běnzi · vở, tập ghi chép",
+    "img": "content/hsk-2/media/10/h-benzi.webp"
+   },
+   {
+    "img": "content/hsk-2/media/1/h-jieshao.webp",
+    "opts": [
+     "意思",
+     "有时",
+     "介绍",
+     "次"
+    ],
+    "ans": 2,
+    "fb": "介绍  jièshào · giới thiệu"
+   },
+   {
+    "img": "content/hsk-2/media/2/h-jiaoshi.webp",
+    "opts": [
+     "外国",
+     "网上",
+     "教室",
+     "车站"
+    ],
+    "ans": 2,
+    "fb": "教室  jiàoshì · phòng học"
+   }
+  ],
+  "qieshuiguo": [
+   {
+    "prompt": "我们是来旅游＿＿。",
+    "fruits": [
+     {
+      "t": "了",
+      "f": "dao"
+     },
+     {
+      "t": "吧",
+      "f": "duahau"
+     },
+     {
+      "t": "的",
+      "f": "cam"
+     },
+     {
+      "t": "吗",
+      "f": "tao"
+     }
+    ],
+    "ans": 2,
+    "fb": "我们是来旅游的。"
+   },
+   {
+    "prompt": "那边有一＿＿教室。",
+    "fruits": [
+     {
+      "t": "名",
+      "f": "dao"
+     },
+     {
+      "t": "万",
+      "f": "duahau"
+     },
+     {
+      "t": "间",
+      "f": "cam"
+     },
+     {
+      "t": "票",
+      "f": "tao"
+     }
+    ],
+    "ans": 2,
+    "fb": "那边有一间教室。"
+   },
+   {
+    "prompt": "你再想＿＿想吧。",
+    "fruits": [
+     {
+      "t": "了",
+      "f": "dao"
+     },
+     {
+      "t": "的",
+      "f": "duahau"
+     },
+     {
+      "t": "一",
+      "f": "cam"
+     },
+     {
+      "t": "吧",
+      "f": "tao"
+     }
+    ],
+    "ans": 2,
+    "fb": "你再想一想吧。"
+   },
+   {
+    "prompt": "＿＿我喜欢白色，所以我买白色的。",
+    "fruits": [
+     {
+      "t": "所以",
+      "f": "dao"
+     },
+     {
+      "t": "还是",
+      "f": "duahau"
+     },
+     {
+      "t": "因为",
+      "f": "cam"
+     },
+     {
+      "t": "但",
+      "f": "tao"
+     }
+    ],
+    "ans": 2,
+    "fb": "因为我喜欢白色，所以我买白色的。"
+   },
+   {
+    "prompt": "＿＿12点了，我们吃饭吧。",
+    "fruits": [
+     {
+      "t": "也",
+      "f": "dao"
+     },
+     {
+      "t": "还",
+      "f": "duahau"
+     },
+     {
+      "t": "都",
+      "f": "cam"
+     },
+     {
+      "t": "就",
+      "f": "tao"
+     }
+    ],
+    "ans": 2,
+    "fb": "都12点了，我们吃饭吧。"
+   },
+   {
+    "prompt": "你不说，我还真＿＿了。",
+    "fruits": [
+     {
+      "t": "画",
+      "f": "dao"
+     },
+     {
+      "t": "过",
+      "f": "duahau"
+     },
+     {
+      "t": "忘",
+      "f": "cam"
+     },
+     {
+      "t": "长",
+      "f": "tao"
+     }
+    ],
+    "ans": 2,
+    "fb": "你不说，我还真忘了。"
+   },
+   {
+    "prompt": "他跑＿＿很快。",
+    "fruits": [
+     {
+      "t": "的",
+      "f": "dao"
+     },
+     {
+      "t": "地",
+      "f": "duahau"
+     },
+     {
+      "t": "得",
+      "f": "cam"
+     },
+     {
+      "t": "了",
+      "f": "tao"
+     }
+    ],
+    "ans": 2,
+    "fb": "他跑得很快。"
+   },
+   {
+    "prompt": "这个电影比那个＿＿有意思。",
+    "fruits": [
+     {
+      "t": "很",
+      "f": "dao"
+     },
+     {
+      "t": "非常",
+      "f": "duahau"
+     },
+     {
+      "t": "更",
+      "f": "cam"
+     },
+     {
+      "t": "太",
+      "f": "tao"
+     }
+    ],
+    "ans": 2,
+    "fb": "这个电影比那个更有意思。"
+   }
+  ],
+  "guoqiao": [
+   {
+    "tiles": [
+     "我们",
+     "是来",
+     "旅游的"
+    ],
+    "p": "Wǒmen shì lái lǚyóu de.",
+    "vi": "Chúng em đến để du lịch."
+   },
+   {
+    "tiles": [
+     "车站",
+     "有点儿",
+     "远"
+    ],
+    "p": "Chēzhàn yǒudiǎnr yuǎn.",
+    "vi": "Trạm xe hơi xa."
+   },
+   {
+    "tiles": [
+     "我们",
+     "一起",
+     "出去",
+     "玩吧"
+    ],
+    "p": "Wǒmen yìqǐ chūqu wán ba.",
+    "vi": "Chúng mình cùng ra ngoài chơi đi."
+   },
+   {
+    "tiles": [
+     "你",
+     "试试",
+     "红色的",
+     "吧"
+    ],
+    "p": "Nǐ shìshi hóngsè de ba.",
+    "vi": "Con thử cái màu đỏ đi."
+   },
+   {
+    "tiles": [
+     "我",
+     "就在下面",
+     "等你"
+    ],
+    "p": "Wǒ jiù zài xiàmiàn děng nǐ.",
+    "vi": "Mình đợi bạn ở ngay dưới này."
+   }
+  ]
+ },
+ "homework": {
+  "parts": [
+   {
+    "t": "1. Chọn đáp án đúng",
+    "items": [
+     {
+      "id": "q1",
+      "type": "mc",
+      "q": "你就是新来的老师___？",
+      "opts": [
+       "的",
+       "过",
+       "吧"
+      ],
+      "a": "吧",
+      "ex": "Đoán và chờ xác nhận: 吧. (Bài 1)"
+     },
+     {
+      "id": "q2",
+      "type": "mc",
+      "q": "他是昨天晚上到___。",
+      "opts": [
+       "着",
+       "的",
+       "过"
+      ],
+      "a": "的",
+      "ex": "Câu 是……的. (Bài 1)"
+     },
+     {
+      "id": "q3",
+      "type": "mc",
+      "q": "太晚了，我们___打车去吧。",
+      "opts": [
+       "就要",
+       "虽然",
+       "还是"
+      ],
+      "a": "还是",
+      "ex": "还是……吧. (Bài 2)"
+     },
+     {
+      "id": "q4",
+      "type": "mc",
+      "q": "这本书我看___了，给你看吧。",
+      "opts": [
+       "完",
+       "来",
+       "过来"
+      ],
+      "a": "完",
+      "ex": "V + 完. (Bài 3)"
+     },
+     {
+      "id": "q5",
+      "type": "mc",
+      "q": "我没去___西安。",
+      "opts": [
+       "过",
+       "得",
+       "了"
+      ],
+      "a": "过",
+      "ex": "没 + V + 过. (Bài 4)"
+     },
+     {
+      "id": "q6",
+      "type": "mc",
+      "q": "因为生病了，___他没来上课。",
+      "opts": [
+       "还是",
+       "但是",
+       "所以"
+      ],
+      "a": "所以",
+      "ex": "因为……所以……. (Bài 4)"
+     },
+     {
+      "id": "q7",
+      "type": "mc",
+      "q": "外面太冷了，你快___吧！（người nói ở trong nhà）",
+      "opts": [
+       "出去",
+       "进来",
+       "进去"
+      ],
+      "a": "进来",
+      "ex": "Hướng về phía người nói: 来. (Bài 5)"
+     },
+     {
+      "id": "q8",
+      "type": "mc",
+      "q": "___十二点了，他还没睡觉。",
+      "opts": [
+       "还",
+       "都",
+       "就"
+      ],
+      "a": "都",
+      "ex": "都……了. (Bài 5)"
+     },
+     {
+      "id": "q9",
+      "type": "mc",
+      "q": "妹妹高兴___说：“谢谢！”",
+      "opts": [
+       "地",
+       "的",
+       "得"
+      ],
+      "a": "地",
+      "ex": "Adj + 地 + V. (Bài 6)"
+     },
+     {
+      "id": "q10",
+      "type": "mc",
+      "q": "姐姐唱歌唱___很好。",
+      "opts": [
+       "的",
+       "得",
+       "地"
+      ],
+      "a": "得",
+      "ex": "V + 得 + Adj. (Bài 7)"
+     },
+     {
+      "id": "q11",
+      "type": "mc",
+      "q": "他___到家就看电视。",
+      "opts": [
+       "都",
+       "再",
+       "一"
+      ],
+      "a": "一",
+      "ex": "一……就……. (Bài 7)"
+     },
+     {
+      "id": "q12",
+      "type": "mc",
+      "q": "今天比昨天___冷。",
+      "opts": [
+       "太",
+       "更",
+       "很"
+      ],
+      "a": "更",
+      "ex": "Sau 比 dùng 更 / 还. (Bài 8)"
+     },
+     {
+      "id": "q13",
+      "type": "mc",
+      "q": "我的个子没有哥哥___高。",
+      "opts": [
+       "非常",
+       "那么",
+       "更"
+      ],
+      "a": "那么",
+      "ex": "没有……那么……. (Bài 9)"
+     },
+     {
+      "id": "q14",
+      "type": "mc",
+      "q": "你喝咖啡___喝奶茶？",
+      "opts": [
+       "所以",
+       "但是",
+       "还是"
+      ],
+      "a": "还是",
+      "ex": "A 还是 B？ (Bài 10)"
+     },
+     {
+      "id": "q15",
+      "type": "mc",
+      "q": "他们下个月___回国了。",
+      "opts": [
+       "正在",
+       "就要",
+       "快要"
+      ],
+      "a": "就要",
+      "ex": "Có thời gian cụ thể: 就要……了. (Bài 10)"
+     }
+    ]
+   },
+   {
+    "t": "2. Viết câu tiếng Trung (gõ chữ Hán)",
+    "note": "Mỗi câu dùng đúng điểm ngữ pháp trong ngoặc.",
+    "items": [
+     {
+      "id": "q16",
+      "type": "text",
+      "q": "Tôi ngồi máy bay đến. (是……的)",
+      "acc": [
+       "我是坐飞机来的。",
+       "我是坐飞机到的。"
+      ],
+      "a": "我是坐飞机来的。",
+      "ex": "是 + cách thức + V + 的."
+     },
+     {
+      "id": "q17",
+      "type": "text",
+      "q": "Tôi chưa từng ăn vịt quay Bắc Kinh. (过)",
+      "acc": [
+       "我没吃过北京烤鸭。",
+       "我没有吃过北京烤鸭。"
+      ],
+      "a": "我没吃过北京烤鸭。",
+      "ex": "没 + V + 过 + O."
+     },
+     {
+      "id": "q18",
+      "type": "text",
+      "q": "Hôm nay không lạnh bằng hôm qua. (没有)",
+      "acc": [
+       "今天没有昨天冷。",
+       "今天没有昨天那么冷。"
+      ],
+      "a": "今天没有昨天冷。",
+      "ex": "A 没有 B (那么) + Adj."
+     },
+     {
+      "id": "q19",
+      "type": "text",
+      "q": "Anh ấy đá bóng rất giỏi. (得)",
+      "acc": [
+       "他踢球踢得很好。",
+       "他踢足球踢得很好。",
+       "他足球踢得很好。",
+       "他球踢得很好。"
+      ],
+      "a": "他踢球踢得很好。",
+      "ex": "V + O + V + 得 + Adj."
+     },
+     {
+      "id": "q20",
+      "type": "text",
+      "q": "Vì trời mưa nên chúng tôi không ra ngoài. (因为……所以……)",
+      "acc": [
+       "因为下雨，所以我们没出去。",
+       "因为下雨了，所以我们没出去。",
+       "因为下雨，所以我们没有出去。",
+       "因为下雨，所以我们不出去。"
+      ],
+      "a": "因为下雨，所以我们没出去。",
+      "ex": "因为 + nguyên nhân，所以 + kết quả."
+     },
+     {
+      "id": "q21",
+      "type": "text",
+      "q": "Chúng tôi học tiếng Trung hơn một năm rồi. (多)",
+      "acc": [
+       "我们学了一年多中文了。",
+       "我们学中文学了一年多了。",
+       "我们学习中文一年多了。",
+       "我们学了一年多汉语了。",
+       "我们学汉语学了一年多了。",
+       "我们学中文一年多了。",
+       "我们学汉语一年多了。"
+      ],
+      "a": "我们学了一年多中文了。",
+      "ex": "一年多: hơn một năm."
+     }
+    ]
+   },
+   {
+    "t": "3. Nộp trên Google Classroom",
+    "items": [
+     {
+      "id": "r1-video",
+      "type": "photo",
+      "q": "Quay video 1,5–2 phút, nói theo chủ đề “Bạn thân và chuyến đi chơi của em” (xem Bài nói mẫu ở Giảng Đường)."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,314 @@
+{
+ "book": "hsk-2",
+ "test": 3,
+ "title": "Bài test 3 · Bài 11–15",
+ "tu": 11,
+ "den": 15,
+ "minutes": 25,
+ "mc": [
+  {
+   "k": "nghe",
+   "q": "Hôm nay thời tiết thế nào?",
+   "opts": [
+    "Trời nắng, nóng hơn hôm qua",
+    "Đang mưa, lạnh hơn hôm qua",
+    "Trời âm u",
+    "Trời nắng, lạnh hơn hôm qua"
+   ],
+   "ex": "晴了，比昨天热多了.",
+   "au": "media/test/d32a16ad540.mp3",
+   "loi": [
+    [
+     "Nam",
+     "外面还下着雨吗？"
+    ],
+    [
+     "Nữ",
+     "没有，现在晴了，比昨天热多了。"
+    ]
+   ],
+   "id": "m1",
+   "ans": 0
+  },
+  {
+   "k": "nghe",
+   "q": "Bạn nữ đã đến Di Hòa Viên mấy lần?",
+   "opts": [
+    "Hai lần",
+    "Một lần",
+    "Ba lần",
+    "Chưa lần nào"
+   ],
+   "ex": "去过两次.",
+   "au": "media/test/dca57869e9d.mp3",
+   "loi": [
+    [
+     "Nam",
+     "你去过颐和园吗？"
+    ],
+    [
+     "Nữ",
+     "去过两次，但是我还想再去一次。"
+    ]
+   ],
+   "id": "m2",
+   "ans": 0
+  },
+  {
+   "k": "hinh",
+   "q": "Nhìn hình, chọn từ đúng.",
+   "img": "media/14/h-tiaowu.webp",
+   "opts": [
+    "跳舞",
+    "跑步",
+    "画画",
+    "上网"
+   ],
+   "ex": "跳舞 tiào wǔ: nhảy múa",
+   "id": "m3",
+   "ans": 0
+  },
+  {
+   "k": "hinh",
+   "q": "Nhìn hình, chọn từ đúng.",
+   "img": "media/12/h-ditie.webp",
+   "opts": [
+    "地铁",
+    "飞机",
+    "公交车",
+    "出租车"
+   ],
+   "ex": "地铁 dìtiě: tàu điện ngầm",
+   "id": "m4",
+   "ans": 0
+  },
+  {
+   "k": "py",
+   "q": "Chọn phiên âm đúng.",
+   "zh": "希望",
+   "opts": [
+    "xīwàng",
+    "xǐwàng",
+    "shīwàng",
+    "xīwāng"
+   ],
+   "ex": "希望 xīwàng: hy vọng",
+   "id": "m5",
+   "ans": 0
+  },
+  {
+   "k": "dien",
+   "q": "Chọn từ điền vào chỗ trống.",
+   "zh": "门口站___一个小孩儿。",
+   "opts": [
+    "着",
+    "过",
+    "得",
+    "地"
+   ],
+   "ex": "Nơi chốn + V + 着 + N",
+   "id": "m6",
+   "ans": 0
+  },
+  {
+   "k": "dien",
+   "q": "Chọn từ điền vào chỗ trống.",
+   "zh": "姐姐比我高___。",
+   "opts": [
+    "一点儿",
+    "有点儿",
+    "非常",
+    "很"
+   ],
+   "ex": "A 比 B + Adj + 一点儿",
+   "id": "m7",
+   "ans": 0
+  },
+  {
+   "k": "vitri",
+   "q": "Đặt “最” vào chỗ nào thì đúng?",
+   "zh": "在我们班，A李文B跑C得D快。",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 3,
+   "giu": 1,
+   "ex": "最 đứng trước tính từ: 跑得最快.",
+   "id": "m8"
+  },
+  {
+   "k": "dap",
+   "q": "Chọn câu đáp phù hợp.",
+   "zh": "你去过几次北京？",
+   "opts": [
+    "去过一次。",
+    "去了三天。",
+    "我去过上海。",
+    "坐飞机去。"
+   ],
+   "ex": "几次 → số lần.",
+   "id": "m9",
+   "ans": 0
+  },
+  {
+   "k": "doc",
+   "q": "Đọc đoạn văn, chọn câu đúng với nội dung.",
+   "zh": "今年我不能回国过年，因为机票太贵了。李文知道后，请我去他家过年。他的奶奶送给我一个礼物，还教我包饺子。",
+   "opts": [
+    "他在李文家过年。",
+    "他今年回国过年。",
+    "机票很便宜。",
+    "奶奶教他画画。"
+   ],
+   "ex": "李文请我去他家过年.",
+   "id": "m10",
+   "ans": 0
+  }
+ ],
+ "tl": [
+  {
+   "k": "nghe",
+   "q": "Nghe rồi gõ lại câu bằng chữ Hán.",
+   "acc": [
+    "他穿着一条黑色的裤子。"
+   ],
+   "au": "media/test/14eb2413b9.mp3",
+   "loi": [
+    [
+     "",
+     "他穿着一条黑色的裤子。"
+    ]
+   ],
+   "id": "t1"
+  },
+  {
+   "k": "nghe",
+   "q": "Nghe rồi gõ lại câu bằng chữ Hán.",
+   "acc": [
+    "我们一起过年多好啊！"
+   ],
+   "au": "media/test/0717bd6214.mp3",
+   "loi": [
+    [
+     "",
+     "我们一起过年多好啊！"
+    ]
+   ],
+   "id": "t2"
+  },
+  {
+   "k": "py",
+   "q": "Đọc phiên âm, gõ câu bằng chữ Hán.",
+   "zh": "Tā hǎoxiàng shēngbìng le.",
+   "acc": [
+    "他好像生病了。",
+    "她好像生病了。"
+   ],
+   "id": "t3"
+  },
+  {
+   "k": "py",
+   "q": "Đọc phiên âm, gõ câu bằng chữ Hán.",
+   "zh": "Qǐng gàosu wǒ nǐ de xìngmíng.",
+   "acc": [
+    "请告诉我你的姓名。"
+   ],
+   "id": "t4"
+  },
+  {
+   "k": "xep",
+   "q": "Sắp xếp các từ thành câu đúng rồi gõ lại cả câu.",
+   "zh": "送给 / 朋友 / 一本书 / 我",
+   "acc": [
+    "朋友送给我一本书。",
+    "我送给朋友一本书。"
+   ],
+   "id": "t5"
+  },
+  {
+   "k": "sua",
+   "q": "Câu này sai. Em gõ lại câu đúng.",
+   "zh": "我见过三次他。",
+   "acc": [
+    "我见过他三次。"
+   ],
+   "ex": "Tân ngữ là đại từ đứng trước 次.",
+   "id": "t6"
+  },
+  {
+   "k": "dich",
+   "q": "Dịch sang tiếng Trung.",
+   "vi": "Anh trai lớn hơn tôi hai tuổi.",
+   "acc": [
+    "哥哥比我大两岁。",
+    "我哥哥比我大两岁。"
+   ],
+   "id": "t7"
+  },
+  {
+   "k": "dich",
+   "q": "Dịch sang tiếng Trung.",
+   "vi": "Tôi có đến nửa năm chưa về nhà rồi.",
+   "acc": [
+    "我有半年没回家了。",
+    "我有半年没有回家了。",
+    "我都有半年没回家了。"
+   ],
+   "id": "t8"
+  },
+  {
+   "k": "tl",
+   "q": "Trả lời câu hỏi bằng một câu đầy đủ.",
+   "zh": "你家谁最高？",
+   "acc": [
+    "我爸爸最高，他比我高多了。"
+   ],
+   "keys": [
+    [
+     "最高",
+     "最",
+     "高"
+    ]
+   ],
+   "mo": 1,
+   "id": "t9"
+  },
+  {
+   "k": "doan",
+   "q": "Viết 4 câu về một dịp Tết của em: ở đâu, thời tiết, làm gì, cảm thấy thế nào.",
+   "acc": [
+    "去年我在奶奶家过年。那天天气很晴，不太冷。我们一起包饺子、唱歌。一起过年多高兴啊！"
+   ],
+   "keys": [
+    [
+     "过年",
+     "新年"
+    ],
+    [
+     "冷",
+     "热",
+     "晴",
+     "阴",
+     "雨",
+     "天气"
+    ],
+    [
+     "一起",
+     "和"
+    ],
+    [
+     "高兴",
+     "快乐",
+     "有意思",
+     "好",
+     "喜欢"
+    ]
+   ],
+   "mo": 1,
+   "id": "t10"
+  }
+ ]
+}

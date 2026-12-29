@@ -185,6 +185,18 @@
    "title": "我想再去一次中国 · Em muốn đi Trung Quốc một lần nữa",
    "file": "15.json"
   },
+  "kt": {
+   "title": "结业考试 · Thi cuối khóa · Đề HSK 2 + HSKK",
+   "file": "kt.json"
+  },
+  "r1": {
+   "title": "复习一 · Ôn tập 1 · Bài 1–10",
+   "file": "r1.json"
+  },
+  "r2": {
+   "title": "复习二 · Ôn tập 2 · Bài 11–15",
+   "file": "r2.json"
+  },
   "r3": {
    "title": "语法总结 · Tổng hợp ngữ pháp HSK 2",
    "file": "r3.json"
@@ -215,6 +227,16 @@
    "k": 1,
    "tu": 1,
    "den": 5
+  },
+  {
+   "k": 2,
+   "tu": 6,
+   "den": 10
+  },
+  {
+   "k": 3,
+   "tu": 11,
+   "den": 15
   }
  ]
 }

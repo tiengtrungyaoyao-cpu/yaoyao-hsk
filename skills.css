@@ -184,3 +184,5 @@ button.blank{font:inherit;background:none;border-width:0 0 3px;cursor:pointer}
 .sk-said .ch{font:inherit;background:none;border:0;padding:0 1px;color:inherit}.sk-said .ch.ok{color:var(--jade)}.sk-said .ch.no{color:var(--red);border-bottom:3px solid var(--red)}
 .sk-chat .bub.me .sk-said,.sk-chat .bub.me .sk-res{width:100%}
 .sk-nomic{padding:10px 14px;border-radius:10px;background:var(--seal);border:1px solid var(--gold);font-size:15px}
+
+.q .zh.big{white-space:pre-line}

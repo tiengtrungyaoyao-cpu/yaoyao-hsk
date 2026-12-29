@@ -1,0 +1,2202 @@
+{
+ "lesson": "kt",
+ "noPy": true,
+ "cast": {
+  "bjy": {
+   "img": "content/hsk-2/media/5/av-baijiayue.webp",
+   "zh": "白家月",
+   "vi": "Bạch Gia Nguyệt",
+   "v": "F"
+  },
+  "wyx": {
+   "img": "content/hsk-2/media/6/av-wangyixue.webp",
+   "zh": "王一雪",
+   "vi": "Vương Nhất Tuyết",
+   "v": "F"
+  },
+  "an": {
+   "img": "content/hsk-2/media/13/av-anni.webp",
+   "zh": "安妮",
+   "vi": "An Ni",
+   "v": "F2"
+  },
+  "ctz": {
+   "img": "content/hsk-2/media/1/av-chentianzhong.webp",
+   "zh": "陈天中",
+   "vi": "Trần Thiên Trung",
+   "v": "M"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "vi": "YAOYAO",
+   "v": "F2"
+  },
+  "fwy": {
+   "img": "content/hsk-2/media/2/av-fuwuyuan.webp",
+   "zh": "服务员",
+   "vi": "Nhân viên",
+   "v": "F"
+  },
+  "lw": {
+   "img": "content/hsk-2/media/15/av-liwen.webp",
+   "zh": "李文",
+   "vi": "Lý Văn",
+   "v": "M"
+  },
+  "liu": {
+   "img": "content/hsk-2/media/6/av-liuming.webp",
+   "zh": "刘明",
+   "vi": "Lưu Minh",
+   "v": "M"
+  },
+  "xx": {
+   "img": "content/hsk-2/media/10/av-liuxiaoxue.webp",
+   "zh": "刘小雪",
+   "vi": "Lưu Tiểu Tuyết",
+   "v": "F2"
+  },
+  "ye": {
+   "img": "content/hsk-2/media/5/av-liuyeye.webp",
+   "zh": "刘爷爷",
+   "vi": "Ông Lưu",
+   "v": "M"
+  },
+  "xm": {
+   "img": "content/hsk-2/media/10/av-liuxiaoming.webp",
+   "zh": "刘小明",
+   "vi": "Lưu Tiểu Minh",
+   "v": "M"
+  },
+  "tz": {
+   "img": "content/hsk-2/media/15/av-chentianzhong.webp",
+   "zh": "陈天中",
+   "vi": "Trần Thiên Trung",
+   "v": "M2"
+  },
+  "bj": {
+   "img": "content/hsk-2/media/15/av-baijiayue.webp",
+   "zh": "白家月",
+   "vi": "Bạch Gia Nguyệt",
+   "v": "F"
+  },
+  "wx": {
+   "img": "content/hsk-2/media/12/av-wangyixue.webp",
+   "zh": "王一雪",
+   "vi": "Vương Nhất Tuyết",
+   "v": "F"
+  },
+  "lm": {
+   "img": "content/hsk-2/media/10/av-liuming.webp",
+   "zh": "刘明",
+   "vi": "Lưu Minh",
+   "v": "M2"
+  },
+  "wf": {
+   "img": "content/hsk-2/media/15/av-wangyifei.webp",
+   "zh": "王一飞",
+   "vi": "Vương Nhất Phi",
+   "v": "F2"
+  },
+  "tl": {
+   "img": "content/hsk-2/media/14/av-yangtongle.webp",
+   "zh": "杨同乐",
+   "vi": "Dương Đồng Lạc",
+   "v": "M"
+  }
+ },
+ "halls": {
+  "on-co": {
+   "parts": [
+    {
+     "t": "Phần 1 · Ngữ pháp Bài 1–7",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "让",
+        "给",
+        "接"
+       ],
+       "ans": 0,
+       "ex": "S + 让 + O + V: bảo ai làm gì.",
+       "zh": "王老师＿＿我们说中文。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "的",
+        "了",
+        "吧"
+       ],
+       "ans": 0,
+       "ex": "Định ngữ + 的 + danh từ.",
+       "zh": "他们卖＿＿电影票很便宜。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "休息休息",
+        "休一休息",
+        "休休息"
+       ],
+       "ans": 0,
+       "ex": "Động từ 2 âm tiết: ABAB.",
+       "zh": "你累了，＿＿吧。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "红色的",
+        "红色",
+        "的红色"
+       ],
+       "ans": 0,
+       "ex": "Tính từ + 的 = cụm chữ 的, thay danh từ đã biết.",
+       "q": "“Cái màu đỏ” (đã biết là nói về cái quần) nói thế nào?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "来",
+        "去",
+        "下"
+       ],
+       "ans": 0,
+       "ex": "Mang quà đến (về phía người nói) → 拿……来.",
+       "zh": "你们太客气了，还拿这么多礼物＿＿！"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "舒服舒服",
+        "舒舒服服",
+        "舒服服"
+       ],
+       "ans": 1,
+       "ex": "Tính từ hai âm tiết AB lặp lại thành AABB.",
+       "zh": "明天不上学，我想＿＿地睡一觉。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "从",
+        "往",
+        "跟"
+       ],
+       "ans": 1,
+       "ex": "往 + phương hướng: 往前走.",
+       "zh": "你＿＿前走，车站就在那边。"
+      }
+     ],
+     "k": "Ngữ pháp Bài 1–7",
+     "go": "Cẩm Nang · Tra ngữ pháp"
+    },
+    {
+     "t": "Phần 2 · Ngữ pháp Bài 8–15",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "今天比昨天很热。",
+        "今天热比昨天。",
+        "今天比昨天还热。"
+       ],
+       "ans": 2,
+       "ex": "A 比 B 还 / 更 + tính từ.",
+       "q": "Câu nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我等了一个小时他。",
+        "我等了他一个小时。",
+        "我一个小时等了他。"
+       ],
+       "ans": 1,
+       "ex": "Tân ngữ là người đứng trước thời lượng.",
+       "q": "Câu nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "这本书我看过。",
+        "我这本书看过了吗。",
+        "这本书看过我。"
+       ],
+       "ans": 0,
+       "ex": "Vật + S + V.",
+       "q": "Câu nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "他跑得最快。",
+        "他最跑得快。",
+        "他跑得最很快。"
+       ],
+       "ans": 0,
+       "ex": "V + 得 + 最 + tính từ.",
+       "q": "Câu nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "姐姐睡得比我晚。",
+        "姐姐睡得晚比我。",
+        "姐姐比我晚睡得。"
+       ],
+       "ans": 0,
+       "ex": "V + 得 + 比 + B + Adj.",
+       "q": "Câu nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "他告诉我一件事情。",
+        "他告诉给我一件事情。",
+        "他一件事情告诉我。"
+       ],
+       "ans": 0,
+       "ex": "告诉 + người + việc.",
+       "q": "Câu nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "教室里坐着几个学生。",
+        "在教室里坐着李文。",
+        "坐着几个学生教室里。"
+       ],
+       "ans": 0,
+       "ex": "Nơi chốn + V + 着 + N (không xác định).",
+       "q": "Câu nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我喝过一次奶茶。",
+        "我喝过奶茶一次次。",
+        "我一次喝过奶茶。"
+       ],
+       "ans": 0,
+       "ex": "V + số + 次 + O.",
+       "q": "Câu nào đúng?"
+      }
+     ],
+     "k": "Ngữ pháp Bài 8–15",
+     "go": "Cẩm Nang · Tra ngữ pháp"
+    },
+    {
+     "t": "Phần 3 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "叫",
+        "妈妈",
+        "回家",
+        "我"
+       ],
+       "ans": "妈妈叫我回家",
+       "ex": "S + 叫 + O + V.",
+       "as": "妈妈叫我回家。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "送",
+        "我",
+        "朋友",
+        "的",
+        "这本书是"
+       ],
+       "ans": "这本书是朋友送我的",
+       "ex": "是……的 nhấn mạnh người làm.",
+       "as": "这本书是朋友送我的。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "地",
+        "早早",
+        "上床了",
+        "孩子们"
+       ],
+       "ans": "孩子们早早地上床了",
+       "ex": "Tính từ lặp lại + 地 + động từ.",
+       "as": "孩子们早早地上床了。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "生日",
+        "过了",
+        "我们",
+        "一个快乐的"
+       ],
+       "ans": "我们过了一个快乐的生日",
+       "ex": "过 + 生日 (Bài 6).",
+       "as": "我们过了一个快乐的生日。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "还是咖啡",
+        "最喜欢",
+        "喝茶",
+        "你"
+       ],
+       "ans": "你最喜欢喝茶还是咖啡",
+       "ex": "Trật tự đúng: 你最喜欢喝茶还是咖啡？",
+       "as": "你最喜欢喝茶还是咖啡？"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "姐姐",
+        "买东西",
+        "上网",
+        "正在"
+       ],
+       "ans": "姐姐正在上网买东西",
+       "ex": "Trật tự đúng: 姐姐正在上网买东西。",
+       "as": "姐姐正在上网买东西。"
+      }
+     ],
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên"
+    },
+    {
+     "t": "Phần 4 · Thi nói HSKK · Nghe rồi nhắc lại",
+     "items": [
+      {
+       "type": "say",
+       "zh": "你是什么时候到的？",
+       "vi": "Cậu đến lúc nào thế?",
+       "au": "media/1/k3-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我也想来这儿学习。",
+       "vi": "Mình cũng muốn đến đây học.",
+       "au": "media/2/k2-5.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "就是因为没穿过，所以要试试啊！",
+       "vi": "Chính vì chưa từng mặc nên mới phải thử chứ!",
+       "au": "media/4/k2-6.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "画笔！我很喜欢！",
+       "vi": "Bút vẽ ạ! Con rất thích!",
+       "au": "media/6/k2-5.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "怎么点这么多菜？",
+       "vi": "Sao anh gọi nhiều món thế?",
+       "au": "media/8/k3-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "妈妈，是您准备考试还是我准备考试？",
+       "vi": "Mẹ ơi, là mẹ chuẩn bị thi hay con chuẩn bị thi ạ?",
+       "au": "media/10/k2-6.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "你跑步跑得比我快，我们能一起跑吗？",
+       "vi": "Bạn chạy nhanh hơn mình, chúng mình chạy cùng nhau được không?",
+       "au": "media/12/k3-2.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "这样你有事情就可以找他们帮忙。",
+       "vi": "Như vậy em có việc gì có thể nhờ họ giúp.",
+       "au": "media/14/k3-3.mp3"
+      }
+     ],
+     "note": "Bấm ▶ nghe câu mẫu, rồi bấm 🎤 nhắc lại cả câu.",
+     "k": "Nói: nhắc lại",
+     "go": "Luận Đạo"
+    },
+    {
+     "t": "Phần 5 · Thi nói HSKK · Trả lời câu hỏi",
+     "items": [
+      {
+       "type": "chat",
+       "q": "你叫什么名字？今年多大了？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你叫什么名字？今年多大了？",
+         "au": "media/kt/sk/eb69d0ee34.mp3"
+        }
+       ],
+       "model": "我叫……，今年……岁。",
+       "keys": [
+        [
+         "叫",
+         "我是"
+        ]
+       ],
+       "au": "media/kt/sk/eb69d0ee34.mp3"
+      },
+      {
+       "type": "chat",
+       "q": "你学汉语学了多长时间了？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你学汉语学了多长时间了？",
+         "au": "media/kt/sk/c4e22c5d45.mp3"
+        }
+       ],
+       "model": "我学汉语学了一年多了。",
+       "keys": [
+        [
+         "年",
+         "月",
+         "天"
+        ]
+       ],
+       "au": "media/kt/sk/c4e22c5d45.mp3"
+      },
+      {
+       "type": "chat",
+       "q": "你有什么爱好？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你有什么爱好？",
+         "au": "media/kt/sk/1e58c9d87a.mp3"
+        }
+       ],
+       "model": "我的爱好是……",
+       "keys": [
+        [
+         "爱好",
+         "喜欢",
+         "爱"
+        ]
+       ],
+       "au": "media/kt/sk/1e58c9d87a.mp3"
+      },
+      {
+       "type": "chat",
+       "q": "你家离学校远吗？你怎么去学校？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你家离学校远吗？你怎么去学校？",
+         "au": "media/kt/sk/bba33a0ae2.mp3"
+        }
+       ],
+       "model": "我家离学校……，我……去学校。",
+       "keys": [
+        [
+         "远",
+         "近"
+        ],
+        [
+         "坐",
+         "走",
+         "骑",
+         "开",
+         "打车"
+        ]
+       ],
+       "au": "media/kt/sk/bba33a0ae2.mp3"
+      },
+      {
+       "type": "chat",
+       "q": "你去过中国吗？你想去哪儿？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你去过中国吗？你想去哪儿？",
+         "au": "media/kt/sk/640346e439.mp3"
+        }
+       ],
+       "model": "我去过 / 没去过……，我想去……",
+       "keys": [
+        [
+         "去过",
+         "没去"
+        ],
+        [
+         "想",
+         "要"
+        ]
+       ],
+       "au": "media/kt/sk/640346e439.mp3"
+      },
+      {
+       "type": "chat",
+       "q": "你最喜欢吃什么菜？为什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你最喜欢吃什么菜？为什么？",
+         "au": "media/kt/sk/9954c56174.mp3"
+        }
+       ],
+       "model": "我最喜欢吃……，因为……",
+       "keys": [
+        [
+         "喜欢",
+         "爱"
+        ],
+        [
+         "因为",
+         "好吃"
+        ]
+       ],
+       "au": "media/kt/sk/9954c56174.mp3"
+      },
+      {
+       "type": "chat",
+       "q": "你和你的朋友谁高？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你和你的朋友谁高？",
+         "au": "media/kt/sk/ce7968f52a.mp3"
+        }
+       ],
+       "model": "我比他…… / 他比我……",
+       "keys": [
+        [
+         "比",
+         "高"
+        ]
+       ],
+       "au": "media/kt/sk/ce7968f52a.mp3"
+      },
+      {
+       "type": "chat",
+       "q": "过年时，你和家里人做什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "过年时，你和家里人做什么？",
+         "au": "media/kt/sk/eadb8d607b.mp3"
+        }
+       ],
+       "model": "过年时，我们一起……",
+       "keys": [
+        [
+         "我们",
+         "我",
+         "一起"
+        ]
+       ],
+       "au": "media/kt/sk/eadb8d607b.mp3"
+      }
+     ],
+     "note": "Nghe câu hỏi, trả lời bằng câu của em.",
+     "k": "Nói: trả lời",
+     "go": "Luận Đạo"
+    }
+   ],
+   "cast": [
+    "bjy",
+    "wyx",
+    "an"
+   ]
+  },
+  "khoa-cu": {
+   "test": true,
+   "minutes": 55,
+   "title": "Đề thi thử HSK cấp 2 · Thi cuối khóa",
+   "intro": "Đề 60 câu: nghe 25 câu, đọc 25 câu, viết 10 câu. Khi thi thật mỗi câu nghe đọc hai lần, em bấm ▶ nghe tối đa hai lần nhé. Làm hết rồi bấm Nộp bài; đáp án và điểm hiện sau khi nộp. Em được thi lại nhiều lần, web giữ điểm cao nhất.",
+   "parts": [
+    {
+     "t": "Phần 1 · Câu 1–5 · Nghe câu, chọn ảnh",
+     "hsk": "听力 · 第一部分",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "这是谁的红笔？你的吗？",
+         "au": "media/kt/sk/64d7899eb4.mp3"
+        }
+       ],
+       "zh": "这是谁的红笔？你的吗？",
+       "opts": [
+        {
+         "img": "media/kt/de/1a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/1b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/1c.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 0,
+       "ex": "红笔: bút đỏ.",
+       "au": "media/kt/sk/64d7899eb4.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "这个女孩儿很喜欢跳舞。",
+         "au": "media/kt/sk/621e116ec1.mp3"
+        }
+       ],
+       "zh": "这个女孩儿很喜欢跳舞。",
+       "opts": [
+        {
+         "img": "media/kt/de/2a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/2b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/2c.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 2,
+       "ex": "跳舞: nhảy múa.",
+       "au": "media/kt/sk/621e116ec1.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "我们要去国外旅游。",
+         "au": "media/kt/sk/4ed0d681e2.mp3"
+        }
+       ],
+       "zh": "我们要去国外旅游。",
+       "opts": [
+        {
+         "img": "media/kt/de/3a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/3b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/3c.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 1,
+       "ex": "去国外旅游: đi du lịch nước ngoài.",
+       "au": "media/kt/sk/4ed0d681e2.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "哥哥跑步跑得比妹妹快一点儿。",
+         "au": "media/kt/sk/f239b7c450.mp3"
+        }
+       ],
+       "zh": "哥哥跑步跑得比妹妹快一点儿。",
+       "opts": [
+        {
+         "img": "media/kt/de/4a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/4b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/4c.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 1,
+       "ex": "跑步: chạy bộ.",
+       "au": "media/kt/sk/f239b7c450.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "吃了药，她觉得头没那么疼了。",
+         "au": "media/kt/sk/4f6d00b5a4.mp3"
+        }
+       ],
+       "zh": "吃了药，她觉得头没那么疼了。",
+       "opts": [
+        {
+         "img": "media/kt/de/5a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/5b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/5c.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 0,
+       "ex": "吃药: uống thuốc.",
+       "au": "media/kt/sk/4f6d00b5a4.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Câu 6–10 · Nghe hội thoại, chọn ảnh",
+     "hsk": "听力 · 第二部分",
+     "k": "Nghe: hội thoại và hình",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "你和姐姐谁的个子高？",
+         "au": "media/kt/sk/bab0455a16.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "姐姐没有我高。",
+         "au": "media/kt/sk/05a8cd0ee2.mp3"
+        }
+       ],
+       "zh": "你和姐姐谁的个子高？ — 姐姐没有我高。",
+       "opts": [
+        {
+         "img": "media/kt/de/6a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6c.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6d.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6e.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6f.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 0,
+       "ex": "比个子: so chiều cao.",
+       "au": "media/kt/sk/d38c386eb6d.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "我的本子呢？你看见了吗？",
+         "au": "media/kt/sk/35015de82f.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "你看，就在桌子上呢。",
+         "au": "media/kt/sk/6e592beb2a.mp3"
+        }
+       ],
+       "zh": "我的本子呢？你看见了吗？ — 你看，就在桌子上呢。",
+       "opts": [
+        {
+         "img": "media/kt/de/6a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6c.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6d.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6e.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6f.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 5,
+       "ex": "本子在桌子上.",
+       "au": "media/kt/sk/d40c09f2d24.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "你喝咖啡还是茶？",
+         "au": "media/kt/sk/09a20b476a.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "来杯绿茶吧，谢谢！",
+         "au": "media/kt/sk/a51c6b43e3.mp3"
+        }
+       ],
+       "zh": "你喝咖啡还是茶？ — 来杯绿茶吧，谢谢！",
+       "opts": [
+        {
+         "img": "media/kt/de/6a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6c.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6d.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6e.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6f.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 4,
+       "ex": "绿茶: trà xanh.",
+       "au": "media/kt/sk/d1790c13217.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "你家离公司远不远？",
+         "au": "media/kt/sk/b478db5b5a.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "不远，我每天都走路上下班。",
+         "au": "media/kt/sk/bcb582498f.mp3"
+        }
+       ],
+       "zh": "你家离公司远不远？ — 不远，我每天都走路上下班。",
+       "opts": [
+        {
+         "img": "media/kt/de/6a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6c.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6d.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6e.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6f.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 2,
+       "ex": "走路: đi bộ.",
+       "au": "media/kt/sk/ddcb534e510.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "我回来了！",
+         "au": "media/kt/sk/fb734f47d9.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "今天工作很累吧？快过来休息休息。",
+         "au": "media/kt/sk/941cc26aa0.mp3"
+        }
+       ],
+       "zh": "我回来了！ — 今天工作很累吧？快过来休息休息。",
+       "opts": [
+        {
+         "img": "media/kt/de/6a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6c.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6d.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6e.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/6f.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 1,
+       "ex": "回来: về nhà.",
+       "au": "media/kt/sk/dbb617c26df.mp3"
+      }
+     ],
+     "note": "Năm câu dùng chung một bộ ảnh. Ảnh D là ví dụ của đề nên không dùng cho câu nào."
+    },
+    {
+     "t": "Phần 3 · Câu 11–15 · Nghe hội thoại, chọn ảnh",
+     "hsk": "听力 · 第二部分",
+     "k": "Nghe: hội thoại và hình",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "明天是儿子的生日。",
+         "au": "media/kt/sk/7acc16305c.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "我们给他买条新裤子吧。",
+         "au": "media/kt/sk/c7ed5a1c38.mp3"
+        }
+       ],
+       "zh": "明天是儿子的生日。 — 我们给他买条新裤子吧。",
+       "opts": [
+        {
+         "img": "media/kt/de/11a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11c.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11d.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11e.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 4,
+       "ex": "裤子: quần.",
+       "au": "media/kt/sk/de7d39aaeb2.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "喂，你们到北京了吗？",
+         "au": "media/kt/sk/3622b0b87b.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "到了，现在已经出机场了。",
+         "au": "media/kt/sk/e132cdfd77.mp3"
+        }
+       ],
+       "zh": "喂，你们到北京了吗？ — 到了，现在已经出机场了。",
+       "opts": [
+        {
+         "img": "media/kt/de/11a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11c.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11d.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11e.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 3,
+       "ex": "机场: sân bay.",
+       "au": "media/kt/sk/d7e9dcd560e.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "快要考试了，你准备得怎么样了？",
+         "au": "media/kt/sk/7bf4408c23.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "我觉得已经准备好了。",
+         "au": "media/kt/sk/d4884184df.mp3"
+        }
+       ],
+       "zh": "快要考试了，你准备得怎么样了？ — 我觉得已经准备好了。",
+       "opts": [
+        {
+         "img": "media/kt/de/11a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11c.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11d.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11e.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 1,
+       "ex": "准备考试: chuẩn bị thi.",
+       "au": "media/kt/sk/de9453fca23.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "外面有点儿阴，我们还出去吗？",
+         "au": "media/kt/sk/7cc556fb68.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "今天没有雨，还是出去走走吧。",
+         "au": "media/kt/sk/df653d8743.mp3"
+        }
+       ],
+       "zh": "外面有点儿阴，我们还出去吗？ — 今天没有雨，还是出去走走吧。",
+       "opts": [
+        {
+         "img": "media/kt/de/11a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11c.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11d.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11e.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 2,
+       "ex": "阴: trời âm u.",
+       "au": "media/kt/sk/d2202fc734b.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "您的爱好是什么？",
+         "au": "media/kt/sk/328446eaeb.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "画画，我每周都去学画画。",
+         "au": "media/kt/sk/bc7bf44c45.mp3"
+        }
+       ],
+       "zh": "您的爱好是什么？ — 画画，我每周都去学画画。",
+       "opts": [
+        {
+         "img": "media/kt/de/11a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11c.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11d.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/11e.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 0,
+       "ex": "画画: vẽ tranh.",
+       "au": "media/kt/sk/d1608a16fba.mp3"
+      }
+     ],
+     "note": "Năm câu dùng chung một bộ ảnh."
+    },
+    {
+     "t": "Phần 4 · Câu 16–25 · Nghe hội thoại, trả lời câu hỏi",
+     "hsk": "听力 · 第三部分",
+     "k": "Nghe: hội thoại",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "mcq",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "你多吃点儿，这些都是你爱吃的。",
+         "au": "media/kt/sk/96cf789365.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "谢谢妈妈，您和爸爸做的菜比学校里的好吃多了。",
+         "au": "media/kt/sk/8abe4b5d9d.mp3"
+        },
+        {
+         "s": "yy",
+         "t": "他们现在在哪儿？",
+         "au": "media/kt/sk/6b03081a91.mp3"
+        }
+       ],
+       "opts": [
+        "家里",
+        "饭馆",
+        "电影院"
+       ],
+       "ans": 0,
+       "al": "Nghe hội thoại và câu hỏi",
+       "ex": "女：你多吃点儿，这些都是你爱吃的。 男：谢谢妈妈，您和爸爸做的菜比学校里的好吃多了。 问：他们现在在哪儿？ → 家里",
+       "au": "media/kt/sk/dc4daaf7eaa.mp3"
+      },
+      {
+       "type": "mcq",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "明天我们去踢球，你也来吧。",
+         "au": "media/kt/sk/6126fb4ad1.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "下次吧，明天我有游泳课。",
+         "au": "media/kt/sk/5dfefeba9c.mp3"
+        },
+        {
+         "s": "yy",
+         "t": "男的明天要做什么？",
+         "au": "media/kt/sk/5a23d69943.mp3"
+        }
+       ],
+       "opts": [
+        "上课",
+        "游泳",
+        "踢球"
+       ],
+       "ans": 2,
+       "al": "Nghe hội thoại và câu hỏi",
+       "ex": "男：明天我们去踢球，你也来吧。 女：下次吧，明天我有游泳课。 问：男的明天要做什么？ → 踢球",
+       "au": "media/kt/sk/d443e164891.mp3"
+      },
+      {
+       "type": "mcq",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "请问，您知道哪儿有药店吗？",
+         "au": "media/kt/sk/5f4117a9c4.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "从这儿往前走，看到咖啡店再往右走，那里就有一家药店。",
+         "au": "media/kt/sk/c15ebb7a6c.mp3"
+        },
+        {
+         "s": "yy",
+         "t": "女的要去哪儿？",
+         "au": "media/kt/sk/72df58b7b7.mp3"
+        }
+       ],
+       "opts": [
+        "药店",
+        "学校",
+        "咖啡店"
+       ],
+       "ans": 0,
+       "al": "Nghe hội thoại và câu hỏi",
+       "ex": "女：请问，您知道哪儿有药店吗？ 男：从这儿往前走，看到咖啡店再往右走，那里就有一家药店。 问：女的要去哪儿？ → 药店",
+       "au": "media/kt/sk/dfb01077b2b.mp3"
+      },
+      {
+       "type": "mcq",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "您别忙了！快过来坐坐，我一会儿就回家了。",
+         "au": "media/kt/sk/1dbb70e172.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "菜很快就做好了，你吃了饭再回去吧。",
+         "au": "media/kt/sk/104a811a70.mp3"
+        },
+        {
+         "s": "yy",
+         "t": "女的在做什么？",
+         "au": "media/kt/sk/9947bb232a.mp3"
+        }
+       ],
+       "opts": [
+        "走路",
+        "做菜",
+        "吃饭"
+       ],
+       "ans": 1,
+       "al": "Nghe hội thoại và câu hỏi",
+       "ex": "男：您别忙了！快过来坐坐，我一会儿就回家了。 女：菜很快就做好了，你吃了饭再回去吧。 问：女的在做什么？ → 做菜",
+       "au": "media/kt/sk/d243663a1a6.mp3"
+      },
+      {
+       "type": "mcq",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "大明商场离公司很近，你去过吗？",
+         "au": "media/kt/sk/c0458a5ec5.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "去过一次。那儿的东西还不错，但是太贵了。",
+         "au": "media/kt/sk/41305a93ee.mp3"
+        },
+        {
+         "s": "yy",
+         "t": "大明商场怎么样？",
+         "au": "media/kt/sk/ac247b8d6c.mp3"
+        }
+       ],
+       "opts": [
+        "东西贵",
+        "不太近",
+        "东西不好"
+       ],
+       "ans": 0,
+       "al": "Nghe hội thoại và câu hỏi",
+       "ex": "女：大明商场离公司很近，你去过吗？ 男：去过一次。那儿的东西还不错，但是太贵了。 问：大明商场怎么样？ → 东西贵",
+       "au": "media/kt/sk/d4927f44f0a.mp3"
+      },
+      {
+       "type": "mcq",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "您好，您去哪里？",
+         "au": "media/kt/sk/00f2e0c6e3.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "天天烤鸭店。离这儿不远吧？",
+         "au": "media/kt/sk/3329010a6a.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "不太远，但现在是下班时间，最快也要开四十分钟。",
+         "au": "media/kt/sk/8b4898e370.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "那我还是去坐地铁吧，不好意思。",
+         "au": "media/kt/sk/de28e6d1b6.mp3"
+        },
+        {
+         "s": "yy",
+         "t": "女的怎么去那家饭店？",
+         "au": "media/kt/sk/5138379cb6.mp3"
+        }
+       ],
+       "opts": [
+        "打车",
+        "坐地铁",
+        "坐公交车"
+       ],
+       "ans": 1,
+       "al": "Nghe hội thoại và câu hỏi",
+       "ex": "男：您好，您去哪里？ 女：天天烤鸭店。离这儿不远吧？ 男：不太远，但现在是下班时间，最快也要开四十分钟。 女：那我还是去坐地铁吧，不好意思。 问：女的怎么去那家饭店？ → 坐地铁",
+       "au": "media/kt/sk/d3d1ab48ac9.mp3"
+      },
+      {
+       "type": "mcq",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "你洗衣服了吗？",
+         "au": "media/kt/sk/351f5d5c19.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "我去跑步了，还没洗呢。",
+         "au": "media/kt/sk/e5882b7040.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "快去洗吧，这里还有几件要洗的。",
+         "au": "media/kt/sk/8ecab9abcc.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "好的。",
+         "au": "media/kt/sk/4ddec76afa.mp3"
+        },
+        {
+         "s": "yy",
+         "t": "男的现在要做什么？",
+         "au": "media/kt/sk/2a804ff3c8.mp3"
+        }
+       ],
+       "opts": [
+        "休息",
+        "去跑步",
+        "洗衣服"
+       ],
+       "ans": 2,
+       "al": "Nghe hội thoại và câu hỏi",
+       "ex": "女：你洗衣服了吗？ 男：我去跑步了，还没洗呢。 女：快去洗吧，这里还有几件要洗的。 男：好的。 问：男的现在要做什么？ → 洗衣服",
+       "au": "media/kt/sk/d74fe795d5f.mp3"
+      },
+      {
+       "type": "mcq",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "你买到电影票了吗？",
+         "au": "media/kt/sk/65be5c4eed.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "买到了。",
+         "au": "media/kt/sk/7358c6da5d.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "是星期六的还是星期天的？",
+         "au": "media/kt/sk/f89db2cb68.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "都不是，就是今天的。",
+         "au": "media/kt/sk/9180ea3eea.mp3"
+        },
+        {
+         "s": "yy",
+         "t": "他们什么时候去看电影？",
+         "au": "media/kt/sk/1d2ddc27d0.mp3"
+        }
+       ],
+       "opts": [
+        "今天",
+        "星期六",
+        "星期天"
+       ],
+       "ans": 0,
+       "al": "Nghe hội thoại và câu hỏi",
+       "ex": "男：你买到电影票了吗？ 女：买到了。 男：是星期六的还是星期天的？ 女：都不是，就是今天的。 问：他们什么时候去看电影？ → 今天",
+       "au": "media/kt/sk/d15db1a3f69.mp3"
+      },
+      {
+       "type": "mcq",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "喂，小李，你到了吗？",
+         "au": "media/kt/sk/33c44710de.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "没呢，我还在出租车上，您已经到了吗？",
+         "au": "media/kt/sk/bf04c33cf1.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "对，我下火车了。你多长时间能到火车站？",
+         "au": "media/kt/sk/dcb2995f83.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "不好意思，还有十分钟就到了，您再等等吧。",
+         "au": "media/kt/sk/8280e6c45f.mp3"
+        },
+        {
+         "s": "yy",
+         "t": "女的现在在哪儿？",
+         "au": "media/kt/sk/04379fd9a9.mp3"
+        }
+       ],
+       "opts": [
+        "火车站",
+        "火车上",
+        "出租车上"
+       ],
+       "ans": 0,
+       "al": "Nghe hội thoại và câu hỏi",
+       "ex": "女：喂，小李，你到了吗？ 男：没呢，我还在出租车上，您已经到了吗？ 女：对，我下火车了。你多长时间能到火车站？ 男：不好意思，还有十分钟就到了，您再等等吧。 问：女的现在在哪儿？ → 火车站",
+       "au": "media/kt/sk/da2c242b1dc.mp3"
+      },
+      {
+       "type": "mcq",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "你昨天买的苹果很好吃。",
+         "au": "media/kt/sk/0071c47d27.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "是吗？那我今天再买一些。",
+         "au": "media/kt/sk/4b25c44cca.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "你是在楼下的商店买的吗？",
+         "au": "media/kt/sk/b23f7cc727.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "不是，是在我们公司旁边的超市买的。",
+         "au": "media/kt/sk/2f6321c98c.mp3"
+        },
+        {
+         "s": "yy",
+         "t": "女的是在哪儿买的苹果？",
+         "au": "media/kt/sk/ec952a7762.mp3"
+        }
+       ],
+       "opts": [
+        "商店",
+        "超市",
+        "水果店"
+       ],
+       "ans": 1,
+       "al": "Nghe hội thoại và câu hỏi",
+       "ex": "男：你昨天买的苹果很好吃。 女：是吗？那我今天再买一些。 男：你是在楼下的商店买的吗？ 女：不是，是在我们公司旁边的超市买的。 问：女的是在哪儿买的苹果？ → 超市",
+       "au": "media/kt/sk/d63657e27f5.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Câu 26–30 · Đọc câu, chọn ảnh",
+     "hsk": "阅读 · 第一部分",
+     "k": "Đọc: câu và hình",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "lpic",
+       "doc": 1,
+       "zh": "这家饭馆的鱼做得真不错！",
+       "opts": [
+        {
+         "img": "media/kt/de/26a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26c.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26d.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26e.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26f.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 2,
+       "ex": "鱼: cá."
+      },
+      {
+       "type": "lpic",
+       "doc": 1,
+       "zh": "这间教室里没有人，我们进去学习吧。",
+       "opts": [
+        {
+         "img": "media/kt/de/26a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26c.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26d.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26e.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26f.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 4,
+       "ex": "教室: phòng học."
+      },
+      {
+       "type": "lpic",
+       "doc": 1,
+       "zh": "我坐地铁过去，这样能快一些。",
+       "opts": [
+        {
+         "img": "media/kt/de/26a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26c.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26d.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26e.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26f.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 5,
+       "ex": "地铁: tàu điện ngầm."
+      },
+      {
+       "type": "lpic",
+       "doc": 1,
+       "zh": "这是我新买的手表，你觉得怎么样？",
+       "opts": [
+        {
+         "img": "media/kt/de/26a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26c.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26d.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26e.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26f.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 0,
+       "ex": "手表: đồng hồ đeo tay."
+      },
+      {
+       "type": "lpic",
+       "doc": 1,
+       "zh": "我身体不舒服，今天没去学校。",
+       "opts": [
+        {
+         "img": "media/kt/de/26a.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26b.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26c.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26d.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26e.webp",
+         "alt": "",
+         "fit": 1
+        },
+        {
+         "img": "media/kt/de/26f.webp",
+         "alt": "",
+         "fit": 1
+        }
+       ],
+       "ans": 1,
+       "ex": "身体不舒服: người không khỏe."
+      }
+     ],
+     "note": "Năm câu dùng chung một bộ ảnh. Ảnh D là ví dụ của đề nên không dùng cho câu nào."
+    },
+    {
+     "t": "Phần 6 · Câu 31–35 · Chọn từ điền vào chỗ trống",
+     "hsk": "阅读 · 第二部分",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "zh": "你手里（　）的是什么？",
+       "opts": [
+        "长",
+        "拿",
+        "丈夫",
+        "高中",
+        "完",
+        "告诉"
+       ],
+       "ans": 1,
+       "ex": "手里拿的: thứ đang cầm trên tay."
+      },
+      {
+       "type": "mcq",
+       "zh": "我弟弟今年16岁，正在上（　）。",
+       "opts": [
+        "长",
+        "拿",
+        "丈夫",
+        "高中",
+        "完",
+        "告诉"
+       ],
+       "ans": 3,
+       "ex": "上高中: học cấp ba."
+      },
+      {
+       "type": "mcq",
+       "zh": "请（　）我这个字是什么意思。",
+       "opts": [
+        "长",
+        "拿",
+        "丈夫",
+        "高中",
+        "完",
+        "告诉"
+       ],
+       "ans": 5,
+       "ex": "告诉 + người + việc."
+      },
+      {
+       "type": "mcq",
+       "zh": "女：这些题你做了多（　）时间？\n男：我做了半个多小时。",
+       "opts": [
+        "长",
+        "拿",
+        "丈夫",
+        "高中",
+        "完",
+        "告诉"
+       ],
+       "ans": 0,
+       "ex": "多长时间: bao lâu."
+      },
+      {
+       "type": "mcq",
+       "zh": "男：昨天来找你的那个人是你（　）吗？\n女：不是，那是我弟弟。",
+       "opts": [
+        "长",
+        "拿",
+        "丈夫",
+        "高中",
+        "完",
+        "告诉"
+       ],
+       "ans": 2,
+       "ex": "丈夫: chồng."
+      }
+     ],
+     "note": "Từ 完 là ví dụ của đề nên không dùng cho câu nào."
+    },
+    {
+     "t": "Phần 7 · Câu 36–45 · Nối câu với câu trả lời",
+     "hsk": "阅读 · 第三部分",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "请问，洗手间在哪儿？",
+         "您出门往左走，很快就能看到。"
+        ],
+        [
+         "我们晚上去看电影吧。",
+         "这几天没有好看的电影，还是别去了吧。"
+        ],
+        [
+         "你帮我看看这个题怎么做。",
+         "我也做错了，我们一起去问老师吧。"
+        ],
+        [
+         "这是你新买的包？真漂亮。",
+         "昨天是我的生日，这是朋友送给我的。"
+        ],
+        [
+         "小李说你要回国了，还回来吗？",
+         "回来，我就回去过个年。"
+        ]
+       ],
+       "ex": "请问，洗手间在哪儿？ → 您出门往左走，很快就能看到。 · 我们晚上去看电影吧。 → 这几天没有好看的电影，还是别去了吧。 · 你帮我看看这个题怎么做。 → 我也做错了，我们一起去问老师吧。 · 这是你新买的包？真漂亮。 → 昨天是我的生日，这是朋友送给我的。 · 小李说你要回国了，还回来吗？ → 回来，我就回去过个年。"
+      },
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你爷爷、奶奶呢？",
+         "爷爷去买菜了，奶奶在准备晚饭。"
+        ],
+        [
+         "你们什么时候开学？",
+         "还有一个多星期。"
+        ],
+        [
+         "你怎么买了个绿色的？",
+         "因为这是我最喜欢的颜色。"
+        ],
+        [
+         "你觉得这件衣服怎么样？",
+         "还不错，但我记得家里有一件这样的衣服。"
+        ],
+        [
+         "你们班男孩儿多还是女孩儿多？",
+         "女孩儿比男孩儿多一些。"
+        ]
+       ],
+       "ex": "你爷爷、奶奶呢？ → 爷爷去买菜了，奶奶在准备晚饭。 · 你们什么时候开学？ → 还有一个多星期。 · 你怎么买了个绿色的？ → 因为这是我最喜欢的颜色。 · 你觉得这件衣服怎么样？ → 还不错，但我记得家里有一件这样的衣服。 · 你们班男孩儿多还是女孩儿多？ → 女孩儿比男孩儿多一些。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 8 · Câu 46–50 · Đọc đoạn ngắn, trả lời câu hỏi",
+     "hsk": "阅读 · 第四部分",
+     "k": "Đọc: đoạn ngắn",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "mcq",
+       "zh": "虽然左边的花比右边的贵一些，但是颜色很好看，还是买左边的吧。\n★ 为什么买左边的花？",
+       "opts": [
+        "很便宜",
+        "颜色多",
+        "很好看"
+       ],
+       "ans": 2,
+       "ex": "颜色很好看."
+      },
+      {
+       "type": "mcq",
+       "zh": "我从小就喜欢踢足球，踢球时我不觉得累，每次踢完球都很高兴。\n★ 踢球让他觉得：",
+       "opts": [
+        "很累",
+        "很快乐",
+        "没意思"
+       ],
+       "ans": 1,
+       "ex": "高兴 = 快乐."
+      },
+      {
+       "type": "mcq",
+       "zh": "小李的桌子下面放着她的书包，桌子上放着一杯奶茶，那是她最喜欢喝的。\n★ 奶茶在哪儿？",
+       "opts": [
+        "桌子上",
+        "桌子下",
+        "书包里"
+       ],
+       "ans": 0,
+       "ex": "桌子上放着一杯奶茶."
+      },
+      {
+       "type": "mcq",
+       "zh": "我这几周工作很忙，经常头疼，眼睛也不舒服，就去医院看了看。医生说问题不大，让我多休息。\n★ 医生让他做什么？",
+       "opts": [
+        "工作",
+        "休息",
+        "去医院"
+       ],
+       "ans": 1,
+       "ex": "让我多休息."
+      },
+      {
+       "type": "mcq",
+       "zh": "就要过年了，我和丈夫去超市买了一些肉、菜和水果回来。但是，今天去的时候鱼卖完了，所以我们明天还要再去一次。\n★ 他们明天去买什么？",
+       "opts": [
+        "鱼",
+        "菜",
+        "水果"
+       ],
+       "ans": 0,
+       "ex": "今天鱼卖完了 → 明天再去."
+      }
+     ]
+    },
+    {
+     "t": "Phần 9 · Câu 51–55 · Chọn bộ phận còn thiếu của chữ",
+     "hsk": "书写 · 第一部分",
+     "k": "Viết: bộ phận của chữ",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "mcq",
+       "q": "Chữ còn thiếu bộ phận nào? (bāng máng)",
+       "pic": {
+        "img": "media/kt/de/51.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "opts": [
+        "灬",
+        "纟",
+        "亻",
+        "巾",
+        "十",
+        "忄"
+       ],
+       "ans": 3,
+       "ex": "帮忙 bāng máng: cần bộ phận 巾."
+      },
+      {
+       "type": "mcq",
+       "q": "Chữ còn thiếu bộ phận nào? (hóngsè)",
+       "pic": {
+        "img": "media/kt/de/52.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "opts": [
+        "灬",
+        "纟",
+        "亻",
+        "巾",
+        "十",
+        "忄"
+       ],
+       "ans": 1,
+       "ex": "红色 hóngsè: cần bộ phận 纟."
+      },
+      {
+       "type": "mcq",
+       "q": "Chữ còn thiếu bộ phận nào? (dànshì)",
+       "pic": {
+        "img": "media/kt/de/53.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "opts": [
+        "灬",
+        "纟",
+        "亻",
+        "巾",
+        "十",
+        "忄"
+       ],
+       "ans": 2,
+       "ex": "但是 dànshì: cần bộ phận 亻."
+      },
+      {
+       "type": "mcq",
+       "q": "Chữ còn thiếu bộ phận nào? (bù dǒng)",
+       "pic": {
+        "img": "media/kt/de/54.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "opts": [
+        "灬",
+        "纟",
+        "亻",
+        "巾",
+        "十",
+        "忄"
+       ],
+       "ans": 5,
+       "ex": "不懂 bù dǒng: cần bộ phận 忄."
+      },
+      {
+       "type": "mcq",
+       "q": "Chữ còn thiếu bộ phận nào? (diǎn cài)",
+       "pic": {
+        "img": "media/kt/de/55.webp",
+        "alt": "",
+        "fit": 1
+       },
+       "opts": [
+        "灬",
+        "纟",
+        "亻",
+        "巾",
+        "十",
+        "忄"
+       ],
+       "ans": 0,
+       "ex": "点菜 diǎn cài: cần bộ phận 灬."
+      }
+     ],
+     "note": "Bộ phận 十 là ví dụ của đề nên không dùng cho câu nào."
+    },
+    {
+     "t": "Phần 10 · Câu 56–60 · Viết chữ theo phiên âm",
+     "hsk": "书写 · 第二部分",
+     "k": "Viết: chữ Hán",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Gõ MỘT chữ Hán vào chỗ trống: 我到（xué）校门口了，你呢？",
+       "model": "学",
+       "acc": [
+        "学"
+       ],
+       "ex": "我到学校门口了，你呢？"
+      },
+      {
+       "type": "picw",
+       "q": "Gõ MỘT chữ Hán vào chỗ trống: 这次考试他考了第一（míng）。",
+       "model": "名",
+       "acc": [
+        "名"
+       ],
+       "ex": "这次考试他考了第一名。"
+      },
+      {
+       "type": "picw",
+       "q": "Gõ MỘT chữ Hán vào chỗ trống: 电影院（hòu）面开了一家大超市。",
+       "model": "后",
+       "acc": [
+        "后"
+       ],
+       "ex": "电影院后面开了一家大超市。"
+      },
+      {
+       "type": "picw",
+       "q": "Gõ MỘT chữ Hán vào chỗ trống: 我是新来的，所以您（kě）能没见过我。",
+       "model": "可",
+       "acc": [
+        "可"
+       ],
+       "ex": "我是新来的，所以您可能没见过我。"
+      },
+      {
+       "type": "picw",
+       "q": "Gõ MỘT chữ Hán vào chỗ trống: 都十点了，你（wèi）什么还不去机场？",
+       "model": "为",
+       "acc": [
+        "为"
+       ],
+       "ex": "都十点了，你为什么还不去机场？"
+      }
+     ],
+     "note": "Bật bàn phím tiếng Trung (pinyin), chỉ gõ chữ còn thiếu."
+    }
+   ],
+   "cast": [
+    "wx",
+    "lm"
+   ]
+  }
+ }
+}
