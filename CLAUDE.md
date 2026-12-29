@@ -269,10 +269,12 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - Từ mở rộng ĐỒ UỐNG (果汁 可乐 绿茶 红茶 柠檬茶 豆浆 酸奶 啤酒), CHỜ CÔ DUYỆT; ảnh 红茶 柠檬茶 豆浆 酸奶 là hình tự vẽ.
 - `mr_slide` chỉ để tối đa 3 dòng (4 dòng chữ đè nhau). `fill_multi` nhận `bd` (số bắt đầu); câu dài phải ngắt bằng `'|'`. Bài khóa hội thoại 2 dòng/lời: mỗi slide 2–3 lời cho chữ to.
 
+- **Tổng kết 3 (x3, Bài 7–9)** (29/12/2026): `soan_hsk2_x3.py` + `dung_slides_hsk2_x3.py` + `bai_noi.py hsk-2 x3` (31 slide; BTVN 14 câu). x4 chép từ x3; hộp quà 4 câu.
+
 ## Còn thiếu trên web (rà 28/12/2026)
 - HSK 1: ĐỦ 28 buổi (p1–p4, Bài 1–15, x1–x5, r1–r3, kt) + test 1–3.
-- **Làm tiếp từ x3 (Tổng kết Bài 7–9) rồi HSK 2 Bài 10** (就要考试了). Thư mục `HSK 3.0` đã kết nối, lấy được tệp trên máy cô.
-- HSK 2: Bài 10–15, x3–x5, r1, r2, kt, test 2–3. Đã có Bài 1–9, x1, x2, r3, test 1. r3 phần Bài 8–15 cần đối chiếu lại với sách.
+- **Làm tiếp từ HSK 2 Bài 10** (就要考试了). Thư mục `HSK 3.0` đã kết nối, lấy được tệp trên máy cô.
+- HSK 2: Bài 10–15, x4, x5, r1, r2, kt, test 2–3. Đã có Bài 1–9, x1–x3, r3, test 1. r3 phần Bài 8–15 cần đối chiếu lại với sách.
 - HSK 3: Bài 2–18, x1–x6, r1, r2, kt; Bài 1 còn thiếu BTVN (chờ SBT).
 - YCT 1, YCT 2: đủ. YCT 3–4: chưa làm.
 - Boya Sơ cấp 1: ĐỦ trọn cuốn (p1–p4, Bài 1–30, r1–r4, kt, test 1–6) 28/12/2026.

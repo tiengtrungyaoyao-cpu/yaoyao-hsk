@@ -1,0 +1,1937 @@
+{
+ "lesson": "x3",
+ "noPy": true,
+ "cast": {
+  "tz": {
+   "img": "content/hsk-2/media/7/av-chentianzhong.webp",
+   "zh": "陈天中",
+   "vi": "Trần Thiên Trung",
+   "v": "M2"
+  },
+  "an": {
+   "img": "content/hsk-2/media/7/av-anni.webp",
+   "zh": "安妮",
+   "vi": "Annie",
+   "v": "F"
+  },
+  "bj": {
+   "img": "content/hsk-2/media/7/av-baijiayue.webp",
+   "zh": "白家月",
+   "vi": "Bạch Gia Nguyệt",
+   "v": "F2"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "vi": "YAOYAO",
+   "v": "F2"
+  },
+  "wx": {
+   "img": "content/hsk-2/media/9/av-wangyixue.webp",
+   "zh": "王一雪",
+   "vi": "Vương Nhất Tuyết",
+   "v": "F"
+  },
+  "lm": {
+   "img": "content/hsk-2/media/9/av-liuming.webp",
+   "zh": "刘明",
+   "vi": "Lưu Minh",
+   "v": "M2"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "tz",
+    "an",
+    "wx",
+    "lm"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa (Bài 7–9)",
+     "items": [
+      {
+       "type": "lw",
+       "w": "运动",
+       "opts": [
+        "sở thích",
+        "bắt đầu",
+        "thể thao, vận động",
+        "bơi"
+       ],
+       "ans": 2,
+       "ex": "运动: thể thao, vận động."
+      },
+      {
+       "type": "lw",
+       "w": "开始",
+       "opts": [
+        "bắt đầu",
+        "mở ra",
+        "chạy",
+        "kết thúc"
+       ],
+       "ans": 0,
+       "ex": "开始: bắt đầu."
+      },
+      {
+       "type": "lw",
+       "w": "记得",
+       "opts": [
+        "quên",
+        "nhớ",
+        "thấy, cảm thấy",
+        "quen biết"
+       ],
+       "ans": 1,
+       "ex": "记得: nhớ. (Trái nghĩa: 忘)"
+      },
+      {
+       "type": "lw",
+       "w": "虽然",
+       "opts": [
+        "nhưng",
+        "vì vậy",
+        "mặc dù",
+        "bởi vì"
+       ],
+       "ans": 2,
+       "ex": "虽然: mặc dù, tuy."
+      },
+      {
+       "type": "lw",
+       "w": "旁边",
+       "opts": [
+        "bên trong",
+        "bên phải",
+        "bên cạnh",
+        "cửa ra vào"
+       ],
+       "ans": 2,
+       "ex": "旁边: bên cạnh."
+      },
+      {
+       "type": "lw",
+       "w": "走路",
+       "opts": [
+        "đi bộ",
+        "chạy bộ",
+        "bơi",
+        "bắt taxi"
+       ],
+       "ans": 0,
+       "ex": "走路: đi bộ."
+      }
+     ],
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng."
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "今天很热，我们去游泳吧。",
+         "au": "media/7/sk/f521143119.mp3"
+        }
+       ],
+       "zh": "今天很热，我们去游泳吧。",
+       "opts": [
+        {
+         "img": "media/7/h-da.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/7/h-youyong.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/7/h-pao.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "游泳: bơi.",
+       "au": "media/7/sk/f521143119.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "我们点几个菜吧。",
+         "au": "media/8/sk/7ff78ea0c3.mp3"
+        }
+       ],
+       "zh": "我们点几个菜吧。",
+       "opts": [
+        {
+         "img": "media/8/h-dian.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/8/nhom-k1.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/8/h-jide.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "点菜: gọi món.",
+       "au": "media/8/sk/7ff78ea0c3.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "我在门口等你。",
+         "au": "media/9/sk/4f769a1c3e.mp3"
+        }
+       ],
+       "zh": "我在门口等你。",
+       "opts": [
+        {
+         "img": "media/9/h-menkou.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/9/h-kafei.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/9/h-gezi.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 0,
+       "ex": "门口: cửa ra vào.",
+       "au": "media/9/sk/4f769a1c3e.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "an",
+         "t": "天中，你是从哪儿回来的？",
+         "au": "media/7/sk/9154491643.mp3"
+        },
+        {
+         "s": "tz",
+         "t": "我是从学校回来的，今天没去打球。",
+         "au": "media/7/sk/1663f42bbd.mp3"
+        }
+       ],
+       "opts": [
+        "天中去打球了。",
+        "天中是从学校回来的。",
+        "天中要去学校。"
+       ],
+       "ans": 1,
+       "ex": "我是从学校回来的.",
+       "au": "media/7/sk/d34feb8b1a7.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "tz",
+         "t": "家月，你跑得快不快？",
+         "au": "media/7/sk/8f18bbc1ed.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "我跑得不快，但我喜欢跑步。",
+         "au": "media/7/sk/a9af1e04a6.mp3"
+        }
+       ],
+       "opts": [
+        "家月跑得很快。",
+        "家月不喜欢跑步。",
+        "家月喜欢跑步。"
+       ],
+       "ans": 2,
+       "ex": "跑得不快，但喜欢跑步.",
+       "au": "media/7/sk/d86ba19dc68.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "这两条裤子怎么样？",
+         "au": "media/8/sk/fcab1044ad.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "都不错，但是我觉得右边的更好看。",
+         "au": "media/8/sk/6fd9ea4cd4.mp3"
+        }
+       ],
+       "opts": [
+        "刘明不喜欢这两条裤子。",
+        "刘明觉得右边的更好看。",
+        "刘明想买左边的。"
+       ],
+       "ans": 1,
+       "ex": "我觉得右边的更好看.",
+       "au": "media/8/sk/d9dbe739e8c.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "今天你花了多少钱？",
+         "au": "media/8/sk/2339827187.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "不多，就花了一百块。",
+         "au": "media/8/sk/57c93f7fb3.mp3"
+        }
+       ],
+       "opts": [
+        "王一雪花了一百块。",
+        "王一雪没花钱。",
+        "王一雪花了很多钱。"
+       ],
+       "ans": 0,
+       "ex": "就花了一百块.",
+       "au": "media/8/sk/d7821db57ab.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "你家离公司远吗？",
+         "au": "media/9/sk/db03b3109b.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "不远，走十分钟就到了。",
+         "au": "media/9/sk/0b718f9300.mp3"
+        }
+       ],
+       "opts": [
+        "刘明家离公司很远。",
+        "刘明家离公司很近。",
+        "刘明开车去公司。"
+       ],
+       "ans": 1,
+       "ex": "走十分钟就到了 → 很近.",
+       "au": "media/9/sk/dd21bb0b7c0.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "你想喝咖啡吗？",
+         "au": "media/9/sk/59eb7b98e2.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "不想，我觉得咖啡没有奶茶好喝。",
+         "au": "media/9/sk/2d144cf707.mp3"
+        }
+       ],
+       "opts": [
+        "王一雪觉得奶茶更好喝。",
+        "王一雪觉得咖啡更好喝。",
+        "王一雪什么都不想喝。"
+       ],
+       "ans": 0,
+       "ex": "咖啡没有奶茶好喝 = 奶茶比咖啡好喝.",
+       "au": "media/9/sk/d9f0a61e5bf.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "记得",
+        "比",
+        "更",
+        "虽然",
+        "饭馆"
+       ],
+       "tts": [
+        {
+         "s": "lm",
+         "t": "你记得今天是几月几号吗？",
+         "gap": "记得",
+         "au": "media/8/sk/08cdaa8c2a.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "啊，今天是我的生日！",
+         "au": "media/8/sk/85ea86844d.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "虽然你忘了，但是我没忘。我们去饭馆吃饭吧。",
+         "gap": "虽然",
+         "au": "media/8/sk/40e610b48a.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "好啊！我想去学校左边的那家饭馆。",
+         "gap": "饭馆",
+         "au": "media/8/sk/b910b607a3.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "那家的菜比这家的好吃。",
+         "gap": "比",
+         "au": "media/8/sk/cc5bc5589c.mp3"
+        },
+        {
+         "s": "wx",
+         "t": "是啊，那家的饺子更好吃！",
+         "gap": "更",
+         "au": "media/8/sk/4754f039cf.mp3"
+        }
+       ],
+       "ex": {
+        "记得": "你记得……吗？",
+        "虽然": "虽然……，但是……",
+        "饭馆": "nhà hàng",
+        "比": "A 比 B + tính từ",
+        "更": "更 + tính từ: càng…, … hơn"
+       },
+       "au": "media/8/sk/d9f23e626e9.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "tz",
+    "an",
+    "wx",
+    "lm"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "items": [
+      {
+       "type": "say",
+       "zh": "安妮，你是什么时候从北京回来的？",
+       "vi": "Annie, bạn từ Bắc Kinh về khi nào vậy?",
+       "au": "media/7/k1-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我跟同学说好了，一起去打篮球。",
+       "vi": "Mình hẹn với các bạn rồi, cùng đi chơi bóng rổ.",
+       "au": "media/7/k1-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "你看，这两块手表怎么样？",
+       "vi": "Anh nhìn này, hai chiếc đồng hồ này thế nào?",
+       "au": "media/8/k1-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我也觉得左边的比右边的好看。",
+       "vi": "Anh cũng thấy chiếc bên trái đẹp hơn chiếc bên phải.",
+       "au": "media/8/k1-4.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "儿子的裤子坏了，我们给他买条新的吧。",
+       "vi": "Quần của con trai hỏng rồi, chúng ta mua cho con cái mới đi.",
+       "au": "media/9/k1-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "没有你上次买的那条好看。",
+       "vi": "Không đẹp bằng chiếc em mua lần trước.",
+       "au": "media/9/k1-4.mp3"
+      }
+     ],
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo."
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "你的爱好是什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你的爱好是什么？",
+         "au": "media/7/sk/fa160cd644.mp3"
+        }
+       ],
+       "model": "我的爱好是运动。",
+       "prefix": [
+        "我的爱好是",
+        "我的爱好",
+        "我喜欢",
+        "我爱"
+       ],
+       "acc": [
+        "我的爱好是运动",
+        "我喜欢旅游"
+       ],
+       "ex": "我的爱好是 + sở thích。",
+       "au": "media/7/sk/fa160cd644.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你喜欢什么运动？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你喜欢什么运动？",
+         "au": "media/7/sk/55fe32a40d.mp3"
+        }
+       ],
+       "model": "我喜欢游泳。",
+       "prefix": [
+        "我喜欢",
+        "喜欢",
+        "我不喜欢"
+       ],
+       "acc": [
+        "我喜欢游泳",
+        "我喜欢打篮球",
+        "我喜欢踢足球",
+        "我喜欢跑步"
+       ],
+       "ex": "我喜欢 + 打篮球 / 踢足球 / 游泳 / 跑步。",
+       "au": "media/7/sk/55fe32a40d.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你喜欢看什么电影？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你喜欢看什么电影？",
+         "au": "media/8/sk/937ebd8f46.mp3"
+        }
+       ],
+       "model": "我喜欢看爱情片。",
+       "prefix": [
+        "我喜欢看",
+        "喜欢看",
+        "我喜欢",
+        "我不喜欢"
+       ],
+       "acc": [
+        "我喜欢看爱情片",
+        "我喜欢看中国电影"
+       ],
+       "ex": "我喜欢看 + loại phim。",
+       "au": "media/8/sk/937ebd8f46.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "今天比昨天热吗？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "今天比昨天热吗？",
+         "au": "media/8/sk/b34997ed37.mp3"
+        }
+       ],
+       "model": "今天比昨天热。/ 今天比昨天更热。",
+       "prefix": [
+        "今天比昨天",
+        "昨天比今天",
+        "比昨天"
+       ],
+       "acc": [
+        "今天比昨天热",
+        "今天比昨天冷",
+        "今天比昨天更热"
+       ],
+       "ex": "今天比昨天 + tính từ。",
+       "au": "media/8/sk/b34997ed37.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你家离学校远吗？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你家离学校远吗？",
+         "au": "media/9/sk/4c5d8b4daf.mp3"
+        }
+       ],
+       "model": "不远，我家离学校很近。",
+       "prefix": [
+        "不远",
+        "远",
+        "很远",
+        "很近",
+        "我家离"
+       ],
+       "acc": [
+        "我家离学校很近",
+        "我家离学校有点儿远",
+        "不远"
+       ],
+       "ex": "我家离学校 + 很近 / 很远。",
+       "au": "media/9/sk/4c5d8b4daf.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你每天怎么去学校？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你每天怎么去学校？",
+         "au": "media/9/sk/cf3ed848f2.mp3"
+        }
+       ],
+       "model": "我每天走路去学校。",
+       "prefix": [
+        "我每天",
+        "走路",
+        "坐",
+        "我走路",
+        "我坐",
+        "开车"
+       ],
+       "acc": [
+        "我每天走路去学校",
+        "我坐公交车去学校"
+       ],
+       "ex": "走路去 / 坐公交车去 / 开车去。",
+       "au": "media/9/sk/cf3ed848f2.mp3"
+      }
+     ],
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình."
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/7/h-da.webp",
+        "alt": ""
+       },
+       "model": "孩子们在打篮球，他们打得很高兴。",
+       "keys": [
+        [
+         "篮球",
+         "打球"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "孩子们在打篮球，他们打得很高兴。",
+         "au": "media/7/sk/3eef514906.mp3"
+        }
+       ],
+       "au": "media/7/sk/3eef514906.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/8/nhom-k3.webp",
+        "alt": ""
+       },
+       "model": "丈夫送给妻子一个生日礼物。",
+       "keys": [
+        [
+         "礼物",
+         "生日"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "丈夫送给妻子一个生日礼物。",
+         "au": "media/8/sk/835aace3f6.mp3"
+        }
+       ],
+       "au": "media/8/sk/835aace3f6.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/9/mt-4.webp",
+        "alt": ""
+       },
+       "model": "左边的孩子没有右边的那么高。",
+       "keys": [
+        [
+         "没有",
+         "比"
+        ],
+        [
+         "高"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "左边的孩子没有右边的那么高。",
+         "au": "media/9/sk/a09d5b39e4.mp3"
+        }
+       ],
+       "au": "media/9/sk/a09d5b39e4.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "lm"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ (Bài 7–9)",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "开始",
+        "爱好",
+        "跑步",
+        "运动"
+       ],
+       "ans": 3,
+       "ex": "yùndòng = 运动.",
+       "q": "Chữ Hán của: yùndòng"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "篮球",
+        "足球",
+        "踢球",
+        "打球"
+       ],
+       "ans": 0,
+       "ex": "lánqiú = 篮球.",
+       "q": "Chữ Hán của: lánqiú"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "往",
+        "从",
+        "跟",
+        "得"
+       ],
+       "ans": 1,
+       "ex": "cóng = 从.",
+       "q": "Chữ Hán của: cóng"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "但是",
+        "虽然",
+        "所以",
+        "因为"
+       ],
+       "ans": 1,
+       "ex": "suīrán = 虽然.",
+       "q": "Chữ Hán của: suīrán"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "右边",
+        "外边",
+        "左边",
+        "前边"
+       ],
+       "ans": 2,
+       "ex": "zuǒbian = 左边.",
+       "q": "Chữ Hán của: zuǒbian"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "记得",
+        "觉得",
+        "认识",
+        "忘了"
+       ],
+       "ans": 0,
+       "ex": "jìde = 记得.",
+       "q": "Chữ Hán của: jìde"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "左边",
+        "旁边",
+        "外边",
+        "右边"
+       ],
+       "ans": 1,
+       "ex": "pángbiān = 旁边.",
+       "q": "Chữ Hán của: pángbiān"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "跑步",
+        "走路",
+        "坐车",
+        "上课"
+       ],
+       "ans": 1,
+       "ex": "zǒu lù = 走路.",
+       "q": "Chữ Hán của: zǒu lù"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "奶茶",
+        "牛奶",
+        "咖啡",
+        "蛋糕"
+       ],
+       "ans": 2,
+       "ex": "kāfēi = 咖啡.",
+       "q": "Chữ Hán của: kāfēi"
+      }
+     ],
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán."
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Nghe mẫu rồi tự đọc từng câu; bật nghĩa khi cần.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "去商场",
+       "lines": [
+        {
+         "s": "lm",
+         "t": "这周我休息，今天跟妻子去买东西。",
+         "vi": "Tuần này tôi được nghỉ, hôm nay cùng vợ đi mua đồ.",
+         "au": "media/9/sk/5bd4cf29c7.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "商场离我们家很近，走十多分钟就到了。",
+         "vi": "Trung tâm thương mại cách nhà chúng tôi rất gần, đi hơn mười phút là tới.",
+         "au": "media/9/sk/a15997dbd2.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "妻子的手机坏了，她想买个新的。",
+         "vi": "Điện thoại của vợ hỏng rồi, cô ấy muốn mua cái mới.",
+         "au": "media/9/sk/7c62b51f6f.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "她看了一个小时手机，觉得白色的比黑色的好看。",
+         "vi": "Cô ấy xem điện thoại một tiếng, thấy cái trắng đẹp hơn cái đen.",
+         "au": "media/9/sk/3e3287a1d9.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "但是白色的没有黑色的那么便宜，她就没买。",
+         "vi": "Nhưng cái trắng không rẻ bằng cái đen nên cô ấy không mua.",
+         "au": "media/9/sk/fdecb937ea.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "商场旁边有家咖啡店，我们坐了一会儿，喝了杯咖啡。",
+         "vi": "Bên cạnh trung tâm thương mại có quán cà phê, chúng tôi ngồi một lát, uống cốc cà phê.",
+         "au": "media/9/sk/97d58142a2.mp3"
+        },
+        {
+         "s": "lm",
+         "t": "晚上，我在网上给她买了那个白色的手机。",
+         "vi": "Buổi tối, tôi mua chiếc điện thoại trắng đó cho cô ấy trên mạng.",
+         "au": "media/9/sk/26d463c69b.mp3"
+        }
+       ],
+       "au": "media/9/sk/da571892fd0.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "商场离他们家很远。",
+       "ans": false,
+       "ex": "商场离我们家很近."
+      },
+      {
+       "type": "rtf",
+       "zh": "他们是走路去商场的。",
+       "ans": true,
+       "ex": "走十多分钟就到了."
+      },
+      {
+       "type": "rtf",
+       "zh": "黑色的手机比白色的便宜。",
+       "ans": true,
+       "ex": "白色的没有黑色的那么便宜 = 黑色的比白色的便宜."
+      },
+      {
+       "type": "rtf",
+       "zh": "咖啡店在他们家旁边。",
+       "ans": false,
+       "ex": "商场旁边有家咖啡店."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "您好，现在点菜吗？",
+         "点，就要这几个吧。"
+        ],
+        [
+         "你怎么在网上买东西？",
+         "因为比商场便宜。"
+        ],
+        [
+         "坐在你右边的是谁？",
+         "是我妹妹。"
+        ],
+        [
+         "那个电影怎么样？",
+         "很有意思，你也去看看。"
+        ]
+       ],
+       "ex": "点菜吗 → 点; 在网上买 → 比商场便宜; 是谁 → 是我妹妹; 怎么样 → 很有意思."
+      },
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "咖啡店离这儿远吗？",
+         "不远，就在学校门口。"
+        ],
+        [
+         "你等了多长时间？",
+         "等了二十分钟。"
+        ],
+        [
+         "弟弟有你高吗？",
+         "没有，我比他高。"
+        ],
+        [
+         "你想喝点儿什么？",
+         "来杯咖啡吧。"
+        ]
+       ],
+       "ex": "离这儿远吗 → 不远; 多长时间 → 二十分钟; 有你高吗 → 没有; 喝什么 → 咖啡."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "跑",
+       "vi": "chạy"
+      },
+      {
+       "type": "stroke",
+       "ch": "踢",
+       "vi": "đá"
+      },
+      {
+       "type": "stroke",
+       "ch": "左",
+       "vi": "trái"
+      },
+      {
+       "type": "stroke",
+       "ch": "右",
+       "vi": "phải"
+      },
+      {
+       "type": "stroke",
+       "ch": "坏",
+       "vi": "hỏng"
+      },
+      {
+       "type": "stroke",
+       "ch": "高",
+       "vi": "cao"
+      }
+     ],
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”."
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "就",
+        "我",
+        "回家",
+        "一下课"
+       ],
+       "ans": "我一下课就回家",
+       "ex": "S + 一 + V₁ + 就 + V₂.",
+       "as": "我一下课就回家。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "打得",
+        "他",
+        "很好",
+        "篮球"
+       ],
+       "ans": "他篮球打得很好",
+       "ex": "O + V + 得 + tính từ.",
+       "as": "他篮球打得很好。",
+       "alt": [
+        "篮球他打得很好"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "比昨天",
+        "冷",
+        "今天",
+        "更"
+       ],
+       "ans": "今天比昨天更冷",
+       "ex": "A + 比 + B + 更 + tính từ.",
+       "as": "今天比昨天更冷。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "但是",
+        "虽然",
+        "我记得",
+        "你忘了"
+       ],
+       "ans": "虽然你忘了但是我记得",
+       "ex": "虽然 A，但是 B.",
+       "as": "虽然你忘了，但是我记得。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "那么高",
+        "我",
+        "没有",
+        "哥哥"
+       ],
+       "ans": "我没有哥哥那么高",
+       "ex": "A + 没有 + B + 那么 + tính từ.",
+       "as": "我没有哥哥那么高。",
+       "alt": [
+        "哥哥没有我那么高"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "离这儿",
+        "远",
+        "咖啡店",
+        "有点儿"
+       ],
+       "ans": "咖啡店离这儿有点儿远",
+       "ex": "A + 离 + B + 有点儿远.",
+       "as": "咖啡店离这儿有点儿远。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Sở thích của tôi là chạy bộ.",
+       "model": "我的爱好是跑步。",
+       "keys": [
+        [
+         "爱好"
+        ],
+        [
+         "跑步"
+        ]
+       ],
+       "ex": "我的爱好是 + …."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Anh ấy chạy rất nhanh.",
+       "model": "他跑得很快。",
+       "keys": [
+        [
+         "跑得"
+        ],
+        [
+         "快"
+        ]
+       ],
+       "ex": "V + 得 + 很 + tính từ.",
+       "forbid": [
+        "跑的",
+        "跑地",
+        "不快"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Cái bên trái đắt hơn cái bên phải.",
+       "model": "左边的比右边的贵。",
+       "keys": [
+        [
+         "左边的比右边"
+        ],
+        [
+         "贵"
+        ]
+       ],
+       "ex": "A 的 + 比 + B 的 + tính từ.",
+       "forbid": [
+        "很贵",
+        "非常贵"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Bộ phim này còn hay hơn bộ kia.",
+       "model": "这个电影比那个更有意思。",
+       "keys": [
+        [
+         "比那"
+        ],
+        [
+         "更",
+         "还"
+        ],
+        [
+         "有意思",
+         "好看"
+        ]
+       ],
+       "ex": "A 比 B 更 + tính từ."
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Trà sữa không đắt bằng cà phê.",
+       "model": "奶茶没有咖啡贵。",
+       "keys": [
+        [
+         "奶茶没有咖啡",
+         "咖啡比奶茶"
+        ],
+        [
+         "贵"
+        ]
+       ],
+       "ex": "A 没有 B (那么) + tính từ.",
+       "forbid": [
+        "很贵",
+        "非常贵"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Nhà tôi cách công ty rất gần.",
+       "model": "我家离公司很近。",
+       "keys": [
+        [
+         "离公司",
+         "离我家"
+        ],
+        [
+         "近"
+        ]
+       ],
+       "ex": "A 离 B + 很近."
+      }
+     ],
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ."
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 15,
+   "minutes": 8
+  },
+  "on-co": {
+   "cast": [
+    "tz",
+    "an",
+    "wx",
+    "lm"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ngữ pháp Bài 7: 一……就……, V + 得",
+     "k": "一……就……, bổ ngữ trạng thái",
+     "go": "Cẩm Nang Bài 7",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "都",
+        "就",
+        "也"
+       ],
+       "ans": 1,
+       "ex": "一……就……: vừa… đã….",
+       "zh": "他一到家＿＿开始做饭。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "不跑得快",
+        "跑不得快",
+        "跑得不快"
+       ],
+       "ans": 2,
+       "ex": "不 đứng trước tính từ: 跑得不快.",
+       "zh": "我＿＿，你等等我。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "打篮球打得很好",
+        "打篮球得很好",
+        "打得篮球很好"
+       ],
+       "ans": 0,
+       "ex": "得 đứng ngay sau động từ: lặp lại 打.",
+       "zh": "我哥哥＿＿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "从",
+        "往",
+        "跟"
+       ],
+       "ans": 1,
+       "ex": "往 + phương hướng: 往前走.",
+       "zh": "你＿＿前走，车站就在那边。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ngữ pháp Bài 8: 比, 虽然……但是……",
+     "k": "比, 虽然……但是……",
+     "go": "Cẩm Nang Bài 8",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "很",
+        "更",
+        "非常"
+       ],
+       "ans": 1,
+       "ex": "Sau 比 chỉ dùng 更 / 还.",
+       "zh": "这个比那个＿＿便宜。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "跟",
+        "从",
+        "比"
+       ],
+       "ans": 2,
+       "ex": "A 比 B + tính từ.",
+       "zh": "网上的东西＿＿商场的便宜。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "但是",
+        "所以",
+        "因为"
+       ],
+       "ans": 0,
+       "ex": "虽然……，但是…….",
+       "zh": "虽然有点儿累，＿＿我很快乐。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "今天比昨天很热。",
+        "今天热比昨天。",
+        "今天比昨天还热。"
+       ],
+       "ans": 2,
+       "ex": "A 比 B 还 / 更 + tính từ.",
+       "q": "Câu nào đúng?"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ngữ pháp Bài 9: 没有……那么……, 离, thời lượng",
+     "k": "没有, 离, thời lượng",
+     "go": "Cẩm Nang Bài 9",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "从",
+        "离",
+        "往"
+       ],
+       "ans": 1,
+       "ex": "A 离 B + 远 / 近.",
+       "zh": "学校＿＿我家不远。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "那么",
+        "很",
+        "非常"
+       ],
+       "ans": 0,
+       "ex": "Câu 没有 không dùng 很, 非常.",
+       "zh": "我的汉语没有他＿＿好。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我跑步了一个小时。",
+        "我一个小时跑步了。",
+        "我跑步跑了一个小时。"
+       ],
+       "ans": 2,
+       "ex": "跑步 là động từ li hợp → 跑步跑了…….",
+       "q": "Câu nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我等了一个小时他。",
+        "我等了他一个小时。",
+        "我一个小时等了他。"
+       ],
+       "ans": 1,
+       "ex": "Tân ngữ là người đứng trước thời lượng.",
+       "q": "Câu nào đúng?"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối câu hỏi – câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你怎么不跟我们去跑步？",
+         "虽然我想去，但是今天太累了。"
+        ],
+        [
+         "你足球踢得好吗？",
+         "不太好，我篮球打得更好。"
+        ],
+        [
+         "生日你想要什么礼物？",
+         "我想要一块新手表。"
+        ],
+        [
+         "你一下班就回家吗？",
+         "不，我去饭馆吃饭。"
+        ]
+       ],
+       "ex": "怎么不 → 虽然……但是……; 踢得好吗 → 打得更好; 礼物 → 手表; 一下班就 → 去饭馆."
+      },
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你怎么不打车去？",
+         "因为那儿离这儿很近。"
+        ],
+        [
+         "这块手表比那块贵吗？",
+         "不，它没有那块贵。"
+        ],
+        [
+         "你的爱好是什么？",
+         "我喜欢运动，每天跑一个小时步。"
+        ],
+        [
+         "你怎么没去看电影？",
+         "虽然想去，但是没有时间。"
+        ]
+       ],
+       "ex": "不打车 → 离这儿很近; 比那块贵吗 → 没有那块贵; 爱好 → 运动; 没去 → 虽然……但是……."
+      }
+     ],
+     "k": "Hỏi – đáp",
+     "go": "Giảng Đường Bài 7–9"
+    },
+    {
+     "t": "Phần 5 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "比我",
+        "跑得",
+        "他",
+        "快"
+       ],
+       "ans": "他跑得比我快",
+       "ex": "比 đặt trước tính từ (có thể nói 他比我跑得快).",
+       "as": "他跑得比我快。",
+       "alt": [
+        "他比我跑得快"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "去踢球",
+        "就",
+        "一有时间",
+        "他"
+       ],
+       "ans": "他一有时间就去踢球",
+       "ex": "一……就…… (Bài 7).",
+       "as": "他一有时间就去踢球。",
+       "alt": [
+        "一有时间他就去踢球"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "就",
+        "走路回家",
+        "一下班",
+        "他"
+       ],
+       "ans": "他一下班就走路回家",
+       "ex": "一……就…… (Bài 7).",
+       "as": "他一下班就走路回家。",
+       "alt": [
+        "一下班他就走路回家"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "现在",
+        "还有三天",
+        "离",
+        "我的生日"
+       ],
+       "ans": "现在离我的生日还有三天",
+       "ex": "离 + thời điểm + 还有 + thời lượng (Bài 9).",
+       "as": "现在离我的生日还有三天。"
+      }
+     ],
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên"
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "tz",
+    "an",
+    "wx",
+    "lm"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "打",
+       "pic": {
+        "img": "media/7/h-da.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "打（篮球）: chơi (bóng rổ)."
+      },
+      {
+       "type": "ltf",
+       "w": "篮球",
+       "pic": {
+        "img": "media/7/h-zuqiu.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 篮球; ảnh là 足球."
+      },
+      {
+       "type": "ltf",
+       "w": "点",
+       "pic": {
+        "img": "media/8/h-dian.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "点（菜）: gọi món."
+      },
+      {
+       "type": "ltf",
+       "w": "丈夫",
+       "pic": {
+        "img": "media/8/ws-qizi.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 丈夫 (chồng); ảnh là một bà cụ."
+      },
+      {
+       "type": "ltf",
+       "w": "门口",
+       "pic": {
+        "img": "media/9/ws-menkou.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "门口: cửa ra vào."
+      },
+      {
+       "type": "ltf",
+       "w": "近",
+       "pic": {
+        "img": "media/9/h-yuan.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 近 (gần); người trong ảnh ở rất xa."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "爷爷、奶奶的爱好是唱歌。",
+         "au": "media/7/sk/181e487311.mp3"
+        }
+       ],
+       "zh": "爷爷、奶奶的爱好是唱歌。",
+       "opts": [
+        {
+         "img": "media/7/mt-1.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/7/mt-3.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/7/h-aihao.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "唱歌: hát.",
+       "au": "media/7/sk/181e487311.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "你做的菜比饭馆的还好吃。",
+         "au": "media/8/sk/d164042a4d.mp3"
+        }
+       ],
+       "zh": "你做的菜比饭馆的还好吃。",
+       "opts": [
+        {
+         "img": "media/8/mt-2.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/8/nhom-k2.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/8/mt-4.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "你做的菜: món bạn nấu.",
+       "au": "media/8/sk/d164042a4d.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "你在咖啡店等我一会儿吧。",
+         "au": "media/9/sk/e3e5269641.mp3"
+        }
+       ],
+       "zh": "你在咖啡店等我一会儿吧。",
+       "opts": [
+        {
+         "img": "media/9/h-zhou.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/9/nhom-k2.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/9/mt-1.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "咖啡店: quán cà phê.",
+       "au": "media/9/sk/e3e5269641.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu hỏi, chọn câu trả lời",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "昨天下午。",
+        "从北京。",
+        "去打篮球。"
+       ],
+       "ans": 0,
+       "ex": "什么时候？→ 昨天下午。",
+       "tts": [
+        {
+         "s": "tz",
+         "t": "你是什么时候回来的？",
+         "au": "media/7/sk/8948a83158.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/7/sk/8948a83158.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我喜欢足球。",
+        "还可以。",
+        "星期天踢。"
+       ],
+       "ans": 1,
+       "ex": "踢得怎么样？→ 还可以。",
+       "tts": [
+        {
+         "s": "an",
+         "t": "你足球踢得怎么样？",
+         "au": "media/7/sk/e0c72bdcfa.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/7/sk/e0c72bdcfa.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "八月二十七号。",
+        "八千八百块。",
+        "两点半。"
+       ],
+       "ans": 0,
+       "ex": "几月几号 → 八月二十七号。",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "你的生日是几月几号？",
+         "au": "media/8/sk/efdb1ddbfc.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/8/sk/efdb1ddbfc.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我去买票。",
+        "左边的。",
+        "很有意思。"
+       ],
+       "ans": 1,
+       "ex": "哪块 → 左边的。",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "你喜欢哪块手表？",
+         "au": "media/8/sk/f8601ab7db.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/8/sk/f8601ab7db.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我是走路去的。",
+        "走半个多小时。",
+        "两点半去。"
+       ],
+       "ans": 1,
+       "ex": "多长时间 → 半个多小时。",
+       "tts": [
+        {
+         "s": "lm",
+         "t": "走路去要多长时间？",
+         "au": "media/9/sk/bb540d087a.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/9/sk/bb540d087a.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "不远，就在旁边。",
+        "我没去过。",
+        "我坐公交车。"
+       ],
+       "ans": 0,
+       "ex": "远不远 → 不远。",
+       "tts": [
+        {
+         "s": "wx",
+         "t": "电影院离这儿远不远？",
+         "au": "media/9/sk/7f88246031.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/9/sk/7f88246031.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "篮球",
+        "画笔",
+        "足球"
+       ],
+       "ans": 2,
+       "ex": "足球: bóng đá.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/7/ws-zuqiu.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "手机",
+        "手表",
+        "书包"
+       ],
+       "ans": 1,
+       "ex": "手表: đồng hồ đeo tay.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/8/h-shoubiao.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "奶茶",
+        "牛奶",
+        "咖啡"
+       ],
+       "ans": 2,
+       "ex": "咖啡: cà phê.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/9/ws-kafei.webp",
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "开始",
+        "爱好",
+        "运动"
+       ],
+       "ans": 1,
+       "ex": "他的爱好是……: sở thích của anh ấy là….",
+       "zh": "他的＿＿是旅游，他去过北京和西安。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "从",
+        "往",
+        "给"
+       ],
+       "ans": 0,
+       "ex": "从……开始: bắt đầu từ….",
+       "zh": "＿＿明天开始，我每天跑步。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "记得",
+        "觉得",
+        "准备"
+       ],
+       "ans": 0,
+       "ex": "你还记得我吗: bạn còn nhớ tôi không.",
+       "zh": "你还＿＿我吗？我是你的小学同学。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "因为",
+        "虽然",
+        "所以"
+       ],
+       "ans": 1,
+       "ex": "虽然……，但是…….",
+       "zh": "＿＿外边下雨了，但是他还是去跑步了。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "离",
+        "从",
+        "跟"
+       ],
+       "ans": 0,
+       "ex": "现在离…还有…: còn bao lâu nữa.",
+       "zh": "现在＿＿上课还有十分钟。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "旁边",
+        "这样",
+        "个子"
+       ],
+       "ans": 1,
+       "ex": "这样 + V: làm như thế này.",
+       "zh": "你看，这个字＿＿写，对吗？"
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Viết",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "怎么",
+        "往外跑",
+        "你",
+        "一下课就"
+       ],
+       "ans": "你怎么一下课就往外跑",
+       "ex": "怎么 đứng trước 一……就…….",
+       "as": "你怎么一下课就往外跑？"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "便宜",
+        "比在这里买",
+        "网上买"
+       ],
+       "ans": "网上买比在这里买便宜",
+       "ex": "V₁ + 比 + V₂ + tính từ.",
+       "as": "网上买比在这里买便宜。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "那么贵",
+        "这条裤子",
+        "没有那条"
+       ],
+       "ans": "这条裤子没有那条那么贵",
+       "ex": "A + 没有 + B + 那么 + tính từ.",
+       "as": "这条裤子没有那条那么贵。"
+      }
+     ],
+     "note": "Sắp xếp thẻ thành câu."
+    }
+   ]
+  }
+ }
+}

@@ -175,3 +175,15 @@ NOI['hsk-2', '9'] = ('我的星期天 · Ngày Chủ nhật của em', 'Kể v�
   'Bốn giờ chiều, bọn mình đi bộ về nhà. Mình thấy đi bộ thú vị hơn ngồi xe, lại còn được vận động. Buổi tối mình xem tivi hai tiếng, mười giờ đã đi ngủ. Tuy Chủ nhật này hơi mệt nhưng mình rất vui. Chủ nhật các bạn thích làm gì? Nhà các bạn có xa trung tâm thương mại không? Cảm ơn mọi người!')])
 CAU_HOI['hsk-2', '9'] = [('上周他忙不忙？', '他很忙，每天工作十个小时。'), ('他们是怎么去商场的？', '他们是走路去的，走了二十多分钟。'), ('小雪买了哪个书包？', '她买了绿色的书包。'), ('小雪为什么不喝咖啡？', '因为喝了咖啡，她晚上睡不好。'), ('他们在咖啡店坐了多长时间？', '他们坐了一个小时。')]
 NHOM['hsk-2', '9'] = [[0], [1], [2], [3]]
+CHU_DE['hsk-2', 'x3'] = 'Sở thích thể thao của em'
+NOI['hsk-2', 'x3'] = ('我的爱好 · Sở thích của em', 'Kể về sở thích thể thao của em trong 1,5–2 phút.', SN, [
+ ('大家好！今天我想说说我的爱好。我非常喜欢运动，打篮球、踢足球、游泳，我都喜欢。但是我觉得打篮球比踢足球更有意思。我每天一下课就去打球，每次都要打一个多小时。',
+  'Chào cả lớp! Hôm nay mình muốn nói về sở thích của mình. Mình rất thích thể thao, bóng rổ, bóng đá, bơi lội mình đều thích. Nhưng mình thấy chơi bóng rổ thú vị hơn đá bóng. Ngày nào vừa tan học mình cũng đi chơi bóng, mỗi lần chơi hơn một tiếng.'),
+ ('我和哥哥一起打球。哥哥的个子很高，我没有他那么高。他跑得很快，篮球也打得很好。虽然我打得没有他好，但是我每天都很快乐。学校旁边有一个新的篮球场，离我家很近，走十分钟就到了。',
+  'Mình chơi bóng cùng anh trai. Anh trai rất cao, mình không cao bằng anh. Anh chạy rất nhanh, chơi bóng rổ cũng rất giỏi. Tuy mình chơi không giỏi bằng anh nhưng ngày nào mình cũng rất vui. Bên cạnh trường có một sân bóng rổ mới, cách nhà mình rất gần, đi bộ mười phút là tới.'),
+ ('上周六是哥哥的生日，我还记得那天很热。早上，我们打了两个小时球。打完球，哥哥说：“我们去喝点儿东西吧。”我们去了学校门口的咖啡店。他喝咖啡，我喝奶茶。我觉得咖啡没有奶茶那么好喝。',
+  'Thứ Bảy tuần trước là sinh nhật anh trai, mình vẫn nhớ hôm đó rất nóng. Buổi sáng, hai anh em chơi bóng hai tiếng. Chơi xong, anh nói: “Mình đi uống chút gì đi.” Hai anh em đến quán cà phê ở cổng trường. Anh uống cà phê, mình uống trà sữa. Mình thấy cà phê không ngon bằng trà sữa.'),
+ ('晚上，爸爸妈妈请我们去饭馆吃饭，点了很多菜。我送给哥哥一块手表，花了三百块钱。虽然有点儿贵，但是他非常喜欢。你们有什么爱好？你们喜欢什么运动？谢谢大家！',
+  'Buổi tối, bố mẹ mời hai anh em đi nhà hàng ăn, gọi rất nhiều món. Mình tặng anh trai một chiếc đồng hồ, hết ba trăm tệ. Tuy hơi đắt nhưng anh rất thích. Các bạn có sở thích gì? Các bạn thích môn thể thao nào? Cảm ơn mọi người!')])
+CAU_HOI['hsk-2', 'x3'] = [('他一下课就做什么？', '他一下课就去打球。'), ('哥哥篮球打得怎么样？', '哥哥打得很好。'), ('篮球场离他家远吗？', '不远，走十分钟就到了。'), ('他们打了多长时间球？', '他们打了两个小时。'), ('他送给哥哥什么礼物？', '他送给哥哥一块手表。')]
+NHOM['hsk-2', 'x3'] = [[0], [1], [2], [3]]

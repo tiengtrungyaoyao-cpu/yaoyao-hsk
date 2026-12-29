@@ -1,0 +1,1273 @@
+{
+ "lesson": "x3",
+ "title": "学习小结三 · Tổng kết 3 · Bài 7–9",
+ "giangDuong": {
+  "source": "tổng hợp Bài 7–9",
+  "slides": "slides-x3.json"
+ },
+ "vocab": [
+  {
+   "h": "从",
+   "p": "cóng",
+   "m": "từ",
+   "a": "media/7/w-cong.mp3"
+  },
+  {
+   "h": "往",
+   "p": "wǎng",
+   "m": "hướng tới, về phía",
+   "a": "media/7/w-wang.mp3"
+  },
+  {
+   "h": "跑",
+   "p": "pǎo",
+   "m": "chạy",
+   "a": "media/7/w-pao.mp3"
+  },
+  {
+   "h": "打",
+   "p": "dǎ",
+   "m": "đánh, chơi (thể thao)",
+   "a": "media/7/w-da.mp3"
+  },
+  {
+   "h": "篮球",
+   "p": "lánqiú",
+   "m": "bóng rổ",
+   "a": "media/7/w-lanqiu.mp3"
+  },
+  {
+   "h": "运动",
+   "p": "yùndòng",
+   "m": "thể thao, vận động",
+   "a": "media/7/w-yundong.mp3"
+  },
+  {
+   "h": "踢",
+   "p": "tī",
+   "m": "đá",
+   "a": "media/7/w-ti.mp3"
+  },
+  {
+   "h": "足球",
+   "p": "zúqiú",
+   "m": "bóng đá",
+   "a": "media/7/w-zuqiu.mp3"
+  },
+  {
+   "h": "球",
+   "p": "qiú",
+   "m": "quả bóng",
+   "a": "media/7/w-qiu.mp3"
+  },
+  {
+   "h": "得",
+   "p": "de",
+   "m": "trợ từ nối động từ với bổ ngữ",
+   "a": "media/7/w-de.mp3"
+  },
+  {
+   "h": "跑步",
+   "p": "pǎo bù",
+   "m": "chạy bộ",
+   "a": "media/7/w-paobu.mp3"
+  },
+  {
+   "h": "游泳",
+   "p": "yóu yǒng",
+   "m": "bơi, bơi lội",
+   "a": "media/7/w-youyong.mp3"
+  },
+  {
+   "h": "游",
+   "p": "yóu",
+   "m": "bơi",
+   "a": "media/7/w-you.mp3"
+  },
+  {
+   "h": "爱好",
+   "p": "àihào",
+   "m": "sở thích",
+   "a": "media/7/w-aihao.mp3"
+  },
+  {
+   "h": "开始",
+   "p": "kāishǐ",
+   "m": "bắt đầu",
+   "a": "media/7/w-kaishi.mp3"
+  },
+  {
+   "h": "手表",
+   "p": "shǒubiǎo",
+   "m": "đồng hồ đeo tay",
+   "a": "media/8/w-shoubiao.mp3"
+  },
+  {
+   "h": "左边",
+   "p": "zuǒbian",
+   "m": "bên trái",
+   "a": "media/8/w-zuobian.mp3"
+  },
+  {
+   "h": "左",
+   "p": "zuǒ",
+   "m": "trái",
+   "a": "media/8/w-zuo.mp3"
+  },
+  {
+   "h": "比",
+   "p": "bǐ",
+   "m": "so với, hơn",
+   "a": "media/8/w-bi.mp3"
+  },
+  {
+   "h": "右边",
+   "p": "yòubian",
+   "m": "bên phải",
+   "a": "media/8/w-youbian.mp3"
+  },
+  {
+   "h": "右",
+   "p": "yòu",
+   "m": "phải",
+   "a": "media/8/w-you.mp3"
+  },
+  {
+   "h": "记得",
+   "p": "jìde",
+   "m": "nhớ, nhớ là",
+   "a": "media/8/w-jide.mp3"
+  },
+  {
+   "h": "爱情片",
+   "p": "àiqíngpiàn",
+   "m": "phim tình cảm",
+   "a": "media/8/w-aiqingpian.mp3"
+  },
+  {
+   "h": "有意思",
+   "p": "yǒu yìsi",
+   "m": "hay, thú vị",
+   "a": "media/8/w-youyisi.mp3"
+  },
+  {
+   "h": "点",
+   "p": "diǎn",
+   "m": "gọi, chọn (món)",
+   "a": "media/8/w-dian.mp3"
+  },
+  {
+   "h": "虽然",
+   "p": "suīrán",
+   "m": "mặc dù, tuy",
+   "a": "media/8/w-suiran.mp3"
+  },
+  {
+   "h": "但是",
+   "p": "dànshì",
+   "m": "nhưng",
+   "a": "media/8/w-danshi.mp3"
+  },
+  {
+   "h": "花",
+   "p": "huā",
+   "m": "tiêu, chi tiêu",
+   "a": "media/8/w-hua.mp3"
+  },
+  {
+   "h": "妻子",
+   "p": "qīzi",
+   "m": "vợ",
+   "a": "media/8/w-qizi.mp3"
+  },
+  {
+   "h": "丈夫",
+   "p": "zhàngfu",
+   "m": "chồng",
+   "a": "media/8/w-zhangfu.mp3"
+  },
+  {
+   "h": "饭馆",
+   "p": "fànguǎn",
+   "m": "nhà hàng, quán ăn",
+   "a": "media/8/w-fanguan.mp3"
+  },
+  {
+   "h": "坏",
+   "p": "huài",
+   "m": "hỏng; xấu",
+   "a": "media/9/w-huai.mp3"
+  },
+  {
+   "h": "旁边",
+   "p": "pángbiān",
+   "m": "bên cạnh",
+   "a": "media/9/w-pangbian.mp3"
+  },
+  {
+   "h": "男孩儿",
+   "p": "nánháir",
+   "m": "con trai, cậu bé",
+   "a": "media/9/w-nanhair.mp3"
+  },
+  {
+   "h": "这样",
+   "p": "zhèyàng",
+   "m": "như thế này",
+   "a": "media/9/w-zheyang.mp3"
+  },
+  {
+   "h": "个子",
+   "p": "gèzi",
+   "m": "vóc dáng, chiều cao",
+   "a": "media/9/w-gezi.mp3"
+  },
+  {
+   "h": "那么",
+   "p": "nàme",
+   "m": "như thế, đến thế",
+   "a": "media/9/w-name.mp3"
+  },
+  {
+   "h": "高",
+   "p": "gāo",
+   "m": "cao",
+   "a": "media/9/w-gao.mp3"
+  },
+  {
+   "h": "门口",
+   "p": "ménkǒu",
+   "m": "cửa ra vào, cổng",
+   "a": "media/9/w-menkou.mp3"
+  },
+  {
+   "h": "咖啡",
+   "p": "kāfēi",
+   "m": "cà phê",
+   "a": "media/9/w-kafei.mp3"
+  },
+  {
+   "h": "离",
+   "p": "lí",
+   "m": "cách, cách xa",
+   "a": "media/9/w-li.mp3"
+  },
+  {
+   "h": "近",
+   "p": "jìn",
+   "m": "gần",
+   "a": "media/9/w-jin.mp3"
+  },
+  {
+   "h": "走路",
+   "p": "zǒu lù",
+   "m": "đi bộ",
+   "a": "media/9/w-zoulu.mp3"
+  },
+  {
+   "h": "周",
+   "p": "zhōu",
+   "m": "tuần",
+   "a": "media/9/w-zhou.mp3"
+  }
+ ],
+ "camNang": {
+  "vocab": [
+   [
+    "从",
+    "cóng",
+    "từ",
+    "他昨天从北京回来了。"
+   ],
+   [
+    "往",
+    "wǎng",
+    "hướng tới, về phía",
+    "往前走，学校就在前边。"
+   ],
+   [
+    "跑",
+    "pǎo",
+    "chạy",
+    "孩子们高兴地往外跑。"
+   ],
+   [
+    "打",
+    "dǎ",
+    "đánh, chơi (thể thao)",
+    "我很喜欢打篮球。"
+   ],
+   [
+    "篮球",
+    "lánqiú",
+    "bóng rổ",
+    "我们一起去打篮球吧！"
+   ],
+   [
+    "运动",
+    "yùndòng",
+    "thể thao, vận động",
+    "你喜欢什么运动？"
+   ],
+   [
+    "踢",
+    "tī",
+    "đá",
+    "我还喜欢踢足球。"
+   ],
+   [
+    "足球",
+    "zúqiú",
+    "bóng đá",
+    "弟弟每个星期天都踢足球。"
+   ],
+   [
+    "球",
+    "qiú",
+    "quả bóng",
+    "这个球是谁的？"
+   ],
+   [
+    "得",
+    "de",
+    "trợ từ nối động từ với bổ ngữ",
+    "哥哥跑得很快。"
+   ],
+   [
+    "跑步",
+    "pǎo bù",
+    "chạy bộ",
+    "我每天早上都在学校跑步。"
+   ],
+   [
+    "游泳",
+    "yóu yǒng",
+    "bơi, bơi lội",
+    "今天很热，我想去游泳。"
+   ],
+   [
+    "游",
+    "yóu",
+    "bơi",
+    "小鱼在水里游。"
+   ],
+   [
+    "爱好",
+    "àihào",
+    "sở thích",
+    "我的爱好是旅游。"
+   ],
+   [
+    "开始",
+    "kāishǐ",
+    "bắt đầu",
+    "从今天开始，我要学游泳。"
+   ],
+   [
+    "手表",
+    "shǒubiǎo",
+    "đồng hồ đeo tay",
+    "妈妈送了我一块手表。"
+   ],
+   [
+    "左边",
+    "zuǒbian",
+    "bên trái",
+    "我觉得左边的手表更好看。"
+   ],
+   [
+    "左",
+    "zuǒ",
+    "trái",
+    "你左手里有什么？"
+   ],
+   [
+    "比",
+    "bǐ",
+    "so với, hơn",
+    "今天比昨天冷。"
+   ],
+   [
+    "右边",
+    "yòubian",
+    "bên phải",
+    "坐在右边的是我姐姐。"
+   ],
+   [
+    "右",
+    "yòu",
+    "phải",
+    "往右走就是车站。"
+   ],
+   [
+    "记得",
+    "jìde",
+    "nhớ, nhớ là",
+    "我记得你的名字。"
+   ],
+   [
+    "爱情片",
+    "àiqíngpiàn",
+    "phim tình cảm",
+    "我喜欢看爱情片。"
+   ],
+   [
+    "有意思",
+    "yǒu yìsi",
+    "hay, thú vị",
+    "这本书很有意思。"
+   ],
+   [
+    "点",
+    "diǎn",
+    "gọi, chọn (món)",
+    "您好，现在点菜吗？"
+   ],
+   [
+    "虽然",
+    "suīrán",
+    "mặc dù, tuy",
+    "虽然很贵，但是很好看。"
+   ],
+   [
+    "但是",
+    "dànshì",
+    "nhưng",
+    "外边下雪了，但是不太冷。"
+   ],
+   [
+    "花",
+    "huā",
+    "tiêu, chi tiêu",
+    "妈妈买了很多东西，花了不少钱。"
+   ],
+   [
+    "妻子",
+    "qīzi",
+    "vợ",
+    "这块手表是送给我妻子的。"
+   ],
+   [
+    "丈夫",
+    "zhàngfu",
+    "chồng",
+    "星期天，我和丈夫去看电影。"
+   ],
+   [
+    "饭馆",
+    "fànguǎn",
+    "nhà hàng, quán ăn",
+    "明天我们要去饭馆吃饭。"
+   ],
+   [
+    "坏",
+    "huài",
+    "hỏng; xấu",
+    "我的手机坏了。"
+   ],
+   [
+    "旁边",
+    "pángbiān",
+    "bên cạnh",
+    "医院旁边有一家超市。"
+   ],
+   [
+    "男孩儿",
+    "nánháir",
+    "con trai, cậu bé",
+    "那个男孩儿是谁？"
+   ],
+   [
+    "这样",
+    "zhèyàng",
+    "như thế này",
+    "我喜欢这样的裤子。"
+   ],
+   [
+    "个子",
+    "gèzi",
+    "vóc dáng, chiều cao",
+    "爸爸的个子很高。"
+   ],
+   [
+    "那么",
+    "nàme",
+    "như thế, đến thế",
+    "昨天没有今天那么热。"
+   ],
+   [
+    "高",
+    "gāo",
+    "cao",
+    "哥哥比我高。"
+   ],
+   [
+    "门口",
+    "ménkǒu",
+    "cửa ra vào, cổng",
+    "我在电影院门口等你。"
+   ],
+   [
+    "咖啡",
+    "kāfēi",
+    "cà phê",
+    "他每天早上喝一杯咖啡。"
+   ],
+   [
+    "离",
+    "lí",
+    "cách, cách xa",
+    "学校离这儿远吗？"
+   ],
+   [
+    "近",
+    "jìn",
+    "gần",
+    "公司离我家很近。"
+   ],
+   [
+    "走路",
+    "zǒu lù",
+    "đi bộ",
+    "我每天走路去学校。"
+   ],
+   [
+    "周",
+    "zhōu",
+    "tuần",
+    "他每周都去游泳。"
+   ]
+  ],
+  "gram": [
+   {
+    "t": "Câu rút gọn “一……就……”: vừa… đã… / hễ… là…",
+    "ex": [
+     [
+      "你怎么一下课就往外跑？",
+      "Sao vừa tan học bạn đã chạy ra ngoài vậy?"
+     ],
+     [
+      "我一到家，妈妈就打来电话了。",
+      "Tôi vừa về đến nhà thì mẹ gọi điện đến."
+     ]
+    ],
+    "q": "“Hễ có thời gian là tôi đi chơi bóng rổ.” nói thế nào?",
+    "a": "我一有时间就去打篮球。"
+   },
+   {
+    "t": "Bổ ngữ trạng thái (1): V + 得 + (很 / 不) + tính từ",
+    "ex": [
+     [
+      "我踢得还可以。",
+      "Mình đá cũng tàm tạm."
+     ],
+     [
+      "白家月跑得不快。",
+      "Bạch Gia Nguyệt chạy không nhanh."
+     ]
+    ],
+    "q": "Phủ định của 他跑得很快 là gì?",
+    "a": "他跑得不快。 (不 đứng trước tính từ, không nói 他不跑得快)"
+   },
+   {
+    "t": "Bổ ngữ trạng thái (2): động từ có tân ngữ",
+    "ex": [
+     [
+      "我游泳游得不快。",
+      "Mình bơi không nhanh."
+     ],
+     [
+      "你篮球打得怎么样？",
+      "Bạn chơi bóng rổ thế nào?"
+     ]
+    ],
+    "q": "Sửa câu: 他打篮球得很好。",
+    "a": "他打篮球打得很好。/ 他篮球打得很好。 (得 đứng ngay sau động từ)"
+   },
+   {
+    "t": "Câu so sánh (1): A + 比 + B + tính từ",
+    "ex": [
+     [
+      "左边的比右边的好看。",
+      "Cái bên trái đẹp hơn cái bên phải."
+     ],
+     [
+      "他觉得踢足球比打篮球有意思。",
+      "Anh ấy thấy đá bóng thú vị hơn chơi bóng rổ."
+     ]
+    ],
+    "q": "“Mua trên mạng rẻ hơn mua ở đây.” nói thế nào?",
+    "a": "网上买比在这里买便宜。"
+   },
+   {
+    "t": "So sánh kém: A + 没有 + B + tính từ",
+    "ex": [
+     [
+      "昨天没有今天冷。",
+      "Hôm qua không lạnh bằng hôm nay."
+     ],
+     [
+      "那个没有这个贵。",
+      "Cái kia không đắt bằng cái này."
+     ]
+    ],
+    "q": "Đổi sang câu dùng 没有: 左边的比右边的好看。",
+    "a": "右边的没有左边的好看。"
+   },
+   {
+    "t": "Câu so sánh (2): A + 比 + B + 更 / 还 + tính từ",
+    "ex": [
+     [
+      "今天比昨天更热。",
+      "Hôm nay còn nóng hơn hôm qua. (hôm qua đã rất nóng)"
+     ],
+     [
+      "奶茶比牛奶还好喝。",
+      "Trà sữa còn ngon hơn sữa."
+     ]
+    ],
+    "q": "Sửa câu: 这个比那个很贵。",
+    "a": "这个比那个更贵。 (sau 比 không dùng 很, 非常, 真, 太)"
+   },
+   {
+    "t": "虽然……，但是……: mặc dù… nhưng…",
+    "ex": [
+     [
+      "虽然你忘了，但是我记得。",
+      "Mặc dù em quên, nhưng anh vẫn nhớ."
+     ],
+     [
+      "外边下雪了，但是不太冷。",
+      "Bên ngoài tuyết rơi rồi, nhưng không lạnh lắm."
+     ]
+    ],
+    "q": "Hoàn thành câu: 虽然有点儿贵，＿＿＿。",
+    "a": "虽然有点儿贵，但是很好看。 (có thể chỉ dùng 虽然 hoặc chỉ dùng 但是)"
+   },
+   {
+    "t": "Câu so sánh (3): A + 没有 + B + (那么 / 这么) + tính từ",
+    "ex": [
+     [
+      "儿子的个子没有他那么高。",
+      "Con trai không cao bằng cậu ấy."
+     ],
+     [
+      "昨天没有今天这么冷。",
+      "Hôm qua không lạnh bằng hôm nay."
+     ],
+     [
+      "妹妹有姐姐高吗？",
+      "Em gái có cao bằng chị không?"
+     ]
+    ],
+    "q": "Nói “Trà sữa không đắt bằng cà phê” thế nào?",
+    "a": "奶茶没有咖啡(那么)贵。"
+   },
+   {
+    "t": "Động từ 离: A + 离 + B + 远 / 近 · A + 离 + B + 还有 + bao lâu",
+    "ex": [
+     [
+      "咖啡店离这儿有点儿远。",
+      "Quán cà phê cách đây hơi xa."
+     ],
+     [
+      "现在离我的生日还有三天。",
+      "Bây giờ cách sinh nhật tôi còn ba ngày."
+     ]
+    ],
+    "q": "Hỏi “Nhà bạn có xa trường không?” thế nào?",
+    "a": "你家离学校远吗？"
+   },
+   {
+    "t": "Bổ ngữ thời lượng (1): S + V + (了) + thời lượng + (O)",
+    "ex": [
+     [
+      "我们休息十分钟。",
+      "Chúng ta nghỉ mười phút."
+     ],
+     [
+      "我看了一个晚上电视。",
+      "Tôi xem tivi cả buổi tối."
+     ],
+     [
+      "陈天中跑步跑了两个小时。",
+      "Trần Thiên Trung chạy bộ hai tiếng."
+     ]
+    ],
+    "q": "Nói “Tôi đợi cô ấy một tiếng” thế nào?",
+    "a": "我等了她一个小时。/ 我等她等了一个小时。"
+   }
+  ],
+  "keys": [
+   "一下班就回家",
+   "跑得很快",
+   "打篮球打得很好",
+   "A 比 B 高",
+   "A 比 B 更高",
+   "虽然……，但是……",
+   "A 没有 B 那么高",
+   "A 离 B 很近",
+   "学了两年汉语 · 跑步跑了一个小时"
+  ]
+ },
+ "loiDai": {
+  "onTap": {
+   "hopqua": [
+    {
+     "k": "dich",
+     "q": "Anh ấy bơi rất nhanh.",
+     "a": "他游泳游得很快。",
+     "ap": "Tā yóu yǒng yóu de hěn kuài. (Bài 7)"
+    },
+    {
+     "k": "sua",
+     "q": "今天比昨天很冷。",
+     "a": "今天比昨天更冷。",
+     "ap": "Sau 比 chỉ dùng 更 / 还. (Bài 8)"
+    },
+    {
+     "k": "xep",
+     "q": "Xếp thành câu đúng:",
+     "tiles": [
+      "学校",
+      "离",
+      "很近",
+      "我家"
+     ],
+     "a": "学校离我家很近。/ 我家离学校很近。",
+     "ap": "A 离 B 很近. (Bài 9)"
+    },
+    {
+     "k": "hoidap",
+     "q": "我学了两个小时。",
+     "p": "Wǒ xuéle liǎng ge xiǎoshí.",
+     "a": "你学了多长时间？",
+     "ap": "Đặt câu hỏi cho câu trả lời này. (Bài 9)"
+    }
+   ]
+  },
+  "kantu": [
+   {
+    "img": "content/hsk-2/media/7/ws-zuqiu.webp",
+    "opts": [
+     "篮球",
+     "足球",
+     "运动",
+     "爱好"
+    ],
+    "ans": 1,
+    "fb": "足球  zúqiú · bóng đá"
+   },
+   {
+    "img": "content/hsk-2/media/7/h-youyong.webp",
+    "opts": [
+     "跑步",
+     "踢球",
+     "游泳",
+     "打车"
+    ],
+    "ans": 2,
+    "fb": "游泳  yóuyǒng · bơi"
+   },
+   {
+    "img": "content/hsk-2/media/7/h-lanqiu.webp",
+    "opts": [
+     "篮球",
+     "足球",
+     "礼物",
+     "蛋糕"
+    ],
+    "ans": 0,
+    "fb": "篮球  lánqiú · bóng rổ"
+   },
+   {
+    "img": "content/hsk-2/media/8/h-shoubiao.webp",
+    "opts": [
+     "手机",
+     "手表",
+     "礼物",
+     "画笔"
+    ],
+    "ans": 1,
+    "fb": "手表  shǒubiǎo · đồng hồ đeo tay"
+   },
+   {
+    "img": "content/hsk-2/media/8/h-zuobian.webp",
+    "opts": [
+     "右边",
+     "上边",
+     "左边",
+     "里边"
+    ],
+    "ans": 2,
+    "fb": "左边  zuǒbian · bên trái"
+   },
+   {
+    "img": "content/hsk-2/media/8/h-youbian.webp",
+    "opts": [
+     "右边",
+     "左边",
+     "前边",
+     "外边"
+    ],
+    "ans": 0,
+    "fb": "右边  yòubian · bên phải"
+   },
+   {
+    "img": "content/hsk-2/media/9/h-kafei.webp",
+    "opts": [
+     "奶茶",
+     "咖啡",
+     "牛奶",
+     "蛋糕"
+    ],
+    "ans": 1,
+    "fb": "咖啡  kāfēi · cà phê"
+   },
+   {
+    "img": "content/hsk-2/media/9/h-huai.webp",
+    "opts": [
+     "新",
+     "贵",
+     "坏",
+     "多"
+    ],
+    "ans": 2,
+    "fb": "坏  huài · hỏng"
+   },
+   {
+    "img": "content/hsk-2/media/9/h-menkou.webp",
+    "opts": [
+     "门口",
+     "教室",
+     "车站",
+     "商场"
+    ],
+    "ans": 0,
+    "fb": "门口  ménkǒu · cửa ra vào"
+   }
+  ],
+  "qieshuiguo": [
+   {
+    "prompt": "你怎么＿＿下课就往外跑？",
+    "fruits": [
+     {
+      "t": "也",
+      "f": "cam"
+     },
+     {
+      "t": "一",
+      "f": "tao"
+     },
+     {
+      "t": "都",
+      "f": "kiwi"
+     },
+     {
+      "t": "还",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 1,
+    "fb": "你怎么一下课就往外跑？"
+   },
+   {
+    "prompt": "他跑＿＿很快。",
+    "fruits": [
+     {
+      "t": "的",
+      "f": "dao"
+     },
+     {
+      "t": "地",
+      "f": "duahau"
+     },
+     {
+      "t": "得",
+      "f": "cam"
+     },
+     {
+      "t": "了",
+      "f": "tao"
+     }
+    ],
+    "ans": 2,
+    "fb": "他跑得很快。"
+   },
+   {
+    "prompt": "我们下课后去＿＿篮球吧。",
+    "fruits": [
+     {
+      "t": "打",
+      "f": "kiwi"
+     },
+     {
+      "t": "踢",
+      "f": "chuoi"
+     },
+     {
+      "t": "跑",
+      "f": "dao"
+     },
+     {
+      "t": "游",
+      "f": "duahau"
+     }
+    ],
+    "ans": 0,
+    "fb": "我们下课后去打篮球吧。"
+   },
+   {
+    "prompt": "今天＿＿昨天冷。",
+    "fruits": [
+     {
+      "t": "跟",
+      "f": "cam"
+     },
+     {
+      "t": "比",
+      "f": "tao"
+     },
+     {
+      "t": "和",
+      "f": "kiwi"
+     },
+     {
+      "t": "从",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 1,
+    "fb": "今天比昨天冷。"
+   },
+   {
+    "prompt": "这个电影比那个＿＿有意思。",
+    "fruits": [
+     {
+      "t": "很",
+      "f": "dao"
+     },
+     {
+      "t": "非常",
+      "f": "duahau"
+     },
+     {
+      "t": "更",
+      "f": "cam"
+     },
+     {
+      "t": "太",
+      "f": "tao"
+     }
+    ],
+    "ans": 2,
+    "fb": "这个电影比那个更有意思。"
+   },
+   {
+    "prompt": "＿＿你忘了，但是我记得。",
+    "fruits": [
+     {
+      "t": "虽然",
+      "f": "kiwi"
+     },
+     {
+      "t": "因为",
+      "f": "chuoi"
+     },
+     {
+      "t": "所以",
+      "f": "dao"
+     },
+     {
+      "t": "但是",
+      "f": "duahau"
+     }
+    ],
+    "ans": 0,
+    "fb": "虽然你忘了，但是我记得。"
+   },
+   {
+    "prompt": "我家＿＿学校很近。",
+    "fruits": [
+     {
+      "t": "从",
+      "f": "cam"
+     },
+     {
+      "t": "离",
+      "f": "tao"
+     },
+     {
+      "t": "往",
+      "f": "kiwi"
+     },
+     {
+      "t": "到",
+      "f": "chuoi"
+     }
+    ],
+    "ans": 1,
+    "fb": "我家离学校很近。"
+   },
+   {
+    "prompt": "我没有哥哥＿＿高。",
+    "fruits": [
+     {
+      "t": "很",
+      "f": "dao"
+     },
+     {
+      "t": "非常",
+      "f": "duahau"
+     },
+     {
+      "t": "太",
+      "f": "cam"
+     },
+     {
+      "t": "那么",
+      "f": "tao"
+     }
+    ],
+    "ans": 3,
+    "fb": "我没有哥哥那么高。"
+   }
+  ],
+  "guoqiao": [
+   {
+    "tiles": [
+     "他",
+     "篮球",
+     "打得",
+     "很好"
+    ],
+    "p": "Tā lánqiú dǎ de hěn hǎo.",
+    "vi": "Bạn ấy chơi bóng rổ rất hay."
+   },
+   {
+    "tiles": [
+     "我",
+     "一下课",
+     "就",
+     "回家"
+    ],
+    "p": "Wǒ yí xiàkè jiù huí jiā.",
+    "vi": "Tôi vừa tan học là về nhà."
+   },
+   {
+    "tiles": [
+     "今天",
+     "比昨天",
+     "更",
+     "冷"
+    ],
+    "p": "Jīntiān bǐ zuótiān gèng lěng.",
+    "vi": "Hôm nay còn lạnh hơn hôm qua."
+   },
+   {
+    "tiles": [
+     "虽然",
+     "你忘了",
+     "但是",
+     "我记得"
+    ],
+    "p": "Suīrán nǐ wàng le, dànshì wǒ jìde.",
+    "vi": "Mặc dù bạn quên nhưng tôi vẫn nhớ."
+   },
+   {
+    "tiles": [
+     "咖啡店",
+     "离这儿",
+     "有点儿",
+     "远"
+    ],
+    "p": "Kāfēidiàn lí zhèr yǒudiǎnr yuǎn.",
+    "vi": "Quán cà phê cách đây hơi xa."
+   }
+  ]
+ },
+ "homework": {
+  "parts": [
+   {
+    "t": "1. Chọn đáp án đúng",
+    "items": [
+     {
+      "id": "q1",
+      "type": "mc",
+      "q": "他一到家___给妈妈打电话。",
+      "opts": [
+       "就",
+       "都",
+       "也"
+      ],
+      "a": "就",
+      "ex": "一……就……: vừa … đã …."
+     },
+     {
+      "id": "q2",
+      "type": "mc",
+      "q": "姐姐跑___很快。",
+      "opts": [
+       "得",
+       "的",
+       "地"
+      ],
+      "a": "得",
+      "ex": "V + 得 + tính từ."
+     },
+     {
+      "id": "q3",
+      "type": "mc",
+      "q": "他汉语___得很好。",
+      "opts": [
+       "说",
+       "说了",
+       "说说"
+      ],
+      "a": "说",
+      "ex": "O + V + 得 + tính từ: 汉语说得很好."
+     },
+     {
+      "id": "q4",
+      "type": "mc",
+      "q": "网上的东西___商场的便宜。",
+      "opts": [
+       "比",
+       "跟",
+       "从"
+      ],
+      "a": "比",
+      "ex": "A 比 B + tính từ."
+     },
+     {
+      "id": "q5",
+      "type": "mc",
+      "q": "今天比昨天___热。",
+      "opts": [
+       "更",
+       "很",
+       "非常"
+      ],
+      "a": "更",
+      "ex": "Sau 比 chỉ dùng 更 / 还."
+     },
+     {
+      "id": "q6",
+      "type": "mc",
+      "q": "___他很忙，但是他每天都运动。",
+      "opts": [
+       "虽然",
+       "因为",
+       "所以"
+      ],
+      "a": "虽然",
+      "ex": "虽然……，但是……."
+     },
+     {
+      "id": "q7",
+      "type": "mc",
+      "q": "弟弟没有哥哥___高。",
+      "opts": [
+       "那么",
+       "很",
+       "更"
+      ],
+      "a": "那么",
+      "ex": "A 没有 B (那么) + tính từ."
+     },
+     {
+      "id": "q8",
+      "type": "mc",
+      "q": "公司___我家很近。",
+      "opts": [
+       "离",
+       "往",
+       "从"
+      ],
+      "a": "离",
+      "ex": "A 离 B + 远 / 近."
+     },
+     {
+      "id": "q9",
+      "type": "mc",
+      "q": "我们跑步跑了___。",
+      "opts": [
+       "一个小时",
+       "一点",
+       "八点"
+      ],
+      "a": "一个小时",
+      "ex": "V + 了 + thời lượng (bao lâu)."
+     }
+    ]
+   },
+   {
+    "t": "2. Viết câu tiếng Trung (gõ chữ Hán)",
+    "note": "Mỗi câu dùng đúng điểm ngữ pháp trong ngoặc.",
+    "items": [
+     {
+      "id": "q10",
+      "type": "text",
+      "q": "Tôi vừa tan làm là về nhà. (一……就……)",
+      "acc": [
+       "我一下班就回家。",
+       "我一下班就回家",
+       "我一下班就回家了。"
+      ],
+      "a": "我一下班就回家。",
+      "ex": "一 + V1 + 就 + V2."
+     },
+     {
+      "id": "q11",
+      "type": "text",
+      "q": "Tuy hơi mệt nhưng tôi rất vui. (虽然……但是……)",
+      "acc": [
+       "虽然有点儿累，但是我很快乐。",
+       "虽然有点儿累，但是我很高兴。",
+       "虽然我有点儿累，但是我很快乐。",
+       "虽然我有点儿累，但是很快乐。"
+      ],
+      "a": "虽然有点儿累，但是我很快乐。",
+      "ex": "虽然……，但是……."
+     },
+     {
+      "id": "q12",
+      "type": "text",
+      "q": "Tôi không cao bằng anh trai. (没有)",
+      "acc": [
+       "我没有哥哥高。",
+       "我没有哥哥那么高。",
+       "我没有我哥哥高。",
+       "我没有我哥哥那么高。"
+      ],
+      "a": "我没有哥哥高。",
+      "ex": "A 没有 B (那么) + tính từ."
+     },
+     {
+      "id": "q13",
+      "type": "text",
+      "q": "Chúng tôi đã học tiếng Hán hai năm. (thời lượng)",
+      "acc": [
+       "我们学了两年汉语。",
+       "我们学汉语学了两年。",
+       "我们学了两年中文。",
+       "我们学中文学了两年。"
+      ],
+      "a": "我们学了两年汉语。",
+      "ex": "V + 了 + thời lượng + O."
+     }
+    ]
+   },
+   {
+    "t": "3. Tự đánh giá (学习小结 · sách tr.083)",
+    "items": [
+     {
+      "id": "x3-tdg",
+      "type": "photo",
+      "q": "Chép vào vở bảng tự đánh giá của sách: những từ em đã nhớ / chưa nhớ; 9 điểm ngữ pháp — đánh dấu “Đã hiểu”, “Đã biết dùng”; ghi những điểm em cần cố gắng. Nộp ảnh trên Google Classroom."
+     }
+    ]
+   }
+  ]
+ }
+}
