@@ -264,10 +264,15 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - **HSK 1 x1–x5, r1, r2, kt**: dữ liệu `tools/on_tap_hsk1_du_lieu.py`; `python3 tools/on_tap_hsk1.py` (json + skills), `python3 tools/dung_slides_on_tap_hsk1.py <mã>`, rồi `bai_noi.py hsk-1 <mã>`, `skills_audio.py`, `kiem_am.py`, `phat_am.py`. r1: BTVN = đề giữa kỳ của cô y nguyên; Khoa Cử r1, r2, kt = đề thử HSK 1 40 câu / 40 phút; kt có thi nói theo đề cương của cô.
 - **HSK 1 nhập môn p1–p4**: `tools/am_phat_am_hsk1.py` (cắt AUDIO BÀI 1–3 của SBT → `media/pa`: c- thanh mẫu, v- vận mẫu, ma1…, t- từ, n- câu nghe) → `tools/tu_lieu_phat_am_hsk1.py` (ảnh từ có tranh cắt từ SBT bản nét, âm đọc máy cho số đếm/biến điệu/câu trên lớp) → `tools/dung_slides_phat_am_hsk1.py p1…p4` (32/30/30/25 slide) → `tools/soan_phat_am_hsk1.py` (json + skills). BTVN p1–p3 = 听读练 SBT Bài 1–3 (đáp án suy từ băng, đã khớp vận mẫu, dấu thanh in trong sách; sách không có đáp án). Slide KHÔNG có bài tập SBT, chỉ dùng bảng âm và ảnh từ. Trò chơi p1–p3 hiện phiên âm (`vocab.h` = phiên âm) → `allWords` và `learned` trong page.html bỏ qua các buổi nhập môn.
 
+## HSK 2 Bài 9 · 我去买杯奶茶 (29/12/2026)
+- Đủ các gian: `tools/{chuan_bi,dung_slides,soan,soan_ky_nang,btvn}_hsk2_bai9.py` (116 slide, BTVN 34 câu SBT); chưa có PPT vàng → theo sách tr.073–082 + ảnh PPT bản cam. Giảng 高 trước 个子, 那么. Ngữ pháp ngay sau từ: 比较句 (3) sau 那么, 离 sau 离, 时量补语 (1) sau 走路 (2 lượt: vị trí tân ngữ; lặp động từ + hai chữ 了).
+- Từ mở rộng ĐỒ UỐNG (果汁 可乐 绿茶 红茶 柠檬茶 豆浆 酸奶 啤酒), CHỜ CÔ DUYỆT; ảnh 红茶 柠檬茶 豆浆 酸奶 là hình tự vẽ.
+- `mr_slide` chỉ để tối đa 3 dòng (4 dòng chữ đè nhau). `fill_multi` nhận `bd` (số bắt đầu); câu dài phải ngắt bằng `'|'`. Bài khóa hội thoại 2 dòng/lời: mỗi slide 2–3 lời cho chữ to.
+
 ## Còn thiếu trên web (rà 28/12/2026)
 - HSK 1: ĐỦ 28 buổi (p1–p4, Bài 1–15, x1–x5, r1–r3, kt) + test 1–3.
-- **Làm tiếp từ HSK 2 Bài 9** (29/12/2026: chờ cô bấm Add folder thư mục `HSK 3.0/HSK2`, chế độ tự động không cho Claude tự xin).
-- HSK 2: Bài 9–15, x3–x5, r1, r2, kt, test 2–3. Đã có Bài 1–8, x1, x2, r3, test 1. r3 phần Bài 8–15 cần đối chiếu lại với sách.
+- **Làm tiếp từ x3 (Tổng kết Bài 7–9) rồi HSK 2 Bài 10** (就要考试了). Thư mục `HSK 3.0` đã kết nối, lấy được tệp trên máy cô.
+- HSK 2: Bài 10–15, x3–x5, r1, r2, kt, test 2–3. Đã có Bài 1–9, x1, x2, r3, test 1. r3 phần Bài 8–15 cần đối chiếu lại với sách.
 - HSK 3: Bài 2–18, x1–x6, r1, r2, kt; Bài 1 còn thiếu BTVN (chờ SBT).
 - YCT 1, YCT 2: đủ. YCT 3–4: chưa làm.
 - Boya Sơ cấp 1: ĐỦ trọn cuốn (p1–p4, Bài 1–30, r1–r4, kt, test 1–6) 28/12/2026.

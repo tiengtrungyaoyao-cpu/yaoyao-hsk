@@ -1123,7 +1123,7 @@ def mr_slide(title, img, rows, note=None):
     return _mr_to(s, img, rows, note)
 
 
-def fill_multi(title, label, ins, opts, items, grammar=False):
+def fill_multi(title, label, ins, opts, items, grammar=False, bd=1):
     """Điền từ nhiều chỗ trống: items = [[chữ, đáp án, chữ, đáp án, chữ…]]; đáp án hiện trong chỗ trống theo cú bấm (mỗi câu một bấm)."""
     s = base(title, 'sc', tabs=False)
     instr(s, label, ins)
@@ -1132,11 +1132,11 @@ def fill_multi(title, label, ins, opts, items, grammar=False):
         lab = f'{"ABCDEFG"[k]}  {o}'; w = X(tw(lab, 27.0) + 26)
         s['els'] += [BOX(x, 27.6, w, 8.2, CREAM, GOLD, 0.5, n='Lựa chọn'), T(x, 27.6, w, 8.2, [[run(lab, 27.0, GOLD, 'KaiTi')]], al='ctr')]
         x += w + 1.8
-    nl = sum(1 + segs.count('|') for segs in items); top = 39.5; step = min(12.5, (93.0 - top) / nl); sz = 32.0
+    nl = sum(1 + segs.count('|') for segs in items); top = 39.5 if opts else 30.0; step = min(12.5, (93.0 - top) / nl); sz = 32.0
     y = top - step
     for k, segs in enumerate(items):
         y += step
-        s['els'].append(T(6.8, y, 5.3, 9.0, f'{k + 1}.', sz, GOLD, 'Calibri', n='Số'))
+        s['els'].append(T(6.8, y, 5.3, 9.0, f'{k + bd}.', sz, GOLD, 'Calibri', n='Số'))
         xa = 12.1; ids = []
         for j, t in enumerate(segs):
             if t == '|': y += step; xa = 12.1; continue  # xuống dòng (ở vị trí chữ)
