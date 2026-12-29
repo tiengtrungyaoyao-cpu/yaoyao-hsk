@@ -1,0 +1,1846 @@
+{
+ "lesson": "15",
+ "noPy": true,
+ "cast": {
+  "wf": {
+   "img": "content/hsk-2/media/15/av-wangyifei.webp",
+   "zh": "王一飞",
+   "vi": "Vương Nhất Phi",
+   "v": "F2"
+  },
+  "bj": {
+   "img": "content/hsk-2/media/15/av-baijiayue.webp",
+   "zh": "白家月",
+   "vi": "Bạch Gia Nguyệt",
+   "v": "F"
+  },
+  "tz": {
+   "img": "content/hsk-2/media/15/av-chentianzhong.webp",
+   "zh": "陈天中",
+   "vi": "Trần Thiên Trung",
+   "v": "M2"
+  },
+  "lw": {
+   "img": "content/hsk-2/media/15/av-liwen.webp",
+   "zh": "李文",
+   "vi": "Lý Văn",
+   "v": "M"
+  },
+  "yy": {
+   "img": "img/nv/yaoyao.webp",
+   "zh": "瑶瑶",
+   "vi": "YAOYAO",
+   "v": "F2"
+  }
+ },
+ "halls": {
+  "van-thanh": {
+   "cast": [
+    "wf",
+    "bj",
+    "tz",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, chọn nghĩa",
+     "note": "Bấm ▶ nghe từ (không nhìn chữ), chọn nghĩa đúng.",
+     "items": [
+      {
+       "type": "lw",
+       "w": "姓名",
+       "opts": [
+        "mắt",
+        "đón Tết, ăn Tết",
+        "sân bay",
+        "họ và tên"
+       ],
+       "ans": 3,
+       "ex": "姓名: họ và tên."
+      },
+      {
+       "type": "lw",
+       "w": "门票",
+       "opts": [
+        "túi, cặp",
+        "vé vào cửa",
+        "sân bay",
+        "bên trong"
+       ],
+       "ans": 1,
+       "ex": "门票: vé vào cửa."
+      },
+      {
+       "type": "lw",
+       "w": "机场",
+       "opts": [
+        "vô vị, chán",
+        "đón Tết, ăn Tết",
+        "họ",
+        "sân bay"
+       ],
+       "ans": 3,
+       "ex": "机场: sân bay."
+      },
+      {
+       "type": "lw",
+       "w": "好像",
+       "opts": [
+        "có thể, có lẽ",
+        "năm mới",
+        "hình như, giống như",
+        "ngôi nhà, căn hộ"
+       ],
+       "ans": 2,
+       "ex": "好像: hình như, giống như."
+      },
+      {
+       "type": "lw",
+       "w": "高中",
+       "opts": [
+        "cấp ba, THPT",
+        "trẻ con, đứa trẻ",
+        "lớp",
+        "túi, cặp"
+       ],
+       "ans": 0,
+       "ex": "高中: cấp ba, THPT."
+      },
+      {
+       "type": "lw",
+       "w": "出门",
+       "opts": [
+        "đứng",
+        "nói cho biết, kể",
+        "ra ngoài, rời nhà",
+        "lên mạng"
+       ],
+       "ans": 2,
+       "ex": "出门: ra ngoài, rời nhà."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe từ, xem ảnh: đúng hay sai?",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "鸟",
+       "pic": {
+        "img": "media/15/h-niao.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "鸟: con chim."
+      },
+      {
+       "type": "ltf",
+       "w": "路",
+       "pic": {
+        "img": "media/15/h-lu.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "路: con đường."
+      },
+      {
+       "type": "ltf",
+       "w": "机票",
+       "pic": {
+        "img": "media/15/h-jichang.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 机票 (vé máy bay); ảnh là 机场 (sân bay)."
+      },
+      {
+       "type": "ltf",
+       "w": "飞",
+       "pic": {
+        "img": "media/15/h-fei.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "飞: bay."
+      },
+      {
+       "type": "ltf",
+       "w": "出门",
+       "pic": {
+        "img": "media/15/h-gaozhong.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 出门 (ra ngoài, rời nhà); ảnh là 高中 (cấp ba, THPT)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu, chọn ảnh",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "我明天要坐飞机去北京。",
+         "au": "media/15/sk/502183fe51.mp3"
+        }
+       ],
+       "zh": "我明天要坐飞机去北京。",
+       "opts": [
+        {
+         "img": "media/15/h-niao.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/15/h-lu.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/15/h-fei.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "坐飞机: đi máy bay.",
+       "au": "media/15/sk/502183fe51.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "这是颐和园，多漂亮啊！",
+         "au": "media/15/sk/8d7bff5a3f.mp3"
+        }
+       ],
+       "zh": "这是颐和园，多漂亮啊！",
+       "opts": [
+        {
+         "img": "media/15/nhom-bia.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/15/h-yiheyuan.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/15/h-jichang.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "颐和园: Di Hòa Viên.",
+       "au": "media/15/sk/8d7bff5a3f.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "tz",
+         "t": "同学们都在考试呢。",
+         "au": "media/15/sk/3183b9dd27.mp3"
+        }
+       ],
+       "zh": "同学们都在考试呢。",
+       "opts": [
+        {
+         "img": "media/15/h-chumen.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/15/h-gaozhong.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/15/nhom-k2.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "考试: thi.",
+       "au": "media/15/sk/3183b9dd27.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nghe hội thoại, chọn câu đúng",
+     "items": [
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "你去过几次上海？",
+         "au": "media/15/sk/ce38ab04e4.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "两次。去年一次，今年一次。",
+         "au": "media/15/sk/a5f41da901.mp3"
+        }
+       ],
+       "opts": [
+        "白家月去过两次上海。",
+        "白家月没去过上海。",
+        "白家月去过一次上海。"
+       ],
+       "ans": 0,
+       "ex": "两次.",
+       "au": "media/15/sk/de3c07920f0.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "tz",
+         "t": "家月，你买好机票了吗？",
+         "au": "media/15/sk/0e145fe610.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "买好了，星期五早上的。",
+         "au": "media/15/sk/16a3ffc192.mp3"
+        }
+       ],
+       "opts": [
+        "她星期五买机票。",
+        "她还没买机票。",
+        "她星期五坐飞机。"
+       ],
+       "ans": 2,
+       "ex": "买好了，星期五早上的.",
+       "au": "media/15/sk/d580b6bc1cd.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "你有多长时间没给妈妈打电话了？",
+         "au": "media/15/sk/b7d07faa40.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "有一个星期了，今天晚上就打。",
+         "au": "media/15/sk/a883c56c0d.mp3"
+        }
+       ],
+       "opts": [
+        "他有一个月没打电话了。",
+        "他昨天打过电话了。",
+        "他有一个星期没打电话了。"
+       ],
+       "ans": 2,
+       "ex": "有一个星期了.",
+       "au": "media/15/sk/db594c9c462.mp3"
+      },
+      {
+       "type": "ldq",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "安妮好像不太高兴，她怎么了？",
+         "au": "media/15/sk/6fe958ed64.mp3"
+        },
+        {
+         "s": "tz",
+         "t": "她想家了，她有一年没回国了。",
+         "au": "media/15/sk/0293d28bd1.mp3"
+        }
+       ],
+       "opts": [
+        "安妮生病了。",
+        "安妮想家了。",
+        "安妮要回国了。"
+       ],
+       "ans": 1,
+       "ex": "她想家了.",
+       "au": "media/15/sk/da87aa9cf5c.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nghe hội thoại, điền từ",
+     "note": "Nghe cả đoạn, chạm chỗ trống rồi chọn từ.",
+     "items": [
+      {
+       "type": "lfill",
+       "bank": [
+        "路",
+        "机票",
+        "出国",
+        "机场",
+        "出门"
+       ],
+       "tts": [
+        {
+         "s": "lw",
+         "t": "家月，你什么时候出国？",
+         "gap": "出国",
+         "au": "media/15/sk/7471f5bba9.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "下个星期。你看，我已经买好机票了。",
+         "gap": "机票",
+         "au": "media/15/sk/a955529c16.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "那我开车送你去机场吧。",
+         "gap": "机场",
+         "au": "media/15/sk/0bc19e789d.mp3"
+        },
+        {
+         "s": "bj",
+         "t": "太好了！我们几点出门？",
+         "gap": "出门",
+         "au": "media/15/sk/89adddef33.mp3"
+        },
+        {
+         "s": "lw",
+         "t": "六点吧，路上车多，早点儿走。",
+         "gap": "路",
+         "au": "media/15/sk/fa07233c99.mp3"
+        }
+       ],
+       "ex": {
+        "出国": "ra nước ngoài",
+        "机票": "vé máy bay",
+        "机场": "sân bay",
+        "出门": "ra ngoài, rời nhà",
+        "路": "con đường"
+       },
+       "au": "media/15/sk/da8050bcea9.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "luan-dao": {
+   "cast": [
+    "wf",
+    "bj",
+    "tz",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nói theo bài khóa",
+     "note": "Nghe giọng mẫu rồi bấm 🎤 nói theo.",
+     "items": [
+      {
+       "type": "say",
+       "zh": "考试就要开始了，请大家写上姓名，写好后就可以做题了。",
+       "vi": "Sắp bắt đầu thi rồi, mời cả lớp viết họ tên vào, viết xong là có thể làm bài.",
+       "au": "media/15/k1-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我很想去中国，虽然去过一次，但是很想再去一次。",
+       "vi": "Em rất muốn đi Trung Quốc, tuy đã đi một lần nhưng em rất muốn đi thêm một lần nữa.",
+       "au": "media/15/k1-5.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我要再去一次北京。",
+       "vi": "Mình muốn đi Bắc Kinh một lần nữa.",
+       "au": "media/15/k2-3.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "你想做的事情很多啊！",
+       "vi": "Bạn muốn làm nhiều việc thật đấy!",
+       "au": "media/15/k2-6.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "李文，你有一年没回国了吧？",
+       "vi": "Lý Văn, bạn có đến một năm chưa về nước rồi nhỉ?",
+       "au": "media/15/k3-1.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "我记得你那次的机票很便宜。",
+       "vi": "Mình nhớ lần đó vé máy bay của bạn rất rẻ.",
+       "au": "media/15/k3-5.mp3"
+      },
+      {
+       "type": "say",
+       "zh": "就要过年了，我要回家过年。",
+       "vi": "Sắp đến Tết rồi, tôi phải về nhà ăn Tết.",
+       "au": "media/15/k4-2.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Trò chuyện cùng YAOYAO",
+     "note": "YAOYAO hỏi, em trả lời bằng câu của mình.",
+     "items": [
+      {
+       "type": "chat",
+       "zh": "你去过几次北京？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你去过几次北京？",
+         "au": "media/15/sk/8b8dea290c.mp3"
+        }
+       ],
+       "model": "我去过一次北京。",
+       "prefix": [
+        "我去过",
+        "去过",
+        "我没去过",
+        "没去过",
+        "一次"
+       ],
+       "acc": [
+        "我去过一次北京",
+        "我去过",
+        "去过"
+       ],
+       "ex": "我去过……次北京。/ 我没去过北京。",
+       "au": "media/15/sk/8b8dea290c.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你想再去一次哪儿？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你想再去一次哪儿？",
+         "au": "media/15/sk/91d15e1824.mp3"
+        }
+       ],
+       "model": "我想再去一次上海。",
+       "prefix": [
+        "我想再去",
+        "我想去",
+        "再去",
+        "我想"
+       ],
+       "acc": [
+        "我想再去一次上海",
+        "我想再去",
+        "我想去"
+       ],
+       "ex": "我想再去一次……。",
+       "au": "media/15/sk/91d15e1824.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你有多长时间没看电影了？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你有多长时间没看电影了？",
+         "au": "media/15/sk/12eee10e66.mp3"
+        }
+       ],
+       "model": "我有一个月没看电影了。",
+       "prefix": [
+        "我有",
+        "有一个",
+        "一个月",
+        "我昨天",
+        "我没看"
+       ],
+       "acc": [
+        "我有一个月没看电影了",
+        "我有",
+        "有一个"
+       ],
+       "ex": "我有……没看电影了。",
+       "au": "media/15/sk/12eee10e66.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "你一个星期运动几次？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "你一个星期运动几次？",
+         "au": "media/15/sk/a7e53a3e45.mp3"
+        }
+       ],
+       "model": "我一个星期运动三次。",
+       "prefix": [
+        "我一个星期",
+        "一个星期",
+        "我每天",
+        "三次",
+        "两次",
+        "我不运动"
+       ],
+       "acc": [
+        "我一个星期运动三次",
+        "我一个星期",
+        "一个星期"
+       ],
+       "ex": "我一个星期运动……次。",
+       "au": "media/15/sk/a7e53a3e45.mp3"
+      },
+      {
+       "type": "chat",
+       "zh": "去旅游的时候，你最喜欢做什么？",
+       "tts": [
+        {
+         "s": "yy",
+         "t": "去旅游的时候，你最喜欢做什么？",
+         "au": "media/15/sk/a4a8fad734.mp3"
+        }
+       ],
+       "model": "我最喜欢吃好吃的。",
+       "prefix": [
+        "我最喜欢",
+        "最喜欢",
+        "去旅游的时候",
+        "我喜欢"
+       ],
+       "acc": [
+        "我最喜欢吃好吃的",
+        "我最喜欢",
+        "最喜欢"
+       ],
+       "ex": "我最喜欢……。",
+       "au": "media/15/sk/a4a8fad734.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nhìn ảnh, nói một câu",
+     "items": [
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/15/h-jichang.webp",
+        "alt": ""
+       },
+       "model": "这个机场真大啊！",
+       "keys": [
+        [
+         "机场"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "这个机场真大啊！",
+         "au": "media/15/sk/910a35efcd.mp3"
+        }
+       ],
+       "au": "media/15/sk/910a35efcd.mp3"
+      },
+      {
+       "type": "picsay",
+       "pic": {
+        "img": "media/15/h-niao.webp",
+        "alt": ""
+       },
+       "model": "这只小鸟多漂亮啊！",
+       "keys": [
+        [
+         "鸟"
+        ]
+       ],
+       "tts": [
+        {
+         "s": "yy",
+         "t": "这只小鸟多漂亮啊！",
+         "au": "media/15/sk/14069da8ea.mp3"
+        }
+       ],
+       "au": "media/15/sk/14069da8ea.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "tang-thu": {
+   "cast": [
+    "tz"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nhận mặt chữ",
+     "note": "Chọn chữ Hán đúng với phiên âm, hoặc phiên âm đúng với chữ Hán.",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "好像",
+        "出门",
+        "商场",
+        "打车"
+       ],
+       "ans": 0,
+       "ex": "hǎoxiàng = 好像.",
+       "q": "Chữ Hán của: hǎoxiàng"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "但",
+        "接",
+        "鸟",
+        "画"
+       ],
+       "ans": 2,
+       "ex": "niǎo = 鸟.",
+       "q": "Chữ Hán của: niǎo"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "穿",
+        "飞",
+        "等",
+        "肉"
+       ],
+       "ans": 1,
+       "ex": "fēi = 飞.",
+       "q": "Chữ Hán của: fēi"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "手",
+        "鸟",
+        "万",
+        "路"
+       ],
+       "ans": 3,
+       "ex": "lù = 路.",
+       "q": "Chữ Hán của: lù"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "xìngmìng",
+        "xìngmíng",
+        "xìngmǐng",
+        "xìngmīng"
+       ],
+       "ans": 1,
+       "ex": "姓名: xìngmíng.",
+       "q": "Phiên âm của 姓名",
+       "zh": "姓名",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "ménpiáo",
+        "ménpiāo",
+        "měnpiáo",
+        "ménpiào"
+       ],
+       "ans": 3,
+       "ex": "门票: ménpiào.",
+       "q": "Phiên âm của 门票",
+       "zh": "门票",
+       "vi": 1
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "jípiǎo",
+        "jìpiào",
+        "jīpiào",
+        "jīpiáo"
+       ],
+       "ans": 2,
+       "ex": "机票: jīpiào.",
+       "q": "Phiên âm của 机票",
+       "zh": "机票",
+       "vi": 1
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Đọc đoạn văn",
+     "note": "Nghe mẫu rồi tự đọc từng câu; bật nghĩa khi cần.",
+     "items": [
+      {
+       "type": "passage",
+       "title": "我的高中同学",
+       "lines": [
+        {
+         "s": "tz",
+         "t": "我有一个高中同学，他叫李明。",
+         "vi": "Mình có một người bạn cấp ba, cậu ấy tên Lý Minh.",
+         "au": "media/15/sk/18c96db2c8.mp3"
+        },
+        {
+         "s": "tz",
+         "t": "他出国学习了，我们有两年没见了。",
+         "vi": "Cậu ấy ra nước ngoài học, bọn mình có đến hai năm chưa gặp.",
+         "au": "media/15/sk/8b704a01a3.mp3"
+        },
+        {
+         "s": "tz",
+         "t": "昨天他打电话告诉我，他要坐星期六的飞机回来。",
+         "vi": "Hôm qua cậu ấy gọi điện nói với mình sẽ đi máy bay thứ Bảy về.",
+         "au": "media/15/sk/9f5fcaf47e.mp3"
+        },
+        {
+         "s": "tz",
+         "t": "我想去机场接他，再跟他去吃一次烤鸭。",
+         "vi": "Mình muốn ra sân bay đón cậu ấy, rồi cùng cậu ấy đi ăn vịt quay một lần nữa.",
+         "au": "media/15/sk/934bb5411c.mp3"
+        },
+        {
+         "s": "tz",
+         "t": "上高中时，我们一个月去吃一次，好像每次都能吃完一只！",
+         "vi": "Hồi cấp ba, bọn mình mỗi tháng đi ăn một lần, hình như lần nào cũng ăn hết một con!",
+         "au": "media/15/sk/de8ae93f0d.mp3"
+        },
+        {
+         "s": "tz",
+         "t": "还有三天就能见到他了，我好高兴啊！",
+         "vi": "Còn ba ngày nữa là gặp được cậu ấy rồi, mình vui quá!",
+         "au": "media/15/sk/2f46030b2d.mp3"
+        }
+       ],
+       "au": "media/15/sk/dd255d60a69.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Đọc đoạn văn, chọn Đúng / Sai",
+     "items": [
+      {
+       "type": "rtf",
+       "zh": "李明在国外学习。",
+       "ans": true,
+       "ex": "他出国学习了."
+      },
+      {
+       "type": "rtf",
+       "zh": "他们有三年没见了。",
+       "ans": false,
+       "ex": "有两年没见了."
+      },
+      {
+       "type": "rtf",
+       "zh": "李明坐火车回来。",
+       "ans": false,
+       "ex": "坐星期六的飞机回来."
+      },
+      {
+       "type": "rtf",
+       "zh": "他们都喜欢吃烤鸭。",
+       "ans": true,
+       "ex": "一个月去吃一次."
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Đọc đoạn văn, trả lời câu hỏi (gõ chữ Hán)",
+     "items": [
+      {
+       "type": "rq",
+       "zh": "李明什么时候回来？",
+       "model": "他星期六回来。",
+       "keys": [
+        [
+         "星期六",
+         "周六"
+        ]
+       ],
+       "ex": "他星期六回来。"
+      },
+      {
+       "type": "rq",
+       "zh": "天中要去哪儿接李明？",
+       "model": "去机场接他。",
+       "keys": [
+        [
+         "机场"
+        ]
+       ],
+       "ex": "去机场接他。"
+      },
+      {
+       "type": "rq",
+       "zh": "上高中时，他们多长时间吃一次烤鸭？",
+       "model": "一个月吃一次。",
+       "keys": [
+        [
+         "一个月",
+         "每个月"
+        ]
+       ],
+       "ex": "一个月吃一次。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Nối câu hỏi với câu trả lời",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "请问，怎么去机场？",
+         "坐地铁去吧，很快。"
+        ],
+        [
+         "你去过几次颐和园？",
+         "三次了，我很喜欢那儿。"
+        ],
+        [
+         "他今天怎么没来？",
+         "好像生病了。"
+        ],
+        [
+         "去北京的机票贵不贵？",
+         "不贵，没有两千块。"
+        ]
+       ],
+       "ex": "怎么去 → 坐地铁; 几次 → 三次; 怎么没来 → 好像生病了; 贵不贵 → 不贵."
+      }
+     ]
+    }
+   ]
+  },
+  "han-mac": {
+   "parts": [
+    {
+     "t": "Phần 1 · Viết chữ theo nét",
+     "note": "Bấm “Xem nét” để xem thứ tự nét, rồi “Tự viết”.",
+     "items": [
+      {
+       "type": "stroke",
+       "ch": "姓",
+       "vi": "họ (姓名)"
+      },
+      {
+       "type": "stroke",
+       "ch": "票",
+       "vi": "vé"
+      },
+      {
+       "type": "stroke",
+       "ch": "路",
+       "vi": "đường"
+      },
+      {
+       "type": "stroke",
+       "ch": "场",
+       "vi": "bãi, sân (机场)"
+      },
+      {
+       "type": "stroke",
+       "ch": "飞",
+       "vi": "bay"
+      },
+      {
+       "type": "stroke",
+       "ch": "鸟",
+       "vi": "chim"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Sắp xếp thành câu",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "我",
+        "两次",
+        "去过",
+        "上海"
+       ],
+       "ans": "我去过两次上海",
+       "ex": "Trật tự đúng: 我去过两次上海。",
+       "as": "我去过两次上海。",
+       "alt": [
+        "我|去过|上海|两次"
+       ]
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "想再",
+        "吃一次",
+        "他",
+        "饺子"
+       ],
+       "ans": "他想再吃一次饺子",
+       "ex": "Trật tự đúng: 他想再吃一次饺子。",
+       "as": "他想再吃一次饺子。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "没见",
+        "了",
+        "我们",
+        "有一年"
+       ],
+       "ans": "我们有一年没见了",
+       "ex": "Trật tự đúng: 我们有一年没见了。",
+       "as": "我们有一年没见了。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "高兴",
+        "好像",
+        "她",
+        "不太"
+       ],
+       "ans": "她好像不太高兴",
+       "ex": "Trật tự đúng: 她好像不太高兴。",
+       "as": "她好像不太高兴。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "他",
+        "我",
+        "三次",
+        "见过"
+       ],
+       "ans": "我见过他三次",
+       "ex": "Trật tự đúng: 我见过他三次。",
+       "as": "我见过他三次。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Dịch sang tiếng Trung (gõ chữ Hán)",
+     "note": "Bật bàn phím tiếng Trung (pinyin) để gõ.",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi từng đi Bắc Kinh một lần.",
+       "model": "我去过一次北京。",
+       "keys": [
+        [
+         "去过"
+        ],
+        [
+         "一次"
+        ],
+        [
+         "北京"
+        ]
+       ],
+       "ex": "Câu mẫu: 我去过一次北京。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi muốn ăn vịt quay thêm một lần nữa.",
+       "model": "我想再吃一次烤鸭。",
+       "keys": [
+        [
+         "再吃"
+        ],
+        [
+         "一次"
+        ],
+        [
+         "烤鸭"
+        ]
+       ],
+       "ex": "再 + V + 一次 + O"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi từng gặp anh ấy ba lần.",
+       "model": "我见过他三次。",
+       "keys": [
+        [
+         "见过他"
+        ],
+        [
+         "三次"
+        ]
+       ],
+       "ex": "O là đại từ đứng trước 次",
+       "forbid": [
+        "次他"
+       ]
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Hình như trời sắp mưa.",
+       "model": "好像要下雨了。",
+       "keys": [
+        [
+         "好像"
+        ],
+        [
+         "下雨"
+        ]
+       ],
+       "ex": "Câu mẫu: 好像要下雨了。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn tranh, viết câu",
+     "items": [
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “次”.",
+       "model": "他们每个星期踢两次球。",
+       "keys": [
+        [
+         "次"
+        ],
+        [
+         "踢",
+         "球"
+        ]
+       ],
+       "ex": "Câu mẫu: 他们每个星期踢两次球。",
+       "pic": {
+        "img": "media/15/mt-4.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "picw",
+       "q": "Nhìn tranh, viết một câu có “出门”.",
+       "model": "她要出门上班了。",
+       "keys": [
+        [
+         "出门"
+        ]
+       ],
+       "ex": "Câu mẫu: 她要出门上班了。",
+       "pic": {
+        "img": "media/15/h-chumen.webp",
+        "alt": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "luyen-cong": {
+   "count": 12,
+   "minutes": 6
+  },
+  "on-co": {
+   "cast": [
+    "wf",
+    "bj",
+    "tz",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Ôn Bài 13–14: nghe từ, chọn nghĩa",
+     "k": "Từ vựng Bài 13–14",
+     "go": "Cẩm Nang Bài 13–14",
+     "items": [
+      {
+       "type": "lw",
+       "w": "过年",
+       "opts": [
+        "đón Tết, ăn Tết",
+        "nét (chữ)",
+        "nhà vệ sinh",
+        "nói cho biết, kể"
+       ],
+       "ans": 0,
+       "ex": "过年: đón Tết, ăn Tết.",
+       "au": "media/14/w-guonian.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "眼睛",
+       "opts": [
+        "nói cho biết, kể",
+        "Di Hòa Viên",
+        "mắt",
+        "cấp ba, THPT"
+       ],
+       "ans": 2,
+       "ex": "眼睛: mắt.",
+       "au": "media/14/w-yanjing.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "房子",
+       "opts": [
+        "ngôi nhà, căn hộ",
+        "vô vị, chán",
+        "phía trước",
+        "vị (người, lịch sự)"
+       ],
+       "ans": 0,
+       "ex": "房子: ngôi nhà, căn hộ.",
+       "au": "media/14/w-fangzi.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "前面",
+       "opts": [
+        "có thể, có lẽ",
+        "bên trong",
+        "dạy",
+        "phía trước"
+       ],
+       "ans": 3,
+       "ex": "前面: phía trước.",
+       "au": "media/14/w-qianmian.mp3"
+      },
+      {
+       "type": "lw",
+       "w": "跳舞",
+       "opts": [
+        "sân bay",
+        "nhảy múa, khiêu vũ",
+        "phía trước",
+        "nét (chữ)"
+       ],
+       "ans": 1,
+       "ex": "跳舞: nhảy múa, khiêu vũ.",
+       "au": "media/14/w-tiaowu.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Ôn ngữ pháp các bài trước",
+     "k": "Ngữ pháp bài cũ",
+     "go": "Cẩm Nang các bài trước",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "过",
+        "着",
+        "得"
+       ],
+       "ans": 1,
+       "ex": "Bài 14: Nơi chốn + V + 着 + N.",
+       "zh": "手里拿＿＿一张门票。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "起来",
+        "下来",
+        "进来"
+       ],
+       "ans": 1,
+       "ex": "Bài 14: bổ ngữ xu hướng kép.",
+       "zh": "他从楼上走＿＿了。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "一点儿",
+        "有点儿",
+        "很"
+       ],
+       "ans": 0,
+       "ex": "Bài 13: Adj + 一点儿.",
+       "zh": "这个包比那个贵＿＿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "真",
+        "最",
+        "得多"
+       ],
+       "ans": 2,
+       "ex": "Bài 12: Adj + 得多.",
+       "zh": "坐飞机比坐火车快＿＿。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Ôn Bài 15: ngữ pháp",
+     "k": "Ngữ pháp Bài 15",
+     "go": "Cẩm Nang Bài 15",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "最",
+        "多",
+        "再"
+       ],
+       "ans": 2,
+       "ex": "再 + V + 一次.",
+       "zh": "我想＿＿去一次中国。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "在",
+        "有",
+        "是"
+       ],
+       "ans": 1,
+       "ex": "有 + thời gian + 没 + V + 了.",
+       "zh": "他＿＿半年没回家了。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我找过他两次。",
+        "我找过两次他。",
+        "我两次找过他。"
+       ],
+       "ans": 0,
+       "ex": "O là đại từ đứng trước 次.",
+       "q": "Câu nào đúng?"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "我喝过一次奶茶。",
+        "我喝过奶茶一次次。",
+        "我一次喝过奶茶。"
+       ],
+       "ans": 0,
+       "ex": "V + số + 次 + O.",
+       "q": "Câu nào đúng?"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nối bài cũ với bài mới",
+     "k": "Hỏi – đáp",
+     "go": "Giảng Đường Bài 15",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "那位穿白衣服的是谁？",
+         "是我的高中同学。"
+        ],
+        [
+         "过年你坐什么回家？",
+         "坐飞机，机票都买好了。"
+        ],
+        [
+         "你家前面是什么？",
+         "是一条路，路边有很多花。"
+        ],
+        [
+         "这个电影你看过几次？",
+         "一次，多没意思啊！"
+        ]
+       ],
+       "ex": "那位 → 高中同学; 坐什么 → 坐飞机; 前面 → 一条路; 看过几次 → 一次."
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Sắp xếp thành câu",
+     "k": "Trật tự câu",
+     "go": "Hàn Mặc Hiên",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "多去过",
+        "姐姐",
+        "比我",
+        "两次"
+       ],
+       "ans": "姐姐比我多去过两次",
+       "ex": "Trật tự đúng: 姐姐比我多去过两次。",
+       "as": "姐姐比我多去过两次。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "很多人",
+        "站着",
+        "机场里"
+       ],
+       "ans": "机场里站着很多人",
+       "ex": "Trật tự đúng: 机场里站着很多人。",
+       "as": "机场里站着很多人。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "他",
+        "拿出来",
+        "一张机票",
+        "从包里"
+       ],
+       "ans": "他从包里拿出来一张机票",
+       "ex": "Trật tự đúng: 他从包里拿出来一张机票。",
+       "as": "他从包里拿出来一张机票。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "正",
+        "下着雪",
+        "外面",
+        "好像"
+       ],
+       "ans": "外面好像正下着雪",
+       "ex": "Trật tự đúng: 外面好像正下着雪。",
+       "as": "外面好像正下着雪。"
+      }
+     ]
+    }
+   ]
+  },
+  "khoa-cu": {
+   "cast": [
+    "wf",
+    "bj",
+    "tz",
+    "lw"
+   ],
+   "parts": [
+    {
+     "t": "Phần 1 · Nghe từ, xem ảnh: đúng hay sai?",
+     "hsk": "HSK · Nghe phần 1",
+     "k": "Nghe: từ và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "ltf",
+       "w": "机场",
+       "pic": {
+        "img": "media/15/h-jichang.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "机场: sân bay."
+      },
+      {
+       "type": "ltf",
+       "w": "门票",
+       "pic": {
+        "img": "media/15/h-menpiao.webp",
+        "alt": ""
+       },
+       "ans": true,
+       "ex": "门票: vé vào cửa."
+      },
+      {
+       "type": "ltf",
+       "w": "鸟",
+       "pic": {
+        "img": "media/15/h-lu.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 鸟 (con chim); ảnh là 路 (con đường)."
+      },
+      {
+       "type": "ltf",
+       "w": "飞",
+       "pic": {
+        "img": "media/15/h-chumen.webp",
+        "alt": ""
+       },
+       "ans": false,
+       "ex": "Câu nghe là 飞 (bay); ảnh là 出门 (ra ngoài, rời nhà)."
+      }
+     ]
+    },
+    {
+     "t": "Phần 2 · Nghe câu, chọn ảnh",
+     "hsk": "HSK · Nghe phần 2",
+     "k": "Nghe: câu và hình",
+     "go": "Vấn Thanh Đường",
+     "items": [
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "路两边没有房子。",
+         "au": "media/15/sk/c6b7d7593f.mp3"
+        }
+       ],
+       "zh": "路两边没有房子。",
+       "opts": [
+        {
+         "img": "media/15/h-yiheyuan.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/15/h-chumen.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/15/h-lu.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 2,
+       "ex": "路: con đường.",
+       "au": "media/15/sk/c6b7d7593f.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "两只小鸟好像在说话呢。",
+         "au": "media/15/sk/ee587f18a4.mp3"
+        }
+       ],
+       "zh": "两只小鸟好像在说话呢。",
+       "opts": [
+        {
+         "img": "media/15/nhom-k3.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/15/h-niao.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/15/h-fei.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "小鸟: chú chim.",
+       "au": "media/15/sk/ee587f18a4.mp3"
+      },
+      {
+       "type": "lpic",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "考试前，请写上姓名。",
+         "au": "media/15/sk/114dbaabfe.mp3"
+        }
+       ],
+       "zh": "考试前，请写上姓名。",
+       "opts": [
+        {
+         "img": "media/15/h-xingming.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/15/nhom-k1.webp",
+         "alt": ""
+        },
+        {
+         "img": "media/15/h-menpiao.webp",
+         "alt": ""
+        }
+       ],
+       "ans": 1,
+       "ex": "考试: thi.",
+       "au": "media/15/sk/114dbaabfe.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 3 · Nghe câu hỏi, chọn câu trả lời",
+     "hsk": "HSK · Nghe phần 3",
+     "k": "Nghe: hỏi – đáp",
+     "go": "Giảng Đường: bài khóa",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "很多次了。",
+        "三点去。",
+        "在外面。"
+       ],
+       "ans": 0,
+       "ex": "几次 → 很多次了。",
+       "tts": [
+        {
+         "s": "tz",
+         "t": "你去过几次机场？",
+         "au": "media/15/sk/6dfb3330f4.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/15/sk/6dfb3330f4.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "十八号。",
+        "有两个。",
+        "有了，我十九岁。"
+       ],
+       "ans": 2,
+       "ex": "有十八岁了吗 → 有了，我十九岁。",
+       "tts": [
+        {
+         "s": "wf",
+         "t": "你有十八岁了吗？",
+         "au": "media/15/sk/a68671e391.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/15/sk/a68671e391.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "三次。",
+        "三张。",
+        "三十块。"
+       ],
+       "ans": 2,
+       "ex": "多少钱 → 三十块。",
+       "tts": [
+        {
+         "s": "lw",
+         "t": "门票多少钱一张？",
+         "au": "media/15/sk/0132526d80.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/15/sk/0132526d80.mp3"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "来过一次。",
+        "好像头疼。",
+        "好多了。"
+       ],
+       "ans": 1,
+       "ex": "怎么没来 → 好像头疼。",
+       "tts": [
+        {
+         "s": "bj",
+         "t": "她怎么没来？",
+         "au": "media/15/sk/ec0221e950.mp3"
+        }
+       ],
+       "al": "Nghe câu hỏi",
+       "au": "media/15/sk/ec0221e950.mp3"
+      }
+     ]
+    },
+    {
+     "t": "Phần 4 · Nhìn ảnh, chọn từ",
+     "hsk": "HSK · Đọc phần 1",
+     "k": "Đọc: từ và hình",
+     "go": "Giảng Đường: slide từ vựng",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "机票",
+        "姓名",
+        "高中"
+       ],
+       "ans": 0,
+       "ex": "机票: vé máy bay.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/15/h-jipiao.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "机场",
+        "路",
+        "颐和园"
+       ],
+       "ans": 0,
+       "ex": "机场: sân bay.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/15/h-jichang.webp",
+        "alt": ""
+       }
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "出国",
+        "飞",
+        "出门"
+       ],
+       "ans": 2,
+       "ex": "出门: ra ngoài, rời nhà.",
+       "q": "Chọn từ đúng với ảnh:",
+       "pic": {
+        "img": "media/15/h-chumen.webp",
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "t": "Phần 5 · Chọn từ điền vào chỗ trống",
+     "hsk": "HSK · Đọc phần 2",
+     "k": "Đọc: dùng từ đúng",
+     "go": "Cẩm Nang",
+     "items": [
+      {
+       "type": "mcq",
+       "opts": [
+        "高中",
+        "姓名",
+        "机场"
+       ],
+       "ans": 1,
+       "ex": "请在这儿写上您的姓名。",
+       "zh": "请在这儿写上您的＿＿。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "机票",
+        "出国",
+        "好像"
+       ],
+       "ans": 1,
+       "ex": "他下个月出国学习。",
+       "zh": "他下个月＿＿学习。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "路",
+        "门票",
+        "鸟"
+       ],
+       "ans": 0,
+       "ex": "这条路很长，我们坐车吧。",
+       "zh": "这条＿＿很长，我们坐车吧。"
+      },
+      {
+       "type": "mcq",
+       "opts": [
+        "告诉",
+        "希望",
+        "好像"
+       ],
+       "ans": 2,
+       "ex": "我好像在哪儿见过你。",
+       "zh": "我＿＿在哪儿见过你。"
+      }
+     ]
+    },
+    {
+     "t": "Phần 6 · Nối câu với câu đáp",
+     "hsk": "HSK · Đọc phần 3",
+     "k": "Đọc: hỏi – đáp",
+     "go": "Tàng Thư Các",
+     "items": [
+      {
+       "type": "match",
+       "pairs": [
+        [
+         "你出过国吗？",
+         "出过，去过两次中国。"
+        ],
+        [
+         "我们怎么去颐和园？",
+         "坐四站地铁就到了。"
+        ],
+        [
+         "你看，那是什么鸟？",
+         "不知道，多漂亮啊！"
+        ],
+        [
+         "你几点的飞机？",
+         "下午三点，中午就要去机场。"
+        ]
+       ],
+       "ex": "出过国吗 → 出过; 怎么去 → 坐地铁; 什么鸟 → 不知道; 几点的飞机 → 下午三点."
+      }
+     ]
+    },
+    {
+     "t": "Phần 7 · Viết",
+     "hsk": "HSK · Viết",
+     "k": "Viết câu",
+     "go": "Hàn Mặc Hiên",
+     "note": "Sắp xếp thẻ thành câu; gõ chữ Hán.",
+     "items": [
+      {
+       "type": "order",
+       "tiles": [
+        "再说",
+        "请",
+        "一次"
+       ],
+       "ans": "请再说一次",
+       "ex": "Trật tự đúng: 请再说一次。",
+       "as": "请再说一次。"
+      },
+      {
+       "type": "order",
+       "tiles": [
+        "有三个月",
+        "没回家",
+        "了",
+        "哥哥"
+       ],
+       "ans": "哥哥有三个月没回家了",
+       "ex": "Trật tự đúng: 哥哥有三个月没回家了。",
+       "as": "哥哥有三个月没回家了。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Tôi mua hai vé vào cửa.",
+       "model": "我买了两张门票。",
+       "keys": [
+        [
+         "买"
+        ],
+        [
+         "两张"
+        ],
+        [
+         "门票"
+        ]
+       ],
+       "ex": "Câu mẫu: 我买了两张门票。"
+      },
+      {
+       "type": "picw",
+       "q": "Dịch sang tiếng Trung: Anh ấy bay đến Thượng Hải rồi.",
+       "model": "他飞到上海了。",
+       "keys": [
+        [
+         "飞"
+        ],
+        [
+         "上海"
+        ]
+       ],
+       "ex": "Câu mẫu: 他飞到上海了。"
+      },
+      {
+       "type": "rq",
+       "zh": "你去过哪儿旅游？去过几次？",
+       "model": "我去过上海旅游，去过两次。",
+       "keys": [
+        [
+         "去过"
+        ],
+        [
+         "次"
+        ]
+       ],
+       "ex": "Trả lời theo ý em: 我去过……，去过……次。"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

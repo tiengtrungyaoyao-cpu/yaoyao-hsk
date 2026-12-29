@@ -207,7 +207,7 @@ def slide():
         for w in [w for w in tm if len(V[w][2]) < 26] + rnd.sample(them, len(them)) + list(on):
             if len(co) < 5 and w not in co and not any(loai(nghia(w)) & loai(nghia(x)) for x in co): co.append(w)
         out.append(g['noi_tu'](f'Bài khóa {i} · Nối từ', [((V[w][0] if w in V else cu[w][0]), w) for w in co], tron([g['V_MEAN'][w] for w in co])))
-        fl = list(tm) + (rnd.sample(them, min(len(them), max(0, 6 - len(tm)))) if len(tm) < 6 else []); out += g['flash_slides'](fl, f'Bài khóa {i}', 90 + i)
+        fl = list(tm) + (rnd.sample(them, min(len(them), max(0, 6 - len(tm)))) if len(tm) < 6 else []); out += g['flash_slides'](fl, f'Bài khóa {i}', 90 + i) if len(fl) > 1 else []
         dahoc += tm
         def ch(items):
             r = []
