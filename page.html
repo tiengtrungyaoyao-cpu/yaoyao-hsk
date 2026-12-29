@@ -6,6 +6,7 @@
 <link rel="stylesheet" href="skills.css">
 <link rel="stylesheet" href="play.css">
 <link rel="stylesheet" href="kiemtra.css">
+<link rel="stylesheet" href="tuvung.css">
 <link rel="stylesheet" href="fonts/kai/kai.css">
 <link href="https://fonts.googleapis.com/css2?family=Rokkitt:wght@400;700&family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@500;700&family=Noto+Serif:wght@600;700&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -401,6 +402,7 @@ footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px;display
 <script src="play.js"></script>
 <script src="lib/qrcode.js"></script>
 <script src="kiemtra.js"></script>
+<script src="tuvung.js"></script>
 <script>
 {
 /* ---------- dữ liệu ---------- */
@@ -515,6 +517,7 @@ const home=()=>{const f=finished(),r=rank(),nr=nextRank();
   <a class="card" href="#mai-vien"><span class="lab">Mai Viên</span><span class="big">${f} <small style="font-size:17px;font-weight:500">/ ${ALL} cây mai đã nở</small></span><span>Cảnh giới: <b class="zh">${r[1]}</b> ${r[2]}</span><div class="foot"><small>${f<TOTAL?`Xong ${ALL-f} buổi nữa để đột phá ${nr[2]} ${nr[1]}`:`Đã đột phá ${r[2]}!`}</small></div></a>
   <a class="card" href="#cam-nang"><span class="lab">Cẩm Nang</span><span class="big">${S.star.length} <small style="font-size:17px;font-weight:500">từ đã lưu</small></span><span>Từ vựng, ngữ pháp, flashcard của mọi bài</span><div class="foot"><small>Mở để ôn trước giờ học</small></div></a>
  </div>
+ ${TVMO()?YaoTuVung.the():''}
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap">
  <h2><span class="cal">书架</span>Giá sách</h2>
@@ -685,7 +688,7 @@ const bag=()=>`<section class="band"><div class="wrap">
  <h2><span class="cal">锦囊</span>Cẩm Nang của tôi</h2><p class="lead">Mỗi bài một túi gấm: từ vựng, flashcard, ngữ pháp, kiến thức trọng tâm.</p>
  ${S.star.length?`<div class="gram"><h3 style="font-size:20px;font-family:'Noto Serif',serif;color:var(--ink)">Từ đã lưu</h3><div class="row zh" style="font-size:26px;gap:16px">${S.star.map(h=>`<button type="button" data-say="${esc(h)}" style="min-height:44px">${esc(h)}</button>`).join('')}</div></div>`:''}
  <div class="grp"><b>Tổng hợp cả cuốn</b><span>ôn trước khi kiểm tra</span></div>
- <div class="map thb"><a class="les final" href="#tui-tong-hop"><img src="h/tong-hop.webp" alt="" style="width:52px"><span class="n">Tổng hợp từ vựng</span><span class="st">${allWords().length} từ, có câu mẫu để gõ lại</span></a><a class="les final" href="#tui-ngu-phap"><img src="h/cam-nang.webp" alt="" style="width:52px"><span class="n">Tổng hợp ngữ pháp</span><span class="st">${KEYS.filter(k=>NOTE[k]&&!revOf(k)).reduce((t,k)=>t+NOTE[k].gram.length,0)} điểm ngữ pháp</span></a><a class="les final" href="#tui-mo-rong"><img src="h/mo-rong.webp" alt="" style="width:52px"><span class="n">Túi mở rộng</span><span class="st">Từ vựng theo chủ đề</span></a></div>
+ <div class="map thb"><a class="les final" href="#tui-tong-hop"><img src="h/tong-hop.webp" alt="" style="width:52px"><span class="n">Tổng hợp từ vựng</span><span class="st">${allWords().length} từ, có câu mẫu để gõ lại</span></a><a class="les final" href="#tui-ngu-phap"><img src="h/cam-nang.webp" alt="" style="width:52px"><span class="n">Tổng hợp ngữ pháp</span><span class="st">${KEYS.filter(k=>NOTE[k]&&!revOf(k)).reduce((t,k)=>t+NOTE[k].gram.length,0)} điểm ngữ pháp</span></a><a class="les final" href="#tui-mo-rong"><img src="h/mo-rong.webp" alt="" style="width:52px"><span class="n">Túi mở rộng</span><span class="st">Từ vựng theo chủ đề</span></a>${TVMO()?`<a class="les final" href="#van-tu-cac"><img src="h/tong-hop.webp" alt="" style="width:52px"><span class="n">万词阁 Vạn Từ Các</span><span class="st">Ôn từ mỗi ngày</span></a>`:''}</div>
  <div class="grp"><b>Từng bài</b><span>từ vựng, flashcard, ngữ pháp, trọng tâm</span></div>
  <div class="map">${KEYS.filter(n=>HV(n).includes('cam-nang')).map(n=>{const has=!!NOTE[n];return `<a class="les${has?' doing':''}" href="#bai-${n}-cam-nang"><img src="h/cam-nang.webp" alt="" style="width:52px"><span class="n">${LS(n)}</span><span class="st">${has?`${NOTE[n].vocab.length} từ · ${NOTE[n].gram.length} ngữ pháp`:'Chưa có'}</span></a>`}).join('')}</div>
 </div></section>`;
@@ -724,6 +727,7 @@ const clsBook=code=>{const c=(typeof TV!=='undefined'&&(TV.allCls||TV.classes)||
 /* profiles.books: 'hsk-2' = cô mở thêm; '!hsk-1' = cô khóa (kể cả cuốn của lớp). Cuốn của lớp mở sẵn nếu không bị khóa. */
 const booksOf=(p,cb)=>{const a=Array.isArray(p.books)?p.books:[],off=a.filter(x=>x[0]==='!').map(x=>x.slice(1));return [...new Set([...a.filter(x=>x[0]!=='!'),...(cb?[cb]:[])])].filter(b=>!off.includes(b))};
 const setBook=(st,b,on)=>{const cb=clsBook(st.class_code);let a=(Array.isArray(st.books)?st.books:[]).filter(x=>x!==b&&x!=='!'+b);if(on){if(b!==cb)a.push(b)}else if(b===cb)a.push('!'+b);return a};
+const TVMO=()=>!!window.YaoTuVung&&(!CLOUD||OPENALL());   // cô duyệt mẫu xong thì bỏ điều kiện OPENALL để mở cho học viên
 const canBook=()=>!ME||OPENALL()||booksOf(ME,ME._clsBook).includes(BOOK);
 /* Mở buổi sau khi buổi trước xong ít nhất 3 gian bất kỳ trong nhóm Luyện kỹ năng + Củng cố & kiểm tra (cô chốt 10/12/2026) */
 const NEED=3,PRAC=GROUPS.slice(1).flatMap(g=>g[2]);
@@ -909,8 +913,11 @@ const route=()=>{const h=location.hash.slice(1);let m,sec='';
  if(PZ&&!/-giang-duong$/.test(h)){PZ.destroy();PZ=null}
  /* bài test trên lớp: học viên vào bằng tên + mã lớp, không cần đăng nhập (28/12/2026) */
  if(window.YaoTest){const gv=h==='ket-qua-test';if(YaoTest.match(h)&&(!gv||!CLOUD||AUTH==='in')){document.body.classList.toggle('nowx',!gv);if(cur===h&&document.querySelector('.ytest'))return;if(cur!==h)scrollTo(0,0);cur=h;YaoTest.open(h);return}YaoTest.leave()}
+ const TVC=window.YaoTuVung&&YaoTuVung.match(h);if(!TVC&&window.YaoTuVung)YaoTuVung.leave();
  if(CLOUD&&AUTH!=='in'){app.innerHTML=AUTH==='loading'?`<section class="band"><div class="wrap" style="text-align:center;padding-block:80px"><div class="cal" style="font-size:48px;color:var(--gold)">瑶瑶仙门</div><p>Đang mở cửa tiên môn…</p></div></section>`:loginView()+`<section class="band" style="padding-top:0"><div class="wrap auth">${YCTG.replace('Khu học riêng cho các bé: tranh, trò chơi, nghe và nói','Bé học YCT bấm vào đây, chỉ cần mã lớp')}</div></section>`;return}
  if(ME&&ME.active===false){app.innerHTML=lockedView();return}
+ /* 万词阁 Vạn Từ Các: đang làm mẫu, chỉ tài khoản giáo viên thấy (29/12/2026) */
+ if(TVC&&TVMO()){document.querySelectorAll('.top nav a,.tabbar a').forEach(a=>a.removeAttribute('aria-current'));if(cur===h&&document.querySelector('.vtc'))return;if(cur!==h)scrollTo(0,0);cur=h;YaoTuVung.open(h);return}
  if(h==='giao-vien'&&cur!==h)TV.loaded=false;
  if(m=h.match(/^bai-(p\d|r\d|x\d|kt|\d+)-([a-z-]+)$/)){const n=m[1];if(KEYS.includes(n)&&H[m[2]]){if(cur!==h){tab='vocab';fi=0;flip=false}if(unlocked(n)||(m[2]==='giang-duong'&&canBook())){app.innerHTML=hallPage(n,m[2]);S.last={n,k:m[2]};save()}else app.innerHTML=lockPage(n);sec=BOOK}else app.innerHTML=home()}
  else if(m=h.match(/^bai-(p\d|r\d|x\d|kt|\d+)$/)){const n=m[1];app.innerHTML=KEYS.includes(n)?(unlocked(n)?lesson(n):lockPage(n)):home();sec=BOOK}
@@ -1052,6 +1059,8 @@ if(window.YaoPlay)YaoPlay.init({CONTENT,S:()=>S,save:()=>save(),rerender:()=>rer
  markDone:(n,k,sc)=>{const a=S.done[n]||[];if(a.includes(k)){save();return}const before=status(n);S.done[n]=[...a,k];save();
   if(status(n)==='done'&&before!=='done'){toast(`Chúc mừng! Cây mai ${LS(n)} đã nở rộ.`);burst=120}else toast(`Hoàn thành ${H[k][1]}: ${sc}/100 điểm. Cây mai lớn thêm rồi!`)}});
 if(window.YaoTest)YaoTest.init({sb,app:()=>app,me:()=>ME,staff:()=>STAFF(),toast:t=>toast(t),books:Object.keys(BOOKS_CFG)});
+if(window.YaoTuVung)YaoTuVung.init({sb,app:()=>app,me:()=>ME,staff:()=>STAFF(),muc:()=>BOOKI+1,noi:()=>!!(window.YaoPhatAm&&YaoPhatAm.can()),
+ cap:()=>{if(!ME||OPENALL())return 3;return Math.min(3,Math.max(BOOKI+1,...booksOf(ME,ME._clsBook).map(b=>+((b.match(/^hsk-(\d)$/)||[])[1]||0))))}});
 if(window.YaoGames)YaoGames.init({idx:k=>NUMS.indexOf(String(k)),keys:()=>KEYS,ld:k=>LOIDAI[k]||{},words:k=>wordsOf(k),sb:typeof sb!=='undefined'?sb:null,get ME(){return ME},STAFF:()=>STAFF(),LS:k=>LS(k),CONTENT:CONTENT});
 addEventListener('hashchange',route);route();loadContent().then(()=>route());
 

@@ -278,4 +278,11 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 ## File từ vựng theo chủ đề (29/12/2026, cô yêu cầu)
 - `YAOYAO_HSK1|2|3_Tu_vung_theo_chu_de.xlsx` ở máy cô (`HSK 3.0/HSK1|HSK2|HSK3`): HSK 1 522 từ (cô tự có), HSK 2 426 từ, HSK 3 760 từ; mỗi dòng: chủ đề, chữ Hán, pinyin, từ loại, nghĩa, nguồn (Sách / Sách – tên riêng / Mở rộng), bài, cấp HSK 3.0. HSK 1, 2: 15 chủ đề; HSK 3 thêm 3 chủ đề (16 Nhà cửa & đồ dùng, 17 Thiên nhiên & động vật, 18 Cảm xúc & suy nghĩ).
 - `tools/tu_hsk3.py` đã đối chiếu lại từng trang bảng từ: bổ sung 18 từ ở trang 182 bị sót (终于 周末 自行车 最近 作业…), sửa bài của 节, 了解, 聊天儿.
-- Cô muốn đưa kho từ này lên web để học viên ôn: đã gửi đề xuất thiết kế, CHỜ CÔ DUYỆT trước khi dựng.
+
+## 万词阁 · Vạn Từ Các (cô duyệt thiết kế 29/12/2026) — ĐANG LÀM MẪU chủ đề 08 Ăn uống
+- Cô chốt: tên 万词阁; KHÔNG tính vào 3 gian mở bài; cả ba cấp dùng chung 18 chủ đề; làm mẫu Ăn uống (HSK 1–3) cho cô thử rồi mới làm hết.
+- `tuvung.js` + `tuvung.css` (YaoTuVung), chỉ có ở web HSK. Địa chỉ `#van-tu-cac`, `#van-tu-cac-cd-08`, `#van-tu-cac-bai-1-5`, `#van-tu-cac-lop` (bảng theo dõi lớp, giáo viên). Lối vào: trang chủ + Cẩm Nang. **Hiện chỉ tài khoản giáo viên thấy** (`TVMO` trong page.html); cô duyệt mẫu xong thì bỏ điều kiện `OPENALL()` để mở cho học viên.
+- Một lượt 10 từ: thẻ từ mới → chọn nghĩa → nghe chọn chữ → gõ hoặc nói. Sai thì hỏi lại trong lượt và mai ôn lại; đúng thì hẹn 1, 3, 7, 14, 30 ngày; đúng 3 lần đúng hẹn = Đã thuộc. Nói chưa khớp thì KHÔNG tính sai. Học viên đặt câu, cô xem ở bảng lớp.
+- Tiến độ: `progress_book` với `book='tu-vung'` (không cần chạy SQL mới).
+- Dữ liệu: `tools/tu-vung/hsk1|2|3.json` (chép từ 3 file Excel của cô), câu ví dụ `tools/tu-vung/vd-NN.json` (`{"từ":["câu","nghĩa"]}`, đủ mọi từ của chủ đề) → `python3 tools/tu_vung.py` ghi `content/tu-vung/tu.json`, âm, `phat-am.json`. Chủ đề có tệp vd-NN thì tự mở trên web.
+- Khi làm hết: phải xếp lại từ HSK 1, 2 thuộc chủ đề 16, 17, 18 (sửa `cd` trong hsk1.json, hsk2.json; sửa luôn 2 file Excel của cô nếu cô muốn).

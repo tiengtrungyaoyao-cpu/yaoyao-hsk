@@ -1,0 +1,310 @@
+{
+"包子": [
+"我早上吃了两个包子。",
+"Buổi sáng tôi ăn hai cái bánh bao."
+],
+"杯": [
+"请给我一杯水。",
+"Cho tôi một cốc nước."
+],
+"杯子": [
+"桌子上有一个杯子。",
+"Trên bàn có một cái cốc."
+],
+"菜": [
+"妈妈做的菜非常好吃。",
+"Món mẹ nấu rất ngon."
+],
+"茶": [
+"您喜欢喝茶吗？",
+"Ông/bà có thích uống trà không ạ?"
+],
+"吃": [
+"你想吃什么？",
+"Bạn muốn ăn gì?"
+],
+"饭": [
+"我们去吃饭吧。",
+"Chúng ta đi ăn cơm đi."
+],
+"好吃": [
+"这些饺子真好吃！",
+"Chỗ sủi cảo này ngon thật!"
+],
+"喝": [
+"你想喝什么？",
+"Bạn muốn uống gì?"
+],
+"鸡蛋": [
+"请给我一个鸡蛋。",
+"Cho tôi một quả trứng gà."
+],
+"饺子": [
+"你会做饺子吗？",
+"Bạn biết làm sủi cảo không?"
+],
+"米饭": [
+"我想吃米饭。",
+"Tôi muốn ăn cơm."
+],
+"面包": [
+"我买了两个面包。",
+"Tôi đã mua hai cái bánh mì."
+],
+"面条儿": [
+"我会做面条儿。",
+"Tôi biết nấu mì."
+],
+"牛奶": [
+"你去超市买牛奶吗？",
+"Bạn đi siêu thị mua sữa à?"
+],
+"苹果": [
+"我想买两斤苹果。",
+"Tôi muốn mua một cân táo (hai cân Trung Quốc)."
+],
+"水": [
+"我想喝水。",
+"Tôi muốn uống nước."
+],
+"水果": [
+"你喜欢吃什么水果？",
+"Bạn thích ăn hoa quả gì?"
+],
+"晚饭": [
+"星期天我们去哪儿吃晚饭？",
+"Chủ nhật chúng ta đi đâu ăn tối?"
+],
+"午饭": [
+"午饭你想吃什么？",
+"Bữa trưa bạn muốn ăn gì?"
+],
+"早饭": [
+"你吃早饭了吗？",
+"Bạn ăn sáng chưa?"
+],
+"肉": [
+"我喜欢吃肉。",
+"Tôi thích ăn thịt."
+],
+"鱼": [
+"哥哥非常喜欢吃鱼。",
+"Anh trai rất thích ăn cá."
+],
+"咖啡": [
+"我不喜欢喝咖啡。",
+"Tôi không thích uống cà phê."
+],
+"奶茶": [
+"这个奶茶真好喝！",
+"Trà sữa này ngon thật!"
+],
+"红茶": [
+"妈妈喜欢喝红茶。",
+"Mẹ thích uống hồng trà."
+],
+"绿茶": [
+"我想喝一杯绿茶。",
+"Tôi muốn uống một cốc trà xanh."
+],
+"饭馆": [
+"明天我们要去饭馆吃饭。",
+"Ngày mai chúng tôi sẽ đi quán ăn."
+],
+"香蕉": [
+"香蕉多少钱一斤？",
+"Chuối bao nhiêu tiền một cân?"
+],
+"西瓜": [
+"今天很热，我们买个西瓜吧。",
+"Hôm nay nóng, chúng ta mua quả dưa hấu đi."
+],
+"鸡肉": [
+"你喜欢吃鸡肉吗？",
+"Bạn có thích ăn thịt gà không?"
+],
+"牛肉": [
+"这儿的牛肉真好吃！",
+"Thịt bò ở đây ngon thật!"
+],
+"果汁": [
+"请给我一杯果汁。",
+"Cho tôi một cốc nước ép trái cây."
+],
+"啤酒": [
+"爸爸喜欢喝啤酒。",
+"Bố thích uống bia."
+],
+"筷子": [
+"你会用筷子吗？",
+"Bạn biết dùng đũa không?"
+],
+"饿": [
+"我饿了，我们去吃饭吧。",
+"Tôi đói rồi, chúng ta đi ăn đi."
+],
+"蛋糕": [
+"我喜欢吃蛋糕。",
+"Tôi thích ăn bánh kem."
+],
+"点": [
+"我们点两个菜吧。",
+"Chúng ta gọi hai món đi."
+],
+"北京烤鸭": [
+"她请我们吃了北京烤鸭。",
+"Cô ấy mời chúng tôi ăn vịt quay Bắc Kinh."
+],
+"饱": [
+"我吃饱了，谢谢！",
+"Tôi ăn no rồi, cảm ơn!"
+],
+"冰激凌": [
+"我们去买冰激凌吧。",
+"Chúng ta đi mua kem đi."
+],
+"菜单": [
+"请给我看一下菜单。",
+"Cho tôi xem thực đơn một chút."
+],
+"豆腐": [
+"你会做豆腐吗？",
+"Bạn biết nấu đậu phụ không?"
+],
+"火锅": [
+"天冷的时候，我们喜欢吃火锅。",
+"Khi trời lạnh, chúng tôi thích ăn lẩu."
+],
+"渴": [
+"我很渴，想喝水。",
+"Tôi rất khát, muốn uống nước."
+],
+"辣": [
+"这个菜太辣了！",
+"Món này cay quá!"
+],
+"葡萄": [
+"这些葡萄很好吃。",
+"Chỗ nho này rất ngon."
+],
+"酸": [
+"这个苹果有点儿酸。",
+"Quả táo này hơi chua."
+],
+"汤": [
+"妈妈做的汤真好喝！",
+"Canh mẹ nấu ngon thật!"
+],
+"糖": [
+"我喝咖啡不要糖。",
+"Tôi uống cà phê không cho đường."
+],
+"甜": [
+"这个西瓜很甜。",
+"Quả dưa hấu này rất ngọt."
+],
+"盐": [
+"这个菜盐太多了。",
+"Món này nhiều muối quá."
+],
+"羊肉": [
+"我没吃过羊肉。",
+"Tôi chưa từng ăn thịt cừu."
+],
+"冰": [
+"我要一杯冰咖啡。",
+"Tôi lấy một cốc cà phê đá."
+],
+"尝": [
+"你尝一下我做的菜。",
+"Bạn nếm thử món tôi nấu đi."
+],
+"方便面": [
+"他晚上常常吃方便面。",
+"Buổi tối anh ấy thường ăn mì ăn liền."
+],
+"鸡": [
+"奶奶家有很多鸡。",
+"Nhà bà nội có nhiều gà."
+],
+"酒": [
+"开车的时候不能喝酒。",
+"Khi lái xe không được uống rượu."
+],
+"矿泉水": [
+"我去买一瓶矿泉水。",
+"Tôi đi mua một chai nước khoáng."
+],
+"盘子": [
+"这个盘子是新买的。",
+"Cái đĩa này mới mua."
+],
+"勺子": [
+"我用勺子喝汤。",
+"Tôi dùng thìa ăn canh."
+],
+"外卖": [
+"今天不想做饭，我们点外卖吧。",
+"Hôm nay không muốn nấu cơm, chúng ta gọi đồ ăn đi."
+],
+"新鲜": [
+"这家超市的水果很新鲜。",
+"Hoa quả ở siêu thị này rất tươi."
+],
+"饮料": [
+"你想喝什么饮料？",
+"Bạn muốn uống đồ uống gì?"
+],
+"白菜": [
+"我买了一些白菜和鸡蛋。",
+"Tôi mua một ít cải thảo và trứng gà."
+],
+"饼干": [
+"桌子上有一些饼干。",
+"Trên bàn có một ít bánh quy."
+],
+"餐厅": [
+"这家餐厅的菜很好吃。",
+"Món ăn ở nhà hàng này rất ngon."
+],
+"叉子": [
+"请给我一个叉子。",
+"Cho tôi một cái nĩa."
+],
+"烤鸭": [
+"你吃过烤鸭吗？",
+"Bạn đã từng ăn vịt quay chưa?"
+],
+"苦": [
+"这杯咖啡太苦了。",
+"Cốc cà phê này đắng quá."
+],
+"零食": [
+"少吃零食，多吃水果。",
+"Ăn ít đồ vặt, ăn nhiều hoa quả."
+],
+"瓶子": [
+"这个瓶子里有水。",
+"Trong cái chai này có nước."
+],
+"巧克力": [
+"她送我一盒巧克力。",
+"Cô ấy tặng tôi một hộp sô-cô-la."
+],
+"土豆": [
+"我最喜欢吃土豆。",
+"Tôi thích ăn khoai tây nhất."
+],
+"味道": [
+"这个菜的味道真不错。",
+"Mùi vị món này thật không tệ."
+],
+"西红柿": [
+"我会做西红柿鸡蛋面。",
+"Tôi biết nấu mì cà chua trứng."
+],
+"咸": [
+"这个汤有点儿咸。",
+"Canh này hơi mặn."
+]
+}
