@@ -1,0 +1,176 @@
+{
+ "3": {
+  "zh": "学习用品",
+  "vi": "Đồ dùng học tập",
+  "w": [
+   {
+    "zh": "橡皮",
+    "py": "xiàngpí",
+    "vi": "cục tẩy",
+    "img": "mr-xiangpi",
+    "au": "mr/f9982a5bff.mp3",
+    "cau": {
+     "zh": "我的橡皮呢？",
+     "py": "Wǒ de xiàngpí ne?",
+     "vi": "Cục tẩy của mình đâu?",
+     "au": "mr/58842610de.mp3"
+    }
+   },
+   {
+    "zh": "尺子",
+    "py": "chǐzi",
+    "vi": "cái thước",
+    "img": "mr-chizi",
+    "au": "mr/0fe97bf076.mp3",
+    "cau": {
+     "zh": "尺子在书包里面。",
+     "py": "Chǐzi zài shūbāo lǐmiàn.",
+     "vi": "Cái thước ở trong cặp sách.",
+     "au": "mr/6cdbe0ad4c.mp3"
+    }
+   },
+   {
+    "zh": "本子",
+    "py": "běnzi",
+    "vi": "quyển vở",
+    "img": "mr-benzi",
+    "au": "mr/fb94574161.mp3",
+    "cau": {
+     "zh": "本子在桌子上边。",
+     "py": "Běnzi zài zhuōzi shàngbian.",
+     "vi": "Quyển vở ở trên bàn.",
+     "au": "mr/0d71cafdec.mp3"
+    }
+   },
+   {
+    "zh": "彩笔",
+    "py": "cǎibǐ",
+    "vi": "bút màu",
+    "img": "mr-caibi",
+    "au": "mr/32e740c9ff.mp3",
+    "cau": {
+     "zh": "彩笔在哪儿？",
+     "py": "Cǎibǐ zài nǎr?",
+     "vi": "Bút màu ở đâu?",
+     "au": "mr/d0ea390f98.mp3"
+    }
+   }
+  ]
+ },
+ "4": {
+  "zh": "颜色",
+  "vi": "Màu sắc",
+  "w": [
+   {
+    "zh": "粉色",
+    "py": "fěnsè",
+    "vi": "màu hồng",
+    "img": "mr-fense",
+    "au": "mr/d7a3389b9f.mp3",
+    "cau": {
+     "zh": "我喜欢粉色。",
+     "py": "Wǒ xǐhuan fěnsè.",
+     "vi": "Mình thích màu hồng.",
+     "au": "mr/b0d4cf4b13.mp3"
+    }
+   },
+   {
+    "zh": "紫色",
+    "py": "zǐsè",
+    "vi": "màu tím",
+    "img": "mr-zise",
+    "au": "mr/9af1dd6bcd.mp3",
+    "cau": {
+     "zh": "紫色很漂亮。",
+     "py": "Zǐsè hěn piàoliang.",
+     "vi": "Màu tím rất đẹp.",
+     "au": "mr/c4a861909a.mp3"
+    }
+   },
+   {
+    "zh": "橙色",
+    "py": "chéngsè",
+    "vi": "màu cam",
+    "img": "mr-chengse",
+    "au": "mr/9afc762e9a.mp3",
+    "cau": {
+     "zh": "这个书包是橙色的。",
+     "py": "Zhège shūbāo shì chéngsè de.",
+     "vi": "Cái cặp sách này màu cam.",
+     "au": "mr/33a7f78ed3.mp3"
+    }
+   },
+   {
+    "zh": "灰色",
+    "py": "huīsè",
+    "vi": "màu xám",
+    "img": "mr-huise",
+    "au": "mr/7c7bfeb022.mp3",
+    "cau": {
+     "zh": "小猫是灰色的。",
+     "py": "Xiǎo māo shì huīsè de.",
+     "vi": "Mèo con màu xám.",
+     "au": "mr/0eb20d4a32.mp3"
+    }
+   }
+  ]
+ },
+ "5": {
+  "zh": "工作",
+  "vi": "Nghề nghiệp",
+  "w": [
+   {
+    "zh": "警察",
+    "py": "jǐngchá",
+    "vi": "cảnh sát",
+    "img": "mr-jingcha",
+    "au": "mr/13df6012b1.mp3",
+    "cau": {
+     "zh": "我爸爸是警察。",
+     "py": "Wǒ bàba shì jǐngchá.",
+     "vi": "Bố mình là cảnh sát.",
+     "au": "mr/fd15c380cc.mp3"
+    }
+   },
+   {
+    "zh": "护士",
+    "py": "hùshi",
+    "vi": "y tá",
+    "img": "mr-hushi",
+    "au": "mr/b5d3f6f501.mp3",
+    "cau": {
+     "zh": "我妈妈是护士。",
+     "py": "Wǒ māma shì hùshi.",
+     "vi": "Mẹ mình là y tá.",
+     "au": "mr/e2429b3878.mp3"
+    }
+   },
+   {
+    "zh": "司机",
+    "py": "sījī",
+    "vi": "tài xế",
+    "img": "mr-siji",
+    "au": "mr/c6b0ac97ca.mp3",
+    "cau": {
+     "zh": "他是司机。",
+     "py": "Tā shì sījī.",
+     "vi": "Chú ấy là tài xế.",
+     "au": "mr/e434981484.mp3"
+    }
+   },
+   {
+    "zh": "消防员",
+    "py": "xiāofángyuán",
+    "vi": "lính cứu hỏa",
+    "img": "mr-xiaofangyuan",
+    "au": "mr/1f706ee572.mp3",
+    "cau": {
+     "zh": "哥哥是消防员。",
+     "py": "Gēge shì xiāofángyuán.",
+     "vi": "Anh là lính cứu hỏa.",
+     "au": "mr/8931d4b86f.mp3"
+    }
+   }
+  ]
+ }
+}

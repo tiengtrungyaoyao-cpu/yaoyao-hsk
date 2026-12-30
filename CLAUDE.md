@@ -309,3 +309,10 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 ## Tiến độ lớp (cô duyệt 29/12/2026, cả hai web giống nhau)
 - Trang giáo viên, ngay trên “Học viên”: `tienDoHTML` (mỗi em: đang ở bài/gian nào, buổi đạt đủ 3 gian, buổi xong trọn, học gần nhất; ≥7 ngày tô đỏ), bấm tên mở `tdChiTiet` (từng buổi × từng gian, điểm cao nhất). Lấy từ tiến độ đã lưu (`done`, `last`, `sk`, `updated_at`) và bài nộp, KHÔNG cần SQL mới. Điểm Du Nghệ và Luyện tổng hợp không lưu lên máy chủ nên Du Nghệ chỉ có ✓.
 - **Cô bỏ khung đặt “Hạn nộp BTVN” ở trang giáo viên (29/12/2026)**: không hiện lại. Bảng `deadlines` và hạn đã đặt trước đó vẫn còn.
+
+## Game YCT · nuôi linh thú, khám phá đảo (30/12/2026, nhánh `yct-game`, CHỜ CÔ DUYỆT mới gộp vào main)
+- Cô chốt: cốt truyện nuôi linh thú + đảo; nghỉ sau khoảng **30 phút** (đếm 1–20 rồi chơi tiếp); con vật chọn loại quen thuộc (mèo, chó, thỏ, gà); làm trọn YCT 1, 2 rồi làm YCT 3, 4 theo cùng khuôn. Sai không trừ sao, không xếp hạng từng bé.
+- `yct-game.js` + `yct-game.css` (nạp trước yct.js; yct.js gọi `YctGame(A)` → `GM`). Bài nào cũng tự có 5 chặng, KHÔNG cần soạn thêm: c1 Nhặt thẻ (từ mới của bài, 8 thẻ/lượt), c2 Luyện phép (2 trò bất kỳ trong `games`), c3 Vẽ bùa (`viet`), c4 Gọi thú (4 câu `theo`), c5 Cứu bạn (8 câu từ `thi`). Sao lưu `S.st['N:c1'…'N:mat']`, linh thú ở `S.g`. Chặng mở lần lượt; tài khoản cô mở hết. Các gian cũ vẫn ở dưới, giữ nguyên.
+- Đảo bí mật = từ mở rộng `content/yct-N/mo-rong.json` (`tools/yct_mo_rong.py`): YCT 1 Bài 4, 7, 8, 11; YCT 2 Bài 3, 4, 5. Danh sách đã gửi cô 30/12, cô chỉ sửa phần động vật.
+- Hình `g/yct/`: đang là hình TẠM. Cô gửi 14 ảnh (danh sách `SHEET` trong `tools/yct_game_anh.py`) → `python3 tools/yct_game_anh.py cat <thư mục>`; nền 11–13 (`nen-1`, `nen-2`, `nen-nha`) có ảnh rồi thì gắn vào `.bien`, `.nhat` (lớp `.anh`) trong yct-game.css/js.
+- Biệt danh + rồng của lớp: `supabase/11-yct-biet-danh.sql` CÔ PHẢI CHẠY 1 LẦN; chưa chạy thì web vẫn chơi được, sao lưu trên máy. Cô thêm tên ở bảng lớp → "Các bé trong lớp".

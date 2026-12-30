@@ -62,9 +62,9 @@ for f in glob.glob(dist+'/content/*/*.json'):
     if 'media/' in t: open(f,'w',encoding='utf-8').write(json.dumps(thay(json.loads(t),b),ensure_ascii=False,separators=(',',':')))
 print('gộp',sum(len(x) for x in DOI.values()),'tệp trùng')
 # khu YCT Thiếu nhi (trang riêng yct.html)
-for f in ['yct.css','yct.js']: shutil.copy(os.path.join(root,f),dist)
+for f in ['yct.css','yct.js','yct-game.js','yct-game.css']: shutil.copy(os.path.join(root,f),dist)
 y=open(os.path.join(root,'yct.html'),encoding='utf-8').read().replace('__BUILD__',build)
-for f in ['yct.css','yct.js','phatam.js']: y=y.replace('"'+f+'"','"'+f+'?v='+(ref or 'x')+stamp.strftime('%m%d%H%M')+'"')
+for f in ['yct.css','yct.js','yct-game.js','yct-game.css','phatam.js']: y=y.replace('"'+f+'"','"'+f+'?v='+(ref or 'x')+stamp.strftime('%m%d%H%M')+'"')
 open(os.path.join(dist,'yct.html'),'w',encoding='utf-8').write(y)
 # tiêu đề cache cho Cloudflare Pages
 open(os.path.join(dist,'_headers'),'w').write('''/lib/phatam/*

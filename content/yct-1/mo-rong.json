@@ -1,0 +1,234 @@
+{
+ "4": {
+  "zh": "家人",
+  "vi": "Gia đình",
+  "w": [
+   {
+    "zh": "外公",
+    "py": "wàigōng",
+    "vi": "ông ngoại",
+    "img": "mr-waigong",
+    "au": "mr/c3db88547d.mp3",
+    "cau": {
+     "zh": "我有外公。",
+     "py": "Wǒ yǒu wàigōng.",
+     "vi": "Mình có ông ngoại.",
+     "au": "mr/91566bb0f8.mp3"
+    }
+   },
+   {
+    "zh": "外婆",
+    "py": "wàipó",
+    "vi": "bà ngoại",
+    "img": "mr-waipo",
+    "au": "mr/b87185a504.mp3",
+    "cau": {
+     "zh": "她是我外婆。",
+     "py": "Tā shì wǒ wàipó.",
+     "vi": "Bà ấy là bà ngoại mình.",
+     "au": "mr/81f7a36ba7.mp3"
+    }
+   },
+   {
+    "zh": "叔叔",
+    "py": "shūshu",
+    "vi": "chú",
+    "img": "mr-shushu",
+    "au": "mr/749420b46e.mp3",
+    "cau": {
+     "zh": "我有两个叔叔。",
+     "py": "Wǒ yǒu liǎng ge shūshu.",
+     "vi": "Mình có hai chú.",
+     "au": "mr/1c0853ce57.mp3"
+    }
+   },
+   {
+    "zh": "阿姨",
+    "py": "āyí",
+    "vi": "cô, dì",
+    "img": "mr-ayi",
+    "au": "mr/20463eb776.mp3",
+    "cau": {
+     "zh": "阿姨，你好！",
+     "py": "Āyí, nǐ hǎo!",
+     "vi": "Cháu chào cô ạ!",
+     "au": "mr/3e69cfc5fb.mp3"
+    }
+   }
+  ]
+ },
+ "7": {
+  "zh": "动物",
+  "vi": "Con vật quen thuộc",
+  "w": [
+   {
+    "zh": "鸭子",
+    "py": "yāzi",
+    "vi": "con vịt",
+    "img": "mr-yazi",
+    "au": "mr/894902ff13.mp3",
+    "cau": {
+     "zh": "这是鸭子。",
+     "py": "Zhè shì yāzi.",
+     "vi": "Đây là con vịt.",
+     "au": "mr/6d3f01ef3c.mp3"
+    }
+   },
+   {
+    "zh": "青蛙",
+    "py": "qīngwā",
+    "vi": "con ếch",
+    "img": "mr-qingwa",
+    "au": "mr/3b3fbe4583.mp3",
+    "cau": {
+     "zh": "那是青蛙。",
+     "py": "Nà shì qīngwā.",
+     "vi": "Kia là con ếch.",
+     "au": "mr/5a51f9127f.mp3"
+    }
+   },
+   {
+    "zh": "蝴蝶",
+    "py": "húdié",
+    "vi": "con bướm",
+    "img": "mr-hudie",
+    "au": "mr/5513d7d034.mp3",
+    "cau": {
+     "zh": "你看，蝴蝶！",
+     "py": "Nǐ kàn, húdié!",
+     "vi": "Bạn nhìn kìa, con bướm!",
+     "au": "mr/705d33fbd2.mp3"
+    }
+   },
+   {
+    "zh": "蜜蜂",
+    "py": "mìfēng",
+    "vi": "con ong",
+    "img": "mr-mifeng",
+    "au": "mr/55dad98bab.mp3",
+    "cau": {
+     "zh": "蜜蜂很小。",
+     "py": "Mìfēng hěn xiǎo.",
+     "vi": "Con ong rất nhỏ.",
+     "au": "mr/5b0b7f497a.mp3"
+    }
+   }
+  ]
+ },
+ "8": {
+  "zh": "地方",
+  "vi": "Nơi chốn",
+  "w": [
+   {
+    "zh": "超市",
+    "py": "chāoshì",
+    "vi": "siêu thị",
+    "img": "mr-chaoshi",
+    "au": "mr/2f76d6547a.mp3",
+    "cau": {
+     "zh": "妈妈去超市。",
+     "py": "Māma qù chāoshì.",
+     "vi": "Mẹ đi siêu thị.",
+     "au": "mr/41a4d1d530.mp3"
+    }
+   },
+   {
+    "zh": "动物园",
+    "py": "dòngwùyuán",
+    "vi": "vườn thú",
+    "img": "mr-dongwuyuan",
+    "au": "mr/f83313cbd2.mp3",
+    "cau": {
+     "zh": "我们去动物园。",
+     "py": "Wǒmen qù dòngwùyuán.",
+     "vi": "Chúng mình đi vườn thú.",
+     "au": "mr/e35b9e0105.mp3"
+    }
+   },
+   {
+    "zh": "图书馆",
+    "py": "túshūguǎn",
+    "vi": "thư viện",
+    "img": "mr-tushuguan",
+    "au": "mr/d0672f290c.mp3",
+    "cau": {
+     "zh": "哥哥在图书馆。",
+     "py": "Gēge zài túshūguǎn.",
+     "vi": "Anh ở thư viện.",
+     "au": "mr/de8c760108.mp3"
+    }
+   },
+   {
+    "zh": "电影院",
+    "py": "diànyǐngyuàn",
+    "vi": "rạp chiếu phim",
+    "img": "mr-dianyingyuan",
+    "au": "mr/b016ba8779.mp3",
+    "cau": {
+     "zh": "你去电影院吗？",
+     "py": "Nǐ qù diànyǐngyuàn ma?",
+     "vi": "Bạn đi rạp chiếu phim không?",
+     "au": "mr/f818b86e08.mp3"
+    }
+   }
+  ]
+ },
+ "11": {
+  "zh": "好吃的",
+  "vi": "Món ăn",
+  "w": [
+   {
+    "zh": "面包",
+    "py": "miànbāo",
+    "vi": "bánh mì",
+    "img": "mr-mianbao",
+    "au": "mr/3fd74c7f79.mp3",
+    "cau": {
+     "zh": "我吃面包。",
+     "py": "Wǒ chī miànbāo.",
+     "vi": "Mình ăn bánh mì.",
+     "au": "mr/e822bd5c20.mp3"
+    }
+   },
+   {
+    "zh": "鸡蛋",
+    "py": "jīdàn",
+    "vi": "trứng gà",
+    "img": "mr-jidan",
+    "au": "mr/c6d0feff01.mp3",
+    "cau": {
+     "zh": "你吃鸡蛋吗？",
+     "py": "Nǐ chī jīdàn ma?",
+     "vi": "Bạn ăn trứng gà không?",
+     "au": "mr/056bbf1e8c.mp3"
+    }
+   },
+   {
+    "zh": "饼干",
+    "py": "bǐnggān",
+    "vi": "bánh quy",
+    "img": "mr-binggan",
+    "au": "mr/21bb157036.mp3",
+    "cau": {
+     "zh": "我爱吃饼干。",
+     "py": "Wǒ ài chī bǐnggān.",
+     "vi": "Mình thích ăn bánh quy.",
+     "au": "mr/c36573df09.mp3"
+    }
+   },
+   {
+    "zh": "糖",
+    "py": "táng",
+    "vi": "kẹo",
+    "img": "mr-tang",
+    "au": "mr/d46e893043.mp3",
+    "cau": {
+     "zh": "我喜欢吃糖。",
+     "py": "Wǒ xǐhuan chī táng.",
+     "vi": "Mình thích ăn kẹo.",
+     "au": "mr/8c315cf215.mp3"
+    }
+   }
+  ]
+ }
+}
