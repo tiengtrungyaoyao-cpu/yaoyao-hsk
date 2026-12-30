@@ -58,7 +58,11 @@ def cat(d):
         T = SHEET[int(t)]; im = Image.open(f)
         if len(T) == 1: luu(im.convert('RGB'), T[0], 1800)
         else:
-            for x, p in zip(T, tach(xoa_nen(im), len(T))): luu(p, x)
+            for x, p in zip(T, tach(xoa_nen(im), len(T))):
+                if x.startswith('long-'):  # khoảng trống giữa các song lồng cũng trong suốt
+                    import numpy as np
+                    a = np.array(p); a[(a[..., :3].min(-1) > 236), 3] = 0; p = Image.fromarray(a)
+                luu(p, x)
         THAT.extend(x for x in T if x not in THAT); print(t, T)
     json.dump(THAT, open(TJ, 'w'), ensure_ascii=False)
 E_ = {'trung-1': 'egg', 'trung-2': 'hatching-chick', 'bua': 'scroll', 'dao-bi-mat': 'desert-island@50,60,90 ; cloud@28,30,44 ; cloud@74,36,40',
