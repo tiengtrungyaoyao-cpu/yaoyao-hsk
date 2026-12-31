@@ -1,0 +1,304 @@
+{
+ "book": "hsk-1",
+ "test": 3,
+ "title": "Bài test 3 · Bài 11–15",
+ "tu": 11,
+ "den": 15,
+ "minutes": 25,
+ "mc": [
+  {
+   "k": "nghe",
+   "q": "Thời tiết thế nào?",
+   "opts": [
+    "Có tuyết, rất lạnh",
+    "Có mưa, rất lạnh",
+    "Có mưa, không lạnh",
+    "Rất nóng"
+   ],
+   "ex": "下雪了: tuyết rơi rồi; 太冷了: lạnh quá.",
+   "au": "media/test/8f03533a6a.mp3",
+   "loi": [
+    [
+     "",
+     "外边下雪了，太冷了！"
+    ]
+   ],
+   "id": "m1",
+   "ans": 0
+  },
+  {
+   "k": "nghe",
+   "q": "Người nam muốn uống gì?",
+   "opts": [
+    "Một cốc trà",
+    "Một cốc nước nóng",
+    "Một cốc sữa",
+    "Hai cốc trà"
+   ],
+   "ex": "一杯茶 = một cốc trà.",
+   "au": "media/test/d68b6d6b826.mp3",
+   "loi": [
+    [
+     "Nữ",
+     "先生，您喝什么？"
+    ],
+    [
+     "Nam",
+     "请给我一杯茶。"
+    ]
+   ],
+   "id": "m2",
+   "ans": 0
+  },
+  {
+   "k": "hinh",
+   "q": "Nhìn hình, chọn từ đúng.",
+   "img": "media/15/h-feiji.webp",
+   "opts": [
+    "飞机",
+    "火车",
+    "出租车",
+    "手机"
+   ],
+   "ex": "飞机 fēijī: máy bay",
+   "id": "m3",
+   "ans": 0
+  },
+  {
+   "k": "hinh",
+   "q": "Nhìn hình, chọn từ đúng.",
+   "img": "media/11/h-shuijiao.webp",
+   "opts": [
+    "睡觉",
+    "起床",
+    "开车",
+    "上课"
+   ],
+   "ex": "睡觉 shuìjiào: ngủ",
+   "id": "m4",
+   "ans": 0
+  },
+  {
+   "k": "py",
+   "q": "Chọn phiên âm đúng.",
+   "zh": "觉得",
+   "opts": [
+    "juéde",
+    "jiàode",
+    "quéde",
+    "juédé"
+   ],
+   "ex": "觉得 juéde: cảm thấy",
+   "id": "m5",
+   "ans": 0
+  },
+  {
+   "k": "dien",
+   "q": "Chọn từ điền vào chỗ trống.",
+   "zh": "他___看电视呢。",
+   "opts": [
+    "正在",
+    "可以",
+    "觉得",
+    "太"
+   ],
+   "ex": "正在 + V + 呢: đang làm gì",
+   "id": "m6",
+   "ans": 0
+  },
+  {
+   "k": "dien",
+   "q": "Chọn từ điền vào chỗ trống.",
+   "zh": "我昨天买___两本书。",
+   "opts": [
+    "了",
+    "吗",
+    "的",
+    "呢"
+   ],
+   "ex": "V + 了 + số lượng + N",
+   "id": "m7",
+   "ans": 0
+  },
+  {
+   "k": "vitri",
+   "q": "Đặt “都” vào chỗ nào thì đúng?",
+   "zh": "我们A是B中国C人D。",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 0,
+   "giu": 1,
+   "ex": "都 đứng trước động từ: 我们都是中国人。",
+   "id": "m8"
+  },
+  {
+   "k": "dap",
+   "q": "Chọn câu đáp phù hợp.",
+   "zh": "我可以坐这儿吗？",
+   "opts": [
+    "可以，请坐。",
+    "我坐火车去。",
+    "他在这儿。",
+    "我会坐。"
+   ],
+   "ex": "可以……吗？ hỏi xin phép.",
+   "id": "m9",
+   "ans": 0
+  },
+  {
+   "k": "doc",
+   "q": "Đọc đoạn văn, chọn câu đúng với nội dung.",
+   "zh": "去年我和男朋友去北京玩了三天。我们坐飞机去，坐了三个小时。我觉得北京很大，也很好玩儿。",
+   "opts": [
+    "他们坐飞机去北京。",
+    "他们今年去北京。",
+    "他们在北京玩了三个小时。",
+    "她觉得北京不好玩儿。"
+   ],
+   "ex": "我们坐飞机去。",
+   "id": "m10",
+   "ans": 0
+  }
+ ],
+ "tl": [
+  {
+   "k": "nghe",
+   "q": "Nghe rồi gõ lại câu bằng chữ Hán.",
+   "acc": [
+    "你什么时候起床？"
+   ],
+   "au": "media/test/35be651fe8.mp3",
+   "loi": [
+    [
+     "",
+     "你什么时候起床？"
+    ]
+   ],
+   "id": "t1"
+  },
+  {
+   "k": "nghe",
+   "q": "Nghe rồi gõ lại câu bằng chữ Hán.",
+   "acc": [
+    "请给我打电话。"
+   ],
+   "au": "media/test/a7ffb4f7f9.mp3",
+   "loi": [
+    [
+     "",
+     "请给我打电话。"
+    ]
+   ],
+   "id": "t2"
+  },
+  {
+   "k": "py",
+   "q": "Đọc phiên âm, gõ câu bằng chữ Hán.",
+   "zh": "Tiānqì tài lěng le!",
+   "acc": [
+    "天气太冷了！"
+   ],
+   "id": "t3"
+  },
+  {
+   "k": "py",
+   "q": "Đọc phiên âm, gõ câu bằng chữ Hán.",
+   "zh": "Wǒ yào qù jīchǎng jiē péngyou.",
+   "acc": [
+    "我要去机场接朋友。"
+   ],
+   "id": "t4"
+  },
+  {
+   "k": "xep",
+   "q": "Sắp xếp các từ thành câu đúng rồi gõ lại cả câu.",
+   "zh": "看 / 昨天 / 我 / 电影 / 了 / 一个",
+   "acc": [
+    "我昨天看了一个电影。",
+    "昨天我看了一个电影。"
+   ],
+   "id": "t5"
+  },
+  {
+   "k": "sua",
+   "q": "Câu này sai. Em gõ lại câu đúng.",
+   "zh": "你去不去吗？",
+   "acc": [
+    "你去不去？",
+    "你去吗？"
+   ],
+   "ex": "Câu hỏi V不V không thêm 吗.",
+   "id": "t6"
+  },
+  {
+   "k": "dich",
+   "q": "Dịch sang tiếng Trung.",
+   "vi": "Tôi bị ốm rồi, tôi muốn đi khám bệnh.",
+   "acc": [
+    "我生病了，我要去看病。",
+    "我生病了，我想去看病。",
+    "我生病了，要去看病。",
+    "我生病了，想去看病。",
+    "我病了，我想去看病。",
+    "我病了，我要去看病。"
+   ],
+   "id": "t7"
+  },
+  {
+   "k": "dich",
+   "q": "Dịch sang tiếng Trung.",
+   "vi": "Chúng tôi đều thích uống trà.",
+   "acc": [
+    "我们都喜欢喝茶。",
+    "我们都爱喝茶。"
+   ],
+   "id": "t8"
+  },
+  {
+   "k": "tl",
+   "q": "Trả lời câu hỏi bằng một câu đầy đủ.",
+   "zh": "你昨天做什么了？",
+   "acc": [
+    "昨天我在家看书了。"
+   ],
+   "keys": [
+    [
+     "我"
+    ],
+    [
+     "了"
+    ]
+   ],
+   "mo": 1,
+   "id": "t9"
+  },
+  {
+   "k": "doan",
+   "q": "Viết 3 câu về ngày Chủ nhật của em: mấy giờ dậy, làm gì, thấy thế nào.",
+   "acc": [
+    "星期天我八点起床。下午我和朋友去看电影了。我觉得电影很好看。"
+   ],
+   "keys": [
+    [
+     "起床"
+    ],
+    [
+     "上午",
+     "下午",
+     "晚上",
+     "中午"
+    ],
+    [
+     "觉得",
+     "喜欢"
+    ]
+   ],
+   "mo": 1,
+   "id": "t10"
+  }
+ ]
+}

@@ -312,3 +312,5 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 - **Cô bỏ khung đặt “Hạn nộp BTVN” ở trang giáo viên (29/12/2026)**: không hiện lại. Bảng `deadlines` và hạn đã đặt trước đó vẫn còn.
 
 - **Âm từ mới trong Cẩm Nang (31/12/2026, cô yêu cầu giọng sách)**: bảng Từ vựng, Flashcard và “Từ đã lưu” lấy âm `vocab[].a` của bài (`sachAu`, `loaTu` trong page.html; tìm bài đang xem trước, rồi các bài khác, buổi phát âm so theo phiên âm); chỉ khi không có tệp mới dùng giọng trình duyệt. Trước đó mọi nút loa ở đây gọi `say()` (giọng máy). Nút nghe CÂU VÍ DỤ ở Tổng hợp từ vựng vẫn là giọng trình duyệt.
+
+- **Bài test HSK 1 làm lại cho dễ (cô chốt 31/12/2026)**: KHÔNG gõ chữ. 20 câu: Phần 1 = cho chữ Hán chọn phiên âm hoặc nghĩa (10); Phần 2 = các dạng khác, có phiên âm trên chữ (`zr`, `or`; 10). Từ hỏi ở Phần 1 không được có ở Phần 2 (script tự chặn). Âm nghe đọc CHẬM: `synth(..., speed=0.7)` (0.62 thì méo tiếng). Đề cũ ở `test-<k>-cu.json`; bài làm cũ (mã câu m1…, t1…) xem bằng nút “Kết quả đề cũ” ở `#ket-qua-test`. HSK 2 và Boya vẫn đề cũ có gõ chữ. Bài test HSK 1 soạn sau này theo mẫu này.

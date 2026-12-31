@@ -218,18 +218,19 @@ def doc_nhe(t, speed=0.85, chi_hoi=False):
     r = np.concatenate([r[u * F:v * F] for u, v in giu]); return r / max(1, np.abs(r).max() / 0.95)
 
 
-def synth(text, voice, out_mp3):
+def synth(text, voice, out_mp3, speed=0.85, lang=0.15):
+    """speed nhỏ hơn = đọc chậm hơn (bài test HSK 1 dùng 0.7); lang = im lặng cuối câu (giây)"""
     import soundfile as sf
     # 谁 trong câu bị máy đọc nuốt mất; viết dạng phồn thể 誰 thì đọc rõ (kiểm ASR 12/12/2026)
     t = doc_chu(doc_so(text)).replace('——', '，').replace('谁', '誰')
-    r = doc_nhe(t)
+    r = doc_nhe(t, speed)
     class a: samples = r; sample_rate = 22050
-    if r is None: a = engine().generate(t, sid=0, speed=0.85)
+    if r is None: a = engine().generate(t, sid=0, speed=speed)
     wav = out_mp3[:-4] + '.wav'
     sf.write(wav, a.samples, a.sample_rate)
     f = VOICE.get(voice, 1.0)
     sr = a.sample_rate
-    af = 'apad=pad_dur=0.15' if f == 1.0 else f'asetrate={int(sr * f)},aresample={sr},atempo={1 / f:.4f},apad=pad_dur=0.15'
+    af = f'apad=pad_dur={lang}' if f == 1.0 else f'asetrate={int(sr * f)},aresample={sr},atempo={1 / f:.4f},apad=pad_dur={lang}'
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', wav, '-af', af, '-ac', '1', '-c:a', 'libmp3lame', '-b:a', '48k', out_mp3], check=True)
     os.remove(wav)
 

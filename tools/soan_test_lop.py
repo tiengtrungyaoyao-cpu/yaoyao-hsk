@@ -1,4 +1,4 @@
-"""Bài test trên lớp sau mỗi 5 bài (cô yêu cầu 28/12/2026): 10 trắc nghiệm + 10 tự luận gõ chữ, 25 phút, thang 100.
+"""Bài test trên lớp sau mỗi 5 bài (cô yêu cầu 28/12/2026): HSK 2: 10 trắc nghiệm + 10 tự luận gõ chữ; HSK 1 (từ 31/12/2026): 20 trắc nghiệm, không gõ chữ. 25 phút, thang 100.
 Ghi content/<cuốn>/test-<k>.json (k = 1: Bài 1–5, 2: Bài 6–10, 3: Bài 11–15) + mục "tests" trong index.json. Trang làm bài + bảng kết quả: kiemtra.js.
 Chạy: python3 tools/soan_test_lop.py   (cần mô hình đọc như tools/skills_audio.py). Chỉ dùng từ đã học tới bài cuối của mỗi test.
 Trắc nghiệm: đáp án ĐÚNG viết đầu tiên, web tự trộn thứ tự câu và đáp án cho từng học viên (giu=1: giữ thứ tự A–D).
@@ -26,52 +26,52 @@ def tl(zh, model, keys): return dict(k='tl', q='Trả lời câu hỏi bằng m�
 def do(q, model, keys): return dict(k='doan', q=q, acc=[model], keys=keys, mo=1)
 
 T = {}
+# ---- HSK 1: đề DỄ, cô chốt 31/12/2026: KHÔNG gõ chữ. Phần 1 = cho chữ Hán, chọn phiên âm hoặc nghĩa (10 câu);
+# Phần 2 = các dạng khác, câu hỏi và đáp án có phiên âm trên chữ (10 câu). Từ hỏi ở Phần 1 không được xuất hiện ở Phần 2 (lộ đáp án).
+# Đề cũ (có gõ chữ) giữ ở test-<k>-cu.json để cô xem lại bài lớp đã làm.
+def pp(zh, *opts): return dict(k='py', q='Chọn phiên âm đúng.', zh=zh, opts=list(opts), ex='')
+def mm(zh, *opts): return dict(k='nghia', q='Chọn nghĩa đúng.', zh=zh, opts=list(opts), ex='')
 T['hsk-1', 1] = (1, 5, [
- N('Nghe rồi chọn ngày đúng.', [('F', '今天九月八号，星期一。')], ['Thứ Hai, ngày 8 tháng 9', 'Thứ Hai, ngày 9 tháng 8', 'Thứ Ba, ngày 8 tháng 9', 'Chủ nhật, ngày 9 tháng 8'], '九月八号 = ngày 8 tháng 9; 星期一 = thứ Hai.'),
+ pp('老师', 'lǎoshī', 'lǎoshì', 'tóngxué', 'dàjiā'), pp('高兴', 'gāoxìng', 'gāoxīng', 'xiàbān', 'jīnnián'), pp('今天', 'jīntiān', 'jìntiān', 'jīnnián', 'xīngqī'),
+ pp('孩子', 'háizi', 'hàizi', 'érzi', "nǚ'ér"), pp('中文', 'Zhōngwén', 'Zhōngwěn', 'Fǎguó', 'Tàiguó'),
+ mm('大家', 'mọi người', 'bạn học', 'gia đình', 'con trai'), mm('多少', 'bao nhiêu', 'cái gì', 'ai', 'một số'), mm('好看', 'đẹp', 'ngon', 'vui vẻ', 'bận rộn'),
+ mm('哥哥', 'anh trai', 'chị gái', 'em gái', 'bố'), mm('星期天', 'Chủ nhật', 'hôm nay', 'thứ Hai', 'năm nay')],
+ [N('Nghe rồi chọn ngày đúng.', [('F', '今天九月八号，星期一。')], ['Thứ Hai, ngày 8 tháng 9', 'Thứ Hai, ngày 9 tháng 8', 'Thứ Ba, ngày 8 tháng 9', 'Chủ nhật, ngày 9 tháng 8'], '九月八号 = ngày 8 tháng 9; 星期一 = thứ Hai.'),
  N('Nhà bạn nam có những ai?', [('F', '你家有几口人？'), ('M', '四口人，爸爸、妈妈、妹妹和我。')], ['Bố, mẹ, em gái và bạn ấy', 'Bố, mẹ, chị gái và bạn ấy', 'Bố, mẹ, anh trai và bạn ấy', 'Mẹ, chị gái, em gái và bạn ấy'], '四口人，爸爸、妈妈、妹妹和我。'),
- H('media/5/h-jiaozi.webp', ['饺子', '面条儿', '电脑', '学生'], '饺子 jiǎozi: sủi cảo'), H('media/5/h-xiuxi.webp', ['休息', '工作', '做饭', '认识'], '休息 xiūxi: nghỉ ngơi'),
- P('喜欢', ['xǐhuan', 'xìhuan', 'shǐhuan', 'xǐhan'], '喜欢 xǐhuan: thích'),
+ H('media/5/h-jiaozi.webp', ['饺子', '面条儿', '电脑', '学生'], '饺子: sủi cảo'), H('media/5/h-xiuxi.webp', ['休息', '工作', '做饭', '认识'], '休息: nghỉ ngơi'),
  D('我姐姐___做饭，我不会。', ['会', '是', '有', '叫'], '会 + V: biết làm gì'), D('我有两___妹妹。', ['个', '岁', '口', '号'], 'số + 个 + người'),
  V('也', '姐姐喜欢做饭，A我B喜欢C做饭D。', 'B', 'S + 也 + V: 我也喜欢做饭。'),
  L('对不起！', ['没关系。', '不客气。', '谢谢你。', '再见！'], '对不起 — 没关系; 谢谢 — 不客气.'),
- R('我叫李文，是中国人。我有女朋友，她叫安妮，是法国人。安妮很喜欢中国菜，也会做饺子。', ['安妮会做饺子。', '安妮是中国人。', '李文是法国人。', '安妮不喜欢中国菜。'], '安妮……也会做饺子。')],
- [ng('你今年多大？'), ng('这是我的新电脑。', 'M'), pv('Jīntiān xīngqī jǐ?', '今天星期几？'), pv('Wǒ hěn gāoxìng rènshi nǐ.', '我很高兴认识你。'),
-  xe('妈妈 / 做 / 不 / 面条儿 / 会', '妈妈不会做面条儿。', '妈妈不会做面条。'), su('他不有哥哥。', '他没有哥哥。', '他没哥哥。', ex='Phủ định của 有 là 没有.'),
-  di('Đây là máy tính của ai?', '这是谁的电脑？'), di('Hôm nay tôi không bận, tôi được nghỉ.', '今天我不忙，我休息。', '我今天不忙，我休息。', '今天我不忙，今天我休息。', '我今天不忙，休息。', '今天我不忙，休息。'),
-  tl('你家有几口人？', '我家有四口人。', [['我家', '有'], ['口人', '个人']]),
-  do('Viết 3 câu giới thiệu bản thân: tên, tuổi, người nước nào.', '我叫安妮。我今年二十岁。我是法国人。', [['我叫', '名字'], ['岁'], ['人']])])
+ L('你叫什么名字？', ['我叫安妮。', '我二十岁。', '我是法国人。', '她是我姐姐。'], 'Hỏi tên → 我叫……'),
+ R('我叫李文，是中国人。我有女朋友，她叫安妮，是法国人。安妮很喜欢中国菜，也会做饺子。', ['安妮会做饺子。', '安妮是中国人。', '李文是法国人。', '安妮不喜欢中国菜。'], '安妮……也会做饺子。')])
 
 T['hsk-1', 2] = (6, 10, [
- N('Bây giờ là mấy giờ?', [('F', '现在下午四点半。')], ['4 giờ rưỡi chiều', '4 giờ chiều', '2 giờ rưỡi chiều', '10 giờ rưỡi sáng'], '下午四点半 = 4 giờ rưỡi chiều.'),
+ pp('手机', 'shǒujī', 'shōujī', 'diànhuà', 'diànshì'), pp('朋友', 'péngyou', 'pèngyou', 'piàoliang', 'fángjiān'), pp('椅子', 'yǐzi', 'yīzi', 'bāozi', 'bēizi'),
+ pp('漂亮', 'piàoliang', 'piāoliang', 'hǎotīng', 'péngyou'), pp('晚上', 'wǎnshang', 'wànshang', 'zǎoshang', 'xiàwǔ'),
+ mm('明天', 'ngày mai', 'hôm nay', 'ban ngày', 'bây giờ'), mm('电影', 'phim', 'ti vi', 'điện thoại', 'máy tính'), mm('房间', 'căn phòng', 'nhà hàng', 'hiệu sách', 'cái ghế'),
+ mm('医院', 'bệnh viện', 'rạp chiếu phim', 'trường học', 'siêu thị'), mm('穿', 'mặc', 'mua', 'hát', 'chơi')],
+ [N('Bây giờ là mấy giờ?', [('F', '现在下午四点半。')], ['4 giờ rưỡi chiều', '4 giờ chiều', '2 giờ rưỡi chiều', '10 giờ rưỡi sáng'], '下午四点半 = 4 giờ rưỡi chiều.'),
  N('Bạn nữ đi siêu thị làm gì?', [('M', '你去哪儿？'), ('F', '我去超市买牛奶。')], ['Mua sữa', 'Mua hoa quả', 'Ăn cơm', 'Mua quần áo'], '去超市买牛奶: đi siêu thị mua sữa.'),
- H('media/10/h-pingguo.webp', ['苹果', '面条儿', '杯子', '包子'], '苹果 píngguǒ: quả táo'), H('media/8/h-yisheng.webp', ['医生', '病人', '售货员', '学生'], '医生 yīshēng: bác sĩ'),
- P('便宜', ['piányi', 'biànyi', 'piānyì', 'pángyi'], '便宜 piányi: rẻ'),
+ H('media/10/h-pingguo.webp', ['苹果', '面条儿', '杯子', '包子'], '苹果: quả táo'), H('media/8/h-yisheng.webp', ['医生', '病人', '售货员', '学生'], '医生: bác sĩ'),
  D('小猫___桌子下边。', ['在', '有', '是', '会'], 'người / vật + 在 + nơi chốn'), D('这___衣服多少钱？', ['件', '块', '口', '只'], '件 là lượng từ của 衣服'),
  V('怎么', 'A你B去C超市D？', 'B', 'S + 怎么 + V: 你怎么去超市？'),
  L('你怎么去学校？', ['我坐出租车去。', '我去学校学习。', '我七点半去。', '学校在那边。'], '怎么去 hỏi đi bằng gì.'),
- R('我家前边有一家商店，那儿的水果很好吃，也很便宜，苹果三块钱一斤。星期天上午，我和妈妈去那儿买水果。', ['那儿的苹果三块钱一斤。', '商店在我家后边。', '那儿的水果很贵。', '我星期天下午去商店。'], '苹果三块钱一斤。')],
- [ng('我想看电影。'), ng('你的手机号是多少？', 'M'), pv('Wǒ zài yīyuàn gōngzuò.', '我在医院工作。'), pv('Zhèr de píngguǒ zhēn piányi!', '这儿的苹果真便宜！'),
-  xe('在 / 我 / 明天上午 / 学习 / 学校', '我明天上午在学校学习。', '明天上午我在学校学习。'), su('我学习在学校。', '我在学校学习。', ex='在 + nơi chốn đứng trước động từ.'),
-  di('Quần áo ở đây rất đẹp, cũng không đắt.', '这儿的衣服很好看，也不贵。', '这儿的衣服很漂亮，也不贵。', '这儿的衣服好看，也不贵。', '这里的衣服很好看，也不贵。', '这里的衣服很漂亮，也不贵。'),
-  di('Buổi tối bạn muốn ăn gì?', '晚上你想吃什么？', '你晚上想吃什么？', '你晚饭想吃什么？', '晚饭你想吃什么？'),
-  tl('你几点上课？', '我上午八点上课。', [['点'], ['上课']]),
-  do('Viết 3 câu về căn phòng của em: có những gì, đồ vật ở đâu.', '我的房间不大。房间里有桌子和椅子。电脑在桌子上。', [['房间', '我家'], ['有'], ['在']])])
+ L('现在几点？', ['现在八点。', '今天八号。', '他八岁。', '八块钱。'], '几点 hỏi giờ → ……点.'),
+ R('我家前边有一家商店，那儿的水果很好吃，也很便宜，苹果三块钱一斤。星期天上午，我和妈妈去那儿买水果。', ['那儿的苹果三块钱一斤。', '商店在我家后边。', '那儿的水果很贵。', '我星期天下午去商店。'], '苹果三块钱一斤。')])
 
 T['hsk-1', 3] = (11, 15, [
- N('Thời tiết thế nào?', [('F', '外边下雪了，太冷了！')], ['Có tuyết, rất lạnh', 'Có mưa, rất lạnh', 'Có mưa, không lạnh', 'Rất nóng'], '下雪了: tuyết rơi rồi; 太冷了: lạnh quá.'),
+ pp('天气', 'tiānqì', 'tiánqì', 'fēijī', 'shēngbìng'), pp('鸡蛋', 'jīdàn', 'jǐdàn', 'jīchǎng', 'miànbāo'), pp('汉字', 'Hànzì', 'Hánzì', 'Hànyǔ', 'wèntí'),
+ pp('时间', 'shíjiān', 'shìjiān', 'shíhou', 'xiānsheng'), pp('知道', 'zhīdào', 'zhǐdào', 'zhèngzài', 'juéde'),
+ mm('公司', 'công ty', 'sân bay', 'nhà hàng', 'trường học'), mm('生病', 'bị ốm', 'uống thuốc', 'ngủ', 'nói chuyện'), mm('面包', 'bánh mì', 'trứng gà', 'trà', 'hoa quả'),
+ mm('冷', 'lạnh', 'nóng', 'muộn', 'sớm'), mm('说话', 'nói chuyện', 'gọi điện thoại', 'nghe thấy', 'viết chữ')],
+ [N('Thời tiết thế nào?', [('F', '外边下雪了，太冷了！')], ['Có tuyết, rất lạnh', 'Có mưa, rất lạnh', 'Có mưa, không lạnh', 'Rất nóng'], '下雪了: tuyết rơi rồi; 太冷了: lạnh quá.'),
  N('Người nam muốn uống gì?', [('F', '先生，您喝什么？'), ('M', '请给我一杯茶。')], ['Một cốc trà', 'Một cốc nước nóng', 'Một cốc sữa', 'Hai cốc trà'], '一杯茶 = một cốc trà.'),
- H('media/15/h-feiji.webp', ['飞机', '火车', '出租车', '手机'], '飞机 fēijī: máy bay'), H('media/11/h-shuijiao.webp', ['睡觉', '起床', '开车', '上课'], '睡觉 shuìjiào: ngủ'),
- P('觉得', ['juéde', 'jiàode', 'quéde', 'juédé'], '觉得 juéde: cảm thấy'),
+ H('media/15/h-feiji.webp', ['飞机', '火车', '出租车', '手机'], '飞机: máy bay'), H('media/11/h-shuijiao.webp', ['睡觉', '起床', '开车', '上课'], '睡觉: ngủ'),
  D('他___看电视呢。', ['正在', '可以', '觉得', '太'], '正在 + V + 呢: đang làm gì'), D('我昨天买___两本书。', ['了', '吗', '的', '呢'], 'V + 了 + số lượng + N'),
  V('都', '我们A是B中国C人D。', 'A', '都 đứng trước động từ: 我们都是中国人。'),
  L('我可以坐这儿吗？', ['可以，请坐。', '我坐火车去。', '他在这儿。', '我会坐。'], '可以……吗？ hỏi xin phép.'),
- R('去年我和男朋友去北京玩了三天。我们坐飞机去，坐了三个小时。我觉得北京很大，也很好玩儿。', ['他们坐飞机去北京。', '他们今年去北京。', '他们在北京玩了三个小时。', '她觉得北京不好玩儿。'], '我们坐飞机去。')],
- [ng('你什么时候起床？'), ng('请给我打电话。'), pv('Tiānqì tài lěng le!', '天气太冷了！'), pv('Wǒ yào qù jīchǎng jiē péngyou.', '我要去机场接朋友。'),
-  xe('看 / 昨天 / 我 / 电影 / 了 / 一个', '我昨天看了一个电影。', '昨天我看了一个电影。'), su('你去不去吗？', '你去不去？', '你去吗？', ex='Câu hỏi V不V không thêm 吗.'),
-  di('Tôi bị ốm rồi, tôi muốn đi khám bệnh.', '我生病了，我要去看病。', '我生病了，我想去看病。', '我生病了，要去看病。', '我生病了，想去看病。', '我病了，我想去看病。', '我病了，我要去看病。'),
-  di('Chúng tôi đều thích uống trà.', '我们都喜欢喝茶。', '我们都爱喝茶。'),
-  tl('你昨天做什么了？', '昨天我在家看书了。', [['我'], ['了']]),
-  do('Viết 3 câu về ngày Chủ nhật của em: mấy giờ dậy, làm gì, thấy thế nào.', '星期天我八点起床。下午我和朋友去看电影了。我觉得电影很好看。', [['起床'], ['上午', '下午', '晚上', '中午'], ['觉得', '喜欢']])])
+ L('你喝什么？', ['我喝茶。', '我吃米饭。', '我去北京。', '我看书。'], 'Hỏi uống gì → 我喝……'),
+ R('去年我和男朋友去北京玩了三天。我们坐飞机去，坐了三个小时。我觉得北京很大，也很好玩儿。', ['他们坐飞机去北京。', '他们今年去北京。', '他们在北京玩了三个小时。', '她觉得北京不好玩儿。'], '我们坐飞机去。')])
 
 T['hsk-2', 1] = (1, 5, [
  N('Vì sao bạn ấy không muốn nấu cơm?', [('F', '因为今天太累了，所以我不想做饭。')], ['Vì hôm nay quá mệt', 'Vì hôm nay quá bận', 'Vì không biết nấu', 'Vì đã ăn rồi'], '因为今天太累了。'),
@@ -121,13 +121,23 @@ T['hsk-2', 3] = (11, 15, [
   tl('你家谁最高？', '我爸爸最高，他比我高多了。', [['最高', '最', '高']]),
   do('Viết 4 câu về một dịp Tết của em: ở đâu, thời tiết, làm gì, cảm thấy thế nào.', '去年我在奶奶家过年。那天天气很晴，不太冷。我们一起包饺子、唱歌。一起过年多高兴啊！', [['过年', '新年'], ['冷', '热', '晴', '阴', '雨', '天气'], ['一起', '和'], ['高兴', '快乐', '有意思', '好', '喜欢']])])
 
+def ruby(zh):
+    """[[chữ, phiên âm | ''], …] để web đặt phiên âm trên chữ"""
+    import lex_hsk1 as X
+    r = []
+    for w, p in X.tach(zh):
+        if p is None and r and not r[-1][1] and w not in 'ABCD' and r[-1][0] not in 'ABCD': r[-1][0] += w
+        else: r.append([w, p or ''])
+    return r
+
+
 def main():
     han = lambda t: ''.join(re.findall('[一-鿿]', t)); tts = 0
     for (b, k), (a, z, mc, tl_) in T.items():
         assert len(mc) == 10 and len(tl_) == 10, (b, k, len(mc), len(tl_))
         base = f'{ROOT}/content/{b}/'; os.makedirs(base + 'media/test', exist_ok=True)
         for i, it in enumerate(mc + tl_):
-            zs = [it.get('zh', '')] + ([] if it['k'] == 'py' and 'opts' in it else [o for o in it.get('opts', [])]) + it.get('acc', []) + [t for _, t in it.get('tts', [])]
+            zs = [it.get('zh', '')] + ([] if it['k'] in ('py', 'nghia') and 'opts' in it else [o for o in it.get('opts', [])]) + it.get('acc', []) + [t for _, t in it.get('tts', [])]
             if it['k'] == 'sua' : zs = zs[1:]
             for t in zs:
                 if not han(t): continue
@@ -138,16 +148,21 @@ def main():
             if it.get('tts'):
                 ps = []
                 for v, t in it['tts']:
-                    rel = 'media/test/' + hashlib.sha1((v + '|' + t).encode()).hexdigest()[:10] + '.mp3'; ps.append(rel)
-                    if not os.path.exists(base + rel): synth(t, v, base + rel); tts += 1
+                    rel = 'media/test/' + hashlib.sha1((('cham7|' if b == 'hsk-1' else '') + v + '|' + t).encode()).hexdigest()[:10] + '.mp3'; ps.append(rel)
+                    if not os.path.exists(base + rel): synth(t, v, base + rel, *((0.7, 0.6) if b == 'hsk-1' else ())); tts += 1   # HSK 1 đọc chậm (cô yêu cầu 31/12/2026)
                 if len(ps) > 1:
                     rel = 'media/test/d' + hashlib.sha1('+'.join(ps).encode()).hexdigest()[:10] + '.mp3'
                     if not os.path.exists(base + rel): concat([base + p for p in ps], base + rel)
                     ps = [rel]
                 it['au'] = ps[0]; it['loi'] = [[('Nam' if v[0] == 'M' else 'Nữ') if len(it['tts']) > 1 else '', t] for v, t in it['tts']]; del it['tts']
-            it['id'] = ('m' if i < 10 else 't') + str(i % 10 + 1)
+            it['id'] = (('a' if i < 10 else 'b') if b == 'hsk-1' else ('m' if i < 10 else 't')) + str(i % 10 + 1)
+            if b == 'hsk-1' and i < 10: assert not any(it['zh'] in t for x in tl_ for t in [x.get('zh', '')] + x['opts']), ('lộ đáp án', it['zh'])
+            if b == 'hsk-1' and i >= 10:
+                if it.get('zh'): it['zr'] = ruby(it['zh'])
+                if any(han(o) for o in it['opts']): it['or'] = [ruby(o) for o in it['opts']]
             if 'opts' in it: it.setdefault('ans', 0)
         d = dict(book=b, test=k, title=f'Bài test {k} · Bài {a}–{z}', tu=a, den=z, minutes=25, mc=mc, tl=tl_)
+        if b == 'hsk-1': d.update(v=2, cu=1, mota='20 câu trắc nghiệm, không cần gõ chữ', phan=['Phần 1 · Chữ Hán: chọn phiên âm hoặc nghĩa', 'Phần 2 · Bài tập có phiên âm'], ten=['Chữ Hán', 'Bài tập có phiên âm'])
         json.dump(d, open(f'{base}test-{k}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         ix = json.load(open(base + 'index.json', encoding='utf-8')); tt = [x for x in ix.get('tests', []) if x['k'] != k] + [dict(k=k, tu=a, den=z)]
         ix['tests'] = sorted(tt, key=lambda x: x['k']); json.dump(ix, open(base + 'index.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

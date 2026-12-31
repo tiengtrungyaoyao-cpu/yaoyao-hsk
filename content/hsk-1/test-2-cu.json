@@ -1,0 +1,301 @@
+{
+ "book": "hsk-1",
+ "test": 2,
+ "title": "Bài test 2 · Bài 6–10",
+ "tu": 6,
+ "den": 10,
+ "minutes": 25,
+ "mc": [
+  {
+   "k": "nghe",
+   "q": "Bây giờ là mấy giờ?",
+   "opts": [
+    "4 giờ rưỡi chiều",
+    "4 giờ chiều",
+    "2 giờ rưỡi chiều",
+    "10 giờ rưỡi sáng"
+   ],
+   "ex": "下午四点半 = 4 giờ rưỡi chiều.",
+   "au": "media/test/55ea2ceaec.mp3",
+   "loi": [
+    [
+     "",
+     "现在下午四点半。"
+    ]
+   ],
+   "id": "m1",
+   "ans": 0
+  },
+  {
+   "k": "nghe",
+   "q": "Bạn nữ đi siêu thị làm gì?",
+   "opts": [
+    "Mua sữa",
+    "Mua hoa quả",
+    "Ăn cơm",
+    "Mua quần áo"
+   ],
+   "ex": "去超市买牛奶: đi siêu thị mua sữa.",
+   "au": "media/test/d2d94db5c30.mp3",
+   "loi": [
+    [
+     "Nam",
+     "你去哪儿？"
+    ],
+    [
+     "Nữ",
+     "我去超市买牛奶。"
+    ]
+   ],
+   "id": "m2",
+   "ans": 0
+  },
+  {
+   "k": "hinh",
+   "q": "Nhìn hình, chọn từ đúng.",
+   "img": "media/10/h-pingguo.webp",
+   "opts": [
+    "苹果",
+    "面条儿",
+    "杯子",
+    "包子"
+   ],
+   "ex": "苹果 píngguǒ: quả táo",
+   "id": "m3",
+   "ans": 0
+  },
+  {
+   "k": "hinh",
+   "q": "Nhìn hình, chọn từ đúng.",
+   "img": "media/8/h-yisheng.webp",
+   "opts": [
+    "医生",
+    "病人",
+    "售货员",
+    "学生"
+   ],
+   "ex": "医生 yīshēng: bác sĩ",
+   "id": "m4",
+   "ans": 0
+  },
+  {
+   "k": "py",
+   "q": "Chọn phiên âm đúng.",
+   "zh": "便宜",
+   "opts": [
+    "piányi",
+    "biànyi",
+    "piānyì",
+    "pángyi"
+   ],
+   "ex": "便宜 piányi: rẻ",
+   "id": "m5",
+   "ans": 0
+  },
+  {
+   "k": "dien",
+   "q": "Chọn từ điền vào chỗ trống.",
+   "zh": "小猫___桌子下边。",
+   "opts": [
+    "在",
+    "有",
+    "是",
+    "会"
+   ],
+   "ex": "người / vật + 在 + nơi chốn",
+   "id": "m6",
+   "ans": 0
+  },
+  {
+   "k": "dien",
+   "q": "Chọn từ điền vào chỗ trống.",
+   "zh": "这___衣服多少钱？",
+   "opts": [
+    "件",
+    "块",
+    "口",
+    "只"
+   ],
+   "ex": "件 là lượng từ của 衣服",
+   "id": "m7",
+   "ans": 0
+  },
+  {
+   "k": "vitri",
+   "q": "Đặt “怎么” vào chỗ nào thì đúng?",
+   "zh": "A你B去C超市D？",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 1,
+   "giu": 1,
+   "ex": "S + 怎么 + V: 你怎么去超市？",
+   "id": "m8"
+  },
+  {
+   "k": "dap",
+   "q": "Chọn câu đáp phù hợp.",
+   "zh": "你怎么去学校？",
+   "opts": [
+    "我坐出租车去。",
+    "我去学校学习。",
+    "我七点半去。",
+    "学校在那边。"
+   ],
+   "ex": "怎么去 hỏi đi bằng gì.",
+   "id": "m9",
+   "ans": 0
+  },
+  {
+   "k": "doc",
+   "q": "Đọc đoạn văn, chọn câu đúng với nội dung.",
+   "zh": "我家前边有一家商店，那儿的水果很好吃，也很便宜，苹果三块钱一斤。星期天上午，我和妈妈去那儿买水果。",
+   "opts": [
+    "那儿的苹果三块钱一斤。",
+    "商店在我家后边。",
+    "那儿的水果很贵。",
+    "我星期天下午去商店。"
+   ],
+   "ex": "苹果三块钱一斤。",
+   "id": "m10",
+   "ans": 0
+  }
+ ],
+ "tl": [
+  {
+   "k": "nghe",
+   "q": "Nghe rồi gõ lại câu bằng chữ Hán.",
+   "acc": [
+    "我想看电影。"
+   ],
+   "au": "media/test/b13c6596de.mp3",
+   "loi": [
+    [
+     "",
+     "我想看电影。"
+    ]
+   ],
+   "id": "t1"
+  },
+  {
+   "k": "nghe",
+   "q": "Nghe rồi gõ lại câu bằng chữ Hán.",
+   "acc": [
+    "你的手机号是多少？"
+   ],
+   "au": "media/test/42a077dbc3.mp3",
+   "loi": [
+    [
+     "",
+     "你的手机号是多少？"
+    ]
+   ],
+   "id": "t2"
+  },
+  {
+   "k": "py",
+   "q": "Đọc phiên âm, gõ câu bằng chữ Hán.",
+   "zh": "Wǒ zài yīyuàn gōngzuò.",
+   "acc": [
+    "我在医院工作。"
+   ],
+   "id": "t3"
+  },
+  {
+   "k": "py",
+   "q": "Đọc phiên âm, gõ câu bằng chữ Hán.",
+   "zh": "Zhèr de píngguǒ zhēn piányi!",
+   "acc": [
+    "这儿的苹果真便宜！"
+   ],
+   "id": "t4"
+  },
+  {
+   "k": "xep",
+   "q": "Sắp xếp các từ thành câu đúng rồi gõ lại cả câu.",
+   "zh": "在 / 我 / 明天上午 / 学习 / 学校",
+   "acc": [
+    "我明天上午在学校学习。",
+    "明天上午我在学校学习。"
+   ],
+   "id": "t5"
+  },
+  {
+   "k": "sua",
+   "q": "Câu này sai. Em gõ lại câu đúng.",
+   "zh": "我学习在学校。",
+   "acc": [
+    "我在学校学习。"
+   ],
+   "ex": "在 + nơi chốn đứng trước động từ.",
+   "id": "t6"
+  },
+  {
+   "k": "dich",
+   "q": "Dịch sang tiếng Trung.",
+   "vi": "Quần áo ở đây rất đẹp, cũng không đắt.",
+   "acc": [
+    "这儿的衣服很好看，也不贵。",
+    "这儿的衣服很漂亮，也不贵。",
+    "这儿的衣服好看，也不贵。",
+    "这里的衣服很好看，也不贵。",
+    "这里的衣服很漂亮，也不贵。"
+   ],
+   "id": "t7"
+  },
+  {
+   "k": "dich",
+   "q": "Dịch sang tiếng Trung.",
+   "vi": "Buổi tối bạn muốn ăn gì?",
+   "acc": [
+    "晚上你想吃什么？",
+    "你晚上想吃什么？",
+    "你晚饭想吃什么？",
+    "晚饭你想吃什么？"
+   ],
+   "id": "t8"
+  },
+  {
+   "k": "tl",
+   "q": "Trả lời câu hỏi bằng một câu đầy đủ.",
+   "zh": "你几点上课？",
+   "acc": [
+    "我上午八点上课。"
+   ],
+   "keys": [
+    [
+     "点"
+    ],
+    [
+     "上课"
+    ]
+   ],
+   "mo": 1,
+   "id": "t9"
+  },
+  {
+   "k": "doan",
+   "q": "Viết 3 câu về căn phòng của em: có những gì, đồ vật ở đâu.",
+   "acc": [
+    "我的房间不大。房间里有桌子和椅子。电脑在桌子上。"
+   ],
+   "keys": [
+    [
+     "房间",
+     "我家"
+    ],
+    [
+     "有"
+    ],
+    [
+     "在"
+    ]
+   ],
+   "mo": 1,
+   "id": "t10"
+  }
+ ]
+}

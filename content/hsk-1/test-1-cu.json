@@ -1,0 +1,301 @@
+{
+ "book": "hsk-1",
+ "test": 1,
+ "title": "Bài test 1 · Bài 1–5",
+ "tu": 1,
+ "den": 5,
+ "minutes": 25,
+ "mc": [
+  {
+   "k": "nghe",
+   "q": "Nghe rồi chọn ngày đúng.",
+   "opts": [
+    "Thứ Hai, ngày 8 tháng 9",
+    "Thứ Hai, ngày 9 tháng 8",
+    "Thứ Ba, ngày 8 tháng 9",
+    "Chủ nhật, ngày 9 tháng 8"
+   ],
+   "ex": "九月八号 = ngày 8 tháng 9; 星期一 = thứ Hai.",
+   "au": "media/test/916b53062a.mp3",
+   "loi": [
+    [
+     "",
+     "今天九月八号，星期一。"
+    ]
+   ],
+   "id": "m1",
+   "ans": 0
+  },
+  {
+   "k": "nghe",
+   "q": "Nhà bạn nam có những ai?",
+   "opts": [
+    "Bố, mẹ, em gái và bạn ấy",
+    "Bố, mẹ, chị gái và bạn ấy",
+    "Bố, mẹ, anh trai và bạn ấy",
+    "Mẹ, chị gái, em gái và bạn ấy"
+   ],
+   "ex": "四口人，爸爸、妈妈、妹妹和我。",
+   "au": "media/test/de00a50b71d.mp3",
+   "loi": [
+    [
+     "Nữ",
+     "你家有几口人？"
+    ],
+    [
+     "Nam",
+     "四口人，爸爸、妈妈、妹妹和我。"
+    ]
+   ],
+   "id": "m2",
+   "ans": 0
+  },
+  {
+   "k": "hinh",
+   "q": "Nhìn hình, chọn từ đúng.",
+   "img": "media/5/h-jiaozi.webp",
+   "opts": [
+    "饺子",
+    "面条儿",
+    "电脑",
+    "学生"
+   ],
+   "ex": "饺子 jiǎozi: sủi cảo",
+   "id": "m3",
+   "ans": 0
+  },
+  {
+   "k": "hinh",
+   "q": "Nhìn hình, chọn từ đúng.",
+   "img": "media/5/h-xiuxi.webp",
+   "opts": [
+    "休息",
+    "工作",
+    "做饭",
+    "认识"
+   ],
+   "ex": "休息 xiūxi: nghỉ ngơi",
+   "id": "m4",
+   "ans": 0
+  },
+  {
+   "k": "py",
+   "q": "Chọn phiên âm đúng.",
+   "zh": "喜欢",
+   "opts": [
+    "xǐhuan",
+    "xìhuan",
+    "shǐhuan",
+    "xǐhan"
+   ],
+   "ex": "喜欢 xǐhuan: thích",
+   "id": "m5",
+   "ans": 0
+  },
+  {
+   "k": "dien",
+   "q": "Chọn từ điền vào chỗ trống.",
+   "zh": "我姐姐___做饭，我不会。",
+   "opts": [
+    "会",
+    "是",
+    "有",
+    "叫"
+   ],
+   "ex": "会 + V: biết làm gì",
+   "id": "m6",
+   "ans": 0
+  },
+  {
+   "k": "dien",
+   "q": "Chọn từ điền vào chỗ trống.",
+   "zh": "我有两___妹妹。",
+   "opts": [
+    "个",
+    "岁",
+    "口",
+    "号"
+   ],
+   "ex": "số + 个 + người",
+   "id": "m7",
+   "ans": 0
+  },
+  {
+   "k": "vitri",
+   "q": "Đặt “也” vào chỗ nào thì đúng?",
+   "zh": "姐姐喜欢做饭，A我B喜欢C做饭D。",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 1,
+   "giu": 1,
+   "ex": "S + 也 + V: 我也喜欢做饭。",
+   "id": "m8"
+  },
+  {
+   "k": "dap",
+   "q": "Chọn câu đáp phù hợp.",
+   "zh": "对不起！",
+   "opts": [
+    "没关系。",
+    "不客气。",
+    "谢谢你。",
+    "再见！"
+   ],
+   "ex": "对不起 — 没关系; 谢谢 — 不客气.",
+   "id": "m9",
+   "ans": 0
+  },
+  {
+   "k": "doc",
+   "q": "Đọc đoạn văn, chọn câu đúng với nội dung.",
+   "zh": "我叫李文，是中国人。我有女朋友，她叫安妮，是法国人。安妮很喜欢中国菜，也会做饺子。",
+   "opts": [
+    "安妮会做饺子。",
+    "安妮是中国人。",
+    "李文是法国人。",
+    "安妮不喜欢中国菜。"
+   ],
+   "ex": "安妮……也会做饺子。",
+   "id": "m10",
+   "ans": 0
+  }
+ ],
+ "tl": [
+  {
+   "k": "nghe",
+   "q": "Nghe rồi gõ lại câu bằng chữ Hán.",
+   "acc": [
+    "你今年多大？"
+   ],
+   "au": "media/test/1841657caa.mp3",
+   "loi": [
+    [
+     "",
+     "你今年多大？"
+    ]
+   ],
+   "id": "t1"
+  },
+  {
+   "k": "nghe",
+   "q": "Nghe rồi gõ lại câu bằng chữ Hán.",
+   "acc": [
+    "这是我的新电脑。"
+   ],
+   "au": "media/test/7db47b7cf6.mp3",
+   "loi": [
+    [
+     "",
+     "这是我的新电脑。"
+    ]
+   ],
+   "id": "t2"
+  },
+  {
+   "k": "py",
+   "q": "Đọc phiên âm, gõ câu bằng chữ Hán.",
+   "zh": "Jīntiān xīngqī jǐ?",
+   "acc": [
+    "今天星期几？"
+   ],
+   "id": "t3"
+  },
+  {
+   "k": "py",
+   "q": "Đọc phiên âm, gõ câu bằng chữ Hán.",
+   "zh": "Wǒ hěn gāoxìng rènshi nǐ.",
+   "acc": [
+    "我很高兴认识你。"
+   ],
+   "id": "t4"
+  },
+  {
+   "k": "xep",
+   "q": "Sắp xếp các từ thành câu đúng rồi gõ lại cả câu.",
+   "zh": "妈妈 / 做 / 不 / 面条儿 / 会",
+   "acc": [
+    "妈妈不会做面条儿。",
+    "妈妈不会做面条。"
+   ],
+   "id": "t5"
+  },
+  {
+   "k": "sua",
+   "q": "Câu này sai. Em gõ lại câu đúng.",
+   "zh": "他不有哥哥。",
+   "acc": [
+    "他没有哥哥。",
+    "他没哥哥。"
+   ],
+   "ex": "Phủ định của 有 là 没有.",
+   "id": "t6"
+  },
+  {
+   "k": "dich",
+   "q": "Dịch sang tiếng Trung.",
+   "vi": "Đây là máy tính của ai?",
+   "acc": [
+    "这是谁的电脑？"
+   ],
+   "id": "t7"
+  },
+  {
+   "k": "dich",
+   "q": "Dịch sang tiếng Trung.",
+   "vi": "Hôm nay tôi không bận, tôi được nghỉ.",
+   "acc": [
+    "今天我不忙，我休息。",
+    "我今天不忙，我休息。",
+    "今天我不忙，今天我休息。",
+    "我今天不忙，休息。",
+    "今天我不忙，休息。"
+   ],
+   "id": "t8"
+  },
+  {
+   "k": "tl",
+   "q": "Trả lời câu hỏi bằng một câu đầy đủ.",
+   "zh": "你家有几口人？",
+   "acc": [
+    "我家有四口人。"
+   ],
+   "keys": [
+    [
+     "我家",
+     "有"
+    ],
+    [
+     "口人",
+     "个人"
+    ]
+   ],
+   "mo": 1,
+   "id": "t9"
+  },
+  {
+   "k": "doan",
+   "q": "Viết 3 câu giới thiệu bản thân: tên, tuổi, người nước nào.",
+   "acc": [
+    "我叫安妮。我今年二十岁。我是法国人。"
+   ],
+   "keys": [
+    [
+     "我叫",
+     "名字"
+    ],
+    [
+     "岁"
+    ],
+    [
+     "人"
+    ]
+   ],
+   "mo": 1,
+   "id": "t10"
+  }
+ ]
+}
