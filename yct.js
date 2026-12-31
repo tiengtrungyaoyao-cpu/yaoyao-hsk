@@ -334,12 +334,12 @@ function thi(){const Q=D.thi.flatMap(p=>p.items.map(x=>({...x,g:p.vi,part:p.t}))
 /* ---------- nói: trình duyệt nghe giúp; máy không có thì ghi âm để nghe lại ---------- */
 const PA=window.YaoPhatAm,VOICE=!!(PA&&PA.can());let REC=null;
 /* chấm phát âm bằng phatam.js: nghe từng âm, từng thanh trên máy bé, không gửi giọng đi đâu */
-const MICE={mic:'Con nhờ bố mẹ cho phép dùng micro nhé.',none:'Máy này không có micro.',busy:'Micro đang bận, con thử lại nhé.',tai:'Mạng đang yếu, con thử lại nhé.'};
-function hear(btn,cb,tg){if(REC){REC();return}if(AU)AU.pause();if(!VOICE){cb({err:'Con nhờ bố mẹ mở trang này bằng '+(/iP(hone|ad)|Macintosh/.test(navigator.userAgent)?'Safari':'Chrome')+' để dùng micro nhé.'});return}
- btn.classList.add('on');const r=PA.record({limit:12000,quiet:1.5});REC=c=>{c===true?r.cancel():r.stop()};PA.load().catch(()=>{});
- r.done.then(async v=>{REC=null;btn.classList.remove('on');if(!v)return;if(!v.voice){cb({err:'Cô chưa nghe thấy. Con nói to hơn nhé.'});return}
+const MICE={mic:'Con nhờ bố mẹ cho phép dùng micro nhé.',none:'Máy này không có micro.',busy:'Micro đang bận, con thử lại nhé.',tai:'Mạng đang yếu, con thử lại nhé.',im:'Micro của máy đang không có tiếng. Con tắt hẳn ứng dụng khác đang dùng micro (Zalo, cuộc gọi), rồi mở lại trang này nhé.'};
+function hear(btn,cb,tg){if(REC){REC();return}if(AU){AU.pause();const a=AU;AU=null;a._r&&a._r()}if(!VOICE){cb({err:'Con nhờ bố mẹ mở trang này bằng '+(/iP(hone|ad)|Macintosh/.test(navigator.userAgent)?'Safari':'Chrome')+' để dùng micro nhé.'});return}
+ btn.classList.add('on');const r=PA.record({limit:12000,quiet:1.5,onlevel:v=>btn.style.setProperty('--am',Math.min(1,v*2.2).toFixed(2))});REC=c=>{c===true?r.cancel():r.stop()};PA.load().catch(()=>{});
+ r.done.then(async v=>{REC=null;btn.classList.remove('on');if(!v)return;if(!v.voice){cb({err:v.im?MICE.im:'Cô chưa nghe thấy. Con nói to hơn nhé.'});return}
   btn.disabled=true;cb({wait:PA.ready()?'Cô đang chấm…':'Cô đang chuẩn bị, con chờ một chút nhé…'});try{const M=await PA.loadMap(DIR+'phat-am.json');await PA.load();await wait(30);cb({r:await PA.judge(v.x,tg,M),url:v.url})}catch(e){cb({err:MICE.tai})}btn.disabled=false}).catch(e=>{REC=null;btn.classList.remove('on');cb({err:MICE[PA.errMsg(e)]||MICE.mic})})}
-function speak(title,key,Q,v){const b=stage(title,PYV);wirePV();let i=0;const sc=[];
+function speak(title,key,Q,v){const b=stage(title,PYV);wirePV();let i=0;const sc=[];if(VOICE){PA.load().catch(()=>{});PA.loadMap(DIR+'phat-am.json').catch(()=>{})}
  const draw=async()=>{if(i>=Q.length)return finish(b,key,Math.max(1,Math.round(sc.reduce((a,x)=>a+(x||0),0)/Q.length)),()=>speak(title,key,Q,v));const x=Q[i],s=x.q||x.a;
   b.innerHTML=`<div class="qz">${prog(i,Q.length)}${x.img?`<div class="one" style="height:clamp(${x.q?'90px,16vh,150px':'120px,26vh,230px'})">${pic(x.img)}</div>`:''}<div class="rd">${txt(s)}</div>${x.q?`<div data-m><button class="btn w" type="button" data-mau>Xem câu mẫu</button></div>`:''}<div class="sayb"><button class="spk sm" type="button" data-s aria-label="Nghe">${SPK}</button><button class="mic" type="button" data-mic aria-label="Bấm rồi nói">${MIC}</button></div><div class="fbk" aria-live="polite">Bấm mic rồi nói</div><button class="btn" type="button" data-nx>Câu tiếp</button></div>`;
   const fk=$('.fbk',b);$('[data-s]',b).onclick=()=>play(s.au);$('[data-nx]',b).onclick=()=>{if(REC)REC(true);run++;i++;draw()};
@@ -348,7 +348,7 @@ function speak(title,key,Q,v){const b=stage(title,PYV);wirePV();let i=0;const sc
    if(o.wait){fk.textContent=o.wait;return}
    const R=o.r,n=R.sc>=.85?3:R.sc>=.6?2:1;
    sc[i]=Math.max(sc[i]||0,n);n>1?ding():bup();fk.innerHTML=`${stars(n)} <b>${Math.round(R.sc*100)}%</b><br><span class="zh" style="font-size:30px">${R.m.map(([c,v])=>`<span style="color:${v===0?'#d5322a':v>0?'#1f8a5b':'inherit'}">${esc(c)}</span>`).join('')}</span> <button class="btn w" type="button" data-nl>Nghe giọng con</button>`;{const nl=$('[data-nl]',fk);if(nl)nl.onclick=()=>new Audio(o.url).play()}if(S.vi)vi(n>1?'gioi':'thulai')},x.q?{kind:'free',acc:[x.a.zh],keys:x.keys?[String(x.keys).split('|')]:[]}:{kind:'say',acc:[x.a.zh]})};
-  const r=run;if(!i)await vi(v);if(r===run&&fk.isConnected)play(s.au)};draw()}
+  const r=run;if(!i)await vi(v);if(r===run&&fk.isConnected&&!REC)play(s.au)};draw()}
 /* ---------- khởi động ---------- */
 app.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=$('button',f);b.disabled=true;
  if(f.id==='maLop'){await vaoLop(f.ma.value);const v=f.ma.value;route();const n=$('#ma');if(n){n.value=v;n.focus()}return}

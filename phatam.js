@@ -196,24 +196,37 @@ function wavURL(x){const b=new ArrayBuffer(44+x.length*2),v=new DataView(b),W=(o
  let m=0;for(let i=0;i<x.length;i++)m=Math.max(m,Math.abs(x[i]));const g=m>0?Math.min(8,.9/m):1;for(let i=0;i<x.length;i++)v.setInt16(44+i*2,Math.max(-1,Math.min(1,x[i]*g))*32767,true);return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))}
 const AC=root.AudioContext||root.webkitAudioContext;
 const can=()=>!!(AC&&root.navigator&&navigator.mediaDevices&&navigator.mediaDevices.getUserMedia&&root.WebAssembly);
-/* record({limit,quiet,onlevel}) → {stop(),cancel(),done:Promise<{x,url,voice}|null>} — GỌI NGAY trong lúc bấm nút (iPhone đòi vậy) */
-function record(o){o=o||{};let ac,st,node,src,over=false,res,rej;const ch=[];let len=0;const done=new Promise((a,b)=>{res=a;rej=b});
- const close=()=>{try{node&&(node.onaudioprocess=null,node.disconnect())}catch(e){}try{src&&src.disconnect()}catch(e){}try{st&&st.getTracks().forEach(t=>t.stop())}catch(e){}try{ac&&ac.close()}catch(e){}clearTimeout(to)};
- const end=ok=>{if(over)return;over=true;const rate=ac?ac.sampleRate:SR;close();if(!ok){res(null);return}const b=new Float32Array(len);let p=0;ch.forEach(c=>{b.set(c,p);p+=c.length});const x=trim(resample(b,rate));res(x)};
- const to=setTimeout(()=>end(true),o.limit||15000);
- try{ac=new AC();if(ac.resume)ac.resume()}catch(e){over=true;clearTimeout(to);rej(e);return{stop(){},cancel(){},done}}
- navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:false,noiseSuppression:true,autoGainControl:true}}).catch(e=>{if(e&&(e.name==='OverconstrainedError'||e.name==='TypeError'))return navigator.mediaDevices.getUserMedia({audio:true});throw e}).then(async s=>{st=s;if(over){close();return}
-  if(ac.state!=='running'&&ac.resume)await ac.resume();src=ac.createMediaStreamSource(s);node=ac.createScriptProcessor(4096,1,1);let floor=.004,said=0,sil=0,t=0;
-  node.onaudioprocess=e=>{if(over)return;const d=new Float32Array(e.inputBuffer.getChannelData(0));ch.push(d);len+=d.length;let q=0;for(let i=0;i<d.length;i++)q+=d[i]*d[i];q=Math.sqrt(q/d.length);const dt=d.length/ac.sampleRate;t+=dt;
-   if(t<.35)floor=Math.max(.0015,Math.min(.02,q));else if(q<floor*1.5)floor=Math.max(.0012,floor*.95+q*.05);
-   const on=q>Math.max(.006,floor*3);if(on){said+=dt;sil=0}else sil+=dt;o.onlevel&&o.onlevel(Math.min(1,q*9),on);
+/* record({limit,quiet,onlevel}) → {stop(),cancel(),done:Promise<{x,url,voice,im}|null>} — GỌI NGAY trong lúc bấm nút (iPhone đòi vậy)
+   31/12/2026: điện thoại có lúc mở micro mà không trả tiếng nào (bộ âm thanh bị treo sau khi phát âm, app khác giữ micro) →
+   tự dựng lại bộ thu sau 1 giây, ghi song song bằng MediaRecorder để cứu; vẫn trống thì trả im=true để báo đúng nguyên nhân. */
+const phien=t=>{try{if(navigator.audioSession)navigator.audioSession.type=t}catch(e){}};
+const cho=(p,ms)=>Promise.race([Promise.resolve(p).catch(()=>{}),new Promise(r=>setTimeout(r,ms))]);
+function record(o){o=o||{};let ac,st,node,src,mr,ph=[],over=false,res,rej,dog,lan=0,mx=0;let ch=[],len=0,floor=.004,said=0,sil=0,t=0,t0=0;const done=new Promise((a,b)=>{res=a;rej=b});
+ const thao=()=>{try{node&&(node.onaudioprocess=null,node.disconnect())}catch(e){}try{src&&src.disconnect()}catch(e){}try{ac&&ac.close()}catch(e){}node=src=null};
+ const close=()=>{clearTimeout(to);clearInterval(dog);thao();try{st&&st.getTracks().forEach(t=>t.stop())}catch(e){}phien('auto')};
+ const cuu=async()=>{ // bộ thu chính trống, hoặc rơi mất đoạn do máy đang bận tải → lấy tiếng từ MediaRecorder
+  if(!mr)return null;try{if(mr.state!=='inactive')await cho(new Promise(r=>{mr.onstop=r;mr.stop()}),1500);const b=new Blob(ph,{type:mr.mimeType});if(b.size<800)return null;
+   const O=root.OfflineAudioContext||root.webkitOfflineAudioContext,A=await b.arrayBuffer(),d=await new Promise((a,z)=>{const p=new O(1,1,44100).decodeAudioData(A,a,z);p&&p.then&&p.then(a,z)});return resample(d.getChannelData(0),d.sampleRate)}catch(e){return null}};
+ const end=async ok=>{if(over)return;over=true;const rate=ac?ac.sampleRate:SR;let x=null;if(ok&&(mx<1e-4||t0&&(Date.now()-t0)/1000-t>.3))x=await cho(cuu(),4000);close();if(!ok){res(null);return}
+  if(!x){const b=new Float32Array(len);let p=0;ch.forEach(c=>{b.set(c,p);p+=c.length});x=resample(b,rate)}let m=0;for(let i=0;i<x.length;i+=3)m=Math.max(m,Math.abs(x[i]));const r=trim(x);r.im=m<1e-4;res(r)};
+ const to=setTimeout(()=>end(true),o.limit||15000);phien('play-and-record');
+ try{ac=new AC();if(ac.resume)ac.resume().catch(()=>{})}catch(e){over=true;clearTimeout(to);rej(e);return{stop(){},cancel(){},done}}
+ const noi=()=>{src=ac.createMediaStreamSource(st);node=ac.createScriptProcessor(4096,1,1);
+  node.onaudioprocess=e=>{if(over)return;if(!t0)t0=Date.now()-e.inputBuffer.duration*1000;const d=new Float32Array(e.inputBuffer.getChannelData(0));ch.push(d);len+=d.length;let q=0;for(let i=0;i<d.length;i++){q+=d[i]*d[i];mx=Math.max(mx,Math.abs(d[i]))}q=Math.sqrt(q/d.length);const dt=d.length/ac.sampleRate;t+=dt;
+   if(t<.35)floor=Math.max(.0008,Math.min(.006,q));else if(q<floor*1.5)floor=Math.max(.0008,floor*.95+q*.05);
+   const on=q>Math.max(.003,floor*3);if(on){said+=dt;sil=0}else sil+=dt;o.onlevel&&o.onlevel(Math.min(1,q*9),on);
    if(said>.25&&sil>(o.quiet||1.6))end(true)};
-  src.connect(node);node.connect(ac.destination);o.onstart&&o.onstart()}).catch(e=>{if(over)return;over=true;close();rej(e)});
+  src.connect(node);node.connect(ac.destination)};
+ navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:false,noiseSuppression:true,autoGainControl:true}}).catch(e=>{if(e&&(e.name==='OverconstrainedError'||e.name==='TypeError'))return navigator.mediaDevices.getUserMedia({audio:true});throw e}).then(async s=>{st=s;if(over){close();return}
+  try{if(root.MediaRecorder){mr=new MediaRecorder(s);mr.ondataavailable=e=>e.data&&e.data.size&&ph.push(e.data);mr.start(500)}}catch(e){mr=null}
+  if(ac.state!=='running'&&ac.resume)await cho(ac.resume(),700);if(over)return;noi();o.onstart&&o.onstart();
+  dog=setInterval(async()=>{if(over||mx>1e-4||lan>=2)return clearInterval(dog);lan++;thao();ch=[];len=0;t=0;t0=0;try{ac=new AC();if(ac.resume)await cho(ac.resume(),500);if(!over)noi()}catch(e){}},1300)
+ }).catch(e=>{if(over)return;over=true;close();rej(e)});
  return{stop:()=>end(true),cancel:()=>end(false),done}}
 /* cắt im lặng hai đầu; không có tiếng nói thì voice=0 */
 function trim(x){const H=160,n=Math.floor(x.length/H),e=new Float32Array(n);let mx=0;for(let i=0;i<n;i++){let s=0;for(let j=0;j<H;j++)s+=x[i*H+j]*x[i*H+j];e[i]=Math.sqrt(s/H);mx=Math.max(mx,e[i])}
- const srt=[...e].sort((a,b)=>a-b),fl=srt[Math.floor(n*.1)]||0,th=Math.max(.003,fl*2.5,mx*.06);let a=-1,b=-1,v=0;for(let i=0;i<n;i++)if(e[i]>th){if(a<0)a=i;b=i;v++}
- if(v<12||mx<.006)return{x:x.slice(0,0),url:'',voice:0};a=Math.max(0,a-20);b=Math.min(n,b+25);const y=x.slice(a*H,b*H);return{x:y,url:root.URL&&URL.createObjectURL?wavURL(y):'',voice:v/100}}
+ const srt=[...e].sort((a,b)=>a-b),fl=srt[Math.floor(n*.1)]||0,th=Math.max(.0012,Math.min(fl*2.5,mx*.3),mx*.06);let a=-1,b=-1,v=0;for(let i=0;i<n;i++)if(e[i]>th){if(a<0)a=i;b=i;v++}
+ if(v<12||mx<.0025||mx<fl*2.5)return{x:x.slice(0,0),url:'',voice:0};a=Math.max(0,a-20);b=Math.min(n,b+25);const y=x.slice(a*H,b*H);return{x:y,url:root.URL&&URL.createObjectURL?wavURL(y):'',voice:v/100}}
 const errMsg=e=>{const n=e&&e.name;return n==='NotAllowedError'||n==='SecurityError'?'mic':n==='NotFoundError'?'none':n==='NotReadableError'||n==='AbortError'?'busy':'tai'};
 
 root.YaoPhatAm={ngheTuDo,load,loadMap,judge,parse,can,record,grade,analyse,greedy,encode,resample,trim,errMsg,ready:()=>!!enc,_:{fbank,pitch,toneFeat,CFG,fId,iId}};

@@ -276,7 +276,7 @@ function listen(n,k,id,btn){
  L.r=PA.record({limit:Math.min(40000,7000+len*700),quiet:len>12?1.9:1.5,onstart:()=>say('Máy đang nghe em…'),onlevel:v=>{const i=box.querySelector('i');if(i)i.style.width=Math.round(Math.sqrt(v)*100)+'%'}});
  warm();
  L.r.done.then(async v=>{if(!v){if(LISTEN===L)LISTEN=null;refresh();return}
-  if(!v.voice){LISTEN=null;C.toast('Chưa nghe thấy tiếng, em bấm 🎤 nói to và gần micro hơn nhé.');refresh();return}
+  if(!v.voice){LISTEN=null;C.toast(v.im?'Micro của máy đang không có tiếng. Em tắt hẳn ứng dụng khác đang dùng micro (Zalo, cuộc gọi) rồi mở lại trang nhé.':'Chưa nghe thấy tiếng, em bấm 🎤 nói to và gần micro hơn nhé.');refresh();return}
   L.wait=true;btn.disabled=true;say(PA.ready()?'Đang chấm…':'Đang tải bộ chấm phát âm (chỉ lần đầu)…');
   if(MINE[id])URL.revokeObjectURL(MINE[id]);MINE[id]=v.url;
   try{const M=await PA.loadMap(C.CONTENT+'phat-am.json');await PA.load();say('Đang chấm…');await new Promise(r=>setTimeout(r,30));
