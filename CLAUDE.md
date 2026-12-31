@@ -310,3 +310,5 @@ Lôi Đài: trò màn chiếu `hopqua` (hộp quà: câu hỏi hoặc hộp may 
 ## Tiến độ lớp (cô duyệt 29/12/2026, cả hai web giống nhau)
 - Trang giáo viên, ngay trên “Học viên”: `tienDoHTML` (mỗi em: đang ở bài/gian nào, buổi đạt đủ 3 gian, buổi xong trọn, học gần nhất; ≥7 ngày tô đỏ), bấm tên mở `tdChiTiet` (từng buổi × từng gian, điểm cao nhất). Lấy từ tiến độ đã lưu (`done`, `last`, `sk`, `updated_at`) và bài nộp, KHÔNG cần SQL mới. Điểm Du Nghệ và Luyện tổng hợp không lưu lên máy chủ nên Du Nghệ chỉ có ✓.
 - **Cô bỏ khung đặt “Hạn nộp BTVN” ở trang giáo viên (29/12/2026)**: không hiện lại. Bảng `deadlines` và hạn đã đặt trước đó vẫn còn.
+
+- **Âm từ mới trong Cẩm Nang (31/12/2026, cô yêu cầu giọng sách)**: bảng Từ vựng, Flashcard và “Từ đã lưu” lấy âm `vocab[].a` của bài (`sachAu`, `loaTu` trong page.html; tìm bài đang xem trước, rồi các bài khác, buổi phát âm so theo phiên âm); chỉ khi không có tệp mới dùng giọng trình duyệt. Trước đó mọi nút loa ở đây gọi `say()` (giọng máy). Nút nghe CÂU VÍ DỤ ở Tổng hợp từ vựng vẫn là giọng trình duyệt.

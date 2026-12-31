@@ -584,14 +584,18 @@ const mountPZ=async()=>{const el=document.getElementById('pz');if(PZ&&(!el||PZ.r
   PZ=new YaoPresenter(el,PZdata[n],CONTENT,{start:Math.min(start,PZdata[n].slides.length-1)});window.__pz=PZ;
   PZ.onchange=i=>{try{sessionStorage.setItem('pz:'+n,i)}catch(e){}};
  }catch(e){el.innerHTML='<div class="pz-load">Chưa mở được bài giảng. Kiểm tra mạng rồi tải lại trang.</div>'}};
+/* âm từ mới lấy giọng sách (vocab của bài), không có mới dùng giọng máy */
+const sachAu=(h,p,n)=>{const f=(L,t)=>((L||[]).find(w=>w.a&&t(w))||{}).a,q=t=>f(VOCAB[n],t)||KEYS.reduce((a,k)=>a||f(VOCAB[k],t),''),x=(p||'').toLowerCase();
+ return f(VOCAB[n],w=>w.h===h)||f(VOCAB[n],w=>x&&w.h.toLowerCase()===x)||(x&&q(w=>w.h===h&&w.p.toLowerCase()===x))||q(w=>w.h===h)};
+const loaTu=(h,p,n)=>{const a=sachAu(h,p,n);return a?`data-pa="${esc(a)}"`:`data-say="${esc(h)}"`};
 const notebook=n=>{const N=NOTE[n];
  if(!N)return mascot('guide',`Cẩm Nang ${LS(n)} sẽ có khi cô đưa từ vựng và ngữ pháp vào.`);
  const T=[['vocab','Từ vựng'],['flash','Flashcard'],['gram','Ngữ pháp'],['keys','Trọng tâm']];
  let c='';
- if(tab==='vocab')c=`<div style="overflow-x:auto"><table class="vocab"><thead><tr><th>Chữ</th><th>Pinyin</th><th>Nghĩa</th><th class="ex">Ví dụ</th><th></th></tr></thead><tbody>${N.vocab.map(([h,p,m,e])=>{const st=S.star.includes(h);return `<tr><td class="h">${h}</td><td class="py">${p}</td><td>${m}</td><td class="ex zh">${e}</td><td style="white-space:nowrap"><button class="icon" type="button" data-say="${h}" aria-label="Nghe ${h}">${SPK}</button> <button class="icon${st?' on':''}" type="button" data-star="${h}" aria-label="${st?'Bỏ lưu':'Lưu'} ${h}">${st?'★':'☆'}</button></td></tr>`}).join('')}</tbody></table></div>`;
+ if(tab==='vocab')c=`<div style="overflow-x:auto"><table class="vocab"><thead><tr><th>Chữ</th><th>Pinyin</th><th>Nghĩa</th><th class="ex">Ví dụ</th><th></th></tr></thead><tbody>${N.vocab.map(([h,p,m,e])=>{const st=S.star.includes(h);return `<tr><td class="h">${h}</td><td class="py">${p}</td><td>${m}</td><td class="ex zh">${e}</td><td style="white-space:nowrap"><button class="icon" type="button" ${loaTu(h,p,n)} aria-label="Nghe ${h}">${SPK}</button> <button class="icon${st?' on':''}" type="button" data-star="${h}" aria-label="${st?'Bỏ lưu':'Lưu'} ${h}">${st?'★':'☆'}</button></td></tr>`}).join('')}</tbody></table></div>`;
  if(tab==='flash'){const L=N.vocab,[h,p,m,e]=L[fi%L.length],kn=S.known.includes(h);
   c=`<div class="fc"><button class="fcard" type="button" id="fcard" aria-label="Lật thẻ">${flip?`<span class="h" style="font-size:56px">${h}</span><span class="py">${p}</span><span class="vi">${m}</span><span class="ex">${e}</span>`:`<span class="h">${h}</span><span class="hint">Chạm để lật thẻ</span>`}</button>
-  <div class="fcnav"><button class="btn ghost" type="button" data-fc="-1" aria-label="Thẻ trước">‹</button><span>${fi%L.length+1} / ${L.length}</span><button class="icon" type="button" data-say="${h}" aria-label="Nghe">${SPK}</button><button class="btn${kn?' jade':' ghost'}" type="button" data-known="${h}">${kn?'✓ Đã thuộc':'Đánh dấu thuộc'}</button><button class="btn ghost" type="button" data-fc="1" aria-label="Thẻ sau">›</button></div></div>`}
+  <div class="fcnav"><button class="btn ghost" type="button" data-fc="-1" aria-label="Thẻ trước">‹</button><span>${fi%L.length+1} / ${L.length}</span><button class="icon" type="button" ${loaTu(h,p,n)} aria-label="Nghe">${SPK}</button><button class="btn${kn?' jade':' ghost'}" type="button" data-known="${h}">${kn?'✓ Đã thuộc':'Đánh dấu thuộc'}</button><button class="btn ghost" type="button" data-fc="1" aria-label="Thẻ sau">›</button></div></div>`}
  if(tab==='gram')c=N.gram.map(g=>`<div class="gram"><h3>${g.t}</h3><div class="lab">Ví dụ</div>${g.ex.map(([a,b])=>`<div class="ex">${a}<small>${b}</small></div>`).join('')}<div class="lab">Câu hỏi</div><div>${g.q}</div><details><summary>Xem giải thích</summary><div>${g.a}</div></details></div>`).join('');
  if(tab==='keys')c=`<div class="keys">${N.keys.map(x=>`<div>${x}</div>`).join('')}</div>`;
  return `${SAMPLE[n]?`<div class="note">Nội dung mẫu để xem cách trình bày, cô sẽ thay bằng từ vựng và ngữ pháp Bài ${n}.</div>`:''}<div class="tabs" role="tablist">${T.map(([id,l])=>`<button role="tab" type="button" aria-selected="${tab===id}" data-tab="${id}">${l}</button>`).join('')}</div>${c}`};
@@ -688,7 +692,7 @@ const moRong=()=>{if(!MR){fetch(CONTENT+'mo-rong.json',{cache:'no-cache'}).then(
 const curFlash=()=>location.hash==='#tui-mo-rong'?((MR&&MR.topics[TQ.topic])||{words:[]}).words:allWords().filter(w=>(TQ.q.trim()||TQ.f==='all'||w.k===TQ.f)&&(!TQ.q.trim()||(w.h+' '+w.p+' '+w.m).toLowerCase().includes(TQ.q.trim().toLowerCase())));
 const bag=()=>`<section class="band"><div class="wrap">
  <h2><span class="cal">锦囊</span>Cẩm Nang của tôi</h2><p class="lead">Mỗi bài một túi gấm: từ vựng, flashcard, ngữ pháp, kiến thức trọng tâm.</p>
- ${S.star.length?`<div class="gram"><h3 style="font-size:20px;font-family:'Noto Serif',serif;color:var(--ink)">Từ đã lưu</h3><div class="row zh" style="font-size:26px;gap:16px">${S.star.map(h=>`<button type="button" data-say="${esc(h)}" style="min-height:44px">${esc(h)}</button>`).join('')}</div></div>`:''}
+ ${S.star.length?`<div class="gram"><h3 style="font-size:20px;font-family:'Noto Serif',serif;color:var(--ink)">Từ đã lưu</h3><div class="row zh" style="font-size:26px;gap:16px">${S.star.map(h=>`<button type="button" ${loaTu(h)} style="min-height:44px">${esc(h)}</button>`).join('')}</div></div>`:''}
  <div class="grp"><b>Tổng hợp cả cuốn</b><span>ôn trước khi kiểm tra</span></div>
  <div class="map thb"><a class="les final" href="#tui-tong-hop"><img src="h/tong-hop.webp" alt="" style="width:52px"><span class="n">Tổng hợp từ vựng</span><span class="st">${allWords().length} từ, có phần trộn từ để luyện</span></a><a class="les final" href="#tui-ngu-phap"><img src="h/cam-nang.webp" alt="" style="width:52px"><span class="n">Tổng hợp ngữ pháp</span><span class="st">${KEYS.filter(k=>NOTE[k]&&!revOf(k)).reduce((t,k)=>t+NOTE[k].gram.length,0)} điểm ngữ pháp</span></a><a class="les final" href="#tui-mo-rong"><img src="h/mo-rong.webp" alt="" style="width:52px"><span class="n">Túi mở rộng</span><span class="st">Từ vựng theo chủ đề</span></a></div>
  <div class="grp"><b>Từng bài</b><span>từ vựng, flashcard, ngữ pháp, trọng tâm</span></div>
@@ -952,6 +956,7 @@ const route=()=>{const h=location.hash.slice(1);let m,sec='';
 };
 const rerender=()=>{const y=scrollY;route();scrollTo(0,y)};
 const toast=t=>{const d=document.createElement('div');d.className='toast';d.textContent=t;document.body.append(d);setTimeout(()=>d.remove(),2600)};
+let PA=null;
 const say=t=>{try{const u=new SpeechSynthesisUtterance(t);u.lang='zh-CN';u.rate=.8;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
 
 app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
@@ -961,7 +966,7 @@ app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return
  if(b.id==='fcard'){flip=!flip;rerender()}
  if(b.dataset.fc){const L=NOTE[S.last?.n||'1']?.vocab.length||1;fi=(fi+ +b.dataset.fc+L)%L;flip=false;rerender()}
  if(b.dataset.say)say(b.dataset.say);
- if(b.dataset.pa){try{new Audio(CONTENT+b.dataset.pa).play().catch(()=>{})}catch(err){}return}
+ if(b.dataset.pa){try{speechSynthesis.cancel()}catch(err){}try{if(PA)PA.pause();PA=new Audio(CONTENT+b.dataset.pa);PA.play().catch(()=>{})}catch(err){}return}
  if(b.dataset.tan){TQ.an=!TQ.an;rerender();return}
  if(b.dataset.tfc){TQ.fc=!TQ.fc;TQ.i=0;TQ.flip=false;rerender();return}
  if(b.dataset.tflip){TQ.flip=!TQ.flip;rerender();return}
