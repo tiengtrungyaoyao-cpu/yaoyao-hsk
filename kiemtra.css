@@ -26,3 +26,4 @@
 .les.test{border-style:dashed;border-color:var(--red)}.les.test .cal{color:var(--red)}
 .ytest ruby{ruby-position:over}.ytest rt{font-family:Calibri,Carlito,sans-serif;font-size:.6em;color:var(--jade);line-height:1.3}.yt-zh:has(ruby),.yt-o .zh:has(ruby){line-height:2.1}.yt-o .zh ruby,.yt-zh ruby{margin-right:.12em}
 .ytest .yt-zh:has(ruby) .blank{line-height:1.15;vertical-align:baseline}
+.yt-tr{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
