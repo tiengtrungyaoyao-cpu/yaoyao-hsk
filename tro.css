@@ -1,0 +1,53 @@
+/* Trò hành động Du Nghệ Uyển */
+.tr-khoa,.tr-khoa body{overflow:hidden}
+.tr-ov{position:fixed;inset:0;z-index:9000;background:#3b2a1a;font-family:Carlito,Calibri,system-ui,sans-serif;color:#33230f;user-select:none;-webkit-user-select:none;overscroll-behavior:contain}
+.tr-ov canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block}
+.tr-top{position:absolute;left:0;right:0;top:0;padding:calc(8px + env(safe-area-inset-top)) 10px 0;pointer-events:none;display:flex;flex-direction:column;align-items:center;gap:8px}
+.tr-top button{pointer-events:auto}
+.tr-bar{display:flex;align-items:center;gap:8px;width:100%;max-width:980px}
+.tr-bar button{width:40px;height:40px;flex:none;border-radius:50%;border:2px solid #b8862a;background:#fffaf0;color:#6e5534;font-size:16px;cursor:pointer;padding:0}
+.tr-bar button.tat{opacity:.55;text-decoration:line-through}
+.tr-tim{font-size:15px;letter-spacing:-1px;white-space:nowrap;flex:1}
+.tr-dem,.tr-pts{background:rgba(255,250,240,.93);border-radius:99px;padding:3px 10px;font-weight:700;font-size:16px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tr-pts{color:#b02a22}
+.tr-q{background:#fffaf0;border:3px solid #b8862a;border-radius:18px;padding:8px 20px;min-height:54px;max-width:min(680px,100%);display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 12px;text-align:center;font-size:23px;font-weight:700;line-height:1.25;box-shadow:0 5px 0 rgba(90,55,10,.28)}
+.tr-q.pop{animation:trpop .35s}
+@keyframes trpop{0%{transform:scale(.7);opacity:0}70%{transform:scale(1.06)}100%{transform:none;opacity:1}}
+.tr-ov .zh{font-family:"KaiTi","STKaiti","YaoKai",serif;font-weight:400}
+.tr-q .zh{font-size:34px}.tr-q .dai{font-size:20px}.tr-q .zh.dai{font-size:26px}
+.tr-q img{height:min(110px,16vh);max-width:220px;object-fit:contain;border-radius:8px}
+.tr-loa{width:52px;height:52px;border-radius:50%;border:0;background:#b02a22;font-size:26px;cursor:pointer}
+.tr-q .vi{width:100%;font-size:20px}
+.xep{display:flex;flex-wrap:wrap;gap:5px;justify-content:center}
+.xep i{font:normal 26px "KaiTi","STKaiti","YaoKai",serif;min-width:34px;padding:0 6px;border-bottom:3px dashed #b8862a}
+.xep i.on{border-bottom:3px solid #2f7d6e;color:#2f7d6e}
+.tr-fb{position:absolute;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translate(-50%,90px);opacity:0;transition:.22s;background:#fffaf0;border-left:6px solid #2f7d6e;border-radius:10px;padding:8px 16px;font-size:19px;width:max-content;max-width:calc(100% - 24px);box-sizing:border-box;pointer-events:none;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.tr-fb.on{transform:translate(-50%,0);opacity:1}.tr-fb.no{border-color:#b02a22}
+.tr-fb b{font-family:Carlito,Calibri,"KaiTi","STKaiti","YaoKai",sans-serif}
+.tr-man{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:rgba(40,22,8,.55);padding:16px;overflow:auto}
+.tr-man.on{display:flex}
+.tr-hop{background:#fffaf0;border:4px solid #b8862a;border-radius:22px;padding:22px 20px;width:min(420px,100%);max-height:100%;overflow:auto;box-sizing:border-box;text-align:center;animation:trpop .3s}
+.tr-hop .zh{font-size:44px;color:#b8862a;line-height:1.2}
+.tr-hop h3{margin:4px 0 8px;font-size:25px;color:#b02a22}
+.tr-hop p{margin:0 0 14px;font-size:18px;line-height:1.45}
+.tr-hop small{display:block;margin-top:8px;color:#6e5534;font-size:15px}
+.tr-nut{display:block;width:100%;min-height:52px;margin-top:10px;border:0;border-radius:14px;background:#b02a22;color:#fff;font:700 20px Carlito,Calibri,sans-serif;cursor:pointer;box-shadow:0 4px 0 #7c1a14}
+.tr-nut:active{transform:translateY(3px);box-shadow:0 1px 0 #7c1a14}
+.tr-nut.phu{background:#f6e4b0;color:#6e5534;box-shadow:0 4px 0 #d2b565}
+.tr-so{font:140px "KaiTi","STKaiti","YaoKai",serif;color:#fff;text-shadow:0 6px 0 rgba(0,0,0,.35);animation:trpop .4s}
+.tr-lv{height:112px}
+.tr-saos span{font-size:46px;color:#e3d8c2;display:inline-block}
+.tr-saos span.on{color:#f0b429;animation:trpop .45s both}
+.tr-hop .moi{color:#b02a22}
+.tr-on{text-align:left;background:#f9efd8;border-radius:12px;padding:8px 12px;max-height:170px;overflow:auto;font-size:17px}
+.tr-on small{margin:0 0 4px}.tr-on div{padding:3px 0}.tr-on .zh{font-size:24px;color:#33230f}
+.tr-on button{border:0;background:none;font-size:20px;cursor:pointer;min-width:36px;min-height:36px;padding:0}
+@media(max-height:480px){.tr-top{gap:4px}.tr-q{min-height:40px;padding:3px 16px;font-size:19px}.tr-q .zh{font-size:26px}.tr-q img{height:60px}.tr-lv{display:none}}
+@media(prefers-reduced-motion:reduce){.tr-q.pop,.tr-hop,.tr-so,.tr-saos span.on{animation:none}}
+.tr-xoay{display:none;position:absolute;inset:0;z-index:5;background:#fffaf0;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:21px;font-weight:700;text-align:center;padding:16px}
+.tr-xoay b{font-size:56px;color:#b8862a;line-height:1}.tr-xoay .tr-nut{width:200px}
+.tr-ov.xoay .tr-xoay{display:flex}
+/* thẻ chọn trò có hình */
+.yp-card .yp-hinh{display:flex;align-items:center;justify-content:center;gap:4px;width:100%;height:96px;border-radius:10px;margin-bottom:4px;overflow:hidden}
+.yp-hinh img{height:72px;max-width:42%;object-fit:contain;transition:transform .25s}
+.yp-card:hover .yp-hinh img{transform:translateY(-5px) rotate(-6deg)}
