@@ -192,3 +192,5 @@ h2{font-size:clamp(26px,4vw,38px);margin:6px 0 2px;line-height:1.15}h2 .zh{margi
 .cuon{margin-top:18px}.cuon .tg{font-size:20px;padding:10px 26px}
 @media(min-width:901px){.doan.nh .bub{padding-block:5px;margin-bottom:5px}.doan.nh .zh{font-size:26px}.doan.nh .py,.doan.nh .vi{font-size:16px;line-height:1.25}.loi.nh .zh{font-size:29px}.loi.nh .py,.loi.nh .vi{font-size:15px;line-height:1.2}.loi.nh .ph{height:62px}}
 @media(min-width:901px){.tr4.dl .card .t .zh{font-size:23px;line-height:1.25}.tr4.dl .t .py,.tr4.dl .t .vi{font-size:14.5px;line-height:1.25}.tr4.dl .card .ph{height:clamp(120px,27vh,300px)}}
+
+.cdh{width:100%;text-align:center}.cdt{font-size:20px;margin:6px 0 0}.cdh .games{margin:14px 0}.cdh .gcard .ph{height:96px;width:100%}.cdh .gcard .ph .pic{height:96px}.cdh .gcard .ph img{max-height:96px}.cdh .acts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;padding-bottom:14px}

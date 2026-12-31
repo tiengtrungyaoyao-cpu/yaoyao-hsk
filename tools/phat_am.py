@@ -102,7 +102,7 @@ def gom(o, out):
             ms = re.split(r'\s*/\s*', o.get('model', '')); ps = re.split(r'\s*/\s*', o.get('mp') or '')
             out.extend((m, ps[i] if len(ps) == len(ms) else None) for i, m in enumerate(ms))
             out.extend((a, None) for a in o.get('acc', []) + o.get('prefix', []))
-            if ty == 'chat': out.append((o['zh'], o.get('p')))
+            if ty == 'chat' and o.get('zh'): out.append((o['zh'], o.get('p')))
             for g in o.get('keys', []): out.extend((a, None) for a in ([g] if isinstance(g, str) else g))
         for v in o.values(): gom(v, out)
     elif isinstance(o, list):

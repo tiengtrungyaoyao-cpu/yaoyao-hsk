@@ -108,7 +108,7 @@ function stage(title,tools=''){closeStage();ST=document.createElement('section')
  return $('.sbody',ST)}
 const PYV=`<button class="tg" type="button" data-py aria-pressed="true">Pinyin</button><button class="tg" type="button" data-vn aria-pressed="true">Nghĩa</button>`;
 const wirePV=()=>{[['[data-py]','nopy'],['[data-vn]','novi']].forEach(([s,c])=>{const b=$(s,ST);b.onclick=()=>b.setAttribute('aria-pressed',!ST.classList.toggle(c))})};
-function finish(box,key,n,again,extra=''){setStar(key,n);tada();vi('xong');box.innerHTML=`<div class="end"><img src="m/toss.webp" alt="YAOYAO chúc mừng"><h2>${['Con cố thêm chút nữa nhé!','Con làm được rồi!','Con giỏi quá!','Tuyệt vời! Trọn 3 sao!'][n]}</h2>${stars(n)}<div class="acts"><button class="btn w" type="button" data-a>Chơi lại</button><button class="btn" type="button" data-b>Xong</button></div>${extra}</div>`;$('[data-a]',box).onclick=again;$('[data-b]',box).onclick=back;box.scrollTop=0}
+function finish(box,key,n,again,extra=''){const ve=typeof extra==='function'?extra:0;if(ve)extra='';if(!/\.$/.test(key))setStar(key,n);tada();vi('xong');box.innerHTML=`<div class="end"><img src="m/toss.webp" alt="YAOYAO chúc mừng"><h2>${['Con cố thêm chút nữa nhé!','Con làm được rồi!','Con giỏi quá!','Tuyệt vời! Trọn 3 sao!'][n]}</h2>${stars(n)}<div class="acts"><button class="btn w" type="button" data-a>Chơi lại</button><button class="btn" type="button" data-b>Xong</button></div>${extra}</div>`;$('[data-a]',box).onclick=again;$('[data-b]',box).onclick=ve||back;box.scrollTop=0}
 const rate=(first,all)=>{const r=first/all;return r>=.9?3:r>=.6?2:1};
 const prog=(i,n)=>`<div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${i}"><i style="width:${i/n*100}%"></i></div>`;
 /* ---------- Giảng Đường ---------- */
@@ -193,7 +193,7 @@ const PLAY={
  nha(){const b=stage('Về đúng nhà');vi('venha');b.innerHTML='<div data-g></div>';sortGame($('[data-g]',b),D.sort,async(f,n)=>{const r=run;await wait(1300);if(r===run)finish(b,'g-nha',rate(f,n),PLAY.nha)})},
  'n-nghe'(){quiz('Nghe chọn đáp án',D.nghe.map((q,i)=>({...q,g:q.k==='tf'?'dungsai':'chontranh'})),true,(b,f,n)=>finish(b,'n-nghe',rate(f,n),PLAY['n-nghe']))},
  'n-theo'(){speak('Nói theo mẫu','n-theo',D.theo.map(x=>({q:null,a:x.s,img:x.img})),'noitheo')},
- 'n-tl'(){speak('Trả lời câu hỏi','n-tl',D.khaungu,'traloi')}};
+ 'n-tl'(){D.khauchu?chuDe():speak('Trả lời câu hỏi','n-tl',D.khaungu,'traloi')}};
 /* ---------- trò và bài luyện thêm ---------- */
 /* chạy lần lượt n câu: ve(i,xong) vẽ câu i; xong(đúng ngay lần đầu) → câu sau */
 function luot(b,n,ve,key,again){let i=0,f=0;const go=()=>{if(i>=n)return finish(b,key,rate(f,n),again);const r=run;let z=0;ve(i,async(ok,ms=1300)=>{if(z)return;z=1;if(ok)f++;await wait(ms);if(r===run&&b.isConnected){i++;go()}})};go()}
@@ -339,8 +339,12 @@ function hear(btn,cb,tg){if(REC){REC();return}if(AU){AU.pause();const a=AU;AU=nu
  btn.classList.add('on');const r=PA.record({limit:12000,quiet:1.5,onlevel:v=>btn.style.setProperty('--am',Math.min(1,v*2.2).toFixed(2))});REC=c=>{c===true?r.cancel():r.stop()};PA.load().catch(()=>{});
  r.done.then(async v=>{REC=null;btn.classList.remove('on');if(!v)return;if(!v.voice){cb({err:v.im?MICE.im:'Cô chưa nghe thấy. Con nói to hơn nhé.'});return}
   btn.disabled=true;cb({wait:PA.ready()?'Cô đang chấm…':'Cô đang chuẩn bị, con chờ một chút nhé…'});try{const M=await PA.loadMap(DIR+'phat-am.json');await PA.load();await wait(30);cb({r:await PA.judge(v.x,tg,M),url:v.url})}catch(e){cb({err:MICE.tai})}btn.disabled=false}).catch(e=>{REC=null;btn.classList.remove('on');cb({err:MICE[PA.errMsg(e)]||MICE.mic})})}
-function speak(title,key,Q,v){const b=stage(title,PYV);wirePV();let i=0;const sc=[];if(VOICE){PA.load().catch(()=>{});PA.loadMap(DIR+'phat-am.json').catch(()=>{})}
- const draw=async()=>{if(i>=Q.length)return finish(b,key,Math.max(1,Math.round(sc.reduce((a,x)=>a+(x||0),0)/Q.length)),()=>speak(title,key,Q,v));const x=Q[i],s=x.q||x.a;
+/* bài ôn tập: câu hỏi chia theo chủ đề; sao chung của phần = trung bình các chủ đề (tools/yct_khau.py) */
+function chuDe(){const C=D.khauchu,K=i=>'n-tl.'+i,b=stage('Trả lời câu hỏi'),xong=C.filter((c,i)=>G(K(i))).length,mo1=(t,k,Q)=>speak(t,k,Q,'traloi',()=>{if(k!=='n-tl.'){const n=tb(C.map((c,i)=>K(i)));if(C.every((c,i)=>G(K(i))))setStar('n-tl',Math.max(1,n))}chuDe()});
+ b.innerHTML=`<div class="wrap cdh"><p class="cdt">Con chọn một chủ đề rồi trả lời cô nhé. Đã xong <b>${xong}/${C.length}</b> chủ đề.</p><div class="games">${C.map((c,i)=>`<button class="gcard" type="button" data-cd="${i}"><span class="ph">${pic(c.img)}</span><span class="zh">${c.zh}</span>${c.vi}<small>${c.n} câu</small>${stars(G(K(i)))}</button>`).join('')}</div><div class="acts"><button class="btn w" type="button" data-cd="r">10 câu bất kỳ</button><button class="btn" type="button" data-cd="a">Hỏi hết ${D.khaungu.length} câu</button></div></div>`;
+ b.onclick=e=>{const x=e.target.closest('[data-cd]');if(!x)return;b.onclick=null;const i=x.dataset.cd;i==='r'?mo1('10 câu bất kỳ','n-tl.',shuf(D.khaungu).slice(0,10)):i==='a'?mo1('Hỏi hết','n-tl',D.khaungu):mo1(C[i].vi,K(i),D.khaungu.filter(q=>q.c===+i))}}
+function speak(title,key,Q,v,ve){const b=stage(title,PYV);wirePV();let i=0;const sc=[];if(VOICE){PA.load().catch(()=>{});PA.loadMap(DIR+'phat-am.json').catch(()=>{})}
+ const draw=async()=>{if(i>=Q.length)return finish(b,key,Math.max(1,Math.round(sc.reduce((a,x)=>a+(x||0),0)/Q.length)),()=>speak(title,key,Q,v,ve),ve);const x=Q[i],s=x.q||x.a;
   b.innerHTML=`<div class="qz">${prog(i,Q.length)}${x.img?`<div class="one" style="height:clamp(${x.q?'90px,16vh,150px':'120px,26vh,230px'})">${pic(x.img)}</div>`:''}<div class="rd">${txt(s)}</div>${x.q?`<div data-m><button class="btn w" type="button" data-mau>Xem câu mẫu</button></div>`:''}<div class="sayb"><button class="spk sm" type="button" data-s aria-label="Nghe">${SPK}</button><button class="mic" type="button" data-mic aria-label="Bấm rồi nói">${MIC}</button></div><div class="fbk" aria-live="polite">Bấm mic rồi nói</div><button class="btn" type="button" data-nx>Câu tiếp</button></div>`;
   const fk=$('.fbk',b);$('[data-s]',b).onclick=()=>play(s.au);$('[data-nx]',b).onclick=()=>{if(REC)REC(true);run++;i++;draw()};
   if(x.q)$('[data-mau]',b).onclick=()=>{$('[data-m]',b).innerHTML=`<div class="rd" style="background:var(--pinkbg)">${txt(x.a)}</div>`;play(x.a.au)};

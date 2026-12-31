@@ -1816,6 +1816,57 @@
  "khaungu": [
   {
    "q": {
+    "zh": "你好！",
+    "py": "Nǐ hǎo!",
+    "vi": "Xin chào!",
+    "au": "1/s/2-2_76.mp3"
+   },
+   "a": {
+    "zh": "你好！",
+    "py": "Nǐ hǎo!",
+    "vi": "Xin chào!",
+    "au": "1/s/2-2_76.mp3"
+   },
+   "keys": "你好|好",
+   "img": "1-bk1",
+   "c": 0
+  },
+  {
+   "q": {
+    "zh": "老师好！",
+    "py": "Lǎoshī hǎo!",
+    "vi": "Em chào cô ạ!",
+    "au": "1/s/2-9_13.mp3"
+   },
+   "a": {
+    "zh": "你好！",
+    "py": "Nǐ hǎo!",
+    "vi": "Xin chào!",
+    "au": "1/s/2-2_76.mp3"
+   },
+   "keys": "好",
+   "img": "1-kinh",
+   "c": 0
+  },
+  {
+   "q": {
+    "zh": "你好吗？",
+    "py": "Nǐ hǎo ma?",
+    "vi": "Bạn khỏe không?",
+    "au": "2/sk/99bd01f122.mp3"
+   },
+   "a": {
+    "zh": "我很好。",
+    "py": "Wǒ hěn hǎo.",
+    "vi": "Mình rất khỏe.",
+    "au": "2/sk/6630a1feab.mp3"
+   },
+   "keys": "好",
+   "img": "2-hoi",
+   "c": 0
+  },
+  {
+   "q": {
     "zh": "你叫什么名字？",
     "py": "Nǐ jiào shénme míngzi?",
     "vi": "Con tên là gì?",
@@ -1827,22 +1878,60 @@
     "vi": "Con tên là Nguyệt Nguyệt.",
     "au": "sk/3e9869f116.mp3"
    },
-   "keys": "我叫|我是"
+   "keys": "我叫|我是",
+   "img": "2-ten",
+   "c": 0
   },
   {
    "q": {
-    "zh": "你今年几岁？",
-    "py": "Nǐ jīnnián jǐ suì?",
-    "vi": "Năm nay con mấy tuổi?",
-    "au": "sk/685f8e9646.mp3"
+    "zh": "你认识老师吗？",
+    "py": "Nǐ rènshi lǎoshī ma?",
+    "vi": "Con có quen cô giáo không?",
+    "au": "2/sk/6b2060e6e0.mp3"
    },
    "a": {
-    "zh": "我今年八岁。",
-    "py": "Wǒ jīnnián bā suì.",
-    "vi": "Năm nay con 8 tuổi.",
-    "au": "sk/ea8a26f8d9.mp3"
+    "zh": "认识。",
+    "py": "Rènshi.",
+    "vi": "Có quen.",
+    "au": "2/sk/bf0d8b7b1a.mp3"
    },
-   "keys": "岁"
+   "keys": "认识",
+   "img": "2-cogiao",
+   "c": 0
+  },
+  {
+   "q": {
+    "zh": "你高兴吗？",
+    "py": "Nǐ gāoxìng ma?",
+    "vi": "Con có vui không?",
+    "au": "2/sk/6a2f1ab483.mp3"
+   },
+   "a": {
+    "zh": "我很高兴。",
+    "py": "Wǒ hěn gāoxìng.",
+    "vi": "Mình rất vui.",
+    "au": "2/sk/8d840ce699.mp3"
+   },
+   "keys": "高兴",
+   "img": "2-vui",
+   "c": 0
+  },
+  {
+   "q": {
+    "zh": "再见！",
+    "py": "Zàijiàn!",
+    "vi": "Tạm biệt!",
+    "au": "1/s/2-16_12.mp3"
+   },
+   "a": {
+    "zh": "再见！",
+    "py": "Zàijiàn!",
+    "vi": "Tạm biệt!",
+    "au": "1/s/2-16_12.mp3"
+   },
+   "keys": "再见",
+   "img": "1-bk3",
+   "c": 0
   },
   {
    "q": {
@@ -1857,37 +1946,111 @@
     "vi": "Con là người Việt Nam.",
     "au": "sk/4d61a5cfbc.mp3"
    },
-   "keys": "人"
+   "keys": "人",
+   "img": "3-coviet",
+   "c": 1
   },
   {
    "q": {
-    "zh": "你的个子怎么样？高吗？",
-    "py": "Nǐ de gèzi zěnmeyàng? Gāo ma?",
-    "vi": "Vóc dáng con thế nào? Có cao không?",
-    "au": "sk/5358b35da0.mp3"
+    "zh": "你是中国人吗？",
+    "py": "Nǐ shì Zhōngguó rén ma?",
+    "vi": "Bạn là người Trung Quốc à?",
+    "au": "3/sk/a0935b3843.mp3"
    },
    "a": {
-    "zh": "我的个子很高。",
-    "py": "Wǒ de gèzi hěn gāo.",
-    "vi": "Con rất cao.",
-    "au": "sk/5fd76a4da2.mp3"
+    "zh": "不是，我是越南人。",
+    "py": "Bú shì, wǒ shì Yuènán rén.",
+    "vi": "Không ạ, con là người Việt Nam.",
+    "au": "kn/sk/20f79c1c2b.mp3"
    },
-   "keys": "高|小|大"
+   "keys": "不是|越南",
+   "img": "3-cotrung",
+   "c": 1
   },
   {
    "q": {
-    "zh": "你的生日是几月几号？",
-    "py": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
-    "vi": "Sinh nhật con ngày mấy tháng mấy?",
-    "au": "sk/78af492c8c.mp3"
+    "zh": "她是谁？",
+    "py": "Tā shì shéi?",
+    "vi": "Bạn ấy là ai?",
+    "au": "3/sk/56eb27264f.mp3"
    },
    "a": {
-    "zh": "我的生日是五月六号。",
-    "py": "Wǒ de shēngrì shì wǔ yuè liù hào.",
-    "vi": "Sinh nhật con là ngày 6 tháng 5.",
-    "au": "sk/8097a56fdf.mp3"
+    "zh": "她是老师。",
+    "py": "Tā shì lǎoshī.",
+    "vi": "Cô ấy là cô giáo.",
+    "au": "3/sk/19b61b8219.mp3"
    },
-   "keys": "月"
+   "keys": "老师",
+   "img": "3-cogiao",
+   "c": 1
+  },
+  {
+   "q": {
+    "zh": "他是谁？",
+    "py": "Tā shì shéi?",
+    "vi": "Đây là ai?",
+    "au": "4/sk/a0b1339f50.mp3"
+   },
+   "a": {
+    "zh": "他是我哥哥。",
+    "py": "Tā shì wǒ gēge.",
+    "vi": "Đây là anh trai mình.",
+    "au": "4/sk/f489b550bb.mp3"
+   },
+   "keys": "哥哥",
+   "img": "gege",
+   "c": 1
+  },
+  {
+   "q": {
+    "zh": "成龙是哪国人？",
+    "py": "Chéng Lóng shì nǎ guó rén?",
+    "vi": "Thành Long là người nước nào?",
+    "au": "3/s/2-9_06.mp3"
+   },
+   "a": {
+    "zh": "中国人。",
+    "py": "Zhōngguó rén.",
+    "vi": "Người Trung Quốc.",
+    "au": "3/s/2-12_95.mp3"
+   },
+   "keys": "中国",
+   "img": "3-cotrung",
+   "c": 1
+  },
+  {
+   "q": {
+    "zh": "他是美国人吗？",
+    "py": "Tā shì Měiguó rén ma?",
+    "vi": "Bạn ấy là người Mỹ à?",
+    "au": "kn/sk/0b12930e46.mp3"
+   },
+   "a": {
+    "zh": "不是，他是日本人。",
+    "py": "Bú shì, tā shì Rìběn rén.",
+    "vi": "Không ạ, bạn ấy là người Nhật.",
+    "au": "kn/sk/5d0b6c6b99.mp3"
+   },
+   "keys": "日本",
+   "img": "3-conhat",
+   "c": 1
+  },
+  {
+   "q": {
+    "zh": "你妈妈是哪国人？",
+    "py": "Nǐ māma shì nǎ guó rén?",
+    "vi": "Mẹ con là người nước nào?",
+    "au": "4/sk/c92099f0d8.mp3"
+   },
+   "a": {
+    "zh": "我妈妈是越南人。",
+    "py": "Wǒ māma shì Yuènán rén.",
+    "vi": "Mẹ mình là người Việt Nam.",
+    "au": "4/sk/81745392a1.mp3"
+   },
+   "keys": "人",
+   "img": "mama",
+   "c": 1
   },
   {
    "q": {
@@ -1902,22 +2065,332 @@
     "vi": "Nhà con có 4 người: bố, mẹ, chị và con. Chị 10 tuổi, con 8 tuổi.",
     "au": "sk/63e1d1e7f9.mp3"
    },
-   "keys": "口人|爸|妈"
+   "keys": "口人|爸|妈",
+   "img": "4-n4",
+   "c": 2
   },
   {
    "q": {
-    "zh": "你喜欢吃什么？你的家喜欢吃什么？",
-    "py": "Nǐ xǐhuan chī shénme? Nǐ de jiā xǐhuan chī shénme?",
-    "vi": "Con thích ăn gì? Nhà con thích ăn gì?",
-    "au": "sk/98529d8335.mp3"
+    "zh": "你今年几岁？",
+    "py": "Nǐ jīnnián jǐ suì?",
+    "vi": "Năm nay con mấy tuổi?",
+    "au": "sk/685f8e9646.mp3"
    },
    "a": {
-    "zh": "我喜欢吃蛋糕，爸爸妈妈喜欢吃面条。",
-    "py": "Wǒ xǐhuan chī dàngāo, bàba māma xǐhuan chī miàntiáo.",
-    "vi": "Con thích ăn bánh ga-tô, bố mẹ thích ăn mì.",
-    "au": "sk/ea0d10ab4d.mp3"
+    "zh": "我今年八岁。",
+    "py": "Wǒ jīnnián bā suì.",
+    "vi": "Năm nay con 8 tuổi.",
+    "au": "sk/ea8a26f8d9.mp3"
    },
-   "keys": "吃"
+   "keys": "岁",
+   "img": "5-be8",
+   "c": 2
+  },
+  {
+   "q": {
+    "zh": "你有姐姐吗？",
+    "py": "Nǐ yǒu jiějie ma?",
+    "vi": "Bạn có chị gái không?",
+    "au": "4/s/2-17_44.mp3"
+   },
+   "a": {
+    "zh": "没有。",
+    "py": "Méiyǒu.",
+    "vi": "Không có.",
+    "au": "4/sk/45a009ca83.mp3"
+   },
+   "keys": "有",
+   "img": "jiejie",
+   "c": 2
+  },
+  {
+   "q": {
+    "zh": "你有几个姐姐？",
+    "py": "Nǐ yǒu jǐ ge jiějie?",
+    "vi": "Con có mấy chị gái?",
+    "au": "kn/sk/01dcae22ad.mp3"
+   },
+   "a": {
+    "zh": "我有一个姐姐。",
+    "py": "Wǒ yǒu yí ge jiějie.",
+    "vi": "Mình có một chị gái.",
+    "au": "4/sk/8125f56f17.mp3"
+   },
+   "keys": "个|没有",
+   "img": "4-2chi",
+   "c": 2
+  },
+  {
+   "q": {
+    "zh": "你有弟弟吗？",
+    "py": "Nǐ yǒu dìdi ma?",
+    "vi": "Con có em trai không?",
+    "au": "kn/sk/c69098d69e.mp3"
+   },
+   "a": {
+    "zh": "有，我弟弟六岁。",
+    "py": "Yǒu, wǒ dìdi liù suì.",
+    "vi": "Có ạ, em trai con 6 tuổi.",
+    "au": "kn/sk/a4431aacbc.mp3"
+   },
+   "keys": "有",
+   "img": "5-emtrai",
+   "c": 2
+  },
+  {
+   "q": {
+    "zh": "你妹妹几岁？",
+    "py": "Nǐ mèimei jǐ suì?",
+    "vi": "Em gái con mấy tuổi?",
+    "au": "kn/sk/d133b6492f.mp3"
+   },
+   "a": {
+    "zh": "我妹妹六岁。",
+    "py": "Wǒ mèimei liù suì.",
+    "vi": "Em gái mình 6 tuổi.",
+    "au": "5/sk/04431c996d.mp3"
+   },
+   "keys": "岁|没有",
+   "img": "5-be6",
+   "c": 2
+  },
+  {
+   "q": {
+    "zh": "你爸爸多大？",
+    "py": "Nǐ bàba duō dà?",
+    "vi": "Bố con bao nhiêu tuổi?",
+    "au": "5/sk/ae897cbc45.mp3"
+   },
+   "a": {
+    "zh": "我爸爸三十五岁。",
+    "py": "Wǒ bàba sānshíwǔ suì.",
+    "vi": "Bố mình 35 tuổi.",
+    "au": "5/sk/bf0995561e.mp3"
+   },
+   "keys": "岁",
+   "img": "baba",
+   "c": 2
+  },
+  {
+   "q": {
+    "zh": "你有爷爷和奶奶吗？",
+    "py": "Nǐ yǒu yéye hé nǎinai ma?",
+    "vi": "Con có ông bà không?",
+    "au": "kn/sk/086148d2c4.mp3"
+   },
+   "a": {
+    "zh": "我有爷爷和奶奶，我爱他们。",
+    "py": "Wǒ yǒu yéye hé nǎinai, wǒ ài tāmen.",
+    "vi": "Con có ông bà, con yêu ông bà.",
+    "au": "kn/sk/cf8abf5a95.mp3"
+   },
+   "keys": "有|爱",
+   "img": "5-ong",
+   "c": 2
+  },
+  {
+   "q": {
+    "zh": "你爱爸爸妈妈吗？",
+    "py": "Nǐ ài bàba māma ma?",
+    "vi": "Con có yêu bố mẹ không?",
+    "au": "kn/sk/b93b09d86c.mp3"
+   },
+   "a": {
+    "zh": "我很爱爸爸妈妈。",
+    "py": "Wǒ hěn ài bàba māma.",
+    "vi": "Con rất yêu bố mẹ.",
+    "au": "kn/sk/a68b8916d3.mp3"
+   },
+   "keys": "爱",
+   "img": "mama",
+   "c": 2
+  },
+  {
+   "q": {
+    "zh": "你的个子怎么样？高吗？",
+    "py": "Nǐ de gèzi zěnmeyàng? Gāo ma?",
+    "vi": "Vóc dáng con thế nào? Có cao không?",
+    "au": "sk/5358b35da0.mp3"
+   },
+   "a": {
+    "zh": "我的个子很高。",
+    "py": "Wǒ de gèzi hěn gāo.",
+    "vi": "Con rất cao.",
+    "au": "sk/5fd76a4da2.mp3"
+   },
+   "keys": "高|小|大",
+   "img": "6-dang",
+   "c": 3
+  },
+  {
+   "q": {
+    "zh": "你的头发长吗？",
+    "py": "Nǐ de tóufa cháng ma?",
+    "vi": "Tóc con có dài không?",
+    "au": "6/sk/88bfe160f1.mp3"
+   },
+   "a": {
+    "zh": "我的头发不长。",
+    "py": "Wǒ de tóufa bù cháng.",
+    "vi": "Tóc mình không dài.",
+    "au": "6/sk/8cba1b9278.mp3"
+   },
+   "keys": "长",
+   "img": "6-dai",
+   "c": 3
+  },
+  {
+   "q": {
+    "zh": "你的眼睛大吗？",
+    "py": "Nǐ de yǎnjing dà ma?",
+    "vi": "Mắt con có to không?",
+    "au": "kn/sk/65c369d88c.mp3"
+   },
+   "a": {
+    "zh": "我的眼睛很大。",
+    "py": "Wǒ de yǎnjing hěn dà.",
+    "vi": "Mắt con rất to.",
+    "au": "kn/sk/398e139945.mp3"
+   },
+   "keys": "大|小",
+   "img": "yanjing",
+   "c": 3
+  },
+  {
+   "q": {
+    "zh": "你的手大吗？",
+    "py": "Nǐ de shǒu dà ma?",
+    "vi": "Tay con có to không?",
+    "au": "kn/sk/0e3361a6f6.mp3"
+   },
+   "a": {
+    "zh": "我的手很小。",
+    "py": "Wǒ de shǒu hěn xiǎo.",
+    "vi": "Tay con rất nhỏ.",
+    "au": "kn/sk/8def7e214e.mp3"
+   },
+   "keys": "大|小",
+   "img": "shou",
+   "c": 3
+  },
+  {
+   "q": {
+    "zh": "你爸爸的个子高吗？",
+    "py": "Nǐ bàba de gèzi gāo ma?",
+    "vi": "Bố con có cao không?",
+    "au": "6/sk/bee99b4aad.mp3"
+   },
+   "a": {
+    "zh": "我爸爸的个子很高。",
+    "py": "Wǒ bàba de gèzi hěn gāo.",
+    "vi": "Bố mình rất cao.",
+    "au": "6/sk/a2e10100e1.mp3"
+   },
+   "keys": "高",
+   "img": "6-cao",
+   "c": 3
+  },
+  {
+   "q": {
+    "zh": "谁的鼻子长？",
+    "py": "Shéi de bízi cháng?",
+    "vi": "Mũi ai dài?",
+    "au": "6/sk/6052358af3.mp3"
+   },
+   "a": {
+    "zh": "大象的鼻子长。",
+    "py": "Dàxiàng de bízi cháng.",
+    "vi": "Mũi voi dài.",
+    "au": "6/sk/ff67682218.mp3"
+   },
+   "keys": "大象",
+   "img": "6-voi",
+   "c": 3
+  },
+  {
+   "q": {
+    "zh": "你的嘴巴大吗？",
+    "py": "Nǐ de zuǐba dà ma?",
+    "vi": "Miệng con có to không?",
+    "au": "kn/sk/6122950545.mp3"
+   },
+   "a": {
+    "zh": "我的嘴巴不大。",
+    "py": "Wǒ de zuǐba bú dà.",
+    "vi": "Miệng con không to.",
+    "au": "kn/sk/c0b0e1ab92.mp3"
+   },
+   "keys": "大|小",
+   "img": "6-mieng",
+   "c": 3
+  },
+  {
+   "q": {
+    "zh": "谁的个子高？",
+    "py": "Shéi de gèzi gāo?",
+    "vi": "Ai cao?",
+    "au": "6/sk/e3a65e4994.mp3"
+   },
+   "a": {
+    "zh": "长颈鹿的个子真高！",
+    "py": "Chángjǐnglù de gèzi zhēn gāo!",
+    "vi": "Hươu cao cổ cao thật!",
+    "au": "kn/sk/994e50a44d.mp3"
+   },
+   "keys": "长颈鹿",
+   "img": "6-huou",
+   "c": 3
+  },
+  {
+   "q": {
+    "zh": "谁的耳朵长？",
+    "py": "Shéi de ěrduo cháng?",
+    "vi": "Tai của ai dài?",
+    "au": "kn/sk/b629c96743.mp3"
+   },
+   "a": {
+    "zh": "小兔的耳朵长。",
+    "py": "Xiǎo tù de ěrduo cháng.",
+    "vi": "Tai của thỏ con dài.",
+    "au": "kn/sk/9b2774c512.mp3"
+   },
+   "keys": "兔",
+   "img": "6-taidai",
+   "c": 3
+  },
+  {
+   "q": {
+    "zh": "这是什么？",
+    "py": "Zhè shì shénme?",
+    "vi": "Đây là con gì?",
+    "au": "7/sk/08371f2a20.mp3"
+   },
+   "a": {
+    "zh": "这是狗。",
+    "py": "Zhè shì gǒu.",
+    "vi": "Đây là chó.",
+    "au": "7/sk/519cee12fb.mp3"
+   },
+   "keys": "狗",
+   "img": "gou",
+   "c": 4
+  },
+  {
+   "q": {
+    "zh": "那是什么？",
+    "py": "Nà shì shénme?",
+    "vi": "Kia là con gì?",
+    "au": "7/sk/6b6681403e.mp3"
+   },
+   "a": {
+    "zh": "那是鱼。",
+    "py": "Nà shì yú.",
+    "vi": "Kia là con cá.",
+    "au": "kn/sk/895da3f66f.mp3"
+   },
+   "keys": "鱼",
+   "img": "yu",
+   "c": 4
   },
   {
    "q": {
@@ -1932,7 +2405,400 @@
     "vi": "Có ạ, con rất thích chó con.",
     "au": "sk/0da1743d28.mp3"
    },
-   "keys": "有"
+   "keys": "有",
+   "img": "gou",
+   "c": 4
+  },
+  {
+   "q": {
+    "zh": "你有小猫吗？",
+    "py": "Nǐ yǒu xiǎo māo ma?",
+    "vi": "Bạn có mèo con không?",
+    "au": "7/sk/21923573b8.mp3"
+   },
+   "a": {
+    "zh": "我有一只小猫。",
+    "py": "Wǒ yǒu yì zhī xiǎo māo.",
+    "vi": "Mình có một con mèo con.",
+    "au": "7/sk/0743dbfa6a.mp3"
+   },
+   "keys": "有",
+   "img": "mao",
+   "c": 4
+  },
+  {
+   "q": {
+    "zh": "那是谁的鸟？",
+    "py": "Nà shì shéi de niǎo?",
+    "vi": "Kia là chim của ai?",
+    "au": "7/sk/eb54bd34ee.mp3"
+   },
+   "a": {
+    "zh": "那是爷爷的鸟。",
+    "py": "Nà shì yéye de niǎo.",
+    "vi": "Kia là chim của ông.",
+    "au": "7/sk/6900c04d1f.mp3"
+   },
+   "keys": "的",
+   "img": "niao",
+   "c": 4
+  },
+  {
+   "q": {
+    "zh": "你看，那儿有什么？",
+    "py": "Nǐ kàn, nàr yǒu shénme?",
+    "vi": "Con nhìn xem, đằng kia có gì?",
+    "au": "kn/sk/b0bfaf413f.mp3"
+   },
+   "a": {
+    "zh": "那儿有小鸟。",
+    "py": "Nàr yǒu xiǎo niǎo.",
+    "vi": "Đằng kia có chim con.",
+    "au": "kn/sk/eb22d13284.mp3"
+   },
+   "keys": "鸟",
+   "img": "7-nhieuchim",
+   "c": 4
+  },
+  {
+   "q": {
+    "zh": "我喜欢小狗，你呢？",
+    "py": "Wǒ xǐhuan xiǎo gǒu, nǐ ne?",
+    "vi": "Cô thích chó con, còn con?",
+    "au": "kn/sk/f89603a40d.mp3"
+   },
+   "a": {
+    "zh": "我也喜欢小狗。",
+    "py": "Wǒ yě xǐhuan xiǎo gǒu.",
+    "vi": "Con cũng thích chó con.",
+    "au": "kn/sk/a0ea55d7c5.mp3"
+   },
+   "keys": "也|喜欢",
+   "img": "gou",
+   "c": 4
+  },
+  {
+   "q": {
+    "zh": "这儿的鱼多吗？",
+    "py": "Zhèr de yú duō ma?",
+    "vi": "Cá ở đây có nhiều không?",
+    "au": "kn/sk/f595617b31.mp3"
+   },
+   "a": {
+    "zh": "这儿的鱼很多。",
+    "py": "Zhèr de yú hěn duō.",
+    "vi": "Cá ở đây rất nhiều.",
+    "au": "kn/sk/169c1b1429.mp3"
+   },
+   "keys": "多",
+   "img": "7-nhieu",
+   "c": 4
+  },
+  {
+   "q": {
+    "zh": "你喜欢小猫吗？",
+    "py": "Nǐ xǐhuan xiǎo māo ma?",
+    "vi": "Con có thích mèo con không?",
+    "au": "kn/sk/bfe05fc9ed.mp3"
+   },
+   "a": {
+    "zh": "我很喜欢小猫。",
+    "py": "Wǒ hěn xǐhuan xiǎo māo.",
+    "vi": "Mình rất thích mèo con.",
+    "au": "9/sk/fe2e003e7d.mp3"
+   },
+   "keys": "喜欢",
+   "img": "mao",
+   "c": 4
+  },
+  {
+   "q": {
+    "zh": "你属什么？",
+    "py": "Nǐ shǔ shénme?",
+    "vi": "Bạn tuổi con gì?",
+    "au": "7/sk/2e7495b765.mp3"
+   },
+   "a": {
+    "zh": "我属鸡。",
+    "py": "Wǒ shǔ jī.",
+    "vi": "Mình tuổi gà.",
+    "au": "7/sk/3511706b15.mp3"
+   },
+   "keys": "属|鼠|牛|虎|兔|龙|蛇|马|羊|猴|鸡|狗|猪",
+   "img": "7-ho",
+   "c": 4
+  },
+  {
+   "q": {
+    "zh": "你去哪儿？",
+    "py": "Nǐ qù nǎr?",
+    "vi": "Bạn đi đâu?",
+    "au": "8/sk/1fd66c3a4b.mp3"
+   },
+   "a": {
+    "zh": "我去学校。",
+    "py": "Wǒ qù xuéxiào.",
+    "vi": "Mình đi đến trường.",
+    "au": "8/sk/6658bfe271.mp3"
+   },
+   "keys": "去",
+   "img": "8-odau",
+   "c": 5
+  },
+  {
+   "q": {
+    "zh": "你在哪儿？",
+    "py": "Nǐ zài nǎr?",
+    "vi": "Bạn ở đâu?",
+    "au": "8/sk/5af0f39ab4.mp3"
+   },
+   "a": {
+    "zh": "我在家。",
+    "py": "Wǒ zài jiā.",
+    "vi": "Mình ở nhà.",
+    "au": "8/sk/2bbb5b8d30.mp3"
+   },
+   "keys": "在",
+   "img": "8-o",
+   "c": 5
+  },
+  {
+   "q": {
+    "zh": "你妈妈在哪儿？",
+    "py": "Nǐ māma zài nǎr?",
+    "vi": "Mẹ con ở đâu?",
+    "au": "8/sk/6dfaf3984c.mp3"
+   },
+   "a": {
+    "zh": "我妈妈在家。",
+    "py": "Wǒ māma zài jiā.",
+    "vi": "Mẹ mình ở nhà.",
+    "au": "8/sk/cafa136b34.mp3"
+   },
+   "keys": "在",
+   "img": "mama",
+   "c": 5
+  },
+  {
+   "q": {
+    "zh": "你去商店吗？",
+    "py": "Nǐ qù shāngdiàn ma?",
+    "vi": "Con có đi cửa hàng không?",
+    "au": "kn/sk/4d6230afcb.mp3"
+   },
+   "a": {
+    "zh": "我不去商店，我去学校。",
+    "py": "Wǒ bú qù shāngdiàn, wǒ qù xuéxiào.",
+    "vi": "Con không đi cửa hàng, con đi học.",
+    "au": "kn/sk/ca1709f95b.mp3"
+   },
+   "keys": "去",
+   "img": "shangdian",
+   "c": 5
+  },
+  {
+   "q": {
+    "zh": "你们去哪儿？",
+    "py": "Nǐmen qù nǎr?",
+    "vi": "Các bạn đi đâu?",
+    "au": "8/sk/69b513fbaa.mp3"
+   },
+   "a": {
+    "zh": "我们去公园。",
+    "py": "Wǒmen qù gōngyuán.",
+    "vi": "Chúng mình đi công viên.",
+    "au": "8/sk/8f4d19131e.mp3"
+   },
+   "keys": "去",
+   "img": "8-congvien",
+   "c": 5
+  },
+  {
+   "q": {
+    "zh": "他去医院吗？",
+    "py": "Tā qù yīyuàn ma?",
+    "vi": "Bạn ấy đi bệnh viện à?",
+    "au": "kn/sk/399c88b5e2.mp3"
+   },
+   "a": {
+    "zh": "他不去医院，他回家。",
+    "py": "Tā bú qù yīyuàn, tā huí jiā.",
+    "vi": "Bạn ấy không đi bệnh viện, bạn ấy về nhà.",
+    "au": "kn/sk/5825395340.mp3"
+   },
+   "keys": "去|回家",
+   "img": "8-benhvien",
+   "c": 5
+  },
+  {
+   "q": {
+    "zh": "老师在学校吗？",
+    "py": "Lǎoshī zài xuéxiào ma?",
+    "vi": "Cô giáo có ở trường không?",
+    "au": "kn/sk/0a9fbefabe.mp3"
+   },
+   "a": {
+    "zh": "老师在学校。",
+    "py": "Lǎoshī zài xuéxiào.",
+    "vi": "Cô giáo ở trường.",
+    "au": "kn/sk/b51effb6e0.mp3"
+   },
+   "keys": "在",
+   "img": "2-cogiao",
+   "c": 5
+  },
+  {
+   "q": {
+    "zh": "今天几月几号？",
+    "py": "Jīntiān jǐ yuè jǐ hào?",
+    "vi": "Hôm nay ngày mấy tháng mấy?",
+    "au": "9/sk/864c223466.mp3"
+   },
+   "a": {
+    "zh": "今天三月五号。",
+    "py": "Jīntiān sān yuè wǔ hào.",
+    "vi": "Hôm nay ngày 5 tháng 3.",
+    "au": "9/sk/87acaaa31b.mp3"
+   },
+   "keys": "月|号",
+   "img": "9-homnay",
+   "c": 6
+  },
+  {
+   "q": {
+    "zh": "今天星期几？",
+    "py": "Jīntiān xīngqī jǐ?",
+    "vi": "Hôm nay thứ mấy?",
+    "au": "9/s/2-11_92.mp3"
+   },
+   "a": {
+    "zh": "今天星期五。",
+    "py": "Jīntiān Xīngqīwǔ.",
+    "vi": "Hôm nay thứ Sáu.",
+    "au": "9/s/2-14_56.mp3"
+   },
+   "keys": "星期",
+   "img": "9-tuan",
+   "c": 6
+  },
+  {
+   "q": {
+    "zh": "明天星期几？",
+    "py": "Míngtiān xīngqī jǐ?",
+    "vi": "Ngày mai thứ mấy?",
+    "au": "kn/sk/152dd42cb2.mp3"
+   },
+   "a": {
+    "zh": "明天星期六。",
+    "py": "Míngtiān Xīngqīliù.",
+    "vi": "Ngày mai thứ Bảy.",
+    "au": "kn/sk/350acc909c.mp3"
+   },
+   "keys": "星期",
+   "img": "9-ngaymai",
+   "c": 6
+  },
+  {
+   "q": {
+    "zh": "昨天星期几？",
+    "py": "Zuótiān xīngqī jǐ?",
+    "vi": "Hôm qua thứ mấy?",
+    "au": "kn/sk/15784164e3.mp3"
+   },
+   "a": {
+    "zh": "昨天星期四。",
+    "py": "Zuótiān Xīngqīsì.",
+    "vi": "Hôm qua thứ Năm.",
+    "au": "kn/sk/95f4eaa0d2.mp3"
+   },
+   "keys": "星期",
+   "img": "9-homqua",
+   "c": 6
+  },
+  {
+   "q": {
+    "zh": "你的生日是几月几号？",
+    "py": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+    "vi": "Sinh nhật con ngày mấy tháng mấy?",
+    "au": "sk/78af492c8c.mp3"
+   },
+   "a": {
+    "zh": "我的生日是五月六号。",
+    "py": "Wǒ de shēngrì shì wǔ yuè liù hào.",
+    "vi": "Sinh nhật con là ngày 6 tháng 5.",
+    "au": "sk/8097a56fdf.mp3"
+   },
+   "keys": "月",
+   "img": "shengri",
+   "c": 6
+  },
+  {
+   "q": {
+    "zh": "你喜欢星期几？",
+    "py": "Nǐ xǐhuan xīngqī jǐ?",
+    "vi": "Bạn thích thứ mấy?",
+    "au": "9/sk/453322e082.mp3"
+   },
+   "a": {
+    "zh": "我喜欢星期天。",
+    "py": "Wǒ xǐhuan Xīngqītiān.",
+    "vi": "Mình thích Chủ nhật.",
+    "au": "9/sk/a0951bc5e1.mp3"
+   },
+   "keys": "星期",
+   "img": "9-thich",
+   "c": 6
+  },
+  {
+   "q": {
+    "zh": "星期天你去学校吗？",
+    "py": "Xīngqītiān nǐ qù xuéxiào ma?",
+    "vi": "Chủ nhật con có đi học không?",
+    "au": "kn/sk/9051a3d5ec.mp3"
+   },
+   "a": {
+    "zh": "不去，星期天我在家。",
+    "py": "Bú qù, Xīngqītiān wǒ zài jiā.",
+    "vi": "Không ạ, Chủ nhật con ở nhà.",
+    "au": "kn/sk/f245c6d032.mp3"
+   },
+   "keys": "去|在家",
+   "img": "8-o",
+   "c": 6
+  },
+  {
+   "q": {
+    "zh": "现在几点？",
+    "py": "Xiànzài jǐ diǎn?",
+    "vi": "Bây giờ mấy giờ?",
+    "au": "10/sk/d27df5e734.mp3"
+   },
+   "a": {
+    "zh": "现在十点半。",
+    "py": "Xiànzài shí diǎn bàn.",
+    "vi": "Bây giờ 10 giờ rưỡi.",
+    "au": "10/sk/9a4a7748e7.mp3"
+   },
+   "keys": "点",
+   "img": "~10:30",
+   "c": 7
+  },
+  {
+   "q": {
+    "zh": "现在几点几分？",
+    "py": "Xiànzài jǐ diǎn jǐ fēn?",
+    "vi": "Bây giờ mấy giờ mấy phút?",
+    "au": "kn/sk/f88ed62b9f.mp3"
+   },
+   "a": {
+    "zh": "现在三点二十分。",
+    "py": "Xiànzài sān diǎn èrshí fēn.",
+    "vi": "Bây giờ 3 giờ 20 phút.",
+    "au": "10/sk/f5d29c6e4d.mp3"
+   },
+   "keys": "点",
+   "img": "~3:20",
+   "c": 7
   },
   {
    "q": {
@@ -1947,7 +2813,9 @@
     "vi": "Con dậy lúc 6 giờ.",
     "au": "sk/3e79f9c0d4.mp3"
    },
-   "keys": "点"
+   "keys": "点",
+   "img": "10-day",
+   "c": 7
   },
   {
    "q": {
@@ -1962,7 +2830,213 @@
     "vi": "Con đi học lúc 7 giờ.",
     "au": "sk/b62061c9b7.mp3"
    },
-   "keys": "点"
+   "keys": "点",
+   "img": "xuexiao",
+   "c": 7
+  },
+  {
+   "q": {
+    "zh": "你几点睡觉？",
+    "py": "Nǐ jǐ diǎn shuì jiào?",
+    "vi": "Bạn đi ngủ lúc mấy giờ?",
+    "au": "10/sk/570afb7ff1.mp3"
+   },
+   "a": {
+    "zh": "我晚上九点睡觉。",
+    "py": "Wǒ wǎnshang jiǔ diǎn shuì jiào.",
+    "vi": "Mình đi ngủ lúc 9 giờ tối.",
+    "au": "10/sk/18531ac0fb.mp3"
+   },
+   "keys": "点",
+   "img": "10-ngu",
+   "c": 7
+  },
+  {
+   "q": {
+    "zh": "明天几点见？",
+    "py": "Míngtiān jǐ diǎn jiàn?",
+    "vi": "Ngày mai mấy giờ gặp?",
+    "au": "10/s/2-13_28.mp3"
+   },
+   "a": {
+    "zh": "早上八点见。",
+    "py": "Zǎoshang bā diǎn jiàn.",
+    "vi": "8 giờ sáng gặp nhé.",
+    "au": "10/sk/4d0ac6369a.mp3"
+   },
+   "keys": "点",
+   "img": "10-gap",
+   "c": 7
+  },
+  {
+   "q": {
+    "zh": "你早上四点起床吗？",
+    "py": "Nǐ zǎoshang sì diǎn qǐ chuáng ma?",
+    "vi": "Con dậy lúc 4 giờ sáng à?",
+    "au": "kn/sk/62ac973982.mp3"
+   },
+   "a": {
+    "zh": "不，太早了！",
+    "py": "Bù, tài zǎo le!",
+    "vi": "Không ạ, sớm quá!",
+    "au": "kn/sk/5c00add72a.mp3"
+   },
+   "keys": "不|早",
+   "img": "10-somqua",
+   "c": 7
+  },
+  {
+   "q": {
+    "zh": "你喜欢吃什么？你的家喜欢吃什么？",
+    "py": "Nǐ xǐhuan chī shénme? Nǐ de jiā xǐhuan chī shénme?",
+    "vi": "Con thích ăn gì? Nhà con thích ăn gì?",
+    "au": "sk/98529d8335.mp3"
+   },
+   "a": {
+    "zh": "我喜欢吃蛋糕，爸爸妈妈喜欢吃面条。",
+    "py": "Wǒ xǐhuan chī dàngāo, bàba māma xǐhuan chī miàntiáo.",
+    "vi": "Con thích ăn bánh ga-tô, bố mẹ thích ăn mì.",
+    "au": "sk/ea0d10ab4d.mp3"
+   },
+   "keys": "吃",
+   "img": "dangao",
+   "c": 8
+  },
+  {
+   "q": {
+    "zh": "你吃什么？",
+    "py": "Nǐ chī shénme?",
+    "vi": "Con ăn gì?",
+    "au": "11/s/c1.mp3"
+   },
+   "a": {
+    "zh": "我吃面条。",
+    "py": "Wǒ chī miàntiáo.",
+    "vi": "Mình ăn mì.",
+    "au": "11/sk/54240d41d0.mp3"
+   },
+   "keys": "吃",
+   "img": "mian",
+   "c": 8
+  },
+  {
+   "q": {
+    "zh": "你喝什么？",
+    "py": "Nǐ hē shénme?",
+    "vi": "Bạn uống gì?",
+    "au": "11/sk/ae579830e8.mp3"
+   },
+   "a": {
+    "zh": "我喝牛奶。",
+    "py": "Wǒ hē niúnǎi.",
+    "vi": "Mình uống sữa.",
+    "au": "11/sk/bf9168bfeb.mp3"
+   },
+   "keys": "喝",
+   "img": "niunai",
+   "c": 8
+  },
+  {
+   "q": {
+    "zh": "你喝水吗？",
+    "py": "Nǐ hē shuǐ ma?",
+    "vi": "Con uống nước không?",
+    "au": "kn/sk/224e2c97bc.mp3"
+   },
+   "a": {
+    "zh": "谢谢老师，我喝水。",
+    "py": "Xièxie lǎoshī, wǒ hē shuǐ.",
+    "vi": "Con cảm ơn cô, con uống nước.",
+    "au": "kn/sk/220b94f0e6.mp3"
+   },
+   "keys": "喝|谢谢",
+   "img": "shui",
+   "c": 8
+  },
+  {
+   "q": {
+    "zh": "你吃米饭吗？",
+    "py": "Nǐ chī mǐfàn ma?",
+    "vi": "Con ăn cơm không?",
+    "au": "kn/sk/51c7cb2bed.mp3"
+   },
+   "a": {
+    "zh": "我吃米饭。",
+    "py": "Wǒ chī mǐfàn.",
+    "vi": "Mình ăn cơm.",
+    "au": "11/sk/7a2193080f.mp3"
+   },
+   "keys": "吃",
+   "img": "mifan",
+   "c": 8
+  },
+  {
+   "q": {
+    "zh": "你喜欢苹果吗？",
+    "py": "Nǐ xǐhuan píngguǒ ma?",
+    "vi": "Con có thích táo không?",
+    "au": "kn/sk/feac3f0f73.mp3"
+   },
+   "a": {
+    "zh": "我很喜欢苹果。",
+    "py": "Wǒ hěn xǐhuan píngguǒ.",
+    "vi": "Con rất thích táo.",
+    "au": "kn/sk/e11a05d0f9.mp3"
+   },
+   "keys": "喜欢",
+   "img": "pingguo",
+   "c": 8
+  },
+  {
+   "q": {
+    "zh": "早上你吃什么？",
+    "py": "Zǎoshang nǐ chī shénme?",
+    "vi": "Buổi sáng con ăn gì?",
+    "au": "kn/sk/09f3f20275.mp3"
+   },
+   "a": {
+    "zh": "我早上吃面条。",
+    "py": "Wǒ zǎoshang chī miàntiáo.",
+    "vi": "Buổi sáng con ăn mì.",
+    "au": "kn/sk/e2ed267760.mp3"
+   },
+   "keys": "吃",
+   "img": "10-sang",
+   "c": 8
+  },
+  {
+   "q": {
+    "zh": "牛奶和水，你喝哪个？",
+    "py": "Niúnǎi hé shuǐ, nǐ hē nǎge?",
+    "vi": "Sữa và nước, con uống cái nào?",
+    "au": "11/s/c3.mp3"
+   },
+   "a": {
+    "zh": "我喝牛奶。",
+    "py": "Wǒ hē niúnǎi.",
+    "vi": "Mình uống sữa.",
+    "au": "11/sk/bf9168bfeb.mp3"
+   },
+   "keys": "喝|水|牛奶",
+   "img": "shui",
+   "c": 8
+  },
+  {
+   "q": {
+    "zh": "你妈妈喜欢吃什么？",
+    "py": "Nǐ māma xǐhuan chī shénme?",
+    "vi": "Mẹ con thích ăn gì?",
+    "au": "11/sk/ad3f4e0477.mp3"
+   },
+   "a": {
+    "zh": "我妈妈喜欢吃面条。",
+    "py": "Wǒ māma xǐhuan chī miàntiáo.",
+    "vi": "Mẹ con thích ăn mì.",
+    "au": "11/sk/d368c02b30.mp3"
+   },
+   "keys": "吃",
+   "img": "mama",
+   "c": 8
   }
  ],
  "thi": [
@@ -2304,5 +3378,61 @@
   "gioi": "Con giỏi quá!",
   "thulai": "Gần đúng rồi, con thử lại nhé.",
   "xong": "Chúc mừng con đã làm xong!"
- }
+ },
+ "khauchu": [
+  {
+   "zh": "你好",
+   "vi": "Chào hỏi",
+   "img": "1-vay",
+   "n": 7
+  },
+  {
+   "zh": "哪国人",
+   "vi": "Con là người nước nào",
+   "img": "3-nuoc",
+   "n": 7
+  },
+  {
+   "zh": "我家",
+   "vi": "Gia đình và tuổi",
+   "img": "4-n4",
+   "n": 9
+  },
+  {
+   "zh": "个子 头发",
+   "vi": "Cơ thể",
+   "img": "6-dang",
+   "n": 9
+  },
+  {
+   "zh": "小猫 小狗",
+   "vi": "Con vật",
+   "img": "7-gan",
+   "n": 10
+  },
+  {
+   "zh": "你去哪儿",
+   "vi": "Con đi đâu, ở đâu",
+   "img": "8-odau",
+   "n": 7
+  },
+  {
+   "zh": "几月几号",
+   "vi": "Ngày, tháng, thứ",
+   "img": "9-homnay",
+   "n": 7
+  },
+  {
+   "zh": "现在几点",
+   "vi": "Mấy giờ rồi",
+   "img": "10-bayGio",
+   "n": 7
+  },
+  {
+   "zh": "吃和喝",
+   "vi": "Ăn và uống",
+   "img": "dangao",
+   "n": 9
+  }
+ ]
 }
