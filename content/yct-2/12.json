@@ -960,7 +960,7 @@
    "q": {
     "zh": "谢谢你！",
     "py": "Xièxie nǐ!",
-    "vi": "Cảm ơn bạn!",
+    "vi": "Cảm ơn con!",
     "au": "1/sk/a9c37a2f93.mp3"
    },
    "a": {
@@ -994,13 +994,13 @@
    "q": {
     "zh": "我可以坐这儿吗？",
     "py": "Wǒ kěyǐ zuò zhèr ma?",
-    "vi": "Mình ngồi đây được không?",
+    "vi": "Con ngồi đây được không?",
     "au": "1/sk/ad1930a1ba.mp3"
    },
    "a": {
     "zh": "可以，请坐。",
     "py": "Kěyǐ, qǐng zuò.",
-    "vi": "Được, mời bạn ngồi.",
+    "vi": "Được, mời con ngồi.",
     "au": "1/sk/cd0dd1e173.mp3"
    },
    "keys": "可以|坐",
@@ -1011,13 +1011,13 @@
    "q": {
     "zh": "你喝水吗？",
     "py": "Nǐ hē shuǐ ma?",
-    "vi": "Bạn uống nước không?",
+    "vi": "Con uống nước không?",
     "au": "1/sk/224e2c97bc.mp3"
    },
    "a": {
     "zh": "不喝，谢谢。",
     "py": "Bù hē, xièxie.",
-    "vi": "Mình không uống, cảm ơn.",
+    "vi": "Con không uống, cảm ơn.",
     "au": "1/sk/ac2a30ea46.mp3"
    },
    "keys": "喝|谢谢",
@@ -1062,13 +1062,13 @@
    "q": {
     "zh": "你早上几点起床？",
     "py": "Nǐ zǎoshang jǐ diǎn qǐ chuáng?",
-    "vi": "Buổi sáng bạn dậy lúc mấy giờ?",
+    "vi": "Buổi sáng con dậy lúc mấy giờ?",
     "au": "2/s/2-3_08.mp3"
    },
    "a": {
     "zh": "我早上六点起床。",
     "py": "Wǒ zǎoshang liù diǎn qǐ chuáng.",
-    "vi": "Mình dậy lúc 6 giờ sáng.",
+    "vi": "Con dậy lúc 6 giờ sáng.",
     "au": "2/sk/4ed0aa7375.mp3"
    },
    "keys": "点",
@@ -1113,13 +1113,13 @@
    "q": {
     "zh": "你晚上几点睡觉？",
     "py": "Nǐ wǎnshang jǐ diǎn shuì jiào?",
-    "vi": "Buổi tối bạn ngủ lúc mấy giờ?",
+    "vi": "Buổi tối con ngủ lúc mấy giờ?",
     "au": "2/sk/535dae1b21.mp3"
    },
    "a": {
     "zh": "我九点睡觉。",
     "py": "Wǒ jiǔ diǎn shuì jiào.",
-    "vi": "Mình đi ngủ lúc 9 giờ.",
+    "vi": "Con đi ngủ lúc 9 giờ.",
     "au": "2/sk/74145d79bc.mp3"
    },
    "keys": "点",
@@ -1181,13 +1181,13 @@
    "q": {
     "zh": "星期天你做什么？",
     "py": "Xīngqītiān nǐ zuò shénme?",
-    "vi": "Chủ nhật bạn làm gì?",
+    "vi": "Chủ nhật con làm gì?",
     "au": "11/sk/b55804dd40.mp3"
    },
    "a": {
     "zh": "我和爸爸运动。",
     "py": "Wǒ hé bàba yùndòng.",
-    "vi": "Mình tập thể thao với bố.",
+    "vi": "Con tập thể thao với bố.",
     "au": "11/sk/f63c34ac4d.mp3"
    },
    "keys": "运动|看|玩|学习|去|画",
@@ -1198,7 +1198,7 @@
    "q": {
     "zh": "你的房间里有什么？",
     "py": "Nǐ de fángjiān lǐ yǒu shénme?",
-    "vi": "Phòng của bạn có gì?",
+    "vi": "Phòng của con có gì?",
     "au": "3/sk/b688335bfb.mp3"
    },
    "a": {
@@ -1215,7 +1215,7 @@
    "q": {
     "zh": "你的铅笔在哪儿？",
     "py": "Nǐ de qiānbǐ zài nǎr?",
-    "vi": "Bút chì của bạn ở đâu?",
+    "vi": "Bút chì của con ở đâu?",
     "au": "3/sk/ecdf4d46d5.mp3"
    },
    "a": {
@@ -1351,13 +1351,13 @@
    "q": {
     "zh": "你喜欢看电视吗？",
     "py": "Nǐ xǐhuan kàn diànshì ma?",
-    "vi": "Bạn thích xem ti vi không?",
+    "vi": "Con thích xem ti vi không?",
     "au": "3/sk/f708c680f1.mp3"
    },
    "a": {
     "zh": "喜欢。",
     "py": "Xǐhuan.",
-    "vi": "Mình thích.",
+    "vi": "Con thích.",
     "au": "3/sk/101a67836a.mp3"
    },
    "keys": "喜欢",
@@ -1368,13 +1368,13 @@
    "q": {
     "zh": "你喜欢什么颜色？",
     "py": "Nǐ xǐhuan shénme yánsè?",
-    "vi": "Bạn thích màu gì?",
+    "vi": "Con thích màu gì?",
     "au": "4/sk/93f8f3cecf.mp3"
    },
    "a": {
     "zh": "我喜欢红色。",
     "py": "Wǒ xǐhuan hóngsè.",
-    "vi": "Mình thích màu đỏ.",
+    "vi": "Con thích màu đỏ.",
     "au": "4/sk/24fe752306.mp3"
    },
    "keys": "色",
@@ -1504,7 +1504,7 @@
    "q": {
     "zh": "你的书包里有什么？",
     "py": "Nǐ de shūbāo lǐ yǒu shénme?",
-    "vi": "Trong cặp của bạn có gì?",
+    "vi": "Trong cặp của con có gì?",
     "au": "4/sk/f7a2fbf5d3.mp3"
    },
    "a": {
@@ -1538,13 +1538,13 @@
    "q": {
     "zh": "你叫什么名字？",
     "py": "Nǐ jiào shénme míngzi?",
-    "vi": "Bạn tên là gì?",
+    "vi": "Con tên là gì?",
     "au": "4/sk/3523f99ca2.mp3"
    },
    "a": {
     "zh": "我叫月月。",
     "py": "Wǒ jiào Yuèyue.",
-    "vi": "Mình tên là Nguyệt Nguyệt.",
+    "vi": "Con tên là Nguyệt Nguyệt.",
     "au": "4/sk/b56619bd4d.mp3"
    },
    "keys": "我|叫",
@@ -1555,13 +1555,13 @@
    "q": {
     "zh": "你会不会说汉语？",
     "py": "Nǐ huì bu huì shuō Hànyǔ?",
-    "vi": "Bạn biết nói tiếng Trung không?",
+    "vi": "Con biết nói tiếng Trung không?",
     "au": "12/sk/01535eae5b.mp3"
    },
    "a": {
     "zh": "我会说汉语。",
     "py": "Wǒ huì shuō Hànyǔ.",
-    "vi": "Mình biết nói tiếng Trung.",
+    "vi": "Con biết nói tiếng Trung.",
     "au": "12/sk/f2167d94d8.mp3"
    },
    "keys": "会",
@@ -1578,7 +1578,7 @@
    "a": {
     "zh": "我会唱歌。",
     "py": "Wǒ huì chàng gē.",
-    "vi": "Mình biết hát.",
+    "vi": "Con biết hát.",
     "au": "5/sk/79057def2e.mp3"
    },
    "keys": "会",
@@ -1606,13 +1606,13 @@
    "q": {
     "zh": "你会不会做饭？",
     "py": "Nǐ huì bu huì zuò fàn?",
-    "vi": "Bạn biết nấu ăn không?",
+    "vi": "Con biết nấu ăn không?",
     "au": "5/sk/cfbd47b1f4.mp3"
    },
    "a": {
     "zh": "我不会做饭。",
     "py": "Wǒ bú huì zuò fàn.",
-    "vi": "Mình không biết nấu ăn.",
+    "vi": "Con không biết nấu ăn.",
     "au": "5/sk/e331d937dc.mp3"
    },
    "keys": "会",
@@ -1623,13 +1623,13 @@
    "q": {
     "zh": "你妈妈会做什么？",
     "py": "Nǐ māma huì zuò shénme?",
-    "vi": "Mẹ bạn biết nấu món gì?",
+    "vi": "Mẹ con biết nấu món gì?",
     "au": "5/sk/16d9036730.mp3"
    },
    "a": {
     "zh": "我妈妈会做面条。",
     "py": "Wǒ māma huì zuò miàntiáo.",
-    "vi": "Mẹ mình biết nấu mì.",
+    "vi": "Mẹ con biết nấu mì.",
     "au": "5/sk/f1ccaefcb6.mp3"
    },
    "keys": "会|做",
@@ -1640,13 +1640,13 @@
    "q": {
     "zh": "你爸爸是不是医生？",
     "py": "Nǐ bàba shì bu shì yīshēng?",
-    "vi": "Bố bạn có phải là bác sĩ không?",
+    "vi": "Bố con có phải là bác sĩ không?",
     "au": "5/sk/393a92bb1e.mp3"
    },
    "a": {
     "zh": "不是，我爸爸是老师。",
     "py": "Bú shì, wǒ bàba shì lǎoshī.",
-    "vi": "Không, bố mình là thầy giáo.",
+    "vi": "Không, bố con là thầy giáo.",
     "au": "5/sk/57ca47c3fe.mp3"
    },
    "keys": "是",
@@ -1691,13 +1691,13 @@
    "q": {
     "zh": "你要买什么？",
     "py": "Nǐ yào mǎi shénme?",
-    "vi": "Bạn muốn mua gì?",
+    "vi": "Con muốn mua gì?",
     "au": "6/sk/8e43b88d91.mp3"
    },
    "a": {
     "zh": "我要买包子。",
     "py": "Wǒ yào mǎi bāozi.",
-    "vi": "Mình muốn mua bánh bao.",
+    "vi": "Con muốn mua bánh bao.",
     "au": "6/sk/9d89adf318.mp3"
    },
    "keys": "买",
@@ -1742,13 +1742,13 @@
    "q": {
     "zh": "你有几块钱？",
     "py": "Nǐ yǒu jǐ kuài qián?",
-    "vi": "Bạn có mấy đồng?",
+    "vi": "Con có mấy đồng?",
     "au": "6/sk/2deb37ff5b.mp3"
    },
    "a": {
     "zh": "我有十块钱。",
     "py": "Wǒ yǒu shí kuài qián.",
-    "vi": "Mình có mười đồng.",
+    "vi": "Con có mười đồng.",
     "au": "6/sk/65b93100fb.mp3"
    },
    "keys": "块|钱",
@@ -1759,13 +1759,13 @@
    "q": {
     "zh": "你要喝什么？",
     "py": "Nǐ yào hē shénme?",
-    "vi": "Bạn muốn uống gì?",
+    "vi": "Con muốn uống gì?",
     "au": "6/sk/aacddb4561.mp3"
    },
    "a": {
     "zh": "我要喝果汁。",
     "py": "Wǒ yào hē guǒzhī.",
-    "vi": "Mình muốn uống nước ép.",
+    "vi": "Con muốn uống nước ép.",
     "au": "6/sk/500ed47790.mp3"
    },
    "keys": "喝|茶|汁|水|奶",
@@ -1827,13 +1827,13 @@
    "q": {
     "zh": "一杯水一百块，你买不买？",
     "py": "Yì bēi shuǐ yìbǎi kuài, nǐ mǎi bu mǎi?",
-    "vi": "Một cốc nước 100 đồng, bạn có mua không?",
+    "vi": "Một cốc nước 100 đồng, con có mua không?",
     "au": "6/sk/37cf055b94.mp3"
    },
    "a": {
     "zh": "太贵了，我不买。",
     "py": "Tài guì le, wǒ bù mǎi.",
-    "vi": "Đắt quá, mình không mua.",
+    "vi": "Đắt quá, con không mua.",
     "au": "6/sk/fe2e6d5cb4.mp3"
    },
    "keys": "贵|不买",
@@ -1912,13 +1912,13 @@
    "q": {
     "zh": "你喜欢下雨吗？",
     "py": "Nǐ xǐhuan xià yǔ ma?",
-    "vi": "Bạn thích trời mưa không?",
+    "vi": "Con thích trời mưa không?",
     "au": "7/sk/0ac9b4c436.mp3"
    },
    "a": {
     "zh": "不喜欢，我喜欢晴天。",
     "py": "Bù xǐhuan, wǒ xǐhuan qíngtiān.",
-    "vi": "Không, mình thích trời nắng.",
+    "vi": "Không, con thích trời nắng.",
     "au": "7/sk/c9bb0a12ff.mp3"
    },
    "keys": "喜欢",
@@ -1963,13 +1963,13 @@
    "q": {
     "zh": "你觉得冰水好喝吗？",
     "py": "Nǐ juéde bīngshuǐ hǎohē ma?",
-    "vi": "Bạn thấy nước đá ngon không?",
+    "vi": "Con thấy nước đá ngon không?",
     "au": "7/sk/84907fb132.mp3"
    },
    "a": {
     "zh": "我觉得很好喝。",
     "py": "Wǒ juéde hěn hǎohē.",
-    "vi": "Mình thấy rất ngon.",
+    "vi": "Con thấy rất ngon.",
     "au": "7/sk/df042f67a8.mp3"
    },
    "keys": "好喝",
@@ -1986,7 +1986,7 @@
    "a": {
     "zh": "爸爸比我高。",
     "py": "Bàba bǐ wǒ gāo.",
-    "vi": "Bố cao hơn mình.",
+    "vi": "Bố cao hơn con.",
     "au": "7/sk/36d54be37a.mp3"
    },
    "keys": "比|高",
@@ -2031,13 +2031,13 @@
    "q": {
     "zh": "你是学生吗？",
     "py": "Nǐ shì xuésheng ma?",
-    "vi": "Bạn là học sinh à?",
+    "vi": "Con là học sinh à?",
     "au": "8/sk/0d1faa4718.mp3"
    },
    "a": {
     "zh": "是，我是小学生。",
     "py": "Shì, wǒ shì xiǎoxuéshēng.",
-    "vi": "Đúng, mình là học sinh tiểu học.",
+    "vi": "Đúng, con là học sinh tiểu học.",
     "au": "8/sk/1e1cab6d11.mp3"
    },
    "keys": "是",
@@ -2048,13 +2048,13 @@
    "q": {
     "zh": "你有几个好朋友？",
     "py": "Nǐ yǒu jǐ ge hǎo péngyou?",
-    "vi": "Bạn có mấy người bạn tốt?",
+    "vi": "Con có mấy người bạn tốt?",
     "au": "12/sk/c9b4fa1460.mp3"
    },
    "a": {
     "zh": "我有三个好朋友。",
     "py": "Wǒ yǒu sān ge hǎo péngyou.",
-    "vi": "Mình có ba người bạn tốt.",
+    "vi": "Con có ba người bạn tốt.",
     "au": "12/sk/ddc363a06e.mp3"
    },
    "keys": "个|朋友",
@@ -2088,7 +2088,7 @@
    "a": {
     "zh": "妈妈比我高。",
     "py": "Māma bǐ wǒ gāo.",
-    "vi": "Mẹ cao hơn mình.",
+    "vi": "Mẹ cao hơn con.",
     "au": "8/sk/dc0cd349b4.mp3"
    },
    "keys": "高",
@@ -2116,13 +2116,13 @@
    "q": {
     "zh": "你有弟弟吗？",
     "py": "Nǐ yǒu dìdi ma?",
-    "vi": "Bạn có em trai không?",
+    "vi": "Con có em trai không?",
     "au": "8/sk/c69098d69e.mp3"
    },
    "a": {
     "zh": "有，我有一个弟弟。",
     "py": "Yǒu, wǒ yǒu yí ge dìdi.",
-    "vi": "Có, mình có một em trai.",
+    "vi": "Có, con có một em trai.",
     "au": "8/sk/7eb2505fa5.mp3"
    },
    "keys": "有",
@@ -2133,13 +2133,13 @@
    "q": {
     "zh": "你弟弟几岁？",
     "py": "Nǐ dìdi jǐ suì?",
-    "vi": "Em trai bạn mấy tuổi?",
+    "vi": "Em trai con mấy tuổi?",
     "au": "8/s/4-7_96.mp3"
    },
    "a": {
     "zh": "他比我小两岁。",
     "py": "Tā bǐ wǒ xiǎo liǎng suì.",
-    "vi": "Em nhỏ hơn mình hai tuổi.",
+    "vi": "Em nhỏ hơn con hai tuổi.",
     "au": "8/sk/5f93ea3e7d.mp3"
    },
    "keys": "岁",
@@ -2201,13 +2201,13 @@
    "q": {
     "zh": "你今天吃什么了？",
     "py": "Nǐ jīntiān chī shénme le?",
-    "vi": "Hôm nay bạn ăn gì rồi?",
+    "vi": "Hôm nay con ăn gì rồi?",
     "au": "12/sk/d46b0add53.mp3"
    },
    "a": {
     "zh": "我吃了两个包子。",
     "py": "Wǒ chī le liǎng ge bāozi.",
-    "vi": "Mình đã ăn hai cái bánh bao.",
+    "vi": "Con đã ăn hai cái bánh bao.",
     "au": "12/sk/f3b6db5908.mp3"
    },
    "keys": "吃",
@@ -2224,7 +2224,7 @@
    "a": {
     "zh": "吃了，我吃了一个香蕉。",
     "py": "Chī le, wǒ chī le yí ge xiāngjiāo.",
-    "vi": "Rồi, mình ăn một quả chuối.",
+    "vi": "Rồi, con ăn một quả chuối.",
     "au": "9/sk/4d79cc2e04.mp3"
    },
    "keys": "吃",
@@ -2235,13 +2235,13 @@
    "q": {
     "zh": "你喜欢吃什么水果？",
     "py": "Nǐ xǐhuan chī shénme shuǐguǒ?",
-    "vi": "Bạn thích ăn quả gì?",
+    "vi": "Con thích ăn quả gì?",
     "au": "9/sk/a5d6133e4d.mp3"
    },
    "a": {
     "zh": "我喜欢吃草莓。",
     "py": "Wǒ xǐhuan chī cǎoméi.",
-    "vi": "Mình thích ăn dâu tây.",
+    "vi": "Con thích ăn dâu tây.",
     "au": "9/sk/2be4b8882c.mp3"
    },
    "keys": "喜欢|吃",
@@ -2286,7 +2286,7 @@
    "q": {
     "zh": "你昨天做什么了？",
     "py": "Nǐ zuótiān zuò shénme le?",
-    "vi": "Hôm qua bạn đã làm gì?",
+    "vi": "Hôm qua con đã làm gì?",
     "au": "9/sk/074b29dc7d.mp3"
    },
    "a": {
@@ -2303,13 +2303,13 @@
    "q": {
     "zh": "你喜欢什么动物？",
     "py": "Nǐ xǐhuan shénme dòngwù?",
-    "vi": "Bạn thích con vật gì?",
+    "vi": "Con thích con vật gì?",
     "au": "9/sk/03810307c3.mp3"
    },
    "a": {
     "zh": "我喜欢熊猫。",
     "py": "Wǒ xǐhuan xióngmāo.",
-    "vi": "Mình thích gấu trúc.",
+    "vi": "Con thích gấu trúc.",
     "au": "9/sk/84915960ce.mp3"
    },
    "keys": "喜欢",
@@ -2326,7 +2326,7 @@
    "a": {
     "zh": "我头疼。",
     "py": "Wǒ tóu téng.",
-    "vi": "Mình đau đầu.",
+    "vi": "Con đau đầu.",
     "au": "10/sk/d652c50080.mp3"
    },
    "keys": "疼",
@@ -2388,7 +2388,7 @@
    "q": {
     "zh": "你脚不疼了？",
     "py": "Nǐ jiǎo bù téng le?",
-    "vi": "Chân bạn hết đau rồi à?",
+    "vi": "Chân con hết đau rồi à?",
     "au": "10/sk/d03827041d.mp3"
    },
    "a": {
@@ -2422,13 +2422,13 @@
    "q": {
     "zh": "你今天怎么不去学校？",
     "py": "Nǐ jīntiān zěnme bú qù xuéxiào?",
-    "vi": "Sao hôm nay bạn không đi học?",
+    "vi": "Sao hôm nay con không đi học?",
     "au": "10/sk/64e2eb8e51.mp3"
    },
    "a": {
     "zh": "我发烧了。",
     "py": "Wǒ fā shāo le.",
-    "vi": "Mình bị sốt.",
+    "vi": "Con bị sốt.",
     "au": "10/sk/8f04b93424.mp3"
    },
    "keys": "疼|发烧|咳嗽|医",
@@ -2473,13 +2473,13 @@
    "q": {
     "zh": "你学习汉语几年了？",
     "py": "Nǐ xuéxí Hànyǔ jǐ nián le?",
-    "vi": "Bạn học tiếng Trung mấy năm rồi?",
+    "vi": "Con học tiếng Trung mấy năm rồi?",
     "au": "12/sk/10bdf5528c.mp3"
    },
    "a": {
     "zh": "我学习汉语一年了。",
     "py": "Wǒ xuéxí Hànyǔ yì nián le.",
-    "vi": "Mình học tiếng Trung được một năm rồi.",
+    "vi": "Con học tiếng Trung được một năm rồi.",
     "au": "12/sk/822c173373.mp3"
    },
    "keys": "年",
@@ -2490,13 +2490,13 @@
    "q": {
     "zh": "你今年几岁了？",
     "py": "Nǐ jīnnián jǐ suì le?",
-    "vi": "Năm nay bạn mấy tuổi rồi?",
+    "vi": "Năm nay con mấy tuổi rồi?",
     "au": "11/sk/036b7ba2c3.mp3"
    },
    "a": {
     "zh": "我今年八岁了。",
     "py": "Wǒ jīnnián bā suì le.",
-    "vi": "Năm nay mình 8 tuổi rồi.",
+    "vi": "Năm nay con 8 tuổi rồi.",
     "au": "11/sk/6782bfdd8f.mp3"
    },
    "keys": "岁",
@@ -2513,7 +2513,7 @@
    "a": {
     "zh": "我比以前高了。",
     "py": "Wǒ bǐ yǐqián gāo le.",
-    "vi": "Mình cao hơn trước rồi.",
+    "vi": "Con cao hơn trước rồi.",
     "au": "11/sk/b387329ccb.mp3"
    },
    "keys": "高",
@@ -2524,13 +2524,13 @@
    "q": {
     "zh": "你会用汉语打电话吗？",
     "py": "Nǐ huì yòng Hànyǔ dǎ diànhuà ma?",
-    "vi": "Bạn biết gọi điện bằng tiếng Trung không?",
+    "vi": "Con biết gọi điện bằng tiếng Trung không?",
     "au": "11/sk/b65f900084.mp3"
    },
    "a": {
     "zh": "会。",
     "py": "Huì.",
-    "vi": "Mình biết.",
+    "vi": "Con biết.",
     "au": "11/sk/ae1aea007c.mp3"
    },
    "keys": "会",
@@ -3085,7 +3085,7 @@
    "n": 6
   },
   {
-   "zh": "早上 中午 晚上",
+   "zh": "早上 晚上",
    "vi": "Một ngày của con",
    "img": "2-day",
    "n": 8

@@ -1852,13 +1852,13 @@
    "q": {
     "zh": "你好吗？",
     "py": "Nǐ hǎo ma?",
-    "vi": "Bạn khỏe không?",
+    "vi": "Con khỏe không?",
     "au": "2/sk/99bd01f122.mp3"
    },
    "a": {
     "zh": "我很好。",
     "py": "Wǒ hěn hǎo.",
-    "vi": "Mình rất khỏe.",
+    "vi": "Con rất khỏe.",
     "au": "2/sk/6630a1feab.mp3"
    },
    "keys": "好",
@@ -1909,7 +1909,7 @@
    "a": {
     "zh": "我很高兴。",
     "py": "Wǒ hěn gāoxìng.",
-    "vi": "Mình rất vui.",
+    "vi": "Con rất vui.",
     "au": "2/sk/8d840ce699.mp3"
    },
    "keys": "高兴",
@@ -1954,7 +1954,7 @@
    "q": {
     "zh": "你是中国人吗？",
     "py": "Nǐ shì Zhōngguó rén ma?",
-    "vi": "Bạn là người Trung Quốc à?",
+    "vi": "Con là người Trung Quốc à?",
     "au": "3/sk/a0935b3843.mp3"
    },
    "a": {
@@ -1994,7 +1994,7 @@
    "a": {
     "zh": "他是我哥哥。",
     "py": "Tā shì wǒ gēge.",
-    "vi": "Đây là anh trai mình.",
+    "vi": "Đây là anh trai con.",
     "au": "4/sk/f489b550bb.mp3"
    },
    "keys": "哥哥",
@@ -2045,7 +2045,7 @@
    "a": {
     "zh": "我妈妈是越南人。",
     "py": "Wǒ māma shì Yuènán rén.",
-    "vi": "Mẹ mình là người Việt Nam.",
+    "vi": "Mẹ con là người Việt Nam.",
     "au": "4/sk/81745392a1.mp3"
    },
    "keys": "人",
@@ -2090,7 +2090,7 @@
    "q": {
     "zh": "你有姐姐吗？",
     "py": "Nǐ yǒu jiějie ma?",
-    "vi": "Bạn có chị gái không?",
+    "vi": "Con có chị gái không?",
     "au": "4/s/2-17_44.mp3"
    },
    "a": {
@@ -2113,7 +2113,7 @@
    "a": {
     "zh": "我有一个姐姐。",
     "py": "Wǒ yǒu yí ge jiějie.",
-    "vi": "Mình có một chị gái.",
+    "vi": "Con có một chị gái.",
     "au": "4/sk/8125f56f17.mp3"
    },
    "keys": "个|没有",
@@ -2147,7 +2147,7 @@
    "a": {
     "zh": "我妹妹六岁。",
     "py": "Wǒ mèimei liù suì.",
-    "vi": "Em gái mình 6 tuổi.",
+    "vi": "Em gái con 6 tuổi.",
     "au": "5/sk/04431c996d.mp3"
    },
    "keys": "岁|没有",
@@ -2164,7 +2164,7 @@
    "a": {
     "zh": "我爸爸三十五岁。",
     "py": "Wǒ bàba sānshíwǔ suì.",
-    "vi": "Bố mình 35 tuổi.",
+    "vi": "Bố con 35 tuổi.",
     "au": "5/sk/bf0995561e.mp3"
    },
    "keys": "岁",
@@ -2232,7 +2232,7 @@
    "a": {
     "zh": "我的头发不长。",
     "py": "Wǒ de tóufa bù cháng.",
-    "vi": "Tóc mình không dài.",
+    "vi": "Tóc con không dài.",
     "au": "6/sk/8cba1b9278.mp3"
    },
    "keys": "长",
@@ -2283,7 +2283,7 @@
    "a": {
     "zh": "我爸爸的个子很高。",
     "py": "Wǒ bàba de gèzi hěn gāo.",
-    "vi": "Bố mình rất cao.",
+    "vi": "Bố con rất cao.",
     "au": "6/sk/a2e10100e1.mp3"
    },
    "keys": "高",
@@ -2413,13 +2413,13 @@
    "q": {
     "zh": "你有小猫吗？",
     "py": "Nǐ yǒu xiǎo māo ma?",
-    "vi": "Bạn có mèo con không?",
+    "vi": "Con có mèo con không?",
     "au": "7/sk/21923573b8.mp3"
    },
    "a": {
     "zh": "我有一只小猫。",
     "py": "Wǒ yǒu yì zhī xiǎo māo.",
-    "vi": "Mình có một con mèo con.",
+    "vi": "Con có một con mèo con.",
     "au": "7/sk/0743dbfa6a.mp3"
    },
    "keys": "有",
@@ -2504,7 +2504,7 @@
    "a": {
     "zh": "我很喜欢小猫。",
     "py": "Wǒ hěn xǐhuan xiǎo māo.",
-    "vi": "Mình rất thích mèo con.",
+    "vi": "Con rất thích mèo con.",
     "au": "9/sk/fe2e003e7d.mp3"
    },
    "keys": "喜欢",
@@ -2515,13 +2515,13 @@
    "q": {
     "zh": "你属什么？",
     "py": "Nǐ shǔ shénme?",
-    "vi": "Bạn tuổi con gì?",
+    "vi": "Con tuổi con gì?",
     "au": "7/sk/2e7495b765.mp3"
    },
    "a": {
     "zh": "我属鸡。",
     "py": "Wǒ shǔ jī.",
-    "vi": "Mình tuổi gà.",
+    "vi": "Con tuổi gà.",
     "au": "7/sk/3511706b15.mp3"
    },
    "keys": "属|鼠|牛|虎|兔|龙|蛇|马|羊|猴|鸡|狗|猪",
@@ -2532,13 +2532,13 @@
    "q": {
     "zh": "你去哪儿？",
     "py": "Nǐ qù nǎr?",
-    "vi": "Bạn đi đâu?",
+    "vi": "Con đi đâu?",
     "au": "8/sk/1fd66c3a4b.mp3"
    },
    "a": {
     "zh": "我去学校。",
     "py": "Wǒ qù xuéxiào.",
-    "vi": "Mình đi đến trường.",
+    "vi": "Con đi đến trường.",
     "au": "8/sk/6658bfe271.mp3"
    },
    "keys": "去",
@@ -2549,13 +2549,13 @@
    "q": {
     "zh": "你在哪儿？",
     "py": "Nǐ zài nǎr?",
-    "vi": "Bạn ở đâu?",
+    "vi": "Con ở đâu?",
     "au": "8/sk/5af0f39ab4.mp3"
    },
    "a": {
     "zh": "我在家。",
     "py": "Wǒ zài jiā.",
-    "vi": "Mình ở nhà.",
+    "vi": "Con ở nhà.",
     "au": "8/sk/2bbb5b8d30.mp3"
    },
    "keys": "在",
@@ -2572,7 +2572,7 @@
    "a": {
     "zh": "我妈妈在家。",
     "py": "Wǒ māma zài jiā.",
-    "vi": "Mẹ mình ở nhà.",
+    "vi": "Mẹ con ở nhà.",
     "au": "8/sk/cafa136b34.mp3"
    },
    "keys": "在",
@@ -2600,7 +2600,7 @@
    "q": {
     "zh": "你们去哪儿？",
     "py": "Nǐmen qù nǎr?",
-    "vi": "Các bạn đi đâu?",
+    "vi": "Các con đi đâu?",
     "au": "8/sk/69b513fbaa.mp3"
    },
    "a": {
@@ -2736,13 +2736,13 @@
    "q": {
     "zh": "你喜欢星期几？",
     "py": "Nǐ xǐhuan xīngqī jǐ?",
-    "vi": "Bạn thích thứ mấy?",
+    "vi": "Con thích thứ mấy?",
     "au": "9/sk/453322e082.mp3"
    },
    "a": {
     "zh": "我喜欢星期天。",
     "py": "Wǒ xǐhuan Xīngqītiān.",
-    "vi": "Mình thích Chủ nhật.",
+    "vi": "Con thích Chủ nhật.",
     "au": "9/sk/a0951bc5e1.mp3"
    },
    "keys": "星期",
@@ -2838,13 +2838,13 @@
    "q": {
     "zh": "你几点睡觉？",
     "py": "Nǐ jǐ diǎn shuì jiào?",
-    "vi": "Bạn đi ngủ lúc mấy giờ?",
+    "vi": "Con đi ngủ lúc mấy giờ?",
     "au": "10/sk/570afb7ff1.mp3"
    },
    "a": {
     "zh": "我晚上九点睡觉。",
     "py": "Wǒ wǎnshang jiǔ diǎn shuì jiào.",
-    "vi": "Mình đi ngủ lúc 9 giờ tối.",
+    "vi": "Con đi ngủ lúc 9 giờ tối.",
     "au": "10/sk/18531ac0fb.mp3"
    },
    "keys": "点",
@@ -2912,7 +2912,7 @@
    "a": {
     "zh": "我吃面条。",
     "py": "Wǒ chī miàntiáo.",
-    "vi": "Mình ăn mì.",
+    "vi": "Con ăn mì.",
     "au": "11/sk/54240d41d0.mp3"
    },
    "keys": "吃",
@@ -2923,13 +2923,13 @@
    "q": {
     "zh": "你喝什么？",
     "py": "Nǐ hē shénme?",
-    "vi": "Bạn uống gì?",
+    "vi": "Con uống gì?",
     "au": "11/sk/ae579830e8.mp3"
    },
    "a": {
     "zh": "我喝牛奶。",
     "py": "Wǒ hē niúnǎi.",
-    "vi": "Mình uống sữa.",
+    "vi": "Con uống sữa.",
     "au": "11/sk/bf9168bfeb.mp3"
    },
    "keys": "喝",
@@ -2963,7 +2963,7 @@
    "a": {
     "zh": "我吃米饭。",
     "py": "Wǒ chī mǐfàn.",
-    "vi": "Mình ăn cơm.",
+    "vi": "Con ăn cơm.",
     "au": "11/sk/7a2193080f.mp3"
    },
    "keys": "吃",
@@ -3014,7 +3014,7 @@
    "a": {
     "zh": "我喝牛奶。",
     "py": "Wǒ hē niúnǎi.",
-    "vi": "Mình uống sữa.",
+    "vi": "Con uống sữa.",
     "au": "11/sk/bf9168bfeb.mp3"
    },
    "keys": "喝|水|牛奶",
